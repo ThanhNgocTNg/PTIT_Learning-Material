@@ -1,0 +1,401 @@
+﻿Record_ID,Order_Date,Quarter,Region,Sales_Channel,Product_Combo,Customer_Name,Traffic_Visits,Quantity,Unit_Price_VND,Discount_VND,Net_Revenue_VND,COGS_VND,Marketing_Cost_VND,Customer_Rating_5,Order_Status,Customer_Note
+GUAR08-1139,2025-07-11,Q3-2025,Cần Thơ,Website Chính thức,SP03-MoiRaMat-SizeL,PHAN  văn   bình  ,293,4,520.000đ,0,2080000,1144000,257000,3.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1282,06-04-2025,Q2-2025,DN,web,SP02-PhoThong-SizeM,  ĐINH MINH   MAI ,60,2,"350,000 VND",0,700000,448000,36000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1062,2025-02-09,Q1-2025,HCM,Website Chính thức,SP02-PhoThong-TieuChuan,  PHẠM THU   TÙNG ,98,2,350.000đ,20000,680000,448000,77000,4.7,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+GUAR08-1041,2025-05-20,Q2-2025,TP.HCM,web,SP01-ChuLuc-TieuChuan,  hoàng   bảo  PHÚC ,128,2,680.000đ,0,1360000,789000,140000,5.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1366,23/06/2025,Q2-2025,HCM,Shopee,SP02-PhoThong-SizeM,ĐẶNG  văn   huyền  ,63,1, 350.000 VNĐ ,0,350000,224000,36000,4.5,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+GUAR08-1055,2025-07-16,Q3-2025,Hà Nội,cua hang,SP03-MoiRaMat-SizeL,VÕ  thị   đạt  ,62,1,520000,0,520000,286000,61000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1198,21/06/2025,Q2-2025,Đà Nẵng,Shopee,SP02-PhoThong-SizeM, Lê   GIA  Phúc ,65,1,350.000đ,50000,300000,224000,33000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1347, 2025-11-11 ,Q4-2025,Cần Thơ,Shopee Mall,SP03-MoiRaMat-TieuChuan,PHẠM  tuấn   tùng  ,115,2, 520.000 VNĐ ,0,1040000,572000,133000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1050, 2025-02-02 ,Q1-2025,Hải Phòng,web,SP02-PhoThong-TieuChuan, Bùi   THỊ  Tùng ,232,5,"350,000 VND",20000,1730000,1120000,214000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1146,02-19-2025,Q1-2025,Đà Nẵng,Website Chính thức,SP02-PhoThong-TieuChuan,  NGUYỄN HẢI   HÀ ,275,5,"350,000 VND",0,1750000,1120000,196000,3.9,hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1375,2025-03-24,Q1-2025,Hải Phòng,cua hang,SP03-MoiRaMat-SizeM,  PHẠM MINH   DŨNG ,90,2,520.000 đ,50000,990000,572000,90000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1324, 24/12/2025 ,Q4-2025,Cần Thơ,web,SP04-PhuKienCombo-SizeM,PHẠM  văn   trang  ,37,1,190.000đ,50000,140000,91000,18000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1133,04/01/2025,Q1-2025,Hà Nội,TikTok Shop,SP01-ChuLuc-SizeL,TRỊNH  tuấn   kiệt  ,29,0,680.000đ,0,0,0,50000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1027, 03-07-2025 ,Q1-2025,HCM,web,SP03-MoiRaMat-SizeM, Vũ   TUẤN  Lan ,170,3, 520.000 VNĐ ,0,1560000,858000,90000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1241,01-19-2025,Q1-2025,Cần Thơ,TikTok Shop,SP01-ChuLuc-SizeL,  NGUYỄN THU   MAI ,115,2,680.000 đ,0,1360000,789000,134000,5.0,Đã hủy,Phản hồi giao chậm giờ cao điểm
+GUAR08-1252,07/12/2025,Q4-2025,Hải Phòng,Website Chính thức,SP04-PhuKienCombo-SizeM, Đặng   THANH  Đạt ,101,2,"190,000 VND",0,380000,182000,22000,4.4,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1165,09-18-2025,Q3-2025,HN,Shopee,SP01-ChuLuc-SizeM,  đỗ   mai  HƯNG ,65,1,680.000 đ,20000,660000,394000,37000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1199,07-26-2025,Q3-2025,TP.HCM,Cửa hàng Flagship,SP03-MoiRaMat-SizeL,  đỗ   phương  CHI ,47,1,"520,000 VND",0,520000,286000,30000,4.8,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1332,08-20-2025,Q3-2025,Cần Thơ,web,SP04-PhuKienCombo-TieuChuan,  ngô   thị  LAN ,72,2,190.000đ,50000,330000,182000,42000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1243,07/03/2025,Q1-2025,HCM,Shopee,SP03-MoiRaMat-SizeM, Ngô   GIA  Phúc ,40,1,520.000 đ,20000,500000,286000,50000,4.9,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1294,12/06/2025,Q2-2025,Cần Thơ,Website Chính thức,SP02-PhoThong-SizeM, Dương   GIA  Tùng ,136,2, 350.000 VNĐ ,50000,650000,448000,61000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1287,11-14-2025,Q4-2025,Hải Phòng,cua hang,SP03-MoiRaMat-TieuChuan,  hoàng   thu  HƯNG ,64,1,520.000 đ,0,520000,286000,30000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1220,2025-04-25,Q2-2025,TP.HCM,Shopee,SP04-PhuKienCombo-SizeL,  đỗ   thanh  TRANG ,110,2,190.000 đ,0,380000,182000,32000,5.0,hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1221,05-16-2025,Q2-2025,Cần Thơ,web,SP01-ChuLuc-TieuChuan,  đỗ   văn  LINH ,52,1,680.000 đ,0,680000,394000,83000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1316, 21/04/2025 ,Q2-2025,Hà Nội,Shopee,SP04-PhuKienCombo-SizeL,PHAN  hải   bình  ,140,2,190.000đ,50000,330000,182000,46000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1204,08/12/2025,Q4-2025,Hải Phòng,Shopee Mall,SP04-PhuKienCombo-SizeM,  LÝ GIA   NGÂN ,146,2, 190.000 VNĐ ,0,380000,182000,47000,4.1,hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1376, 04/04/2025 ,Q2-2025,HN,web,SP04-PhuKienCombo-SizeL, Bùi   MAI  Long ,70,1,190000,0,190000,91000,16000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1127, 07-02-2025 ,Q3-2025,Hà Nội,Website Chính thức,SP03-MoiRaMat-SizeL,HỒ  anh   linh  ,65,1,520.000 đ,0,520000,286000,49000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1137, 2025-05-23 ,Q2-2025,Cần Thơ,Cửa hàng Flagship,SP01-ChuLuc-TieuChuan,  đinh   khánh  CHÂU ,89,2,"680,000 VND",0,1360000,789000,168000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1292,19/04/2025,Q2-2025,TP.HCM,TikTok Shop,SP04-PhuKienCombo-SizeL,  ngô   gia  YẾN ,63,1,190.000 đ,0,190000,91000,22000,4.5,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1251, 2025-11-24 ,Q4-2025,Hà Nội,TikTok Shop,SP03-MoiRaMat-TieuChuan,DƯƠNG  thị   quân  ,182,3,"520,000 VND",50000,1510000,858000,144000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1318, 14/06/2025 ,Q2-2025,DN,web,SP02-PhoThong-SizeM,  HOÀNG THANH   NGÂN ,56,1,"350,000 VND",0,350000,224000,30000,4.4,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1273,15/09/2025,Q3-2025,Cần Thơ,Shopee Mall,SP01-ChuLuc-SizeM,ĐỖ  thị   khoa  ,38,1,680.000đ,0,680000,394000,88000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1330,15/06/2025,Q2-2025,HN,cua hang,SP02-PhoThong-SizeM, Trịnh   MINH  Thảo ,105,3, 350.000 VNĐ ,20000,1030000,672000,114000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1107,2025-11-19,Q4-2025,TP.HCM,Cửa hàng Flagship,SP03-MoiRaMat-TieuChuan,  PHẠM THU   KHOA ,109,3,520.000đ,0,1560000,858000,188000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1111, 21/03/2025 ,Q1-2025,Hải Phòng,cua hang,SP03-MoiRaMat-SizeM,  TRẦN THANH   CHÂU ,79,2, 520.000 VNĐ ,20000,1020000,572000,71000,4.3,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1092,2025-08-16,Q3-2025,Hà Nội,Website Chính thức,SP04-PhuKienCombo-TieuChuan,  nguyễn   hoàng  TÙNG ,214,3,190.000 đ,0,570000,274000,45000,4.2,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1168,12-04-2025,Q4-2025,TP.HCM,TikTok Shop,SP04-PhuKienCombo-SizeM,  trịnh   văn  THẢO ,63,1,190000,20000,170000,91000,23000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1155,05/11/2025,Q4-2025,Cần Thơ,Website Chính thức,SP03-MoiRaMat-TieuChuan,LÝ  thu   phúc  ,113,2,520.000đ,0,1040000,572000,107000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1057, 09-16-2025 ,Q3-2025,Cần Thơ,Shopee Mall,SP01-ChuLuc-SizeM,PHAN  hải   quân  ,54,1,680.000 đ,50000,630000,394000,30000,3.8,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1230, 02-10-2025 ,Q1-2025,HN,TikTok Shop,SP02-PhoThong-TieuChuan, Hoàng   VĂN  Quân ,40,1,350.000đ,50000,300000,224000,30000,3.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1026, 02-17-2025 ,Q1-2025,Đà Nẵng,Website Chính thức,SP02-PhoThong-TieuChuan,  VŨ HOÀNG   NGÂN ,174,4,"350,000 VND",0,1400000,896000,78000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1304,28/04/2025,Q2-2025,HN,web,SP04-PhuKienCombo-SizeL,  LÊ ANH   TUẤN ,48,1, 190.000 VNĐ ,20000,170000,91000,9000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1158, 12/02/2025 ,Q1-2025,HCM,TikTok Shop,SP02-PhoThong-TieuChuan, Đinh   GIA  Lan ,148,2,"350,000 VND",0,700000,448000,95000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1371,11/11/2025,Q4-2025,Cần Thơ,Shopee,SP03-MoiRaMat-TieuChuan,TRỊNH  minh   khoa  ,372,5,520.000đ,50000,2550000,1430000,314000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1186,2025-06-24,Q2-2025,Đà Nẵng,Shopee Mall,SP02-PhoThong-SizeM,PHAN  bảo   đạt  ,92,2,350000,0,700000,448000,60000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1032,2025-08-11,Q3-2025,Hải Phòng,web,SP04-PhuKienCombo-TieuChuan, Hoàng   MAI  An ,67,1, 190.000 VNĐ ,0,190000,91000,8000,4.6,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1312,2025-12-09,Q4-2025,Hải Phòng,Cửa hàng Flagship,SP04-PhuKienCombo-SizeM,VŨ  thanh   linh  ,263,4, 190.000 VNĐ ,50000,710000,365000,77000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1379,21/07/2025,Q3-2025,DN,cua hang,SP03-MoiRaMat-SizeL,  DƯƠNG GIA   VY ,193,5,520.000đ,50000,2550000,1430000,195000,4.8,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+GUAR08-1254,05/02/2025,Q1-2025,Cần Thơ,Shopee,SP02-PhoThong-TieuChuan,ĐINH  phương   hà  ,59,1, 350.000 VNĐ ,50000,300000,224000,40000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1181,01-06-2025,Q1-2025,HCM,Website Chính thức,SP01-ChuLuc-SizeL,  dương   ngọc  ĐẠT ,106,3,680.000 đ,0,2040000,1183000,228000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1342,06-06-2025,Q2-2025,HN,cua hang,SP02-PhoThong-SizeM,HỒ  tuấn   nam  ,60,2, 350.000 VNĐ ,0,700000,448000,38000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1031,07-08-2025,Q3-2025,HN,web,SP03-MoiRaMat-SizeL, Lý   HẢI  Đạt ,299,4,520.000đ,0,2080000,1144000,245000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1163,07-05-2025,Q3-2025,Đà Nẵng,web,SP03-MoiRaMat-SizeL,  BÙI BẢO   LAN ,58,2,520.000 đ,0,1040000,572000,43000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1302,02-20-2025,Q1-2025,DN,web,SP02-PhoThong-TieuChuan,PHẠM  thị   hưng  ,66,1,350.000đ,0,350000,224000,37000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1012,2025-12-13,Q4-2025,Hà Nội,TikTok Shop,SP04-PhuKienCombo-SizeM,TRẦN  đức   an  ,226,5,"190,000 VND",50000,900000,456000,64000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1272,2025-08-18,Q3-2025,DN,TikTok Shop,SP04-PhuKienCombo-TieuChuan,  nguyễn   tuấn  BÌNH ,69,1, 190.000 VNĐ ,0,190000,91000,26000,4.6,Đã hủy,Phản hồi giao chậm giờ cao điểm
+GUAR08-1235, 16/07/2025 ,Q3-2025,Hà Nội,Website Chính thức,SP03-MoiRaMat-SizeL,  TRẦN THANH   QUÂN ,114,4, 520.000 VNĐ ,0,2080000,1144000,263000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1354,06-26-2025,Q2-2025,Hải Phòng,web,SP02-PhoThong-SizeM,HỒ  minh   hưng  ,145,5,350000,0,1750000,1120000,206000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1216, 12/12/2025 ,Q4-2025,TP.HCM,Cửa hàng Flagship,SP04-PhuKienCombo-SizeM, Võ   NGỌC  Tuấn ,37,1,"190,000 VND",0,190000,91000,19000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1195,03-07-2025,Q1-2025,Hà Nội,TikTok Shop,SP03-MoiRaMat-SizeM,DƯƠNG  anh   kiệt  ,92,2,520.000đ,0,1040000,572000,82000,4.1,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1140,08-19-2025,Q3-2025,TP.HCM,web,SP04-PhuKienCombo-TieuChuan,  bùi   hải  CHI ,44,1,190000,0,190000,91000,25000,5.0,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1270, 2025-06-02 ,Q2-2025,DN,Website Chính thức,SP02-PhoThong-SizeM,  HỒ VĂN   CHI ,47,1,350.000 đ,0,350000,224000,44000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1181,01-06-2025,Q1-2025,HCM,Website Chính thức,SP01-ChuLuc-SizeL,  dương   ngọc  ĐẠT ,106,3,680.000 đ,0,2040000,1183000,228000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1086,14/02/2025,Q1-2025,TP.HCM,TikTok Shop,SP02-PhoThong-TieuChuan,NGUYỄN  hải   khoa  ,44,1,350.000 đ,0,350000,224000,30000,3.9,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1298,10-24-2025,Q4-2025,Đà Nẵng,Shopee,SP02-PhoThong-SizeL,  LÝ VĂN   YẾN ,157,4, 350.000 VNĐ ,0,1400000,896000,195000,3.7,Hoàn trả,Khách hài lòng tốc độ phục vụ
+GUAR08-1085,12/01/2025,Q1-2025,Đà Nẵng,cua hang,SP01-ChuLuc-SizeL,VÕ  mai   huyền  ,77,2,680000,20000,1340000,789000,162000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1258,25/06/2025,Q2-2025,Cần Thơ,TikTok Shop,SP02-PhoThong-SizeM,  TRẦN VĂN   THẢO ,64,1, 350.000 VNĐ ,0,350000,224000,42000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1016,2025-04-09,Q2-2025,HN,TikTok Shop,SP04-PhuKienCombo-SizeL,  phạm   gia  MAI ,97,3,"190,000 VND",20000,550000,274000,61000,4.0,hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1014,15/02/2025,Q1-2025,Hà Nội,TikTok Shop,SP02-PhoThong-TieuChuan,  ĐẶNG ĐỨC   TRANG ,147,2,"350,000 VND",20000,680000,448000,73000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1109,2025-01-05,Q1-2025,HN,TikTok Shop,SP01-ChuLuc-SizeL,  LÝ MAI   QUÂN ,28,1,680000,0,680000,394000,81000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1224,2025-08-05,Q3-2025,HN,Shopee,SP04-PhuKienCombo-TieuChuan,  HOÀNG THU   CHÂU ,177,3,190.000 đ,0,570000,274000,57000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1291,09/03/2025,Q1-2025,HN,web,SP03-MoiRaMat-SizeM,  VÕ MINH   LONG ,55,1,520.000đ,0,520000,286000,45000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1093,09-03-2025,Q3-2025,HN,Shopee Mall,SP01-ChuLuc-SizeM,HOÀNG  đức   huyền  ,121,2,"680,000 VND",50000,1310000,789000,107000,4.4,Đã hủy,Khách hài lòng tốc độ phục vụ
+GUAR08-1013,2025-01-10,Q1-2025,HN,Shopee,SP01-ChuLuc-SizeL,TRỊNH  gia   đạt  ,202,,680.000 đ,0,2040000,1183000,237000,4.7,Hoàn trả,Khách hài lòng tốc độ phục vụ
+GUAR08-1334,10-02-2025,Q4-2025,HCM,Cửa hàng Flagship,SP02-PhoThong-SizeL, Bùi   ANH  Ngân ,100,2,350.000đ,50000,650000,448000,40000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1262,22/10/2025,Q4-2025,HN,TikTok Shop,SP02-PhoThong-SizeL, Vũ   MINH  Phúc ,59,1,350.000đ,50000,300000,224000,37000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1166, 10-01-2025 ,Q4-2025,Hà Nội,Cửa hàng Flagship,SP02-PhoThong-SizeL,  vũ   quốc  HÀ ,218,5,350.000đ,0,1750000,1120000,95000,4.1,hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1019, 2025-07-02 ,Q3-2025,Đà Nẵng,cua hang,SP03-MoiRaMat-SizeL,DƯƠNG  tuấn   chi  ,105,2,520.000đ,0,1040000,572000,49000,4.2,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1218,27/02/2025,Q1-2025,Hà Nội,TikTok Shop,SP02-PhoThong-TieuChuan,LÝ  văn   chi  ,142,4,350.000đ,0,1400000,896000,150000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1108, 2025-12-16 ,Q4-2025,Hải Phòng,cua hang,SP04-PhuKienCombo-SizeM,  BÙI THỊ   HƯNG ,32,1,190.000đ,0,190000,91000,18000,4.5,Hoàn trả,Khách hài lòng tốc độ phục vụ
+GUAR08-1066,02/06/2025,Q2-2025,HN,web,SP02-PhoThong-SizeM,  phan   thu  ĐẠT ,47,1,350.000 đ,0,350000,224000,42000,4.9,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+GUAR08-1043,05/07/2025,Q3-2025,TP.HCM,web,SP03-MoiRaMat-SizeL,  BÙI THU   PHÚC ,143,4,520.000đ,0,2080000,1144000,181000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1138,12/06/2025,Q2-2025,TP.HCM,Website Chính thức,SP02-PhoThong-SizeM,  NGÔ NGỌC   HUYỀN ,110,2,350.000đ,0,700000,448000,65000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1352, 04-20-2025 ,Q2-2025,HN,Website Chính thức,SP04-PhuKienCombo-SizeL,  ĐINH GIA   NAM ,59,1, 190.000 VNĐ ,0,190000,91000,19000,4.1,Hoàn trả,Khách hài lòng tốc độ phục vụ
+GUAR08-1173,2025-05-08,Q2-2025,Đà Nẵng,Shopee Mall,SP01-ChuLuc-TieuChuan,  ngô   văn  LINH ,92,2,680000,20000,1340000,789000,174000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1225,09-21-2025,Q3-2025,Hải Phòng,Shopee Mall,SP01-ChuLuc-SizeM, Ngô   PHƯƠNG  Hưng ,56,1,680000,0,680000,394000,39000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1212,2025-08-27,Q3-2025,Hà Nội,TikTok Shop,SP04-PhuKienCombo-TieuChuan, Nguyễn   MAI  Ngân ,196,3,190.000đ,20000,550000,274000,69000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1207, 03-07-2025 ,Q1-2025,Cần Thơ,cua hang,SP03-MoiRaMat-SizeM,HỒ  minh   giang  ,75,1, 520.000 VNĐ ,50000,470000,286000,64000,3.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1306, 12/06/2025 ,Q2-2025,Cần Thơ,Shopee,SP02-PhoThong-SizeM,PHAN  gia   khoa  ,35,1, 350.000 VNĐ ,0,350000,224000,35000,3.8,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+GUAR08-1255,03-15-2025,Q1-2025,TP.HCM,Website Chính thức,SP03-MoiRaMat-SizeM,  ĐINH PHƯƠNG   NAM ,177,4,520.000đ,0,2080000,1144000,92000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1018,14/06/2025,Q2-2025,HCM,Cửa hàng Flagship,SP02-PhoThong-SizeM,VŨ  thu   vy  ,110,2,350.000 đ,0,700000,448000,31000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1237, 28/09/2025 ,Q3-2025,Hà Nội,Cửa hàng Flagship,SP01-ChuLuc-SizeM,  NGÔ MINH   TRANG ,118,2,"680,000 VND",0,1360000,789000,114000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1045,04/09/2025,Q3-2025,Hà Nội,Cửa hàng Flagship,SP01-ChuLuc-SizeM,  đinh   phương  YẾN ,35,1,680.000đ,0,680000,394000,59000,4.1,Hoàn trả,Khách hài lòng tốc độ phục vụ
+GUAR08-1295,2025-07-12,Q3-2025,TP.HCM,Shopee Mall,SP03-MoiRaMat-SizeL,  dương   thị  ĐẠT ,63,1,520000,0,520000,286000,25000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1005,05-24-2025,Q2-2025,HCM,Shopee Mall,SP01-ChuLuc-TieuChuan,  TRỊNH BẢO   HÀ ,72,1,680.000đ,0,680000,394000,41000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1196,04-08-2025,Q2-2025,TP.HCM,Shopee,SP04-PhuKienCombo-SizeL, Đỗ   MINH  Ngân ,75,2,"190,000 VND",0,380000,182000,20000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1006,2025-06-25,Q2-2025,Cần Thơ,Shopee Mall,SP02-PhoThong-SizeM, Phan   QUỐC  Sơn ,176,3,"350,000 VND",20000,1030000,672000,69000,4.6,hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1082,17/10/2025,Q4-2025,TP.HCM,Shopee,SP02-PhoThong-SizeL,BÙI  đức   sơn  ,180,4,350000,0,1400000,896000,131000,4.5,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1047,2025-11-28,Q4-2025,HN,Website Chính thức,SP03-MoiRaMat-TieuChuan, Phạm   THỊ  Sơn ,196,3,520.000 đ,0,1560000,858000,191000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1213,2025-09-10,Q3-2025,HN,TikTok Shop,SP01-ChuLuc-SizeM,  dương   văn  YẾN ,73,2, 680.000 VNĐ ,50000,1310000,789000,76000,4.0,Đã hủy,Khách hài lòng tốc độ phục vụ
+GUAR08-1373, 09/01/2025 ,Q1-2025,HCM,web,SP01-ChuLuc-SizeL,VÕ  bảo   dũng  ,69,1,"680,000 VND",50000,630000,394000,35000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1194,02-21-2025,Q1-2025,TP.HCM,Shopee Mall,SP02-PhoThong-TieuChuan,  hoàng   ngọc  ĐẠT ,134,3,350.000đ,0,1050000,672000,68000,3.8,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1115,2025-07-08,Q3-2025,Hà Nội,TikTok Shop,SP03-MoiRaMat-SizeL,  TRỊNH GIA   GIANG ,350,5,520000,0,2600000,1430000,333000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1163,07-05-2025,Q3-2025,Đà Nẵng,web,SP03-MoiRaMat-SizeL,  BÙI BẢO   LAN ,58,2,520.000 đ,0,1040000,572000,43000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1084,12-17-2025,Q4-2025,Hà Nội,Shopee Mall,SP04-PhuKienCombo-SizeM,TRỊNH  thị   chi  ,122,2, 190.000 VNĐ ,0,380000,182000,25000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1383,11/11/2025,Q4-2025,Cần Thơ,Website Chính thức,SP03-MoiRaMat-TieuChuan,  nguyễn   khánh  YẾN ,39,1,520.000đ,50000,470000,286000,60000,3.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1269,2025-05-16,Q2-2025,Hải Phòng,TikTok Shop,SP01-ChuLuc-TieuChuan,  ĐỖ NGỌC   TRANG ,148,2, 680.000 VNĐ ,0,1360000,789000,64000,3.9,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+GUAR08-1110, 02-08-2025 ,Q1-2025,Hải Phòng,cua hang,SP02-PhoThong-TieuChuan,NGUYỄN  thu   nam  ,49,1, 350.000 VNĐ ,0,350000,224000,34000,4.4,Đã hủy,Khách hài lòng tốc độ phục vụ
+GUAR08-1372,12-14-2025,Q4-2025,Hải Phòng,cua hang,SP04-PhuKienCombo-SizeM,  trịnh   thị  TÙNG ,62,1,190.000đ,0,190000,91000,13000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1039,22/03/2025,Q1-2025,TP.HCM,TikTok Shop,SP03-MoiRaMat-SizeM, Nguyễn   NGỌC  Linh ,73,1,"520,000 VND",0,520000,286000,40000,4.3,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1257,2025-05-21,Q2-2025,Hải Phòng,Cửa hàng Flagship,SP01-ChuLuc-TieuChuan,  NGÔ HẢI   TRANG ,46,1,"680,000 VND",0,680000,394000,94000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1299,14/11/2025,Q4-2025,Hải Phòng,cua hang,SP03-MoiRaMat-TieuChuan, Lý   VĂN  Giang ,100,2,520000,0,1040000,572000,92000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1123,03-07-2025,Q1-2025,Cần Thơ,cua hang,SP03-MoiRaMat-SizeM, Bùi   KHÁNH  Khoa ,69,1,520000,0,520000,286000,59000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1169,01-16-2025,Q1-2025,HCM,Shopee Mall,SP01-ChuLuc-SizeL,VÕ  thanh   tuấn  ,134,2,680.000đ,50000,1310000,789000,115000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1104,2025-08-27,Q3-2025,HN,TikTok Shop,SP04-PhuKienCombo-TieuChuan, Bùi   VĂN  Huyền ,62,1, 190.000 VNĐ ,20000,170000,91000,14000,4.3,Đã hủy,Khách hài lòng tốc độ phục vụ
+GUAR08-1227, 11-03-2025 ,Q4-2025,Hải Phòng,Website Chính thức,SP03-MoiRaMat-TieuChuan,  ĐINH TUẤN   NAM ,67,1,"520,000 VND",0,520000,286000,72000,3.9,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1333,2025-09-20,Q3-2025,Hà Nội,web,SP01-ChuLuc-SizeM, Ngô   HẢI  Yến ,82,2, 680.000 VNĐ ,0,1360000,789000,187000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1301, 2025-01-23 ,Q1-2025,Cần Thơ,Website Chính thức,SP01-ChuLuc-SizeL,  đỗ   mai  CHÂU ,130,3,680.000đ,0,2040000,1183000,270000,4.9,Đã hủy,Khách hài lòng tốc độ phục vụ
+GUAR08-1170, 02-27-2025 ,Q1-2025,HN,TikTok Shop,SP02-PhoThong-TieuChuan,  PHAN VĂN   AN ,108,3,350.000 đ,20000,1030000,672000,60000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1015,2025-03-01,Q1-2025,HCM,Shopee Mall,SP03-MoiRaMat-SizeM,  HOÀNG GIA   MAI ,163,3,520.000 đ,0,1560000,858000,215000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1100, 04-19-2025 ,Q2-2025,Đà Nẵng,Shopee Mall,SP04-PhuKienCombo-SizeL,LÝ  gia   chi  ,114,4,190.000đ,0,760000,365000,97000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1075,03-08-2025,Q1-2025,TP.HCM,Cửa hàng Flagship,SP03-MoiRaMat-SizeM,ĐỖ  mai   nam  ,180,3,520000,0,1560000,858000,201000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1346,10/10/2025,Q4-2025,Hải Phòng,Cửa hàng Flagship,SP02-PhoThong-SizeL,LÝ  thu   bình  ,48,1,350.000 đ,0,350000,224000,20000,4.0,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1132, 2025-12-04 ,Q4-2025,Đà Nẵng,Shopee Mall,SP04-PhuKienCombo-SizeM,  NGÔ THỊ   KHOA ,367,5,190.000đ,0,950000,456000,110000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1208,04-10-2025,Q2-2025,Hà Nội,Cửa hàng Flagship,SP04-PhuKienCombo-SizeL,  NGÔ NGỌC   TÙNG ,49,1,190.000đ,0,190000,91000,24000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1007,07-16-2025,Q3-2025,DN,web,SP03-MoiRaMat-SizeL,  LÝ QUỐC   QUÂN ,71,1,"520,000 VND",50000,470000,286000,36000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1278,02-06-2025,Q1-2025,TP.HCM,Cửa hàng Flagship,SP02-PhoThong-TieuChuan,PHẠM  hoàng   long  ,55,1,350.000 đ,0,350000,224000,28000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1296, 08-12-2025 ,Q3-2025,Hà Nội,Shopee Mall,SP04-PhuKienCombo-TieuChuan,  TRẦN KHÁNH   HƯNG ,50,1, 190.000 VNĐ ,0,190000,91000,9000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1349,01-15-2025,Q1-2025,Cần Thơ,Website Chính thức,SP01-ChuLuc-SizeL, Lê   NGỌC  Tùng ,30,1,680.000đ,0,680000,394000,27000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1089,2025-05-15,Q2-2025,TP.HCM,Cửa hàng Flagship,SP01-ChuLuc-TieuChuan,  TRẦN PHƯƠNG   THẢO ,56,1,"680,000 VND",0,680000,394000,43000,4.9,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1284, 2025-08-10 ,Q3-2025,TP.HCM,Website Chính thức,SP04-PhuKienCombo-TieuChuan,  phan   khánh  HUYỀN ,152,3,190.000 đ,0,570000,274000,57000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1067,2025-07-20,Q3-2025,DN,Shopee,SP03-MoiRaMat-SizeL,VÕ  bảo   quân  ,167,3,520000,20000,1540000,858000,119000,4.4,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1250, 02/10/2025 ,Q4-2025,TP.HCM,TikTok Shop,SP02-PhoThong-SizeL,  ĐỖ ĐỨC   DŨNG ,107,2,350.000 đ,0,700000,448000,69000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1046, 04/10/2025 ,Q4-2025,HN,cua hang,SP02-PhoThong-SizeL,VŨ  khánh   an  ,364,5,"350,000 VND",0,1750000,1120000,73000,4.0,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1382,23/10/2025,Q4-2025,Hải Phòng,Shopee,SP02-PhoThong-SizeL,  PHẠM BẢO   GIANG ,71,1,"350,000 VND",50000,300000,224000,33000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1136,14/04/2025,Q2-2025,TP.HCM,Shopee,SP04-PhuKienCombo-SizeL,NGÔ  quốc   mai  ,35,1,"190,000 VND",0,190000,91000,25000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1098, 2025-02-06 ,Q1-2025,Đà Nẵng,Shopee Mall,SP02-PhoThong-TieuChuan,  ĐẶNG THU   TUẤN ,32,1,350000,0,350000,224000,29000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1211,24/07/2025,Q3-2025,DN,Cửa hàng Flagship,SP03-MoiRaMat-SizeL,  dương   thu  KHOA ,55,1,520000,20000,500000,286000,40000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1023,08/11/2025,Q4-2025,Hà Nội,TikTok Shop,SP03-MoiRaMat-TieuChuan, Trần   ĐỨC  Kiệt ,215,3,"520,000 VND",0,1560000,858000,150000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1068, 08-05-2025 ,Q3-2025,Hà Nội,web,SP04-PhuKienCombo-TieuChuan,  PHẠM MINH   VY ,58,1,190.000 đ,0,190000,91000,13000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1024,12-11-2025,Q4-2025,Hải Phòng,web,SP04-PhuKienCombo-SizeM,  hoàng   phương  CHÂU ,73,1,190000,0,190000,91000,8000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1073, 01-05-2025 ,Q1-2025,Hải Phòng,TikTok Shop,SP01-ChuLuc-SizeL,PHẠM  mai   yến  ,208,,680.000đ,0,2720000,1578000,287000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1002, 02-01-2025 ,Q1-2025,Hải Phòng,web,SP02-PhoThong-TieuChuan,  TRẦN BẢO   GIANG ,308,5,"350,000 VND",0,1750000,1120000,239000,4.5,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1114,2025-06-08,Q2-2025,HN,Cửa hàng Flagship,SP02-PhoThong-SizeM,  HOÀNG KHÁNH   HÀ ,148,5, 350.000 VNĐ ,0,1750000,1120000,192000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1145,2025-01-04,Q1-2025,HCM,Cửa hàng Flagship,SP01-ChuLuc-SizeL,  BÙI THANH   ĐẠT ,173,3,680000,0,2040000,1183000,240000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1151,2025-07-20,Q3-2025,Cần Thơ,Shopee Mall,SP03-MoiRaMat-SizeL,ĐỖ  ngọc   tuấn  ,143,2,520.000 đ,50000,990000,572000,46000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1277,2025-01-06,Q1-2025,Hà Nội,Cửa hàng Flagship,SP01-ChuLuc-SizeL,DƯƠNG  thị   quân  ,183,3,680000,0,2040000,1183000,214000,4.8,hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1268,2025-04-23,Q2-2025,HCM,Website Chính thức,SP04-PhuKienCombo-SizeL,LÝ  mai   huyền  ,73,1,190.000đ,50000,140000,91000,11000,4.8,hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1201,07/09/2025,Q3-2025,Hải Phòng,Shopee,SP01-ChuLuc-SizeM, Dương   MINH  Phúc ,93,2,680.000đ,50000,1310000,789000,173000,4.1,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1117,05/09/2025,Q3-2025,HCM,cua hang,SP01-ChuLuc-SizeM,ĐẶNG  mai   trang  ,36,1,680.000đ,0,680000,394000,94000,4.5,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1157, 03/01/2025 ,Q1-2025,Hải Phòng,Website Chính thức,SP01-ChuLuc-SizeL, Trần   ANH  Phúc ,129,2, 680.000 VNĐ ,50000,1310000,789000,166000,4.6,Đã hủy,Phản hồi giao chậm giờ cao điểm
+GUAR08-1247,07-22-2025,Q3-2025,Cần Thơ,TikTok Shop,SP03-MoiRaMat-SizeL,ĐẶNG  phương   chi  ,85,2,520.000 đ,0,1040000,572000,96000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1353, 07/05/2025 ,Q2-2025,Hải Phòng,Shopee,SP01-ChuLuc-TieuChuan, Võ   THỊ  Tùng ,161,4, 680.000 VNĐ ,50000,2670000,1578000,213000,4.2,Hoàn trả,Khách hài lòng tốc độ phục vụ
+GUAR08-1266,15/02/2025,Q1-2025,TP.HCM,Shopee Mall,SP02-PhoThong-TieuChuan, Vũ   THỊ  Lan ,51,1,"350,000 VND",20000,330000,224000,17000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1078, 2025-06-12 ,Q2-2025,HN,cua hang,SP02-PhoThong-SizeM,  LÊ BẢO   VY ,34,1,350000,0,350000,224000,37000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1171,03-14-2025,Q1-2025,DN,Cửa hàng Flagship,SP03-MoiRaMat-SizeM,  trần   anh  QUÂN ,46,1,520.000 đ,0,520000,286000,37000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1267,13/03/2025,Q1-2025,TP.HCM,Shopee Mall,SP03-MoiRaMat-SizeM,HỒ  phương   chi  ,147,2,520.000đ,50000,990000,572000,89000,4.8,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+GUAR08-1365,2025-05-08,Q2-2025,DN,Cửa hàng Flagship,SP01-ChuLuc-TieuChuan, Lê   ĐỨC  Phúc ,139,4,680000,50000,2670000,1578000,270000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1355,2025-07-13,Q3-2025,DN,web,SP03-MoiRaMat-SizeL,  lê   hải  KHOA ,51,1, 520.000 VNĐ ,0,520000,286000,44000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1154, 2025-10-17 ,Q4-2025,DN,web,SP02-PhoThong-SizeL,  võ   quốc  NGÂN ,141,3,350.000đ,0,1050000,672000,133000,3.7,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1126,12/06/2025,Q2-2025,HN,Website Chính thức,SP02-PhoThong-SizeM,VŨ  hoàng   chi  ,54,1,350.000 đ,0,350000,224000,31000,4.3,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1202, 10-14-2025 ,Q4-2025,Hải Phòng,TikTok Shop,SP02-PhoThong-SizeL,  đinh   thanh  PHÚC ,147,2,"350,000 VND",0,700000,448000,41000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1011,11-17-2025,Q4-2025,Hà Nội,Website Chính thức,SP03-MoiRaMat-TieuChuan,  trần   khánh  CHÂU ,212,3,"520,000 VND",0,1560000,858000,101000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1179,15/11/2025,Q4-2025,HN,web,SP03-MoiRaMat-TieuChuan,  hồ   mai  KIỆT ,86,2, 520.000 VNĐ ,0,1040000,572000,121000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1091,07-28-2025,Q3-2025,HN,Website Chính thức,SP03-MoiRaMat-SizeL,  đỗ   khánh  VY ,60,2,520.000đ,0,1040000,572000,70000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1044,04/08/2025,Q3-2025,Hà Nội,Website Chính thức,SP04-PhuKienCombo-TieuChuan, Bùi   ANH  Bình ,79,2,190.000 đ,50000,330000,182000,17000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1055,2025-07-16,Q3-2025,Hà Nội,cua hang,SP03-MoiRaMat-SizeL,VÕ  thị   đạt  ,62,1,520000,0,520000,286000,61000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1051, 03-19-2025 ,Q1-2025,HN,cua hang,SP03-MoiRaMat-SizeM,  TRỊNH NGỌC   ĐẠT ,57,1,520.000đ,0,520000,286000,66000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1222,2025-06-07,Q2-2025,Hải Phòng,Cửa hàng Flagship,SP02-PhoThong-SizeM,  hoàng   thanh  HUYỀN ,287,5,"350,000 VND",50000,1700000,1120000,77000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1226,13/10/2025,Q4-2025,Hải Phòng,Cửa hàng Flagship,SP02-PhoThong-SizeL,  trần   phương  THẢO ,127,3,"350,000 VND",0,1050000,672000,111000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1339,03-25-2025,Q1-2025,HN,web,SP03-MoiRaMat-SizeM,NGÔ  thanh   yến  ,35,1,520.000đ,0,520000,286000,69000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1314, 2025-02-24 ,Q1-2025,HCM,cua hang,SP02-PhoThong-TieuChuan,  võ   gia  MAI ,32,1,350.000đ,0,350000,224000,39000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1048,12-08-2025,Q4-2025,Cần Thơ,Website Chính thức,SP04-PhuKienCombo-SizeM,  TRỊNH MAI   AN ,118,3, 190.000 VNĐ ,0,570000,274000,30000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1192, 2025-12-05 ,Q4-2025,TP.HCM,Shopee Mall,SP04-PhuKienCombo-SizeM,TRỊNH  phương   thảo  ,146,3,190.000đ,0,570000,274000,41000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1061,01-23-2025,Q1-2025,DN,Shopee Mall,SP01-ChuLuc-SizeL, Vũ   QUỐC  Yến ,58,1, 680.000 VNĐ ,50000,630000,394000,81000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1049, 2025-01-16 ,Q1-2025,Cần Thơ,TikTok Shop,SP01-ChuLuc-SizeL,  DƯƠNG KHÁNH   MAI ,71,1,680000,0,680000,394000,39000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1384,12-23-2025,Q4-2025,Hà Nội,Shopee Mall,SP04-PhuKienCombo-SizeM, Ngô   BẢO  Trang ,56,1,190000,0,190000,91000,18000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1113, 05-08-2025 ,Q2-2025,HCM,Website Chính thức,SP01-ChuLuc-TieuChuan,LÝ  đức   an  ,69,1,680.000đ,50000,630000,394000,88000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1327,03-18-2025,Q1-2025,Đà Nẵng,Shopee Mall,SP03-MoiRaMat-SizeM,ĐINH  minh   an  ,122,2,520.000đ,50000,990000,572000,116000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1286,2025-10-04,Q4-2025,HN,web,SP02-PhoThong-SizeL, Đặng   BẢO  Sơn ,136,2,"350,000 VND",0,700000,448000,59000,3.7,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1223,28/07/2025,Q3-2025,DN,TikTok Shop,SP03-MoiRaMat-SizeL,  DƯƠNG THỊ   QUÂN ,148,2,"520,000 VND",20000,1020000,572000,75000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1001,03/01/2025,Q1-2025,DN,cua hang,SP01-ChuLuc-SizeL,  hoàng   phương  VY ,35,1,680.000 đ,0,680000,394000,90000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1228,11/12/2025,Q4-2025,TP.HCM,web,SP04-PhuKienCombo-SizeM,  HỒ HOÀNG   THẢO ,74,1,190.000đ,0,190000,91000,8000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1377, 2025-05-22 ,Q2-2025,HCM,cua hang,SP01-ChuLuc-TieuChuan,HỒ  mai   tùng  ,30,1,680000,0,680000,394000,66000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1233,2025-05-28,Q2-2025,Đà Nẵng,cua hang,SP01-ChuLuc-TieuChuan,  hồ   quốc  MAI ,29,1,"680,000 VND",0,680000,394000,48000,4.9,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1102,2025-06-26,Q2-2025,Hà Nội,Shopee Mall,SP02-PhoThong-SizeM, Trần   THỊ  Tùng ,32,1,350000,0,350000,224000,30000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1253,2025-01-22,Q1-2025,Hà Nội,TikTok Shop,SP01-ChuLuc-SizeL, Phan   PHƯƠNG  Huyền ,58,-2, 680.000 VNĐ ,0,0,0,31000,3.9,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1156, 12-26-2025 ,Q4-2025,Hà Nội,TikTok Shop,SP04-PhuKienCombo-SizeM, Lý   MAI  Nam ,104,3, 190.000 VNĐ ,50000,520000,274000,50000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1326, 08/02/2025 ,Q1-2025,HN,Website Chính thức,SP02-PhoThong-TieuChuan,PHAN  bảo   ngân  ,193,4,350.000đ,0,1400000,896000,146000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1370,10-08-2025,Q4-2025,HCM,Shopee,SP02-PhoThong-SizeL, Nguyễn   QUỐC  Châu ,147,4, 350.000 VNĐ ,0,1400000,896000,79000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1265,2025-01-21,Q1-2025,,web,SP01-ChuLuc-SizeL, Lê   PHƯƠNG  Huyền ,71,1,680.000 đ,0,680000,394000,68000,4.6,hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1090,26/06/2025,Q2-2025,Cần Thơ,Cửa hàng Flagship,SP02-PhoThong-SizeM,HỒ  phương   chi  ,213,4,350.000đ,0,1400000,896000,103000,4.6,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1206, 02-12-2025 ,Q1-2025,Đà Nẵng,TikTok Shop,SP02-PhoThong-TieuChuan,HOÀNG  tuấn   thảo  ,84,2,"350,000 VND",0,700000,448000,57000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1025,11/01/2025,Q1-2025,,Cửa hàng Flagship,SP01-ChuLuc-SizeL,  bùi   minh  THẢO ,291,4,"680,000 VND",50000,2670000,1578000,183000,4.7,Hoàn trả,Khách hài lòng tốc độ phục vụ
+GUAR08-1275,05/11/2025,Q4-2025,Hải Phòng,web,SP03-MoiRaMat-TieuChuan,  DƯƠNG QUỐC   VY ,249,5,520000,0,2600000,1430000,337000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1293,09/05/2025,Q2-2025,HN,web,SP01-ChuLuc-TieuChuan,  ngô   minh  BÌNH ,212,3,680.000đ,0,2040000,1183000,182000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1351,2025-03-10,Q1-2025,Cần Thơ,Shopee,SP03-MoiRaMat-SizeM,ĐẶNG  khánh   an  ,77,2,520.000đ,0,1040000,572000,127000,5.0,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1214,06/10/2025,Q4-2025,HN,TikTok Shop,SP02-PhoThong-SizeL,  TRỊNH THANH   HƯNG ,67,1,350000,50000,300000,224000,28000,3.6,hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1248, 08-19-2025 ,Q3-2025,Hải Phòng,Shopee Mall,SP04-PhuKienCombo-TieuChuan,  VÕ HOÀNG   DŨNG ,74,1,190.000 đ,50000,140000,91000,16000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1177,13/09/2025,Q3-2025,Hải Phòng,TikTok Shop,SP01-ChuLuc-SizeM,  hoàng   minh  BÌNH ,260,4, 680.000 VNĐ ,0,2720000,1578000,205000,4.4,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1034,2025-10-19,Q4-2025,TP.HCM,TikTok Shop,SP02-PhoThong-SizeL,  BÙI THU   TRANG ,35,1,350000,0,350000,224000,41000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1264,06/12/2025,Q4-2025,DN,Shopee Mall,SP04-PhuKienCombo-SizeM,  PHAN MINH   MAI ,94,2, 190.000 VNĐ ,0,380000,182000,19000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1217,2025-01-13,Q1-2025,HN,web,SP01-ChuLuc-SizeL,  phạm   gia  DŨNG ,209,4,680000,0,2720000,1578000,174000,4.4,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1187,02/07/2025,Q3-2025,HN,Shopee,SP03-MoiRaMat-SizeL, Phan   VĂN  Quân ,136,3,520.000đ,20000,1540000,858000,150000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1317,2025-05-28,Q2-2025,Hà Nội,Website Chính thức,SP01-ChuLuc-TieuChuan,  PHẠM KHÁNH   KHOA ,62,1,680000,50000,630000,394000,40000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1072, 12-11-2025 ,Q4-2025,TP.HCM,Shopee Mall,SP04-PhuKienCombo-SizeM,  VŨ GIA   PHÚC ,105,2,190000,0,380000,182000,25000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1074, 2025-02-22 ,Q1-2025,Cần Thơ,Shopee,SP02-PhoThong-TieuChuan,  đặng   gia  KIỆT ,173,4,350.000 đ,0,1400000,896000,167000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1289,01-21-2025,Q1-2025,Cần Thơ,Shopee Mall,SP01-ChuLuc-SizeL,NGÔ  gia   quân  ,172,3, 680.000 VNĐ ,0,2040000,1183000,256000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1368,20/08/2025,Q3-2025,Đà Nẵng,web,SP04-PhuKienCombo-TieuChuan,  trịnh   thu  NGÂN ,41,1,"190,000 VND",0,190000,91000,22000,4.4,hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1271,2025-07-07,Q3-2025,Hải Phòng,web,SP03-MoiRaMat-SizeL,NGÔ  minh   yến  ,178,3,520000,0,1560000,858000,165000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1127, 07-02-2025 ,Q3-2025,Hà Nội,Website Chính thức,SP03-MoiRaMat-SizeL,HỒ  anh   linh  ,65,1,520.000 đ,0,520000,286000,49000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1004,07/04/2025,Q2-2025,Hải Phòng,Website Chính thức,SP04-PhuKienCombo-SizeL,  hồ   hoàng  NAM ,161,5,190000,0,950000,456000,70000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1148, 2025-04-10 ,Q2-2025,HN,TikTok Shop,SP04-PhuKienCombo-SizeL,  nguyễn   ngọc  MAI ,132,4,190000,0,760000,365000,91000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1253,2025-01-22,Q1-2025,Hà Nội,TikTok Shop,SP01-ChuLuc-SizeL, Phan   PHƯƠNG  Huyền ,58,-2, 680.000 VNĐ ,0,0,0,31000,3.9,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1308, 08-02-2025 ,Q3-2025,TP.HCM,TikTok Shop,SP04-PhuKienCombo-TieuChuan,  nguyễn   hải  TÙNG ,105,2,190.000 đ,50000,330000,182000,36000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1019, 2025-07-02 ,Q3-2025,Đà Nẵng,cua hang,SP03-MoiRaMat-SizeL,DƯƠNG  tuấn   chi  ,105,2,520.000đ,0,1040000,572000,49000,4.2,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1348,12-21-2025,Q4-2025,Đà Nẵng,Shopee,SP04-PhuKienCombo-SizeM,  dương   thanh  MAI ,97,2, 190.000 VNĐ ,0,380000,182000,32000,4.4,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1091,07-28-2025,Q3-2025,HN,Website Chính thức,SP03-MoiRaMat-SizeL,  đỗ   khánh  VY ,60,2,520.000đ,0,1040000,572000,70000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1340,15/04/2025,Q2-2025,HCM,Website Chính thức,SP04-PhuKienCombo-SizeL, Phan   ANH  Linh ,51,1,190.000 đ,0,190000,91000,23000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1323,11-14-2025,Q4-2025,Đà Nẵng,Website Chính thức,SP03-MoiRaMat-TieuChuan,  lê   tuấn  TRANG ,111,2,520.000đ,50000,990000,572000,122000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1020, 22/08/2025 ,Q3-2025,Đà Nẵng,Website Chính thức,SP04-PhuKienCombo-TieuChuan,  phạm   tuấn  NGÂN ,38,1,190.000đ,0,190000,91000,9000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1191, 19/11/2025 ,Q4-2025,HN,cua hang,SP03-MoiRaMat-TieuChuan,  HOÀNG ANH   HÀ ,51,1,"520,000 VND",20000,500000,286000,35000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1073, 01-05-2025 ,Q1-2025,Hải Phòng,TikTok Shop,SP01-ChuLuc-SizeL,PHẠM  mai   yến  ,208,,680.000đ,0,2720000,1578000,287000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1105,10/09/2025,Q3-2025,,web,SP01-ChuLuc-SizeM,  ngô   ngọc  VY ,139,2, 680.000 VNĐ ,0,1360000,789000,73000,3.7,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+GUAR08-1076,2025-04-14,Q2-2025,HN,Cửa hàng Flagship,SP04-PhuKienCombo-SizeL,TRẦN  tuấn   an  ,65,1, 190.000 VNĐ ,20000,170000,91000,8000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1246,08/06/2025,Q2-2025,HN,Website Chính thức,SP02-PhoThong-SizeM,  vũ   phương  QUÂN ,253,5, 350.000 VNĐ ,50000,1700000,1120000,120000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1329,14/05/2025,Q2-2025,Cần Thơ,Cửa hàng Flagship,SP01-ChuLuc-TieuChuan,  lý   tuấn  LAN ,66,1,"680,000 VND",0,680000,394000,78000,4.4,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1101,05-06-2025,Q2-2025,DN,Shopee,SP01-ChuLuc-TieuChuan,  dương   thu  TRANG ,162,3, 680.000 VNĐ ,50000,1990000,1183000,274000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1162,06/06/2025,Q2-2025,Hải Phòng,Cửa hàng Flagship,SP02-PhoThong-SizeM,PHẠM  ngọc   tùng  ,35,1,"350,000 VND",50000,300000,224000,39000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1210,2025-06-10,Q2-2025,TP.HCM,Shopee Mall,SP02-PhoThong-SizeM,  BÙI THANH   LONG ,67,2,350.000đ,0,700000,448000,50000,4.3,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1363,21/03/2025,Q1-2025,DN,web,SP03-MoiRaMat-SizeM,  lê   thị  NGÂN ,30,1,520000,20000,500000,286000,59000,4.5,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1203,2025-11-08,Q4-2025,HN,Shopee,SP03-MoiRaMat-TieuChuan,  đặng   bảo  LAN ,62,1,"520,000 VND",0,520000,286000,48000,4.0,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+GUAR08-1028,04-20-2025,Q2-2025,Hà Nội,web,SP04-PhuKienCombo-SizeL, Hồ   NGỌC  Phúc ,129,2,190000,0,380000,182000,24000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1112,04-22-2025,Q2-2025,Cần Thơ,Website Chính thức,SP04-PhuKienCombo-SizeL,LÝ  ngọc   nam  ,76,2,"190,000 VND",0,380000,182000,19000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1077,08/05/2025,Q2-2025,HN,Cửa hàng Flagship,SP01-ChuLuc-TieuChuan,LÊ  tuấn   quân  ,94,2,680.000đ,0,1360000,789000,145000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1260, 15/08/2025 ,Q3-2025,Hà Nội,cua hang,SP04-PhuKienCombo-TieuChuan,  trịnh   anh  PHÚC ,55,1,"190,000 VND",50000,140000,91000,13000,4.7,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1141,09-27-2025,Q3-2025,Hà Nội,Shopee,SP01-ChuLuc-SizeM,  DƯƠNG NGỌC   NGÂN ,143,5,680.000 đ,20000,3380000,1972000,415000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1259,07-14-2025,Q3-2025,HCM,cua hang,SP03-MoiRaMat-SizeL,HỒ  mai   châu  ,108,2,520.000đ,0,1040000,572000,94000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1311,02/11/2025,Q4-2025,HCM,Shopee,SP03-MoiRaMat-TieuChuan,  đặng   mai  KHOA ,112,2,520.000đ,0,1040000,572000,70000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1182,08/02/2025,Q1-2025,Đà Nẵng,Shopee Mall,SP02-PhoThong-TieuChuan,  bùi   gia  SƠN ,42,1,350.000 đ,0,350000,224000,15000,3.9,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1321,09-24-2025,Q3-2025,HN,web,SP01-ChuLuc-SizeM, Lê   ĐỨC  Dũng ,61,2,680.000 đ,0,1360000,789000,113000,5.0,Đã hủy,Khách hài lòng tốc độ phục vụ
+GUAR08-1356,13/08/2025,Q3-2025,Cần Thơ,Shopee,SP04-PhuKienCombo-TieuChuan, Đỗ   GIA  Kiệt ,59,1,190000,50000,140000,91000,18000,4.1,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1135,2025-03-16,Q1-2025,TP.HCM,TikTok Shop,SP03-MoiRaMat-SizeM,VŨ  quốc   sơn  ,51,1,520.000 đ,0,520000,286000,29000,4.4,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1357,09-25-2025,Q3-2025,Đà Nẵng,TikTok Shop,SP01-ChuLuc-SizeM,  nguyễn   hoàng  DŨNG ,40,1,"680,000 VND",0,680000,394000,50000,4.3,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1180,04/12/2025,Q4-2025,TP.HCM,Cửa hàng Flagship,SP04-PhuKienCombo-SizeM,NGUYỄN  minh   thảo  ,46,1,190000,0,190000,91000,24000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1175,2025-07-24,Q3-2025,DN,TikTok Shop,SP03-MoiRaMat-SizeL,  lý   thu  CHI ,66,1,520.000 đ,0,520000,286000,23000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1297,09-06-2025,Q3-2025,HN,TikTok Shop,SP01-ChuLuc-SizeM,  nguyễn   hải  QUÂN ,73,2,680000,0,1360000,789000,102000,3.9,hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1244, 04-02-2025 ,Q2-2025,Cần Thơ,cua hang,SP04-PhuKienCombo-SizeL, Lý   THANH  Nam ,35,1,190.000đ,0,190000,91000,10000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1229,2025-01-28,Q1-2025,Hà Nội,Website Chính thức,SP01-ChuLuc-SizeL, Đinh   THỊ  Long ,60,1,"680,000 VND",0,680000,394000,35000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1097,01-27-2025,Q1-2025,Đà Nẵng,web,SP01-ChuLuc-SizeL,ĐẶNG  mai   dũng  ,55,1,"680,000 VND",0,680000,394000,57000,4.2,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1143,11-22-2025,Q4-2025,Hà Nội,cua hang,SP03-MoiRaMat-TieuChuan, Nguyễn   QUỐC  Chi ,95,3,"520,000 VND",0,1560000,858000,126000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1003,03-13-2025,Q1-2025,HCM,Cửa hàng Flagship,SP03-MoiRaMat-SizeM,  NGÔ GIA   HƯNG ,76,2, 520.000 VNĐ ,0,1040000,572000,104000,4.3,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+GUAR08-1285,2025-09-17,Q3-2025,TP.HCM,cua hang,SP01-ChuLuc-SizeM,  hồ   tuấn  PHÚC ,119,2, 680.000 VNĐ ,0,1360000,789000,184000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1052, 2025-04-21 ,Q2-2025,DN,Cửa hàng Flagship,SP04-PhuKienCombo-SizeL,  bùi   đức  LONG ,194,3, 190.000 VNĐ ,0,570000,274000,66000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1331,01/07/2025,Q3-2025,Hà Nội,Shopee,SP03-MoiRaMat-SizeL,  VŨ THU   LAN ,151,4,520.000đ,20000,2060000,1144000,109000,4.6,hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1236,2025-08-24,Q3-2025,HCM,Shopee,SP04-PhuKienCombo-TieuChuan, Lý   BẢO  Hưng ,254,4,190000,50000,710000,365000,96000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1274,2025-10-04,Q4-2025,Hải Phòng,Cửa hàng Flagship,SP02-PhoThong-SizeL,  ĐINH MAI   KIỆT ,149,2,350000,0,700000,448000,82000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1305,05-14-2025,Q2-2025,HN,web,SP01-ChuLuc-TieuChuan,  phạm   thị  LONG ,63,1, 680.000 VNĐ ,20000,660000,394000,71000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1035,26/11/2025,Q4-2025,Đà Nẵng,cua hang,SP03-MoiRaMat-TieuChuan, Hồ   VĂN  Phúc ,34,1,520.000 đ,0,520000,286000,50000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1232,04-16-2025,Q2-2025,Hải Phòng,TikTok Shop,SP04-PhuKienCombo-SizeL,  nguyễn   minh  KHOA ,216,3,"190,000 VND",20000,550000,274000,69000,3.7,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1328, 04-18-2025 ,Q2-2025,HN,Cửa hàng Flagship,SP04-PhuKienCombo-SizeL, Trần   MAI  Chi ,192,3,190.000đ,50000,520000,274000,52000,4.0,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1193,16/01/2025,Q1-2025,DN,Shopee,SP01-ChuLuc-SizeL, Lê   KHÁNH  Giang ,346,-1,680.000 đ,0,0,0,345000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1256, 08/04/2025 ,Q2-2025,HCM,TikTok Shop,SP04-PhuKienCombo-SizeL,  đỗ   ngọc  ĐẠT ,135,3,190.000đ,0,570000,274000,54000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1337,01-08-2025,Q1-2025,TP.HCM,cua hang,SP01-ChuLuc-SizeL, Đặng   PHƯƠNG  Yến ,33,1,680.000 đ,0,680000,394000,67000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1290,2025-02-19,Q1-2025,TP.HCM,web,SP02-PhoThong-TieuChuan,  VÕ MAI   NAM ,94,2,350.000đ,0,700000,448000,51000,4.4,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1219, 03-01-2025 ,Q1-2025,TP.HCM,Shopee,SP03-MoiRaMat-SizeM,  nguyễn   văn  ĐẠT ,51,1,520000,50000,470000,286000,64000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1174, 10/06/2025 ,Q2-2025,HCM,Shopee,SP02-PhoThong-SizeM,  HOÀNG THANH   SƠN ,66,1,350.000đ,0,350000,224000,28000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1249,09-22-2025,Q3-2025,Cần Thơ,web,SP01-ChuLuc-SizeM, Lý   HOÀNG  Lan ,33,1, 680.000 VNĐ ,20000,660000,394000,35000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1242,23/02/2025,Q1-2025,Hải Phòng,Cửa hàng Flagship,SP02-PhoThong-TieuChuan, Lê   BẢO  Quân ,140,2, 350.000 VNĐ ,50000,650000,448000,30000,4.9,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1080,20/08/2025,Q3-2025,Hải Phòng,Shopee Mall,SP04-PhuKienCombo-TieuChuan,  phan   mai  THẢO ,114,3,190.000 đ,20000,550000,274000,26000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1042,08/06/2025,Q2-2025,HCM,cua hang,SP02-PhoThong-SizeM,HỒ  thu   long  ,102,2,350.000đ,0,700000,448000,86000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1164,2025-08-28,Q3-2025,Hà Nội,TikTok Shop,SP04-PhuKienCombo-TieuChuan,  vũ   tuấn  GIANG ,223,3, 190.000 VNĐ ,0,570000,274000,23000,4.2,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1128,08-14-2025,Q3-2025,Đà Nẵng,Cửa hàng Flagship,SP04-PhuKienCombo-TieuChuan, Dương   NGỌC  Hà ,115,2,190.000 đ,20000,360000,182000,32000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1022,10-13-2025,Q4-2025,Hải Phòng,web,SP02-PhoThong-SizeL,NGUYỄN  phương   bình  ,48,1,350.000đ,0,350000,224000,18000,3.8,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1071,11-10-2025,Q4-2025,Hà Nội,cua hang,SP03-MoiRaMat-TieuChuan,PHAN  thu   phúc  ,137,4,520.000 đ,0,2080000,1144000,237000,3.9,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+GUAR08-1088, 04-02-2025 ,Q2-2025,Hải Phòng,TikTok Shop,SP04-PhuKienCombo-SizeL,  VÕ THỊ   KHOA ,57,1, 190.000 VNĐ ,20000,170000,91000,13000,4.6,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1325,08/01/2025,Q1-2025,Hải Phòng,web,SP01-ChuLuc-SizeL,  phan   thu  TÙNG ,60,2,680.000 đ,0,1360000,789000,169000,4.1,Đã hủy,Phản hồi giao chậm giờ cao điểm
+GUAR08-1335, 2025-11-16 ,Q4-2025,TP.HCM,TikTok Shop,SP03-MoiRaMat-TieuChuan, Trần   PHƯƠNG  Tuấn ,58,2, 520.000 VNĐ ,0,1040000,572000,71000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1060, 12-11-2025 ,Q4-2025,Cần Thơ,Shopee,SP04-PhuKienCombo-SizeM, Hoàng   THỊ  Yến ,41,1,190.000 đ,0,190000,91000,24000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1319, 04/07/2025 ,Q3-2025,HCM,Website Chính thức,SP03-MoiRaMat-SizeL,  NGÔ TUẤN   HUYỀN ,249,4,520.000 đ,0,2080000,1144000,150000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1030,2025-06-20,Q2-2025,HCM,Shopee,SP02-PhoThong-SizeM, Đặng   KHÁNH  Huyền ,44,1,350.000 đ,0,350000,224000,39000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1079,2025-07-21,Q3-2025,Hải Phòng,Shopee Mall,SP03-MoiRaMat-SizeL,  LÝ NGỌC   KIỆT ,170,3,520.000 đ,0,1560000,858000,159000,3.7,hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1188,2025-08-12,Q3-2025,Cần Thơ,Shopee,SP04-PhuKienCombo-TieuChuan,ĐẶNG  phương   vy  ,126,3,190.000đ,0,570000,274000,47000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1362, 2025-02-27 ,Q1-2025,Cần Thơ,web,SP02-PhoThong-TieuChuan,  bùi   thu  LONG ,135,2, 350.000 VNĐ ,0,700000,448000,43000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1358, 2025-10-11 ,Q4-2025,Hà Nội,Cửa hàng Flagship,SP02-PhoThong-SizeL, Trịnh   MINH  Bình ,70,1,350.000 đ,0,350000,224000,28000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1159, 16/03/2025 ,Q1-2025,HN,TikTok Shop,SP03-MoiRaMat-SizeM,NGÔ  tuấn   yến  ,77,2,520.000 đ,0,1040000,572000,53000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1036,2025-12-12,Q4-2025,Cần Thơ,Shopee,SP04-PhuKienCombo-SizeM,  BÙI BẢO   HUYỀN ,64,2,190000,0,380000,182000,18000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1200,08-01-2025,Q3-2025,Cần Thơ,Website Chính thức,SP04-PhuKienCombo-TieuChuan,DƯƠNG  quốc   kiệt  ,82,2,190.000đ,0,380000,182000,15000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1017, 2025-05-02 ,Q2-2025,Hà Nội,Shopee Mall,SP01-ChuLuc-TieuChuan,HỒ  văn   phúc  ,198,4,680.000 đ,50000,2670000,1578000,211000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1345, 27/09/2025 ,Q3-2025,TP.HCM,cua hang,SP01-ChuLuc-SizeM, Bùi   NGỌC  An ,217,3,680.000đ,0,2040000,1183000,262000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1131,11-28-2025,Q4-2025,DN,web,SP03-MoiRaMat-TieuChuan,  phạm   thu  KIỆT ,64,2,520.000đ,20000,1020000,572000,80000,3.8,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1172,2025-04-12,Q2-2025,Hà Nội,Cửa hàng Flagship,SP04-PhuKienCombo-SizeL, Phan   KHÁNH  Linh ,210,3,"190,000 VND",0,570000,274000,70000,4.3,hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1152,16/08/2025,Q3-2025,Hà Nội,TikTok Shop,SP04-PhuKienCombo-TieuChuan, Nguyễn   THỊ  Hưng ,219,3,"190,000 VND",0,570000,274000,66000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1153,09-11-2025,Q3-2025,HCM,Website Chính thức,SP01-ChuLuc-SizeM,  TRỊNH HOÀNG   HÀ ,59,1,680000,0,680000,394000,35000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1343, 03/07/2025 ,Q3-2025,DN,Cửa hàng Flagship,SP03-MoiRaMat-SizeL,  đinh   quốc  TUẤN ,36,1,520000,0,520000,286000,37000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1058, 10-20-2025 ,Q4-2025,Hà Nội,TikTok Shop,SP02-PhoThong-SizeL, Dương   TUẤN  An ,73,1, 350.000 VNĐ ,0,350000,224000,24000,3.9,hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1381,2025-09-10,Q3-2025,Hà Nội,Shopee,SP01-ChuLuc-SizeM, Dương   TUẤN  Kiệt ,64,1,680.000đ,20000,660000,394000,73000,4.5,Đã hủy,Khách hài lòng tốc độ phục vụ
+GUAR08-1209, 18/05/2025 ,Q2-2025,Hải Phòng,TikTok Shop,SP01-ChuLuc-TieuChuan,  trần   thị  HÀ ,85,2,680.000 đ,0,1360000,789000,150000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1122,02-06-2025,Q1-2025,Hà Nội,Shopee Mall,SP02-PhoThong-TieuChuan,  TRẦN TUẤN   NGÂN ,93,2, 350.000 VNĐ ,0,700000,448000,42000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1183,03-23-2025,Q1-2025,HCM,Website Chính thức,SP03-MoiRaMat-SizeM,LÊ  bảo   tuấn  ,86,2,520000,0,1040000,572000,48000,4.1,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1344,08-11-2025,Q3-2025,Hà Nội,web,SP04-PhuKienCombo-TieuChuan,  DƯƠNG THỊ   PHÚC ,272,4,"190,000 VND",20000,740000,365000,31000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1106, 2025-10-17 ,Q4-2025,Đà Nẵng,TikTok Shop,SP02-PhoThong-SizeL,TRỊNH  hoàng   dũng  ,178,3,350.000đ,0,1050000,672000,109000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1185,2025-05-27,Q2-2025,,Shopee Mall,SP01-ChuLuc-TieuChuan, Lê   QUỐC  Quân ,136,2,680000,50000,1310000,789000,157000,3.8,Hoàn trả,Khách hài lòng tốc độ phục vụ
+GUAR08-1189, 14/09/2025 ,Q3-2025,Hà Nội,web,SP01-ChuLuc-SizeM,ĐINH  gia   linh  ,165,3,680.000đ,50000,1990000,1183000,177000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1336, 2025-12-17 ,Q4-2025,Hải Phòng,cua hang,SP04-PhuKienCombo-SizeM,  VŨ THANH   NAM ,42,1, 190.000 VNĐ ,20000,170000,91000,13000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1303,27/03/2025,Q1-2025,HN,cua hang,SP03-MoiRaMat-SizeM,  hoàng   đức  HUYỀN ,37,1,520.000đ,0,520000,286000,67000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1124,17/04/2025,Q2-2025,TP.HCM,Cửa hàng Flagship,SP04-PhuKienCombo-SizeL,  dương   gia  AN ,47,1,190.000đ,0,190000,91000,25000,4.4,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1307, 07-16-2025 ,Q3-2025,Hải Phòng,Shopee,SP03-MoiRaMat-SizeL,PHẠM  anh   tùng  ,136,2,520.000 đ,0,1040000,572000,128000,4.8,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1065,12/05/2025,Q2-2025,DN,TikTok Shop,SP01-ChuLuc-TieuChuan,  lý   thanh  LAN ,68,2,680000,0,1360000,789000,72000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1161,18/05/2025,Q2-2025,TP.HCM,Website Chính thức,SP01-ChuLuc-TieuChuan,  LÝ ĐỨC   HUYỀN ,137,4,680.000đ,50000,2670000,1578000,284000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1205, 01-22-2025 ,Q1-2025,DN,Cửa hàng Flagship,SP01-ChuLuc-SizeL,NGÔ  mai   thảo  ,121,2,680000,0,1360000,789000,172000,4.9,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1374, 2025-02-27 ,Q1-2025,DN,TikTok Shop,SP02-PhoThong-TieuChuan, Hồ   BẢO  Tùng ,124,4,350.000 đ,0,1400000,896000,58000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1130,2025-10-06,Q4-2025,HCM,cua hang,SP02-PhoThong-SizeL, Dương   HẢI  Yến ,39,1, 350.000 VNĐ ,0,350000,224000,40000,3.9,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1053,05-13-2025,Q2-2025,Hà Nội,web,SP01-ChuLuc-TieuChuan,  VŨ TUẤN   AN ,92,2,680.000 đ,0,1360000,789000,188000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1263, 07/11/2025 ,Q4-2025,DN,TikTok Shop,SP03-MoiRaMat-TieuChuan, Lê   VĂN  Long ,107,2,520.000đ,0,1040000,572000,138000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1360,12-28-2025,Q4-2025,Đà Nẵng,TikTok Shop,SP04-PhuKienCombo-SizeM,PHẠM  văn   sơn  ,139,4,190000,0,760000,365000,104000,4.6,Đã hủy,Khách hài lòng tốc độ phục vụ
+GUAR08-1134, 02-03-2025 ,Q1-2025,HCM,Website Chính thức,SP02-PhoThong-TieuChuan,VŨ  mai   huyền  ,108,3, 350.000 VNĐ ,0,1050000,672000,49000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1008,08-09-2025,Q3-2025,Đà Nẵng,Website Chính thức,SP04-PhuKienCombo-TieuChuan, Lê   BẢO  Thảo ,32,1, 190.000 VNĐ ,0,190000,91000,24000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1147,28/03/2025,Q1-2025,TP.HCM,Shopee Mall,SP03-MoiRaMat-SizeM,DƯƠNG  thu   lan  ,33,1,"520,000 VND",0,520000,286000,72000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1279,03-10-2025,Q1-2025,HN,Website Chính thức,SP03-MoiRaMat-SizeM,  TRẦN KHÁNH   HUYỀN ,149,2,520000,0,1040000,572000,143000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1029, 2025-05-02 ,Q2-2025,Hà Nội,TikTok Shop,SP01-ChuLuc-TieuChuan,HOÀNG  quốc   ngân  ,80,2,680.000đ,0,1360000,789000,139000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1094, 10-25-2025 ,Q4-2025,DN,cua hang,SP02-PhoThong-SizeL, Lê   THỊ  An ,30,1,350.000 đ,0,350000,224000,36000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1271,2025-07-07,Q3-2025,Hải Phòng,web,SP03-MoiRaMat-SizeL,NGÔ  minh   yến  ,178,3,520000,0,1560000,858000,165000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1129, 17/09/2025 ,Q3-2025,Đà Nẵng,Shopee Mall,SP01-ChuLuc-SizeM,  NGÔ MAI   HUYỀN ,151,3,680.000đ,0,2040000,1183000,136000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1310,2025-10-10,Q4-2025,TP.HCM,Shopee,SP02-PhoThong-SizeL,HOÀNG  phương   linh  ,35,1,350.000 đ,0,350000,224000,33000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1364,17/04/2025,Q2-2025,Hà Nội,Cửa hàng Flagship,SP04-PhuKienCombo-SizeL,NGÔ  quốc   hà  ,157,3,190.000đ,0,570000,274000,72000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1099,04/03/2025,Q1-2025,Đà Nẵng,Shopee Mall,SP03-MoiRaMat-SizeM, Đinh   NGỌC  Mai ,96,3,520.000 đ,0,1560000,858000,147000,3.8,hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1149, 2025-05-03 ,Q2-2025,Cần Thơ,Shopee,SP01-ChuLuc-TieuChuan, Đặng   THỊ  Giang ,307,5,680000,0,3400000,1972000,325000,3.8,Đã hủy,Phản hồi giao chậm giờ cao điểm
+GUAR08-1235, 16/07/2025 ,Q3-2025,Hà Nội,Website Chính thức,SP03-MoiRaMat-SizeL,  TRẦN THANH   QUÂN ,114,4, 520.000 VNĐ ,0,2080000,1144000,263000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1300,28/12/2025,Q4-2025,HCM,Shopee,SP04-PhuKienCombo-SizeM,  vũ   đức  LINH ,65,1,190.000 đ,0,190000,91000,18000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1037,15/01/2025,Q1-2025,TP.HCM,TikTok Shop,SP01-ChuLuc-SizeL,  PHAN NGỌC   CHÂU ,46,1,680.000 đ,20000,660000,394000,89000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1359,2025-11-25,Q4-2025,Đà Nẵng,Cửa hàng Flagship,SP03-MoiRaMat-TieuChuan, Ngô   THU  Trang ,59,1,520.000 đ,20000,500000,286000,23000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1231,13/03/2025,Q1-2025,HCM,Cửa hàng Flagship,SP03-MoiRaMat-SizeM,  hoàng   bảo  SƠN ,90,3,520.000 đ,0,1560000,858000,158000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1288, 2025-12-07 ,Q4-2025,Đà Nẵng,cua hang,SP04-PhuKienCombo-SizeM,  TRẦN KHÁNH   LONG ,35,1,190.000đ,0,190000,91000,13000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1378, 06-27-2025 ,Q2-2025,TP.HCM,TikTok Shop,SP02-PhoThong-SizeM,  phạm   phương  QUÂN ,162,5,"350,000 VND",0,1750000,1120000,78000,3.9,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1125,12/05/2025,Q2-2025,HCM,web,SP01-ChuLuc-TieuChuan,  BÙI TUẤN   HUYỀN ,37,1,680000,50000,630000,394000,54000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1001,03/01/2025,Q1-2025,DN,cua hang,SP01-ChuLuc-SizeL,  hoàng   phương  VY ,35,1,680.000 đ,0,680000,394000,90000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1064,14/04/2025,Q2-2025,Hà Nội,Cửa hàng Flagship,SP04-PhuKienCombo-SizeL,  vũ   thị  BÌNH ,234,4,190.000 đ,0,760000,365000,36000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1240, 12-01-2025 ,Q4-2025,HN,Shopee Mall,SP04-PhuKienCombo-SizeM,LÝ  khánh   hưng  ,60,2,"190,000 VND",0,380000,182000,23000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1119,11-14-2025,Q4-2025,HCM,cua hang,SP03-MoiRaMat-TieuChuan,VÕ  ngọc   ngân  ,70,1,"520,000 VND",0,520000,286000,51000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1313,23/01/2025,Q1-2025,TP.HCM,Shopee,SP01-ChuLuc-SizeL,  VÕ GIA   GIANG ,131,0,680.000đ,0,0,0,105000,4.1,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1239,19/11/2025,Q4-2025,Hải Phòng,Website Chính thức,SP03-MoiRaMat-TieuChuan, Đặng   ĐỨC  Linh ,219,5,"520,000 VND",0,2600000,1430000,225000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1150,10/06/2025,Q2-2025,DN,Shopee,SP02-PhoThong-SizeM, Đỗ   HẢI  Yến ,41,1,350.000 đ,0,350000,224000,27000,3.9,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1087,2025-03-01,Q1-2025,Đà Nẵng,Shopee,SP03-MoiRaMat-SizeM,BÙI  hoàng   yến  ,58,2,520.000 đ,0,1040000,572000,63000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1280,2025-04-07,Q2-2025,DN,cua hang,SP04-PhuKienCombo-SizeL,PHAN  minh   nam  ,60,1,190000,0,190000,91000,15000,3.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1320, 08-24-2025 ,Q3-2025,Hà Nội,Shopee,SP04-PhuKienCombo-TieuChuan,  NGUYỄN THANH   TRANG ,33,1,"190,000 VND",0,190000,91000,10000,3.7,hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1178, 2025-10-28 ,Q4-2025,Đà Nẵng,Cửa hàng Flagship,SP02-PhoThong-SizeL,  phan   gia  MAI ,43,1,350000,20000,330000,224000,38000,4.0,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1118, 10-23-2025 ,Q4-2025,TP.HCM,Website Chính thức,SP02-PhoThong-SizeL,  ĐẶNG THU   HÀ ,80,2,350.000 đ,20000,680000,448000,37000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1369,2025-09-18,Q3-2025,TP.HCM,Website Chính thức,SP01-ChuLuc-SizeM, Phan   HẢI  Phúc ,61,1,"680,000 VND",0,680000,394000,73000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1083, 11-27-2025 ,Q4-2025,Hải Phòng,Cửa hàng Flagship,SP03-MoiRaMat-TieuChuan,ĐINH  đức   hà  ,60,1,520.000 đ,0,520000,286000,59000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1283, 2025-07-24 ,Q3-2025,HCM,Shopee,SP03-MoiRaMat-SizeL,  bùi   thanh  AN ,127,2,520000,50000,990000,572000,78000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1033,09-09-2025,Q3-2025,HCM,cua hang,SP01-ChuLuc-SizeM,  HỒ PHƯƠNG   DŨNG ,203,3,680.000 đ,0,2040000,1183000,183000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1380,2025-08-05,Q3-2025,DN,web,SP04-PhuKienCombo-TieuChuan,  hồ   đức  KHOA ,66,1, 190.000 VNĐ ,0,190000,91000,16000,4.8,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1096,16/12/2025,Q4-2025,HCM,web,SP04-PhuKienCombo-SizeM,TRẦN  văn   giang  ,99,3,190.000 đ,0,570000,274000,77000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1197,05-19-2025,Q2-2025,HN,cua hang,SP01-ChuLuc-TieuChuan,ĐẶNG  gia   giang  ,67,1,680.000 đ,0,680000,394000,33000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1063,2025-03-26,Q1-2025,Hải Phòng,web,SP03-MoiRaMat-SizeM,  trần   thu  CHÂU ,63,1,"520,000 VND",20000,500000,286000,20000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1069,09-14-2025,Q3-2025,HN,cua hang,SP01-ChuLuc-SizeM,TRẦN  ngọc   hưng  ,66,1, 680.000 VNĐ ,20000,660000,394000,43000,4.4,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1184, 04-18-2025 ,Q2-2025,Đà Nẵng,web,SP04-PhuKienCombo-SizeL,  VŨ PHƯƠNG   HƯNG ,33,1,190.000đ,0,190000,91000,10000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1059, 2025-11-26 ,Q4-2025,TP.HCM,Website Chính thức,SP03-MoiRaMat-TieuChuan,HOÀNG  gia   hà  ,44,1,520.000đ,0,520000,286000,41000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1176,25/08/2025,Q3-2025,HCM,web,SP04-PhuKienCombo-TieuChuan,  LÊ MINH   BÌNH ,73,1, 190.000 VNĐ ,0,190000,91000,11000,5.0,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1160, 2025-04-13 ,Q2-2025,HN,web,SP04-PhuKienCombo-SizeL,  VŨ THỊ   GIANG ,194,4,190.000đ,0,760000,365000,101000,3.7,hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1056, 24/08/2025 ,Q3-2025,Cần Thơ,cua hang,SP04-PhuKienCombo-TieuChuan,  NGÔ THANH   DŨNG ,64,1, 190.000 VNĐ ,50000,140000,91000,6000,3.6,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1261,09-16-2025,Q3-2025,HN,cua hang,SP01-ChuLuc-SizeM,  NGUYỄN QUỐC   SƠN ,257,4,680.000đ,0,2720000,1578000,209000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1215,28/11/2025,Q4-2025,TP.HCM,Shopee,SP03-MoiRaMat-TieuChuan,  TRẦN GIA   CHÂU ,227,4, 520.000 VNĐ ,0,2080000,1144000,241000,4.7,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1070,2025-10-26,Q4-2025,HN,TikTok Shop,SP02-PhoThong-SizeL,TRẦN  đức   quân  ,142,3,"350,000 VND",0,1050000,672000,133000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1054,27/06/2025,Q2-2025,TP.HCM,Cửa hàng Flagship,SP02-PhoThong-SizeM, Vũ   QUỐC  Thảo ,144,2,350.000đ,0,700000,448000,73000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1281, 07/05/2025 ,Q2-2025,HCM,TikTok Shop,SP01-ChuLuc-TieuChuan,  VÕ THANH   PHÚC ,68,1,680000,0,680000,394000,83000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1199,07-26-2025,Q3-2025,TP.HCM,Cửa hàng Flagship,SP03-MoiRaMat-SizeL,  đỗ   phương  CHI ,47,1,"520,000 VND",0,520000,286000,30000,4.8,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1315,03-04-2025,Q1-2025,DN,TikTok Shop,SP03-MoiRaMat-SizeM,  phan   đức  HƯNG ,149,2,520.000đ,0,1040000,572000,101000,4.4,Hoàn trả,Khách hài lòng tốc độ phục vụ
+GUAR08-1144, 23/12/2025 ,Q4-2025,Hà Nội,Shopee,SP04-PhuKienCombo-SizeM,ĐỖ  tuấn   khoa  ,145,2,"190,000 VND",50000,330000,182000,40000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1038, 2025-02-10 ,Q1-2025,Hải Phòng,Shopee,SP02-PhoThong-TieuChuan,HOÀNG  gia   bình  ,222,3,350.000 đ,20000,1030000,672000,130000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1116, 06/08/2025 ,Q3-2025,Cần Thơ,Cửa hàng Flagship,SP04-PhuKienCombo-TieuChuan,  nguyễn   hoàng  TRANG ,55,1,190.000 đ,0,190000,91000,10000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1120,25/12/2025,Q4-2025,TP.HCM,Shopee,SP04-PhuKienCombo-SizeM,  DƯƠNG GIA   GIANG ,198,3,190000,50000,520000,274000,27000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1167,2025-11-03,Q4-2025,DN,cua hang,SP03-MoiRaMat-TieuChuan,  phan   tuấn  HÀ ,75,2,"520,000 VND",20000,1020000,572000,68000,4.1,Đã hủy,Khách hài lòng tốc độ phục vụ
+GUAR08-1350,17/02/2025,Q1-2025,TP.HCM,Shopee Mall,SP02-PhoThong-TieuChuan,  đặng   thu  TUẤN ,60,1,"350,000 VND",0,350000,224000,37000,4.8,hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1142, 26/10/2025 ,Q4-2025,HCM,Shopee,SP02-PhoThong-SizeL,  vũ   thu  LINH ,137,3,350000,20000,1030000,672000,54000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1040, 04-26-2025 ,Q2-2025,Cần Thơ,Shopee,SP04-PhuKienCombo-SizeL,  phạm   hải  BÌNH ,34,1,"190,000 VND",0,190000,91000,13000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1234,2025-06-20,Q2-2025,HN,Website Chính thức,SP02-PhoThong-SizeM,  TRẦN NGỌC   GIANG ,245,4,"350,000 VND",0,1400000,896000,120000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1309, 27/09/2025 ,Q3-2025,Cần Thơ,TikTok Shop,SP01-ChuLuc-SizeM,  NGUYỄN BẢO   TRANG ,65,1,680.000 đ,20000,660000,394000,52000,4.8,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+GUAR08-1109,2025-01-05,Q1-2025,HN,TikTok Shop,SP01-ChuLuc-SizeL,  LÝ MAI   QUÂN ,28,1,680000,0,680000,394000,81000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1021,25/09/2025,Q3-2025,Hà Nội,cua hang,SP01-ChuLuc-SizeM,VÕ  ngọc   tuấn  ,65,2,680.000 đ,0,1360000,789000,90000,4.5,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1341,19/05/2025,Q2-2025,DN,Website Chính thức,SP01-ChuLuc-TieuChuan,HOÀNG  phương   lan  ,35,1, 680.000 VNĐ ,50000,630000,394000,76000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1095,11-15-2025,Q4-2025,Hà Nội,Shopee,SP03-MoiRaMat-TieuChuan,LÝ  văn   an  ,54,1,520000,20000,500000,286000,23000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1081,2025-09-09,Q3-2025,Cần Thơ,Shopee Mall,SP01-ChuLuc-SizeM,  trần   khánh  AN ,343,5,680000,0,3400000,1972000,273000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1037,15/01/2025,Q1-2025,TP.HCM,TikTok Shop,SP01-ChuLuc-SizeL,  PHAN NGỌC   CHÂU ,46,1,680.000 đ,20000,660000,394000,89000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1145,2025-01-04,Q1-2025,HCM,Cửa hàng Flagship,SP01-ChuLuc-SizeL,  BÙI THANH   ĐẠT ,173,3,680000,0,2040000,1183000,240000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1322,2025-10-21,Q4-2025,TP.HCM,TikTok Shop,SP02-PhoThong-SizeL, Bùi   KHÁNH  Chi ,54,1,350.000đ,50000,300000,224000,37000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1103,2025-07-02,Q3-2025,Hải Phòng,web,SP03-MoiRaMat-SizeL, Lý   THU  Nam ,64,1,520.000 đ,20000,500000,286000,55000,4.3,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1276,2025-12-11,Q4-2025,Cần Thơ,Shopee Mall,SP04-PhuKienCombo-SizeM,ĐẶNG  anh   mai  ,120,2,190000,20000,360000,182000,22000,4.4,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+GUAR08-1121,15/01/2025,Q1-2025,TP.HCM,Website Chính thức,SP01-ChuLuc-SizeL, Ngô   THANH  Vy ,70,1, 680.000 VNĐ ,0,680000,394000,84000,4.6,hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1338,02-10-2025,Q1-2025,HN,Shopee,SP02-PhoThong-TieuChuan,  lý   mai  TÙNG ,139,3,350000,0,1050000,672000,132000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1010,2025-10-28,Q4-2025,HCM,web,SP02-PhoThong-SizeL,  LÊ NGỌC   NGÂN ,229,4,350.000 đ,50000,1350000,896000,153000,4.4,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1361,2025-01-15,Q1-2025,HCM,TikTok Shop,SP01-ChuLuc-SizeL,  lê   hải  VY ,145,2,680.000đ,0,1360000,789000,68000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+GUAR08-1217,2025-01-13,Q1-2025,HN,web,SP01-ChuLuc-SizeL,  phạm   gia  DŨNG ,209,4,680000,0,2720000,1578000,174000,4.4,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+GUAR08-1367, 07-03-2025 ,Q3-2025,Đà Nẵng,web,SP03-MoiRaMat-SizeL,ĐẶNG  tuấn   huyền  ,154,5, 520.000 VNĐ ,20000,2580000,1430000,189000,3.9,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1245,2025-05-27,Q2-2025,HCM,cua hang,SP01-ChuLuc-TieuChuan,  LÝ NGỌC   LINH ,184,4,"680,000 VND",0,2720000,1578000,204000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+GUAR08-1190, 2025-10-02 ,Q4-2025,TP.HCM,cua hang,SP02-PhoThong-SizeL,  NGÔ HẢI   DŨNG ,60,2,350.000 đ,50000,650000,448000,73000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+GUAR08-1238,17/10/2025,Q4-2025,DN,web,SP02-PhoThong-SizeL,  nguyễn   hoàng  KIỆT ,62,1,350.000 đ,50000,300000,224000,18000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+GUAR08-1009,12/09/2025,Q3-2025,HN,cua hang,SP01-ChuLuc-SizeM,  DƯƠNG THU   TRANG ,56,1,680.000đ,0,680000,394000,58000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ

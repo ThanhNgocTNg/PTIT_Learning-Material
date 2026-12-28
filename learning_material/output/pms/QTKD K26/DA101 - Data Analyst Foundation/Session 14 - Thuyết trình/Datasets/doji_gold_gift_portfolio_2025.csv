@@ -1,0 +1,401 @@
+﻿Record_ID,Order_Date,Quarter,Region,Sales_Channel,Product_Combo,Customer_Name,Traffic_Visits,Quantity,Unit_Price_VND,Discount_VND,Net_Revenue_VND,COGS_VND,Marketing_Cost_VND,Customer_Rating_5,Order_Status,Customer_Note
+TPON14-1001,2025-01-10,Q1-2025,Đà Nẵng,TikTok Shop,DJ-NhanKimCuong-18K,ĐẶNG  thị   lan  ,59,2,36500000,1460000,71540000,49640000,3510000,4.8,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1002,2025-02-07,Q1-2025,Đà Nẵng,Website Chính thức,DJ-NhanKimCuong-18K, Nguyễn   PHƯƠNG  Khoa ,74,2,36500000,1460000,71540000,49640000,2330000,3.7,Đã hủy,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1003,03-06-2025,Q1-2025,TP.HCM,Shopee Mall,DJ-TrangSucVang24K, Đỗ   THỊ  Vy ,122,2,18900000,1890000,35910000,28730000,1220000,3.9,Hoàn trả,Khách mua trang sức cưới đặt trước
+TPON14-1004,18/04/2025,Q2-2025,TP.HCM,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,PHẠM  quốc   dũng  ,38,1,2850000,140000,2710000,1650000,110000,5.0,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1005,2025-05-17,Q2-2025,Đà Nẵng,Website Chính thức,DJ-NhanKimCuong-18K, Phan   QUỐC  Hà ,75,1,36500000,730000,35770000,24820000,1350000,4.3,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1006,11/06/2025,Q2-2025,Đà Nẵng,TikTok Shop,DJ-NhanKimCuong-18K,  hoàng   tuấn  PHÚC ,61,2,36500000,0,73000000,49640000,2630000,4.8,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1007, 2025-07-05 ,Q3-2025,Hải Phòng,Cửa hàng Flagship,DJ-TrangSucBac-GenZ, Lê   HOÀNG  Hưng ,133,3,2850000,170000,8380000,4960000,460000,3.8,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1008, 01/08/2025 ,Q3-2025,Cần Thơ,TikTok Shop,DJ-NhanKimCuong-18K,HỒ  hải   phúc  ,299,4,36500000,7300000,138700000,99280000,8220000,4.0,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1009,10/09/2025,Q3-2025,TP.HCM,Cửa hàng Flagship,DJ-KimBaoPhuc-QuaTang,  lê   minh  GIANG ,72,2,12500000,500000,24500000,18000000,1340000,4.6,Đã hủy,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1010,20/10/2025,Q4-2025,Cần Thơ,TikTok Shop,DJ-TrangSucBac-GenZ, Nguyễn   HẢI  Lan ,48,1,2850000,60000,2790000,1650000,100000,4.9,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1011,2025-11-13,Q4-2025,Đà Nẵng,TikTok Shop,DJ-KimBaoPhuc-QuaTang,  dương   bảo  ĐẠT ,105,2,12500000,0,25000000,18000000,850000,3.9,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1012,04/12/2025,Q4-2025,TP.HCM,TikTok Shop,DJ-NhanKimCuong-18K,  TRẦN ĐỨC   PHÚC ,70,1,36500000,730000,35770000,24820000,2000000,4.2,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1013,19/01/2025,Q1-2025,TP.HCM,Shopee Mall,DJ-TrangSucVang24K, Võ   THỊ  Giang ,119,2,18900000,1890000,35910000,28730000,2070000,4.5,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1014, 02-16-2025 ,Q1-2025,Đà Nẵng,Cửa hàng Flagship,DJ-TrangSucVang24K,  vũ   mai  CHÂU ,116,2,18900000,760000,37040000,28730000,960000,4.9,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1015,14/03/2025,Q1-2025,Cần Thơ,Website Chính thức,DJ-TrangSucVang24K,  đặng   hoàng  HÀ ,69,1,18900000,940000,17960000,14360000,790000,3.8,Đã hủy,Quà tặng doanh nghiệp khắc logo
+TPON14-1016,2025-04-27,Q2-2025,Cần Thơ,Website Chính thức,DJ-TrangSucVang24K, Phạm   PHƯƠNG  Yến ,106,3,18900000,2840000,53860000,43090000,3190000,3.9,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1017,24/05/2025,Q2-2025,Cần Thơ,Shopee Mall,DJ-TrangSucBac-GenZ,  lê   thị  LINH ,138,3,2850000,170000,8380000,4960000,330000,3.7,Đã hủy,Khách mua trang sức cưới đặt trước
+TPON14-1018, 06-18-2025 ,Q2-2025,Hải Phòng,Website Chính thức,DJ-TrangSucVang24K, Đỗ   ĐỨC  Bình ,187,3,18900000,0,56700000,43090000,2690000,3.7,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1019,18/07/2025,Q3-2025,Đà Nẵng,Shopee Mall,DJ-KimBaoPhuc-QuaTang,  phạm   anh  CHI ,36,1,12500000,250000,12250000,9000000,440000,4.5,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1020,2025-08-18,Q3-2025,Cần Thơ,Website Chính thức,DJ-NhanKimCuong-18K, Đỗ   THANH  Hà ,285,4,36500000,7300000,138700000,99280000,6630000,4.7,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1021, 09-06-2025 ,Q3-2025,Hà Nội,Shopee Mall,DJ-NhanKimCuong-18K,ĐẶNG  khánh   đạt  ,211,3,36500000,5480000,104020000,74460000,5270000,3.9,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1022, 10-26-2025 ,Q4-2025,Cần Thơ,TikTok Shop,DJ-NhanKimCuong-18K,ĐẶNG  văn   an  ,53,1,36500000,730000,35770000,24820000,1760000,4.3,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1023,2025-11-12,Q4-2025,Đà Nẵng,Website Chính thức,DJ-TrangSucVang24K,HỒ  quốc   hà  ,135,4,18900000,1510000,74090000,57460000,2860000,4.5,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1024,12-20-2025,Q4-2025,Hà Nội,TikTok Shop,DJ-TrangSucVang24K, Hồ   GIA  Chi ,73,2,18900000,0,37800000,28730000,1750000,3.7,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1025,2025-01-22,Q1-2025,TP.HCM,Website Chính thức,DJ-NhanKimCuong-18K,  lê   bảo  DŨNG ,134,2,36500000,0,73000000,49640000,3250000,3.8,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1026, 02-25-2025 ,Q1-2025,Hải Phòng,TikTok Shop,DJ-TrangSucVang24K, Dương   MAI  Khoa ,121,2,18900000,0,37800000,28730000,1530000,4.7,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1027, 2025-03-06 ,Q1-2025,Cần Thơ,Website Chính thức,DJ-TrangSucVang24K,BÙI  thanh   tuấn  ,74,1,18900000,380000,18520000,14360000,650000,4.0,Đã hủy,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1028,2025-04-22,Q2-2025,Hà Nội,Cửa hàng Flagship,DJ-NhanKimCuong-18K, Lê   HOÀNG  Hà ,37,1,36500000,730000,35770000,24820000,1020000,4.5,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1029, 2025-05-28 ,Q2-2025,Cần Thơ,Website Chính thức,DJ-TrangSucBac-GenZ,HOÀNG  tuấn   lan  ,70,1,2850000,60000,2790000,1650000,120000,4.8,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1030,06-27-2025,Q2-2025,TP.HCM,Cửa hàng Flagship,DJ-TrangSucVang24K, Ngô   THU  Sơn ,192,4,18900000,0,75600000,57460000,2740000,4.1,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1031,07-03-2025,Q3-2025,Đà Nẵng,Cửa hàng Flagship,DJ-TrangSucVang24K,PHAN  anh   yến  ,42,1,18900000,940000,17960000,14360000,480000,3.9,Đã hủy,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1032,08-15-2025,Q3-2025,TP.HCM,TikTok Shop,DJ-KimBaoPhuc-QuaTang, Dương   NGỌC  Nam ,72,1,12500000,0,12500000,9000000,450000,3.6,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1033,09-19-2025,Q3-2025,Đà Nẵng,TikTok Shop,DJ-TrangSucBac-GenZ,  hoàng   thu  MAI ,333,5,2850000,0,14250000,8260000,770000,4.2,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1034, 18/10/2025 ,Q4-2025,Cần Thơ,TikTok Shop,DJ-NhanKimCuong-18K,LÝ  phương   chi  ,69,1,36500000,730000,35770000,24820000,1560000,4.9,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1035,11-20-2025,Q4-2025,TP.HCM,TikTok Shop,DJ-TrangSucVang24K,  DƯƠNG PHƯƠNG   LONG ,107,2,18900000,760000,37040000,28730000,1840000,4.2,Đã hủy,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1036, 12-04-2025 ,Q4-2025,Cần Thơ,Website Chính thức,DJ-KimBaoPhuc-QuaTang, Phạm   NGỌC  Hưng ,55,1,12500000,250000,12250000,9000000,360000,3.6,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1037,01-06-2025,Q1-2025,Hà Nội,Cửa hàng Flagship,DJ-NhanKimCuong-18K,  TRẦN NGỌC   TRANG ,137,2,36500000,0,73000000,49640000,2770000,4.5,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1038,02-24-2025,Q1-2025,TP.HCM,Cửa hàng Flagship,DJ-TrangSucVang24K,  hồ   phương  LONG ,49,1,18900000,940000,17960000,14360000,750000,3.8,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1039,06/03/2025,Q1-2025,Hà Nội,Website Chính thức,DJ-TrangSucVang24K,  dương   khánh  YẾN ,168,3,18900000,1130000,55570000,43090000,2920000,4.8,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1040,17/04/2025,Q2-2025,Cần Thơ,TikTok Shop,DJ-NhanKimCuong-18K,  BÙI NGỌC   HUYỀN ,145,2,36500000,1460000,71540000,49640000,2300000,3.6,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1041, 05-05-2025 ,Q2-2025,Cần Thơ,TikTok Shop,DJ-TrangSucBac-GenZ,HOÀNG  mai   tuấn  ,88,2,2850000,0,5700000,3310000,280000,5.0,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1042, 2025-06-08 ,Q2-2025,Hà Nội,TikTok Shop,DJ-KimBaoPhuc-QuaTang, Nguyễn   HẢI  Lan ,127,3,12500000,1880000,35620000,27000000,1100000,4.0,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1043,2025-07-11,Q3-2025,Cần Thơ,Website Chính thức,DJ-TrangSucBac-GenZ, Đinh   VĂN  Huyền ,126,2,2850000,280000,5420000,3310000,150000,4.6,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1044, 28/08/2025 ,Q3-2025,TP.HCM,Shopee Mall,DJ-KimBaoPhuc-QuaTang,  BÙI ĐỨC   NAM ,43,1,12500000,620000,11880000,9000000,540000,3.8,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1045,18/09/2025,Q3-2025,Hải Phòng,Website Chính thức,DJ-TrangSucVang24K,TRỊNH  thanh   dũng  ,39,1,18900000,0,18900000,14360000,550000,4.8,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1046,22/10/2025,Q4-2025,Hà Nội,Shopee Mall,DJ-TrangSucVang24K,  HOÀNG ĐỨC   AN ,159,3,18900000,1130000,55570000,43090000,1400000,4.7,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1047,11-05-2025,Q4-2025,Hà Nội,Website Chính thức,DJ-TrangSucBac-GenZ,  trịnh   anh  PHÚC ,147,2,2850000,110000,5590000,3310000,300000,4.1,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1048,17/12/2025,Q4-2025,Hà Nội,Cửa hàng Flagship,DJ-TrangSucVang24K,  nguyễn   hải  GIANG ,101,2,18900000,1890000,35910000,28730000,1550000,5.0,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1049,01-05-2025,Q1-2025,Hải Phòng,Website Chính thức,DJ-TrangSucBac-GenZ,  lý   gia  NGÂN ,66,2,2850000,0,5700000,3310000,150000,4.0,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1050,02-07-2025,Q1-2025,Hải Phòng,TikTok Shop,DJ-TrangSucVang24K,  đặng   thị  HƯNG ,56,1,18900000,940000,17960000,14360000,730000,4.1,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1051,2025-03-06,Q1-2025,Đà Nẵng,Cửa hàng Flagship,DJ-NhanKimCuong-18K, Lý   MAI  Long ,251,4,36500000,0,146000000,99280000,4320000,3.8,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1052, 2025-04-05 ,Q2-2025,TP.HCM,TikTok Shop,DJ-TrangSucVang24K,NGUYỄN  thanh   trang  ,72,2,18900000,1890000,35910000,28730000,1950000,4.3,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1053,2025-05-12,Q2-2025,Cần Thơ,Cửa hàng Flagship,DJ-KimBaoPhuc-QuaTang,HOÀNG  quốc   bình  ,42,1,12500000,0,12500000,9000000,620000,3.6,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1054,01/06/2025,Q2-2025,Hải Phòng,Shopee Mall,DJ-TrangSucBac-GenZ, Bùi   VĂN  Hà ,64,2,2850000,280000,5420000,3310000,140000,3.6,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1055,2025-07-06,Q3-2025,Hà Nội,Website Chính thức,DJ-NhanKimCuong-18K,ĐINH  đức   ngân  ,223,3,36500000,2190000,107310000,74460000,6180000,5.0,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1056,11/08/2025,Q3-2025,Cần Thơ,Website Chính thức,DJ-TrangSucVang24K, Phan   TUẤN  Đạt ,32,1,18900000,940000,17960000,14360000,520000,4.6,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1057, 09-18-2025 ,Q3-2025,Hải Phòng,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,VÕ  hải   sơn  ,208,3,2850000,430000,8120000,4960000,310000,3.9,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1058,2025-10-26,Q4-2025,Hải Phòng,Shopee Mall,DJ-KimBaoPhuc-QuaTang,  võ   thị  SƠN ,45,1,12500000,250000,12250000,9000000,570000,4.5,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1059,2025-11-15,Q4-2025,Đà Nẵng,TikTok Shop,DJ-KimBaoPhuc-QuaTang,ĐINH  tuấn   linh  ,50,1,12500000,250000,12250000,9000000,430000,5.0,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1060, 12-27-2025 ,Q4-2025,Hải Phòng,Cửa hàng Flagship,DJ-KimBaoPhuc-QuaTang, Võ   PHƯƠNG  Huyền ,37,1,12500000,250000,12250000,9000000,530000,3.8,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1061,2025-01-09,Q1-2025,Hải Phòng,TikTok Shop,DJ-NhanKimCuong-18K,  LÊ ANH   HƯNG ,53,1,36500000,730000,35770000,24820000,1030000,4.0,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1062, 02-05-2025 ,Q1-2025,Hải Phòng,Cửa hàng Flagship,DJ-KimBaoPhuc-QuaTang,  VŨ THANH   VY ,143,3,12500000,1880000,35620000,27000000,1530000,4.6,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1063, 10/03/2025 ,Q1-2025,Đà Nẵng,Shopee Mall,DJ-KimBaoPhuc-QuaTang,  trần   bảo  LINH ,68,1,12500000,0,12500000,9000000,430000,3.7,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1064,16/04/2025,Q2-2025,Hải Phòng,Website Chính thức,DJ-KimBaoPhuc-QuaTang,  lê   mai  CHI ,93,2,12500000,1250000,23750000,18000000,1300000,4.2,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1065,2025-05-09,Q2-2025,Hải Phòng,Shopee Mall,DJ-TrangSucBac-GenZ, Ngô   ĐỨC  Long ,102,2,2850000,280000,5420000,3310000,170000,4.7,Hoàn trả,Khách mua trang sức cưới đặt trước
+TPON14-1066,2025-06-12,Q2-2025,TP.HCM,Website Chính thức,DJ-TrangSucVang24K, Phạm   BẢO  An ,66,2,18900000,0,37800000,28730000,2080000,3.9,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1067,07-06-2025,Q3-2025,Đà Nẵng,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,ĐINH  anh   bình  ,116,2,2850000,0,5700000,3310000,340000,4.2,Đã hủy,Quà tặng doanh nghiệp khắc logo
+TPON14-1068, 13/08/2025 ,Q3-2025,Cần Thơ,TikTok Shop,DJ-NhanKimCuong-18K,  VÕ PHƯƠNG   GIANG ,101,2,36500000,0,73000000,49640000,3870000,4.8,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1069,22/09/2025,Q3-2025,Đà Nẵng,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,PHAN  hoàng   lan  ,39,1,2850000,0,2850000,1650000,90000,3.8,Đã hủy,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1070,10-19-2025,Q4-2025,Hải Phòng,TikTok Shop,DJ-TrangSucVang24K,BÙI  văn   lan  ,53,1,18900000,0,18900000,14360000,710000,5.0,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1071,11-02-2025,Q4-2025,Hải Phòng,Shopee Mall,DJ-TrangSucBac-GenZ,  BÙI ANH   THẢO ,136,2,2850000,0,5700000,3310000,220000,4.5,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1072,21/12/2025,Q4-2025,TP.HCM,TikTok Shop,DJ-TrangSucBac-GenZ,  HỒ BẢO   BÌNH ,53,1,2850000,0,2850000,1650000,80000,3.8,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1073, 2025-01-05 ,Q1-2025,Hà Nội,Cửa hàng Flagship,DJ-NhanKimCuong-18K,  VŨ VĂN   GIANG ,48,1,36500000,0,36500000,24820000,1600000,5.0,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1074,2025-02-27,Q1-2025,Hà Nội,TikTok Shop,DJ-NhanKimCuong-18K,  lê   tuấn  VY ,95,2,36500000,3650000,69350000,49640000,2220000,4.3,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1075,03/03/2025,Q1-2025,Cần Thơ,TikTok Shop,DJ-NhanKimCuong-18K, Phạm   MAI  Châu ,43,1,36500000,730000,35770000,24820000,1310000,4.2,Hoàn trả,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1076,19/04/2025,Q2-2025,Đà Nẵng,TikTok Shop,DJ-TrangSucVang24K,  vũ   bảo  GIANG ,116,2,18900000,0,37800000,28730000,2090000,4.9,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1077,10/05/2025,Q2-2025,Hà Nội,TikTok Shop,DJ-TrangSucBac-GenZ,BÙI  hải   vy  ,113,2,2850000,0,5700000,3310000,180000,3.7,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1078,2025-06-10,Q2-2025,Hải Phòng,TikTok Shop,DJ-TrangSucBac-GenZ,  TRẦN TUẤN   HÀ ,49,1,2850000,140000,2710000,1650000,110000,4.0,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1079,07-18-2025,Q3-2025,Cần Thơ,Cửa hàng Flagship,DJ-NhanKimCuong-18K,LÊ  thu   quân  ,48,1,36500000,1820000,34680000,24820000,2030000,4.1,Hoàn trả,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1080, 19/08/2025 ,Q3-2025,Hà Nội,Website Chính thức,DJ-KimBaoPhuc-QuaTang,  ngô   đức  THẢO ,37,1,12500000,620000,11880000,9000000,600000,4.6,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1081,19/09/2025,Q3-2025,Cần Thơ,TikTok Shop,DJ-KimBaoPhuc-QuaTang,DƯƠNG  hoàng   hưng  ,51,1,12500000,250000,12250000,9000000,440000,3.8,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1082,10-21-2025,Q4-2025,Đà Nẵng,TikTok Shop,DJ-NhanKimCuong-18K,  dương   ngọc  THẢO ,83,2,36500000,1460000,71540000,49640000,3680000,4.0,Hoàn trả,Khách mua trang sức cưới đặt trước
+TPON14-1083,2025-11-10,Q4-2025,Cần Thơ,Shopee Mall,DJ-TrangSucVang24K, Võ   ANH  Hà ,157,5,18900000,1890000,92610000,71820000,4610000,4.5,Hoàn trả,Quà tặng doanh nghiệp khắc logo
+TPON14-1084,2025-12-07,Q4-2025,Hải Phòng,Website Chính thức,DJ-KimBaoPhuc-QuaTang,  đặng   anh  CHI ,46,1,12500000,250000,12250000,9000000,380000,3.9,Hoàn trả,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1085,01-09-2025,Q1-2025,Cần Thơ,Shopee Mall,DJ-TrangSucBac-GenZ,ĐẶNG  thị   sơn  ,70,1,2850000,60000,2790000,1650000,70000,4.2,Hoàn trả,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1086,25/02/2025,Q1-2025,TP.HCM,Website Chính thức,DJ-TrangSucVang24K,  NGUYỄN KHÁNH   TUẤN ,168,3,18900000,1130000,55570000,43090000,2370000,4.9,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1087,2025-03-21,Q1-2025,Hải Phòng,Website Chính thức,DJ-TrangSucBac-GenZ,  ĐẶNG TUẤN   LINH ,137,2,2850000,110000,5590000,3310000,330000,3.6,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1088,2025-04-27,Q2-2025,Cần Thơ,Website Chính thức,DJ-TrangSucBac-GenZ,ĐẶNG  thanh   mai  ,115,2,2850000,0,5700000,3310000,320000,3.9,Đã hủy,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1089,2025-05-22,Q2-2025,Hải Phòng,TikTok Shop,DJ-NhanKimCuong-18K, Đinh   MAI  Tùng ,64,2,36500000,1460000,71540000,49640000,2620000,4.3,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1090,05/06/2025,Q2-2025,Hà Nội,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,DƯƠNG  ngọc   yến  ,200,3,2850000,0,8550000,4960000,310000,4.8,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1091,08/07/2025,Q3-2025,Đà Nẵng,Website Chính thức,DJ-TrangSucVang24K,  nguyễn   anh  SƠN ,61,1,18900000,0,18900000,14360000,940000,4.8,Hoàn trả,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1092,20/08/2025,Q3-2025,TP.HCM,Website Chính thức,DJ-TrangSucBac-GenZ,  LÊ MINH   CHÂU ,287,5,2850000,280000,13970000,8260000,450000,3.9,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1093,2025-09-11,Q3-2025,TP.HCM,Shopee Mall,DJ-TrangSucBac-GenZ,  bùi   thanh  SƠN ,200,3,2850000,0,8550000,4960000,500000,4.4,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1094, 10-27-2025 ,Q4-2025,Hải Phòng,Website Chính thức,DJ-KimBaoPhuc-QuaTang,DƯƠNG  văn   yến  ,211,5,12500000,3120000,59380000,45000000,1930000,4.1,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1095,11-24-2025,Q4-2025,Hải Phòng,Website Chính thức,DJ-KimBaoPhuc-QuaTang,ĐẶNG  anh   phúc  ,50,1,12500000,250000,12250000,9000000,710000,4.0,Hoàn trả,Khách mua trang sức cưới đặt trước
+TPON14-1096,12-18-2025,Q4-2025,Hà Nội,Shopee Mall,DJ-KimBaoPhuc-QuaTang,  TRỊNH HOÀNG   ĐẠT ,91,2,12500000,500000,24500000,18000000,990000,4.9,Hoàn trả,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1097,04/01/2025,Q1-2025,Hà Nội,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,  phan   thu  THẢO ,141,2,2850000,280000,5420000,3310000,290000,3.7,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1098, 06/02/2025 ,Q1-2025,TP.HCM,TikTok Shop,DJ-TrangSucBac-GenZ,  ngô   gia  BÌNH ,116,2,2850000,110000,5590000,3310000,190000,4.8,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1099, 2025-03-08 ,Q1-2025,Đà Nẵng,Website Chính thức,DJ-NhanKimCuong-18K,  DƯƠNG ANH   NGÂN ,291,4,36500000,7300000,138700000,99280000,4220000,4.8,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1100, 04-06-2025 ,Q2-2025,TP.HCM,Website Chính thức,DJ-KimBaoPhuc-QuaTang,  HOÀNG HOÀNG   KIỆT ,126,3,12500000,750000,36750000,27000000,1360000,4.1,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1101,22/05/2025,Q2-2025,Cần Thơ,Cửa hàng Flagship,DJ-NhanKimCuong-18K,  nguyễn   hải  HÀ ,48,1,36500000,730000,35770000,24820000,1620000,4.9,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1102,06-24-2025,Q2-2025,Đà Nẵng,Shopee Mall,DJ-TrangSucBac-GenZ, Phạm   MAI  Tùng ,105,3,2850000,430000,8120000,4960000,410000,4.8,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1103,07-22-2025,Q3-2025,Hải Phòng,Website Chính thức,DJ-NhanKimCuong-18K,VÕ  đức   hưng  ,29,1,36500000,0,36500000,24820000,1190000,4.0,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1104,2025-08-06,Q3-2025,TP.HCM,Cửa hàng Flagship,DJ-TrangSucVang24K,TRẦN  anh   nam  ,136,2,18900000,760000,37040000,28730000,1590000,4.1,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1105,11/09/2025,Q3-2025,Hải Phòng,Website Chính thức,DJ-TrangSucVang24K, Hồ   THỊ  Quân ,99,2,18900000,1890000,35910000,28730000,1790000,4.8,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1106,21/10/2025,Q4-2025,TP.HCM,Cửa hàng Flagship,DJ-TrangSucVang24K,  VŨ BẢO   CHÂU ,64,1,18900000,940000,17960000,14360000,540000,4.8,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1107, 11-21-2025 ,Q4-2025,Hà Nội,Shopee Mall,DJ-TrangSucVang24K,  dương   gia  ĐẠT ,33,1,18900000,0,18900000,14360000,510000,3.9,Hoàn trả,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1108, 12-24-2025 ,Q4-2025,Hà Nội,Shopee Mall,DJ-TrangSucVang24K,  NGÔ TUẤN   THẢO ,43,1,18900000,940000,17960000,14360000,470000,4.3,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1109,01-05-2025,Q1-2025,TP.HCM,TikTok Shop,DJ-TrangSucBac-GenZ,  ngô   mai  QUÂN ,76,2,2850000,280000,5420000,3310000,260000,4.4,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1110, 02-08-2025 ,Q1-2025,Cần Thơ,TikTok Shop,DJ-TrangSucBac-GenZ,  TRỊNH VĂN   KIỆT ,175,3,2850000,0,8550000,4960000,290000,4.6,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1111,26/03/2025,Q1-2025,Hải Phòng,TikTok Shop,DJ-TrangSucVang24K,  đinh   minh  SƠN ,139,2,18900000,1890000,35910000,28730000,1300000,3.7,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1112,14/04/2025,Q2-2025,Cần Thơ,TikTok Shop,DJ-NhanKimCuong-18K,  TRẦN TUẤN   LONG ,251,4,36500000,7300000,138700000,99280000,4570000,4.0,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1113,15/05/2025,Q2-2025,Hà Nội,Website Chính thức,DJ-TrangSucVang24K,  TRẦN THANH   KHOA ,71,1,18900000,0,18900000,14360000,760000,4.6,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1114,12/06/2025,Q2-2025,TP.HCM,TikTok Shop,DJ-NhanKimCuong-18K, Trần   MINH  Nam ,89,3,36500000,2190000,107310000,74460000,5280000,4.6,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1115,07-20-2025,Q3-2025,Cần Thơ,Shopee Mall,DJ-TrangSucVang24K,  lê   phương  HƯNG ,50,1,18900000,0,18900000,14360000,920000,4.1,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1116, 08-07-2025 ,Q3-2025,Hà Nội,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,  ĐẶNG PHƯƠNG   HÀ ,32,1,2850000,140000,2710000,1650000,110000,4.8,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1117,09-23-2025,Q3-2025,Đà Nẵng,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,  trần   khánh  HÀ ,298,4,2850000,0,11400000,6610000,310000,3.8,Hoàn trả,Quà tặng doanh nghiệp khắc logo
+TPON14-1118, 14/10/2025 ,Q4-2025,Đà Nẵng,TikTok Shop,DJ-NhanKimCuong-18K,VÕ  thanh   đạt  ,44,1,36500000,1820000,34680000,24820000,1490000,4.6,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1119,11-16-2025,Q4-2025,Cần Thơ,Cửa hàng Flagship,DJ-KimBaoPhuc-QuaTang,LÝ  quốc   yến  ,129,4,12500000,1000000,49000000,36000000,1380000,4.5,Hoàn trả,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1120, 12-16-2025 ,Q4-2025,Hà Nội,Shopee Mall,DJ-NhanKimCuong-18K, Hoàng   HẢI  Tùng ,63,2,36500000,3650000,69350000,49640000,2750000,3.7,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1121, 2025-01-27 ,Q1-2025,Hà Nội,Website Chính thức,DJ-TrangSucBac-GenZ,  vũ   gia  AN ,61,1,2850000,0,2850000,1650000,140000,4.9,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1122,02-15-2025,Q1-2025,TP.HCM,TikTok Shop,DJ-KimBaoPhuc-QuaTang,  ĐINH KHÁNH   CHI ,167,3,12500000,0,37500000,27000000,1510000,4.2,Đã hủy,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1123,03-03-2025,Q1-2025,TP.HCM,Shopee Mall,DJ-TrangSucBac-GenZ,  phan   minh  KIỆT ,45,1,2850000,140000,2710000,1650000,110000,3.7,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1124,2025-04-11,Q2-2025,TP.HCM,TikTok Shop,DJ-NhanKimCuong-18K,  trần   gia  DŨNG ,92,3,36500000,5480000,104020000,74460000,5300000,4.1,Đã hủy,Quà tặng doanh nghiệp khắc logo
+TPON14-1125,2025-05-11,Q2-2025,Hải Phòng,Website Chính thức,DJ-TrangSucBac-GenZ,  TRỊNH BẢO   CHI ,145,2,2850000,280000,5420000,3310000,190000,4.6,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1126, 06-02-2025 ,Q2-2025,Cần Thơ,Website Chính thức,DJ-TrangSucVang24K,  bùi   văn  LAN ,72,1,18900000,0,18900000,14360000,1120000,4.7,Hoàn trả,Khách mua trang sức cưới đặt trước
+TPON14-1127,2025-07-06,Q3-2025,Cần Thơ,Website Chính thức,DJ-TrangSucVang24K, Phan   NGỌC  Vy ,191,3,18900000,0,56700000,43090000,2480000,4.0,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1128, 2025-08-18 ,Q3-2025,Cần Thơ,Website Chính thức,DJ-KimBaoPhuc-QuaTang,LÝ  gia   sơn  ,118,2,12500000,0,25000000,18000000,1490000,3.8,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1129,09-24-2025,Q3-2025,Đà Nẵng,Cửa hàng Flagship,DJ-TrangSucBac-GenZ, Trịnh   ANH  Hưng ,43,1,2850000,140000,2710000,1650000,80000,3.6,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1130,10-07-2025,Q4-2025,TP.HCM,Shopee Mall,DJ-TrangSucVang24K,  phan   mai  ĐẠT ,71,1,18900000,380000,18520000,14360000,500000,3.9,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1131,11-03-2025,Q4-2025,Hà Nội,Website Chính thức,DJ-TrangSucBac-GenZ,  LÊ MINH   LAN ,54,1,2850000,0,2850000,1650000,70000,4.0,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1132,2025-12-19,Q4-2025,Hải Phòng,Shopee Mall,DJ-TrangSucVang24K, Nguyễn   QUỐC  Sơn ,50,1,18900000,0,18900000,14360000,880000,3.7,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1133,01-21-2025,Q1-2025,Đà Nẵng,Website Chính thức,DJ-NhanKimCuong-18K,HOÀNG  khánh   đạt  ,53,1,36500000,1820000,34680000,24820000,1670000,4.2,Đã hủy,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1134,2025-02-26,Q1-2025,Hải Phòng,Shopee Mall,DJ-TrangSucBac-GenZ,LÊ  đức   khoa  ,151,3,2850000,430000,8120000,4960000,280000,4.0,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1135,2025-03-14,Q1-2025,Hải Phòng,Website Chính thức,DJ-TrangSucBac-GenZ,VŨ  gia   khoa  ,57,2,2850000,0,5700000,3310000,190000,4.3,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1136,13/04/2025,Q2-2025,Hải Phòng,TikTok Shop,DJ-NhanKimCuong-18K, Lý   THU  Vy ,103,2,36500000,3650000,69350000,49640000,4070000,4.1,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1137,2025-05-17,Q2-2025,Hà Nội,TikTok Shop,DJ-TrangSucVang24K,ĐỖ  gia   thảo  ,143,2,18900000,1890000,35910000,28730000,1210000,4.9,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1138,07/06/2025,Q2-2025,TP.HCM,Shopee Mall,DJ-NhanKimCuong-18K, Bùi   NGỌC  Mai ,63,2,36500000,1460000,71540000,49640000,2760000,4.8,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1139,07-25-2025,Q3-2025,Hải Phòng,TikTok Shop,DJ-TrangSucBac-GenZ, Ngô   KHÁNH  Yến ,65,1,2850000,0,2850000,1650000,150000,5.0,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1140,08-11-2025,Q3-2025,Đà Nẵng,Shopee Mall,DJ-TrangSucBac-GenZ,NGUYỄN  minh   huyền  ,72,1,2850000,140000,2710000,1650000,150000,3.8,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1141,27/09/2025,Q3-2025,Hải Phòng,Shopee Mall,DJ-TrangSucBac-GenZ,LÝ  mai   khoa  ,40,1,2850000,60000,2790000,1650000,100000,4.1,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1142, 2025-10-18 ,Q4-2025,Đà Nẵng,Cửa hàng Flagship,DJ-TrangSucVang24K,  phạm   hải  SƠN ,58,1,18900000,940000,17960000,14360000,630000,3.9,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1143,24/11/2025,Q4-2025,Cần Thơ,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,ĐẶNG  ngọc   khoa  ,126,2,2850000,110000,5590000,3310000,160000,3.7,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1144,12-17-2025,Q4-2025,Hải Phòng,Website Chính thức,DJ-NhanKimCuong-18K,NGÔ  minh   sơn  ,90,2,36500000,1460000,71540000,49640000,2840000,4.8,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1145,01/01/2025,Q1-2025,Đà Nẵng,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,  VÕ THỊ   PHÚC ,57,1,2850000,60000,2790000,1650000,140000,4.1,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1146,11/02/2025,Q1-2025,Cần Thơ,Website Chính thức,DJ-KimBaoPhuc-QuaTang, Đỗ   ĐỨC  Sơn ,78,2,12500000,1250000,23750000,18000000,1180000,4.9,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1147,03-01-2025,Q1-2025,TP.HCM,Website Chính thức,DJ-TrangSucVang24K,  phạm   mai  LINH ,135,3,18900000,1130000,55570000,43090000,2740000,4.2,Hoàn trả,Khách mua trang sức cưới đặt trước
+TPON14-1148,2025-04-02,Q2-2025,Đà Nẵng,TikTok Shop,DJ-NhanKimCuong-18K,  PHAN GIA   YẾN ,77,2,36500000,1460000,71540000,49640000,3990000,3.7,Đã hủy,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1149,05-10-2025,Q2-2025,Cần Thơ,TikTok Shop,DJ-NhanKimCuong-18K,  PHẠM MAI   LINH ,65,1,36500000,730000,35770000,24820000,1160000,4.0,Đã hủy,Quà tặng doanh nghiệp khắc logo
+TPON14-1150, 2025-06-02 ,Q2-2025,Hải Phòng,Website Chính thức,DJ-TrangSucBac-GenZ,  dương   anh  LONG ,73,1,2850000,140000,2710000,1650000,70000,4.0,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1151,07-03-2025,Q3-2025,TP.HCM,Website Chính thức,DJ-NhanKimCuong-18K,  lý   anh  HÀ ,118,4,36500000,7300000,138700000,99280000,3670000,4.1,Đã hủy,Quà tặng doanh nghiệp khắc logo
+TPON14-1152, 2025-08-22 ,Q3-2025,Đà Nẵng,TikTok Shop,DJ-TrangSucVang24K,  võ   hoàng  SƠN ,292,4,18900000,3780000,71820000,57460000,2700000,4.9,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1153,02/09/2025,Q3-2025,Cần Thơ,Shopee Mall,DJ-NhanKimCuong-18K, Ngô   QUỐC  Đạt ,119,2,36500000,1460000,71540000,49640000,2770000,4.8,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1154,15/10/2025,Q4-2025,Hải Phòng,Shopee Mall,DJ-KimBaoPhuc-QuaTang, Bùi   MAI  Châu ,73,1,12500000,250000,12250000,9000000,380000,4.2,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1155,2025-11-21,Q4-2025,Cần Thơ,Shopee Mall,DJ-KimBaoPhuc-QuaTang,PHẠM  quốc   sơn  ,179,5,12500000,0,62500000,45000000,3630000,4.2,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1156,2025-12-18,Q4-2025,Hải Phòng,Shopee Mall,DJ-NhanKimCuong-18K,BÙI  thị   phúc  ,92,2,36500000,3650000,69350000,49640000,4130000,3.6,Đã hủy,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1157,2025-01-18,Q1-2025,Cần Thơ,Shopee Mall,DJ-KimBaoPhuc-QuaTang,  bùi   gia  KHOA ,97,2,12500000,0,25000000,18000000,1280000,4.2,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1158,28/02/2025,Q1-2025,TP.HCM,Website Chính thức,DJ-TrangSucBac-GenZ,HỒ  minh   linh  ,125,3,2850000,170000,8380000,4960000,250000,3.7,Hoàn trả,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1159, 2025-03-18 ,Q1-2025,Cần Thơ,Shopee Mall,DJ-TrangSucVang24K,DƯƠNG  khánh   vy  ,92,2,18900000,760000,37040000,28730000,1910000,4.7,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1160, 18/04/2025 ,Q2-2025,Hà Nội,TikTok Shop,DJ-TrangSucVang24K, Võ   KHÁNH  Châu ,29,1,18900000,0,18900000,14360000,950000,4.0,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1161,03/05/2025,Q2-2025,TP.HCM,Cửa hàng Flagship,DJ-NhanKimCuong-18K,  TRỊNH THU   NAM ,178,3,36500000,0,109500000,74460000,3960000,4.5,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1162,09/06/2025,Q2-2025,TP.HCM,Cửa hàng Flagship,DJ-TrangSucVang24K, Hoàng   MAI  Hà ,150,4,18900000,1510000,74090000,57460000,3020000,3.7,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1163,07-09-2025,Q3-2025,Đà Nẵng,Shopee Mall,DJ-KimBaoPhuc-QuaTang, Phan   HẢI  Hà ,93,2,12500000,500000,24500000,18000000,1360000,4.3,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1164,08-22-2025,Q3-2025,Cần Thơ,Cửa hàng Flagship,DJ-KimBaoPhuc-QuaTang,  HỒ GIA   LONG ,158,4,12500000,2500000,47500000,36000000,2770000,4.9,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1165,09-24-2025,Q3-2025,Cần Thơ,Shopee Mall,DJ-KimBaoPhuc-QuaTang,HỒ  anh   nam  ,366,5,12500000,3120000,59380000,45000000,2990000,3.8,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1166,2025-10-19,Q4-2025,Đà Nẵng,Cửa hàng Flagship,DJ-KimBaoPhuc-QuaTang,NGUYỄN  tuấn   giang  ,73,1,12500000,250000,12250000,9000000,590000,4.7,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1167,11-09-2025,Q4-2025,Đà Nẵng,Shopee Mall,DJ-TrangSucBac-GenZ,  PHẠM QUỐC   ĐẠT ,45,1,2850000,60000,2790000,1650000,120000,3.6,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1168, 12-13-2025 ,Q4-2025,Đà Nẵng,Shopee Mall,DJ-KimBaoPhuc-QuaTang,  lý   ngọc  THẢO ,50,1,12500000,620000,11880000,9000000,640000,3.9,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1169,2025-01-02,Q1-2025,Hà Nội,TikTok Shop,DJ-TrangSucVang24K, Phan   ANH  Trang ,77,2,18900000,760000,37040000,28730000,2080000,4.5,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1170,2025-02-25,Q1-2025,TP.HCM,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,NGÔ  anh   trang  ,63,2,2850000,0,5700000,3310000,300000,3.7,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1171, 03-07-2025 ,Q1-2025,Cần Thơ,Shopee Mall,DJ-TrangSucBac-GenZ,BÙI  mai   hưng  ,114,3,2850000,170000,8380000,4960000,240000,4.4,Đã hủy,Khách mua trang sức cưới đặt trước
+TPON14-1172,04-15-2025,Q2-2025,Cần Thơ,Website Chính thức,DJ-TrangSucBac-GenZ,  trịnh   hải  KIỆT ,73,2,2850000,110000,5590000,3310000,160000,4.6,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1173, 05-07-2025 ,Q2-2025,Hải Phòng,TikTok Shop,DJ-TrangSucVang24K,  phan   văn  CHI ,31,1,18900000,380000,18520000,14360000,1030000,4.2,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1174,2025-06-24,Q2-2025,TP.HCM,Cửa hàng Flagship,DJ-NhanKimCuong-18K,  ĐẶNG KHÁNH   LONG ,64,1,36500000,730000,35770000,24820000,1890000,3.9,Hoàn trả,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1175,2025-07-22,Q3-2025,Cần Thơ,Cửa hàng Flagship,DJ-TrangSucBac-GenZ, Bùi   THU  Giang ,125,2,2850000,0,5700000,3310000,250000,4.3,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1176,2025-08-10,Q3-2025,Cần Thơ,Website Chính thức,DJ-NhanKimCuong-18K,  PHAN BẢO   AN ,46,1,36500000,0,36500000,24820000,1090000,4.0,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1177,2025-09-20,Q3-2025,Cần Thơ,Website Chính thức,DJ-TrangSucBac-GenZ,  NGUYỄN VĂN   CHÂU ,81,2,2850000,280000,5420000,3310000,200000,4.2,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1178,10-28-2025,Q4-2025,Cần Thơ,Cửa hàng Flagship,DJ-NhanKimCuong-18K,  VÕ BẢO   THẢO ,53,1,36500000,730000,35770000,24820000,940000,4.5,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1179, 11-05-2025 ,Q4-2025,Hà Nội,TikTok Shop,DJ-KimBaoPhuc-QuaTang,  PHAN HOÀNG   KHOA ,314,5,12500000,1250000,61250000,45000000,3580000,4.9,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1180,2025-12-03,Q4-2025,Hà Nội,Website Chính thức,DJ-TrangSucVang24K,  NGÔ BẢO   CHÂU ,105,2,18900000,760000,37040000,28730000,1440000,4.5,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1181,10/01/2025,Q1-2025,Hà Nội,Shopee Mall,DJ-KimBaoPhuc-QuaTang, Đặng   HẢI  Vy ,44,1,12500000,0,12500000,9000000,650000,4.7,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1182, 22/02/2025 ,Q1-2025,Hải Phòng,TikTok Shop,DJ-TrangSucVang24K,VŨ  phương   kiệt  ,124,2,18900000,760000,37040000,28730000,1580000,3.8,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1183,03/03/2025,Q1-2025,Hà Nội,Website Chính thức,DJ-TrangSucVang24K, Hoàng   VĂN  Vy ,65,1,18900000,940000,17960000,14360000,790000,4.3,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1184,05/04/2025,Q2-2025,Cần Thơ,TikTok Shop,DJ-TrangSucBac-GenZ,  dương   mai  QUÂN ,141,2,2850000,110000,5590000,3310000,310000,4.8,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1185,17/05/2025,Q2-2025,Hải Phòng,Cửa hàng Flagship,DJ-TrangSucBac-GenZ, Vũ   PHƯƠNG  Khoa ,40,1,2850000,0,2850000,1650000,100000,5.0,Đã hủy,Quà tặng doanh nghiệp khắc logo
+TPON14-1186,2025-06-10,Q2-2025,Hà Nội,TikTok Shop,DJ-KimBaoPhuc-QuaTang,  ĐỖ HOÀNG   TÙNG ,132,2,12500000,1250000,23750000,18000000,1140000,3.9,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1187, 17/07/2025 ,Q3-2025,Hải Phòng,Cửa hàng Flagship,DJ-TrangSucVang24K,  NGUYỄN ĐỨC   DŨNG ,62,2,18900000,1890000,35910000,28730000,1930000,4.1,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1188, 08-23-2025 ,Q3-2025,TP.HCM,Cửa hàng Flagship,DJ-KimBaoPhuc-QuaTang, Trần   NGỌC  Lan ,162,3,12500000,1880000,35620000,27000000,2040000,3.7,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1189,11/09/2025,Q3-2025,Hà Nội,TikTok Shop,DJ-NhanKimCuong-18K,LÝ  minh   hưng  ,113,3,36500000,0,109500000,74460000,2860000,4.5,Đã hủy,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1190, 10-22-2025 ,Q4-2025,Cần Thơ,Website Chính thức,DJ-TrangSucVang24K,  NGUYỄN VĂN   HUYỀN ,83,2,18900000,0,37800000,28730000,1120000,4.1,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1191,11-04-2025,Q4-2025,TP.HCM,Website Chính thức,DJ-NhanKimCuong-18K,  VŨ PHƯƠNG   PHÚC ,58,1,36500000,1820000,34680000,24820000,930000,3.6,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1192,12-08-2025,Q4-2025,Hải Phòng,Website Chính thức,DJ-NhanKimCuong-18K,TRẦN  thu   chi  ,43,1,36500000,1820000,34680000,24820000,1860000,4.9,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1193, 2025-01-21 ,Q1-2025,Hà Nội,Cửa hàng Flagship,DJ-NhanKimCuong-18K,  ĐẶNG GIA   KIỆT ,163,4,36500000,7300000,138700000,99280000,5670000,4.8,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1194,02-26-2025,Q1-2025,Đà Nẵng,Cửa hàng Flagship,DJ-TrangSucVang24K,NGUYỄN  minh   an  ,133,2,18900000,760000,37040000,28730000,2000000,4.0,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1195,2025-03-06,Q1-2025,Hải Phòng,Cửa hàng Flagship,DJ-KimBaoPhuc-QuaTang,HOÀNG  thu   hà  ,40,1,12500000,0,12500000,9000000,500000,4.6,Hoàn trả,Quà tặng doanh nghiệp khắc logo
+TPON14-1196,2025-04-20,Q2-2025,Hải Phòng,Cửa hàng Flagship,DJ-TrangSucVang24K,LÊ  thị   yến  ,199,3,18900000,2840000,53860000,43090000,1980000,4.3,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1197,2025-05-08,Q2-2025,Đà Nẵng,TikTok Shop,DJ-TrangSucBac-GenZ,  vũ   thu  CHI ,33,1,2850000,60000,2790000,1650000,80000,4.7,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1198,12/06/2025,Q2-2025,Hải Phòng,Website Chính thức,DJ-TrangSucBac-GenZ,  VŨ ĐỨC   CHI ,60,2,2850000,280000,5420000,3310000,210000,4.3,Đã hủy,Khách mua trang sức cưới đặt trước
+TPON14-1199, 19/07/2025 ,Q3-2025,Hà Nội,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,  DƯƠNG THỊ   LAN ,61,2,2850000,280000,5420000,3310000,160000,4.3,Hoàn trả,Khách mua trang sức cưới đặt trước
+TPON14-1200,2025-08-03,Q3-2025,TP.HCM,Cửa hàng Flagship,DJ-KimBaoPhuc-QuaTang,  trịnh   thị  GIANG ,297,4,12500000,2500000,47500000,36000000,2800000,4.4,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1201,2025-09-11,Q3-2025,Hải Phòng,Website Chính thức,DJ-TrangSucVang24K, Lý   ANH  Phúc ,39,1,18900000,940000,17960000,14360000,1000000,4.5,Hoàn trả,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1202, 2025-10-26 ,Q4-2025,Hà Nội,Website Chính thức,DJ-NhanKimCuong-18K,  LÝ ANH   VY ,228,5,36500000,9120000,173380000,124100000,9070000,4.4,Đã hủy,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1203,11-17-2025,Q4-2025,Đà Nẵng,TikTok Shop,DJ-TrangSucBac-GenZ,  LÊ TUẤN   TÙNG ,191,4,2850000,230000,11170000,6610000,600000,4.8,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1204,12-19-2025,Q4-2025,TP.HCM,Website Chính thức,DJ-TrangSucBac-GenZ, Võ   HOÀNG  Linh ,45,1,2850000,0,2850000,1650000,130000,4.1,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1205,01-08-2025,Q1-2025,TP.HCM,Shopee Mall,DJ-TrangSucVang24K,  phạm   tuấn  YẾN ,72,2,18900000,760000,37040000,28730000,1180000,3.7,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1206,02-01-2025,Q1-2025,TP.HCM,TikTok Shop,DJ-TrangSucBac-GenZ, Lê   NGỌC  Bình ,45,1,2850000,140000,2710000,1650000,120000,4.9,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1207,25/03/2025,Q1-2025,Hải Phòng,Shopee Mall,DJ-NhanKimCuong-18K,  TRẦN MINH   SƠN ,110,3,36500000,5480000,104020000,74460000,4500000,4.8,Đã hủy,Khách mua trang sức cưới đặt trước
+TPON14-1208,04-19-2025,Q2-2025,Đà Nẵng,Cửa hàng Flagship,DJ-NhanKimCuong-18K, Vũ   ANH  Mai ,149,2,36500000,0,73000000,49640000,4180000,5.0,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1209,23/05/2025,Q2-2025,Đà Nẵng,Website Chính thức,DJ-TrangSucVang24K, Hồ   NGỌC  Tùng ,180,4,18900000,0,75600000,57460000,3780000,4.8,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1210, 06-20-2025 ,Q2-2025,Hải Phòng,TikTok Shop,DJ-TrangSucVang24K, Bùi   HẢI  Quân ,57,1,18900000,940000,17960000,14360000,720000,4.6,Hoàn trả,Quà tặng doanh nghiệp khắc logo
+TPON14-1211, 2025-07-03 ,Q3-2025,Đà Nẵng,Website Chính thức,DJ-TrangSucBac-GenZ,NGÔ  hoàng   yến  ,276,5,2850000,280000,13970000,8260000,360000,4.2,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1212,08-15-2025,Q3-2025,TP.HCM,TikTok Shop,DJ-NhanKimCuong-18K, Dương   NGỌC  Tùng ,162,3,36500000,0,109500000,74460000,4750000,4.2,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1213,2025-09-04,Q3-2025,Đà Nẵng,Website Chính thức,DJ-TrangSucBac-GenZ,  VŨ THANH   CHI ,109,2,2850000,110000,5590000,3310000,320000,3.7,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1214,10-26-2025,Q4-2025,Hải Phòng,Website Chính thức,DJ-TrangSucVang24K, Dương   QUỐC  Thảo ,106,2,18900000,0,37800000,28730000,1500000,4.2,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1215,02/11/2025,Q4-2025,Hải Phòng,Website Chính thức,DJ-TrangSucVang24K,  NGUYỄN THU   VY ,47,1,18900000,0,18900000,14360000,1070000,4.3,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1216,12-14-2025,Q4-2025,Hải Phòng,Website Chính thức,DJ-KimBaoPhuc-QuaTang,LÝ  văn   sơn  ,95,2,12500000,500000,24500000,18000000,770000,3.8,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1217,16/01/2025,Q1-2025,Đà Nẵng,TikTok Shop,DJ-TrangSucBac-GenZ,  hồ   gia  HƯNG ,57,1,2850000,0,2850000,1650000,110000,4.8,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1218,02-26-2025,Q1-2025,Hà Nội,Shopee Mall,DJ-TrangSucBac-GenZ,  ĐỖ ANH   SƠN ,60,1,2850000,60000,2790000,1650000,130000,4.3,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1219, 03-06-2025 ,Q1-2025,Đà Nẵng,TikTok Shop,DJ-NhanKimCuong-18K,  bùi   thị  CHI ,30,1,36500000,1820000,34680000,24820000,1180000,4.2,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1220,2025-04-18,Q2-2025,Hà Nội,TikTok Shop,DJ-TrangSucVang24K, Nguyễn   MINH  Phúc ,66,1,18900000,0,18900000,14360000,1030000,4.0,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1221, 05-12-2025 ,Q2-2025,Hải Phòng,TikTok Shop,DJ-NhanKimCuong-18K,HOÀNG  hoàng   khoa  ,129,2,36500000,1460000,71540000,49640000,2860000,4.3,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1222,2025-06-10,Q2-2025,Hà Nội,Cửa hàng Flagship,DJ-NhanKimCuong-18K, Lê   THỊ  Yến ,97,2,36500000,1460000,71540000,49640000,4180000,4.6,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1223,07-18-2025,Q3-2025,Hà Nội,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,TRẦN  ngọc   trang  ,273,4,2850000,570000,10830000,6610000,610000,4.7,Hoàn trả,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1224,2025-08-19,Q3-2025,Hải Phòng,TikTok Shop,DJ-TrangSucBac-GenZ,VÕ  hoàng   quân  ,86,2,2850000,280000,5420000,3310000,200000,4.4,Đã hủy,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1225, 2025-09-16 ,Q3-2025,TP.HCM,Cửa hàng Flagship,DJ-KimBaoPhuc-QuaTang,  PHAN QUỐC   PHÚC ,108,2,12500000,0,25000000,18000000,720000,3.8,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1226,2025-10-17,Q4-2025,Hải Phòng,Website Chính thức,DJ-NhanKimCuong-18K, Vũ   HOÀNG  Lan ,261,4,36500000,7300000,138700000,99280000,6720000,4.7,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1227, 25/11/2025 ,Q4-2025,Hà Nội,Website Chính thức,DJ-TrangSucBac-GenZ,  PHAN MAI   MAI ,305,5,2850000,0,14250000,8260000,380000,4.2,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1228,12/12/2025,Q4-2025,Hà Nội,TikTok Shop,DJ-TrangSucBac-GenZ,PHẠM  ngọc   đạt  ,170,3,2850000,170000,8380000,4960000,470000,3.7,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1229, 01-13-2025 ,Q1-2025,Hà Nội,Website Chính thức,DJ-TrangSucBac-GenZ, Lê   KHÁNH  Quân ,134,2,2850000,280000,5420000,3310000,250000,4.6,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1230, 02-21-2025 ,Q1-2025,TP.HCM,Cửa hàng Flagship,DJ-KimBaoPhuc-QuaTang,  NGÔ NGỌC   HÀ ,37,1,12500000,0,12500000,9000000,490000,3.6,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1231, 23/03/2025 ,Q1-2025,Đà Nẵng,Website Chính thức,DJ-KimBaoPhuc-QuaTang,  PHẠM HOÀNG   NAM ,181,3,12500000,1880000,35620000,27000000,1550000,4.2,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1232,04/04/2025,Q2-2025,Cần Thơ,Website Chính thức,DJ-TrangSucVang24K,ĐỖ  phương   tùng  ,50,1,18900000,380000,18520000,14360000,670000,3.9,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1233, 05-17-2025 ,Q2-2025,Hà Nội,Website Chính thức,DJ-NhanKimCuong-18K,  trịnh   ngọc  LINH ,173,4,36500000,2920000,143080000,99280000,6990000,3.8,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1234,2025-06-25,Q2-2025,Đà Nẵng,Shopee Mall,DJ-KimBaoPhuc-QuaTang,  ĐẶNG MAI   GIANG ,46,1,12500000,0,12500000,9000000,640000,3.8,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1235,23/07/2025,Q3-2025,TP.HCM,Website Chính thức,DJ-TrangSucBac-GenZ,  TRỊNH TUẤN   VY ,154,3,2850000,430000,8120000,4960000,240000,3.6,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1236,2025-08-18,Q3-2025,TP.HCM,TikTok Shop,DJ-KimBaoPhuc-QuaTang,  trịnh   khánh  PHÚC ,76,2,12500000,1250000,23750000,18000000,1330000,4.9,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1237,13/09/2025,Q3-2025,TP.HCM,Shopee Mall,DJ-KimBaoPhuc-QuaTang,  trần   văn  AN ,188,3,12500000,750000,36750000,27000000,1000000,4.6,Hoàn trả,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1238,10-22-2025,Q4-2025,Đà Nẵng,TikTok Shop,DJ-TrangSucBac-GenZ,  ngô   hoàng  HÀ ,82,2,2850000,0,5700000,3310000,160000,3.7,Hoàn trả,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1239, 11-01-2025 ,Q4-2025,Hải Phòng,TikTok Shop,DJ-TrangSucBac-GenZ,  ngô   khánh  KIỆT ,86,2,2850000,110000,5590000,3310000,240000,4.3,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1240,12-03-2025,Q4-2025,Đà Nẵng,TikTok Shop,DJ-NhanKimCuong-18K,  lê   hoàng  NAM ,118,2,36500000,3650000,69350000,49640000,3250000,3.9,Đã hủy,Khách mua trang sức cưới đặt trước
+TPON14-1241,25/01/2025,Q1-2025,TP.HCM,Shopee Mall,DJ-KimBaoPhuc-QuaTang,LÊ  thu   quân  ,56,2,12500000,500000,24500000,18000000,1320000,4.3,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1242,02-04-2025,Q1-2025,TP.HCM,Shopee Mall,DJ-KimBaoPhuc-QuaTang, Đỗ   THU  An ,142,4,12500000,1000000,49000000,36000000,1610000,4.6,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1243,03-02-2025,Q1-2025,Hải Phòng,TikTok Shop,DJ-KimBaoPhuc-QuaTang,NGÔ  hải   tùng  ,40,1,12500000,0,12500000,9000000,540000,3.7,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1244,04-01-2025,Q2-2025,Đà Nẵng,Cửa hàng Flagship,DJ-NhanKimCuong-18K,  HOÀNG MINH   ĐẠT ,92,2,36500000,3650000,69350000,49640000,3730000,5.0,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1245,19/05/2025,Q2-2025,TP.HCM,Website Chính thức,DJ-NhanKimCuong-18K,TRẦN  phương   bình  ,80,2,36500000,0,73000000,49640000,2040000,4.1,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1246, 06-22-2025 ,Q2-2025,Đà Nẵng,TikTok Shop,DJ-KimBaoPhuc-QuaTang,TRỊNH  gia   thảo  ,44,1,12500000,0,12500000,9000000,710000,4.6,Đã hủy,Khách mua trang sức cưới đặt trước
+TPON14-1247,07-27-2025,Q3-2025,Hà Nội,Website Chính thức,DJ-KimBaoPhuc-QuaTang,  TRẦN MINH   VY ,55,1,12500000,250000,12250000,9000000,600000,4.1,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1248,08-13-2025,Q3-2025,Hải Phòng,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,  ĐẶNG THU   MAI ,58,1,2850000,140000,2710000,1650000,160000,4.0,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1249,12/09/2025,Q3-2025,Cần Thơ,Website Chính thức,DJ-TrangSucVang24K, Đỗ   MINH  Tuấn ,164,4,18900000,1510000,74090000,57460000,4040000,4.6,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1250,01/10/2025,Q4-2025,TP.HCM,Shopee Mall,DJ-NhanKimCuong-18K, Đặng   BẢO  Bình ,100,2,36500000,1460000,71540000,49640000,3070000,4.2,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1251,12/11/2025,Q4-2025,Đà Nẵng,TikTok Shop,DJ-TrangSucVang24K, Lê   THANH  Huyền ,38,1,18900000,380000,18520000,14360000,570000,4.4,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1252, 12-13-2025 ,Q4-2025,Đà Nẵng,Cửa hàng Flagship,DJ-TrangSucVang24K,PHAN  quốc   hà  ,169,5,18900000,0,94500000,71820000,3980000,4.1,Đã hủy,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1253,01-26-2025,Q1-2025,Đà Nẵng,Cửa hàng Flagship,DJ-KimBaoPhuc-QuaTang,  bùi   đức  HƯNG ,52,1,12500000,0,12500000,9000000,580000,4.2,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1254, 02-18-2025 ,Q1-2025,TP.HCM,TikTok Shop,DJ-NhanKimCuong-18K,  ngô   thị  BÌNH ,84,2,36500000,0,73000000,49640000,2030000,4.5,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1255,03-06-2025,Q1-2025,Cần Thơ,Shopee Mall,DJ-NhanKimCuong-18K, Dương   TUẤN  Sơn ,66,2,36500000,0,73000000,49640000,3600000,4.4,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1256,01/04/2025,Q2-2025,Hà Nội,Website Chính thức,DJ-TrangSucBac-GenZ, Lê   NGỌC  Thảo ,149,2,2850000,280000,5420000,3310000,270000,4.4,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1257,03/05/2025,Q2-2025,TP.HCM,Shopee Mall,DJ-TrangSucBac-GenZ,  phan   khánh  TRANG ,287,4,2850000,0,11400000,6610000,310000,4.7,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1258,2025-06-07,Q2-2025,Đà Nẵng,Shopee Mall,DJ-NhanKimCuong-18K, Nguyễn   GIA  Quân ,71,2,36500000,1460000,71540000,49640000,2280000,3.9,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1259,07-05-2025,Q3-2025,Cần Thơ,TikTok Shop,DJ-NhanKimCuong-18K, Hoàng   GIA  Bình ,83,2,36500000,1460000,71540000,49640000,2840000,4.5,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1260,07/08/2025,Q3-2025,TP.HCM,Cửa hàng Flagship,DJ-KimBaoPhuc-QuaTang,  HỒ BẢO   PHÚC ,173,3,12500000,0,37500000,27000000,970000,4.1,Hoàn trả,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1261, 09-24-2025 ,Q3-2025,TP.HCM,Shopee Mall,DJ-KimBaoPhuc-QuaTang,PHAN  thanh   long  ,164,4,12500000,0,50000000,36000000,2420000,4.3,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1262,15/10/2025,Q4-2025,Đà Nẵng,Website Chính thức,DJ-KimBaoPhuc-QuaTang, Dương   BẢO  Hà ,103,3,12500000,1880000,35620000,27000000,1760000,4.1,Đã hủy,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1263,06/11/2025,Q4-2025,Cần Thơ,Cửa hàng Flagship,DJ-TrangSucVang24K, Đinh   PHƯƠNG  Lan ,29,1,18900000,940000,17960000,14360000,520000,4.1,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1264,2025-12-17,Q4-2025,Hải Phòng,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,  đặng   hoàng  AN ,105,2,2850000,280000,5420000,3310000,210000,4.9,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1265,2025-01-27,Q1-2025,Hà Nội,TikTok Shop,DJ-KimBaoPhuc-QuaTang,NGÔ  đức   giang  ,46,1,12500000,0,12500000,9000000,590000,3.9,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1266,2025-02-16,Q1-2025,TP.HCM,Shopee Mall,DJ-TrangSucBac-GenZ,  dương   anh  MAI ,74,1,2850000,140000,2710000,1650000,100000,3.7,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1267,2025-03-17,Q1-2025,Hà Nội,Shopee Mall,DJ-KimBaoPhuc-QuaTang, Đặng   MAI  Dũng ,136,2,12500000,1250000,23750000,18000000,980000,3.8,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1268,12/04/2025,Q2-2025,Cần Thơ,TikTok Shop,DJ-NhanKimCuong-18K,  HOÀNG THU   SƠN ,73,1,36500000,730000,35770000,24820000,1960000,4.4,Đã hủy,Quà tặng doanh nghiệp khắc logo
+TPON14-1269,22/05/2025,Q2-2025,TP.HCM,TikTok Shop,DJ-NhanKimCuong-18K,PHẠM  đức   nam  ,35,1,36500000,730000,35770000,24820000,960000,4.4,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1270,06-17-2025,Q2-2025,TP.HCM,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,  phan   thị  GIANG ,138,3,2850000,430000,8120000,4960000,230000,4.0,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1271,2025-07-06,Q3-2025,TP.HCM,TikTok Shop,DJ-TrangSucBac-GenZ,  trần   ngọc  THẢO ,126,2,2850000,280000,5420000,3310000,270000,3.8,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1272,2025-08-13,Q3-2025,Cần Thơ,Shopee Mall,DJ-KimBaoPhuc-QuaTang,  PHAN HOÀNG   VY ,50,1,12500000,620000,11880000,9000000,380000,3.7,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1273, 09-15-2025 ,Q3-2025,Đà Nẵng,Cửa hàng Flagship,DJ-KimBaoPhuc-QuaTang,ĐẶNG  thu   long  ,54,1,12500000,250000,12250000,9000000,310000,4.5,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1274,2025-10-05,Q4-2025,Đà Nẵng,TikTok Shop,DJ-TrangSucBac-GenZ,  lê   thanh  YẾN ,112,2,2850000,110000,5590000,3310000,250000,4.3,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1275,2025-11-19,Q4-2025,Hà Nội,Website Chính thức,DJ-TrangSucBac-GenZ, Phan   GIA  Châu ,29,1,2850000,0,2850000,1650000,160000,4.9,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1276,12-17-2025,Q4-2025,Cần Thơ,Shopee Mall,DJ-NhanKimCuong-18K, Hoàng   THU  Sơn ,68,1,36500000,0,36500000,24820000,2060000,3.7,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1277,01-13-2025,Q1-2025,TP.HCM,Website Chính thức,DJ-NhanKimCuong-18K,  trần   khánh  TÙNG ,75,2,36500000,3650000,69350000,49640000,3290000,4.0,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1278,04/02/2025,Q1-2025,Đà Nẵng,Shopee Mall,DJ-NhanKimCuong-18K,  vũ   bảo  PHÚC ,134,3,36500000,5480000,104020000,74460000,4850000,4.6,Đã hủy,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1279,03-23-2025,Q1-2025,Đà Nẵng,TikTok Shop,DJ-NhanKimCuong-18K, Hồ   BẢO  Nam ,55,1,36500000,0,36500000,24820000,1180000,4.2,Hoàn trả,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1280, 04-15-2025 ,Q2-2025,TP.HCM,Cửa hàng Flagship,DJ-NhanKimCuong-18K, Hoàng   ĐỨC  Nam ,267,4,36500000,7300000,138700000,99280000,4580000,4.9,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1281,20/05/2025,Q2-2025,Đà Nẵng,Shopee Mall,DJ-KimBaoPhuc-QuaTang, Hoàng   KHÁNH  Chi ,154,4,12500000,1000000,49000000,36000000,1650000,4.1,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1282,11/06/2025,Q2-2025,Hải Phòng,Cửa hàng Flagship,DJ-NhanKimCuong-18K,  đỗ   anh  TÙNG ,37,1,36500000,1820000,34680000,24820000,1250000,4.4,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1283,2025-07-25,Q3-2025,Đà Nẵng,Website Chính thức,DJ-TrangSucBac-GenZ,  nguyễn   minh  QUÂN ,123,2,2850000,280000,5420000,3310000,210000,4.0,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1284,2025-08-15,Q3-2025,Cần Thơ,Cửa hàng Flagship,DJ-KimBaoPhuc-QuaTang, Đỗ   HẢI  An ,109,3,12500000,0,37500000,27000000,2010000,4.5,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1285,09-14-2025,Q3-2025,Hà Nội,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,  võ   anh  YẾN ,135,2,2850000,110000,5590000,3310000,280000,3.9,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1286, 2025-10-07 ,Q4-2025,TP.HCM,TikTok Shop,DJ-TrangSucBac-GenZ,TRỊNH  quốc   an  ,107,2,2850000,280000,5420000,3310000,150000,4.8,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1287, 11-08-2025 ,Q4-2025,Hà Nội,Cửa hàng Flagship,DJ-KimBaoPhuc-QuaTang, Dương   HẢI  Sơn ,220,3,12500000,750000,36750000,27000000,950000,5.0,Hoàn trả,Khách mua trang sức cưới đặt trước
+TPON14-1288,2025-12-15,Q4-2025,Hải Phòng,TikTok Shop,DJ-NhanKimCuong-18K,  LÊ ĐỨC   SƠN ,32,1,36500000,0,36500000,24820000,1530000,4.9,Hoàn trả,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1289,21/01/2025,Q1-2025,Hải Phòng,TikTok Shop,DJ-NhanKimCuong-18K, Phạm   ANH  Lan ,58,2,36500000,0,73000000,49640000,3120000,3.9,Hoàn trả,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1290,02-01-2025,Q1-2025,Hải Phòng,Website Chính thức,DJ-TrangSucVang24K,  HOÀNG HOÀNG   HUYỀN ,54,1,18900000,0,18900000,14360000,760000,4.8,Hoàn trả,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1291,22/03/2025,Q1-2025,Đà Nẵng,Cửa hàng Flagship,DJ-NhanKimCuong-18K,  nguyễn   văn  YẾN ,99,2,36500000,0,73000000,49640000,3730000,4.0,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1292,01/04/2025,Q2-2025,Hải Phòng,Shopee Mall,DJ-TrangSucVang24K,  PHẠM BẢO   NAM ,109,3,18900000,1130000,55570000,43090000,1790000,4.1,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1293,2025-05-04,Q2-2025,Hà Nội,Shopee Mall,DJ-KimBaoPhuc-QuaTang,  VŨ HẢI   GIANG ,178,5,12500000,3120000,59380000,45000000,3140000,4.6,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1294,23/06/2025,Q2-2025,Đà Nẵng,Cửa hàng Flagship,DJ-NhanKimCuong-18K,  hồ   văn  DŨNG ,87,3,36500000,5480000,104020000,74460000,4190000,3.9,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1295,07-13-2025,Q3-2025,TP.HCM,Shopee Mall,DJ-TrangSucVang24K,  NGUYỄN MAI   VY ,140,2,18900000,760000,37040000,28730000,1370000,3.7,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1296,08-08-2025,Q3-2025,Đà Nẵng,Website Chính thức,DJ-TrangSucVang24K,VÕ  thanh   lan  ,280,4,18900000,1510000,74090000,57460000,2970000,3.7,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1297,09-19-2025,Q3-2025,TP.HCM,Cửa hàng Flagship,DJ-TrangSucBac-GenZ, Lý   ĐỨC  Dũng ,86,2,2850000,280000,5420000,3310000,230000,4.6,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1298,2025-10-16,Q4-2025,Hải Phòng,Shopee Mall,DJ-TrangSucVang24K, Phạm   NGỌC  Tuấn ,120,3,18900000,0,56700000,43090000,1980000,4.4,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1299,2025-11-16,Q4-2025,Hà Nội,Website Chính thức,DJ-TrangSucBac-GenZ,  đinh   phương  TÙNG ,68,2,2850000,110000,5590000,3310000,270000,4.5,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1300,27/12/2025,Q4-2025,Hải Phòng,Shopee Mall,DJ-NhanKimCuong-18K, Đặng   QUỐC  Thảo ,50,1,36500000,730000,35770000,24820000,2080000,3.8,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1301, 09/01/2025 ,Q1-2025,Cần Thơ,Shopee Mall,DJ-NhanKimCuong-18K, Trịnh   HẢI  Đạt ,187,3,36500000,0,109500000,74460000,3050000,3.9,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1302,02-24-2025,Q1-2025,Đà Nẵng,Website Chính thức,DJ-TrangSucVang24K,  trần   đức  HUYỀN ,123,4,18900000,1510000,74090000,57460000,4370000,4.3,Đã hủy,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1303,20/03/2025,Q1-2025,Hà Nội,Cửa hàng Flagship,DJ-TrangSucVang24K,  TRỊNH ĐỨC   HÀ ,77,2,18900000,1890000,35910000,28730000,1430000,4.6,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1304,2025-04-05,Q2-2025,Đà Nẵng,Website Chính thức,DJ-NhanKimCuong-18K,  NGUYỄN HẢI   QUÂN ,59,1,36500000,1820000,34680000,24820000,1390000,4.8,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1305, 05-25-2025 ,Q2-2025,Cần Thơ,Shopee Mall,DJ-TrangSucVang24K,  DƯƠNG KHÁNH   THẢO ,40,1,18900000,940000,17960000,14360000,480000,4.9,Hoàn trả,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1306,2025-06-07,Q2-2025,Hải Phòng,Website Chính thức,DJ-TrangSucVang24K,  HOÀNG KHÁNH   DŨNG ,47,1,18900000,0,18900000,14360000,950000,4.8,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1307,17/07/2025,Q3-2025,Cần Thơ,TikTok Shop,DJ-TrangSucBac-GenZ,NGUYỄN  đức   mai  ,70,1,2850000,60000,2790000,1650000,160000,4.5,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1308, 2025-08-10 ,Q3-2025,Hà Nội,Shopee Mall,DJ-KimBaoPhuc-QuaTang, Hồ   THANH  Phúc ,205,4,12500000,1000000,49000000,36000000,1670000,4.6,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1309,06/09/2025,Q3-2025,TP.HCM,Website Chính thức,DJ-TrangSucBac-GenZ,  dương   thị  DŨNG ,63,1,2850000,60000,2790000,1650000,90000,3.9,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1310,15/10/2025,Q4-2025,Hải Phòng,Website Chính thức,DJ-NhanKimCuong-18K,HOÀNG  thu   an  ,87,2,36500000,3650000,69350000,49640000,3940000,3.9,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1311,11-18-2025,Q4-2025,TP.HCM,Website Chính thức,DJ-TrangSucVang24K, Ngô   TUẤN  Bình ,74,1,18900000,380000,18520000,14360000,750000,5.0,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1312,12-03-2025,Q4-2025,TP.HCM,Shopee Mall,DJ-TrangSucVang24K,  TRỊNH KHÁNH   HƯNG ,118,2,18900000,1890000,35910000,28730000,1780000,4.7,Hoàn trả,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1313,12/01/2025,Q1-2025,Hải Phòng,Shopee Mall,DJ-TrangSucVang24K, Vũ   NGỌC  Nam ,39,1,18900000,380000,18520000,14360000,1040000,5.0,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1314,02-22-2025,Q1-2025,Đà Nẵng,Shopee Mall,DJ-NhanKimCuong-18K,  phạm   tuấn  HƯNG ,150,2,36500000,1460000,71540000,49640000,3230000,4.6,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1315, 27/03/2025 ,Q1-2025,TP.HCM,TikTok Shop,DJ-TrangSucBac-GenZ,  lê   mai  KHOA ,226,5,2850000,280000,13970000,8260000,570000,4.2,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1316,2025-04-02,Q2-2025,Đà Nẵng,Cửa hàng Flagship,DJ-NhanKimCuong-18K, Bùi   GIA  Khoa ,52,1,36500000,0,36500000,24820000,1960000,3.6,Hoàn trả,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1317,05-16-2025,Q2-2025,Hải Phòng,Shopee Mall,DJ-TrangSucVang24K,  đinh   bảo  SƠN ,60,1,18900000,0,18900000,14360000,940000,4.5,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1318, 18/06/2025 ,Q2-2025,Đà Nẵng,Shopee Mall,DJ-KimBaoPhuc-QuaTang,  đinh   hải  KHOA ,62,2,12500000,0,25000000,18000000,1120000,4.2,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1319,09/07/2025,Q3-2025,Hà Nội,Website Chính thức,DJ-NhanKimCuong-18K,  trịnh   thanh  LONG ,189,3,36500000,2190000,107310000,74460000,2980000,3.8,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1320,2025-08-18,Q3-2025,Cần Thơ,Website Chính thức,DJ-TrangSucBac-GenZ,ĐINH  ngọc   giang  ,46,1,2850000,0,2850000,1650000,90000,4.7,Đã hủy,Quà tặng doanh nghiệp khắc logo
+TPON14-1321, 09-04-2025 ,Q3-2025,Hà Nội,Shopee Mall,DJ-NhanKimCuong-18K,  trịnh   gia  ĐẠT ,42,1,36500000,1820000,34680000,24820000,1500000,3.7,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1322,10-01-2025,Q4-2025,TP.HCM,Website Chính thức,DJ-TrangSucBac-GenZ,  VŨ BẢO   AN ,226,4,2850000,0,11400000,6610000,390000,4.5,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1323,2025-11-25,Q4-2025,Cần Thơ,TikTok Shop,DJ-TrangSucVang24K,LÊ  hoàng   đạt  ,35,1,18900000,0,18900000,14360000,720000,4.9,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1324, 2025-12-17 ,Q4-2025,TP.HCM,Shopee Mall,DJ-TrangSucBac-GenZ,VŨ  thanh   linh  ,40,1,2850000,60000,2790000,1650000,100000,3.9,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1325, 01-17-2025 ,Q1-2025,Cần Thơ,TikTok Shop,DJ-NhanKimCuong-18K,VŨ  bảo   lan  ,89,3,36500000,5480000,104020000,74460000,3150000,4.3,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1326,17/02/2025,Q1-2025,Cần Thơ,Shopee Mall,DJ-KimBaoPhuc-QuaTang,  trần   quốc  HƯNG ,39,1,12500000,0,12500000,9000000,540000,4.3,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1327,2025-03-14,Q1-2025,Hà Nội,Website Chính thức,DJ-TrangSucVang24K, Phan   ANH  An ,107,2,18900000,1890000,35910000,28730000,1260000,4.7,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1328, 2025-04-07 ,Q2-2025,TP.HCM,Shopee Mall,DJ-KimBaoPhuc-QuaTang,  PHẠM TUẤN   THẢO ,134,2,12500000,1250000,23750000,18000000,1260000,4.5,Hoàn trả,Khách mua trang sức cưới đặt trước
+TPON14-1329, 2025-05-07 ,Q2-2025,Hà Nội,Shopee Mall,DJ-NhanKimCuong-18K, Ngô   ANH  Linh ,113,4,36500000,2920000,143080000,99280000,6750000,4.2,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1330,06-27-2025,Q2-2025,Cần Thơ,Shopee Mall,DJ-NhanKimCuong-18K,  phạm   bảo  TÙNG ,95,2,36500000,3650000,69350000,49640000,2310000,4.7,Đã hủy,Khách mua trang sức cưới đặt trước
+TPON14-1331, 2025-07-22 ,Q3-2025,Hải Phòng,Shopee Mall,DJ-TrangSucBac-GenZ,  HỒ THU   ĐẠT ,65,1,2850000,60000,2790000,1650000,140000,4.4,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1332,2025-08-08,Q3-2025,TP.HCM,Website Chính thức,DJ-KimBaoPhuc-QuaTang,ĐINH  hải   long  ,73,1,12500000,620000,11880000,9000000,360000,3.6,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1333,2025-09-24,Q3-2025,Hà Nội,Cửa hàng Flagship,DJ-TrangSucVang24K,  PHẠM VĂN   QUÂN ,30,1,18900000,940000,17960000,14360000,1040000,3.9,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1334,16/10/2025,Q4-2025,Đà Nẵng,TikTok Shop,DJ-TrangSucBac-GenZ,  PHAN KHÁNH   NAM ,41,1,2850000,60000,2790000,1650000,140000,4.4,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1335,2025-11-23,Q4-2025,Đà Nẵng,Shopee Mall,DJ-TrangSucBac-GenZ,  trịnh   anh  VY ,65,2,2850000,0,5700000,3310000,190000,4.6,Hoàn trả,Quà tặng doanh nghiệp khắc logo
+TPON14-1336, 12-12-2025 ,Q4-2025,TP.HCM,TikTok Shop,DJ-NhanKimCuong-18K, Phạm   TUẤN  Tùng ,74,1,36500000,0,36500000,24820000,1390000,4.9,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1337, 15/01/2025 ,Q1-2025,Hà Nội,Cửa hàng Flagship,DJ-NhanKimCuong-18K,  TRẦN MINH   KIỆT ,89,3,36500000,5480000,104020000,74460000,5790000,4.3,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1338,2025-02-19,Q1-2025,Đà Nẵng,TikTok Shop,DJ-TrangSucVang24K,HỒ  gia   trang  ,42,1,18900000,0,18900000,14360000,570000,4.9,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1339,03-18-2025,Q1-2025,Hải Phòng,Website Chính thức,DJ-TrangSucVang24K,ĐỖ  thanh   tùng  ,91,2,18900000,760000,37040000,28730000,1020000,4.7,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1340,24/04/2025,Q2-2025,TP.HCM,Cửa hàng Flagship,DJ-TrangSucVang24K,  TRẦN BẢO   VY ,253,4,18900000,1510000,74090000,57460000,4080000,4.2,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1341, 27/05/2025 ,Q2-2025,TP.HCM,TikTok Shop,DJ-NhanKimCuong-18K, Võ   GIA  Sơn ,30,1,36500000,1820000,34680000,24820000,1330000,4.0,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1342,16/06/2025,Q2-2025,Cần Thơ,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,HỒ  anh   lan  ,222,3,2850000,0,8550000,4960000,400000,3.7,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1343,20/07/2025,Q3-2025,Hải Phòng,TikTok Shop,DJ-NhanKimCuong-18K,  BÙI VĂN   TRANG ,32,1,36500000,0,36500000,24820000,2060000,4.1,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1344, 2025-08-05 ,Q3-2025,Hà Nội,Website Chính thức,DJ-KimBaoPhuc-QuaTang,  VŨ MINH   AN ,225,5,12500000,1250000,61250000,45000000,2940000,3.9,Đã hủy,Khách mua trang sức cưới đặt trước
+TPON14-1345,09-24-2025,Q3-2025,Hà Nội,TikTok Shop,DJ-NhanKimCuong-18K, Trần   THỊ  Châu ,219,3,36500000,0,109500000,74460000,3450000,4.6,Đã hủy,Khách mua trang sức cưới đặt trước
+TPON14-1346, 2025-10-07 ,Q4-2025,Đà Nẵng,Shopee Mall,DJ-TrangSucVang24K,  phạm   đức  CHÂU ,32,1,18900000,0,18900000,14360000,1090000,3.7,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1347,16/11/2025,Q4-2025,Hà Nội,Shopee Mall,DJ-KimBaoPhuc-QuaTang,  hoàng   bảo  KHOA ,31,1,12500000,0,12500000,9000000,570000,4.7,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1348, 10/12/2025 ,Q4-2025,Hải Phòng,Shopee Mall,DJ-TrangSucVang24K, Đinh   ĐỨC  Tùng ,130,3,18900000,0,56700000,43090000,2350000,3.9,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1349,01-23-2025,Q1-2025,Hải Phòng,TikTok Shop,DJ-KimBaoPhuc-QuaTang,  NGUYỄN NGỌC   TRANG ,114,3,12500000,1880000,35620000,27000000,1020000,4.3,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1350,2025-02-18,Q1-2025,Đà Nẵng,Cửa hàng Flagship,DJ-KimBaoPhuc-QuaTang,  DƯƠNG BẢO   PHÚC ,74,2,12500000,0,25000000,18000000,1100000,4.4,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1351,12/03/2025,Q1-2025,Hà Nội,TikTok Shop,DJ-NhanKimCuong-18K,ĐINH  mai   yến  ,39,1,36500000,730000,35770000,24820000,1820000,3.8,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1352,08/04/2025,Q2-2025,Đà Nẵng,TikTok Shop,DJ-TrangSucBac-GenZ,  ngô   minh  HƯNG ,69,1,2850000,0,2850000,1650000,100000,4.4,Đã hủy,Khách mua trang sức cưới đặt trước
+TPON14-1353,02/05/2025,Q2-2025,TP.HCM,TikTok Shop,DJ-NhanKimCuong-18K,  hoàng   tuấn  KIỆT ,30,1,36500000,730000,35770000,24820000,2140000,4.9,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1354, 2025-06-25 ,Q2-2025,Cần Thơ,Website Chính thức,DJ-TrangSucBac-GenZ,  đặng   phương  KIỆT ,212,3,2850000,170000,8380000,4960000,350000,4.6,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1355, 18/07/2025 ,Q3-2025,TP.HCM,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,  PHẠM KHÁNH   TRANG ,83,2,2850000,0,5700000,3310000,210000,4.4,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1356, 10/08/2025 ,Q3-2025,Đà Nẵng,TikTok Shop,DJ-NhanKimCuong-18K,  PHAN MINH   CHÂU ,35,1,36500000,1820000,34680000,24820000,1220000,3.7,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1357,15/09/2025,Q3-2025,Hải Phòng,Shopee Mall,DJ-NhanKimCuong-18K,  NGÔ QUỐC   HÀ ,98,2,36500000,1460000,71540000,49640000,3730000,4.3,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1358,2025-10-10,Q4-2025,TP.HCM,Shopee Mall,DJ-TrangSucBac-GenZ,LÝ  văn   tùng  ,73,1,2850000,0,2850000,1650000,150000,3.6,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1359,11-17-2025,Q4-2025,Đà Nẵng,Website Chính thức,DJ-NhanKimCuong-18K, Bùi   PHƯƠNG  Sơn ,33,1,36500000,1820000,34680000,24820000,1570000,4.6,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1360,13/12/2025,Q4-2025,TP.HCM,Website Chính thức,DJ-TrangSucBac-GenZ,ĐẶNG  thu   trang  ,134,2,2850000,280000,5420000,3310000,230000,4.5,Đã hủy,Quà tặng doanh nghiệp khắc logo
+TPON14-1361,2025-01-07,Q1-2025,TP.HCM,Shopee Mall,DJ-TrangSucBac-GenZ, Hoàng   VĂN  Sơn ,91,2,2850000,280000,5420000,3310000,320000,4.0,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1362,02-06-2025,Q1-2025,Hải Phòng,Website Chính thức,DJ-NhanKimCuong-18K,VÕ  bảo   đạt  ,75,1,36500000,730000,35770000,24820000,1950000,4.2,Hoàn trả,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1363,03-05-2025,Q1-2025,Hà Nội,Cửa hàng Flagship,DJ-TrangSucVang24K, Phan   TUẤN  Long ,176,3,18900000,2840000,53860000,43090000,2590000,4.2,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1364,04-17-2025,Q2-2025,Hải Phòng,Cửa hàng Flagship,DJ-TrangSucVang24K,  trịnh   đức  THẢO ,55,1,18900000,0,18900000,14360000,1130000,4.2,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1365,2025-05-08,Q2-2025,Cần Thơ,TikTok Shop,DJ-NhanKimCuong-18K,TRỊNH  hoàng   tuấn  ,58,2,36500000,0,73000000,49640000,4170000,3.8,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1366,2025-06-11,Q2-2025,Đà Nẵng,Website Chính thức,DJ-NhanKimCuong-18K,  LÊ VĂN   TÙNG ,45,1,36500000,730000,35770000,24820000,1080000,4.5,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1367,2025-07-12,Q3-2025,Đà Nẵng,TikTok Shop,DJ-TrangSucVang24K,  NGUYỄN THANH   LONG ,111,2,18900000,760000,37040000,28730000,1240000,4.3,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1368,08-01-2025,Q3-2025,Hà Nội,Website Chính thức,DJ-KimBaoPhuc-QuaTang,NGUYỄN  bảo   chi  ,270,4,12500000,2500000,47500000,36000000,1810000,4.2,Hoàn trả,Khách mua trang sức cưới đặt trước
+TPON14-1369,09-04-2025,Q3-2025,TP.HCM,TikTok Shop,DJ-KimBaoPhuc-QuaTang,  ĐINH THU   KIỆT ,49,1,12500000,620000,11880000,9000000,550000,4.5,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1370,2025-10-18,Q4-2025,TP.HCM,Cửa hàng Flagship,DJ-TrangSucBac-GenZ,  DƯƠNG PHƯƠNG   LINH ,61,1,2850000,0,2850000,1650000,150000,3.6,Hoàn trả,Khách mua trang sức cưới đặt trước
+TPON14-1371,22/11/2025,Q4-2025,Hà Nội,TikTok Shop,DJ-NhanKimCuong-18K, Đỗ   ĐỨC  Ngân ,64,2,36500000,3650000,69350000,49640000,2370000,4.1,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1372, 2025-12-25 ,Q4-2025,Hải Phòng,Shopee Mall,DJ-KimBaoPhuc-QuaTang,VŨ  văn   chi  ,59,1,12500000,250000,12250000,9000000,570000,3.8,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1373,20/01/2025,Q1-2025,Đà Nẵng,Cửa hàng Flagship,DJ-NhanKimCuong-18K,  LÊ PHƯƠNG   HUYỀN ,54,1,36500000,0,36500000,24820000,2170000,4.9,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1374, 04/02/2025 ,Q1-2025,Hải Phòng,Shopee Mall,DJ-NhanKimCuong-18K,DƯƠNG  ngọc   hà  ,81,2,36500000,3650000,69350000,49640000,2170000,3.8,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1375,09/03/2025,Q1-2025,TP.HCM,Website Chính thức,DJ-TrangSucBac-GenZ,ĐẶNG  hoàng   quân  ,145,3,2850000,430000,8120000,4960000,310000,4.8,Hoàn trả,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1376,04-22-2025,Q2-2025,Đà Nẵng,Shopee Mall,DJ-TrangSucVang24K, Hồ   THỊ  Huyền ,223,3,18900000,2840000,53860000,43090000,2890000,4.8,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1377,05/05/2025,Q2-2025,TP.HCM,Cửa hàng Flagship,DJ-TrangSucBac-GenZ, Bùi   HẢI  Khoa ,50,1,2850000,0,2850000,1650000,130000,4.1,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1378,2025-06-02,Q2-2025,Hải Phòng,Shopee Mall,DJ-KimBaoPhuc-QuaTang, Bùi   ANH  Hà ,121,2,12500000,500000,24500000,18000000,930000,4.3,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1379,19/07/2025,Q3-2025,Đà Nẵng,Website Chính thức,DJ-TrangSucVang24K,TRỊNH  bảo   tùng  ,76,2,18900000,1890000,35910000,28730000,2070000,4.7,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1380,16/08/2025,Q3-2025,Đà Nẵng,Shopee Mall,DJ-TrangSucVang24K, Vũ   QUỐC  Tuấn ,144,3,18900000,2840000,53860000,43090000,1900000,4.3,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1381,2025-09-20,Q3-2025,Hải Phòng,Cửa hàng Flagship,DJ-TrangSucVang24K, Bùi   MAI  Yến ,255,4,18900000,0,75600000,57460000,2380000,4.2,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1382,01/10/2025,Q4-2025,Hải Phòng,TikTok Shop,DJ-TrangSucVang24K,  hoàng   hoàng  NAM ,146,4,18900000,3780000,71820000,57460000,2610000,4.6,Hoàn trả,Khách mua trang sức cưới đặt trước
+TPON14-1383,11-26-2025,Q4-2025,Đà Nẵng,Shopee Mall,DJ-NhanKimCuong-18K,VÕ  khánh   linh  ,197,3,36500000,2190000,107310000,74460000,4070000,4.5,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1384, 2025-12-27 ,Q4-2025,Hà Nội,TikTok Shop,DJ-TrangSucVang24K,  ĐẶNG TUẤN   GIANG ,59,1,18900000,940000,17960000,14360000,460000,5.0,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1385,22/01/2025,Q1-2025,Cần Thơ,Shopee Mall,DJ-TrangSucVang24K,VÕ  gia   thảo  ,64,2,18900000,760000,37040000,28730000,1060000,3.9,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1386, 2025-02-13 ,Q1-2025,Hà Nội,Shopee Mall,DJ-TrangSucVang24K,TRẦN  minh   ngân  ,28,1,18900000,0,18900000,14360000,1050000,3.8,Hoàn thành,Quà tặng doanh nghiệp khắc logo
+TPON14-1387, 03-09-2025 ,Q1-2025,Hải Phòng,Shopee Mall,DJ-TrangSucBac-GenZ,  VŨ TUẤN   SƠN ,149,2,2850000,110000,5590000,3310000,180000,3.8,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1388, 2025-04-08 ,Q2-2025,TP.HCM,Website Chính thức,DJ-KimBaoPhuc-QuaTang, Vũ   PHƯƠNG  Phúc ,70,1,12500000,0,12500000,9000000,620000,4.7,Đã hủy,Quà tặng doanh nghiệp khắc logo
+TPON14-1389,2025-05-07,Q2-2025,TP.HCM,Shopee Mall,DJ-KimBaoPhuc-QuaTang,  trần   văn  PHÚC ,142,2,12500000,0,25000000,18000000,1020000,4.7,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1390,2025-06-10,Q2-2025,Cần Thơ,TikTok Shop,DJ-TrangSucBac-GenZ, Võ   NGỌC  Long ,374,5,2850000,710000,13540000,8260000,580000,3.6,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1391,07-26-2025,Q3-2025,TP.HCM,TikTok Shop,DJ-KimBaoPhuc-QuaTang,  ngô   gia  NAM ,46,1,12500000,250000,12250000,9000000,730000,4.6,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1392,2025-08-18,Q3-2025,Hà Nội,Shopee Mall,DJ-KimBaoPhuc-QuaTang,  HỒ THỊ   TRANG ,63,2,12500000,500000,24500000,18000000,960000,4.6,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1393, 09-08-2025 ,Q3-2025,Hà Nội,Cửa hàng Flagship,DJ-NhanKimCuong-18K, Lý   THỊ  Mai ,37,1,36500000,730000,35770000,24820000,1990000,3.7,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1394, 10-03-2025 ,Q4-2025,Cần Thơ,Shopee Mall,DJ-NhanKimCuong-18K,  PHẠM THU   LINH ,250,4,36500000,0,146000000,99280000,5560000,4.2,Đã hủy,Quà tặng doanh nghiệp khắc logo
+TPON14-1395,2025-11-18,Q4-2025,TP.HCM,Cửa hàng Flagship,DJ-KimBaoPhuc-QuaTang,ĐINH  phương   bình  ,45,1,12500000,620000,11880000,9000000,670000,4.1,Hoàn thành,Khách mua trang sức cưới đặt trước
+TPON14-1396,14/12/2025,Q4-2025,Cần Thơ,Shopee Mall,DJ-TrangSucVang24K, Ngô   HOÀNG  Long ,145,3,18900000,0,56700000,43090000,1670000,4.6,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1397,2025-01-01,Q1-2025,Đà Nẵng,Cửa hàng Flagship,DJ-TrangSucBac-GenZ, Đinh   MAI  Sơn ,215,4,2850000,0,11400000,6610000,430000,4.4,Hoàn thành,Đóng hộp quà cao cấp mùa lễ Tết
+TPON14-1398,06/02/2025,Q1-2025,Hải Phòng,Cửa hàng Flagship,DJ-NhanKimCuong-18K,  BÙI GIA   HƯNG ,209,4,36500000,2920000,143080000,99280000,5320000,4.0,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo
+TPON14-1399, 07/03/2025 ,Q1-2025,Hà Nội,Cửa hàng Flagship,DJ-TrangSucVang24K,  VÕ PHƯƠNG   HƯNG ,71,1,18900000,0,18900000,14360000,770000,3.8,Đã hủy,Quà tặng doanh nghiệp khắc logo
+TPON14-1400, 04-01-2025 ,Q2-2025,Đà Nẵng,Shopee Mall,DJ-KimBaoPhuc-QuaTang, Vũ   VĂN  Đạt ,116,2,12500000,0,25000000,18000000,1280000,4.2,Hoàn thành,Kiểm định kim cương GIA kèm giấy đảm bảo

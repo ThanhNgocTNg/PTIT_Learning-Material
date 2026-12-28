@@ -1,0 +1,381 @@
+﻿Record_ID,Order_Date,Quarter,Region,Sales_Channel,Product_Category,Customer_Name,Stock_On_Hand_Units,Quantity,Unit_Price_VND,Discount_VND,Net_Revenue_VND,COGS_VND,Marketing_Cost_VND,Customer_Rating_5,Order_Status,Pharmacist_Note
+PHAR02-1191,2025-09-09,Q3-2025,Cần Thơ,Nhà thuốc trực tiếp,Thực phẩm chức năng,Đỗ Phương Hùng,126,2,340000,0,680000,394000,46000,3.8,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1188,2025-04-08,Q2-2025,Hải Phòng,Nhà thuốc trực tiếp,Thuốc không kê đơn OTC,Phan Hoàng Huyền,232,1,65000,9750,55250,40000,3000,4.2,hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1072,2025-07-03,Q3-2025,Đà Nẵng,Website Pharmacity,Vitamin & Tăng đề kháng,Bùi Khánh An,75,1,185000,0,185000,104000,12000,4.5,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1241,2025-03-11,Q1-2025,Hải Phòng,Hotline Giao nhanh,Thực phẩm chức năng,Võ Thị Hà,152,1,340000,15000,325000,197000,17000,4.2,hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1152,2025-10-07,Q4-2025,Hải Phòng,Website Pharmacity,Vitamin & Tăng đề kháng,Đỗ Gia Hưng,226,3,185000,0,555000,311000,27000,4.2,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1069,2025-06-11,Q2-2025,Đà Nẵng,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Trần Khánh Phúc,163,1,420000,15000,405000,231000,21000,4.9,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1064,2025-11-03,Q4-2025,Đà Nẵng,Nhà thuốc trực tiếp,Thuốc không kê đơn OTC,Phạm Phương Thảo,35,2,65000,0,130000,81000,10000,4.0,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1117,2025-06-04,Q2-2025,Cần Thơ,App Pharmacity,Thiết bị y tế cá nhân,Ngô Thu Châu,87,2,290000,15000,565000,371000,39000,4.5,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1239,2025-10-17,Q4-2025,Hà Nội,Website Pharmacity,Thuốc không kê đơn OTC,Phan Khánh Long,197,1,65000,9750,55250,40000,4000,4.9,hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1192,2025-05-04,Q2-2025,Hải Phòng,Website Pharmacity,Thuốc không kê đơn OTC,Bùi Minh Ngân,29,3,65000,15000,180000,121000,15000,4.0,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1354,2025-09-27,Q3-2025,Đà Nẵng,Website Pharmacity,Dược mỹ phẩm chăm sóc da,Lý Quốc Huyền,214,1,420000,0,420000,231000,41000,4.3,hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1230,2025-11-02,Q4-2025,Cần Thơ,Nhà thuốc trực tiếp,Thuốc không kê đơn OTC,Huỳnh Ngọc Long,165,4,65000,25000,235000,161000,19000,4.3,Hoàn trả,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1015,2025-09-11,Q3-2025,TP.HCM,Nhà thuốc trực tiếp,Thiết bị y tế cá nhân,Đỗ Bảo Trang,169,4,290000,0,1160000,742000,85000,4.3,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1236,2025-02-09,Q1-2025,Cần Thơ,App Pharmacity,Thiết bị y tế cá nhân,Trần Phương Linh,197,4,290000,0,1160000,742000,100000,3.9,hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1263,2025-09-13,Q3-2025,Hải Phòng,App Pharmacity,Thiết bị y tế cá nhân,Huỳnh Ngọc Mai,28,1,290000,0,290000,186000,13000,4.5,hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1355,2025-07-22,Q3-2025,Đà Nẵng,App Pharmacity,Thuốc không kê đơn OTC,Ngô Hoàng Hưng,108,1,65000,0,65000,40000,4000,4.8,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1176,2025-07-14,Q3-2025,Đà Nẵng,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Võ Phương Hà,233,1,420000,0,420000,231000,27000,3.8,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1066,2025-10-14,Q4-2025,Hải Phòng,Hotline Giao nhanh,Thuốc không kê đơn OTC,Ngô Khánh Khoa,216,2,65000,0,130000,81000,9000,4.1,Đã hủy,Cần bổ sung tồn kho chi nhánh
+PHAR02-1099,2025-08-08,Q3-2025,Hải Phòng,Website Pharmacity,Thuốc không kê đơn OTC,Lê Hoàng Linh,210,4,65000,15000,245000,161000,13000,4.6,hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1305,2025-05-07,Q2-2025,Đà Nẵng,Website Pharmacity,Thực phẩm chức năng,Ngô Khánh Sơn,26,-2,340000,0,0,0,0,4.7,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1340,2025-02-21,Q1-2025,TP.HCM,Website Pharmacity,Thuốc không kê đơn OTC,Hoàng Bảo An,15,1,65000,9750,55250,40000,3000,4.0,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1303,2025-11-04,Q4-2025,Cần Thơ,Website Pharmacity,Vitamin & Tăng đề kháng,Đặng Bảo Long,37,2,185000,15000,355000,207000,14000,4.8,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1362,2025-04-19,Q2-2025,Đà Nẵng,App Pharmacity,Dược mỹ phẩm chăm sóc da,Lý Thu Long,30,3,420000,15000,1245000,693000,112000,4.4,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1183,2025-05-27,Q2-2025,Hải Phòng,Nhà thuốc trực tiếp,Thuốc không kê đơn OTC,Võ Khánh Ngân,165,3,65000,0,195000,121000,15000,4.8,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1068,2025-11-21,Q4-2025,TP.HCM,Hotline Giao nhanh,Vitamin & Tăng đề kháng,Đỗ Ngọc Hà,206,3,185000,25000,530000,311000,52000,4.5,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1120,2025-09-15,Q3-2025,TP.HCM,Hotline Giao nhanh,Thực phẩm chức năng,Phạm Thu Giang,107,4,340000,0,1360000,789000,73000,4.0,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1199,2025-12-28,Q4-2025,Hà Nội,Website Pharmacity,Thực phẩm chức năng,Đỗ Minh Châu,104,4,340000,0,1360000,789000,107000,4.2,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1235,2025-11-14,Q4-2025,Cần Thơ,App Pharmacity,Thiết bị y tế cá nhân,Đỗ Thanh Sơn,18,1,290000,0,290000,186000,18000,4.7,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1147,2025-07-09,Q3-2025,Đà Nẵng,Hotline Giao nhanh,Thực phẩm chức năng,Phạm Phương Giang,70,1,340000,25000,315000,197000,14000,4.8,hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1194,2025-06-21,Q2-2025,Đà Nẵng,Hotline Giao nhanh,Thực phẩm chức năng,Hoàng Anh Thảo,145,3,340000,25000,995000,592000,67000,3.8,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1133,2025-07-04,Q3-2025,Hà Nội,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Lý Anh Ngân,212,2,420000,0,840000,462000,51000,4.3,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1200,2025-04-04,Q2-2025,Hà Nội,App Pharmacity,Vitamin & Tăng đề kháng,Phạm Minh Linh,107,4,185000,0,740000,414000,68000,4.9,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1067,2025-12-19,Q4-2025,Hải Phòng,Hotline Giao nhanh,Thiết bị y tế cá nhân,Trần Thanh Quân,225,4,290000,25000,1135000,742000,75000,4.9,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1262,2025-10-27,Q4-2025,Hà Nội,Nhà thuốc trực tiếp,Thuốc không kê đơn OTC,Hồ Thanh Châu,179,2,65000,19500,110500,81000,10000,4.5,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1334,2025-03-15,Q1-2025,Đà Nẵng,Hotline Giao nhanh,Thuốc không kê đơn OTC,Lê Gia Tùng,169,2,65000,0,130000,81000,11000,4.7,Đã hủy,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1359,2025-12-08,Q4-2025,Hà Nội,Hotline Giao nhanh,Thiết bị y tế cá nhân,Vũ Minh Quân,117,2,290000,0,580000,371000,43000,4.0,hoàn thành,Khách thành viên P-Xu
+PHAR02-1228,2025-04-11,Q2-2025,Đà Nẵng,App Pharmacity,Vitamin & Tăng đề kháng,Nguyễn Văn Vy,124,1,185000,15000,170000,104000,8000,3.9,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1011,2025-05-09,Q2-2025,Hà Nội,App Pharmacity,Thực phẩm chức năng,Ngô Thu Dũng,121,4,340000,15000,1345000,789000,130000,4.5,Hoàn trả,Giao nhanh 2H nội thành
+PHAR02-1016,2025-10-27,Q4-2025,TP.HCM,Website Pharmacity,Vitamin & Tăng đề kháng,Lê Hải Hưng,83,1,185000,0,185000,104000,16000,3.9,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1273,2025-07-27,Q3-2025,Cần Thơ,Hotline Giao nhanh,Dược mỹ phẩm chăm sóc da,Lê Đức Huyền,75,1,420000,0,420000,231000,34000,4.2,Hoàn trả,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1028,2025-10-06,Q4-2025,Hải Phòng,Nhà thuốc trực tiếp,Thiết bị y tế cá nhân,Phan Hoàng Phúc,183,3,290000,25000,845000,557000,40000,4.6,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1233,2025-11-10,Q4-2025,Hà Nội,Hotline Giao nhanh,Thiết bị y tế cá nhân,Phạm Khánh Sơn,218,1,290000,25000,265000,186000,11000,3.9,hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1142,2025-06-02,Q2-2025,Cần Thơ,Website Pharmacity,Vitamin & Tăng đề kháng,Bùi Minh Thảo,78,1,185000,25000,160000,104000,15000,4.9,Đã hủy,Dược sĩ đã tư vấn liều dùng
+PHAR02-1158,2025-10-14,Q4-2025,Đà Nẵng,Nhà thuốc trực tiếp,Thuốc không kê đơn OTC,Lê Bảo Long,187,2,65000,0,130000,81000,13000,4.5,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1009,2025-12-19,Q4-2025,Hà Nội,App Pharmacity,Vitamin & Tăng đề kháng,Phan Ngọc Huyền,80,1,185000,25000,160000,104000,6000,4.2,Hoàn trả,Dược sĩ đã tư vấn liều dùng
+PHAR02-1187,2025-08-14,Q3-2025,Cần Thơ,Website Pharmacity,Vitamin & Tăng đề kháng,Huỳnh Minh Vy,45,4,185000,0,740000,414000,62000,5.0,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1299,2025-07-21,Q3-2025,Cần Thơ,Nhà thuốc trực tiếp,Vitamin & Tăng đề kháng,Phạm Gia Trang,249,2,185000,0,370000,207000,30000,4.6,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1360,2025-07-16,Q3-2025,Hà Nội,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Hồ Gia Quân,190,4,420000,0,1680000,924000,69000,4.3,hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1045,2025-12-23,Q4-2025,Hà Nội,App Pharmacity,Vitamin & Tăng đề kháng,Lê Thu Tùng,99,2,185000,25000,345000,207000,16000,4.5,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1318,2025-02-14,Q1-2025,Hà Nội,App Pharmacity,Thuốc không kê đơn OTC,Võ Đức Tùng,171,1,65000,0,65000,40000,5000,4.3,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1156,2025-03-18,Q1-2025,TP.HCM,Hotline Giao nhanh,Thuốc không kê đơn OTC,Vũ Văn Trang,86,1,65000,9750,55250,40000,3000,4.4,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1197,2025-10-15,Q4-2025,Đà Nẵng,Website Pharmacity,Thực phẩm chức năng,Dương Thị Châu,220,2,340000,25000,655000,394000,51000,5.0,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1046,2025-04-21,Q2-2025,Cần Thơ,Hotline Giao nhanh,Thiết bị y tế cá nhân,Đỗ Thanh Tùng,240,3,290000,0,870000,557000,56000,3.9,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1358,2025-08-07,Q3-2025,Hải Phòng,Website Pharmacity,Vitamin & Tăng đề kháng,Phan Ngọc Huyền,54,2,185000,0,370000,207000,28000,3.9,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1264,2025-09-02,Q3-2025,Cần Thơ,App Pharmacity,Thuốc không kê đơn OTC,Lê Phương Thảo,212,3,65000,25000,170000,121000,8000,4.6,Đã hủy,Giao nhanh 2H nội thành
+PHAR02-1052,2025-10-08,Q4-2025,Hải Phòng,App Pharmacity,Thiết bị y tế cá nhân,Ngô Khánh Khoa,183,3,290000,25000,845000,557000,73000,4.6,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1252,2025-07-15,Q3-2025,Hải Phòng,Website Pharmacity,Dược mỹ phẩm chăm sóc da,Võ Thu An,83,4,420000,0,1680000,924000,71000,3.9,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1027,2025-01-17,Q1-2025,Hải Phòng,Nhà thuốc trực tiếp,Vitamin & Tăng đề kháng,Lý Đức Tùng,70,2,185000,0,370000,207000,24000,4.1,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1146,2025-08-02,Q3-2025,TP.HCM,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Đỗ Ngọc Sơn,169,4,420000,15000,1665000,924000,80000,4.7,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1130,2025-06-24,Q2-2025,Hà Nội,Hotline Giao nhanh,Thiết bị y tế cá nhân,Huỳnh Gia Lan,115,1,290000,0,290000,186000,15000,4.8,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1272,2025-08-19,Q3-2025,Hà Nội,Nhà thuốc trực tiếp,Thực phẩm chức năng,Nguyễn Hải Hưng,157,3,340000,0,1020000,592000,97000,4.6,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1101,2025-04-04,Q2-2025,Hà Nội,Nhà thuốc trực tiếp,Thuốc không kê đơn OTC,Lê Anh Khoa,180,3,65000,25000,170000,121000,10000,4.7,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1350,2025-05-22,Q2-2025,Hải Phòng,Website Pharmacity,Thực phẩm chức năng,Phan Thị Bình,222,4,340000,15000,1345000,789000,73000,4.6,hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1361,2025-05-24,Q2-2025,Cần Thơ,Hotline Giao nhanh,Dược mỹ phẩm chăm sóc da,Ngô Đức Hùng,45,1,420000,0,420000,231000,36000,3.8,Đã hủy,Khách thành viên P-Xu
+PHAR02-1090,2025-01-20,Q1-2025,Đà Nẵng,Nhà thuốc trực tiếp,Vitamin & Tăng đề kháng,Phan Thị Mai,155,4,185000,0,740000,414000,50000,4.5,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1180,2025-01-20,Q1-2025,TP.HCM,Hotline Giao nhanh,Vitamin & Tăng đề kháng,Đặng Ngọc Phúc,232,2,185000,25000,345000,207000,23000,4.7,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1014,2025-06-20,Q2-2025,Hải Phòng,Nhà thuốc trực tiếp,Thực phẩm chức năng,Bùi Quốc Quân,151,1,340000,25000,315000,197000,18000,3.9,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1323,2025-01-18,Q1-2025,Cần Thơ,Hotline Giao nhanh,Thực phẩm chức năng,Nguyễn Quốc Vy,19,4,340000,25000,1335000,789000,94000,4.4,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1246,2025-09-22,Q3-2025,Hà Nội,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Trần Phương Tùng,21,4,420000,0,1680000,924000,131000,4.8,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1223,2025-01-07,Q1-2025,TP.HCM,Hotline Giao nhanh,Thuốc không kê đơn OTC,Hoàng Thị Long,122,3,65000,0,195000,121000,14000,4.1,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1139,2025-11-24,Q4-2025,TP.HCM,Nhà thuốc trực tiếp,Thực phẩm chức năng,Lý Hoàng Khoa,243,2,340000,0,680000,394000,34000,4.4,Hoàn trả,Dược sĩ đã tư vấn liều dùng
+PHAR02-1356,2025-11-19,Q4-2025,Đà Nẵng,App Pharmacity,Vitamin & Tăng đề kháng,Dương Thu Phúc,108,4,185000,15000,725000,414000,68000,3.9,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1249,2025-11-25,Q4-2025,Cần Thơ,App Pharmacity,Thuốc không kê đơn OTC,Dương Đức Phúc,125,1,65000,0,65000,40000,6000,4.9,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1339,2025-09-12,Q3-2025,Hà Nội,Hotline Giao nhanh,Thiết bị y tế cá nhân,Bùi Hoàng Linh,86,2,290000,0,580000,371000,55000,4.6,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1275,2025-03-12,Q1-2025,TP.HCM,App Pharmacity,Thuốc không kê đơn OTC,Dương Phương Dũng,39,4,65000,25000,235000,161000,23000,4.9,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1053,2025-06-25,Q2-2025,Hà Nội,Website Pharmacity,Thực phẩm chức năng,Ngô Bảo Yến,42,1,340000,25000,315000,197000,26000,4.1,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1293,2025-08-25,Q3-2025,Hà Nội,App Pharmacity,Thiết bị y tế cá nhân,Lê Anh Sơn,28,4,290000,15000,1145000,742000,61000,4.0,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1010,2025-03-06,Q1-2025,Hà Nội,App Pharmacity,Thiết bị y tế cá nhân,Bùi Phương Bình,42,1,290000,25000,265000,186000,20000,3.9,Hoàn trả,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1292,2025-01-16,Q1-2025,TP.HCM,App Pharmacity,Thực phẩm chức năng,Võ Hoàng Bình,108,1,340000,0,340000,197000,30000,4.3,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1278,2025-07-28,Q3-2025,Cần Thơ,Website Pharmacity,Thực phẩm chức năng,Bùi Hải Sơn,71,2,340000,0,680000,394000,29000,3.9,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1195,2025-03-02,Q1-2025,Đà Nẵng,App Pharmacity,Dược mỹ phẩm chăm sóc da,Trần Anh Tuấn,106,2,420000,15000,825000,462000,70000,4.0,Hoàn trả,Khách thành viên P-Xu
+PHAR02-1291,2025-10-15,Q4-2025,Hải Phòng,Hotline Giao nhanh,Dược mỹ phẩm chăm sóc da,Dương Thanh Trang,35,3,420000,25000,1235000,693000,97000,3.8,hoàn thành,Khách thành viên P-Xu
+PHAR02-1119,2025-11-11,Q4-2025,Hà Nội,Nhà thuốc trực tiếp,Thiết bị y tế cá nhân,Phan Minh Ngân,165,2,290000,15000,565000,371000,25000,4.7,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1091,2025-02-01,Q1-2025,Hải Phòng,Website Pharmacity,Thực phẩm chức năng,Huỳnh Gia Dũng,33,3,340000,25000,995000,592000,44000,4.0,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1221,2025-07-18,Q3-2025,Cần Thơ,Nhà thuốc trực tiếp,Thiết bị y tế cá nhân,Hoàng Gia Yến,20,1,290000,0,290000,186000,22000,4.9,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1248,2025-09-08,Q3-2025,Hà Nội,Nhà thuốc trực tiếp,Vitamin & Tăng đề kháng,Huỳnh Minh Hùng,162,4,185000,0,740000,414000,56000,4.5,hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1067,2025-12-19,Q4-2025,Hải Phòng,Hotline Giao nhanh,Thiết bị y tế cá nhân,Trần Thanh Quân,225,4,290000,25000,1135000,742000,75000,4.9,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1062,2025-03-06,Q1-2025,Đà Nẵng,Website Pharmacity,Thiết bị y tế cá nhân,Lê Ngọc Phúc,135,3,290000,0,870000,557000,78000,4.4,hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1242,2025-12-25,Q4-2025,Hải Phòng,Nhà thuốc trực tiếp,Thiết bị y tế cá nhân,Hoàng Thị Thảo,216,3,290000,0,870000,557000,54000,4.1,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1255,2025-03-05,Q1-2025,Đà Nẵng,Hotline Giao nhanh,Vitamin & Tăng đề kháng,Ngô Đức Dũng,48,1,185000,15000,170000,104000,12000,4.9,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1054,2025-03-02,Q1-2025,Cần Thơ,App Pharmacity,Thực phẩm chức năng,Hồ Thu Sơn,234,2,340000,0,680000,394000,64000,4.3,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1212,2025-06-14,Q2-2025,Cần Thơ,App Pharmacity,Thực phẩm chức năng,Bùi Ngọc Bình,73,1,340000,15000,325000,197000,13000,4.2,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1043,2025-08-16,Q3-2025,TP.HCM,App Pharmacity,Thiết bị y tế cá nhân,Phan Thị Quân,48,4,290000,0,1160000,742000,97000,4.2,hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1063,2025-12-01,Q4-2025,Đà Nẵng,Website Pharmacity,Thiết bị y tế cá nhân,Phan Anh Quân,198,2,290000,25000,555000,371000,28000,4.0,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1250,2025-02-26,Q1-2025,TP.HCM,Nhà thuốc trực tiếp,Vitamin & Tăng đề kháng,Huỳnh Anh Khoa,32,4,185000,0,740000,414000,67000,5.0,hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1045,2025-12-23,Q4-2025,Hà Nội,App Pharmacity,Vitamin & Tăng đề kháng,Lê Thu Tùng,99,2,185000,25000,345000,207000,16000,4.5,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1128,2025-10-11,Q4-2025,Hải Phòng,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Trần Ngọc Châu,178,3,420000,15000,1245000,693000,80000,3.9,Đã hủy,Dược sĩ đã tư vấn liều dùng
+PHAR02-1314,2025-08-06,Q3-2025,TP.HCM,Nhà thuốc trực tiếp,Vitamin & Tăng đề kháng,Huỳnh Bảo Bình,22,2,185000,15000,355000,207000,20000,4.9,Đã hủy,Dược sĩ đã tư vấn liều dùng
+PHAR02-1351,2025-04-22,Q2-2025,Cần Thơ,App Pharmacity,Thực phẩm chức năng,Phan Bảo Tuấn,50,3,340000,25000,995000,592000,80000,3.9,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1070,2025-08-28,Q3-2025,Hải Phòng,App Pharmacity,Thực phẩm chức năng,Huỳnh Ngọc Bình,92,3,340000,15000,1005000,592000,73000,5.0,Hoàn trả,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1078,2025-06-03,Q2-2025,Hải Phòng,Nhà thuốc trực tiếp,Thiết bị y tế cá nhân,Phạm Khánh Ngân,215,4,290000,0,1160000,742000,80000,3.9,hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1018,2025-05-09,Q2-2025,Đà Nẵng,Hotline Giao nhanh,Dược mỹ phẩm chăm sóc da,Huỳnh Quốc Giang,127,3,420000,0,1260000,693000,59000,4.6,Đã hủy,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1276,2025-09-20,Q3-2025,Đà Nẵng,Hotline Giao nhanh,Vitamin & Tăng đề kháng,Vũ Quốc Bình,71,3,185000,25000,530000,311000,22000,3.9,Đã hủy,Dược sĩ đã tư vấn liều dùng
+PHAR02-1104,2025-08-02,Q3-2025,Đà Nẵng,Hotline Giao nhanh,Vitamin & Tăng đề kháng,Lý Hoàng Vy,164,3,185000,0,555000,311000,23000,4.6,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1189,2025-07-04,Q3-2025,Cần Thơ,Nhà thuốc trực tiếp,Thực phẩm chức năng,Bùi Hải Tùng,138,4,340000,25000,1335000,789000,115000,4.6,hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1114,2025-08-21,Q3-2025,Hà Nội,Hotline Giao nhanh,Vitamin & Tăng đề kháng,Lý Thu Vy,179,4,185000,25000,715000,414000,37000,3.9,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1080,2025-12-09,Q4-2025,TP.HCM,Hotline Giao nhanh,Thuốc không kê đơn OTC,Nguyễn Gia Tùng,107,3,65000,0,195000,121000,12000,3.8,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1179,2025-04-01,Q2-2025,Cần Thơ,Nhà thuốc trực tiếp,Vitamin & Tăng đề kháng,Lê Hoàng Trang,44,1,185000,0,185000,104000,14000,4.1,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1024,2025-09-06,Q3-2025,Cần Thơ,Hotline Giao nhanh,Thuốc không kê đơn OTC,Đỗ Thanh Tùng,18,-2,65000,0,0,0,0,4.6,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1166,2025-01-10,Q1-2025,Cần Thơ,Hotline Giao nhanh,Thực phẩm chức năng,Huỳnh Quốc Long,82,3,340000,15000,1005000,592000,74000,3.8,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1283,2025-10-02,Q4-2025,Đà Nẵng,Website Pharmacity,Thiết bị y tế cá nhân,Hồ Anh An,162,2,290000,25000,555000,371000,33000,4.8,hoàn thành,Khách thành viên P-Xu
+PHAR02-1002,2025-07-18,Q3-2025,Hải Phòng,Website Pharmacity,Thuốc không kê đơn OTC,Bùi Ngọc Hưng,80,1,65000,9750,55250,40000,5000,4.8,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1218,2025-01-23,Q1-2025,Cần Thơ,Hotline Giao nhanh,Thiết bị y tế cá nhân,Phạm Quốc Hà,221,4,290000,0,1160000,742000,102000,3.9,hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1140,2025-10-26,Q4-2025,Cần Thơ,Hotline Giao nhanh,Vitamin & Tăng đề kháng,Nguyễn Hoàng Ngân,161,2,185000,0,370000,207000,20000,4.3,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1150,2025-06-26,Q2-2025,Đà Nẵng,Website Pharmacity,Thực phẩm chức năng,Lý Đức Hà,69,3,340000,0,1020000,592000,87000,4.8,hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1349,2025-02-05,Q1-2025,Hải Phòng,Nhà thuốc trực tiếp,Thiết bị y tế cá nhân,Bùi Hải Tùng,40,1,290000,0,290000,186000,20000,4.6,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1253,2025-08-17,Q3-2025,Hà Nội,Website Pharmacity,Thực phẩm chức năng,Lê Phương Nam,146,3,340000,15000,1005000,592000,88000,4.3,hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1032,2025-09-12,Q3-2025,Cần Thơ,Website Pharmacity,Vitamin & Tăng đề kháng,Bùi Anh Thảo,58,2,185000,0,370000,207000,16000,4.7,Đã hủy,Cần bổ sung tồn kho chi nhánh
+PHAR02-1331,2025-05-08,Q2-2025,Cần Thơ,Hotline Giao nhanh,Thuốc không kê đơn OTC,Vũ Hải Lan,202,2,65000,19500,110500,81000,6000,5.0,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1258,2025-07-11,Q3-2025,Hà Nội,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Đặng Văn Huyền,105,3,420000,25000,1235000,693000,60000,3.9,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1227,2025-11-11,Q4-2025,Hà Nội,App Pharmacity,Thuốc không kê đơn OTC,Nguyễn Thị Phúc,192,1,65000,0,65000,40000,5000,4.7,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1127,2025-01-19,Q1-2025,Cần Thơ,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Phan Ngọc Lan,199,3,420000,0,1260000,693000,124000,4.8,Đã hủy,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1311,2025-03-05,Q1-2025,TP.HCM,Website Pharmacity,Thuốc không kê đơn OTC,Huỳnh Khánh Bình,89,2,65000,19500,110500,81000,10000,3.8,Hoàn trả,Cần bổ sung tồn kho chi nhánh
+PHAR02-1121,2025-04-24,Q2-2025,Hà Nội,Hotline Giao nhanh,Thiết bị y tế cá nhân,Đỗ Phương Tùng,125,2,290000,25000,555000,371000,25000,4.5,hoàn thành,Khách thành viên P-Xu
+PHAR02-1059,2025-02-17,Q1-2025,Cần Thơ,App Pharmacity,Thiết bị y tế cá nhân,Trần Hải Huyền,73,4,290000,0,1160000,742000,86000,5.0,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1328,2025-09-02,Q3-2025,Cần Thơ,Website Pharmacity,Thực phẩm chức năng,Võ Hải Tuấn,145,2,340000,15000,665000,394000,39000,4.2,Hoàn trả,Dược sĩ đã tư vấn liều dùng
+PHAR02-1247,2025-11-18,Q4-2025,Cần Thơ,Hotline Giao nhanh,Dược mỹ phẩm chăm sóc da,Hoàng Quốc Bình,244,3,420000,15000,1245000,693000,109000,4.0,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1316,2025-01-27,Q1-2025,TP.HCM,Hotline Giao nhanh,Thuốc không kê đơn OTC,Nguyễn Thu Châu,206,4,65000,15000,245000,161000,14000,4.3,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1251,2025-05-22,Q2-2025,Cần Thơ,Nhà thuốc trực tiếp,Thực phẩm chức năng,Bùi Thanh Trang,106,4,340000,15000,1345000,789000,68000,4.6,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1134,2025-11-10,Q4-2025,TP.HCM,Website Pharmacity,Thiết bị y tế cá nhân,Ngô Ngọc Ngân,32,4,290000,25000,1135000,742000,90000,4.0,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1300,2025-09-24,Q3-2025,Cần Thơ,App Pharmacity,Thực phẩm chức năng,Lê Minh Trang,17,4,340000,25000,1335000,789000,74000,4.7,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1141,2025-09-18,Q3-2025,TP.HCM,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Huỳnh Khánh Bình,28,3,420000,0,1260000,693000,80000,4.5,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1021,2025-07-01,Q3-2025,Đà Nẵng,Nhà thuốc trực tiếp,Thiết bị y tế cá nhân,Phan Hải Phúc,217,1,290000,15000,275000,186000,26000,4.7,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1256,2025-06-11,Q2-2025,Đà Nẵng,App Pharmacity,Thực phẩm chức năng,Hoàng Gia Tùng,64,3,340000,0,1020000,592000,56000,4.7,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1055,2025-02-06,Q1-2025,TP.HCM,Hotline Giao nhanh,Thuốc không kê đơn OTC,Trần Thu Thảo,180,3,65000,0,195000,121000,16000,4.7,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1060,2025-07-07,Q3-2025,Đà Nẵng,Hotline Giao nhanh,Dược mỹ phẩm chăm sóc da,Hoàng Đức Bình,79,1,420000,0,420000,231000,19000,4.5,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1294,2025-01-20,Q1-2025,Đà Nẵng,Nhà thuốc trực tiếp,Vitamin & Tăng đề kháng,Hồ Minh Sơn,77,2,185000,15000,355000,207000,22000,3.9,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1155,2025-02-11,Q1-2025,Đà Nẵng,Website Pharmacity,Thuốc không kê đơn OTC,Đỗ Đức Hùng,158,0,65000,0,0,0,0,4.1,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1017,2025-12-13,Q4-2025,Cần Thơ,Hotline Giao nhanh,Dược mỹ phẩm chăm sóc da,Lê Khánh Mai,189,3,420000,0,1260000,693000,91000,4.3,Đã hủy,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1113,2025-01-25,Q1-2025,TP.HCM,Nhà thuốc trực tiếp,Thiết bị y tế cá nhân,Phạm Ngọc Phúc,238,2,290000,0,580000,371000,39000,4.9,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1206,2025-12-08,Q4-2025,Đà Nẵng,App Pharmacity,Thuốc không kê đơn OTC,Lý Hải Châu,149,1,65000,0,65000,40000,6000,4.5,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1220,2025-04-05,Q2-2025,Hà Nội,Website Pharmacity,Thiết bị y tế cá nhân,Hoàng Thu Long,19,1,290000,25000,265000,186000,19000,3.9,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1216,2025-12-11,Q4-2025,Hải Phòng,Hotline Giao nhanh,Thiết bị y tế cá nhân,Hồ Phương Huyền,89,2,290000,15000,565000,371000,54000,3.9,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1145,2025-04-03,Q2-2025,Đà Nẵng,Website Pharmacity,Thực phẩm chức năng,Phạm Văn Nam,95,3,340000,0,1020000,592000,73000,4.9,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1193,2025-01-10,Q1-2025,TP.HCM,App Pharmacity,Thực phẩm chức năng,Lê Bảo Phúc,162,3,340000,25000,995000,592000,64000,4.9,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1157,2025-04-08,Q2-2025,TP.HCM,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Võ Hoàng Vy,239,2,420000,15000,825000,462000,45000,4.5,hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1279,2025-11-26,Q4-2025,Đà Nẵng,App Pharmacity,Thuốc không kê đơn OTC,Đặng Thanh Châu,48,4,65000,0,260000,161000,26000,4.7,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1107,2025-02-25,Q1-2025,Đà Nẵng,App Pharmacity,Dược mỹ phẩm chăm sóc da,Hồ Phương Hà,175,3,420000,25000,1235000,693000,59000,4.5,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1306,2025-07-19,Q3-2025,TP.HCM,Nhà thuốc trực tiếp,Vitamin & Tăng đề kháng,Ngô Thị Quân,60,3,185000,0,555000,311000,45000,4.0,hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1030,2025-09-08,Q3-2025,Hải Phòng,Website Pharmacity,Thuốc không kê đơn OTC,Huỳnh Văn Linh,102,2,65000,15000,115000,81000,7000,4.8,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1277,2025-05-14,Q2-2025,Hà Nội,App Pharmacity,Thiết bị y tế cá nhân,Lý Ngọc Khoa,29,3,290000,0,870000,557000,44000,4.1,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1173,2025-09-27,Q3-2025,Hà Nội,App Pharmacity,Thiết bị y tế cá nhân,Bùi Đức Nam,119,4,290000,25000,1135000,742000,52000,4.9,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1297,2025-07-13,Q3-2025,TP.HCM,Hotline Giao nhanh,Dược mỹ phẩm chăm sóc da,Võ Văn Quân,213,1,420000,0,420000,231000,31000,5.0,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1338,2025-07-02,Q3-2025,Đà Nẵng,Website Pharmacity,Thuốc không kê đơn OTC,Hồ Thu Vy,81,3,65000,0,195000,121000,18000,3.9,Đã hủy,Dược sĩ đã tư vấn liều dùng
+PHAR02-1209,2025-07-22,Q3-2025,TP.HCM,Hotline Giao nhanh,Thiết bị y tế cá nhân,Hồ Thị Khoa,157,1,290000,0,290000,186000,22000,4.1,Hoàn trả,Cần bổ sung tồn kho chi nhánh
+PHAR02-1347,2025-04-26,Q2-2025,Hải Phòng,Nhà thuốc trực tiếp,Thiết bị y tế cá nhân,Trần Thu Mai,154,2,290000,0,580000,371000,56000,4.4,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1112,2025-10-07,Q4-2025,Cần Thơ,Hotline Giao nhanh,Dược mỹ phẩm chăm sóc da,Lý Văn Long,29,4,420000,15000,1665000,924000,98000,4.8,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1151,2025-07-21,Q3-2025,Đà Nẵng,Hotline Giao nhanh,Thực phẩm chức năng,Lê Thị Nam,41,3,340000,0,1020000,592000,91000,4.1,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1175,2025-04-19,Q2-2025,Hải Phòng,Hotline Giao nhanh,Dược mỹ phẩm chăm sóc da,Phan Phương Phúc,27,3,420000,0,1260000,693000,60000,3.9,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1033,2025-05-02,Q2-2025,Hải Phòng,Nhà thuốc trực tiếp,Thực phẩm chức năng,Ngô Gia Tuấn,100,2,340000,0,680000,394000,51000,4.4,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1174,2025-12-06,Q4-2025,Hà Nội,Hotline Giao nhanh,Thực phẩm chức năng,Vũ Ngọc Long,209,4,340000,15000,1345000,789000,81000,4.8,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1268,2025-06-26,Q2-2025,Cần Thơ,App Pharmacity,Thiết bị y tế cá nhân,Phạm Gia Quân,32,3,290000,0,870000,557000,53000,4.9,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1214,2025-01-25,Q1-2025,Cần Thơ,App Pharmacity,Thuốc không kê đơn OTC,Lý Thu Nam,128,1,65000,9750,55250,40000,3000,3.8,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1167,2025-06-17,Q2-2025,Cần Thơ,Website Pharmacity,Vitamin & Tăng đề kháng,Lê Quốc Nam,238,2,185000,0,370000,207000,26000,4.4,hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1041,2025-01-13,Q1-2025,TP.HCM,Nhà thuốc trực tiếp,Thực phẩm chức năng,Dương Quốc Dũng,48,3,340000,0,1020000,592000,69000,3.8,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1149,2025-03-01,Q1-2025,Hà Nội,Hotline Giao nhanh,Thiết bị y tế cá nhân,Đỗ Khánh Ngân,152,1,290000,15000,275000,186000,17000,4.0,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1148,2025-09-14,Q3-2025,Cần Thơ,App Pharmacity,Thuốc không kê đơn OTC,Lê Phương Hùng,160,4,65000,0,260000,161000,24000,4.4,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1081,2025-07-15,Q3-2025,TP.HCM,App Pharmacity,Dược mỹ phẩm chăm sóc da,Bùi Văn Hà,190,1,420000,15000,405000,231000,19000,4.0,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1357,2025-03-02,Q1-2025,Hải Phòng,Website Pharmacity,Dược mỹ phẩm chăm sóc da,Hoàng Minh Tùng,124,4,420000,15000,1665000,924000,149000,4.0,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1324,2025-03-25,Q1-2025,Hải Phòng,App Pharmacity,Thiết bị y tế cá nhân,Võ Văn Sơn,148,1,290000,15000,275000,186000,19000,4.8,hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1182,2025-05-24,Q2-2025,Hà Nội,Website Pharmacity,Thuốc không kê đơn OTC,Đặng Gia Tùng,136,1,65000,9750,55250,40000,5000,4.9,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1329,2025-08-20,Q3-2025,Hà Nội,App Pharmacity,Dược mỹ phẩm chăm sóc da,Trần Đức Phúc,183,4,420000,15000,1665000,924000,75000,4.0,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1037,2025-03-25,Q1-2025,Cần Thơ,Hotline Giao nhanh,Thuốc không kê đơn OTC,Vũ Anh Vy,22,2,65000,19500,110500,81000,8000,4.7,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1325,2025-06-18,Q2-2025,Hà Nội,Website Pharmacity,Thiết bị y tế cá nhân,Phan Văn Phúc,249,2,290000,0,580000,371000,43000,4.0,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1129,2025-02-13,Q1-2025,Hải Phòng,Nhà thuốc trực tiếp,Thực phẩm chức năng,Đặng Hải Yến,175,4,340000,15000,1345000,789000,68000,3.9,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1075,2025-12-14,Q4-2025,Đà Nẵng,App Pharmacity,Thực phẩm chức năng,Phạm Phương Hùng,98,2,340000,0,680000,394000,36000,4.1,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1138,2025-05-22,Q2-2025,Hải Phòng,App Pharmacity,Thuốc không kê đơn OTC,Lý Gia Trang,101,2,65000,0,130000,81000,10000,4.0,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1296,2025-05-18,Q2-2025,Đà Nẵng,Nhà thuốc trực tiếp,Thực phẩm chức năng,Đỗ Văn Châu,33,2,340000,15000,665000,394000,49000,3.8,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1089,2025-02-27,Q1-2025,Cần Thơ,Nhà thuốc trực tiếp,Thuốc không kê đơn OTC,Lý Hoàng Nam,153,2,65000,15000,115000,81000,5000,4.6,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1333,2025-12-09,Q4-2025,TP.HCM,Website Pharmacity,Thực phẩm chức năng,Đỗ Hoàng Giang,160,1,340000,0,340000,197000,16000,4.8,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1049,2025-10-07,Q4-2025,TP.HCM,App Pharmacity,Dược mỹ phẩm chăm sóc da,Vũ Thanh Hà,214,3,420000,25000,1235000,693000,92000,4.2,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1135,2025-03-19,Q1-2025,TP.HCM,App Pharmacity,Thiết bị y tế cá nhân,Võ Hoàng Trang,236,1,290000,15000,275000,186000,22000,4.1,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1161,2025-11-03,Q4-2025,Cần Thơ,Website Pharmacity,Thực phẩm chức năng,Lê Đức Trang,137,3,340000,15000,1005000,592000,53000,4.6,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1215,2025-12-21,Q4-2025,Hải Phòng,Nhà thuốc trực tiếp,Thuốc không kê đơn OTC,Đỗ Thu Thảo,201,2,65000,0,130000,81000,12000,4.2,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1163,2025-03-24,Q1-2025,Hà Nội,Website Pharmacity,Thiết bị y tế cá nhân,Dương Ngọc Thảo,243,4,290000,0,1160000,742000,102000,4.7,Hoàn trả,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1013,2025-12-28,Q4-2025,Hải Phòng,App Pharmacity,Vitamin & Tăng đề kháng,Nguyễn Đức Phúc,175,3,185000,0,555000,311000,48000,4.8,hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1335,2025-08-09,Q3-2025,Hải Phòng,Website Pharmacity,Thực phẩm chức năng,Phan Bảo Linh,150,4,340000,25000,1335000,789000,116000,4.7,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1127,2025-01-19,Q1-2025,Cần Thơ,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Phan Ngọc Lan,199,3,420000,0,1260000,693000,124000,4.8,Đã hủy,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1213,2025-01-24,Q1-2025,Hải Phòng,App Pharmacity,Thuốc không kê đơn OTC,Dương Thị Linh,239,4,65000,15000,245000,161000,10000,4.6,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1266,2025-10-23,Q4-2025,Hải Phòng,Hotline Giao nhanh,Thiết bị y tế cá nhân,Đặng Đức Thảo,68,3,290000,25000,845000,557000,47000,4.5,hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1285,2025-06-04,Q2-2025,Hà Nội,Website Pharmacity,Thực phẩm chức năng,Hồ Phương Tuấn,123,3,340000,25000,995000,592000,85000,4.0,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1051,2025-05-09,Q2-2025,Đà Nẵng,App Pharmacity,Thuốc không kê đơn OTC,Đặng Thanh Thảo,116,3,65000,0,195000,121000,12000,4.4,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1332,2025-07-07,Q3-2025,Đà Nẵng,Hotline Giao nhanh,Thực phẩm chức năng,Hoàng Văn Tuấn,175,4,340000,0,1360000,789000,108000,4.7,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1126,2025-02-26,Q1-2025,Hải Phòng,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Trần Gia Long,16,2,420000,15000,825000,462000,39000,4.4,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1115,2025-11-21,Q4-2025,Đà Nẵng,App Pharmacity,Dược mỹ phẩm chăm sóc da,Đặng Ngọc Huyền,242,4,420000,0,1680000,924000,75000,3.9,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1125,2025-11-18,Q4-2025,Hà Nội,App Pharmacity,Vitamin & Tăng đề kháng,Lý Ngọc Mai,80,2,185000,25000,345000,207000,25000,4.7,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1091,2025-02-01,Q1-2025,Hải Phòng,Website Pharmacity,Thực phẩm chức năng,Huỳnh Gia Dũng,33,3,340000,25000,995000,592000,44000,4.0,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1019,2025-12-25,Q4-2025,TP.HCM,Hotline Giao nhanh,Vitamin & Tăng đề kháng,Hoàng Quốc Tuấn,23,1,185000,0,185000,104000,10000,4.3,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1108,2025-08-10,Q3-2025,Hải Phòng,Hotline Giao nhanh,Thiết bị y tế cá nhân,Phạm Ngọc Ngân,127,3,290000,25000,845000,557000,51000,4.8,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1226,2025-01-11,Q1-2025,TP.HCM,App Pharmacity,Thực phẩm chức năng,Ngô Ngọc Mai,225,4,340000,25000,1335000,789000,100000,4.2,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1096,2025-01-12,Q1-2025,Hải Phòng,Website Pharmacity,Thực phẩm chức năng,Phan Ngọc Phúc,37,2,340000,0,680000,394000,32000,3.8,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1342,2025-01-19,Q1-2025,Hải Phòng,Hotline Giao nhanh,Thực phẩm chức năng,Bùi Khánh Ngân,90,1,340000,25000,315000,197000,22000,4.5,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1093,2025-12-17,Q4-2025,Hà Nội,App Pharmacity,Thiết bị y tế cá nhân,Nguyễn Thị Sơn,105,1,290000,25000,265000,186000,26000,4.6,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1295,2025-06-21,Q2-2025,Đà Nẵng,Hotline Giao nhanh,Thực phẩm chức năng,Lê Hải Phúc,115,4,340000,15000,1345000,789000,54000,4.0,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1025,2025-07-03,Q3-2025,Hà Nội,Nhà thuốc trực tiếp,Thực phẩm chức năng,Nguyễn Minh Yến,173,2,340000,0,680000,394000,29000,4.4,hoàn thành,Khách thành viên P-Xu
+PHAR02-1110,2025-06-22,Q2-2025,Đà Nẵng,App Pharmacity,Thực phẩm chức năng,Vũ Hoàng An,111,1,340000,0,340000,197000,26000,4.5,Đã hủy,Giao nhanh 2H nội thành
+PHAR02-1319,2025-11-05,Q4-2025,TP.HCM,App Pharmacity,Thuốc không kê đơn OTC,Lê Phương Thảo,116,1,65000,9750,55250,40000,5000,3.8,Đã hủy,Giao nhanh 2H nội thành
+PHAR02-1047,2025-09-08,Q3-2025,Cần Thơ,Hotline Giao nhanh,Thuốc không kê đơn OTC,Đặng Anh Giang,71,3,65000,0,195000,121000,13000,4.4,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1315,2025-06-02,Q2-2025,TP.HCM,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Ngô Văn Thảo,174,2,420000,0,840000,462000,65000,4.4,Hoàn trả,Khách thành viên P-Xu
+PHAR02-1022,2025-09-23,Q3-2025,Hà Nội,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Bùi Khánh An,38,3,420000,25000,1235000,693000,102000,4.0,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1029,2025-06-19,Q2-2025,Cần Thơ,Website Pharmacity,Vitamin & Tăng đề kháng,Hoàng Minh Lan,48,2,185000,15000,355000,207000,24000,4.3,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1004,2025-03-27,Q1-2025,TP.HCM,Hotline Giao nhanh,Dược mỹ phẩm chăm sóc da,Ngô Thị Yến,50,3,420000,0,1260000,693000,57000,4.9,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1310,2025-02-04,Q1-2025,TP.HCM,Website Pharmacity,Dược mỹ phẩm chăm sóc da,Nguyễn Hoàng Hà,130,4,420000,0,1680000,924000,79000,4.3,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1035,2025-08-04,Q3-2025,TP.HCM,Nhà thuốc trực tiếp,Thiết bị y tế cá nhân,Ngô Đức Hưng,106,1,290000,0,290000,186000,23000,4.9,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1106,2025-06-07,Q2-2025,Hải Phòng,Hotline Giao nhanh,Thiết bị y tế cá nhân,Đỗ Khánh Quân,228,2,290000,0,580000,371000,40000,3.8,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1177,2025-07-27,Q3-2025,TP.HCM,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Ngô Anh Lan,94,1,420000,0,420000,231000,22000,4.1,Đã hủy,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1307,2025-01-09,Q1-2025,Cần Thơ,App Pharmacity,Thực phẩm chức năng,Đặng Hải An,116,1,340000,15000,325000,197000,25000,4.7,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1225,2025-04-17,Q2-2025,TP.HCM,Hotline Giao nhanh,Dược mỹ phẩm chăm sóc da,Lý Minh Châu,220,3,420000,25000,1235000,693000,58000,4.6,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1330,2025-11-12,Q4-2025,Hải Phòng,Hotline Giao nhanh,Dược mỹ phẩm chăm sóc da,Lý Gia Trang,137,3,420000,25000,1235000,693000,110000,4.0,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1095,2025-10-09,Q4-2025,Cần Thơ,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Nguyễn Khánh Hưng,166,2,420000,15000,825000,462000,55000,4.6,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1198,2025-08-07,Q3-2025,Hà Nội,App Pharmacity,Thiết bị y tế cá nhân,Đặng Anh Mai,157,1,290000,0,290000,186000,17000,3.8,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1344,2025-12-28,Q4-2025,Hải Phòng,Website Pharmacity,Vitamin & Tăng đề kháng,Huỳnh Ngọc Giang,219,2,185000,0,370000,207000,28000,4.4,hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1178,2025-09-21,Q3-2025,Cần Thơ,App Pharmacity,Thực phẩm chức năng,Phan Minh Yến,117,4,340000,0,1360000,789000,131000,4.0,hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1164,2025-07-10,Q3-2025,TP.HCM,Nhà thuốc trực tiếp,Vitamin & Tăng đề kháng,Bùi Thanh Linh,75,2,185000,0,370000,207000,36000,4.5,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1012,2025-08-11,Q3-2025,TP.HCM,Nhà thuốc trực tiếp,Thuốc không kê đơn OTC,Trần Đức Mai,159,4,65000,0,260000,161000,15000,4.1,Hoàn trả,Giao nhanh 2H nội thành
+PHAR02-1189,2025-07-04,Q3-2025,Cần Thơ,Nhà thuốc trực tiếp,Thực phẩm chức năng,Bùi Hải Tùng,138,4,340000,25000,1335000,789000,115000,4.6,hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1083,2025-03-27,Q1-2025,Đà Nẵng,Website Pharmacity,Thiết bị y tế cá nhân,Lý Thị Quân,165,2,290000,0,580000,371000,43000,4.2,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1204,2025-09-06,Q3-2025,Cần Thơ,Website Pharmacity,Vitamin & Tăng đề kháng,Bùi Thu Ngân,188,2,185000,0,370000,207000,29000,4.9,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1061,2025-01-01,Q1-2025,Hà Nội,Website Pharmacity,Dược mỹ phẩm chăm sóc da,Huỳnh Khánh Thảo,33,3,420000,0,1260000,693000,124000,4.0,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1169,2025-07-06,Q3-2025,Hà Nội,Nhà thuốc trực tiếp,Vitamin & Tăng đề kháng,Hoàng Ngọc Long,198,1,185000,0,185000,104000,10000,4.2,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1224,2025-12-18,Q4-2025,Cần Thơ,Website Pharmacity,Vitamin & Tăng đề kháng,Võ Anh Hùng,77,2,185000,15000,355000,207000,21000,4.0,hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1281,2025-05-07,Q2-2025,Hải Phòng,App Pharmacity,Thực phẩm chức năng,Lê Hoàng Hưng,124,2,340000,0,680000,394000,48000,3.9,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1165,2025-01-26,Q1-2025,TP.HCM,Website Pharmacity,Thuốc không kê đơn OTC,Nguyễn Gia Khoa,112,2,65000,15000,115000,81000,8000,4.3,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1274,2025-09-27,Q3-2025,Cần Thơ,Hotline Giao nhanh,Vitamin & Tăng đề kháng,Lý Thị Trang,125,1,185000,0,185000,104000,18000,4.5,hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1086,2025-10-28,Q4-2025,Hà Nội,Hotline Giao nhanh,Vitamin & Tăng đề kháng,Nguyễn Quốc Vy,233,2,185000,25000,345000,207000,19000,4.9,Đã hủy,Cần bổ sung tồn kho chi nhánh
+PHAR02-1326,2025-11-25,Q4-2025,TP.HCM,Website Pharmacity,Dược mỹ phẩm chăm sóc da,Huỳnh Phương Vy,222,2,420000,15000,825000,462000,42000,4.3,Đã hủy,Giao nhanh 2H nội thành
+PHAR02-1353,2025-05-09,Q2-2025,TP.HCM,App Pharmacity,Thực phẩm chức năng,Lý Thanh Ngân,210,4,340000,0,1360000,789000,125000,4.2,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1284,2025-12-15,Q4-2025,Hải Phòng,Nhà thuốc trực tiếp,Thuốc không kê đơn OTC,Lý Hải Ngân,116,3,65000,0,195000,121000,17000,4.3,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1219,2025-03-10,Q1-2025,Cần Thơ,Website Pharmacity,Thực phẩm chức năng,Nguyễn Hải Long,111,4,340000,25000,1335000,789000,87000,4.5,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1280,2025-08-05,Q3-2025,Hải Phòng,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Lý Văn Vy,156,1,420000,15000,405000,231000,25000,4.0,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1346,2025-07-19,Q3-2025,Hải Phòng,App Pharmacity,Vitamin & Tăng đề kháng,Nguyễn Minh Linh,104,2,185000,15000,355000,207000,31000,4.0,hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1015,2025-09-11,Q3-2025,TP.HCM,Nhà thuốc trực tiếp,Thiết bị y tế cá nhân,Đỗ Bảo Trang,169,4,290000,0,1160000,742000,85000,4.3,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1298,2025-09-08,Q3-2025,Cần Thơ,Hotline Giao nhanh,Dược mỹ phẩm chăm sóc da,Phan Hoàng Huyền,203,3,420000,0,1260000,693000,114000,4.3,Hoàn trả,Khách thành viên P-Xu
+PHAR02-1084,2025-06-26,Q2-2025,Hà Nội,App Pharmacity,Thực phẩm chức năng,Dương Hải Tùng,61,4,340000,15000,1345000,789000,98000,4.3,Đã hủy,Giao nhanh 2H nội thành
+PHAR02-1100,2025-02-15,Q1-2025,Hà Nội,Nhà thuốc trực tiếp,Thiết bị y tế cá nhân,Lê Ngọc Khoa,207,3,290000,0,870000,557000,52000,4.5,hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1243,2025-09-15,Q3-2025,Hải Phòng,Nhà thuốc trực tiếp,Thực phẩm chức năng,Bùi Hải Lan,249,2,340000,15000,665000,394000,39000,4.7,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1257,2025-02-10,Q1-2025,Đà Nẵng,Website Pharmacity,Thuốc không kê đơn OTC,Nguyễn Hải Hà,68,4,65000,15000,245000,161000,24000,4.7,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1231,2025-12-18,Q4-2025,Hải Phòng,Nhà thuốc trực tiếp,Thiết bị y tế cá nhân,Đặng Phương Bình,243,2,290000,25000,555000,371000,51000,4.4,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1094,2025-08-09,Q3-2025,Cần Thơ,Hotline Giao nhanh,Thiết bị y tế cá nhân,Phan Văn Linh,158,3,290000,0,870000,557000,70000,4.0,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1168,2025-04-02,Q2-2025,Đà Nẵng,Website Pharmacity,Thuốc không kê đơn OTC,Bùi Quốc Giang,238,4,65000,25000,235000,161000,18000,4.9,Hoàn trả,Cần bổ sung tồn kho chi nhánh
+PHAR02-1302,2025-04-15,Q2-2025,TP.HCM,Nhà thuốc trực tiếp,Vitamin & Tăng đề kháng,Phan Phương Châu,249,3,185000,25000,530000,311000,23000,4.0,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1065,2025-08-20,Q3-2025,Đà Nẵng,Hotline Giao nhanh,Dược mỹ phẩm chăm sóc da,Vũ Khánh Phúc,135,2,420000,25000,815000,462000,71000,4.5,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1007,2025-10-24,Q4-2025,Đà Nẵng,Website Pharmacity,Vitamin & Tăng đề kháng,Ngô Ngọc Dũng,187,3,185000,0,555000,311000,42000,5.0,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1232,2025-12-26,Q4-2025,Hà Nội,Website Pharmacity,Dược mỹ phẩm chăm sóc da,Lý Văn Giang,156,4,420000,0,1680000,924000,126000,4.1,Hoàn trả,Dược sĩ đã tư vấn liều dùng
+PHAR02-1073,2025-06-01,Q2-2025,Đà Nẵng,App Pharmacity,Dược mỹ phẩm chăm sóc da,Phạm Đức Tuấn,65,4,420000,15000,1665000,924000,134000,4.5,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1287,2025-08-19,Q3-2025,Hà Nội,App Pharmacity,Thuốc không kê đơn OTC,Vũ Bảo Bình,161,4,65000,25000,235000,161000,13000,4.2,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1137,2025-10-07,Q4-2025,Cần Thơ,Hotline Giao nhanh,Thiết bị y tế cá nhân,Phạm Quốc Phúc,201,2,290000,25000,555000,371000,42000,4.0,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1074,2025-07-12,Q3-2025,Cần Thơ,Website Pharmacity,Thuốc không kê đơn OTC,Phan Minh Phúc,108,2,65000,0,130000,81000,12000,4.1,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1317,2025-01-23,Q1-2025,Đà Nẵng,Website Pharmacity,Thực phẩm chức năng,Vũ Hoàng Khoa,135,1,340000,25000,315000,197000,29000,4.5,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1092,2025-07-16,Q3-2025,TP.HCM,App Pharmacity,Thực phẩm chức năng,Dương Thu Hùng,88,1,340000,25000,315000,197000,25000,3.9,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1308,2025-02-22,Q1-2025,Cần Thơ,Website Pharmacity,Thiết bị y tế cá nhân,Lê Khánh Quân,75,1,290000,25000,265000,186000,23000,4.7,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1352,2025-05-24,Q2-2025,Cần Thơ,Website Pharmacity,Thiết bị y tế cá nhân,Lê Phương Khoa,197,4,290000,0,1160000,742000,72000,5.0,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1237,2025-01-11,Q1-2025,Đà Nẵng,Hotline Giao nhanh,Thuốc không kê đơn OTC,Hồ Đức Hưng,182,1,65000,9750,55250,40000,3000,4.8,Đã hủy,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1286,2025-08-16,Q3-2025,Hà Nội,Hotline Giao nhanh,Vitamin & Tăng đề kháng,Lê Quốc Dũng,117,1,185000,0,185000,104000,8000,4.3,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1020,2025-12-10,Q4-2025,Cần Thơ,Website Pharmacity,Dược mỹ phẩm chăm sóc da,Huỳnh Thu Yến,231,3,420000,0,1260000,693000,115000,3.9,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1257,2025-02-10,Q1-2025,Đà Nẵng,Website Pharmacity,Thuốc không kê đơn OTC,Nguyễn Hải Hà,68,4,65000,15000,245000,161000,24000,4.7,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1201,2025-02-16,Q1-2025,Hải Phòng,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Đặng Anh Giang,160,3,420000,15000,1245000,693000,53000,4.5,hoàn thành,Khách thành viên P-Xu
+PHAR02-1343,2025-08-10,Q3-2025,Hà Nội,App Pharmacity,Thuốc không kê đơn OTC,Võ Minh Ngân,198,4,65000,25000,235000,161000,23000,4.0,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1124,2025-10-02,Q4-2025,Đà Nẵng,Nhà thuốc trực tiếp,Thuốc không kê đơn OTC,Dương Bảo Huyền,141,1,65000,9750,55250,40000,4000,4.2,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1034,2025-12-02,Q4-2025,Hà Nội,App Pharmacity,Dược mỹ phẩm chăm sóc da,Đặng Văn Huyền,75,2,420000,15000,825000,462000,79000,4.0,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1162,2025-02-20,Q1-2025,Cần Thơ,Website Pharmacity,Vitamin & Tăng đề kháng,Ngô Ngọc Phúc,19,2,185000,25000,345000,207000,26000,4.2,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1322,2025-12-14,Q4-2025,Đà Nẵng,Nhà thuốc trực tiếp,Vitamin & Tăng đề kháng,Trần Văn Linh,60,3,185000,0,555000,311000,49000,4.0,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1144,2025-08-17,Q3-2025,Hải Phòng,Hotline Giao nhanh,Thực phẩm chức năng,Nguyễn Anh An,91,3,340000,15000,1005000,592000,42000,3.9,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1334,2025-03-15,Q1-2025,Đà Nẵng,Hotline Giao nhanh,Thuốc không kê đơn OTC,Lê Gia Tùng,169,2,65000,0,130000,81000,11000,4.7,Đã hủy,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1023,2025-12-26,Q4-2025,Hải Phòng,Hotline Giao nhanh,Dược mỹ phẩm chăm sóc da,Phan Văn Vy,46,3,420000,0,1260000,693000,68000,4.0,hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1003,2025-04-05,Q2-2025,TP.HCM,Nhà thuốc trực tiếp,Thực phẩm chức năng,Dương Thu Tuấn,107,1,340000,0,340000,197000,32000,4.2,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1269,2025-01-14,Q1-2025,Hải Phòng,Hotline Giao nhanh,Vitamin & Tăng đề kháng,Huỳnh Gia Sơn,113,1,185000,25000,160000,104000,10000,4.0,Đã hủy,Giao nhanh 2H nội thành
+PHAR02-1288,2025-09-20,Q3-2025,TP.HCM,Hotline Giao nhanh,Vitamin & Tăng đề kháng,Trần Quốc Lan,218,2,185000,0,370000,207000,16000,4.0,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1026,2025-10-08,Q4-2025,Hà Nội,Hotline Giao nhanh,Thiết bị y tế cá nhân,Bùi Khánh Bình,142,4,290000,0,1160000,742000,51000,4.4,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1208,2025-12-02,Q4-2025,Cần Thơ,App Pharmacity,Thiết bị y tế cá nhân,Lý Thu Giang,54,1,290000,0,290000,186000,29000,4.0,Đã hủy,Cần bổ sung tồn kho chi nhánh
+PHAR02-1271,2025-08-05,Q3-2025,Hải Phòng,Hotline Giao nhanh,Thiết bị y tế cá nhân,Hồ Thanh Nam,62,2,290000,15000,565000,371000,29000,4.3,Hoàn trả,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1242,2025-12-25,Q4-2025,Hải Phòng,Nhà thuốc trực tiếp,Thiết bị y tế cá nhân,Hoàng Thị Thảo,216,3,290000,0,870000,557000,54000,4.1,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1312,2025-04-08,Q2-2025,Hải Phòng,Website Pharmacity,Thuốc không kê đơn OTC,Lý Thanh Bình,217,2,65000,0,130000,81000,5000,4.8,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1186,2025-12-23,Q4-2025,TP.HCM,Hotline Giao nhanh,Thực phẩm chức năng,Trần Gia Trang,206,2,340000,15000,665000,394000,65000,4.6,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1040,2025-02-28,Q1-2025,TP.HCM,App Pharmacity,Thiết bị y tế cá nhân,Lê Anh Lan,79,1,290000,15000,275000,186000,14000,5.0,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1260,2025-08-26,Q3-2025,Cần Thơ,Website Pharmacity,Thực phẩm chức năng,Võ Đức Châu,217,3,340000,25000,995000,592000,86000,4.5,Đã hủy,Khách thành viên P-Xu
+PHAR02-1153,2025-01-21,Q1-2025,Hải Phòng,App Pharmacity,Vitamin & Tăng đề kháng,Huỳnh Anh Ngân,115,4,185000,0,740000,414000,43000,4.7,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1289,2025-04-03,Q2-2025,Đà Nẵng,Nhà thuốc trực tiếp,Thực phẩm chức năng,Hồ Đức Giang,65,1,340000,15000,325000,197000,18000,4.1,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1270,2025-02-10,Q1-2025,TP.HCM,Nhà thuốc trực tiếp,Vitamin & Tăng đề kháng,Lê Anh Tùng,71,4,185000,0,740000,414000,47000,4.4,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1136,2025-03-27,Q1-2025,Cần Thơ,App Pharmacity,Thuốc không kê đơn OTC,Đặng Thu Phúc,227,2,65000,0,130000,81000,9000,4.3,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1071,2025-09-18,Q3-2025,Cần Thơ,Website Pharmacity,Vitamin & Tăng đề kháng,Ngô Anh Châu,16,4,185000,0,740000,414000,40000,4.9,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1109,2025-06-09,Q2-2025,Hà Nội,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Bùi Anh Bình,147,1,420000,25000,395000,231000,17000,4.7,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1038,2025-01-18,Q1-2025,Hải Phòng,Nhà thuốc trực tiếp,Thiết bị y tế cá nhân,Hoàng Quốc Hùng,219,2,290000,0,580000,371000,32000,4.4,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1143,2025-03-20,Q1-2025,Cần Thơ,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Hồ Văn Linh,43,2,420000,15000,825000,462000,77000,4.6,Đã hủy,Khách thành viên P-Xu
+PHAR02-1290,2025-12-17,Q4-2025,Đà Nẵng,Website Pharmacity,Thuốc không kê đơn OTC,Phạm Văn Giang,214,3,65000,0,195000,121000,12000,4.5,Hoàn trả,Giao nhanh 2H nội thành
+PHAR02-1304,2025-06-06,Q2-2025,Hải Phòng,Nhà thuốc trực tiếp,Vitamin & Tăng đề kháng,Dương Văn Tùng,102,1,185000,15000,170000,104000,10000,4.1,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1345,2025-02-08,Q1-2025,Hà Nội,App Pharmacity,Thuốc không kê đơn OTC,Đặng Thị Tuấn,155,3,65000,25000,170000,121000,15000,4.4,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1211,2025-06-06,Q2-2025,Cần Thơ,Hotline Giao nhanh,Thiết bị y tế cá nhân,Trần Thu Khoa,27,2,290000,25000,555000,371000,55000,4.4,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1087,2025-05-16,Q2-2025,Cần Thơ,Hotline Giao nhanh,Thiết bị y tế cá nhân,Nguyễn Hoàng Vy,30,3,290000,0,870000,557000,75000,4.2,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1301,2025-01-17,Q1-2025,Cần Thơ,Website Pharmacity,Dược mỹ phẩm chăm sóc da,Phạm Anh Quân,230,4,420000,15000,1665000,924000,157000,4.5,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1315,2025-06-02,Q2-2025,TP.HCM,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Ngô Văn Thảo,174,2,420000,0,840000,462000,65000,4.4,Hoàn trả,Khách thành viên P-Xu
+PHAR02-1103,2025-04-07,Q2-2025,Hải Phòng,App Pharmacity,Dược mỹ phẩm chăm sóc da,Đỗ Gia Lan,32,4,420000,0,1680000,924000,145000,4.2,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1082,2025-12-24,Q4-2025,Cần Thơ,App Pharmacity,Dược mỹ phẩm chăm sóc da,Vũ Thu Nam,43,1,420000,0,420000,231000,38000,4.4,hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1184,2025-11-24,Q4-2025,Hà Nội,Nhà thuốc trực tiếp,Thuốc không kê đơn OTC,Lê Quốc Phúc,33,2,65000,19500,110500,81000,9000,4.8,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1313,2025-05-28,Q2-2025,Đà Nẵng,Hotline Giao nhanh,Thực phẩm chức năng,Bùi Hải Ngân,175,3,340000,0,1020000,592000,94000,4.3,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1036,2025-03-12,Q1-2025,Cần Thơ,Website Pharmacity,Thiết bị y tế cá nhân,Hoàng Quốc Hà,211,1,290000,25000,265000,186000,26000,4.4,hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1039,2025-10-28,Q4-2025,Đà Nẵng,Nhà thuốc trực tiếp,Thực phẩm chức năng,Bùi Hoàng Châu,104,3,340000,15000,1005000,592000,51000,4.9,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1321,2025-03-04,Q1-2025,Cần Thơ,App Pharmacity,Thuốc không kê đơn OTC,Trần Hải Hưng,108,4,65000,25000,235000,161000,22000,4.2,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1132,2025-06-07,Q2-2025,Hà Nội,Hotline Giao nhanh,Thực phẩm chức năng,Lý Khánh Huyền,146,3,340000,0,1020000,592000,64000,4.1,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1190,2025-06-22,Q2-2025,Cần Thơ,App Pharmacity,Thiết bị y tế cá nhân,Trần Hoàng Linh,183,1,290000,0,290000,186000,27000,4.7,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1282,2025-10-28,Q4-2025,Đà Nẵng,Hotline Giao nhanh,Thuốc không kê đơn OTC,Hoàng Minh Huyền,88,2,65000,19500,110500,81000,7000,4.5,hoàn thành,Khách thành viên P-Xu
+PHAR02-1254,2025-11-19,Q4-2025,TP.HCM,Nhà thuốc trực tiếp,Thuốc không kê đơn OTC,Bùi Quốc An,137,1,65000,0,65000,40000,4000,3.8,Hoàn trả,Khách thành viên P-Xu
+PHAR02-1203,2025-05-27,Q2-2025,Hà Nội,Website Pharmacity,Thực phẩm chức năng,Bùi Minh Quân,227,3,340000,25000,995000,592000,91000,4.1,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1042,2025-01-02,Q1-2025,Đà Nẵng,Hotline Giao nhanh,Vitamin & Tăng đề kháng,Vũ Minh Long,170,3,185000,25000,530000,311000,25000,4.5,hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1181,2025-05-21,Q2-2025,Đà Nẵng,App Pharmacity,Vitamin & Tăng đề kháng,Phạm Đức Vy,161,1,185000,0,185000,104000,12000,3.9,Đã hủy,Khách thành viên P-Xu
+PHAR02-1123,2025-04-17,Q2-2025,Hà Nội,App Pharmacity,Vitamin & Tăng đề kháng,Dương Gia Sơn,125,3,185000,0,555000,311000,23000,3.9,Hoàn trả,Giao nhanh 2H nội thành
+PHAR02-1244,2025-10-15,Q4-2025,Hải Phòng,Hotline Giao nhanh,Thiết bị y tế cá nhân,Phan Thị Tuấn,84,3,290000,0,870000,557000,37000,4.9,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1154,2025-01-22,Q1-2025,Hải Phòng,Website Pharmacity,Vitamin & Tăng đề kháng,Võ Gia Phúc,134,2,185000,0,370000,207000,16000,4.7,hoàn thành,Khách thành viên P-Xu
+PHAR02-1056,2025-09-02,Q3-2025,Hà Nội,Nhà thuốc trực tiếp,Thực phẩm chức năng,Lý Anh Trang,87,2,340000,25000,655000,394000,48000,4.4,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1207,2025-04-09,Q2-2025,Hà Nội,Website Pharmacity,Vitamin & Tăng đề kháng,Bùi Gia Dũng,200,2,185000,0,370000,207000,34000,4.5,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1170,2025-01-26,Q1-2025,TP.HCM,App Pharmacity,Thực phẩm chức năng,Võ Hoàng Nam,147,4,340000,25000,1335000,789000,70000,4.6,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1196,2025-12-27,Q4-2025,Đà Nẵng,Website Pharmacity,Thực phẩm chức năng,Lý Thu Tuấn,223,2,340000,25000,655000,394000,62000,4.8,Đã hủy,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1205,2025-11-02,Q4-2025,Cần Thơ,App Pharmacity,Dược mỹ phẩm chăm sóc da,Lý Đức Lan,221,1,420000,0,420000,231000,40000,4.5,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1048,2025-10-27,Q4-2025,Hải Phòng,Hotline Giao nhanh,Thuốc không kê đơn OTC,Đặng Anh Hà,72,1,65000,0,65000,40000,5000,4.9,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1327,2025-12-13,Q4-2025,Đà Nẵng,App Pharmacity,Thuốc không kê đơn OTC,Bùi Khánh Lan,130,1,65000,0,65000,40000,5000,4.2,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1245,2025-04-14,Q2-2025,Hà Nội,Hotline Giao nhanh,Thực phẩm chức năng,Bùi Thu Ngân,124,3,340000,25000,995000,592000,80000,4.3,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1196,2025-12-27,Q4-2025,Đà Nẵng,Website Pharmacity,Thực phẩm chức năng,Lý Thu Tuấn,223,2,340000,25000,655000,394000,62000,4.8,Đã hủy,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1337,2025-06-02,Q2-2025,Cần Thơ,Nhà thuốc trực tiếp,Thuốc không kê đơn OTC,Dương Gia Bình,146,4,65000,0,260000,161000,21000,4.6,Hoàn trả,Cần bổ sung tồn kho chi nhánh
+PHAR02-1185,2025-05-20,Q2-2025,Đà Nẵng,Website Pharmacity,Thiết bị y tế cá nhân,Hoàng Quốc Dũng,196,4,290000,25000,1135000,742000,52000,4.4,hoàn thành,Khách thành viên P-Xu
+PHAR02-1172,2025-07-01,Q3-2025,Hải Phòng,Hotline Giao nhanh,Thuốc không kê đơn OTC,Lê Ngọc Tùng,235,4,65000,0,260000,161000,24000,4.0,Đã hủy,Dược sĩ đã tư vấn liều dùng
+PHAR02-1259,2025-06-05,Q2-2025,Hà Nội,Nhà thuốc trực tiếp,Thực phẩm chức năng,Dương Ngọc Phúc,51,4,340000,0,1360000,789000,99000,4.0,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1050,2025-02-09,Q1-2025,Hà Nội,App Pharmacity,Dược mỹ phẩm chăm sóc da,Lê Văn Ngân,30,2,420000,0,840000,462000,68000,4.8,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1085,2025-05-28,Q2-2025,Hà Nội,App Pharmacity,Thuốc không kê đơn OTC,Vũ Ngọc Hùng,124,2,65000,19500,110500,81000,8000,4.7,Đã hủy,Giao nhanh 2H nội thành
+PHAR02-1261,2025-07-13,Q3-2025,Đà Nẵng,Nhà thuốc trực tiếp,Thiết bị y tế cá nhân,Đặng Bảo Hưng,114,1,290000,0,290000,186000,26000,4.1,Đã hủy,Dược sĩ đã tư vấn liều dùng
+PHAR02-1001,2025-03-05,Q1-2025,Hải Phòng,Website Pharmacity,Thuốc không kê đơn OTC,Bùi Phương Nam,31,2,65000,15000,115000,81000,5000,4.7,hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1044,2025-07-17,Q3-2025,Hải Phòng,Website Pharmacity,Thuốc không kê đơn OTC,Hoàng Văn Long,101,4,65000,15000,245000,161000,13000,4.0,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1116,2025-03-25,Q1-2025,Cần Thơ,App Pharmacity,Vitamin & Tăng đề kháng,Bùi Khánh Quân,88,4,185000,0,740000,414000,67000,4.8,Hoàn trả,Giao nhanh 2H nội thành
+PHAR02-1003,2025-04-05,Q2-2025,TP.HCM,Nhà thuốc trực tiếp,Thực phẩm chức năng,Dương Thu Tuấn,107,1,340000,0,340000,197000,32000,4.2,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1267,2025-04-12,Q2-2025,Cần Thơ,Hotline Giao nhanh,Dược mỹ phẩm chăm sóc da,Đỗ Văn Long,47,1,420000,25000,395000,231000,22000,4.1,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1222,2025-06-24,Q2-2025,Hà Nội,Website Pharmacity,Thực phẩm chức năng,Lý Hoàng Hà,62,2,340000,0,680000,394000,42000,4.6,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1234,2025-06-11,Q2-2025,Đà Nẵng,Nhà thuốc trực tiếp,Thiết bị y tế cá nhân,Nguyễn Đức Yến,61,2,290000,25000,555000,371000,31000,4.9,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1159,2025-07-03,Q3-2025,Hà Nội,App Pharmacity,Dược mỹ phẩm chăm sóc da,Hồ Thu Long,173,3,420000,25000,1235000,693000,92000,4.8,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1122,2025-10-03,Q4-2025,Hải Phòng,App Pharmacity,Dược mỹ phẩm chăm sóc da,Phan Văn Thảo,67,2,420000,0,840000,462000,80000,4.3,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1019,2025-12-25,Q4-2025,TP.HCM,Hotline Giao nhanh,Vitamin & Tăng đề kháng,Hoàng Quốc Tuấn,23,1,185000,0,185000,104000,10000,4.3,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1118,2025-03-28,Q1-2025,Hải Phòng,Nhà thuốc trực tiếp,Vitamin & Tăng đề kháng,Hồ Ngọc Huyền,179,3,185000,15000,540000,311000,43000,4.2,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1240,2025-12-02,Q4-2025,Đà Nẵng,App Pharmacity,Thuốc không kê đơn OTC,Dương Thu Khoa,65,4,65000,15000,245000,161000,12000,4.8,hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1217,2025-05-09,Q2-2025,Hải Phòng,App Pharmacity,Thuốc không kê đơn OTC,Dương Quốc Châu,34,3,65000,25000,170000,121000,9000,4.9,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1238,2025-10-17,Q4-2025,Cần Thơ,Hotline Giao nhanh,Thiết bị y tế cá nhân,Lý Phương Lan,80,4,290000,25000,1135000,742000,72000,4.6,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1077,2025-04-01,Q2-2025,Hà Nội,Hotline Giao nhanh,Thuốc không kê đơn OTC,Lê Gia Yến,234,1,65000,0,65000,40000,3000,4.5,hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1336,2025-06-12,Q2-2025,Hải Phòng,App Pharmacity,Thực phẩm chức năng,Lý Thị Giang,74,1,340000,15000,325000,197000,22000,4.1,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1202,2025-02-19,Q1-2025,Cần Thơ,Hotline Giao nhanh,Thuốc không kê đơn OTC,Bùi Anh Nam,113,3,65000,0,195000,121000,15000,4.7,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1006,2025-09-08,Q3-2025,Hải Phòng,Website Pharmacity,Thực phẩm chức năng,Huỳnh Quốc Khoa,15,1,340000,0,340000,197000,30000,4.7,Hoàn trả,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1171,2025-04-22,Q2-2025,Đà Nẵng,App Pharmacity,Thuốc không kê đơn OTC,Võ Hoàng Tùng,146,2,65000,0,130000,81000,10000,5.0,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1133,2025-07-04,Q3-2025,Hà Nội,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Lý Anh Ngân,212,2,420000,0,840000,462000,51000,4.3,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1008,2025-05-23,Q2-2025,Cần Thơ,App Pharmacity,Vitamin & Tăng đề kháng,Bùi Gia Trang,201,4,185000,0,740000,414000,58000,4.5,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1210,2025-12-02,Q4-2025,TP.HCM,App Pharmacity,Thực phẩm chức năng,Phạm Hải Lan,142,4,340000,0,1360000,789000,109000,4.7,Đã hủy,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1160,2025-06-11,Q2-2025,Hải Phòng,App Pharmacity,Dược mỹ phẩm chăm sóc da,Trần Hoàng Sơn,48,4,420000,15000,1665000,924000,99000,4.7,Hoàn trả,Giao nhanh 2H nội thành
+PHAR02-1102,2025-09-27,Q3-2025,Đà Nẵng,Nhà thuốc trực tiếp,Thuốc không kê đơn OTC,Vũ Văn Thảo,15,3,65000,15000,180000,121000,16000,4.8,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1131,2025-04-18,Q2-2025,Đà Nẵng,Hotline Giao nhanh,Thiết bị y tế cá nhân,Huỳnh Bảo Nam,114,3,290000,15000,855000,557000,62000,5.0,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1088,2025-05-28,Q2-2025,Hà Nội,Nhà thuốc trực tiếp,Dược mỹ phẩm chăm sóc da,Hồ Quốc Tuấn,219,0,420000,0,0,0,0,4.4,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1076,2025-11-13,Q4-2025,Cần Thơ,Website Pharmacity,Dược mỹ phẩm chăm sóc da,Phan Ngọc Mai,128,3,420000,0,1260000,693000,63000,4.3,Đã hủy,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1224,2025-12-18,Q4-2025,Cần Thơ,Website Pharmacity,Vitamin & Tăng đề kháng,Võ Anh Hùng,77,2,185000,15000,355000,207000,21000,4.0,hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1341,2025-03-11,Q1-2025,Đà Nẵng,Hotline Giao nhanh,Vitamin & Tăng đề kháng,Hồ Gia Lan,56,2,185000,15000,355000,207000,31000,4.2,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1229,2025-12-07,Q4-2025,Hà Nội,App Pharmacity,Thiết bị y tế cá nhân,Huỳnh Thu Tuấn,112,0,290000,0,0,0,0,3.8,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1348,2025-08-09,Q3-2025,Hà Nội,Website Pharmacity,Dược mỹ phẩm chăm sóc da,Huỳnh Thanh Mai,242,1,420000,15000,405000,231000,18000,3.9,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1097,2025-03-24,Q1-2025,TP.HCM,Nhà thuốc trực tiếp,Thiết bị y tế cá nhân,Hoàng Thanh Tùng,245,1,290000,25000,265000,186000,22000,5.0,Đã hủy,Khách thành viên P-Xu
+PHAR02-1364,2025-12-03,Q4-2025,Đà Nẵng,Nhà thuốc trực tiếp,Vitamin & Tăng đề kháng,Lê Minh An,158,3,185000,0,555000,311000,33000,5.0,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1098,2025-12-27,Q4-2025,TP.HCM,App Pharmacity,Thuốc không kê đơn OTC,Trần Anh Vy,215,2,65000,19500,110500,81000,5000,4.1,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1031,2025-09-24,Q3-2025,Cần Thơ,Hotline Giao nhanh,Thực phẩm chức năng,Dương Hải Ngân,86,2,340000,25000,655000,394000,61000,4.2,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1057,2025-05-02,Q2-2025,TP.HCM,Hotline Giao nhanh,Thực phẩm chức năng,Đặng Thu Dũng,75,4,340000,0,1360000,789000,125000,3.9,Hoàn thành,Cần bổ sung tồn kho chi nhánh
+PHAR02-1105,2025-07-12,Q3-2025,Đà Nẵng,Hotline Giao nhanh,Thiết bị y tế cá nhân,Dương Gia Nam,185,2,290000,15000,565000,371000,42000,4.5,hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1320,2025-01-12,Q1-2025,Cần Thơ,Website Pharmacity,Thuốc không kê đơn OTC,Phan Khánh Phúc,178,2,65000,15000,115000,81000,7000,4.3,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1265,2025-10-17,Q4-2025,Cần Thơ,Nhà thuốc trực tiếp,Thực phẩm chức năng,Lý Hải Nam,208,2,340000,25000,655000,394000,50000,3.9,Hoàn thành,Giao nhanh 2H nội thành
+PHAR02-1005,2025-03-23,Q1-2025,Hải Phòng,App Pharmacity,Dược mỹ phẩm chăm sóc da,Hoàng Thanh Linh,158,4,420000,25000,1655000,924000,125000,3.9,Hoàn thành,Dược sĩ đã tư vấn liều dùng
+PHAR02-1309,2025-11-15,Q4-2025,Hà Nội,Nhà thuốc trực tiếp,Thuốc không kê đơn OTC,Lý Khánh Vy,142,3,65000,15000,180000,121000,13000,4.9,Đã hủy,Dược sĩ đã tư vấn liều dùng
+PHAR02-1111,2025-12-16,Q4-2025,Hà Nội,Nhà thuốc trực tiếp,Thuốc không kê đơn OTC,Lý Anh Bình,230,2,65000,15000,115000,81000,9000,4.8,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1079,2025-08-28,Q3-2025,TP.HCM,Website Pharmacity,Thuốc không kê đơn OTC,Nguyễn Phương Dũng,111,2,65000,19500,110500,81000,10000,3.8,Hoàn thành,Khách thành viên P-Xu
+PHAR02-1363,2025-12-18,Q4-2025,TP.HCM,Hotline Giao nhanh,Dược mỹ phẩm chăm sóc da,Hoàng Hải Quân,137,1,420000,25000,395000,231000,26000,4.5,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1058,2025-07-11,Q3-2025,Hà Nội,Hotline Giao nhanh,Vitamin & Tăng đề kháng,Vũ Anh Tùng,184,3,185000,15000,540000,311000,39000,4.1,Hoàn thành,Kiểm tra hạn dùng > 12 tháng
+PHAR02-1057,2025-05-02,Q2-2025,TP.HCM,Hotline Giao nhanh,Thực phẩm chức năng,Đặng Thu Dũng,75,4,340000,0,1360000,789000,125000,3.9,Hoàn thành,Cần bổ sung tồn kho chi nhánh

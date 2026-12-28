@@ -1,0 +1,10 @@
+﻿category,metric_name,value
+general,framework,BANT
+general,total_score,100
+criteria,Budget,"{""max_points"": 30, ""tiers"": [{""condition"": ""budget_amount_vnd >= 500,000,000"", ""points"": 30}, {""condition"": ""200,000,000 <= budget_amount_vnd < 500,000,000"", ""points"": 20}, {""condition"": ""50,000,000 <= budget_amount_vnd < 200,000,000"", ""points"": 10}, {""condition"": ""budget_amount_vnd < 50,000,000 or unspecified"", ""points"": 0}]}"
+criteria,Authority,"{""max_points"": 25, ""tiers"": [{""role"": ""C-Level / Chủ tịch / Tổng Giám đốc"", ""points"": 25}, {""role"": ""Trưởng phòng ban / Quản lý cấp trung"", ""points"": 15}, {""role"": ""Chuyên viên / Nhân viên"", ""points"": 5}, {""role"": ""Không có thẩm quyền / Sinh viên"", ""points"": 0}]}"
+criteria,Need,"{""max_points"": 25, ""tiers"": [{""urgency"": ""Rất cấp thiết, bài toán cụ thể gắn liền rủi ro vận hành"", ""points"": 25}, {""urgency"": ""Có nhu cầu nhưng chưa định hình giải pháp cụ thể"", ""points"": 15}, {""urgency"": ""Khảo sát chung chung hoặc tò mò"", ""points"": 5}, {""urgency"": ""Không có nhu cầu thực tế"", ""points"": 0}]}"
+criteria,Timeline,"{""max_points"": 20, ""tiers"": [{""timeline"": ""Trong vòng 1 tháng"", ""points"": 20}, {""timeline"": ""Trong vòng 1-3 tháng"", ""points"": 15}, {""timeline"": ""Trong vòng 3-6 tháng"", ""points"": 10}, {""timeline"": ""Chưa có kế hoạch / > 6 tháng"", ""points"": 0}]}"
+segmentation_rules,Hot Lead (SQL - Sales Qualified Lead),Total Score >= 75 (Bàn giao trực tiếp cho Account Executive tiếp cận trong 2 giờ)
+segmentation_rules,Warm Lead (MQL - Marketing Qualified Lead),50 <= Total Score < 75 (Đưa vào luồng Email Nurturing tự động)
+segmentation_rules,Unqualified / Cold Lead,"Total Score < 50 (Lưu trữ CRM, không phân bổ nhân sự kinh doanh)"

@@ -1,0 +1,41 @@
+merchant_id,merchant_name,industry,contract_tier,api_webhook_url,daily_order_quota,discount_rate_pct
+MCH_1001,Shop Đối Tác 1 Online,Fashion & Apparel,VIP_Diamond,https://api.merchant1.vn/ghtk-webhook,1359,15.0
+MCH_1002,Shop Đối Tác 2 Online,Consumer Electronics,VIP_Diamond,https://api.merchant2.vn/ghtk-webhook,278,15.0
+MCH_1003,Shop Đối Tác 3 Online,Cosmetics & Beauty,VIP_Diamond,https://api.merchant3.vn/ghtk-webhook,101,15.0
+MCH_1004,Shop Đối Tác 4 Online,Home & Living,VIP_Diamond,https://api.merchant4.vn/ghtk-webhook,613,15.0
+MCH_1005,Shop Đối Tác 5 Online,FMCG Food,VIP_Diamond,https://api.merchant5.vn/ghtk-webhook,551,15.0
+MCH_1006,Shop Đối Tác 6 Online,Fashion & Apparel,VIP_Diamond,https://api.merchant6.vn/ghtk-webhook,507,15.0
+MCH_1007,Shop Đối Tác 7 Online,Consumer Electronics,VIP_Diamond,https://api.merchant7.vn/ghtk-webhook,335,15.0
+MCH_1008,Shop Đối Tác 8 Online,Cosmetics & Beauty,VIP_Diamond,https://api.merchant8.vn/ghtk-webhook,259,15.0
+MCH_1009,Shop Đối Tác 9 Online,Home & Living,Gold,https://api.merchant9.vn/ghtk-webhook,1435,10.0
+MCH_1010,Shop Đối Tác 10 Online,FMCG Food,Gold,https://api.merchant10.vn/ghtk-webhook,1166,10.0
+MCH_1011,Shop Đối Tác 11 Online,Fashion & Apparel,Gold,https://api.merchant11.vn/ghtk-webhook,228,10.0
+MCH_1012,Shop Đối Tác 12 Online,Consumer Electronics,Gold,https://api.merchant12.vn/ghtk-webhook,1259,10.0
+MCH_1013,Shop Đối Tác 13 Online,Cosmetics & Beauty,Gold,https://api.merchant13.vn/ghtk-webhook,914,10.0
+MCH_1014,Shop Đối Tác 14 Online,Home & Living,Gold,https://api.merchant14.vn/ghtk-webhook,115,10.0
+MCH_1015,Shop Đối Tác 15 Online,FMCG Food,Gold,https://api.merchant15.vn/ghtk-webhook,111,10.0
+MCH_1016,Shop Đối Tác 16 Online,Fashion & Apparel,Gold,https://api.merchant16.vn/ghtk-webhook,241,10.0
+MCH_1017,Shop Đối Tác 17 Online,Consumer Electronics,Gold,https://api.merchant17.vn/ghtk-webhook,497,10.0
+MCH_1018,Shop Đối Tác 18 Online,Cosmetics & Beauty,Gold,https://api.merchant18.vn/ghtk-webhook,526,10.0
+MCH_1019,Shop Đối Tác 19 Online,Home & Living,Gold,https://api.merchant19.vn/ghtk-webhook,1084,10.0
+MCH_1020,Shop Đối Tác 20 Online,FMCG Food,Gold,https://api.merchant20.vn/ghtk-webhook,1282,10.0
+MCH_1021,Shop Đối Tác 21 Online,Fashion & Apparel,Standard,https://api.merchant21.vn/ghtk-webhook,104,5.0
+MCH_1022,Shop Đối Tác 22 Online,Consumer Electronics,Standard,https://api.merchant22.vn/ghtk-webhook,1199,5.0
+MCH_1023,Shop Đối Tác 23 Online,Cosmetics & Beauty,Standard,https://api.merchant23.vn/ghtk-webhook,457,5.0
+MCH_1024,Shop Đối Tác 24 Online,Home & Living,Standard,https://api.merchant24.vn/ghtk-webhook,1380,5.0
+MCH_1025,Shop Đối Tác 25 Online,FMCG Food,Standard,https://api.merchant25.vn/ghtk-webhook,1486,5.0
+MCH_1026,Shop Đối Tác 26 Online,Fashion & Apparel,Standard,https://api.merchant26.vn/ghtk-webhook,1166,5.0
+MCH_1027,Shop Đối Tác 27 Online,Consumer Electronics,Standard,https://api.merchant27.vn/ghtk-webhook,909,5.0
+MCH_1028,Shop Đối Tác 28 Online,Cosmetics & Beauty,Standard,https://api.merchant28.vn/ghtk-webhook,501,5.0
+MCH_1029,Shop Đối Tác 29 Online,Home & Living,Standard,https://api.merchant29.vn/ghtk-webhook,969,5.0
+MCH_1030,Shop Đối Tác 30 Online,FMCG Food,Standard,https://api.merchant30.vn/ghtk-webhook,1256,5.0
+MCH_1031,Shop Đối Tác 31 Online,Fashion & Apparel,Standard,https://api.merchant31.vn/ghtk-webhook,619,5.0
+MCH_1032,Shop Đối Tác 32 Online,Consumer Electronics,Standard,https://api.merchant32.vn/ghtk-webhook,63,5.0
+MCH_1033,Shop Đối Tác 33 Online,Cosmetics & Beauty,Standard,https://api.merchant33.vn/ghtk-webhook,376,5.0
+MCH_1034,Shop Đối Tác 34 Online,Home & Living,Standard,https://api.merchant34.vn/ghtk-webhook,1479,5.0
+MCH_1035,Shop Đối Tác 35 Online,FMCG Food,Standard,https://api.merchant35.vn/ghtk-webhook,915,5.0
+MCH_1036,Shop Đối Tác 36 Online,Fashion & Apparel,Standard,https://api.merchant36.vn/ghtk-webhook,746,5.0
+MCH_1037,Shop Đối Tác 37 Online,Consumer Electronics,Standard,https://api.merchant37.vn/ghtk-webhook,619,5.0
+MCH_1038,Shop Đối Tác 38 Online,Cosmetics & Beauty,Standard,https://api.merchant38.vn/ghtk-webhook,368,5.0
+MCH_1039,Shop Đối Tác 39 Online,Home & Living,Standard,https://api.merchant39.vn/ghtk-webhook,490,5.0
+MCH_1040,Shop Đối Tác 40 Online,FMCG Food,Standard,https://api.merchant40.vn/ghtk-webhook,739,5.0

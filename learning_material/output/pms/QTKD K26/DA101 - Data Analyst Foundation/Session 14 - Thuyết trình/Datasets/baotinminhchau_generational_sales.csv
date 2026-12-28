@@ -1,0 +1,381 @@
+﻿Record_ID,Order_Date,Quarter,Region,Sales_Channel,Product_Combo,Customer_Name,Traffic_Visits,Quantity,Unit_Price_VND,Discount_VND,Net_Revenue_VND,COGS_VND,Marketing_Cost_VND,Customer_Rating_5,Order_Status,Customer_Note
+BOTN14-1001,25/01/2025,Q1-2025,Cần Thơ,Website Chính thức,BTMC-TrangSucCuoi-18K,  đỗ   ngọc  TUẤN ,107,3,28900000,0,86700000,61560000,2320000,4.5,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1002,2025-02-04,Q1-2025,Cần Thơ,Shopee Mall,BTMC-DayChuyenVangTa, Trần   PHƯƠNG  Trang ,171,3,15600000,0,46800000,36970000,1350000,4.3,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1003,03-09-2025,Q1-2025,TP.HCM,Website Chính thức,BTMC-TrangSucCuoi-18K,PHẠM  phương   dũng  ,216,3,28900000,4340000,82360000,61560000,2280000,4.5,Hoàn trả,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1004, 2025-04-16 ,Q2-2025,Đà Nẵng,Website Chính thức,BTMC-TrangSucCuoi-18K,  DƯƠNG THỊ   LINH ,293,4,28900000,2310000,113290000,82080000,4290000,4.6,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1005,27/05/2025,Q2-2025,Đà Nẵng,Website Chính thức,BTMC-TrangSucTre-14K,  lý   minh  BÌNH ,107,2,4950000,200000,9700000,6140000,330000,4.4,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1006,09/06/2025,Q2-2025,Cần Thơ,Cửa hàng Flagship,BTMC-VangRongThangLong,  PHAN VĂN   NAM ,129,3,22500000,1350000,66150000,56700000,2040000,4.2,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1007,2025-07-21,Q3-2025,Cần Thơ,Website Chính thức,BTMC-TrangSucCuoi-18K,  hoàng   thanh  MAI ,60,2,28900000,1160000,56640000,41040000,2260000,3.6,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1008,01/08/2025,Q3-2025,Đà Nẵng,Shopee Mall,BTMC-VangRongThangLong,TRẦN  ngọc   mai  ,44,1,22500000,1120000,21380000,18900000,1220000,3.9,Đã hủy,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1009,2025-09-03,Q3-2025,Đà Nẵng,TikTok Shop,BTMC-TrangSucTre-14K,ĐỖ  khánh   kiệt  ,73,2,4950000,0,9900000,6140000,300000,3.8,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1010, 2025-10-10 ,Q4-2025,Hải Phòng,Shopee Mall,BTMC-VangRongThangLong,  đặng   anh  AN ,221,3,22500000,3380000,64120000,56700000,1730000,3.9,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1011,11-01-2025,Q4-2025,Hải Phòng,Shopee Mall,BTMC-VangRongThangLong,PHẠM  quốc   linh  ,124,2,22500000,2250000,42750000,37800000,2280000,3.7,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1012,12-11-2025,Q4-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-VangRongThangLong,HOÀNG  ngọc   sơn  ,76,2,22500000,900000,44100000,37800000,2450000,4.2,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1013,22/01/2025,Q1-2025,Hải Phòng,Website Chính thức,BTMC-DayChuyenVangTa,ĐINH  thu   khoa  ,60,1,15600000,780000,14820000,12320000,600000,4.4,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1014,19/02/2025,Q1-2025,Hà Nội,Shopee Mall,BTMC-VangRongThangLong, Võ   THU  Chi ,35,1,22500000,450000,22050000,18900000,1110000,4.6,Hoàn trả,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1015,2025-03-11,Q1-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-DayChuyenVangTa,  hoàng   khánh  CHI ,85,2,15600000,1560000,29640000,24650000,1200000,4.0,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1016,04-13-2025,Q2-2025,Cần Thơ,TikTok Shop,BTMC-TrangSucTre-14K, Đỗ   ANH  Lan ,261,4,4950000,990000,18810000,12280000,1090000,4.3,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1017,23/05/2025,Q2-2025,Cần Thơ,Website Chính thức,BTMC-TrangSucCuoi-18K,  đỗ   văn  CHÂU ,108,2,28900000,1160000,56640000,41040000,2990000,4.4,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1018,2025-06-11,Q2-2025,Đà Nẵng,TikTok Shop,BTMC-VangRongThangLong,  đinh   bảo  NAM ,50,1,22500000,0,22500000,18900000,710000,4.0,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1019,07-13-2025,Q3-2025,Hà Nội,Cửa hàng Flagship,BTMC-TrangSucTre-14K, Phan   HOÀNG  Sơn ,98,2,4950000,0,9900000,6140000,340000,3.8,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1020, 2025-08-13 ,Q3-2025,Cần Thơ,Cửa hàng Flagship,BTMC-DayChuyenVangTa,  hồ   thu  LONG ,45,1,15600000,310000,15290000,12320000,790000,4.0,Đã hủy,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1021,09-08-2025,Q3-2025,Đà Nẵng,TikTok Shop,BTMC-VangRongThangLong,  ĐỖ PHƯƠNG   MAI ,130,2,22500000,900000,44100000,37800000,1560000,4.5,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1022,2025-10-03,Q4-2025,Cần Thơ,TikTok Shop,BTMC-VangRongThangLong, Đinh   HẢI  Ngân ,113,3,22500000,3380000,64120000,56700000,2310000,3.8,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1023, 2025-11-09 ,Q4-2025,Hải Phòng,Website Chính thức,BTMC-DayChuyenVangTa,  ngô   văn  LINH ,94,2,15600000,620000,30580000,24650000,1030000,3.9,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1024,2025-12-04,Q4-2025,TP.HCM,Website Chính thức,BTMC-DayChuyenVangTa,  hồ   minh  GIANG ,36,1,15600000,310000,15290000,12320000,740000,4.4,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1025,13/01/2025,Q1-2025,Cần Thơ,Cửa hàng Flagship,BTMC-VangRongThangLong, Trần   ĐỨC  Lan ,59,1,22500000,1120000,21380000,18900000,640000,3.8,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1026,02-03-2025,Q1-2025,TP.HCM,Cửa hàng Flagship,BTMC-TrangSucTre-14K,  TRỊNH GIA   HƯNG ,39,1,4950000,250000,4700000,3070000,180000,4.2,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1027,24/03/2025,Q1-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K, Ngô   ANH  Khoa ,78,2,28900000,2890000,54910000,41040000,2300000,4.9,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1028, 04-10-2025 ,Q2-2025,Hà Nội,Cửa hàng Flagship,BTMC-DayChuyenVangTa, Lê   THANH  Tùng ,98,2,15600000,0,31200000,24650000,1560000,4.9,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1029,05-17-2025,Q2-2025,TP.HCM,Website Chính thức,BTMC-VangRongThangLong,  ĐẶNG NGỌC   PHÚC ,42,1,22500000,1120000,21380000,18900000,1050000,3.9,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1030,2025-06-22,Q2-2025,Hà Nội,TikTok Shop,BTMC-DayChuyenVangTa,  võ   đức  YẾN ,102,2,15600000,1560000,29640000,24650000,1470000,4.0,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1031,07-19-2025,Q3-2025,Đà Nẵng,Shopee Mall,BTMC-TrangSucCuoi-18K, Đặng   THANH  Châu ,31,1,28900000,0,28900000,20520000,1320000,4.1,Đã hủy,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1032, 17/08/2025 ,Q3-2025,Cần Thơ,Shopee Mall,BTMC-TrangSucCuoi-18K,  bùi   đức  QUÂN ,74,1,28900000,1440000,27460000,20520000,1200000,4.3,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1033,09-04-2025,Q3-2025,Cần Thơ,Website Chính thức,BTMC-VangRongThangLong,  TRẦN THU   GIANG ,140,3,22500000,0,67500000,56700000,1910000,4.9,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1034,02/10/2025,Q4-2025,Hà Nội,Website Chính thức,BTMC-TrangSucCuoi-18K, Trịnh   BẢO  Sơn ,122,3,28900000,1730000,84970000,61560000,3900000,4.7,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1035,11-09-2025,Q4-2025,Hải Phòng,Shopee Mall,BTMC-DayChuyenVangTa,  hoàng   tuấn  BÌNH ,124,2,15600000,1560000,29640000,24650000,1620000,4.0,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1036,2025-12-02,Q4-2025,Hải Phòng,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K,  ĐỖ MAI   TUẤN ,163,5,28900000,7220000,137280000,102600000,4710000,4.3,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1037, 01-21-2025 ,Q1-2025,TP.HCM,TikTok Shop,BTMC-VangRongThangLong,HOÀNG  phương   linh  ,31,1,22500000,0,22500000,18900000,810000,4.2,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1038,2025-02-24,Q1-2025,Cần Thơ,Shopee Mall,BTMC-DayChuyenVangTa,  ĐỖ PHƯƠNG   TUẤN ,164,4,15600000,3120000,59280000,49300000,3260000,4.9,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1039,25/03/2025,Q1-2025,Hải Phòng,Website Chính thức,BTMC-VangRongThangLong,ĐẶNG  ngọc   linh  ,117,3,22500000,3380000,64120000,56700000,3220000,4.8,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1040,04-08-2025,Q2-2025,Hà Nội,Shopee Mall,BTMC-TrangSucCuoi-18K,  ĐINH ĐỨC   KHOA ,41,1,28900000,1440000,27460000,20520000,840000,3.7,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1041,2025-05-15,Q2-2025,Cần Thơ,TikTok Shop,BTMC-TrangSucCuoi-18K, Đặng   GIA  Sơn ,196,3,28900000,0,86700000,61560000,3710000,4.6,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1042, 05/06/2025 ,Q2-2025,Hà Nội,Cửa hàng Flagship,BTMC-DayChuyenVangTa,  NGUYỄN HOÀNG   THẢO ,49,1,15600000,780000,14820000,12320000,510000,4.0,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1043,07-07-2025,Q3-2025,Hà Nội,Shopee Mall,BTMC-DayChuyenVangTa,  phan   đức  HUYỀN ,98,2,15600000,1560000,29640000,24650000,760000,4.5,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1044,2025-08-13,Q3-2025,Hà Nội,Website Chính thức,BTMC-DayChuyenVangTa,HỒ  khánh   nam  ,119,2,15600000,0,31200000,24650000,1450000,4.4,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1045,09-10-2025,Q3-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-VangRongThangLong,  NGÔ TUẤN   VY ,72,1,22500000,450000,22050000,18900000,880000,4.3,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1046, 10-06-2025 ,Q4-2025,Đà Nẵng,Shopee Mall,BTMC-VangRongThangLong,NGUYỄN  anh   thảo  ,63,1,22500000,450000,22050000,18900000,740000,4.0,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1047,2025-11-04,Q4-2025,Cần Thơ,Website Chính thức,BTMC-TrangSucTre-14K,  đinh   gia  CHÂU ,130,2,4950000,0,9900000,6140000,270000,4.2,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1048, 16/12/2025 ,Q4-2025,Hải Phòng,TikTok Shop,BTMC-VangRongThangLong,NGUYỄN  anh   hà  ,280,4,22500000,4500000,85500000,75600000,4650000,4.3,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1049,28/01/2025,Q1-2025,TP.HCM,TikTok Shop,BTMC-VangRongThangLong, Phạm   NGỌC  Sơn ,77,2,22500000,900000,44100000,37800000,1650000,4.4,Đã hủy,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1050,28/02/2025,Q1-2025,Hải Phòng,Cửa hàng Flagship,BTMC-DayChuyenVangTa,  lê   gia  THẢO ,70,2,15600000,620000,30580000,24650000,1540000,4.0,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1051,06/03/2025,Q1-2025,TP.HCM,Cửa hàng Flagship,BTMC-VangRongThangLong,ĐẶNG  mai   trang  ,76,2,22500000,0,45000000,37800000,1560000,4.2,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1052,25/04/2025,Q2-2025,Hà Nội,Shopee Mall,BTMC-TrangSucCuoi-18K,  ngô   minh  CHI ,55,1,28900000,0,28900000,20520000,1490000,5.0,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1053,2025-05-16,Q2-2025,Hà Nội,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K,  VÕ THANH   BÌNH ,48,1,28900000,0,28900000,20520000,770000,4.0,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1054, 27/06/2025 ,Q2-2025,Hà Nội,TikTok Shop,BTMC-TrangSucTre-14K,  võ   tuấn  LINH ,107,2,4950000,200000,9700000,6140000,440000,4.5,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1055,2025-07-10,Q3-2025,Hải Phòng,Website Chính thức,BTMC-TrangSucTre-14K,PHẠM  quốc   trang  ,54,1,4950000,100000,4850000,3070000,290000,3.8,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1056,08-24-2025,Q3-2025,Cần Thơ,Cửa hàng Flagship,BTMC-DayChuyenVangTa,BÙI  tuấn   khoa  ,110,3,15600000,2340000,44460000,36970000,2110000,4.5,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1057,09-21-2025,Q3-2025,Hà Nội,Cửa hàng Flagship,BTMC-TrangSucTre-14K,BÙI  tuấn   lan  ,141,2,4950000,500000,9400000,6140000,560000,4.5,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1058,10-16-2025,Q4-2025,TP.HCM,TikTok Shop,BTMC-VangRongThangLong, Đỗ   THU  Dũng ,129,2,22500000,0,45000000,37800000,2450000,3.6,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1059,2025-11-22,Q4-2025,Đà Nẵng,Website Chính thức,BTMC-DayChuyenVangTa,  HOÀNG MAI   TRANG ,80,2,15600000,620000,30580000,24650000,850000,3.9,Hoàn trả,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1060,12-03-2025,Q4-2025,Hải Phòng,Shopee Mall,BTMC-DayChuyenVangTa, Trịnh   TUẤN  An ,64,1,15600000,0,15600000,12320000,690000,4.3,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1061,2025-01-20,Q1-2025,TP.HCM,Cửa hàng Flagship,BTMC-TrangSucTre-14K,  phan   mai  PHÚC ,157,3,4950000,0,14850000,9210000,540000,4.1,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1062,2025-02-21,Q1-2025,Hải Phòng,Website Chính thức,BTMC-VangRongThangLong,  BÙI KHÁNH   HUYỀN ,107,2,22500000,900000,44100000,37800000,2090000,5.0,Hoàn trả,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1063,2025-03-07,Q1-2025,Hà Nội,Website Chính thức,BTMC-TrangSucTre-14K,DƯƠNG  anh   long  ,143,2,4950000,0,9900000,6140000,570000,4.3,Hoàn trả,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1064,18/04/2025,Q2-2025,Hải Phòng,TikTok Shop,BTMC-DayChuyenVangTa, Đinh   NGỌC  Dũng ,71,2,15600000,1560000,29640000,24650000,1280000,4.0,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1065,05-15-2025,Q2-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K,  HOÀNG ANH   KIỆT ,298,4,28900000,5780000,109820000,82080000,4110000,4.2,Hoàn trả,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1066,2025-06-08,Q2-2025,Hải Phòng,TikTok Shop,BTMC-DayChuyenVangTa,  LÝ THỊ   HUYỀN ,39,1,15600000,780000,14820000,12320000,720000,3.9,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1067,07-13-2025,Q3-2025,Hà Nội,Cửa hàng Flagship,BTMC-TrangSucTre-14K,  HOÀNG GIA   TUẤN ,132,2,4950000,200000,9700000,6140000,560000,3.6,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1068,11/08/2025,Q3-2025,Hải Phòng,Website Chính thức,BTMC-VangRongThangLong,  VÕ GIA   KHOA ,179,3,22500000,0,67500000,56700000,2380000,4.2,Hoàn trả,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1069,09-13-2025,Q3-2025,Hải Phòng,Shopee Mall,BTMC-TrangSucCuoi-18K,BÙI  đức   quân  ,372,5,28900000,0,144500000,102600000,5820000,4.3,Đã hủy,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1070,10-09-2025,Q4-2025,Hà Nội,Website Chính thức,BTMC-DayChuyenVangTa,  phan   quốc  HUYỀN ,223,3,15600000,0,46800000,36970000,1800000,4.9,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1071,11-02-2025,Q4-2025,TP.HCM,TikTok Shop,BTMC-TrangSucCuoi-18K,TRẦN  anh   linh  ,330,5,28900000,2890000,141610000,102600000,6950000,4.8,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1072,23/12/2025,Q4-2025,Đà Nẵng,TikTok Shop,BTMC-TrangSucCuoi-18K,LÊ  mai   lan  ,69,1,28900000,0,28900000,20520000,1200000,5.0,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1073, 16/01/2025 ,Q1-2025,Hà Nội,Website Chính thức,BTMC-DayChuyenVangTa, Trần   GIA  Hưng ,41,1,15600000,310000,15290000,12320000,890000,4.3,Hoàn trả,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1074, 2025-02-09 ,Q1-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-DayChuyenVangTa, Võ   GIA  Tuấn ,163,4,15600000,3120000,59280000,49300000,1630000,3.9,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1075,03-06-2025,Q1-2025,TP.HCM,TikTok Shop,BTMC-TrangSucTre-14K,LÊ  ngọc   thảo  ,112,2,4950000,500000,9400000,6140000,250000,4.0,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1076, 16/04/2025 ,Q2-2025,Cần Thơ,TikTok Shop,BTMC-TrangSucCuoi-18K,  trịnh   gia  KIỆT ,123,3,28900000,0,86700000,61560000,4410000,4.1,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1077,05-05-2025,Q2-2025,Hải Phòng,Shopee Mall,BTMC-TrangSucCuoi-18K,  PHẠM HOÀNG   BÌNH ,89,3,28900000,0,86700000,61560000,3910000,4.5,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1078,2025-06-23,Q2-2025,Đà Nẵng,Shopee Mall,BTMC-VangRongThangLong,  BÙI HOÀNG   VY ,183,4,22500000,0,90000000,75600000,2830000,4.8,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1079,07-01-2025,Q3-2025,Đà Nẵng,Shopee Mall,BTMC-TrangSucTre-14K, Trịnh   QUỐC  Chi ,52,1,4950000,100000,4850000,3070000,150000,4.8,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1080,24/08/2025,Q3-2025,Hải Phòng,TikTok Shop,BTMC-TrangSucCuoi-18K,  NGUYỄN KHÁNH   HUYỀN ,72,2,28900000,2890000,54910000,41040000,3040000,3.8,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1081,09-05-2025,Q3-2025,Hải Phòng,Website Chính thức,BTMC-VangRongThangLong,TRỊNH  tuấn   an  ,285,4,22500000,1800000,88200000,75600000,4320000,4.9,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1082,10-18-2025,Q4-2025,Đà Nẵng,Website Chính thức,BTMC-VangRongThangLong,  VŨ TUẤN   KIỆT ,60,2,22500000,900000,44100000,37800000,1130000,4.6,Đã hủy,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1083,2025-11-12,Q4-2025,Đà Nẵng,TikTok Shop,BTMC-TrangSucTre-14K,NGÔ  ngọc   vy  ,68,1,4950000,0,4950000,3070000,250000,4.3,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1084,12-26-2025,Q4-2025,Hà Nội,Shopee Mall,BTMC-TrangSucTre-14K,  BÙI NGỌC   KIỆT ,73,1,4950000,0,4950000,3070000,160000,4.4,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1085,2025-01-12,Q1-2025,TP.HCM,Website Chính thức,BTMC-DayChuyenVangTa,LÝ  hải   hà  ,57,1,15600000,310000,15290000,12320000,900000,5.0,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1086,06/02/2025,Q1-2025,Hà Nội,Shopee Mall,BTMC-VangRongThangLong,  đỗ   mai  HÀ ,269,4,22500000,0,90000000,75600000,5260000,3.8,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1087,2025-03-02,Q1-2025,Hà Nội,Cửa hàng Flagship,BTMC-VangRongThangLong,NGÔ  hải   trang  ,107,2,22500000,0,45000000,37800000,2460000,3.9,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1088,28/04/2025,Q2-2025,Cần Thơ,Cửa hàng Flagship,BTMC-TrangSucTre-14K,PHẠM  mai   hưng  ,37,1,4950000,250000,4700000,3070000,230000,4.2,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1089,2025-05-06,Q2-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-DayChuyenVangTa,  hoàng   hải  LINH ,284,5,15600000,3900000,74100000,61620000,2290000,3.9,Đã hủy,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1090,06-27-2025,Q2-2025,Cần Thơ,TikTok Shop,BTMC-TrangSucCuoi-18K, Lê   THANH  Vy ,134,2,28900000,0,57800000,41040000,2870000,4.9,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1091,07-01-2025,Q3-2025,Hà Nội,TikTok Shop,BTMC-DayChuyenVangTa,HỒ  minh   sơn  ,139,2,15600000,0,31200000,24650000,1660000,3.9,Hoàn trả,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1092,23/08/2025,Q3-2025,Đà Nẵng,TikTok Shop,BTMC-TrangSucTre-14K,  NGÔ TUẤN   TÙNG ,201,5,4950000,1240000,23510000,15340000,1360000,4.5,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1093,09-16-2025,Q3-2025,Cần Thơ,Website Chính thức,BTMC-DayChuyenVangTa,  nguyễn   thị  THẢO ,62,1,15600000,310000,15290000,12320000,500000,5.0,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1094, 2025-10-22 ,Q4-2025,Cần Thơ,TikTok Shop,BTMC-DayChuyenVangTa,  đinh   anh  HÀ ,177,3,15600000,2340000,44460000,36970000,2480000,4.6,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1095,11-05-2025,Q4-2025,Cần Thơ,TikTok Shop,BTMC-VangRongThangLong, Đặng   ĐỨC  Tuấn ,114,2,22500000,2250000,42750000,37800000,2390000,4.0,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1096,2025-12-16,Q4-2025,Hải Phòng,TikTok Shop,BTMC-TrangSucTre-14K, Ngô   TUẤN  Vy ,64,1,4950000,250000,4700000,3070000,270000,4.7,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1097,01-08-2025,Q1-2025,Hải Phòng,TikTok Shop,BTMC-TrangSucTre-14K,ĐỖ  bảo   khoa  ,50,1,4950000,250000,4700000,3070000,240000,4.0,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1098,01/02/2025,Q1-2025,TP.HCM,Cửa hàng Flagship,BTMC-VangRongThangLong,HOÀNG  thanh   quân  ,91,3,22500000,0,67500000,56700000,1790000,4.0,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1099,2025-03-27,Q1-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K,  ĐẶNG ĐỨC   LINH ,28,1,28900000,1440000,27460000,20520000,1360000,5.0,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1100,08/04/2025,Q2-2025,Đà Nẵng,TikTok Shop,BTMC-VangRongThangLong,  NGÔ NGỌC   YẾN ,65,1,22500000,0,22500000,18900000,920000,4.9,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1101, 15/05/2025 ,Q2-2025,TP.HCM,Website Chính thức,BTMC-DayChuyenVangTa,  vũ   mai  AN ,34,1,15600000,0,15600000,12320000,430000,4.2,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1102,06-27-2025,Q2-2025,Hải Phòng,Website Chính thức,BTMC-TrangSucCuoi-18K, Đinh   ĐỨC  Nam ,113,2,28900000,0,57800000,41040000,3020000,4.1,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1103,2025-07-18,Q3-2025,Hà Nội,TikTok Shop,BTMC-TrangSucTre-14K,LÝ  ngọc   sơn  ,124,2,4950000,0,9900000,6140000,540000,4.0,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1104,08-05-2025,Q3-2025,Đà Nẵng,Shopee Mall,BTMC-VangRongThangLong, Nguyễn   ANH  Tùng ,63,2,22500000,900000,44100000,37800000,1620000,4.4,Đã hủy,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1105,2025-09-10,Q3-2025,Đà Nẵng,Shopee Mall,BTMC-DayChuyenVangTa,  dương   tuấn  ĐẠT ,35,1,15600000,780000,14820000,12320000,520000,4.9,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1106,10-27-2025,Q4-2025,Cần Thơ,Cửa hàng Flagship,BTMC-DayChuyenVangTa,  TRỊNH ANH   GIANG ,149,2,15600000,0,31200000,24650000,1670000,4.5,Hoàn trả,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1107, 22/11/2025 ,Q4-2025,Hà Nội,Website Chính thức,BTMC-VangRongThangLong, Dương   KHÁNH  Tùng ,86,2,22500000,0,45000000,37800000,1750000,3.7,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1108, 2025-12-28 ,Q4-2025,Hải Phòng,Shopee Mall,BTMC-VangRongThangLong, Trịnh   KHÁNH  Đạt ,47,1,22500000,450000,22050000,18900000,910000,4.3,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1109,23/01/2025,Q1-2025,Hà Nội,Cửa hàng Flagship,BTMC-TrangSucTre-14K, Dương   THỊ  Huyền ,135,2,4950000,0,9900000,6140000,510000,3.9,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1110,2025-02-03,Q1-2025,Cần Thơ,Website Chính thức,BTMC-DayChuyenVangTa,  PHẠM THỊ   NAM ,187,3,15600000,2340000,44460000,36970000,2050000,4.7,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1111,26/03/2025,Q1-2025,Hà Nội,Shopee Mall,BTMC-VangRongThangLong,HOÀNG  hoàng   hưng  ,30,1,22500000,450000,22050000,18900000,750000,4.1,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1112,04-11-2025,Q2-2025,Đà Nẵng,Shopee Mall,BTMC-VangRongThangLong, Hoàng   MINH  Chi ,143,3,22500000,0,67500000,56700000,1970000,4.6,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1113,05-02-2025,Q2-2025,Cần Thơ,Cửa hàng Flagship,BTMC-TrangSucTre-14K, Bùi   ĐỨC  Châu ,30,1,4950000,100000,4850000,3070000,200000,3.9,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1114,08/06/2025,Q2-2025,TP.HCM,Cửa hàng Flagship,BTMC-TrangSucTre-14K,DƯƠNG  phương   sơn  ,148,2,4950000,0,9900000,6140000,450000,4.4,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1115,07-10-2025,Q3-2025,Hải Phòng,Cửa hàng Flagship,BTMC-TrangSucTre-14K,  đỗ   bảo  DŨNG ,225,3,4950000,0,14850000,9210000,510000,4.2,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1116, 08-24-2025 ,Q3-2025,Cần Thơ,Website Chính thức,BTMC-TrangSucTre-14K,  LÊ THỊ   ĐẠT ,170,4,4950000,0,19800000,12280000,560000,3.8,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1117,05/09/2025,Q3-2025,Cần Thơ,Shopee Mall,BTMC-VangRongThangLong,VŨ  phương   mai  ,78,2,22500000,2250000,42750000,37800000,2170000,4.9,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1118,2025-10-11,Q4-2025,Hà Nội,Cửa hàng Flagship,BTMC-VangRongThangLong,  hồ   bảo  CHI ,63,1,22500000,450000,22050000,18900000,1310000,4.4,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1119,2025-11-17,Q4-2025,Hải Phòng,Shopee Mall,BTMC-VangRongThangLong, Phạm   HẢI  Nam ,86,3,22500000,0,67500000,56700000,3980000,3.8,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1120, 12-18-2025 ,Q4-2025,Cần Thơ,Cửa hàng Flagship,BTMC-DayChuyenVangTa,PHAN  khánh   chi  ,81,2,15600000,0,31200000,24650000,1040000,4.7,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1121,2025-01-22,Q1-2025,Hải Phòng,TikTok Shop,BTMC-TrangSucTre-14K,  đỗ   văn  LAN ,69,2,4950000,0,9900000,6140000,260000,4.3,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1122,06/02/2025,Q1-2025,Hải Phòng,Website Chính thức,BTMC-DayChuyenVangTa, Phan   BẢO  Phúc ,89,2,15600000,0,31200000,24650000,1100000,4.6,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1123,03-02-2025,Q1-2025,Hải Phòng,Website Chính thức,BTMC-DayChuyenVangTa, Lê   KHÁNH  Nam ,70,1,15600000,0,15600000,12320000,800000,4.2,Hoàn trả,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1124,04-13-2025,Q2-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K,ĐINH  ngọc   tùng  ,311,5,28900000,2890000,141610000,102600000,4710000,3.7,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1125,2025-05-02,Q2-2025,Cần Thơ,TikTok Shop,BTMC-VangRongThangLong,  HOÀNG THANH   PHÚC ,201,3,22500000,0,67500000,56700000,2410000,4.5,Hoàn trả,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1126,2025-06-06,Q2-2025,TP.HCM,TikTok Shop,BTMC-VangRongThangLong, Đặng   TUẤN  Chi ,69,1,22500000,450000,22050000,18900000,950000,4.4,Đã hủy,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1127,2025-07-16,Q3-2025,Cần Thơ,Shopee Mall,BTMC-TrangSucCuoi-18K,  bùi   phương  TRANG ,179,3,28900000,0,86700000,61560000,2570000,4.6,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1128,2025-08-17,Q3-2025,Hà Nội,Shopee Mall,BTMC-TrangSucTre-14K,  nguyễn   văn  HÀ ,61,2,4950000,200000,9700000,6140000,470000,3.7,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1129,2025-09-10,Q3-2025,Hà Nội,Website Chính thức,BTMC-TrangSucCuoi-18K, Bùi   MINH  Ngân ,33,1,28900000,580000,28320000,20520000,1020000,4.9,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1130,2025-10-19,Q4-2025,TP.HCM,TikTok Shop,BTMC-TrangSucCuoi-18K,  ngô   thị  ĐẠT ,89,2,28900000,1160000,56640000,41040000,3370000,4.3,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1131,23/11/2025,Q4-2025,Đà Nẵng,Website Chính thức,BTMC-VangRongThangLong,  đỗ   thanh  TÙNG ,38,1,22500000,0,22500000,18900000,1220000,4.4,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1132,12-04-2025,Q4-2025,Cần Thơ,Shopee Mall,BTMC-TrangSucTre-14K,PHAN  mai   vy  ,284,4,4950000,400000,19400000,12280000,1150000,4.6,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1133,2025-01-14,Q1-2025,Đà Nẵng,Website Chính thức,BTMC-TrangSucTre-14K, Dương   THANH  Tùng ,66,1,4950000,100000,4850000,3070000,240000,4.9,Đã hủy,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1134, 2025-02-15 ,Q1-2025,Hải Phòng,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K,  bùi   quốc  LONG ,100,2,28900000,1160000,56640000,41040000,2100000,4.1,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1135,25/03/2025,Q1-2025,Hà Nội,Shopee Mall,BTMC-VangRongThangLong, Võ   BẢO  Thảo ,129,2,22500000,2250000,42750000,37800000,1670000,4.1,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1136,2025-04-20,Q2-2025,Cần Thơ,TikTok Shop,BTMC-TrangSucTre-14K,  ĐINH THỊ   BÌNH ,111,2,4950000,200000,9700000,6140000,320000,4.2,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1137, 24/05/2025 ,Q2-2025,Hải Phòng,Shopee Mall,BTMC-VangRongThangLong, Bùi   HẢI  Tùng ,234,4,22500000,1800000,88200000,75600000,2700000,4.3,Hoàn trả,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1138,14/06/2025,Q2-2025,Hải Phòng,TikTok Shop,BTMC-DayChuyenVangTa,  ĐỖ MAI   KIỆT ,220,4,15600000,1250000,61150000,49300000,2360000,3.8,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1139,2025-07-19,Q3-2025,Hà Nội,Website Chính thức,BTMC-DayChuyenVangTa,  TRỊNH THỊ   ĐẠT ,95,2,15600000,620000,30580000,24650000,1130000,4.2,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1140,04/08/2025,Q3-2025,Hải Phòng,TikTok Shop,BTMC-DayChuyenVangTa,  BÙI KHÁNH   LONG ,112,2,15600000,620000,30580000,24650000,1260000,4.9,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1141,2025-09-02,Q3-2025,Hà Nội,TikTok Shop,BTMC-TrangSucTre-14K, Ngô   KHÁNH  Khoa ,63,2,4950000,0,9900000,6140000,290000,4.1,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1142,2025-10-01,Q4-2025,Hà Nội,Shopee Mall,BTMC-TrangSucCuoi-18K,  VÕ ANH   VY ,174,3,28900000,1730000,84970000,61560000,3190000,5.0,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1143, 2025-11-12 ,Q4-2025,Hải Phòng,Shopee Mall,BTMC-DayChuyenVangTa,  TRẦN HOÀNG   HUYỀN ,47,1,15600000,780000,14820000,12320000,520000,4.7,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1144,25/12/2025,Q4-2025,Cần Thơ,Cửa hàng Flagship,BTMC-VangRongThangLong, Võ   BẢO  Phúc ,63,1,22500000,1120000,21380000,18900000,940000,4.9,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1145,01-06-2025,Q1-2025,Hải Phòng,Shopee Mall,BTMC-VangRongThangLong,  LÝ TUẤN   NGÂN ,64,1,22500000,1120000,21380000,18900000,850000,4.4,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1146,23/02/2025,Q1-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-VangRongThangLong,  HỒ KHÁNH   THẢO ,43,1,22500000,1120000,21380000,18900000,860000,4.2,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1147,03-17-2025,Q1-2025,Cần Thơ,TikTok Shop,BTMC-TrangSucCuoi-18K,  HỒ HẢI   TRANG ,34,1,28900000,0,28900000,20520000,1630000,4.2,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1148, 04-24-2025 ,Q2-2025,TP.HCM,Cửa hàng Flagship,BTMC-VangRongThangLong,  VÕ MINH   KHOA ,83,2,22500000,2250000,42750000,37800000,1560000,4.1,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1149, 16/05/2025 ,Q2-2025,Cần Thơ,Shopee Mall,BTMC-TrangSucCuoi-18K, Ngô   BẢO  Dũng ,80,2,28900000,2890000,54910000,41040000,3030000,4.1,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1150,2025-06-03,Q2-2025,Đà Nẵng,Website Chính thức,BTMC-DayChuyenVangTa,VÕ  quốc   thảo  ,89,2,15600000,620000,30580000,24650000,1680000,3.8,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1151, 07-19-2025 ,Q3-2025,Cần Thơ,TikTok Shop,BTMC-TrangSucCuoi-18K,PHAN  văn   tùng  ,97,3,28900000,0,86700000,61560000,4750000,4.0,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1152,08-11-2025,Q3-2025,Cần Thơ,Shopee Mall,BTMC-TrangSucTre-14K, Bùi   HOÀNG  Hà ,103,2,4950000,0,9900000,6140000,400000,4.6,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1153,19/09/2025,Q3-2025,TP.HCM,TikTok Shop,BTMC-TrangSucCuoi-18K,  PHAN HẢI   HÀ ,39,1,28900000,1440000,27460000,20520000,1630000,4.0,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1154,2025-10-12,Q4-2025,Hải Phòng,Shopee Mall,BTMC-TrangSucCuoi-18K,  NGUYỄN HOÀNG   LONG ,259,5,28900000,0,144500000,102600000,6570000,4.0,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1155,11-13-2025,Q4-2025,TP.HCM,TikTok Shop,BTMC-TrangSucCuoi-18K,  dương   phương  HÀ ,88,2,28900000,2890000,54910000,41040000,2030000,3.9,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1156,14/12/2025,Q4-2025,Cần Thơ,Shopee Mall,BTMC-VangRongThangLong,VÕ  thanh   trang  ,164,3,22500000,1350000,66150000,56700000,3120000,4.5,Đã hủy,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1157,2025-01-14,Q1-2025,Hải Phòng,Website Chính thức,BTMC-TrangSucTre-14K, Hồ   GIA  Đạt ,74,2,4950000,0,9900000,6140000,500000,4.9,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1158,2025-02-17,Q1-2025,Cần Thơ,Cửa hàng Flagship,BTMC-VangRongThangLong,  VŨ THU   QUÂN ,64,1,22500000,0,22500000,18900000,660000,4.1,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1159, 2025-03-15 ,Q1-2025,Hải Phòng,Website Chính thức,BTMC-VangRongThangLong, Đặng   VĂN  Tùng ,45,1,22500000,450000,22050000,18900000,980000,3.7,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1160,04-12-2025,Q2-2025,Hải Phòng,Cửa hàng Flagship,BTMC-VangRongThangLong,  đặng   thanh  GIANG ,30,1,22500000,450000,22050000,18900000,1210000,3.9,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1161,2025-05-10,Q2-2025,TP.HCM,TikTok Shop,BTMC-DayChuyenVangTa, Võ   TUẤN  Long ,142,2,15600000,620000,30580000,24650000,1700000,4.0,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1162, 2025-06-12 ,Q2-2025,TP.HCM,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K, Lý   THỊ  Huyền ,123,2,28900000,0,57800000,41040000,3150000,4.3,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1163,07-11-2025,Q3-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-TrangSucTre-14K,NGÔ  ngọc   huyền  ,90,3,4950000,300000,14550000,9210000,860000,3.7,Đã hủy,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1164, 2025-08-05 ,Q3-2025,TP.HCM,Website Chính thức,BTMC-DayChuyenVangTa, Bùi   MINH  Châu ,351,5,15600000,3900000,74100000,61620000,3560000,4.9,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1165,12/09/2025,Q3-2025,Cần Thơ,Cửa hàng Flagship,BTMC-VangRongThangLong,  phạm   văn  ĐẠT ,125,3,22500000,3380000,64120000,56700000,1840000,4.1,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1166,2025-10-02,Q4-2025,Cần Thơ,Cửa hàng Flagship,BTMC-VangRongThangLong,HOÀNG  minh   châu  ,134,2,22500000,0,45000000,37800000,1570000,4.5,Đã hủy,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1167,11-03-2025,Q4-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-TrangSucTre-14K,  NGUYỄN ĐỨC   TUẤN ,157,4,4950000,990000,18810000,12280000,650000,4.3,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1168,12-28-2025,Q4-2025,Đà Nẵng,Website Chính thức,BTMC-DayChuyenVangTa, Đinh   TUẤN  Lan ,54,1,15600000,310000,15290000,12320000,500000,4.4,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1169,01-21-2025,Q1-2025,Hải Phòng,Cửa hàng Flagship,BTMC-TrangSucTre-14K,PHAN  anh   quân  ,119,3,4950000,0,14850000,9210000,610000,4.9,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1170,2025-02-12,Q1-2025,Cần Thơ,TikTok Shop,BTMC-TrangSucTre-14K, Bùi   HOÀNG  Chi ,85,2,4950000,0,9900000,6140000,410000,3.7,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1171,10/03/2025,Q1-2025,Hải Phòng,TikTok Shop,BTMC-DayChuyenVangTa, Dương   ANH  Lan ,117,4,15600000,3120000,59280000,49300000,1960000,5.0,Đã hủy,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1172,2025-04-10,Q2-2025,TP.HCM,Shopee Mall,BTMC-TrangSucCuoi-18K,  VÕ QUỐC   HƯNG ,80,2,28900000,1160000,56640000,41040000,1960000,4.1,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1173,24/05/2025,Q2-2025,TP.HCM,Cửa hàng Flagship,BTMC-DayChuyenVangTa, Lê   THU  Trang ,71,1,15600000,0,15600000,12320000,580000,3.9,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1174,06-19-2025,Q2-2025,Cần Thơ,Website Chính thức,BTMC-TrangSucCuoi-18K,  PHAN GIA   CHI ,72,2,28900000,2890000,54910000,41040000,2240000,3.7,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1175,07-08-2025,Q3-2025,Cần Thơ,Cửa hàng Flagship,BTMC-VangRongThangLong,HỒ  hoàng   trang  ,187,3,22500000,3380000,64120000,56700000,2630000,4.7,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1176,21/08/2025,Q3-2025,TP.HCM,Website Chính thức,BTMC-VangRongThangLong,  TRẦN THU   ĐẠT ,89,3,22500000,1350000,66150000,56700000,3540000,4.3,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1177,09-13-2025,Q3-2025,Hải Phòng,Website Chính thức,BTMC-DayChuyenVangTa,ĐINH  hoàng   đạt  ,34,1,15600000,0,15600000,12320000,730000,4.9,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1178, 25/10/2025 ,Q4-2025,Hà Nội,TikTok Shop,BTMC-TrangSucTre-14K,  ĐỖ GIA   LONG ,112,2,4950000,200000,9700000,6140000,280000,3.8,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1179, 11-26-2025 ,Q4-2025,TP.HCM,Shopee Mall,BTMC-TrangSucCuoi-18K, Đinh   QUỐC  Lan ,329,5,28900000,2890000,141610000,102600000,6110000,3.9,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1180,2025-12-25,Q4-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K,  NGUYỄN ANH   BÌNH ,58,1,28900000,1440000,27460000,20520000,720000,5.0,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1181,15/01/2025,Q1-2025,Hà Nội,Shopee Mall,BTMC-DayChuyenVangTa, Đinh   BẢO  Long ,38,1,15600000,0,15600000,12320000,610000,3.6,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1182, 02-04-2025 ,Q1-2025,Hải Phòng,TikTok Shop,BTMC-TrangSucCuoi-18K,  HOÀNG BẢO   HÀ ,191,5,28900000,7220000,137280000,102600000,5980000,4.6,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1183,2025-03-18,Q1-2025,Đà Nẵng,Website Chính thức,BTMC-TrangSucTre-14K,  TRẦN HẢI   HÀ ,55,1,4950000,0,4950000,3070000,150000,4.0,Hoàn trả,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1184, 07/04/2025 ,Q2-2025,Hải Phòng,Website Chính thức,BTMC-TrangSucCuoi-18K,  TRỊNH GIA   LONG ,242,4,28900000,0,115600000,82080000,3080000,4.9,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1185, 2025-05-16 ,Q2-2025,Hải Phòng,Website Chính thức,BTMC-TrangSucTre-14K,  BÙI HẢI   CHI ,30,1,4950000,0,4950000,3070000,270000,4.2,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1186,06-01-2025,Q2-2025,Đà Nẵng,Website Chính thức,BTMC-TrangSucCuoi-18K,LÝ  hải   nam  ,56,2,28900000,2890000,54910000,41040000,1620000,4.0,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1187,07/07/2025,Q3-2025,Hà Nội,Shopee Mall,BTMC-DayChuyenVangTa, Vũ   HOÀNG  Bình ,159,4,15600000,0,62400000,49300000,3300000,4.0,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1188, 04/08/2025 ,Q3-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-DayChuyenVangTa,  trịnh   hải  THẢO ,145,3,15600000,0,46800000,36970000,1820000,3.6,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1189,2025-09-27,Q3-2025,TP.HCM,Shopee Mall,BTMC-TrangSucTre-14K,  phan   văn  DŨNG ,129,2,4950000,200000,9700000,6140000,570000,3.7,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1190,10/10/2025,Q4-2025,TP.HCM,Shopee Mall,BTMC-TrangSucCuoi-18K,  bùi   ngọc  BÌNH ,293,4,28900000,0,115600000,82080000,5960000,4.3,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1191,08/11/2025,Q4-2025,TP.HCM,TikTok Shop,BTMC-TrangSucCuoi-18K,  NGUYỄN ĐỨC   BÌNH ,28,1,28900000,1440000,27460000,20520000,960000,4.7,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1192,12-03-2025,Q4-2025,TP.HCM,Shopee Mall,BTMC-TrangSucTre-14K,  PHAN NGỌC   KHOA ,193,3,4950000,300000,14550000,9210000,820000,5.0,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1193,01-26-2025,Q1-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-TrangSucTre-14K, Dương   VĂN  Nam ,161,3,4950000,0,14850000,9210000,520000,4.7,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1194,02-07-2025,Q1-2025,Đà Nẵng,TikTok Shop,BTMC-DayChuyenVangTa,ĐẶNG  minh   tùng  ,73,2,15600000,1560000,29640000,24650000,1590000,4.8,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1195,03-08-2025,Q1-2025,Đà Nẵng,TikTok Shop,BTMC-DayChuyenVangTa,  dương   thu  HÀ ,28,1,15600000,0,15600000,12320000,830000,4.6,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1196,13/04/2025,Q2-2025,Cần Thơ,TikTok Shop,BTMC-TrangSucCuoi-18K,  nguyễn   bảo  SƠN ,149,2,28900000,1160000,56640000,41040000,2990000,3.9,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1197,2025-05-27,Q2-2025,Hà Nội,Website Chính thức,BTMC-VangRongThangLong,HỒ  thanh   đạt  ,105,3,22500000,1350000,66150000,56700000,3560000,4.8,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1198,21/06/2025,Q2-2025,Hải Phòng,TikTok Shop,BTMC-TrangSucCuoi-18K,  PHẠM QUỐC   HUYỀN ,46,1,28900000,0,28900000,20520000,1010000,4.4,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1199,07-18-2025,Q3-2025,Cần Thơ,Cửa hàng Flagship,BTMC-TrangSucTre-14K, Hồ   THỊ  Yến ,33,1,4950000,0,4950000,3070000,200000,4.9,Đã hủy,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1200, 2025-08-20 ,Q3-2025,Cần Thơ,Cửa hàng Flagship,BTMC-VangRongThangLong, Trịnh   MAI  Huyền ,68,1,22500000,0,22500000,18900000,930000,4.1,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1201,2025-09-01,Q3-2025,TP.HCM,TikTok Shop,BTMC-TrangSucCuoi-18K,ĐẶNG  hoàng   bình  ,112,2,28900000,1160000,56640000,41040000,2700000,3.7,Hoàn trả,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1202,10-20-2025,Q4-2025,TP.HCM,Shopee Mall,BTMC-VangRongThangLong, Ngô   PHƯƠNG  Thảo ,119,3,22500000,3380000,64120000,56700000,3220000,4.6,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1203,2025-11-10,Q4-2025,Cần Thơ,Cửa hàng Flagship,BTMC-TrangSucTre-14K,  LÝ MINH   PHÚC ,125,3,4950000,740000,14110000,9210000,500000,4.9,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1204,03/12/2025,Q4-2025,Đà Nẵng,Website Chính thức,BTMC-TrangSucCuoi-18K,  trịnh   gia  CHI ,28,1,28900000,580000,28320000,20520000,1490000,4.4,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1205,2025-01-05,Q1-2025,Cần Thơ,Website Chính thức,BTMC-VangRongThangLong,  LÝ THANH   AN ,39,1,22500000,1120000,21380000,18900000,540000,3.9,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1206,02-15-2025,Q1-2025,Hà Nội,Shopee Mall,BTMC-VangRongThangLong,NGÔ  gia   giang  ,67,1,22500000,0,22500000,18900000,1200000,4.1,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1207,2025-03-17,Q1-2025,Hà Nội,Cửa hàng Flagship,BTMC-DayChuyenVangTa,  lê   minh  CHI ,121,2,15600000,0,31200000,24650000,1460000,4.3,Đã hủy,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1208, 2025-04-10 ,Q2-2025,Đà Nẵng,Shopee Mall,BTMC-TrangSucTre-14K,  TRẦN PHƯƠNG   MAI ,43,1,4950000,250000,4700000,3070000,180000,3.7,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1209,05-26-2025,Q2-2025,Hải Phòng,Cửa hàng Flagship,BTMC-TrangSucTre-14K,  phan   văn  LINH ,43,1,4950000,0,4950000,3070000,240000,4.2,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1210,06-11-2025,Q2-2025,Hà Nội,TikTok Shop,BTMC-VangRongThangLong,  NGUYỄN ANH   NAM ,66,1,22500000,0,22500000,18900000,780000,3.6,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1211,07-23-2025,Q3-2025,Cần Thơ,Shopee Mall,BTMC-TrangSucTre-14K,  hồ   anh  HUYỀN ,46,1,4950000,0,4950000,3070000,240000,4.7,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1212,2025-08-10,Q3-2025,TP.HCM,Website Chính thức,BTMC-TrangSucTre-14K, Đinh   MAI  Nam ,60,1,4950000,250000,4700000,3070000,270000,4.1,Đã hủy,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1213,2025-09-09,Q3-2025,TP.HCM,Cửa hàng Flagship,BTMC-DayChuyenVangTa,  lê   hải  DŨNG ,153,4,15600000,3120000,59280000,49300000,2560000,4.6,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1214,02/10/2025,Q4-2025,Đà Nẵng,TikTok Shop,BTMC-VangRongThangLong,  NGUYỄN THU   QUÂN ,216,4,22500000,4500000,85500000,75600000,5120000,3.8,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1215, 14/11/2025 ,Q4-2025,Hải Phòng,Shopee Mall,BTMC-DayChuyenVangTa, Trịnh   NGỌC  Tuấn ,49,1,15600000,0,15600000,12320000,930000,4.8,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1216,12-27-2025,Q4-2025,TP.HCM,TikTok Shop,BTMC-TrangSucCuoi-18K,LÊ  mai   hưng  ,44,1,28900000,1440000,27460000,20520000,930000,3.7,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1217,01-25-2025,Q1-2025,Hà Nội,Website Chính thức,BTMC-DayChuyenVangTa,  ĐỖ ĐỨC   QUÂN ,62,1,15600000,0,15600000,12320000,830000,4.0,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1218,19/02/2025,Q1-2025,Đà Nẵng,Website Chính thức,BTMC-TrangSucCuoi-18K,  phạm   hải  TÙNG ,150,2,28900000,2890000,54910000,41040000,3260000,3.9,Hoàn trả,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1219,01/03/2025,Q1-2025,TP.HCM,TikTok Shop,BTMC-TrangSucCuoi-18K,HOÀNG  thị   yến  ,134,2,28900000,1160000,56640000,41040000,2740000,5.0,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1220,16/04/2025,Q2-2025,Hải Phòng,Cửa hàng Flagship,BTMC-VangRongThangLong,  võ   tuấn  LONG ,115,2,22500000,0,45000000,37800000,1530000,3.9,Đã hủy,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1221,2025-05-28,Q2-2025,Đà Nẵng,TikTok Shop,BTMC-TrangSucTre-14K, Ngô   QUỐC  Huyền ,76,2,4950000,500000,9400000,6140000,500000,4.6,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1222,06-22-2025,Q2-2025,Hải Phòng,Cửa hàng Flagship,BTMC-TrangSucTre-14K,  ĐẶNG ANH   NAM ,30,1,4950000,0,4950000,3070000,290000,4.5,Đã hủy,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1223,2025-07-23,Q3-2025,TP.HCM,Shopee Mall,BTMC-TrangSucCuoi-18K, Trịnh   MINH  Kiệt ,138,3,28900000,0,86700000,61560000,3880000,4.6,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1224,08-23-2025,Q3-2025,Đà Nẵng,Shopee Mall,BTMC-TrangSucTre-14K, Lê   KHÁNH  Hưng ,37,1,4950000,250000,4700000,3070000,120000,4.1,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1225,12/09/2025,Q3-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K,  ĐẶNG HOÀNG   TÙNG ,52,1,28900000,1440000,27460000,20520000,1520000,4.7,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1226,10-19-2025,Q4-2025,Hà Nội,Website Chính thức,BTMC-VangRongThangLong, Trần   HOÀNG  Dũng ,298,4,22500000,4500000,85500000,75600000,3450000,3.6,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1227,11-11-2025,Q4-2025,Hà Nội,Cửa hàng Flagship,BTMC-TrangSucTre-14K,VŨ  anh   nam  ,61,2,4950000,200000,9700000,6140000,460000,4.6,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1228,22/12/2025,Q4-2025,TP.HCM,Website Chính thức,BTMC-TrangSucTre-14K,VŨ  khánh   giang  ,63,2,4950000,500000,9400000,6140000,360000,4.1,Đã hủy,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1229,2025-01-28,Q1-2025,Hà Nội,Shopee Mall,BTMC-TrangSucTre-14K,  LÝ TUẤN   DŨNG ,99,2,4950000,500000,9400000,6140000,440000,4.8,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1230,02-22-2025,Q1-2025,Hà Nội,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K,  HỒ GIA   TUẤN ,149,2,28900000,0,57800000,41040000,2780000,3.9,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1231,04/03/2025,Q1-2025,TP.HCM,TikTok Shop,BTMC-TrangSucCuoi-18K,  DƯƠNG PHƯƠNG   KIỆT ,284,4,28900000,5780000,109820000,82080000,3880000,4.2,Hoàn trả,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1232, 14/04/2025 ,Q2-2025,Cần Thơ,Website Chính thức,BTMC-VangRongThangLong,PHAN  hoàng   tuấn  ,48,1,22500000,450000,22050000,18900000,1260000,3.9,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1233,2025-05-10,Q2-2025,Hải Phòng,TikTok Shop,BTMC-VangRongThangLong,  TRẦN GIA   CHI ,34,1,22500000,0,22500000,18900000,1200000,4.5,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1234,13/06/2025,Q2-2025,TP.HCM,Shopee Mall,BTMC-TrangSucCuoi-18K,  BÙI TUẤN   CHÂU ,52,1,28900000,0,28900000,20520000,1240000,4.2,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1235, 07-18-2025 ,Q3-2025,Cần Thơ,Website Chính thức,BTMC-TrangSucTre-14K,  lý   thanh  QUÂN ,48,1,4950000,100000,4850000,3070000,190000,5.0,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1236, 2025-08-20 ,Q3-2025,Cần Thơ,Cửa hàng Flagship,BTMC-VangRongThangLong,  phạm   thị  HÀ ,126,2,22500000,2250000,42750000,37800000,1110000,4.7,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1237, 09-16-2025 ,Q3-2025,Cần Thơ,Cửa hàng Flagship,BTMC-VangRongThangLong,  LÝ HẢI   NGÂN ,57,2,22500000,900000,44100000,37800000,2160000,4.2,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1238,21/10/2025,Q4-2025,Đà Nẵng,Website Chính thức,BTMC-TrangSucTre-14K, Bùi   THANH  Nam ,40,1,4950000,0,4950000,3070000,160000,4.6,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1239,04/11/2025,Q4-2025,TP.HCM,Cửa hàng Flagship,BTMC-VangRongThangLong,  hoàng   khánh  SƠN ,54,1,22500000,1120000,21380000,18900000,830000,4.7,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1240,24/12/2025,Q4-2025,Hà Nội,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K,LÊ  khánh   đạt  ,108,3,28900000,4340000,82360000,61560000,4140000,4.4,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1241, 24/01/2025 ,Q1-2025,Hải Phòng,Website Chính thức,BTMC-TrangSucCuoi-18K, Lý   MINH  Nam ,73,1,28900000,580000,28320000,20520000,1370000,4.3,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1242,16/02/2025,Q1-2025,Cần Thơ,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K, Lê   VĂN  Lan ,73,1,28900000,0,28900000,20520000,850000,3.6,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1243,03-14-2025,Q1-2025,Đà Nẵng,TikTok Shop,BTMC-TrangSucTre-14K,ĐINH  minh   vy  ,50,1,4950000,250000,4700000,3070000,280000,4.4,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1244,18/04/2025,Q2-2025,Hải Phòng,TikTok Shop,BTMC-TrangSucTre-14K,  PHẠM KHÁNH   LONG ,56,1,4950000,0,4950000,3070000,200000,4.2,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1245,05-11-2025,Q2-2025,Hà Nội,Website Chính thức,BTMC-VangRongThangLong,  phan   đức  VY ,53,1,22500000,450000,22050000,18900000,620000,4.8,Hoàn trả,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1246, 04/06/2025 ,Q2-2025,Hải Phòng,Website Chính thức,BTMC-DayChuyenVangTa,  HOÀNG MINH   AN ,83,2,15600000,1560000,29640000,24650000,1410000,3.9,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1247, 07-21-2025 ,Q3-2025,Hải Phòng,TikTok Shop,BTMC-DayChuyenVangTa,  PHAN KHÁNH   TRANG ,133,3,15600000,940000,45860000,36970000,1610000,4.1,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1248,2025-08-20,Q3-2025,Hà Nội,TikTok Shop,BTMC-TrangSucTre-14K, Lê   BẢO  An ,163,3,4950000,740000,14110000,9210000,550000,4.6,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1249,09-12-2025,Q3-2025,Hà Nội,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K,PHẠM  minh   nam  ,133,2,28900000,2890000,54910000,41040000,1520000,4.7,Đã hủy,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1250, 2025-10-15 ,Q4-2025,Đà Nẵng,Shopee Mall,BTMC-VangRongThangLong, Phạm   TUẤN  Hà ,59,1,22500000,1120000,21380000,18900000,690000,4.7,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1251,2025-11-05,Q4-2025,Cần Thơ,Website Chính thức,BTMC-DayChuyenVangTa,TRỊNH  ngọc   châu  ,243,4,15600000,3120000,59280000,49300000,2100000,4.2,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1252,06/12/2025,Q4-2025,Đà Nẵng,Website Chính thức,BTMC-DayChuyenVangTa,  hoàng   tuấn  KHOA ,33,1,15600000,780000,14820000,12320000,700000,4.5,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1253,01-24-2025,Q1-2025,Hải Phòng,Website Chính thức,BTMC-TrangSucTre-14K,  VÕ HẢI   SƠN ,44,1,4950000,0,4950000,3070000,250000,4.3,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1254,24/02/2025,Q1-2025,Hải Phòng,Shopee Mall,BTMC-DayChuyenVangTa,  LÊ THỊ   QUÂN ,40,1,15600000,310000,15290000,12320000,470000,5.0,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1255,2025-03-12,Q1-2025,Cần Thơ,Website Chính thức,BTMC-VangRongThangLong, Trịnh   KHÁNH  Hưng ,272,5,22500000,0,112500000,94500000,5120000,4.1,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1256,04-24-2025,Q2-2025,Đà Nẵng,Shopee Mall,BTMC-TrangSucCuoi-18K,  NGUYỄN TUẤN   PHÚC ,251,4,28900000,2310000,113290000,82080000,6300000,4.7,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1257,05-28-2025,Q2-2025,Hải Phòng,Website Chính thức,BTMC-DayChuyenVangTa,TRẦN  thị   quân  ,68,1,15600000,310000,15290000,12320000,510000,5.0,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1258, 2025-06-04 ,Q2-2025,Đà Nẵng,TikTok Shop,BTMC-VangRongThangLong, Võ   BẢO  Quân ,31,1,22500000,1120000,21380000,18900000,640000,3.9,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1259,2025-07-28,Q3-2025,Hải Phòng,Website Chính thức,BTMC-DayChuyenVangTa,HOÀNG  minh   yến  ,62,1,15600000,780000,14820000,12320000,380000,4.6,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1260,08-01-2025,Q3-2025,Hà Nội,TikTok Shop,BTMC-DayChuyenVangTa,  trần   thanh  LINH ,87,2,15600000,0,31200000,24650000,1470000,3.9,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1261,19/09/2025,Q3-2025,Cần Thơ,TikTok Shop,BTMC-VangRongThangLong, Vũ   QUỐC  Phúc ,153,3,22500000,1350000,66150000,56700000,2330000,4.2,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1262,09/10/2025,Q4-2025,TP.HCM,Cửa hàng Flagship,BTMC-DayChuyenVangTa,  bùi   hoàng  VY ,41,1,15600000,310000,15290000,12320000,510000,4.6,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1263,21/11/2025,Q4-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-DayChuyenVangTa, Hoàng   MINH  Sơn ,273,5,15600000,3900000,74100000,61620000,3600000,4.9,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1264,04/12/2025,Q4-2025,Đà Nẵng,TikTok Shop,BTMC-TrangSucTre-14K, Hồ   GIA  Vy ,215,5,4950000,1240000,23510000,15340000,740000,4.6,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1265,01-14-2025,Q1-2025,Đà Nẵng,TikTok Shop,BTMC-TrangSucCuoi-18K,  ĐẶNG THU   HUYỀN ,143,2,28900000,2890000,54910000,41040000,2960000,4.3,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1266, 2025-02-06 ,Q1-2025,Hải Phòng,Shopee Mall,BTMC-VangRongThangLong,VŨ  minh   lan  ,73,1,22500000,450000,22050000,18900000,740000,3.9,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1267,03-21-2025,Q1-2025,Đà Nẵng,TikTok Shop,BTMC-VangRongThangLong, Trịnh   VĂN  Nam ,101,2,22500000,0,45000000,37800000,1630000,3.8,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1268,2025-04-17,Q2-2025,Đà Nẵng,Shopee Mall,BTMC-TrangSucTre-14K, Trần   THỊ  Tuấn ,29,1,4950000,0,4950000,3070000,130000,4.1,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1269,05-18-2025,Q2-2025,Hải Phòng,Shopee Mall,BTMC-VangRongThangLong,  ngô   gia  NAM ,72,1,22500000,0,22500000,18900000,770000,4.0,Hoàn trả,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1270,06-12-2025,Q2-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-TrangSucTre-14K,NGÔ  anh   sơn  ,140,3,4950000,740000,14110000,9210000,810000,3.6,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1271, 09/07/2025 ,Q3-2025,Cần Thơ,Website Chính thức,BTMC-VangRongThangLong,  HOÀNG MINH   AN ,48,1,22500000,450000,22050000,18900000,600000,3.6,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1272, 2025-08-18 ,Q3-2025,Đà Nẵng,Website Chính thức,BTMC-TrangSucCuoi-18K,  ĐỖ THU   ĐẠT ,126,2,28900000,0,57800000,41040000,1990000,3.8,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1273,2025-09-10,Q3-2025,TP.HCM,Cửa hàng Flagship,BTMC-TrangSucTre-14K, Hoàng   BẢO  Đạt ,86,2,4950000,500000,9400000,6140000,250000,4.1,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1274,13/10/2025,Q4-2025,Hải Phòng,TikTok Shop,BTMC-VangRongThangLong, Dương   MINH  Huyền ,174,3,22500000,3380000,64120000,56700000,3110000,4.2,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1275,2025-11-24,Q4-2025,Hà Nội,Cửa hàng Flagship,BTMC-TrangSucTre-14K, Vũ   MAI  Linh ,148,3,4950000,0,14850000,9210000,710000,4.9,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1276,2025-12-19,Q4-2025,Cần Thơ,Cửa hàng Flagship,BTMC-DayChuyenVangTa,  LÝ KHÁNH   KHOA ,36,1,15600000,310000,15290000,12320000,450000,3.7,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1277,27/01/2025,Q1-2025,Cần Thơ,Website Chính thức,BTMC-TrangSucTre-14K,  DƯƠNG ANH   GIANG ,71,1,4950000,0,4950000,3070000,210000,3.8,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1278,02-19-2025,Q1-2025,Cần Thơ,TikTok Shop,BTMC-DayChuyenVangTa, Phạm   ANH  Vy ,28,1,15600000,0,15600000,12320000,490000,3.6,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1279,12/03/2025,Q1-2025,TP.HCM,Website Chính thức,BTMC-TrangSucCuoi-18K, Trịnh   GIA  Thảo ,41,1,28900000,1440000,27460000,20520000,1160000,4.2,Đã hủy,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1280,01/04/2025,Q2-2025,Cần Thơ,Cửa hàng Flagship,BTMC-TrangSucTre-14K,LÝ  văn   kiệt  ,37,1,4950000,100000,4850000,3070000,240000,4.4,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1281, 05/05/2025 ,Q2-2025,Cần Thơ,TikTok Shop,BTMC-VangRongThangLong, Phạm   NGỌC  Quân ,148,2,22500000,900000,44100000,37800000,1780000,4.3,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1282,04/06/2025,Q2-2025,Hải Phòng,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K,  TRẦN ANH   HÀ ,73,2,28900000,2890000,54910000,41040000,2310000,4.5,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1283, 15/07/2025 ,Q3-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-VangRongThangLong, Võ   NGỌC  Thảo ,136,3,22500000,1350000,66150000,56700000,1760000,4.9,Hoàn trả,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1284, 27/08/2025 ,Q3-2025,Cần Thơ,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K, Hoàng   GIA  An ,102,2,28900000,0,57800000,41040000,2660000,4.2,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1285, 05/09/2025 ,Q3-2025,Hải Phòng,TikTok Shop,BTMC-TrangSucTre-14K,  nguyễn   thị  HUYỀN ,142,2,4950000,0,9900000,6140000,330000,4.2,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1286,2025-10-08,Q4-2025,TP.HCM,Cửa hàng Flagship,BTMC-TrangSucTre-14K,  TRẦN BẢO   HÀ ,48,1,4950000,0,4950000,3070000,160000,4.5,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1287, 11-21-2025 ,Q4-2025,Cần Thơ,Shopee Mall,BTMC-VangRongThangLong,  đinh   thanh  DŨNG ,45,1,22500000,0,22500000,18900000,950000,4.8,Hoàn trả,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1288, 2025-12-26 ,Q4-2025,Hà Nội,Website Chính thức,BTMC-DayChuyenVangTa, Hồ   THỊ  Giang ,126,3,15600000,2340000,44460000,36970000,2130000,4.1,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1289,01/01/2025,Q1-2025,Hà Nội,Shopee Mall,BTMC-TrangSucCuoi-18K,ĐẶNG  gia   yến  ,75,1,28900000,1440000,27460000,20520000,1400000,4.9,Hoàn trả,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1290,21/02/2025,Q1-2025,TP.HCM,Shopee Mall,BTMC-VangRongThangLong,VÕ  mai   vy  ,240,4,22500000,4500000,85500000,75600000,2540000,4.2,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1291, 2025-03-02 ,Q1-2025,Đà Nẵng,Shopee Mall,BTMC-TrangSucCuoi-18K,  lý   bảo  HÀ ,29,1,28900000,1440000,27460000,20520000,1590000,3.9,Hoàn trả,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1292,2025-04-27,Q2-2025,TP.HCM,Cửa hàng Flagship,BTMC-DayChuyenVangTa, Phạm   ANH  Phúc ,203,5,15600000,3900000,74100000,61620000,2260000,4.7,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1293,16/05/2025,Q2-2025,Hải Phòng,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K, Lê   PHƯƠNG  Quân ,160,3,28900000,4340000,82360000,61560000,4200000,3.7,Đã hủy,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1294,2025-06-15,Q2-2025,Hà Nội,Cửa hàng Flagship,BTMC-DayChuyenVangTa,  trần   mai  HƯNG ,65,1,15600000,0,15600000,12320000,840000,4.8,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1295,20/07/2025,Q3-2025,Cần Thơ,TikTok Shop,BTMC-TrangSucCuoi-18K,  PHAN VĂN   KHOA ,61,1,28900000,580000,28320000,20520000,1190000,3.9,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1296,10/08/2025,Q3-2025,Hải Phòng,Website Chính thức,BTMC-DayChuyenVangTa,  LÝ ĐỨC   ĐẠT ,32,1,15600000,310000,15290000,12320000,540000,4.1,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1297,09-19-2025,Q3-2025,TP.HCM,Shopee Mall,BTMC-TrangSucCuoi-18K, Lê   THANH  Lan ,292,4,28900000,5780000,109820000,82080000,4750000,4.1,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1298, 11/10/2025 ,Q4-2025,Hải Phòng,Cửa hàng Flagship,BTMC-VangRongThangLong,  phạm   thu  HUYỀN ,93,3,22500000,0,67500000,56700000,3200000,4.0,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1299,11-25-2025,Q4-2025,TP.HCM,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K,  hoàng   thu  GIANG ,84,3,28900000,1730000,84970000,61560000,2350000,4.1,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1300,19/12/2025,Q4-2025,Hà Nội,Shopee Mall,BTMC-DayChuyenVangTa,  TRẦN MAI   SƠN ,225,3,15600000,2340000,44460000,36970000,2550000,4.3,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1301,08/01/2025,Q1-2025,Hà Nội,Cửa hàng Flagship,BTMC-TrangSucTre-14K,  phạm   bảo  YẾN ,30,1,4950000,100000,4850000,3070000,200000,4.0,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1302,2025-02-27,Q1-2025,Hải Phòng,TikTok Shop,BTMC-TrangSucCuoi-18K, Trịnh   VĂN  Châu ,206,3,28900000,4340000,82360000,61560000,2530000,3.7,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1303,2025-03-12,Q1-2025,Hải Phòng,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K,  đỗ   minh  BÌNH ,48,1,28900000,1440000,27460000,20520000,1400000,4.4,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1304,04-28-2025,Q2-2025,Hà Nội,Cửa hàng Flagship,BTMC-DayChuyenVangTa,  đinh   văn  MAI ,60,1,15600000,310000,15290000,12320000,830000,4.2,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1305,2025-05-04,Q2-2025,Cần Thơ,TikTok Shop,BTMC-VangRongThangLong,  TRẦN ANH   TUẤN ,32,1,22500000,0,22500000,18900000,680000,4.1,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1306, 06-23-2025 ,Q2-2025,Đà Nẵng,Website Chính thức,BTMC-TrangSucTre-14K, Đỗ   HOÀNG  Dũng ,216,3,4950000,300000,14550000,9210000,370000,4.4,Đã hủy,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1307, 2025-07-18 ,Q3-2025,Hà Nội,TikTok Shop,BTMC-TrangSucCuoi-18K,  VÕ THỊ   HUYỀN ,218,3,28900000,1730000,84970000,61560000,4260000,5.0,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1308, 08-17-2025 ,Q3-2025,TP.HCM,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K, Lê   MINH  Huyền ,29,1,28900000,0,28900000,20520000,1120000,4.2,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1309, 09-17-2025 ,Q3-2025,Đà Nẵng,TikTok Shop,BTMC-TrangSucCuoi-18K,  PHAN VĂN   VY ,240,4,28900000,0,115600000,82080000,4650000,4.7,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1310,10-24-2025,Q4-2025,Hải Phòng,Website Chính thức,BTMC-VangRongThangLong,  nguyễn   hải  KHOA ,151,3,22500000,0,67500000,56700000,2280000,4.3,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1311, 2025-11-17 ,Q4-2025,Cần Thơ,Website Chính thức,BTMC-VangRongThangLong,  VÕ PHƯƠNG   MAI ,141,3,22500000,0,67500000,56700000,3320000,3.9,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1312, 2025-12-03 ,Q4-2025,Đà Nẵng,TikTok Shop,BTMC-TrangSucCuoi-18K,BÙI  phương   giang  ,190,4,28900000,2310000,113290000,82080000,4770000,3.7,Hoàn trả,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1313,14/01/2025,Q1-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-VangRongThangLong,  dương   phương  SƠN ,78,2,22500000,900000,44100000,37800000,1290000,3.7,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1314,2025-02-02,Q1-2025,Hà Nội,TikTok Shop,BTMC-DayChuyenVangTa,TRỊNH  văn   châu  ,51,1,15600000,0,15600000,12320000,550000,4.8,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1315,2025-03-16,Q1-2025,Hải Phòng,TikTok Shop,BTMC-TrangSucCuoi-18K,  nguyễn   đức  GIANG ,216,4,28900000,0,115600000,82080000,3390000,4.1,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1316, 2025-04-23 ,Q2-2025,TP.HCM,TikTok Shop,BTMC-TrangSucCuoi-18K,  ĐINH ĐỨC   HÀ ,33,1,28900000,0,28900000,20520000,1430000,4.3,Đã hủy,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1317, 2025-05-01 ,Q2-2025,Đà Nẵng,Shopee Mall,BTMC-VangRongThangLong, Lý   THỊ  Dũng ,136,2,22500000,900000,44100000,37800000,1970000,3.8,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1318,2025-06-02,Q2-2025,Cần Thơ,Website Chính thức,BTMC-TrangSucCuoi-18K,  ngô   quốc  QUÂN ,130,3,28900000,4340000,82360000,61560000,2510000,4.8,Đã hủy,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1319, 2025-07-17 ,Q3-2025,Cần Thơ,TikTok Shop,BTMC-TrangSucCuoi-18K,  TRẦN PHƯƠNG   HƯNG ,67,1,28900000,580000,28320000,20520000,800000,5.0,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1320, 08-27-2025 ,Q3-2025,Hà Nội,Website Chính thức,BTMC-VangRongThangLong,  VÕ NGỌC   LONG ,293,4,22500000,4500000,85500000,75600000,2760000,4.4,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1321,2025-09-05,Q3-2025,Cần Thơ,Shopee Mall,BTMC-TrangSucCuoi-18K,  LÝ GIA   HƯNG ,136,3,28900000,0,86700000,61560000,4950000,5.0,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1322,01/10/2025,Q4-2025,Hải Phòng,Website Chính thức,BTMC-VangRongThangLong,BÙI  đức   hưng  ,124,3,22500000,0,67500000,56700000,2650000,4.2,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1323,11-17-2025,Q4-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-VangRongThangLong,ĐINH  gia   phúc  ,34,1,22500000,1120000,21380000,18900000,550000,4.3,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1324,12-01-2025,Q4-2025,TP.HCM,Website Chính thức,BTMC-VangRongThangLong, Dương   TUẤN  Lan ,48,1,22500000,0,22500000,18900000,840000,4.9,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1325, 2025-01-01 ,Q1-2025,TP.HCM,Shopee Mall,BTMC-TrangSucTre-14K, Trịnh   ANH  Kiệt ,71,2,4950000,0,9900000,6140000,290000,3.6,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1326,02-08-2025,Q1-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K, Trịnh   ĐỨC  Bình ,54,1,28900000,1440000,27460000,20520000,980000,4.8,Đã hủy,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1327,14/03/2025,Q1-2025,Hải Phòng,TikTok Shop,BTMC-DayChuyenVangTa,  nguyễn   mai  HÀ ,75,1,15600000,780000,14820000,12320000,410000,3.7,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1328,03/04/2025,Q2-2025,Đà Nẵng,Website Chính thức,BTMC-TrangSucTre-14K,  ĐẶNG PHƯƠNG   LINH ,86,3,4950000,300000,14550000,9210000,480000,4.5,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1329,27/05/2025,Q2-2025,TP.HCM,TikTok Shop,BTMC-DayChuyenVangTa, Bùi   MINH  Châu ,72,2,15600000,0,31200000,24650000,1370000,4.9,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1330,2025-06-05,Q2-2025,Hà Nội,Website Chính thức,BTMC-TrangSucCuoi-18K,  bùi   hoàng  ĐẠT ,213,4,28900000,2310000,113290000,82080000,4900000,4.5,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1331,07-03-2025,Q3-2025,Hà Nội,Website Chính thức,BTMC-DayChuyenVangTa,PHẠM  tuấn   thảo  ,308,5,15600000,1560000,76440000,61620000,4180000,3.7,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1332,08-19-2025,Q3-2025,TP.HCM,TikTok Shop,BTMC-VangRongThangLong,PHAN  thanh   sơn  ,43,1,22500000,0,22500000,18900000,1190000,3.7,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1333,2025-09-17,Q3-2025,Hà Nội,Shopee Mall,BTMC-VangRongThangLong, Võ   THU  Yến ,47,1,22500000,450000,22050000,18900000,1150000,4.8,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1334, 27/10/2025 ,Q4-2025,Hà Nội,TikTok Shop,BTMC-TrangSucTre-14K,  HOÀNG KHÁNH   AN ,97,2,4950000,200000,9700000,6140000,400000,3.8,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1335,11-27-2025,Q4-2025,Đà Nẵng,Website Chính thức,BTMC-TrangSucCuoi-18K,LÝ  tuấn   long  ,30,1,28900000,580000,28320000,20520000,1070000,4.7,Hoàn trả,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1336,12-22-2025,Q4-2025,TP.HCM,TikTok Shop,BTMC-DayChuyenVangTa,DƯƠNG  hải   lan  ,38,1,15600000,310000,15290000,12320000,830000,4.1,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1337,01-02-2025,Q1-2025,Hà Nội,Cửa hàng Flagship,BTMC-DayChuyenVangTa,  VÕ QUỐC   MAI ,30,1,15600000,310000,15290000,12320000,860000,3.9,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1338,02-14-2025,Q1-2025,Đà Nẵng,TikTok Shop,BTMC-DayChuyenVangTa,  bùi   mai  CHI ,273,4,15600000,0,62400000,49300000,2060000,4.4,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1339, 2025-03-19 ,Q1-2025,Hà Nội,Shopee Mall,BTMC-VangRongThangLong, Trần   HOÀNG  Bình ,137,2,22500000,2250000,42750000,37800000,1540000,5.0,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1340,04-15-2025,Q2-2025,Cần Thơ,Cửa hàng Flagship,BTMC-VangRongThangLong, Võ   ĐỨC  Kiệt ,71,1,22500000,1120000,21380000,18900000,880000,4.9,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1341,2025-05-20,Q2-2025,Hà Nội,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K,  ngô   mai  QUÂN ,291,4,28900000,5780000,109820000,82080000,2910000,4.0,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1342, 06-02-2025 ,Q2-2025,Cần Thơ,Website Chính thức,BTMC-TrangSucCuoi-18K,  lý   quốc  NGÂN ,72,2,28900000,1160000,56640000,41040000,2730000,4.2,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1343,2025-07-25,Q3-2025,Đà Nẵng,Website Chính thức,BTMC-TrangSucTre-14K,  võ   ngọc  MAI ,227,4,4950000,0,19800000,12280000,870000,4.6,Đã hủy,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1344, 08-03-2025 ,Q3-2025,Đà Nẵng,Shopee Mall,BTMC-DayChuyenVangTa,  đặng   đức  HUYỀN ,42,1,15600000,310000,15290000,12320000,770000,4.2,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1345,2025-09-18,Q3-2025,Hải Phòng,Shopee Mall,BTMC-TrangSucCuoi-18K,  PHAN MINH   YẾN ,87,3,28900000,4340000,82360000,61560000,4630000,4.7,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1346,10/10/2025,Q4-2025,Hải Phòng,TikTok Shop,BTMC-DayChuyenVangTa,  hồ   thị  HƯNG ,63,2,15600000,0,31200000,24650000,1460000,3.9,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1347,04/11/2025,Q4-2025,TP.HCM,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K,ĐỖ  đức   hưng  ,46,1,28900000,580000,28320000,20520000,1460000,3.9,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1348,27/12/2025,Q4-2025,TP.HCM,TikTok Shop,BTMC-VangRongThangLong,  hoàng   mai  VY ,105,2,22500000,900000,44100000,37800000,2470000,3.7,Đã hủy,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1349, 03/01/2025 ,Q1-2025,Đà Nẵng,Website Chính thức,BTMC-TrangSucCuoi-18K, Đặng   ANH  Khoa ,98,2,28900000,1160000,56640000,41040000,2400000,4.8,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1350,02-10-2025,Q1-2025,Hải Phòng,Website Chính thức,BTMC-DayChuyenVangTa,  HỒ VĂN   LINH ,98,2,15600000,620000,30580000,24650000,1640000,3.6,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1351, 2025-03-21 ,Q1-2025,Hải Phòng,TikTok Shop,BTMC-TrangSucTre-14K,  PHẠM MAI   SƠN ,211,4,4950000,400000,19400000,12280000,1060000,4.7,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1352,2025-04-11,Q2-2025,Cần Thơ,Cửa hàng Flagship,BTMC-VangRongThangLong,  VŨ NGỌC   HUYỀN ,71,1,22500000,450000,22050000,18900000,990000,4.4,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1353, 16/05/2025 ,Q2-2025,Đà Nẵng,Website Chính thức,BTMC-VangRongThangLong, Lê   THANH  Linh ,88,2,22500000,900000,44100000,37800000,2620000,4.8,Đã hủy,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1354, 02/06/2025 ,Q2-2025,Hải Phòng,TikTok Shop,BTMC-DayChuyenVangTa,HOÀNG  thanh   đạt  ,34,1,15600000,310000,15290000,12320000,600000,4.5,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1355,09/07/2025,Q3-2025,TP.HCM,Shopee Mall,BTMC-DayChuyenVangTa,ĐẶNG  văn   tuấn  ,109,3,15600000,2340000,44460000,36970000,1940000,3.7,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1356,08-09-2025,Q3-2025,Cần Thơ,Cửa hàng Flagship,BTMC-DayChuyenVangTa,  lê   ngọc  BÌNH ,249,5,15600000,3900000,74100000,61620000,2860000,4.2,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1357,25/09/2025,Q3-2025,Đà Nẵng,TikTok Shop,BTMC-VangRongThangLong,TRỊNH  hải   dũng  ,287,5,22500000,2250000,110250000,94500000,5840000,4.0,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1358,10-07-2025,Q4-2025,Đà Nẵng,Shopee Mall,BTMC-TrangSucTre-14K,  hồ   đức  YẾN ,133,2,4950000,0,9900000,6140000,520000,4.6,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1359,11-10-2025,Q4-2025,Đà Nẵng,Cửa hàng Flagship,BTMC-VangRongThangLong,PHẠM  hải   vy  ,280,5,22500000,0,112500000,94500000,5620000,4.9,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1360,12-03-2025,Q4-2025,TP.HCM,Cửa hàng Flagship,BTMC-DayChuyenVangTa, Phạm   BẢO  Long ,75,1,15600000,780000,14820000,12320000,820000,4.1,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1361,2025-01-16,Q1-2025,Đà Nẵng,Website Chính thức,BTMC-TrangSucCuoi-18K,  phan   văn  TUẤN ,74,1,28900000,1440000,27460000,20520000,920000,4.1,Hoàn thành,Kiểm định tuổi vàng chuẩn quốc tế
+BOTN14-1362, 27/02/2025 ,Q1-2025,Hải Phòng,Website Chính thức,BTMC-TrangSucTre-14K,  trịnh   văn  GIANG ,72,2,4950000,500000,9400000,6140000,420000,4.4,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1363,03-08-2025,Q1-2025,Cần Thơ,TikTok Shop,BTMC-TrangSucCuoi-18K,  vũ   thị  SƠN ,103,3,28900000,1730000,84970000,61560000,3470000,3.8,Hoàn trả,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1364,2025-04-03,Q2-2025,Hà Nội,Website Chính thức,BTMC-TrangSucTre-14K, Hoàng   MAI  Ngân ,34,1,4950000,100000,4850000,3070000,280000,4.0,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1365,05-08-2025,Q2-2025,Cần Thơ,Shopee Mall,BTMC-DayChuyenVangTa,NGUYỄN  tuấn   sơn  ,57,1,15600000,310000,15290000,12320000,460000,3.7,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1366,2025-06-06,Q2-2025,Cần Thơ,TikTok Shop,BTMC-DayChuyenVangTa,  DƯƠNG ĐỨC   PHÚC ,42,1,15600000,0,15600000,12320000,900000,3.6,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1367,2025-07-17,Q3-2025,Đà Nẵng,TikTok Shop,BTMC-TrangSucCuoi-18K,  trịnh   anh  ĐẠT ,139,3,28900000,4340000,82360000,61560000,3870000,4.2,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1368,25/08/2025,Q3-2025,Hải Phòng,Shopee Mall,BTMC-TrangSucCuoi-18K,HOÀNG  phương   hưng  ,119,2,28900000,2890000,54910000,41040000,2060000,4.8,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1369,2025-09-19,Q3-2025,Hải Phòng,TikTok Shop,BTMC-TrangSucCuoi-18K,LÊ  minh   vy  ,69,1,28900000,0,28900000,20520000,1190000,5.0,Đã hủy,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1370, 01/10/2025 ,Q4-2025,Hà Nội,Cửa hàng Flagship,BTMC-TrangSucCuoi-18K, Đinh   PHƯƠNG  Huyền ,46,1,28900000,580000,28320000,20520000,1220000,4.4,Đã hủy,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1371, 2025-11-21 ,Q4-2025,Hà Nội,TikTok Shop,BTMC-DayChuyenVangTa, Hoàng   HOÀNG  Lan ,60,1,15600000,0,15600000,12320000,650000,3.6,Hoàn trả,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1372,06/12/2025,Q4-2025,Cần Thơ,Shopee Mall,BTMC-VangRongThangLong,  TRẦN TUẤN   NGÂN ,140,2,22500000,0,45000000,37800000,2080000,4.6,Hoàn thành,Khách hàng thân thiết mua dịp Thần Tài
+BOTN14-1373,06/01/2025,Q1-2025,Cần Thơ,TikTok Shop,BTMC-TrangSucTre-14K, Đinh   BẢO  Châu ,149,2,4950000,200000,9700000,6140000,400000,4.1,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1374,28/02/2025,Q1-2025,Hà Nội,Website Chính thức,BTMC-VangRongThangLong,  DƯƠNG ANH   HƯNG ,95,2,22500000,0,45000000,37800000,1890000,4.5,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1375,12/03/2025,Q1-2025,Hải Phòng,Cửa hàng Flagship,BTMC-DayChuyenVangTa, Ngô   ANH  Tùng ,100,3,15600000,2340000,44460000,36970000,1630000,4.6,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1376, 2025-04-02 ,Q2-2025,Cần Thơ,TikTok Shop,BTMC-VangRongThangLong,HỒ  thị   linh  ,206,3,22500000,3380000,64120000,56700000,1810000,4.4,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1377,05-13-2025,Q2-2025,Hà Nội,Website Chính thức,BTMC-TrangSucCuoi-18K,NGÔ  gia   trang  ,41,1,28900000,580000,28320000,20520000,830000,4.3,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1378, 06-05-2025 ,Q2-2025,Hải Phòng,Cửa hàng Flagship,BTMC-DayChuyenVangTa,  ĐẶNG THANH   AN ,70,1,15600000,780000,14820000,12320000,720000,4.8,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng
+BOTN14-1379,2025-07-09,Q3-2025,TP.HCM,Cửa hàng Flagship,BTMC-DayChuyenVangTa, Phạm   GIA  Long ,156,3,15600000,2340000,44460000,36970000,2100000,4.1,Hoàn thành,Khách trung niên tích trữ vàng nhẫn
+BOTN14-1380, 20/08/2025 ,Q3-2025,TP.HCM,TikTok Shop,BTMC-VangRongThangLong,ĐỖ  khánh   giang  ,54,1,22500000,0,22500000,18900000,700000,5.0,Hoàn thành,Cặp đôi Gen Z chọn nhẫn cưới thiết kế riêng

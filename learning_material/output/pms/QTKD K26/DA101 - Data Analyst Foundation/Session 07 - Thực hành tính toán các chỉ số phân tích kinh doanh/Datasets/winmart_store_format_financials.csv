@@ -1,0 +1,381 @@
+﻿Record_ID,Month,Quarter,Region,Store_Code,Store_Format,Category_Mix,Footfall_Visits,Bills_Count,Avg_Bill_VND,Net_Revenue_VND,COGS_VND,Rent_Utility_VND,Staff_Operating_VND,Store_Status,Financial_Note
+WINC07-1001,2025-06,Q2-2025,Hải Phòng,WMC-1024,WinMart+ Khu dân cư,Đồ uống & Sữa,2689,1919,143000,274417000,219534000,19666000,32630000,Cần rà soát chi phí,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1002,2025-10,Q4-2025,Cần Thơ,WMC-1112,WinMart+ Rural,Đồ uống & Sữa,2948,1809,94000,170046000,136037000,18225000,16738000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1003,2025-08,Q3-2025,TP.HCM,WMC-1037,WinMart+ Rural,Phi thực phẩm,3166,2063,113000,233119000,167846000,14419000,25950000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1004,2025-06,Q2-2025,TP.HCM,WMC-1190,WinMart+ Khu dân cư,Thực phẩm Tươi sống,3708,2389,128000,305792000,226286000,18531000,26740000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1005,2025-12,Q4-2025,Cần Thơ,WMC-1228,WinMart+ Khu dân cư,Đồ uống & Sữa,2725,1974,121000,238854000,191083000,23770000,22833000,Cần rà soát chi phí,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1006,2025-05,Q2-2025,TP.HCM,WMC-1040,WinMart+ Khu dân cư,Thực phẩm Khô,2750,1716,119000,204204000,161321000,22101000,19556000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1007,2025-04,Q2-2025,Hà Nội,WMC-1232,WinMart+ Nội đô,Đồ uống & Sữa,2528,1630,144000,234720000,187776000,19434000,25349000,Cần rà soát chi phí,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1008,2025-02,Q1-2025,Hà Nội,WMC-1006,WinMart Siêu thị,Thực phẩm Tươi sống,4397,2929,355000,1039795000,769448000,111213000,93605000,Cần rà soát chi phí,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1009,2025-03,Q1-2025,Hải Phòng,WMC-1003,WinMart+ Rural,Đồ uống & Sữa,2157,1334,89000,118726000,94981000,8271000,12962000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1010,2025-01,Q1-2025,Hà Nội,WMC-1145,WinMart+ Rural,Thực phẩm Khô,2350,1647,118000,194346000,153533000,19888000,22596000,Cần rà soát chi phí,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1011,2025-06,Q2-2025,TP.HCM,WMC-1004,WinMart+ Rural,Thực phẩm Khô,2422,1513,109000,164917000,130284000,16237000,19110000,Cần rà soát chi phí,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1012,2025-08,Q3-2025,Hải Phòng,WMC-1104,WinMart+ Rural,Thực phẩm Tươi sống,1757,1197,102000,122094000,90350000,12715000,9544000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1013,2025-11,Q4-2025,Hải Phòng,WMC-1029,WinMart+ Khu dân cư,Phi thực phẩm,3981,2790,147000,410130000,295294000,34781000,36225000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1014,2025-03,Q1-2025,Hải Phòng,WMC-1110,WinMart+ Nội đô,Thực phẩm Khô,3245,2043,156000,318708000,251779000,31378000,31653000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1015,2025-09,Q3-2025,Hải Phòng,WMC-1239,WinMart Siêu thị,Thực phẩm Tươi sống,3739,2640,341000,900240000,666178000,93279000,67942000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1016,2025-07,Q3-2025,Hải Phòng,WMC-1117,WinMart+ Khu dân cư,Phi thực phẩm,4114,2750,126000,346500000,249480000,34868000,38495000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1017,2025-02,Q1-2025,Hải Phòng,WMC-1171,WinMart+ Khu dân cư,Thực phẩm Khô,2253,1641,133000,218253000,172420000,22657000,15290000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1018,2025-08,Q3-2025,Cần Thơ,WMC-1161,WinMart Siêu thị,Phi thực phẩm,6046,4483,379000,1699057000,1223321000,145899000,176017000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1019,2025-03,Q1-2025,Cần Thơ,WMC-1235,WinMart+ Khu dân cư,Thực phẩm Tươi sống,2688,2084,125000,260500000,192770000,22607000,25704000,Cần rà soát chi phí,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1020,2025-06,Q2-2025,Đà Nẵng,WMC-1032,WinMart+ Nội đô,Thực phẩm Khô,2856,2066,137000,283042000,223603000,29450000,28160000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1021,2025-04,Q2-2025,Cần Thơ,WMC-1207,WinMart+ Nội đô,Đồ uống & Sữa,3238,2405,148000,355940000,284752000,29514000,33711000,Dưới điểm hòa vốn,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1022,2025-10,Q4-2025,Cần Thơ,WMC-1056,WinMart+ Khu dân cư,Thực phẩm Tươi sống,3106,2103,127000,267081000,197640000,16297000,29425000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1023,2025-08,Q3-2025,Hà Nội,WMC-1118,WinMart Siêu thị,Thực phẩm Khô,6426,4802,327000,1570254000,1240501000,162970000,153508000,Dưới điểm hòa vốn,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1024,2025-06,Q2-2025,TP.HCM,WMC-1195,WinMart+ Nội đô,Đồ uống & Sữa,4406,3161,150000,474150000,379320000,40736000,38056000,Dưới điểm hòa vốn,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1025,2025-11,Q4-2025,TP.HCM,WMC-1237,WinMart+ Nội đô,Đồ uống & Sữa,1942,1263,144000,181872000,145498000,18539000,14931000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1026,2025-12,Q4-2025,Hà Nội,WMC-1123,WinMart+ Rural,Phi thực phẩm,1642,1186,106000,125716000,90516000,8884000,12199000,Dưới điểm hòa vốn,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1027,2025-10,Q4-2025,Cần Thơ,WMC-1110,WinMart+ Rural,Thực phẩm Khô,1813,1090,124000,135160000,106776000,12403000,12822000,Dưới điểm hòa vốn,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1028,2025-07,Q3-2025,Hà Nội,WMC-1206,WinMart+ Nội đô,Đồ uống & Sữa,3398,2060,116000,238960000,191168000,18731000,24218000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1029,2025-05,Q2-2025,Đà Nẵng,WMC-1157,WinMart+ Rural,Thực phẩm Khô,2827,2133,125000,266625000,210634000,16656000,22347000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1030,2025-06,Q2-2025,Cần Thơ,WMC-1126,WinMart+ Rural,Thực phẩm Tươi sống,2646,1919,124000,237956000,176087000,18544000,21278000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1031,2025-07,Q3-2025,TP.HCM,WMC-1040,WinMart Siêu thị,Thực phẩm Khô,4712,3251,315000,1024065000,809011000,68470000,117668000,Cần rà soát chi phí,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1032,2025-12,Q4-2025,Hải Phòng,WMC-1135,WinMart+ Rural,Đồ uống & Sữa,1739,1345,105000,141225000,112980000,11897000,14637000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1033,2025-06,Q2-2025,TP.HCM,WMC-1083,WinMart+ Nội đô,Phi thực phẩm,2201,1451,132000,191532000,137903000,19791000,16666000,Dưới điểm hòa vốn,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1034,2025-03,Q1-2025,TP.HCM,WMC-1174,WinMart+ Nội đô,Thực phẩm Khô,2543,1859,141000,262119000,207074000,20991000,21231000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1035,2025-04,Q2-2025,Đà Nẵng,WMC-1195,WinMart+ Rural,Phi thực phẩm,2578,1765,125000,220625000,158850000,14775000,25441000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1036,2025-04,Q2-2025,Đà Nẵng,WMC-1108,WinMart+ Nội đô,Thực phẩm Tươi sống,2488,1574,117000,184158000,136277000,14002000,20081000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1037,2025-10,Q4-2025,Hải Phòng,WMC-1116,WinMart+ Khu dân cư,Thực phẩm Tươi sống,3237,2341,110000,257510000,190557000,18566000,26262000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1038,2025-08,Q3-2025,TP.HCM,WMC-1043,WinMart+ Rural,Đồ uống & Sữa,2912,2019,109000,220071000,176057000,20618000,22892000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1039,2025-12,Q4-2025,TP.HCM,WMC-1192,WinMart Siêu thị,Thực phẩm Khô,5886,3949,363000,1433487000,1132455000,133849000,168209000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1040,2025-09,Q3-2025,Đà Nẵng,WMC-1121,WinMart Siêu thị,Thực phẩm Tươi sống,3845,2575,345000,888375000,657398000,96315000,79048000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1041,2025-02,Q1-2025,Hải Phòng,WMC-1066,WinMart+ Nội đô,Thực phẩm Khô,4394,2696,162000,436752000,345034000,28346000,33559000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1042,2025-03,Q1-2025,Đà Nẵng,WMC-1229,WinMart+ Nội đô,Phi thực phẩm,4358,3196,157000,501772000,361276000,53612000,55837000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1043,2025-12,Q4-2025,Hải Phòng,WMC-1047,WinMart+ Khu dân cư,Thực phẩm Khô,2546,1847,116000,214252000,169259000,17149000,22189000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1044,2025-06,Q2-2025,Đà Nẵng,WMC-1119,WinMart+ Nội đô,Thực phẩm Tươi sống,2585,1684,135000,227340000,168232000,19293000,17450000,Cần rà soát chi phí,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1045,2025-03,Q1-2025,TP.HCM,WMC-1132,WinMart+ Khu dân cư,Thực phẩm Khô,4077,2762,140000,386680000,305477000,28676000,29673000,Dưới điểm hòa vốn,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1046,2025-01,Q1-2025,Hải Phòng,WMC-1230,WinMart+ Rural,Thực phẩm Khô,2244,1487,107000,159109000,125696000,11028000,16292000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1047,2025-01,Q1-2025,Cần Thơ,WMC-1051,WinMart+ Nội đô,Thực phẩm Khô,3449,2603,146000,380038000,300230000,35835000,33768000,Dưới điểm hòa vốn,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1048,2025-05,Q2-2025,Hải Phòng,WMC-1101,WinMart+ Nội đô,Phi thực phẩm,2277,1445,124000,179180000,129010000,19182000,18649000,Cần rà soát chi phí,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1049,2025-04,Q2-2025,Hà Nội,WMC-1236,WinMart Siêu thị,Đồ uống & Sữa,4180,2844,283000,804852000,643882000,73431000,92929000,Dưới điểm hòa vốn,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1050,2025-05,Q2-2025,TP.HCM,WMC-1211,WinMart+ Rural,Phi thực phẩm,1844,1229,107000,131503000,94682000,10976000,11254000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1051,2025-12,Q4-2025,Cần Thơ,WMC-1012,WinMart+ Rural,Thực phẩm Tươi sống,2192,1680,107000,179760000,133022000,18204000,18084000,Dưới điểm hòa vốn,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1052,2025-07,Q3-2025,Đà Nẵng,WMC-1226,WinMart+ Rural,Phi thực phẩm,2444,1697,96000,162912000,117297000,16527000,16996000,Dưới điểm hòa vốn,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1053,2025-01,Q1-2025,Hà Nội,WMC-1154,WinMart+ Khu dân cư,Thực phẩm Tươi sống,2604,1684,115000,193660000,143308000,14249000,14382000,Dưới điểm hòa vốn,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1054,2025-01,Q1-2025,Hải Phòng,WMC-1084,WinMart+ Khu dân cư,Đồ uống & Sữa,4175,2914,148000,431272000,345018000,38583000,40837000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1055,2025-10,Q4-2025,TP.HCM,WMC-1115,WinMart+ Rural,Thực phẩm Khô,3244,2192,125000,274000000,216460000,24268000,30629000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1056,2025-06,Q2-2025,Đà Nẵng,WMC-1173,WinMart+ Rural,Đồ uống & Sữa,2126,1544,121000,186824000,149459000,17860000,20946000,Cần rà soát chi phí,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1057,2025-10,Q4-2025,Hà Nội,WMC-1178,WinMart+ Nội đô,Phi thực phẩm,3962,3047,146000,444862000,320301000,42687000,32933000,Cần rà soát chi phí,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1058,2025-01,Q1-2025,Đà Nẵng,WMC-1248,WinMart Siêu thị,Thực phẩm Khô,4559,2852,302000,861304000,680430000,83739000,93229000,Dưới điểm hòa vốn,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1059,2025-01,Q1-2025,Cần Thơ,WMC-1230,WinMart+ Rural,Đồ uống & Sữa,3191,2285,93000,212505000,170004000,18804000,17989000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1060,2025-11,Q4-2025,TP.HCM,WMC-1035,WinMart+ Khu dân cư,Đồ uống & Sữa,3245,2374,143000,339482000,271586000,29827000,39341000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1061,2025-01,Q1-2025,Đà Nẵng,WMC-1077,WinMart+ Nội đô,Thực phẩm Khô,4263,2808,116000,325728000,257325000,26080000,35166000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1062,2025-05,Q2-2025,Hà Nội,WMC-1150,WinMart+ Khu dân cư,Phi thực phẩm,1823,1102,114000,125628000,90452000,12229000,13401000,Cần rà soát chi phí,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1063,2025-08,Q3-2025,Hải Phòng,WMC-1100,WinMart+ Nội đô,Đồ uống & Sữa,3423,2282,122000,278404000,222723000,24275000,24344000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1064,2025-10,Q4-2025,TP.HCM,WMC-1076,WinMart+ Khu dân cư,Thực phẩm Tươi sống,3307,2510,114000,286140000,211744000,25600000,32866000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1065,2025-02,Q1-2025,TP.HCM,WMC-1202,WinMart+ Rural,Thực phẩm Tươi sống,1761,1127,105000,118335000,87568000,12231000,12082000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1066,2025-05,Q2-2025,Hải Phòng,WMC-1076,WinMart+ Khu dân cư,Thực phẩm Khô,3034,2249,130000,292370000,230972000,28239000,29754000,Dưới điểm hòa vốn,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1067,2025-11,Q4-2025,TP.HCM,WMC-1002,WinMart+ Nội đô,Phi thực phẩm,3655,2214,137000,303318000,218389000,18443000,21653000,Cần rà soát chi phí,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1068,2025-11,Q4-2025,Hải Phòng,WMC-1064,WinMart+ Khu dân cư,Thực phẩm Tươi sống,2539,1910,109000,208190000,154061000,20743000,16306000,Cần rà soát chi phí,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1069,2025-01,Q1-2025,Đà Nẵng,WMC-1235,WinMart+ Rural,Thực phẩm Khô,2434,1855,100000,185500000,146545000,12506000,20331000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1070,2025-04,Q2-2025,TP.HCM,WMC-1211,WinMart Siêu thị,Phi thực phẩm,7686,5190,281000,1458390000,1050041000,149462000,167031000,Dưới điểm hòa vốn,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1071,2025-01,Q1-2025,Đà Nẵng,WMC-1099,WinMart Siêu thị,Đồ uống & Sữa,4982,3073,373000,1146229000,916983000,93485000,105164000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1072,2025-06,Q2-2025,Đà Nẵng,WMC-1107,WinMart+ Nội đô,Thực phẩm Khô,2197,1450,118000,171100000,135169000,14170000,14046000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1073,2025-04,Q2-2025,Đà Nẵng,WMC-1089,WinMart+ Nội đô,Thực phẩm Khô,3328,2021,150000,303150000,239488000,29427000,31300000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1074,2025-12,Q4-2025,TP.HCM,WMC-1070,WinMart Siêu thị,Phi thực phẩm,7182,5426,316000,1714616000,1234524000,168066000,151872000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1075,2025-09,Q3-2025,Cần Thơ,WMC-1181,WinMart+ Khu dân cư,Thực phẩm Khô,3917,2490,148000,368520000,291131000,40229000,43340000,Dưới điểm hòa vốn,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1076,2025-06,Q2-2025,TP.HCM,WMC-1088,WinMart+ Rural,Thực phẩm Tươi sống,1457,982,104000,102128000,75575000,10269000,12022000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1077,2025-02,Q1-2025,TP.HCM,WMC-1227,WinMart+ Rural,Thực phẩm Tươi sống,1615,1250,125000,156250000,115625000,16430000,15017000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1078,2025-04,Q2-2025,Hải Phòng,WMC-1083,WinMart+ Nội đô,Đồ uống & Sữa,2745,2026,128000,259328000,207462000,20108000,22987000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1079,2025-08,Q3-2025,Hà Nội,WMC-1033,WinMart Siêu thị,Thực phẩm Tươi sống,7058,4978,353000,1757234000,1300353000,116488000,190507000,Dưới điểm hòa vốn,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1080,2025-04,Q2-2025,Cần Thơ,WMC-1212,WinMart+ Khu dân cư,Đồ uống & Sữa,2144,1313,126000,165438000,132350000,13016000,15779000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1081,2025-05,Q2-2025,TP.HCM,WMC-1228,WinMart+ Khu dân cư,Phi thực phẩm,2121,1335,125000,166875000,120150000,16428000,18004000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1082,2025-01,Q1-2025,Đà Nẵng,WMC-1198,WinMart+ Nội đô,Thực phẩm Khô,2632,2048,116000,237568000,187679000,21897000,16655000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1083,2025-03,Q1-2025,Hải Phòng,WMC-1227,WinMart+ Nội đô,Thực phẩm Khô,2614,1738,151000,262438000,207326000,16391000,18396000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1084,2025-09,Q3-2025,Hà Nội,WMC-1213,WinMart+ Nội đô,Thực phẩm Tươi sống,3508,2161,127000,274447000,203091000,18744000,26299000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1085,2025-05,Q2-2025,Hải Phòng,WMC-1197,WinMart+ Rural,Phi thực phẩm,2392,1729,117000,202293000,145651000,15158000,23630000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1086,2025-06,Q2-2025,Đà Nẵng,WMC-1020,WinMart+ Khu dân cư,Phi thực phẩm,2104,1439,117000,168363000,121221000,14702000,14576000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1087,2025-09,Q3-2025,Cần Thơ,WMC-1173,WinMart+ Khu dân cư,Phi thực phẩm,1976,1203,114000,137142000,98742000,11740000,15941000,Dưới điểm hòa vốn,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1088,2025-04,Q2-2025,Cần Thơ,WMC-1170,WinMart Siêu thị,Đồ uống & Sữa,3352,2167,323000,699941000,559953000,58380000,76296000,Dưới điểm hòa vốn,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1089,2025-02,Q1-2025,Hải Phòng,WMC-1247,WinMart+ Khu dân cư,Thực phẩm Tươi sống,2500,1669,119000,198611000,146972000,16075000,14459000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1090,2025-01,Q1-2025,Hà Nội,WMC-1191,WinMart+ Rural,Phi thực phẩm,2487,1645,93000,152985000,110149000,16290000,14464000,Cần rà soát chi phí,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1091,2025-01,Q1-2025,Cần Thơ,WMC-1194,WinMart+ Rural,Thực phẩm Khô,2819,2177,116000,252532000,199500000,26560000,26925000,Dưới điểm hòa vốn,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1092,2025-07,Q3-2025,Cần Thơ,WMC-1135,WinMart+ Nội đô,Thực phẩm Tươi sống,2095,1327,157000,208339000,154171000,19679000,18770000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1093,2025-02,Q1-2025,TP.HCM,WMC-1130,WinMart+ Rural,Thực phẩm Tươi sống,3052,1855,110000,204050000,150997000,19950000,19367000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1094,2025-12,Q4-2025,Đà Nẵng,WMC-1120,WinMart+ Rural,Thực phẩm Tươi sống,2847,2119,90000,190710000,141125000,16074000,21621000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1095,2025-09,Q3-2025,TP.HCM,WMC-1050,WinMart+ Rural,Thực phẩm Khô,2738,2032,98000,199136000,157317000,17366000,18070000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1096,2025-02,Q1-2025,TP.HCM,WMC-1194,WinMart Siêu thị,Đồ uống & Sữa,5800,3892,278000,1081976000,865581000,78880000,89827000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1097,2025-10,Q4-2025,Đà Nẵng,WMC-1026,WinMart Siêu thị,Thực phẩm Khô,3287,2416,280000,676480000,534419000,46082000,71705000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1098,2025-11,Q4-2025,Hải Phòng,WMC-1192,WinMart+ Rural,Đồ uống & Sữa,1995,1442,121000,174482000,139586000,16091000,18888000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1099,2025-10,Q4-2025,Hải Phòng,WMC-1126,WinMart+ Khu dân cư,Thực phẩm Khô,3416,2357,126000,296982000,234616000,18825000,34252000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1100,2025-05,Q2-2025,Đà Nẵng,WMC-1106,WinMart+ Khu dân cư,Thực phẩm Tươi sống,2952,1947,123000,239481000,177216000,15823000,18845000,Cần rà soát chi phí,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1101,2025-04,Q2-2025,TP.HCM,WMC-1166,WinMart+ Khu dân cư,Đồ uống & Sữa,2643,1628,129000,210012000,168010000,19272000,14852000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1102,2025-08,Q3-2025,TP.HCM,WMC-1158,WinMart+ Rural,Thực phẩm Tươi sống,1440,931,106000,98686000,73028000,8379000,8250000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1103,2025-05,Q2-2025,Đà Nẵng,WMC-1160,WinMart+ Nội đô,Phi thực phẩm,4280,3118,136000,424048000,305315000,33571000,31187000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1104,2025-12,Q4-2025,Đà Nẵng,WMC-1010,WinMart Siêu thị,Thực phẩm Khô,5810,4521,369000,1668249000,1317917000,181129000,130880000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1105,2025-12,Q4-2025,Hà Nội,WMC-1012,WinMart+ Rural,Phi thực phẩm,2012,1384,118000,163312000,117585000,13786000,15459000,Cần rà soát chi phí,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1106,2025-04,Q2-2025,Cần Thơ,WMC-1056,WinMart+ Nội đô,Đồ uống & Sữa,3098,2401,117000,280917000,224734000,30349000,19698000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1107,2025-01,Q1-2025,Hà Nội,WMC-1155,WinMart+ Khu dân cư,Phi thực phẩm,4170,3162,115000,363630000,261814000,36928000,29710000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1108,2025-03,Q1-2025,Hải Phòng,WMC-1041,WinMart Siêu thị,Đồ uống & Sữa,6005,4426,373000,1650898000,1320718000,109579000,149980000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1109,2025-03,Q1-2025,Hà Nội,WMC-1015,WinMart+ Nội đô,Phi thực phẩm,3335,2340,149000,348660000,251035000,32681000,39363000,Dưới điểm hòa vốn,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1110,2025-01,Q1-2025,TP.HCM,WMC-1006,WinMart+ Nội đô,Phi thực phẩm,2646,1875,137000,256875000,184950000,19348000,22312000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1111,2025-12,Q4-2025,TP.HCM,WMC-1175,WinMart+ Nội đô,Đồ uống & Sữa,3442,2132,127000,270764000,216611000,28569000,27684000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1112,2025-11,Q4-2025,TP.HCM,WMC-1085,WinMart Siêu thị,Thực phẩm Khô,6021,4330,334000,1446220000,1142514000,121703000,119459000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1113,2025-08,Q3-2025,Cần Thơ,WMC-1225,WinMart Siêu thị,Phi thực phẩm,7231,4958,313000,1551854000,1117335000,110116000,113673000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1114,2025-10,Q4-2025,Hà Nội,WMC-1179,WinMart+ Nội đô,Thực phẩm Khô,1985,1249,127000,158623000,125312000,12651000,12749000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1115,2025-08,Q3-2025,TP.HCM,WMC-1114,WinMart+ Rural,Thực phẩm Khô,2302,1625,120000,195000000,154050000,15647000,16175000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1116,2025-01,Q1-2025,Hà Nội,WMC-1222,WinMart+ Khu dân cư,Phi thực phẩm,2964,1806,108000,195048000,140435000,19323000,22755000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1117,2025-04,Q2-2025,Đà Nẵng,WMC-1127,WinMart+ Rural,Thực phẩm Khô,2064,1337,97000,129689000,102454000,9356000,14143000,Dưới điểm hòa vốn,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1118,2025-04,Q2-2025,Đà Nẵng,WMC-1061,WinMart+ Nội đô,Thực phẩm Tươi sống,2312,1577,139000,219203000,162210000,13567000,15384000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1119,2025-01,Q1-2025,Đà Nẵng,WMC-1191,WinMart+ Rural,Phi thực phẩm,2260,1481,124000,183644000,132224000,11715000,12961000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1120,2025-02,Q1-2025,Cần Thơ,WMC-1154,WinMart+ Rural,Thực phẩm Tươi sống,1999,1536,93000,142848000,105708000,13407000,16519000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1121,2025-01,Q1-2025,Hà Nội,WMC-1204,WinMart+ Rural,Đồ uống & Sữa,1632,1250,105000,131250000,105000000,8157000,10328000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1122,2025-04,Q2-2025,Cần Thơ,WMC-1038,WinMart+ Nội đô,Đồ uống & Sữa,1931,1165,161000,187565000,150052000,20127000,13173000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1123,2025-03,Q1-2025,Cần Thơ,WMC-1194,WinMart+ Nội đô,Thực phẩm Tươi sống,2785,1727,121000,208967000,154636000,17588000,18665000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1124,2025-05,Q2-2025,Hà Nội,WMC-1213,WinMart+ Nội đô,Thực phẩm Khô,3772,2463,158000,389154000,307432000,38368000,33978000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1125,2025-08,Q3-2025,Hà Nội,WMC-1061,WinMart+ Khu dân cư,Thực phẩm Tươi sống,1971,1446,148000,214008000,158366000,19593000,15917000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1126,2025-11,Q4-2025,TP.HCM,WMC-1208,WinMart+ Khu dân cư,Đồ uống & Sữa,2775,1807,124000,224068000,179254000,18771000,23576000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1127,2025-01,Q1-2025,TP.HCM,WMC-1176,WinMart+ Khu dân cư,Phi thực phẩm,3210,2491,128000,318848000,229571000,29944000,25419000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1128,2025-07,Q3-2025,Hà Nội,WMC-1215,WinMart+ Khu dân cư,Phi thực phẩm,2343,1458,111000,161838000,116523000,14126000,12367000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1129,2025-06,Q2-2025,Cần Thơ,WMC-1037,WinMart Siêu thị,Thực phẩm Tươi sống,5989,3739,383000,1432037000,1059707000,147497000,122462000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1130,2025-08,Q3-2025,Cần Thơ,WMC-1204,WinMart+ Khu dân cư,Đồ uống & Sữa,1774,1241,114000,141474000,113179000,9945000,11561000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1131,2025-02,Q1-2025,Hà Nội,WMC-1194,WinMart+ Nội đô,Thực phẩm Tươi sống,2048,1281,159000,203679000,150722000,19766000,22736000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1132,2025-01,Q1-2025,Cần Thơ,WMC-1096,WinMart+ Nội đô,Thực phẩm Tươi sống,3107,2398,149000,357302000,264403000,23577000,42083000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1133,2025-08,Q3-2025,Cần Thơ,WMC-1043,WinMart+ Khu dân cư,Thực phẩm Khô,3658,2535,115000,291525000,230305000,32067000,28513000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1134,2025-08,Q3-2025,Hải Phòng,WMC-1108,WinMart+ Khu dân cư,Thực phẩm Khô,4199,3257,133000,433181000,342213000,45903000,46987000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1135,2025-05,Q2-2025,Cần Thơ,WMC-1005,WinMart+ Nội đô,Phi thực phẩm,3191,2345,153000,358785000,258325000,28740000,27743000,Cần rà soát chi phí,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1136,2025-01,Q1-2025,Hà Nội,WMC-1058,WinMart+ Khu dân cư,Thực phẩm Khô,2922,1948,119000,231812000,183131000,22595000,17897000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1137,2025-11,Q4-2025,Cần Thơ,WMC-1237,WinMart Siêu thị,Thực phẩm Khô,6041,4224,383000,1617792000,1278056000,125247000,151088000,Dưới điểm hòa vốn,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1138,2025-10,Q4-2025,TP.HCM,WMC-1228,WinMart+ Rural,Phi thực phẩm,2603,1715,97000,166355000,119776000,17174000,19278000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1139,2025-05,Q2-2025,Hà Nội,WMC-1107,WinMart+ Nội đô,Thực phẩm Tươi sống,3060,2152,116000,249632000,184728000,23438000,23107000,Dưới điểm hòa vốn,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1140,2025-06,Q2-2025,Hải Phòng,WMC-1028,WinMart Siêu thị,Phi thực phẩm,5359,3980,374000,1488520000,1071734000,126535000,141293000,Dưới điểm hòa vốn,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1141,2025-02,Q1-2025,Hải Phòng,WMC-1198,WinMart+ Khu dân cư,Đồ uống & Sữa,1757,1273,122000,155306000,124245000,13209000,17123000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1142,2025-12,Q4-2025,TP.HCM,WMC-1098,WinMart+ Khu dân cư,Thực phẩm Tươi sống,4187,2986,134000,400124000,296092000,24552000,42203000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1143,2025-12,Q4-2025,TP.HCM,WMC-1248,WinMart+ Nội đô,Phi thực phẩm,2754,2081,149000,310069000,223250000,22471000,21798000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1144,2025-02,Q1-2025,Cần Thơ,WMC-1190,WinMart Siêu thị,Phi thực phẩm,6109,4035,294000,1186290000,854129000,116276000,84466000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1145,2025-02,Q1-2025,TP.HCM,WMC-1089,WinMart+ Rural,Thực phẩm Khô,3359,2511,96000,241056000,190434000,26328000,28660000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1146,2025-08,Q3-2025,Cần Thơ,WMC-1057,WinMart Siêu thị,Phi thực phẩm,4646,3139,334000,1048426000,754867000,67935000,124762000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1147,2025-04,Q2-2025,Cần Thơ,WMC-1093,WinMart Siêu thị,Phi thực phẩm,3807,2827,316000,893332000,643199000,82163000,86372000,Dưới điểm hòa vốn,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1148,2025-11,Q4-2025,TP.HCM,WMC-1075,WinMart+ Rural,Đồ uống & Sữa,1513,1129,90000,101610000,81288000,6402000,8786000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1149,2025-05,Q2-2025,Đà Nẵng,WMC-1052,WinMart+ Khu dân cư,Thực phẩm Khô,3542,2660,116000,308560000,243762000,20141000,25573000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1150,2025-06,Q2-2025,Hải Phòng,WMC-1012,WinMart+ Khu dân cư,Thực phẩm Khô,2308,1389,140000,194460000,153623000,21139000,13931000,Dưới điểm hòa vốn,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1151,2025-07,Q3-2025,Hải Phòng,WMC-1040,WinMart Siêu thị,Phi thực phẩm,6377,4398,349000,1534902000,1105129000,119156000,127249000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1152,2025-08,Q3-2025,Hà Nội,WMC-1079,WinMart+ Nội đô,Đồ uống & Sữa,2698,1819,139000,252841000,202273000,18374000,25737000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1153,2025-06,Q2-2025,Hải Phòng,WMC-1234,WinMart+ Khu dân cư,Phi thực phẩm,2650,1838,112000,205856000,148216000,20030000,18952000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1154,2025-07,Q3-2025,Hải Phòng,WMC-1058,WinMart Siêu thị,Phi thực phẩm,7223,5312,282000,1497984000,1078548000,159003000,141796000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1155,2025-01,Q1-2025,Đà Nẵng,WMC-1189,WinMart Siêu thị,Thực phẩm Tươi sống,7265,5496,316000,1736736000,1285185000,187821000,201065000,Dưới điểm hòa vốn,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1156,2025-07,Q3-2025,Đà Nẵng,WMC-1229,WinMart Siêu thị,Phi thực phẩm,4851,3068,347000,1064596000,766509000,100408000,94934000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1157,2025-09,Q3-2025,Cần Thơ,WMC-1041,WinMart Siêu thị,Thực phẩm Khô,7058,4920,355000,1746600000,1379814000,178616000,167307000,Dưới điểm hòa vốn,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1158,2025-01,Q1-2025,Cần Thơ,WMC-1201,WinMart Siêu thị,Đồ uống & Sữa,3710,2576,272000,700672000,560538000,62949000,66162000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1159,2025-05,Q2-2025,Hà Nội,WMC-1231,WinMart+ Nội đô,Thực phẩm Tươi sống,3799,2354,149000,350746000,259552000,38531000,32873000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1160,2025-01,Q1-2025,Cần Thơ,WMC-1124,WinMart+ Nội đô,Phi thực phẩm,2329,1486,157000,233302000,167977000,23341000,26887000,Dưới điểm hòa vốn,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1161,2025-09,Q3-2025,Cần Thơ,WMC-1012,WinMart+ Rural,Thực phẩm Tươi sống,1496,1086,113000,122718000,90811000,8530000,10605000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1162,2025-09,Q3-2025,Hà Nội,WMC-1034,WinMart+ Rural,Phi thực phẩm,1700,1314,112000,147168000,105961000,14245000,11417000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1163,2025-07,Q3-2025,TP.HCM,WMC-1051,WinMart Siêu thị,Phi thực phẩm,4471,3378,286000,966108000,695598000,74178000,76075000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1164,2025-12,Q4-2025,Cần Thơ,WMC-1151,WinMart+ Rural,Phi thực phẩm,1774,1362,121000,164802000,118657000,15541000,16729000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1165,2025-08,Q3-2025,TP.HCM,WMC-1217,WinMart+ Rural,Thực phẩm Khô,2957,2148,114000,244872000,193449000,19474000,24850000,Dưới điểm hòa vốn,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1166,2025-01,Q1-2025,Hải Phòng,WMC-1207,WinMart Siêu thị,Thực phẩm Tươi sống,7454,4887,381000,1861947000,1377841000,182188000,162185000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1167,2025-02,Q1-2025,Hải Phòng,WMC-1069,WinMart+ Nội đô,Đồ uống & Sữa,4229,2648,124000,328352000,262682000,32066000,30192000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1168,2025-08,Q3-2025,TP.HCM,WMC-1209,WinMart+ Khu dân cư,Thực phẩm Khô,4132,3175,137000,434975000,343630000,35678000,49301000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1169,2025-04,Q2-2025,Đà Nẵng,WMC-1191,WinMart+ Khu dân cư,Thực phẩm Khô,2287,1593,145000,230985000,182478000,17236000,18120000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1170,2025-10,Q4-2025,Đà Nẵng,WMC-1205,WinMart+ Khu dân cư,Thực phẩm Tươi sống,2404,1670,133000,222110000,164361000,13790000,23158000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1171,2025-11,Q4-2025,TP.HCM,WMC-1250,WinMart+ Khu dân cư,Phi thực phẩm,3234,2228,140000,311920000,224582000,20119000,30552000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1172,2025-09,Q3-2025,Hải Phòng,WMC-1046,WinMart+ Nội đô,Đồ uống & Sữa,1876,1254,119000,149226000,119381000,9275000,11432000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1173,2025-09,Q3-2025,TP.HCM,WMC-1224,WinMart+ Khu dân cư,Thực phẩm Khô,2183,1678,120000,201360000,159074000,21129000,22318000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1174,2025-11,Q4-2025,Đà Nẵng,WMC-1176,WinMart+ Nội đô,Thực phẩm Tươi sống,3316,2127,125000,265875000,196748000,26653000,26671000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1175,2025-06,Q2-2025,Cần Thơ,WMC-1156,WinMart+ Nội đô,Đồ uống & Sữa,3387,2283,160000,365280000,292224000,36601000,38595000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1176,2025-12,Q4-2025,Cần Thơ,WMC-1188,WinMart Siêu thị,Đồ uống & Sữa,4766,3264,311000,1015104000,812083000,72966000,118177000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1177,2025-07,Q3-2025,Cần Thơ,WMC-1041,WinMart Siêu thị,Đồ uống & Sữa,5459,3319,285000,945915000,756732000,73796000,101618000,Dưới điểm hòa vốn,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1178,2025-12,Q4-2025,TP.HCM,WMC-1226,WinMart Siêu thị,Đồ uống & Sữa,5553,3677,337000,1239149000,991319000,116566000,103195000,Dưới điểm hòa vốn,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1179,2025-05,Q2-2025,Hà Nội,WMC-1033,WinMart Siêu thị,Đồ uống & Sữa,6565,5020,340000,1706800000,1365440000,186428000,157877000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1180,2025-07,Q3-2025,Đà Nẵng,WMC-1215,WinMart+ Rural,Thực phẩm Khô,2788,1698,114000,193572000,152922000,20852000,14466000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1181,2025-10,Q4-2025,Cần Thơ,WMC-1250,WinMart+ Khu dân cư,Đồ uống & Sữa,2784,1855,122000,226310000,181048000,23635000,16339000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1182,2025-04,Q2-2025,TP.HCM,WMC-1103,WinMart+ Khu dân cư,Đồ uống & Sữa,3611,2559,130000,332670000,266136000,33000000,34779000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1183,2025-08,Q3-2025,Hà Nội,WMC-1066,WinMart+ Nội đô,Thực phẩm Tươi sống,3604,2310,130000,300300000,222222000,23109000,32244000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1184,2025-06,Q2-2025,Đà Nẵng,WMC-1163,WinMart+ Rural,Phi thực phẩm,2476,1781,99000,176319000,126950000,13377000,16115000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1185,2025-12,Q4-2025,Hải Phòng,WMC-1092,WinMart+ Rural,Đồ uống & Sữa,1978,1368,93000,127224000,101779000,8056000,13815000,Cần rà soát chi phí,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1186,2025-11,Q4-2025,Hải Phòng,WMC-1220,WinMart+ Nội đô,Thực phẩm Khô,4175,2894,144000,416736000,329221000,36255000,43795000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1187,2025-05,Q2-2025,TP.HCM,WMC-1078,WinMart+ Rural,Đồ uống & Sữa,3197,2395,119000,285005000,228004000,19767000,22797000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1188,2025-04,Q2-2025,Cần Thơ,WMC-1203,WinMart+ Rural,Thực phẩm Tươi sống,2119,1345,113000,151985000,112469000,13052000,11232000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1189,2025-03,Q1-2025,TP.HCM,WMC-1177,WinMart+ Nội đô,Thực phẩm Khô,4400,2773,118000,327214000,258499000,33799000,25276000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1190,2025-05,Q2-2025,Đà Nẵng,WMC-1185,WinMart+ Khu dân cư,Thực phẩm Khô,3776,2437,141000,343617000,271457000,26744000,35646000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1191,2025-04,Q2-2025,Cần Thơ,WMC-1041,WinMart Siêu thị,Phi thực phẩm,7583,5304,318000,1686672000,1214404000,116457000,141341000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1192,2025-03,Q1-2025,Đà Nẵng,WMC-1202,WinMart+ Nội đô,Thực phẩm Tươi sống,2955,2229,150000,334350000,247419000,34286000,34049000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1193,2025-02,Q1-2025,Đà Nẵng,WMC-1009,WinMart+ Rural,Đồ uống & Sữa,2008,1499,104000,155896000,124717000,15786000,11046000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1194,2025-03,Q1-2025,Hải Phòng,WMC-1117,WinMart+ Nội đô,Thực phẩm Khô,1814,1395,161000,224595000,177430000,23056000,21472000,Dưới điểm hòa vốn,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1195,2025-08,Q3-2025,Đà Nẵng,WMC-1221,WinMart+ Rural,Phi thực phẩm,1705,1082,100000,108200000,77904000,7768000,11300000,Cần rà soát chi phí,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1196,2025-03,Q1-2025,TP.HCM,WMC-1205,WinMart+ Nội đô,Đồ uống & Sữa,4436,2982,129000,384678000,307742000,23118000,30316000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1197,2025-04,Q2-2025,Hà Nội,WMC-1234,WinMart Siêu thị,Đồ uống & Sữa,6352,4474,300000,1342200000,1073760000,100841000,104028000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1198,2025-02,Q1-2025,Đà Nẵng,WMC-1031,WinMart Siêu thị,Phi thực phẩm,7994,5327,317000,1688659000,1215834000,111421000,182961000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1199,2025-06,Q2-2025,Hải Phòng,WMC-1083,WinMart+ Khu dân cư,Thực phẩm Tươi sống,3205,2228,143000,318604000,235767000,31920000,29703000,Cần rà soát chi phí,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1200,2025-07,Q3-2025,Đà Nẵng,WMC-1120,WinMart+ Rural,Phi thực phẩm,2536,1734,93000,161262000,116109000,15244000,12565000,Cần rà soát chi phí,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1201,2025-11,Q4-2025,Hà Nội,WMC-1145,WinMart+ Nội đô,Phi thực phẩm,3343,2042,136000,277712000,199953000,17378000,26677000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1202,2025-12,Q4-2025,Hải Phòng,WMC-1002,WinMart Siêu thị,Đồ uống & Sữa,3636,2352,291000,684432000,547546000,72950000,59888000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1203,2025-10,Q4-2025,TP.HCM,WMC-1044,WinMart+ Khu dân cư,Thực phẩm Khô,1932,1355,114000,154470000,122031000,10607000,14274000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1204,2025-11,Q4-2025,TP.HCM,WMC-1097,WinMart Siêu thị,Thực phẩm Tươi sống,3964,2419,383000,926477000,685593000,94866000,96652000,Dưới điểm hòa vốn,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1205,2025-02,Q1-2025,Cần Thơ,WMC-1055,WinMart+ Rural,Thực phẩm Khô,1450,1067,91000,97097000,76707000,9332000,9612000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1206,2025-09,Q3-2025,Đà Nẵng,WMC-1204,WinMart+ Nội đô,Thực phẩm Khô,3364,2458,154000,378532000,299040000,29045000,26855000,Cần rà soát chi phí,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1207,2025-05,Q2-2025,Cần Thơ,WMC-1058,WinMart+ Rural,Đồ uống & Sữa,3298,2403,102000,245106000,196085000,15078000,24058000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1208,2025-04,Q2-2025,Cần Thơ,WMC-1011,WinMart+ Khu dân cư,Đồ uống & Sữa,3975,3036,121000,367356000,293885000,40207000,40644000,Cần rà soát chi phí,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1209,2025-04,Q2-2025,TP.HCM,WMC-1118,WinMart+ Nội đô,Phi thực phẩm,3170,1917,123000,235791000,169770000,15170000,26135000,Cần rà soát chi phí,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1210,2025-06,Q2-2025,TP.HCM,WMC-1027,WinMart+ Khu dân cư,Đồ uống & Sữa,3347,2040,112000,228480000,182784000,23036000,23577000,Dưới điểm hòa vốn,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1211,2025-11,Q4-2025,Cần Thơ,WMC-1059,WinMart Siêu thị,Thực phẩm Tươi sống,7312,4585,312000,1430520000,1058585000,156917000,125211000,Cần rà soát chi phí,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1212,2025-10,Q4-2025,Hải Phòng,WMC-1194,WinMart+ Khu dân cư,Đồ uống & Sữa,4036,2747,116000,318652000,254922000,24885000,26167000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1213,2025-07,Q3-2025,Hà Nội,WMC-1138,WinMart+ Khu dân cư,Thực phẩm Khô,2242,1391,144000,200304000,158240000,17252000,18058000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1214,2025-07,Q3-2025,Hải Phòng,WMC-1058,WinMart+ Nội đô,Thực phẩm Khô,2169,1491,151000,225141000,177861000,23350000,20148000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1215,2025-10,Q4-2025,Cần Thơ,WMC-1241,WinMart+ Rural,Phi thực phẩm,2432,1744,119000,207536000,149426000,16850000,20176000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1216,2025-01,Q1-2025,TP.HCM,WMC-1049,WinMart Siêu thị,Phi thực phẩm,5881,4311,373000,1608003000,1157762000,167626000,163911000,Cần rà soát chi phí,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1217,2025-06,Q2-2025,Đà Nẵng,WMC-1159,WinMart+ Khu dân cư,Phi thực phẩm,3441,2373,127000,301371000,216987000,26426000,28831000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1218,2025-02,Q1-2025,Hà Nội,WMC-1218,WinMart+ Khu dân cư,Phi thực phẩm,3985,3014,131000,394834000,284280000,34345000,32064000,Cần rà soát chi phí,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1219,2025-02,Q1-2025,Cần Thơ,WMC-1131,WinMart+ Rural,Đồ uống & Sữa,1920,1407,121000,170247000,136198000,14247000,16612000,Dưới điểm hòa vốn,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1220,2025-06,Q2-2025,Hải Phòng,WMC-1204,WinMart+ Khu dân cư,Phi thực phẩm,2537,1754,145000,254330000,183118000,15909000,26684000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1221,2025-03,Q1-2025,TP.HCM,WMC-1192,WinMart Siêu thị,Thực phẩm Tươi sống,3870,2530,302000,764060000,565404000,46768000,79441000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1222,2025-08,Q3-2025,Hà Nội,WMC-1241,WinMart+ Rural,Đồ uống & Sữa,2804,1683,124000,208692000,166954000,13353000,19129000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1223,2025-01,Q1-2025,Cần Thơ,WMC-1101,WinMart+ Khu dân cư,Thực phẩm Khô,2503,1806,109000,196854000,155515000,12558000,19502000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1224,2025-04,Q2-2025,Hà Nội,WMC-1085,WinMart+ Nội đô,Đồ uống & Sữa,4300,3120,126000,393120000,314496000,39289000,30608000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1225,2025-11,Q4-2025,Hà Nội,WMC-1235,WinMart+ Nội đô,Thực phẩm Tươi sống,4089,3066,133000,407778000,301756000,27463000,45541000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1226,2025-01,Q1-2025,Đà Nẵng,WMC-1109,WinMart Siêu thị,Đồ uống & Sữa,5321,3520,331000,1165120000,932096000,87078000,116681000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1227,2025-08,Q3-2025,Hải Phòng,WMC-1178,WinMart+ Nội đô,Phi thực phẩm,3439,2079,123000,255717000,184116000,23588000,26419000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1228,2025-07,Q3-2025,TP.HCM,WMC-1031,WinMart Siêu thị,Thực phẩm Tươi sống,5278,3621,381000,1379601000,1020905000,134270000,145856000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1229,2025-08,Q3-2025,Hải Phòng,WMC-1241,WinMart+ Rural,Thực phẩm Khô,2013,1463,121000,177023000,139848000,19421000,17581000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1230,2025-08,Q3-2025,Hà Nội,WMC-1146,WinMart+ Nội đô,Thực phẩm Tươi sống,2778,1980,144000,285120000,210989000,27270000,32887000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1231,2025-09,Q3-2025,Hải Phòng,WMC-1205,WinMart Siêu thị,Thực phẩm Khô,3541,2328,313000,728664000,575645000,69666000,80241000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1232,2025-10,Q4-2025,Cần Thơ,WMC-1105,WinMart Siêu thị,Phi thực phẩm,6719,4137,305000,1261785000,908485000,106657000,144576000,Cần rà soát chi phí,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1233,2025-03,Q1-2025,Hà Nội,WMC-1089,WinMart Siêu thị,Thực phẩm Khô,6653,4041,382000,1543662000,1219493000,150818000,132467000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1234,2025-06,Q2-2025,Hải Phòng,WMC-1046,WinMart+ Khu dân cư,Thực phẩm Khô,1848,1335,130000,173550000,137104000,15291000,16030000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1235,2025-12,Q4-2025,Hà Nội,WMC-1160,WinMart Siêu thị,Phi thực phẩm,4802,3250,353000,1147250000,826020000,83344000,132320000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1236,2025-03,Q1-2025,TP.HCM,WMC-1095,WinMart+ Nội đô,Thực phẩm Tươi sống,3546,2395,126000,301770000,223310000,24684000,34835000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1237,2025-11,Q4-2025,Hà Nội,WMC-1136,WinMart Siêu thị,Thực phẩm Khô,6905,5363,304000,1630352000,1287978000,114668000,178394000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1238,2025-06,Q2-2025,Hà Nội,WMC-1158,WinMart+ Khu dân cư,Thực phẩm Khô,3169,2388,124000,296112000,233928000,22225000,25700000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1239,2025-10,Q4-2025,TP.HCM,WMC-1243,WinMart+ Nội đô,Phi thực phẩm,3285,2073,155000,321315000,231347000,31788000,34258000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1240,2025-06,Q2-2025,Cần Thơ,WMC-1131,WinMart+ Nội đô,Đồ uống & Sữa,2294,1452,147000,213444000,170755000,13619000,16299000,Dưới điểm hòa vốn,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1241,2025-03,Q1-2025,Cần Thơ,WMC-1232,WinMart+ Rural,Phi thực phẩm,3221,1939,93000,180327000,129835000,16757000,16699000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1242,2025-06,Q2-2025,Đà Nẵng,WMC-1071,WinMart+ Khu dân cư,Thực phẩm Tươi sống,2663,1757,107000,187999000,139119000,14551000,17656000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1243,2025-07,Q3-2025,Đà Nẵng,WMC-1006,WinMart+ Rural,Thực phẩm Khô,2956,1871,115000,215165000,169980000,15107000,25260000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1244,2025-10,Q4-2025,Hà Nội,WMC-1070,WinMart+ Khu dân cư,Đồ uống & Sữa,3531,2276,135000,307260000,245808000,21575000,25418000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1245,2025-06,Q2-2025,Hải Phòng,WMC-1134,WinMart+ Khu dân cư,Thực phẩm Khô,3636,2264,122000,276208000,218204000,30381000,26609000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1246,2025-01,Q1-2025,TP.HCM,WMC-1122,WinMart+ Rural,Thực phẩm Tươi sống,2052,1576,121000,190696000,141115000,11760000,13913000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1247,2025-05,Q2-2025,Hải Phòng,WMC-1038,WinMart+ Rural,Thực phẩm Tươi sống,2430,1736,114000,197904000,146449000,21127000,16424000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1248,2025-07,Q3-2025,Cần Thơ,WMC-1226,WinMart+ Nội đô,Thực phẩm Khô,3903,2951,121000,357071000,282086000,33175000,31533000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1249,2025-03,Q1-2025,Đà Nẵng,WMC-1133,WinMart+ Khu dân cư,Thực phẩm Khô,2024,1310,141000,184710000,145921000,16355000,18800000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1250,2025-08,Q3-2025,Hà Nội,WMC-1090,WinMart Siêu thị,Thực phẩm Tươi sống,4329,2818,351000,989118000,731947000,83649000,115603000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1251,2025-08,Q3-2025,TP.HCM,WMC-1137,WinMart Siêu thị,Phi thực phẩm,3519,2434,340000,827560000,595843000,88243000,85703000,Dưới điểm hòa vốn,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1252,2025-10,Q4-2025,Đà Nẵng,WMC-1184,WinMart+ Khu dân cư,Phi thực phẩm,1969,1418,126000,178668000,128641000,15689000,21339000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1253,2025-08,Q3-2025,Cần Thơ,WMC-1023,WinMart Siêu thị,Đồ uống & Sữa,3976,2438,292000,711896000,569517000,47775000,67543000,Cần rà soát chi phí,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1254,2025-06,Q2-2025,Hà Nội,WMC-1246,WinMart+ Rural,Đồ uống & Sữa,2336,1605,93000,149265000,119412000,16023000,16467000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1255,2025-08,Q3-2025,Cần Thơ,WMC-1009,WinMart Siêu thị,Phi thực phẩm,6685,5174,378000,1955772000,1408156000,185608000,234617000,Dưới điểm hòa vốn,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1256,2025-02,Q1-2025,Hà Nội,WMC-1012,WinMart Siêu thị,Phi thực phẩm,3539,2746,358000,983068000,707809000,91303000,73779000,Dưới điểm hòa vốn,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1257,2025-07,Q3-2025,TP.HCM,WMC-1066,WinMart Siêu thị,Thực phẩm Tươi sống,4073,2956,321000,948876000,702168000,74785000,104120000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1258,2025-03,Q1-2025,TP.HCM,WMC-1122,WinMart+ Rural,Thực phẩm Tươi sống,2579,1564,110000,172040000,127310000,10855000,18623000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1259,2025-09,Q3-2025,TP.HCM,WMC-1237,WinMart Siêu thị,Thực phẩm Khô,6847,5130,367000,1882710000,1487341000,155894000,164417000,Dưới điểm hòa vốn,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1260,2025-02,Q1-2025,Hà Nội,WMC-1068,WinMart+ Khu dân cư,Đồ uống & Sữa,2385,1623,110000,178530000,142824000,19612000,19603000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1261,2025-10,Q4-2025,Hải Phòng,WMC-1051,WinMart+ Rural,Thực phẩm Khô,3140,2003,108000,216324000,170896000,20333000,19261000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1262,2025-10,Q4-2025,Cần Thơ,WMC-1141,WinMart Siêu thị,Phi thực phẩm,3389,2474,355000,878270000,632354000,65130000,89515000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1263,2025-07,Q3-2025,TP.HCM,WMC-1102,WinMart+ Rural,Thực phẩm Tươi sống,3164,2413,95000,229235000,169634000,13928000,19971000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1264,2025-08,Q3-2025,Hà Nội,WMC-1237,WinMart+ Khu dân cư,Thực phẩm Khô,1958,1333,128000,170624000,134793000,12600000,16755000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1265,2025-05,Q2-2025,Đà Nẵng,WMC-1069,WinMart+ Nội đô,Thực phẩm Khô,2874,1736,149000,258664000,204345000,21956000,19032000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1266,2025-04,Q2-2025,Hà Nội,WMC-1159,WinMart+ Nội đô,Phi thực phẩm,2280,1462,141000,206142000,148422000,17876000,23156000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1267,2025-07,Q3-2025,TP.HCM,WMC-1010,WinMart+ Rural,Thực phẩm Khô,3308,2240,122000,273280000,215891000,22099000,19186000,Cần rà soát chi phí,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1268,2025-03,Q1-2025,Hà Nội,WMC-1075,WinMart+ Khu dân cư,Đồ uống & Sữa,2778,1703,115000,195845000,156676000,20576000,20318000,Dưới điểm hòa vốn,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1269,2025-02,Q1-2025,TP.HCM,WMC-1005,WinMart+ Khu dân cư,Thực phẩm Tươi sống,3350,2246,109000,244814000,181162000,21336000,19089000,Dưới điểm hòa vốn,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1270,2025-04,Q2-2025,Cần Thơ,WMC-1004,WinMart+ Khu dân cư,Thực phẩm Tươi sống,1885,1260,145000,182700000,135198000,19418000,15695000,Cần rà soát chi phí,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1271,2025-04,Q2-2025,Hải Phòng,WMC-1211,WinMart Siêu thị,Thực phẩm Tươi sống,3249,2312,356000,823072000,609073000,78036000,85331000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1272,2025-06,Q2-2025,Đà Nẵng,WMC-1203,WinMart+ Rural,Phi thực phẩm,2078,1392,89000,123888000,89199000,7600000,14773000,Dưới điểm hòa vốn,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1273,2025-06,Q2-2025,Hà Nội,WMC-1156,WinMart Siêu thị,Thực phẩm Khô,6851,4345,300000,1303500000,1029765000,141117000,155546000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1274,2025-05,Q2-2025,Hải Phòng,WMC-1065,WinMart+ Khu dân cư,Thực phẩm Khô,3864,2757,123000,339111000,267898000,22739000,35457000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1275,2025-01,Q1-2025,Hải Phòng,WMC-1011,WinMart+ Nội đô,Thực phẩm Tươi sống,4075,2777,124000,344348000,254818000,24996000,41145000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1276,2025-06,Q2-2025,Cần Thơ,WMC-1069,WinMart+ Rural,Đồ uống & Sữa,1456,1051,114000,119814000,95851000,12489000,14018000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1277,2025-09,Q3-2025,Đà Nẵng,WMC-1208,WinMart+ Nội đô,Phi thực phẩm,3284,1974,142000,280308000,201822000,29644000,30060000,Dưới điểm hòa vốn,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1278,2025-12,Q4-2025,TP.HCM,WMC-1042,WinMart+ Rural,Thực phẩm Tươi sống,1608,1150,110000,126500000,93610000,13326000,13164000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1279,2025-03,Q1-2025,Hải Phòng,WMC-1004,WinMart+ Khu dân cư,Thực phẩm Tươi sống,1756,1220,119000,145180000,107433000,9682000,10995000,Dưới điểm hòa vốn,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1280,2025-04,Q2-2025,Cần Thơ,WMC-1070,WinMart+ Nội đô,Thực phẩm Khô,2244,1441,121000,174361000,137745000,12472000,17933000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1281,2025-04,Q2-2025,Hà Nội,WMC-1074,WinMart Siêu thị,Thực phẩm Tươi sống,6415,3916,301000,1178716000,872250000,104528000,106461000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1282,2025-08,Q3-2025,Đà Nẵng,WMC-1037,WinMart+ Nội đô,Thực phẩm Tươi sống,2172,1344,117000,157248000,116364000,11707000,14455000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1283,2025-07,Q3-2025,Cần Thơ,WMC-1013,WinMart+ Khu dân cư,Phi thực phẩm,4194,2712,138000,374256000,269464000,32322000,29646000,Dưới điểm hòa vốn,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1284,2025-07,Q3-2025,Đà Nẵng,WMC-1070,WinMart+ Nội đô,Thực phẩm Tươi sống,3171,1995,132000,263340000,194872000,22305000,26607000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1285,2025-06,Q2-2025,Hải Phòng,WMC-1244,WinMart+ Rural,Đồ uống & Sữa,3028,2222,119000,264418000,211534000,21964000,26272000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1286,2025-10,Q4-2025,Đà Nẵng,WMC-1117,WinMart+ Khu dân cư,Thực phẩm Khô,2498,1538,148000,227624000,179823000,20836000,25137000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1287,2025-11,Q4-2025,Đà Nẵng,WMC-1200,WinMart+ Rural,Phi thực phẩm,3000,2052,123000,252396000,181725000,25870000,20205000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1288,2025-04,Q2-2025,TP.HCM,WMC-1085,WinMart Siêu thị,Phi thực phẩm,6334,4307,316000,1361012000,979929000,131253000,162038000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1289,2025-07,Q3-2025,Đà Nẵng,WMC-1150,WinMart Siêu thị,Phi thực phẩm,3566,2262,307000,694434000,499992000,73987000,82741000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1290,2025-10,Q4-2025,TP.HCM,WMC-1038,WinMart+ Rural,Thực phẩm Tươi sống,3045,2163,110000,237930000,176068000,15839000,16823000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1291,2025-02,Q1-2025,Cần Thơ,WMC-1044,WinMart+ Nội đô,Thực phẩm Tươi sống,4258,2860,143000,408980000,302645000,44174000,30722000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1292,2025-10,Q4-2025,Hải Phòng,WMC-1102,WinMart Siêu thị,Thực phẩm Khô,6426,4304,312000,1342848000,1060850000,117819000,147368000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1293,2025-12,Q4-2025,Đà Nẵng,WMC-1169,WinMart+ Khu dân cư,Đồ uống & Sữa,2044,1300,114000,148200000,118560000,12640000,16513000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1294,2025-11,Q4-2025,Hải Phòng,WMC-1012,WinMart+ Nội đô,Thực phẩm Khô,2649,1850,123000,227550000,179764000,15243000,16264000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1295,2025-08,Q3-2025,Hà Nội,WMC-1072,WinMart+ Rural,Thực phẩm Khô,1887,1207,108000,130356000,102981000,13593000,15215000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1296,2025-05,Q2-2025,Hà Nội,WMC-1236,WinMart+ Nội đô,Thực phẩm Tươi sống,2190,1473,131000,192963000,142793000,17669000,13544000,Dưới điểm hòa vốn,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1297,2025-10,Q4-2025,Đà Nẵng,WMC-1002,WinMart Siêu thị,Thực phẩm Khô,6986,5033,346000,1741418000,1375720000,147337000,156782000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1298,2025-04,Q2-2025,TP.HCM,WMC-1200,WinMart+ Khu dân cư,Đồ uống & Sữa,1944,1510,135000,203850000,163080000,14000000,16889000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1299,2025-01,Q1-2025,Hải Phòng,WMC-1103,WinMart Siêu thị,Thực phẩm Khô,4001,2597,336000,872592000,689348000,86717000,99256000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1300,2025-08,Q3-2025,Hà Nội,WMC-1061,WinMart+ Khu dân cư,Thực phẩm Tươi sống,3428,2234,137000,306058000,226483000,30203000,28614000,Dưới điểm hòa vốn,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1301,2025-08,Q3-2025,Hải Phòng,WMC-1031,WinMart Siêu thị,Đồ uống & Sữa,5503,3927,317000,1244859000,995887000,77170000,103994000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1302,2025-12,Q4-2025,Hà Nội,WMC-1119,WinMart+ Rural,Phi thực phẩm,2815,2192,91000,199472000,143620000,12848000,23357000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1303,2025-04,Q2-2025,Đà Nẵng,WMC-1073,WinMart+ Nội đô,Phi thực phẩm,4008,3079,149000,458771000,330315000,34157000,42264000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1304,2025-03,Q1-2025,Hải Phòng,WMC-1111,WinMart+ Khu dân cư,Phi thực phẩm,2374,1605,123000,197415000,142139000,18810000,18363000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1305,2025-07,Q3-2025,TP.HCM,WMC-1031,WinMart+ Khu dân cư,Thực phẩm Khô,2761,1943,138000,268134000,211826000,23299000,31733000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1306,2025-06,Q2-2025,Đà Nẵng,WMC-1011,WinMart+ Nội đô,Đồ uống & Sữa,3068,2118,123000,260514000,208411000,15972000,23884000,Cần rà soát chi phí,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1307,2025-09,Q3-2025,Cần Thơ,WMC-1049,WinMart Siêu thị,Thực phẩm Tươi sống,6269,4189,300000,1256700000,929958000,84803000,147421000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1308,2025-07,Q3-2025,Hải Phòng,WMC-1130,WinMart+ Rural,Thực phẩm Tươi sống,2642,1960,106000,207760000,153742000,19382000,16842000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1309,2025-12,Q4-2025,Hải Phòng,WMC-1231,WinMart+ Rural,Thực phẩm Tươi sống,2464,1907,118000,225026000,166519000,22078000,16067000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1310,2025-10,Q4-2025,Hải Phòng,WMC-1110,WinMart+ Rural,Thực phẩm Tươi sống,2714,1833,110000,201630000,149206000,16894000,19788000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1311,2025-12,Q4-2025,Đà Nẵng,WMC-1030,WinMart+ Nội đô,Thực phẩm Tươi sống,1897,1160,149000,172840000,127902000,17462000,13091000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1312,2025-09,Q3-2025,Cần Thơ,WMC-1053,WinMart Siêu thị,Phi thực phẩm,6824,4644,355000,1648620000,1187006000,147973000,151050000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1313,2025-08,Q3-2025,Đà Nẵng,WMC-1234,WinMart+ Khu dân cư,Đồ uống & Sữa,4209,3045,108000,328860000,263088000,26269000,25447000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1314,2025-02,Q1-2025,Hải Phòng,WMC-1002,WinMart+ Khu dân cư,Phi thực phẩm,1720,1189,107000,127223000,91601000,10377000,14543000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1315,2025-12,Q4-2025,TP.HCM,WMC-1109,WinMart+ Rural,Đồ uống & Sữa,2858,2160,120000,259200000,207360000,28222000,26722000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1316,2025-08,Q3-2025,TP.HCM,WMC-1051,WinMart+ Nội đô,Thực phẩm Khô,4352,2792,143000,399256000,315412000,31451000,28665000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1317,2025-08,Q3-2025,Hải Phòng,WMC-1027,WinMart+ Khu dân cư,Thực phẩm Tươi sống,3549,2763,107000,295641000,218774000,27869000,32091000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1318,2025-07,Q3-2025,Hải Phòng,WMC-1079,WinMart+ Khu dân cư,Thực phẩm Tươi sống,2543,1577,109000,171893000,127201000,15189000,17082000,Dưới điểm hòa vốn,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1319,2025-05,Q2-2025,Hà Nội,WMC-1174,WinMart+ Khu dân cư,Thực phẩm Tươi sống,3294,2233,123000,274659000,203248000,19462000,21991000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1320,2025-07,Q3-2025,TP.HCM,WMC-1157,WinMart+ Khu dân cư,Thực phẩm Tươi sống,2561,1616,126000,203616000,150676000,16064000,16524000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1321,2025-10,Q4-2025,Cần Thơ,WMC-1066,WinMart+ Nội đô,Đồ uống & Sữa,2431,1537,123000,189051000,151241000,12166000,15223000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1322,2025-04,Q2-2025,TP.HCM,WMC-1022,WinMart+ Rural,Thực phẩm Tươi sống,1913,1254,97000,121638000,90012000,11252000,10986000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1323,2025-02,Q1-2025,Hải Phòng,WMC-1197,WinMart+ Rural,Đồ uống & Sữa,1563,1107,116000,128412000,102730000,11834000,11643000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1324,2025-03,Q1-2025,Đà Nẵng,WMC-1112,WinMart Siêu thị,Phi thực phẩm,3436,2225,300000,667500000,480600000,53248000,50711000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1325,2025-08,Q3-2025,Đà Nẵng,WMC-1078,WinMart Siêu thị,Đồ uống & Sữa,7110,4350,376000,1635600000,1308480000,145643000,130664000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1326,2025-09,Q3-2025,Hải Phòng,WMC-1148,WinMart+ Nội đô,Thực phẩm Tươi sống,3755,2874,126000,362124000,267972000,23564000,25582000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1327,2025-08,Q3-2025,Hải Phòng,WMC-1168,WinMart+ Nội đô,Thực phẩm Khô,3429,2131,126000,268506000,212120000,18737000,28857000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1328,2025-05,Q2-2025,Hà Nội,WMC-1214,WinMart Siêu thị,Thực phẩm Khô,6950,5175,312000,1614600000,1275534000,136497000,148695000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1329,2025-11,Q4-2025,Hải Phòng,WMC-1025,WinMart+ Rural,Thực phẩm Tươi sống,1943,1238,95000,117610000,87031000,11534000,12702000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1330,2025-09,Q3-2025,Hà Nội,WMC-1206,WinMart+ Khu dân cư,Thực phẩm Tươi sống,4093,2534,145000,367430000,271898000,32257000,30816000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1331,2025-10,Q4-2025,Đà Nẵng,WMC-1007,WinMart+ Rural,Thực phẩm Tươi sống,2741,1696,102000,172992000,128014000,18410000,15591000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1332,2025-11,Q4-2025,Hải Phòng,WMC-1054,WinMart+ Rural,Đồ uống & Sữa,1643,1275,115000,146625000,117300000,9982000,16537000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1333,2025-05,Q2-2025,Hà Nội,WMC-1210,WinMart+ Nội đô,Đồ uống & Sữa,4295,3244,143000,463892000,371114000,46521000,34661000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1334,2025-09,Q3-2025,Đà Nẵng,WMC-1071,WinMart+ Rural,Phi thực phẩm,2394,1535,109000,167315000,120467000,13998000,14258000,Dưới điểm hòa vốn,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1335,2025-10,Q4-2025,Hà Nội,WMC-1094,WinMart+ Rural,Thực phẩm Tươi sống,1356,960,90000,86400000,63936000,9410000,7826000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1336,2025-02,Q1-2025,Cần Thơ,WMC-1081,WinMart Siêu thị,Phi thực phẩm,6275,4191,295000,1236345000,890168000,81472000,88307000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1337,2025-06,Q2-2025,Cần Thơ,WMC-1032,WinMart+ Nội đô,Đồ uống & Sữa,2423,1864,160000,298240000,238592000,21983000,31190000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1338,2025-03,Q1-2025,Cần Thơ,WMC-1138,WinMart+ Nội đô,Thực phẩm Tươi sống,3803,2683,118000,316594000,234280000,29399000,32018000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1339,2025-12,Q4-2025,Cần Thơ,WMC-1212,WinMart Siêu thị,Đồ uống & Sữa,7664,5604,342000,1916568000,1533254000,156060000,150663000,Dưới điểm hòa vốn,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1340,2025-07,Q3-2025,Cần Thơ,WMC-1131,WinMart+ Nội đô,Đồ uống & Sữa,3058,2334,131000,305754000,244603000,21246000,26826000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1341,2025-03,Q1-2025,Cần Thơ,WMC-1100,WinMart+ Rural,Đồ uống & Sữa,3004,2144,126000,270144000,216115000,23621000,24488000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1342,2025-07,Q3-2025,TP.HCM,WMC-1077,WinMart+ Rural,Thực phẩm Khô,1509,1100,91000,100100000,79079000,10238000,11000000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1343,2025-06,Q2-2025,Hải Phòng,WMC-1129,WinMart+ Khu dân cư,Phi thực phẩm,3949,2776,115000,319240000,229853000,21309000,23578000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1344,2025-08,Q3-2025,Hà Nội,WMC-1108,WinMart Siêu thị,Phi thực phẩm,3692,2620,375000,982500000,707400000,86864000,89802000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1345,2025-07,Q3-2025,TP.HCM,WMC-1179,WinMart+ Khu dân cư,Thực phẩm Tươi sống,2138,1617,109000,176253000,130427000,18538000,13891000,Dưới điểm hòa vốn,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1346,2025-03,Q1-2025,Hà Nội,WMC-1050,WinMart+ Nội đô,Thực phẩm Tươi sống,2898,2007,139000,278973000,206440000,30180000,31870000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1347,2025-02,Q1-2025,Đà Nẵng,WMC-1195,WinMart+ Nội đô,Phi thực phẩm,4392,3077,150000,461550000,332316000,29917000,40823000,Cần rà soát chi phí,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1348,2025-09,Q3-2025,Cần Thơ,WMC-1034,WinMart+ Khu dân cư,Thực phẩm Tươi sống,3608,2766,137000,378942000,280417000,32776000,37309000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1349,2025-06,Q2-2025,Cần Thơ,WMC-1222,WinMart+ Khu dân cư,Thực phẩm Khô,3336,2424,144000,349056000,275754000,23432000,32461000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1350,2025-11,Q4-2025,Hải Phòng,WMC-1164,WinMart+ Nội đô,Phi thực phẩm,2282,1398,117000,163566000,117768000,16959000,18503000,Dưới điểm hòa vốn,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1351,2025-08,Q3-2025,Hải Phòng,WMC-1177,WinMart+ Rural,Thực phẩm Khô,2251,1614,118000,190452000,150457000,19204000,22305000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1352,2025-10,Q4-2025,Cần Thơ,WMC-1094,WinMart+ Nội đô,Thực phẩm Khô,2521,1645,118000,194110000,153347000,18658000,13927000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1353,2025-05,Q2-2025,Đà Nẵng,WMC-1196,WinMart+ Nội đô,Thực phẩm Tươi sống,2037,1393,158000,220094000,162870000,22990000,17112000,Cần rà soát chi phí,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1354,2025-11,Q4-2025,Đà Nẵng,WMC-1047,WinMart Siêu thị,Đồ uống & Sữa,4513,3047,362000,1103014000,882411000,107182000,106043000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1355,2025-07,Q3-2025,Hải Phòng,WMC-1077,WinMart+ Khu dân cư,Thực phẩm Tươi sống,2609,1812,149000,269988000,199791000,22650000,30757000,Cần rà soát chi phí,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1356,2025-07,Q3-2025,Hà Nội,WMC-1038,WinMart+ Nội đô,Phi thực phẩm,4478,3326,140000,465640000,335261000,40695000,34141000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1357,2025-12,Q4-2025,TP.HCM,WMC-1052,WinMart+ Nội đô,Phi thực phẩm,4183,2645,131000,346495000,249476000,25223000,35212000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1358,2025-08,Q3-2025,Hà Nội,WMC-1211,WinMart Siêu thị,Đồ uống & Sữa,7070,5268,322000,1696296000,1357037000,180339000,152834000,Dưới điểm hòa vốn,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1359,2025-01,Q1-2025,Cần Thơ,WMC-1216,WinMart Siêu thị,Thực phẩm Tươi sống,4919,3282,339000,1112598000,823323000,68723000,119417000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1360,2025-09,Q3-2025,Đà Nẵng,WMC-1192,WinMart Siêu thị,Đồ uống & Sữa,5596,4249,359000,1525391000,1220313000,122289000,164979000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1361,2025-05,Q2-2025,Hà Nội,WMC-1045,WinMart+ Rural,Phi thực phẩm,1354,926,119000,110194000,79340000,11178000,13005000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1362,2025-04,Q2-2025,Hà Nội,WMC-1153,WinMart+ Nội đô,Đồ uống & Sữa,1898,1444,132000,190608000,152486000,17923000,18634000,Cần rà soát chi phí,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1363,2025-03,Q1-2025,TP.HCM,WMC-1111,WinMart+ Rural,Phi thực phẩm,1775,1257,94000,118158000,85074000,9400000,8876000,Cần rà soát chi phí,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1364,2025-05,Q2-2025,TP.HCM,WMC-1088,WinMart+ Rural,Đồ uống & Sữa,1933,1344,124000,166656000,133325000,10228000,19214000,Cần rà soát chi phí,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1365,2025-02,Q1-2025,Hà Nội,WMC-1091,WinMart+ Khu dân cư,Thực phẩm Tươi sống,2944,1913,109000,208517000,154303000,22117000,16538000,Đạt chỉ tiêu,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1366,2025-03,Q1-2025,Hải Phòng,WMC-1029,WinMart+ Rural,Thực phẩm Khô,2902,1958,122000,238876000,188712000,26203000,25158000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1367,2025-01,Q1-2025,Hải Phòng,WMC-1062,WinMart+ Rural,Thực phẩm Khô,1586,1175,119000,139825000,110462000,13677000,16027000,Đạt chỉ tiêu,Đạt điểm hòa vốn cửa hàng (Store EBITDA dương)
+WINC07-1368,2025-06,Q2-2025,Hà Nội,WMC-1209,WinMart+ Rural,Thực phẩm Khô,1742,1109,106000,117554000,92868000,9848000,9186000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1369,2025-03,Q1-2025,Cần Thơ,WMC-1037,WinMart+ Khu dân cư,Thực phẩm Tươi sống,2825,2155,125000,269375000,199338000,26434000,29900000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1370,2025-01,Q1-2025,Hải Phòng,WMC-1103,WinMart+ Rural,Thực phẩm Tươi sống,2607,1844,118000,217592000,161018000,14687000,20016000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1371,2025-09,Q3-2025,Cần Thơ,WMC-1123,WinMart+ Rural,Thực phẩm Tươi sống,2918,2173,102000,221646000,164018000,15988000,15866000,Dưới điểm hòa vốn,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1372,2025-10,Q4-2025,TP.HCM,WMC-1024,WinMart+ Khu dân cư,Thực phẩm Tươi sống,2844,2094,108000,226152000,167352000,22153000,24000000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%
+WINC07-1373,2025-07,Q3-2025,TP.HCM,WMC-1177,WinMart+ Khu dân cư,Phi thực phẩm,3357,2183,131000,285973000,205901000,17466000,23910000,Dưới điểm hòa vốn,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1374,2025-06,Q2-2025,Cần Thơ,WMC-1025,WinMart+ Nội đô,Thực phẩm Tươi sống,2661,1647,156000,256932000,190130000,18581000,29750000,Cần rà soát chi phí,Cần rà soát định biên nhân sự ca thấp điểm
+WINC07-1375,2025-04,Q2-2025,Hải Phòng,WMC-1127,WinMart Siêu thị,Phi thực phẩm,6412,4967,364000,1807988000,1301751000,174587000,180526000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1376,2025-12,Q4-2025,Cần Thơ,WMC-1128,WinMart+ Nội đô,Đồ uống & Sữa,2080,1475,135000,199125000,159300000,18856000,17961000,Cần rà soát chi phí,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1377,2025-11,Q4-2025,Hà Nội,WMC-1199,WinMart+ Nội đô,Đồ uống & Sữa,3175,2152,160000,344320000,275456000,30566000,28034000,Đạt chỉ tiêu,Chi phí thuê mặt bằng tăng cần tối ưu doanh thu/m2
+WINC07-1378,2025-10,Q4-2025,Hà Nội,WMC-1147,WinMart+ Nội đô,Thực phẩm Khô,3956,2842,131000,372302000,294119000,22650000,37755000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1379,2025-11,Q4-2025,Hà Nội,WMC-1246,WinMart+ Nội đô,Đồ uống & Sữa,2551,1971,120000,236520000,189216000,15517000,23629000,Đạt chỉ tiêu,Đẩy mạnh combo MEATDeli + WinEco
+WINC07-1380,2025-06,Q2-2025,Hải Phòng,WMC-1186,WinMart+ Nội đô,Đồ uống & Sữa,2503,1896,136000,257856000,206285000,19183000,21511000,Đạt chỉ tiêu,Tỷ trọng hội viên WiN đạt trên 55%

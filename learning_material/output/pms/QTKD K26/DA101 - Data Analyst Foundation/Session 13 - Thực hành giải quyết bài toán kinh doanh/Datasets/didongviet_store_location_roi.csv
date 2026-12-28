@@ -1,0 +1,381 @@
+﻿Record_ID,Order_Date,Quarter,Region,Sales_Channel,Product_Combo,Customer_Name,Traffic_Visits,Quantity,Unit_Price_VND,Discount_VND,Net_Revenue_VND,COGS_VND,Marketing_Cost_VND,Customer_Rating_5,Order_Status,Customer_Note
+DING13-1023, 2025-11-08 ,Q4-2025,Cần Thơ,Shopee Mall,DDV-Smartphone-MidRange, Phạm   ĐỨC  Giang ,73,1,11500000,0,11500000,9660000,480000,4.5,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1352,25/04/2025,Q2-2025,Đà Nẵng,cua hang,DDV-Laptop-VanPhong,  ĐỖ TUẤN   GIANG ,48,1,17900000,540000,17360000,15390000,1140000,4.1,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1165,06/09/2025,Q3-2025,HCM,Shopee,DDV-Smartphone-Flagship,LÝ  thị   hà  ,61,1,26500000,800000,25700000,22790000,1310000,3.9,Hoàn trả,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1054, 24/06/2025 ,Q2-2025,Cần Thơ,cua hang,DDV-Smartphone-MidRange, Ngô   TUẤN  Kiệt ,142,2,11500000,690000,22310000,19320000,1520000,3.9,Hoàn trả,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1132,12-21-2025,Q4-2025,Hà Nội,TikTok Shop,DDV-Smartphone-Flagship,ĐỖ  khánh   linh  ,84,2,26500000,2650000,50350000,45580000,2800000,4.8,hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1119,10/11/2025,Q4-2025,Đà Nẵng,Website Chính thức,DDV-Smartphone-Flagship,  VŨ HOÀNG   LONG ,85,2,26500000,0,53000000,45580000,2550000,4.2,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1343,07-04-2025,Q3-2025,Hà Nội,cua hang,DDV-Laptop-VanPhong,LÊ  đức   đạt  ,47,1,17900000,0,17900000,15390000,1030000,4.1,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1096, 2025-12-27 ,Q4-2025,DN,Website Chính thức,DDV-PhuKien-BaoHanhVIP,  dương   mai  NGÂN ,89,3,2990000,0,8970000,5560000,300000,4.3,Hoàn trả,Cửa hàng mặt tiền trục đường chính
+DING13-1144, 12-14-2025 ,Q4-2025,DN,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP,LÝ  bảo   lan  ,175,4,2990000,0,11960000,7420000,690000,4.1,hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1044, 08-17-2025 ,Q3-2025,HN,cua hang,DDV-PhuKien-BaoHanhVIP,VÕ  đức   hà  ,67,1,2990000,150000,2840000,1850000,190000,4.6,hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1138,19/06/2025,Q2-2025,DN,Website Chính thức,DDV-PhuKien-BaoHanhVIP,PHẠM  thị   hưng  ,327,5,2990000,750000,14200000,9270000,580000,3.8,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1088, 2025-04-11 ,Q2-2025,TP.HCM,TikTok Shop,DDV-Smartphone-Flagship,TRẦN  gia   đạt  ,85,2,26500000,1590000,51410000,45580000,3030000,4.0,Hoàn trả,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1325, 22/01/2025 ,Q1-2025,HN,web,DDV-Smartphone-MidRange, Lý   NGỌC  Bình ,48,1,11500000,580000,10920000,9660000,490000,4.5,Hoàn trả,Cửa hàng mặt tiền trục đường chính
+DING13-1020, 08-04-2025 ,Q3-2025,Hà Nội,Website Chính thức,DDV-Laptop-VanPhong, Phan   KHÁNH  Hà ,296,5,17900000,4480000,85020000,76970000,3500000,4.7,Hoàn trả,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1356,13/08/2025,Q3-2025,HN,Shopee Mall,DDV-Smartphone-MidRange,PHAN  tuấn   giang  ,64,2,11500000,1150000,21850000,19320000,1050000,4.0,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1152,18/08/2025,Q3-2025,DN,web,DDV-Laptop-VanPhong,NGÔ  minh   mai  ,146,2,17900000,1790000,34010000,30790000,1920000,4.8,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1074,02-15-2025,Q1-2025,HCM,Shopee,DDV-Laptop-VanPhong,  ĐẶNG NGỌC   HƯNG ,135,2,17900000,1790000,34010000,30790000,1300000,4.4,Đã hủy,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1125,2025-05-21,Q2-2025,Cần Thơ,TikTok Shop,DDV-Laptop-VanPhong,  PHẠM BẢO   PHÚC ,177,3,17900000,2680000,51020000,46180000,2730000,3.7,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1277,2025-01-25,Q1-2025,Cần Thơ,Shopee Mall,DDV-PhuKien-BaoHanhVIP,  phan   văn  KHOA ,92,2,2990000,0,5980000,3710000,240000,4.9,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1063, 17/03/2025 ,Q1-2025,TP.HCM,cua hang,DDV-PhuKien-BaoHanhVIP,  BÙI MINH   TUẤN ,42,1,2990000,150000,2840000,1850000,100000,3.7,hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1037,2025-01-02,Q1-2025,DN,Cửa hàng Flagship,DDV-Smartphone-MidRange,  VŨ TUẤN   QUÂN ,61,1,11500000,340000,11160000,9660000,620000,4.7,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1231, 2025-03-27 ,Q1-2025,Hải Phòng,web,DDV-Smartphone-MidRange,  PHAN VĂN   HƯNG ,268,5,11500000,0,57500000,48300000,1950000,4.1,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1094,19/10/2025,Q4-2025,Hà Nội,TikTok Shop,DDV-PhuKien-BaoHanhVIP, Đặng   PHƯƠNG  Giang ,86,2,2990000,300000,5680000,3710000,320000,4.3,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1267,03-03-2025,Q1-2025,DN,Cửa hàng Flagship,DDV-Laptop-VanPhong,  hoàng   quốc  QUÂN ,174,5,17900000,2680000,86820000,76970000,4950000,4.3,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1068,2025-08-27,Q3-2025,Hải Phòng,web,DDV-Smartphone-MidRange, Lý   THỊ  Ngân ,137,2,11500000,690000,22310000,19320000,860000,4.2,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1153, 2025-09-28 ,Q3-2025,DN,Website Chính thức,DDV-PhuKien-BaoHanhVIP,  lê   minh  ĐẠT ,41,1,2990000,150000,2840000,1850000,90000,4.6,hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1156, 12-21-2025 ,Q4-2025,TP.HCM,Website Chính thức,DDV-Laptop-VanPhong, Phạm   THU  Thảo ,115,3,17900000,2680000,51020000,46180000,1650000,4.4,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1007,2025-07-16,Q3-2025,Đà Nẵng,Cửa hàng Flagship,DDV-Laptop-VanPhong,  lý   đức  GIANG ,112,3,17900000,0,53700000,46180000,3680000,4.5,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1083, 2025-11-11 ,Q4-2025,Hải Phòng,web,DDV-Smartphone-MidRange,  VÕ ANH   PHÚC ,39,1,11500000,340000,11160000,9660000,370000,4.1,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1078,2025-06-16,Q2-2025,Cần Thơ,Shopee,DDV-Smartphone-Flagship, Lê   NGỌC  Kiệt ,128,2,26500000,1590000,51410000,45580000,2390000,4.1,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1240,2025-12-06,Q4-2025,TP.HCM,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP,  HOÀNG TUẤN   TÙNG ,342,5,2990000,750000,14200000,9270000,710000,4.2,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1100,2025-04-24,Q2-2025,DN,web,DDV-Smartphone-MidRange,  ĐỖ THỊ   HUYỀN ,102,2,11500000,690000,22310000,19320000,1000000,4.4,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1294,2025-06-05,Q2-2025,HN,Shopee,DDV-Smartphone-Flagship,  hồ   thanh  ĐẠT ,207,3,26500000,0,79500000,68370000,4340000,4.7,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1304, 04-07-2025 ,Q2-2025,Hải Phòng,Website Chính thức,DDV-Laptop-VanPhong,  TRẦN NGỌC   KIỆT ,115,2,17900000,1790000,34010000,30790000,2180000,4.5,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1064,2025-04-11,Q2-2025,Cần Thơ,web,DDV-Smartphone-MidRange,  hoàng   thị  TÙNG ,176,3,11500000,1040000,33460000,28980000,1380000,4.1,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1338,13/02/2025,Q1-2025,TP.HCM,TikTok Shop,DDV-PhuKien-BaoHanhVIP,  lê   gia  TRANG ,211,4,2990000,360000,11600000,7420000,690000,3.7,Hoàn trả,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1339, 03-23-2025 ,Q1-2025,Đà Nẵng,Cửa hàng Flagship,DDV-Smartphone-Flagship, Trần   KHÁNH  Kiệt ,68,1,26500000,0,26500000,22790000,1820000,4.5,Hoàn trả,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1048,09/12/2025,Q4-2025,Hà Nội,web,DDV-Smartphone-Flagship, Vũ   THỊ  Sơn ,146,3,26500000,0,79500000,68370000,5470000,4.6,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1276, 12-17-2025 ,Q4-2025,Hà Nội,Website Chính thức,DDV-Laptop-VanPhong,TRỊNH  hải   linh  ,39,1,17900000,0,17900000,15390000,980000,4.9,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1301,09/01/2025,Q1-2025,Hà Nội,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP,  hoàng   thị  SƠN ,177,3,2990000,450000,8520000,5560000,470000,4.5,Hoàn trả,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1289,2025-01-27,Q1-2025,Hải Phòng,Website Chính thức,DDV-Smartphone-MidRange,TRẦN  thanh   phúc  ,223,4,11500000,0,46000000,38640000,2440000,4.3,hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1323,2025-11-28,Q4-2025,TP.HCM,Website Chính thức,DDV-Smartphone-MidRange,  võ   bảo  PHÚC ,36,1,11500000,580000,10920000,9660000,500000,4.3,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1226,15/10/2025,Q4-2025,DN,Shopee,DDV-PhuKien-BaoHanhVIP,  đinh   gia  VY ,63,1,2990000,150000,2840000,1850000,120000,4.0,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1085,01-10-2025,Q1-2025,HN,Shopee Mall,DDV-PhuKien-BaoHanhVIP,LÊ  phương   thảo  ,51,1,2990000,150000,2840000,1850000,160000,4.7,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1129,09-04-2025,Q3-2025,HCM,web,DDV-Laptop-VanPhong,LÊ  minh   vy  ,67,1,17900000,540000,17360000,15390000,590000,4.6,hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1237,14/09/2025,Q3-2025,HN,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP,  lý   ngọc  LAN ,38,1,2990000,0,2990000,1850000,180000,4.7,Đã hủy,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1355,17/07/2025,Q3-2025,HN,cua hang,DDV-Smartphone-MidRange,  HỒ THỊ   HÀ ,58,1,11500000,340000,11160000,9660000,530000,3.8,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1210,2025-06-28,Q2-2025,HN,TikTok Shop,DDV-Smartphone-Flagship,  VÕ THỊ   SƠN ,273,4,26500000,3180000,102820000,91160000,6610000,4.5,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1249,09-11-2025,Q3-2025,HCM,TikTok Shop,DDV-PhuKien-BaoHanhVIP,  HỒ QUỐC   ĐẠT ,238,4,2990000,360000,11600000,7420000,390000,4.3,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1327,03-28-2025,Q1-2025,Cần Thơ,TikTok Shop,DDV-Smartphone-MidRange,ĐẶNG  anh   đạt  ,45,1,11500000,580000,10920000,9660000,340000,4.2,hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1065,05-08-2025,Q2-2025,Cần Thơ,web,DDV-Laptop-VanPhong, Hoàng   KHÁNH  Kiệt ,109,2,17900000,0,35800000,30790000,1110000,3.7,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1235,2025-07-02,Q3-2025,TP.HCM,Shopee,DDV-Smartphone-MidRange, Bùi   PHƯƠNG  Hà ,50,1,11500000,0,11500000,9660000,530000,3.9,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1295, 07-02-2025 ,Q3-2025,Cần Thơ,TikTok Shop,DDV-Smartphone-MidRange,  ĐINH NGỌC   DŨNG ,71,2,11500000,690000,22310000,19320000,850000,4.1,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1315,2025-03-14,Q1-2025,TP.HCM,TikTok Shop,DDV-Smartphone-MidRange, Hoàng   HẢI  Trang ,136,2,11500000,690000,22310000,19320000,740000,3.7,Đã hủy,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1299,11-02-2025,Q4-2025,TP.HCM,cua hang,DDV-Laptop-VanPhong, Võ   HOÀNG  Khoa ,231,5,17900000,4480000,85020000,76970000,4370000,4.8,Hoàn trả,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1274, 10-25-2025 ,Q4-2025,Cần Thơ,TikTok Shop,DDV-Smartphone-Flagship,  TRỊNH THU   TRANG ,29,1,26500000,800000,25700000,22790000,1390000,4.4,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1251, 07/11/2025 ,Q4-2025,DN,Shopee Mall,DDV-Laptop-VanPhong,  TRỊNH KHÁNH   NGÂN ,100,2,17900000,1790000,34010000,30790000,2020000,3.9,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1350,26/02/2025,Q1-2025,Cần Thơ,web,DDV-PhuKien-BaoHanhVIP, Vũ   THU  Trang ,292,4,2990000,0,11960000,7420000,540000,3.8,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1275,11-05-2025,Q4-2025,Cần Thơ,TikTok Shop,DDV-Smartphone-Flagship, Trịnh   HẢI  Giang ,217,3,26500000,0,79500000,68370000,3230000,4.5,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1227, 25/11/2025 ,Q4-2025,Hà Nội,Shopee Mall,DDV-Laptop-VanPhong,NGUYỄN  thu   linh  ,99,2,17900000,1790000,34010000,30790000,1030000,5.0,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1073,05/01/2025,Q1-2025,Hải Phòng,TikTok Shop,DDV-Smartphone-MidRange,  PHAN ĐỨC   SƠN ,64,,11500000,0,11500000,9660000,430000,3.7,hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1067,16/07/2025,Q3-2025,DN,Shopee,DDV-Laptop-VanPhong,  PHAN GIA   GIANG ,39,1,17900000,900000,17000000,15390000,660000,3.7,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1333, 09-03-2025 ,Q3-2025,Hải Phòng,cua hang,DDV-Smartphone-Flagship, Phạm   NGỌC  Ngân ,127,2,26500000,2650000,50350000,45580000,2000000,4.6,hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1349,2025-01-06,Q1-2025,HN,cua hang,DDV-Laptop-VanPhong,  đỗ   mai  HUYỀN ,133,2,17900000,1790000,34010000,30790000,1600000,4.1,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1298,23/10/2025,Q4-2025,TP.HCM,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP,TRỊNH  anh   lan  ,264,5,2990000,750000,14200000,9270000,990000,4.2,hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1103,2025-07-02,Q3-2025,Đà Nẵng,Website Chính thức,DDV-Laptop-VanPhong,  dương   hải  CHI ,225,4,17900000,2150000,69450000,61580000,2200000,5.0,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1361,01-11-2025,Q1-2025,HN,Shopee Mall,DDV-Smartphone-Flagship,  LÊ TUẤN   NGÂN ,83,2,26500000,1590000,51410000,45580000,2810000,3.8,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1357,25/09/2025,Q3-2025,Hà Nội,Shopee,DDV-Smartphone-Flagship,NGÔ  minh   tùng  ,76,2,26500000,2650000,50350000,45580000,2660000,4.1,Hoàn trả,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1131,2025-11-15,Q4-2025,Hải Phòng,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP,LÊ  anh   lan  ,45,1,2990000,150000,2840000,1850000,150000,4.9,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1199,07-02-2025,Q3-2025,Cần Thơ,Shopee,DDV-Laptop-VanPhong, Đinh   THANH  Thảo ,142,2,17900000,0,35800000,30790000,1350000,4.0,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1052, 2025-04-22 ,Q2-2025,TP.HCM,Shopee Mall,DDV-Smartphone-MidRange,TRẦN  tuấn   an  ,180,3,11500000,1720000,32780000,28980000,1650000,5.0,Hoàn trả,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1265,2025-01-24,Q1-2025,,Shopee,DDV-Laptop-VanPhong,  NGÔ MAI   CHÂU ,89,2,17900000,0,35800000,30790000,1660000,4.0,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1306, 07/06/2025 ,Q2-2025,Hà Nội,web,DDV-PhuKien-BaoHanhVIP,  lê   mai  SƠN ,49,1,2990000,150000,2840000,1850000,200000,4.6,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1038, 2025-02-10 ,Q1-2025,Cần Thơ,Cửa hàng Flagship,DDV-Laptop-VanPhong,ĐINH  thu   sơn  ,174,3,17900000,0,53700000,46180000,2780000,4.7,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1242,2025-02-21,Q1-2025,DN,Shopee,DDV-Laptop-VanPhong, Ngô   HOÀNG  Vy ,197,3,17900000,2680000,51020000,46180000,2220000,4.5,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1254, 17/02/2025 ,Q1-2025,Cần Thơ,cua hang,DDV-PhuKien-BaoHanhVIP, Đặng   BẢO  Sơn ,175,4,2990000,600000,11360000,7420000,610000,3.8,hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1099, 2025-03-01 ,Q1-2025,Hà Nội,Shopee,DDV-Smartphone-MidRange,  phạm   thu  TÙNG ,77,2,11500000,0,23000000,19320000,1120000,4.6,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1225,06/09/2025,Q3-2025,Đà Nẵng,web,DDV-PhuKien-BaoHanhVIP, Phạm   THANH  Giang ,60,2,2990000,180000,5800000,3710000,270000,4.5,hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1217,16/01/2025,Q1-2025,Đà Nẵng,Shopee,DDV-PhuKien-BaoHanhVIP,VÕ  thị   đạt  ,32,1,2990000,90000,2900000,1850000,180000,3.9,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1150,06-14-2025,Q2-2025,HCM,cua hang,DDV-PhuKien-BaoHanhVIP,  lý   anh  AN ,32,1,2990000,0,2990000,1850000,110000,4.7,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1229, 24/01/2025 ,Q1-2025,HCM,Cửa hàng Flagship,DDV-Laptop-VanPhong,TRỊNH  phương   mai  ,61,1,17900000,900000,17000000,15390000,970000,3.9,hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1199,07-02-2025,Q3-2025,Cần Thơ,Shopee,DDV-Laptop-VanPhong, Đinh   THANH  Thảo ,142,2,17900000,0,35800000,30790000,1350000,4.0,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1245,26/05/2025,Q2-2025,Đà Nẵng,Shopee,DDV-Smartphone-Flagship, Đỗ   ĐỨC  An ,72,2,26500000,1590000,51410000,45580000,2950000,4.1,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1252,25/12/2025,Q4-2025,Hải Phòng,Website Chính thức,DDV-PhuKien-BaoHanhVIP,  ngô   gia  NAM ,60,1,2990000,90000,2900000,1850000,110000,4.5,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1189, 09-11-2025 ,Q3-2025,Hải Phòng,cua hang,DDV-Laptop-VanPhong,  LÝ MAI   QUÂN ,293,5,17900000,0,89500000,76970000,3660000,5.0,hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1019, 2025-07-07 ,Q3-2025,TP.HCM,cua hang,DDV-Smartphone-MidRange, Trịnh   PHƯƠNG  Trang ,146,2,11500000,1150000,21850000,19320000,880000,3.7,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1092,08-03-2025,Q3-2025,Hà Nội,Shopee Mall,DDV-Laptop-VanPhong, Phan   ANH  Tuấn ,142,2,17900000,0,35800000,30790000,2490000,4.8,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1108,2025-12-19,Q4-2025,Cần Thơ,Shopee Mall,DDV-Smartphone-Flagship,LÝ  thị   sơn  ,57,1,26500000,0,26500000,22790000,1570000,5.0,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1101,2025-05-16,Q2-2025,DN,Cửa hàng Flagship,DDV-Smartphone-MidRange,NGUYỄN  thanh   hà  ,44,1,11500000,340000,11160000,9660000,510000,3.8,Hoàn trả,Cửa hàng mặt tiền trục đường chính
+DING13-1102,10/06/2025,Q2-2025,Hà Nội,Shopee Mall,DDV-PhuKien-BaoHanhVIP, Hoàng   BẢO  An ,108,3,2990000,270000,8700000,5560000,270000,4.6,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1212,05/08/2025,Q3-2025,HN,TikTok Shop,DDV-Smartphone-MidRange,  đinh   minh  KHOA ,120,2,11500000,690000,22310000,19320000,1340000,4.7,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1263,2025-11-26,Q4-2025,Hải Phòng,Shopee Mall,DDV-PhuKien-BaoHanhVIP,  lê   văn  TRANG ,67,1,2990000,150000,2840000,1850000,140000,4.2,Hoàn trả,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1019, 2025-07-07 ,Q3-2025,TP.HCM,cua hang,DDV-Smartphone-MidRange, Trịnh   PHƯƠNG  Trang ,146,2,11500000,1150000,21850000,19320000,880000,3.7,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1155,04/11/2025,Q4-2025,DN,TikTok Shop,DDV-Laptop-VanPhong,  VÕ MINH   MAI ,66,1,17900000,0,17900000,15390000,860000,4.9,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1127,20/07/2025,Q3-2025,Cần Thơ,Website Chính thức,DDV-Smartphone-Flagship,  PHẠM BẢO   BÌNH ,170,3,26500000,0,79500000,68370000,3340000,4.3,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1104,08-25-2025,Q3-2025,HCM,cua hang,DDV-Smartphone-MidRange,  PHẠM NGỌC   NAM ,93,2,11500000,0,23000000,19320000,1450000,3.8,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1230, 2025-02-22 ,Q1-2025,Cần Thơ,TikTok Shop,DDV-Smartphone-Flagship,  NGUYỄN THU   CHÂU ,105,3,26500000,2380000,77120000,68370000,3210000,3.7,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1058,2025-10-18,Q4-2025,Hà Nội,cua hang,DDV-Smartphone-MidRange,DƯƠNG  bảo   lan  ,70,1,11500000,0,11500000,9660000,560000,4.6,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1181,2025-01-19,Q1-2025,Hải Phòng,Shopee,DDV-Laptop-VanPhong,NGUYỄN  tuấn   tùng  ,32,1,17900000,0,17900000,15390000,1050000,3.6,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1281, 2025-05-21 ,Q2-2025,HN,Shopee,DDV-Laptop-VanPhong,  VÕ MAI   TUẤN ,39,1,17900000,0,17900000,15390000,820000,4.7,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1182,2025-02-10,Q1-2025,TP.HCM,Shopee Mall,DDV-PhuKien-BaoHanhVIP,  bùi   bảo  KHOA ,167,5,2990000,750000,14200000,9270000,680000,4.5,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1043,07-20-2025,Q3-2025,Đà Nẵng,Shopee Mall,DDV-Smartphone-Flagship,  lê   thị  TÙNG ,89,2,26500000,1590000,51410000,45580000,2040000,4.4,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1328,15/04/2025,Q2-2025,Cần Thơ,Cửa hàng Flagship,DDV-Laptop-VanPhong,  TRỊNH HOÀNG   HUYỀN ,220,4,17900000,0,71600000,61580000,2280000,3.7,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1221,05-17-2025,Q2-2025,Cần Thơ,Website Chính thức,DDV-PhuKien-BaoHanhVIP, Võ   ĐỨC  Huyền ,166,3,2990000,270000,8700000,5560000,460000,4.7,Đã hủy,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1162,2025-06-16,Q2-2025,TP.HCM,web,DDV-PhuKien-BaoHanhVIP,  TRẦN QUỐC   NAM ,146,2,2990000,0,5980000,3710000,230000,4.4,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1255,24/03/2025,Q1-2025,Đà Nẵng,TikTok Shop,DDV-Laptop-VanPhong,LÝ  thu   lan  ,240,4,17900000,3580000,68020000,61580000,4660000,4.4,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1198,03/06/2025,Q2-2025,HN,TikTok Shop,DDV-Smartphone-Flagship,LÝ  hoàng   giang  ,109,3,26500000,0,79500000,68370000,3680000,4.3,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1075,21/03/2025,Q1-2025,HCM,web,DDV-PhuKien-BaoHanhVIP,ĐẶNG  anh   dũng  ,48,1,2990000,90000,2900000,1850000,190000,4.1,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1179,2025-11-25,Q4-2025,Hải Phòng,Shopee,DDV-Smartphone-MidRange,PHẠM  khánh   sơn  ,33,1,11500000,340000,11160000,9660000,650000,3.9,Đã hủy,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1034,10-21-2025,Q4-2025,Hải Phòng,cua hang,DDV-Laptop-VanPhong, Phan   QUỐC  Huyền ,33,1,17900000,900000,17000000,15390000,710000,4.9,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1223,2025-07-19,Q3-2025,HCM,cua hang,DDV-Smartphone-MidRange,  HỒ THỊ   HƯNG ,208,3,11500000,1040000,33460000,28980000,1560000,4.3,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1079,2025-07-17,Q3-2025,Cần Thơ,Website Chính thức,DDV-PhuKien-BaoHanhVIP, Ngô   TUẤN  Kiệt ,120,3,2990000,450000,8520000,5560000,440000,4.8,hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1348,2025-12-14,Q4-2025,HN,web,DDV-PhuKien-BaoHanhVIP,  NGUYỄN THỊ   CHI ,164,4,2990000,600000,11360000,7420000,390000,4.6,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1347,18/11/2025,Q4-2025,Hải Phòng,Cửa hàng Flagship,DDV-Smartphone-Flagship,TRẦN  gia   yến  ,148,2,26500000,0,53000000,45580000,3470000,3.8,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1148,2025-04-12,Q2-2025,DN,cua hang,DDV-Laptop-VanPhong,  hoàng   thanh  GIANG ,114,2,17900000,1790000,34010000,30790000,1270000,4.1,hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1060,14/12/2025,Q4-2025,HCM,web,DDV-PhuKien-BaoHanhVIP,  DƯƠNG MINH   ĐẠT ,100,2,2990000,180000,5800000,3710000,260000,3.6,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1244, 2025-04-04 ,Q2-2025,HN,TikTok Shop,DDV-PhuKien-BaoHanhVIP,LÝ  mai   thảo  ,148,4,2990000,600000,11360000,7420000,410000,4.7,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1167,11-09-2025,Q4-2025,Hải Phòng,Shopee Mall,DDV-Smartphone-Flagship,LÝ  bảo   phúc  ,75,1,26500000,800000,25700000,22790000,970000,4.1,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1218,02-21-2025,Q1-2025,Đà Nẵng,Shopee Mall,DDV-Smartphone-MidRange,  HOÀNG NGỌC   PHÚC ,78,2,11500000,0,23000000,19320000,1140000,4.8,hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1009,02/09/2025,Q3-2025,Đà Nẵng,Cửa hàng Flagship,DDV-Smartphone-MidRange,PHẠM  ngọc   tùng  ,131,2,11500000,690000,22310000,19320000,1110000,4.7,hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1142, 10-04-2025 ,Q4-2025,HCM,cua hang,DDV-PhuKien-BaoHanhVIP,NGÔ  văn   kiệt  ,44,1,2990000,150000,2840000,1850000,160000,3.7,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1282, 02/06/2025 ,Q2-2025,Hà Nội,web,DDV-Smartphone-MidRange,VÕ  đức   kiệt  ,165,3,11500000,0,34500000,28980000,1680000,4.7,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1222,21/06/2025,Q2-2025,HN,Shopee Mall,DDV-Smartphone-MidRange,LÝ  phương   ngân  ,122,2,11500000,1150000,21850000,19320000,960000,5.0,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1066,01/06/2025,Q2-2025,TP.HCM,cua hang,DDV-Smartphone-MidRange,  võ   quốc  SƠN ,58,1,11500000,340000,11160000,9660000,360000,4.0,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1195,2025-03-07,Q1-2025,TP.HCM,Shopee Mall,DDV-Smartphone-MidRange,  LÝ TUẤN   SƠN ,41,1,11500000,340000,11160000,9660000,470000,4.5,Hoàn trả,Cửa hàng mặt tiền trục đường chính
+DING13-1322,10-23-2025,Q4-2025,TP.HCM,Shopee,DDV-Smartphone-Flagship,PHAN  thanh   chi  ,148,4,26500000,0,106000000,91160000,5340000,4.7,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1208,04-18-2025,Q2-2025,Hải Phòng,Cửa hàng Flagship,DDV-Smartphone-Flagship,  lê   thị  HÀ ,129,2,26500000,2650000,50350000,45580000,2830000,4.4,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1359,11-22-2025,Q4-2025,DN,Website Chính thức,DDV-Smartphone-Flagship, Bùi   NGỌC  Thảo ,60,1,26500000,1320000,25180000,22790000,1300000,4.4,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1329, 05/05/2025 ,Q2-2025,Cần Thơ,Shopee,DDV-Smartphone-Flagship,NGUYỄN  phương   kiệt  ,122,2,26500000,2650000,50350000,45580000,2270000,4.6,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1337,07/01/2025,Q1-2025,Cần Thơ,TikTok Shop,DDV-PhuKien-BaoHanhVIP,  trần   anh  LAN ,34,1,2990000,150000,2840000,1850000,140000,3.9,Hoàn trả,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1232, 25/04/2025 ,Q2-2025,Hà Nội,Shopee Mall,DDV-Laptop-VanPhong,LÊ  thu   giang  ,68,2,17900000,0,35800000,30790000,2320000,4.9,Hoàn trả,Cửa hàng mặt tiền trục đường chính
+DING13-1014, 2025-02-05 ,Q1-2025,HCM,Website Chính thức,DDV-Smartphone-Flagship,  NGUYỄN THANH   DŨNG ,57,1,26500000,1320000,25180000,22790000,1690000,4.8,Đã hủy,Cửa hàng mặt tiền trục đường chính
+DING13-1206,2025-02-28,Q1-2025,HCM,Shopee Mall,DDV-Smartphone-Flagship,  HỒ PHƯƠNG   LAN ,143,2,26500000,2650000,50350000,45580000,3090000,3.9,hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1297,09-03-2025,Q3-2025,Cần Thơ,Shopee Mall,DDV-PhuKien-BaoHanhVIP,LÊ  đức   giang  ,42,1,2990000,0,2990000,1850000,170000,4.7,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1228,03/12/2025,Q4-2025,Cần Thơ,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP,BÙI  đức   nam  ,114,3,2990000,450000,8520000,5560000,290000,4.3,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1360,12-09-2025,Q4-2025,HCM,Website Chính thức,DDV-PhuKien-BaoHanhVIP,NGUYỄN  hoàng   thảo  ,156,4,2990000,600000,11360000,7420000,370000,4.9,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1050,2025-02-28,Q1-2025,Đà Nẵng,Website Chính thức,DDV-Laptop-VanPhong,TRẦN  anh   linh  ,113,3,17900000,1610000,52090000,46180000,3100000,3.8,Đã hủy,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1070,15/10/2025,Q4-2025,DN,Cửa hàng Flagship,DDV-Laptop-VanPhong,  VÕ MAI   VY ,69,1,17900000,0,17900000,15390000,600000,4.0,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1109,2025-01-03,Q1-2025,DN,Shopee Mall,DDV-Smartphone-Flagship,  phan   anh  DŨNG ,29,1,26500000,0,26500000,22790000,1070000,4.6,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1045, 11/09/2025 ,Q3-2025,Hải Phòng,cua hang,DDV-Smartphone-MidRange,  VŨ THU   PHÚC ,150,3,11500000,1720000,32780000,28980000,1310000,4.1,Đã hủy,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1171,2025-03-14,Q1-2025,HN,web,DDV-Smartphone-Flagship, Trần   THỊ  Tùng ,34,1,26500000,1320000,25180000,22790000,1040000,4.6,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1296,2025-08-02,Q3-2025,HCM,web,DDV-PhuKien-BaoHanhVIP, Đỗ   THỊ  Vy ,202,3,2990000,270000,8700000,5560000,600000,4.7,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1118,12/10/2025,Q4-2025,TP.HCM,web,DDV-Laptop-VanPhong, Võ   THU  Chi ,35,1,17900000,900000,17000000,15390000,540000,4.9,hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1003, 03-19-2025 ,Q1-2025,HN,Shopee,DDV-Smartphone-Flagship,  phạm   quốc  TRANG ,49,1,26500000,800000,25700000,22790000,940000,4.2,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1042,27/06/2025,Q2-2025,HCM,web,DDV-PhuKien-BaoHanhVIP, Lý   GIA  Phúc ,98,2,2990000,180000,5800000,3710000,200000,4.0,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1319,2025-07-03,Q3-2025,Hà Nội,TikTok Shop,DDV-Smartphone-MidRange,TRẦN  mai   tùng  ,270,4,11500000,1380000,44620000,38640000,2520000,4.3,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1071,11-11-2025,Q4-2025,Hải Phòng,Shopee Mall,DDV-Laptop-VanPhong, Dương   THANH  Tùng ,58,1,17900000,0,17900000,15390000,670000,4.4,Đã hủy,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1247,25/07/2025,Q3-2025,HN,Website Chính thức,DDV-Laptop-VanPhong,TRẦN  thu   đạt  ,30,1,17900000,0,17900000,15390000,660000,3.7,Hoàn trả,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1159,03-14-2025,Q1-2025,TP.HCM,Website Chính thức,DDV-Smartphone-MidRange,  hồ   ngọc  HƯNG ,51,1,11500000,340000,11160000,9660000,540000,3.8,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1112, 04-07-2025 ,Q2-2025,Hải Phòng,cua hang,DDV-Smartphone-MidRange, Hoàng   MAI  Huyền ,191,4,11500000,1380000,44620000,38640000,2430000,3.8,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1266,2025-02-21,Q1-2025,Đà Nẵng,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP,VÕ  tuấn   đạt  ,71,2,2990000,0,5980000,3710000,340000,3.7,hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1340,2025-04-18,Q2-2025,Đà Nẵng,TikTok Shop,DDV-PhuKien-BaoHanhVIP, Đỗ   KHÁNH  Huyền ,35,1,2990000,150000,2840000,1850000,160000,3.8,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1332, 2025-08-10 ,Q3-2025,TP.HCM,web,DDV-PhuKien-BaoHanhVIP,  LÊ TUẤN   CHÂU ,30,1,2990000,90000,2900000,1850000,200000,4.2,Hoàn trả,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1185,2025-05-05,Q2-2025,,web,DDV-Smartphone-Flagship,LÝ  anh   trang  ,53,1,26500000,1320000,25180000,22790000,1420000,3.9,Hoàn trả,Cửa hàng mặt tiền trục đường chính
+DING13-1318, 04/06/2025 ,Q2-2025,Hà Nội,Website Chính thức,DDV-Smartphone-Flagship,  VÕ THỊ   GIANG ,191,3,26500000,3980000,75520000,68370000,3180000,4.4,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1077,05-16-2025,Q2-2025,Đà Nẵng,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP, Hồ   TUẤN  Lan ,71,1,2990000,0,2990000,1850000,150000,4.3,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1013,10/01/2025,Q1-2025,DN,Website Chính thức,DDV-Laptop-VanPhong,TRỊNH  thanh   mai  ,72,,17900000,540000,17360000,15390000,770000,4.7,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1205,01-14-2025,Q1-2025,HCM,cua hang,DDV-Smartphone-Flagship,NGUYỄN  thu   trang  ,299,4,26500000,0,106000000,91160000,5340000,3.7,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1091, 06/07/2025 ,Q3-2025,Cần Thơ,TikTok Shop,DDV-Laptop-VanPhong,LÊ  đức   phúc  ,63,1,17900000,540000,17360000,15390000,700000,4.7,hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1187, 07-14-2025 ,Q3-2025,DN,Cửa hàng Flagship,DDV-Laptop-VanPhong, Đỗ   THU  Tuấn ,44,1,17900000,540000,17360000,15390000,840000,4.8,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1193,08/01/2025,Q1-2025,DN,Shopee Mall,DDV-Laptop-VanPhong,NGUYỄN  văn   dũng  ,77,-1,17900000,0,0,0,0,4.4,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1253,25/01/2025,Q1-2025,TP.HCM,cua hang,DDV-Smartphone-MidRange,  ĐINH TUẤN   HƯNG ,359,-2,11500000,0,0,0,0,3.8,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1351,03-17-2025,Q1-2025,Đà Nẵng,Shopee,DDV-Smartphone-Flagship,  ngô   minh  LINH ,246,4,26500000,0,106000000,91160000,4070000,4.6,Hoàn trả,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1310,2025-10-23,Q4-2025,HN,Website Chính thức,DDV-PhuKien-BaoHanhVIP, Dương   MAI  Giang ,52,1,2990000,90000,2900000,1850000,150000,4.5,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1346,18/10/2025,Q4-2025,HCM,cua hang,DDV-Smartphone-Flagship,ĐẶNG  gia   giang  ,70,2,26500000,1590000,51410000,45580000,2070000,4.2,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1017, 05-15-2025 ,Q2-2025,Hà Nội,Shopee,DDV-Smartphone-MidRange, Phạm   GIA  Trang ,188,5,11500000,0,57500000,48300000,2720000,4.1,Hoàn trả,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1272, 02/08/2025 ,Q3-2025,Hải Phòng,Shopee Mall,DDV-Laptop-VanPhong, Đỗ   PHƯƠNG  Linh ,63,1,17900000,0,17900000,15390000,990000,4.4,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1031,2025-07-17,Q3-2025,TP.HCM,TikTok Shop,DDV-Laptop-VanPhong,  trịnh   tuấn  TRANG ,157,4,17900000,0,71600000,61580000,3500000,3.7,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1314,11/02/2025,Q1-2025,HCM,Shopee,DDV-Smartphone-MidRange,DƯƠNG  thu   lan  ,122,2,11500000,690000,22310000,19320000,770000,3.7,Hoàn trả,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1234,06-11-2025,Q2-2025,Hà Nội,TikTok Shop,DDV-Smartphone-MidRange,  HỒ ĐỨC   HƯNG ,102,3,11500000,0,34500000,28980000,1490000,4.6,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1147,28/03/2025,Q1-2025,Cần Thơ,Shopee,DDV-PhuKien-BaoHanhVIP,BÙI  quốc   khoa  ,89,3,2990000,270000,8700000,5560000,380000,4.6,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1140,28/08/2025,Q3-2025,HCM,web,DDV-PhuKien-BaoHanhVIP,VŨ  quốc   khoa  ,80,2,2990000,180000,5800000,3710000,360000,5.0,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1320,08-16-2025,Q3-2025,Hải Phòng,Shopee Mall,DDV-PhuKien-BaoHanhVIP, Lê   THANH  Lan ,31,1,2990000,90000,2900000,1850000,170000,3.9,Hoàn trả,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1278, 2025-02-20 ,Q1-2025,Hà Nội,TikTok Shop,DDV-Laptop-VanPhong,  LÊ NGỌC   THẢO ,119,4,17900000,2150000,69450000,61580000,3320000,3.9,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1120,12-15-2025,Q4-2025,DN,TikTok Shop,DDV-Laptop-VanPhong, Lê   THU  Dũng ,351,5,17900000,0,89500000,76970000,3550000,4.6,Hoàn trả,Cửa hàng mặt tiền trục đường chính
+DING13-1345,09-18-2025,Q3-2025,Hải Phòng,Shopee Mall,DDV-Smartphone-Flagship, Hồ   KHÁNH  Ngân ,51,1,26500000,0,26500000,22790000,1120000,5.0,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1184,2025-04-07,Q2-2025,Hải Phòng,TikTok Shop,DDV-Laptop-VanPhong, Ngô   THANH  An ,188,4,17900000,2150000,69450000,61580000,3170000,4.5,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1330,2025-06-08,Q2-2025,Hà Nội,TikTok Shop,DDV-Smartphone-MidRange, Lê   ANH  Chi ,39,1,11500000,0,11500000,9660000,350000,4.3,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1040,04-27-2025,Q2-2025,Đà Nẵng,Website Chính thức,DDV-Smartphone-Flagship,  phan   thu  LONG ,141,2,26500000,0,53000000,45580000,3390000,3.9,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1248,2025-08-25,Q3-2025,TP.HCM,cua hang,DDV-Smartphone-MidRange,ĐẶNG  bảo   đạt  ,219,3,11500000,1040000,33460000,28980000,2210000,4.3,Đã hủy,Cửa hàng mặt tiền trục đường chính
+DING13-1336,2025-12-11,Q4-2025,Đà Nẵng,Website Chính thức,DDV-Smartphone-MidRange,  ĐINH MAI   NAM ,199,4,11500000,0,46000000,38640000,2520000,4.8,hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1190, 2025-10-11 ,Q4-2025,HCM,web,DDV-Smartphone-MidRange,  võ   văn  TRANG ,274,4,11500000,0,46000000,38640000,1590000,4.0,Hoàn trả,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1109,2025-01-03,Q1-2025,DN,Shopee Mall,DDV-Smartphone-Flagship,  phan   anh  DŨNG ,29,1,26500000,0,26500000,22790000,1070000,4.6,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1175,06/07/2025,Q3-2025,HN,Shopee Mall,DDV-Laptop-VanPhong, Đỗ   PHƯƠNG  Đạt ,82,2,17900000,1790000,34010000,30790000,2020000,4.8,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1095,25/11/2025,Q4-2025,Hải Phòng,Shopee Mall,DDV-PhuKien-BaoHanhVIP,  ĐỖ BẢO   HUYỀN ,131,2,2990000,300000,5680000,3710000,390000,4.5,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1186, 01/06/2025 ,Q2-2025,Cần Thơ,Website Chính thức,DDV-PhuKien-BaoHanhVIP,  ĐINH MINH   PHÚC ,72,1,2990000,90000,2900000,1850000,170000,3.9,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1280,2025-04-25,Q2-2025,Hải Phòng,TikTok Shop,DDV-Smartphone-MidRange,  VÕ KHÁNH   AN ,219,3,11500000,0,34500000,28980000,2230000,4.0,hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1001, 01-02-2025 ,Q1-2025,HN,cua hang,DDV-Laptop-VanPhong,  PHAN ĐỨC   GIANG ,39,1,17900000,0,17900000,15390000,580000,4.2,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1086,2025-02-26,Q1-2025,HN,Website Chính thức,DDV-Smartphone-MidRange,  lê   ngọc  PHÚC ,61,1,11500000,340000,11160000,9660000,490000,3.7,Đã hủy,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1324,12-20-2025,Q4-2025,Đà Nẵng,Website Chính thức,DDV-Laptop-VanPhong,  võ   hải  TRANG ,43,1,17900000,0,17900000,15390000,540000,3.9,Đã hủy,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1196,09/04/2025,Q2-2025,Hà Nội,Cửa hàng Flagship,DDV-Smartphone-MidRange, Đinh   BẢO  Sơn ,138,4,11500000,1380000,44620000,38640000,3050000,4.6,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1055,2025-07-18,Q3-2025,HCM,Cửa hàng Flagship,DDV-Smartphone-Flagship,  PHAN TUẤN   AN ,74,2,26500000,1590000,51410000,45580000,2470000,4.0,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1264,12-25-2025,Q4-2025,HN,Website Chính thức,DDV-PhuKien-BaoHanhVIP,  đặng   gia  HÀ ,184,3,2990000,270000,8700000,5560000,530000,4.6,Hoàn trả,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1005,2025-05-20,Q2-2025,HCM,Shopee,DDV-Smartphone-Flagship, Bùi   MAI  Hưng ,36,1,26500000,800000,25700000,22790000,1350000,4.5,Hoàn trả,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1290,2025-02-20,Q1-2025,DN,cua hang,DDV-PhuKien-BaoHanhVIP,  TRỊNH GIA   HUYỀN ,177,4,2990000,0,11960000,7420000,570000,4.6,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1285, 2025-09-04 ,Q3-2025,HCM,web,DDV-Smartphone-Flagship,PHAN  đức   bình  ,143,2,26500000,2650000,50350000,45580000,2550000,3.7,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1039,28/03/2025,Q1-2025,Cần Thơ,TikTok Shop,DDV-PhuKien-BaoHanhVIP,  HOÀNG PHƯƠNG   ĐẠT ,193,4,2990000,0,11960000,7420000,760000,4.7,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1262, 2025-10-03 ,Q4-2025,Hà Nội,cua hang,DDV-Laptop-VanPhong,  đỗ   tuấn  HUYỀN ,112,2,17900000,0,35800000,30790000,1300000,3.6,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1200,08-26-2025,Q3-2025,Hải Phòng,Shopee Mall,DDV-Smartphone-Flagship,  nguyễn   bảo  KIỆT ,148,2,26500000,1590000,51410000,45580000,1810000,4.7,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1288, 05/12/2025 ,Q4-2025,Hải Phòng,cua hang,DDV-Smartphone-Flagship,LÊ  thu   nam  ,86,2,26500000,1590000,51410000,45580000,1920000,4.0,hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1115,07-20-2025,Q3-2025,HCM,TikTok Shop,DDV-PhuKien-BaoHanhVIP, Đinh   PHƯƠNG  Hà ,72,2,2990000,0,5980000,3710000,320000,3.6,Hoàn trả,Cửa hàng mặt tiền trục đường chính
+DING13-1084,20/12/2025,Q4-2025,Đà Nẵng,cua hang,DDV-Laptop-VanPhong,ĐINH  gia   châu  ,70,1,17900000,900000,17000000,15390000,970000,5.0,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1033,2025-09-22,Q3-2025,HCM,web,DDV-Smartphone-MidRange, Ngô   PHƯƠNG  Quân ,95,2,11500000,1150000,21850000,19320000,930000,5.0,Đã hủy,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1169,12/01/2025,Q1-2025,DN,Shopee,DDV-Smartphone-MidRange,ĐINH  ngọc   kiệt  ,58,2,11500000,0,23000000,19320000,990000,4.0,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1321,11/09/2025,Q3-2025,Hải Phòng,cua hang,DDV-Smartphone-Flagship,ĐINH  thu   hưng  ,52,1,26500000,1320000,25180000,22790000,1100000,4.4,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1089,2025-05-26,Q2-2025,Đà Nẵng,Cửa hàng Flagship,DDV-Laptop-VanPhong,LÝ  thanh   phúc  ,102,2,17900000,1790000,34010000,30790000,1690000,4.5,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1117, 2025-09-01 ,Q3-2025,HN,web,DDV-Smartphone-MidRange,PHAN  phương   yến  ,32,1,11500000,340000,11160000,9660000,340000,4.8,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1032,14/08/2025,Q3-2025,TP.HCM,Shopee,DDV-Smartphone-Flagship,  VŨ KHÁNH   CHI ,105,2,26500000,0,53000000,45580000,3090000,4.3,Đã hủy,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1293,05-06-2025,Q2-2025,Hải Phòng,cua hang,DDV-Laptop-VanPhong,  DƯƠNG GIA   TUẤN ,294,4,17900000,3580000,68020000,61580000,4270000,3.9,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1291,03-17-2025,Q1-2025,Hà Nội,Website Chính thức,DDV-Smartphone-Flagship,  ĐỖ THỊ   NAM ,217,5,26500000,6620000,125880000,113950000,8300000,4.5,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1135,2025-03-05,Q1-2025,Cần Thơ,web,DDV-Smartphone-Flagship,  ĐỖ NGỌC   SƠN ,39,1,26500000,1320000,25180000,22790000,1710000,3.7,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1271,20/07/2025,Q3-2025,TP.HCM,Shopee,DDV-Smartphone-MidRange,  trần   bảo  HÀ ,181,3,11500000,0,34500000,28980000,2210000,4.3,Hoàn trả,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1133,09/01/2025,Q1-2025,Hà Nội,Cửa hàng Flagship,DDV-Smartphone-MidRange,  VÕ BẢO   AN ,206,0,11500000,0,0,0,0,3.9,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1201,09-03-2025,Q3-2025,TP.HCM,web,DDV-PhuKien-BaoHanhVIP,  PHẠM PHƯƠNG   THẢO ,71,1,2990000,150000,2840000,1850000,170000,3.9,Đã hủy,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1081,2025-09-01,Q3-2025,TP.HCM,web,DDV-Smartphone-Flagship,VŨ  khánh   châu  ,126,3,26500000,0,79500000,68370000,5330000,4.3,Đã hủy,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1016,2025-04-15,Q2-2025,HN,Shopee,DDV-Laptop-VanPhong,  đặng   ngọc  TRANG ,54,1,17900000,900000,17000000,15390000,920000,4.2,Hoàn trả,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1220,04-27-2025,Q2-2025,TP.HCM,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP,HOÀNG  thanh   kiệt  ,253,5,2990000,450000,14500000,9270000,750000,3.9,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1362,02-18-2025,Q1-2025,Đà Nẵng,Shopee Mall,DDV-Smartphone-MidRange,  PHẠM NGỌC   NGÂN ,46,1,11500000,340000,11160000,9660000,670000,3.6,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1331,07-28-2025,Q3-2025,HN,Shopee Mall,DDV-PhuKien-BaoHanhVIP,  DƯƠNG ĐỨC   THẢO ,75,1,2990000,0,2990000,1850000,120000,4.4,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1149,2025-05-19,Q2-2025,HCM,Website Chính thức,DDV-PhuKien-BaoHanhVIP,  BÙI VĂN   GIANG ,102,2,2990000,0,5980000,3710000,180000,4.3,Hoàn trả,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1172,2025-04-08,Q2-2025,Cần Thơ,TikTok Shop,DDV-Smartphone-MidRange,  dương   tuấn  AN ,35,1,11500000,0,11500000,9660000,640000,3.8,Hoàn trả,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1080, 2025-08-01 ,Q3-2025,TP.HCM,Shopee,DDV-Laptop-VanPhong,  BÙI THỊ   ĐẠT ,148,4,17900000,0,71600000,61580000,4700000,4.0,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1268,13/04/2025,Q2-2025,DN,web,DDV-Laptop-VanPhong, Dương   KHÁNH  Dũng ,188,3,17900000,1610000,52090000,46180000,1700000,3.8,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1173,05-05-2025,Q2-2025,HCM,TikTok Shop,DDV-PhuKien-BaoHanhVIP, Phạm   TUẤN  Khoa ,48,1,2990000,90000,2900000,1850000,170000,3.9,Đã hủy,Cửa hàng mặt tiền trục đường chính
+DING13-1027,27/03/2025,Q1-2025,Hải Phòng,cua hang,DDV-PhuKien-BaoHanhVIP,  hoàng   hoàng  QUÂN ,92,2,2990000,300000,5680000,3710000,270000,4.3,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1363, 2025-03-06 ,Q1-2025,Cần Thơ,web,DDV-Smartphone-Flagship, Bùi   QUỐC  Giang ,219,4,26500000,3180000,102820000,91160000,4560000,3.9,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1028,04-23-2025,Q2-2025,Hà Nội,TikTok Shop,DDV-Laptop-VanPhong,BÙI  khánh   kiệt  ,123,2,17900000,1070000,34730000,30790000,2330000,4.8,hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1098,2025-02-03,Q1-2025,Hải Phòng,Website Chính thức,DDV-Laptop-VanPhong,ĐINH  mai   vy  ,103,3,17900000,1610000,52090000,46180000,1930000,4.2,Đã hủy,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1279,03-02-2025,Q1-2025,HN,Website Chính thức,DDV-Smartphone-MidRange, Lê   THỊ  Hưng ,98,2,11500000,0,23000000,19320000,1440000,4.6,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1326, 2025-02-20 ,Q1-2025,TP.HCM,web,DDV-Laptop-VanPhong,NGUYỄN  phương   vy  ,141,3,17900000,1610000,52090000,46180000,2200000,4.9,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1233,05-23-2025,Q2-2025,Đà Nẵng,Cửa hàng Flagship,DDV-Laptop-VanPhong,  phạm   thị  THẢO ,46,1,17900000,0,17900000,15390000,1170000,4.8,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1113,03/05/2025,Q2-2025,Cần Thơ,Shopee Mall,DDV-Smartphone-Flagship,  bùi   hoàng  THẢO ,110,3,26500000,3980000,75520000,68370000,4830000,3.9,hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1121,04/01/2025,Q1-2025,Hải Phòng,cua hang,DDV-Smartphone-Flagship,  lý   ngọc  HUYỀN ,122,2,26500000,2650000,50350000,45580000,1790000,4.8,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1313,2025-01-08,Q1-2025,HCM,Website Chính thức,DDV-Smartphone-MidRange,ĐỖ  thu   giang  ,172,0,11500000,0,0,0,0,5.0,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1260,10/08/2025,Q3-2025,HCM,Shopee Mall,DDV-Smartphone-MidRange,  NGUYỄN NGỌC   HÀ ,33,1,11500000,340000,11160000,9660000,470000,4.4,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1168, 2025-12-20 ,Q4-2025,Đà Nẵng,Shopee,DDV-Smartphone-Flagship,  võ   minh  CHÂU ,136,4,26500000,5300000,100700000,91160000,6430000,4.6,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1057,02/09/2025,Q3-2025,TP.HCM,Website Chính thức,DDV-PhuKien-BaoHanhVIP,  TRỊNH HOÀNG   HUYỀN ,72,1,2990000,150000,2840000,1850000,110000,4.7,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1178,2025-10-07,Q4-2025,TP.HCM,TikTok Shop,DDV-Smartphone-MidRange,  VÕ MINH   HƯNG ,123,2,11500000,1150000,21850000,19320000,1180000,4.0,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1114, 2025-06-09 ,Q2-2025,HN,TikTok Shop,DDV-PhuKien-BaoHanhVIP,  lê   văn  HÀ ,86,2,2990000,300000,5680000,3710000,210000,4.5,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1137,2025-05-25,Q2-2025,Hà Nội,Website Chính thức,DDV-Laptop-VanPhong,  lê   khánh  HƯNG ,71,1,17900000,0,17900000,15390000,1110000,4.8,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1191,2025-11-22,Q4-2025,HCM,Cửa hàng Flagship,DDV-Laptop-VanPhong,  ĐỖ PHƯƠNG   TUẤN ,121,2,17900000,1790000,34010000,30790000,1450000,4.7,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1022,10-19-2025,Q4-2025,Hà Nội,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP, Ngô   BẢO  Dũng ,175,4,2990000,360000,11600000,7420000,560000,3.8,Đã hủy,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1046,11/10/2025,Q4-2025,Đà Nẵng,Shopee,DDV-PhuKien-BaoHanhVIP,  ngô   thanh  TÙNG ,180,3,2990000,450000,8520000,5560000,420000,3.8,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1037,2025-01-02,Q1-2025,DN,Cửa hàng Flagship,DDV-Smartphone-MidRange,  VŨ TUẤN   QUÂN ,61,1,11500000,340000,11160000,9660000,620000,4.7,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1004,2025-04-06,Q2-2025,TP.HCM,Shopee,DDV-Laptop-VanPhong,  trần   hải  DŨNG ,61,1,17900000,900000,17000000,15390000,540000,5.0,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1203,23/11/2025,Q4-2025,Hải Phòng,Shopee Mall,DDV-Smartphone-Flagship, Phan   THANH  Kiệt ,30,1,26500000,0,26500000,22790000,1340000,4.9,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1123, 2025-03-18 ,Q1-2025,DN,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP, Ngô   QUỐC  Phúc ,42,1,2990000,0,2990000,1850000,160000,4.3,hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1122, 21/02/2025 ,Q1-2025,HN,Shopee Mall,DDV-Smartphone-Flagship,  TRỊNH BẢO   TRANG ,192,5,26500000,6620000,125880000,113950000,6720000,4.1,Hoàn trả,Cửa hàng mặt tiền trục đường chính
+DING13-1271,20/07/2025,Q3-2025,TP.HCM,Shopee,DDV-Smartphone-MidRange,  trần   bảo  HÀ ,181,3,11500000,0,34500000,28980000,2210000,4.3,Hoàn trả,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1353,05-13-2025,Q2-2025,Đà Nẵng,web,DDV-PhuKien-BaoHanhVIP,PHAN  minh   sơn  ,91,3,2990000,0,8970000,5560000,430000,4.6,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1110, 16/02/2025 ,Q1-2025,HN,Shopee Mall,DDV-Smartphone-Flagship,  đinh   văn  HƯNG ,61,1,26500000,1320000,25180000,22790000,1640000,5.0,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1157,09/01/2025,Q1-2025,TP.HCM,web,DDV-Smartphone-MidRange,  trần   mai  LONG ,40,1,11500000,340000,11160000,9660000,710000,4.7,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1176,08-23-2025,Q3-2025,HN,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP,  hồ   mai  PHÚC ,117,2,2990000,300000,5680000,3710000,270000,4.4,Đã hủy,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1335,11-10-2025,Q4-2025,TP.HCM,Shopee Mall,DDV-PhuKien-BaoHanhVIP,VÕ  mai   sơn  ,111,3,2990000,0,8970000,5560000,370000,3.7,hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1305,05-25-2025,Q2-2025,TP.HCM,cua hang,DDV-Laptop-VanPhong,  HỒ ANH   NGÂN ,87,3,17900000,2680000,51020000,46180000,2940000,4.3,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1204,2025-12-19,Q4-2025,HCM,Shopee Mall,DDV-Smartphone-Flagship, Đinh   PHƯƠNG  Trang ,190,3,26500000,2380000,77120000,68370000,5330000,4.3,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1025, 01-02-2025 ,Q1-2025,,Cửa hàng Flagship,DDV-Smartphone-MidRange, Hồ   THỊ  Khoa ,55,1,11500000,340000,11160000,9660000,560000,4.9,Hoàn trả,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1235,2025-07-02,Q3-2025,TP.HCM,Shopee,DDV-Smartphone-MidRange, Bùi   PHƯƠNG  Hà ,50,1,11500000,0,11500000,9660000,530000,3.9,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1213,23/09/2025,Q3-2025,HCM,Website Chính thức,DDV-Smartphone-Flagship,  hoàng   văn  LINH ,72,1,26500000,1320000,25180000,22790000,1490000,3.8,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1151, 28/07/2025 ,Q3-2025,HCM,TikTok Shop,DDV-Smartphone-MidRange,  hoàng   hoàng  TÙNG ,72,1,11500000,0,11500000,9660000,790000,3.7,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1107,2025-11-26,Q4-2025,TP.HCM,web,DDV-PhuKien-BaoHanhVIP,NGUYỄN  thanh   vy  ,228,4,2990000,0,11960000,7420000,640000,4.1,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1163,07-26-2025,Q3-2025,TP.HCM,Website Chính thức,DDV-PhuKien-BaoHanhVIP,  phan   văn  TRANG ,42,1,2990000,150000,2840000,1850000,190000,4.0,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1111,2025-03-01,Q1-2025,HCM,web,DDV-PhuKien-BaoHanhVIP,  đinh   bảo  MAI ,214,3,2990000,270000,8700000,5560000,290000,4.6,Hoàn trả,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1006,06-26-2025,Q2-2025,Hà Nội,Cửa hàng Flagship,DDV-Smartphone-Flagship, Phạm   HOÀNG  Vy ,141,2,26500000,0,53000000,45580000,2040000,4.5,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1257, 2025-05-28 ,Q2-2025,HCM,Website Chính thức,DDV-PhuKien-BaoHanhVIP,  phan   bảo  LAN ,53,1,2990000,90000,2900000,1850000,180000,4.4,Đã hủy,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1177,09/09/2025,Q3-2025,Hải Phòng,Shopee Mall,DDV-Laptop-VanPhong, Phan   HẢI  Long ,113,2,17900000,0,35800000,30790000,1130000,4.7,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1082,2025-10-24,Q4-2025,TP.HCM,web,DDV-Laptop-VanPhong,ĐINH  ngọc   vy  ,45,1,17900000,540000,17360000,15390000,810000,4.7,Đã hủy,Cửa hàng mặt tiền trục đường chính
+DING13-1174,11/06/2025,Q2-2025,HN,web,DDV-Smartphone-MidRange, Trần   MAI  Hưng ,93,2,11500000,0,23000000,19320000,1110000,3.7,Hoàn trả,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1128,2025-08-10,Q3-2025,Đà Nẵng,cua hang,DDV-Smartphone-MidRange,  HỒ KHÁNH   LAN ,119,2,11500000,690000,22310000,19320000,680000,3.7,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1224,19/08/2025,Q3-2025,Hải Phòng,cua hang,DDV-Laptop-VanPhong, Lý   GIA  Sơn ,79,2,17900000,0,35800000,30790000,1630000,3.7,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1216,12-27-2025,Q4-2025,Đà Nẵng,cua hang,DDV-Smartphone-Flagship,  trịnh   gia  YẾN ,52,1,26500000,0,26500000,22790000,1120000,4.9,Đã hủy,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1116,2025-08-04,Q3-2025,Hà Nội,web,DDV-PhuKien-BaoHanhVIP,  lý   thị  ĐẠT ,72,1,2990000,90000,2900000,1850000,140000,4.7,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1072,2025-12-21,Q4-2025,DN,Shopee Mall,DDV-Smartphone-MidRange, Hồ   BẢO  Tuấn ,42,1,11500000,340000,11160000,9660000,360000,4.1,hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1029,09/05/2025,Q2-2025,Hà Nội,Shopee Mall,DDV-PhuKien-BaoHanhVIP,  phan   đức  CHI ,38,1,2990000,0,2990000,1850000,160000,4.5,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1317,2025-05-15,Q2-2025,HN,TikTok Shop,DDV-Smartphone-MidRange, Bùi   BẢO  Trang ,63,1,11500000,580000,10920000,9660000,360000,5.0,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1300, 2025-12-12 ,Q4-2025,Hà Nội,Shopee,DDV-Smartphone-Flagship,  bùi   mai  MAI ,56,1,26500000,1320000,25180000,22790000,1480000,4.1,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1194,2025-02-15,Q1-2025,Cần Thơ,Shopee,DDV-Laptop-VanPhong,ĐỖ  thanh   huyền  ,36,1,17900000,0,17900000,15390000,1100000,4.3,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1246,10/06/2025,Q2-2025,TP.HCM,TikTok Shop,DDV-Smartphone-MidRange,ĐẶNG  tuấn   phúc  ,86,2,11500000,1150000,21850000,19320000,1390000,4.2,Hoàn trả,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1253,25/01/2025,Q1-2025,TP.HCM,cua hang,DDV-Smartphone-MidRange,  ĐINH TUẤN   HƯNG ,359,-2,11500000,0,0,0,0,3.8,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1012,08/12/2025,Q4-2025,Hà Nội,Shopee,DDV-Smartphone-MidRange,  đinh   ngọc  QUÂN ,68,1,11500000,0,11500000,9660000,590000,4.4,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1097,22/01/2025,Q1-2025,Cần Thơ,cua hang,DDV-Smartphone-MidRange,  võ   minh  HÀ ,143,2,11500000,0,23000000,19320000,1360000,4.3,hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1126,24/06/2025,Q2-2025,TP.HCM,Website Chính thức,DDV-Smartphone-MidRange,PHẠM  gia   quân  ,156,3,11500000,1040000,33460000,28980000,2060000,4.5,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1143, 2025-11-10 ,Q4-2025,HCM,TikTok Shop,DDV-Smartphone-Flagship, Phạm   KHÁNH  Nam ,104,2,26500000,2650000,50350000,45580000,1730000,5.0,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1008,23/08/2025,Q3-2025,TP.HCM,Shopee,DDV-Smartphone-Flagship,PHẠM  gia   linh  ,78,2,26500000,2650000,50350000,45580000,1990000,4.2,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1160,02/04/2025,Q2-2025,DN,cua hang,DDV-Smartphone-MidRange,  bùi   bảo  LONG ,66,1,11500000,340000,11160000,9660000,380000,4.6,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1166,2025-10-05,Q4-2025,HCM,TikTok Shop,DDV-Smartphone-MidRange,ĐINH  khánh   quân  ,120,4,11500000,0,46000000,38640000,2950000,5.0,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1170, 23/02/2025 ,Q1-2025,HN,cua hang,DDV-PhuKien-BaoHanhVIP,HOÀNG  thanh   tuấn  ,57,1,2990000,150000,2840000,1850000,180000,4.1,hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1354,2025-06-24,Q2-2025,Cần Thơ,web,DDV-Smartphone-MidRange,HOÀNG  khánh   chi  ,55,1,11500000,580000,10920000,9660000,390000,4.0,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1241,2025-01-14,Q1-2025,DN,cua hang,DDV-Smartphone-Flagship,  VŨ BẢO   NAM ,62,1,26500000,800000,25700000,22790000,990000,4.4,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1286,10-21-2025,Q4-2025,Hải Phòng,web,DDV-Laptop-VanPhong,  TRẦN KHÁNH   CHÂU ,89,2,17900000,1790000,34010000,30790000,1720000,4.1,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1303,03-26-2025,Q1-2025,DN,Website Chính thức,DDV-PhuKien-BaoHanhVIP,TRỊNH  anh   an  ,67,2,2990000,180000,5800000,3710000,290000,4.1,hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1105,22/09/2025,Q3-2025,,Shopee Mall,DDV-Laptop-VanPhong,  ĐINH HOÀNG   QUÂN ,269,4,17900000,2150000,69450000,61580000,3450000,4.7,hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1219, 03-10-2025 ,Q1-2025,TP.HCM,Shopee Mall,DDV-Smartphone-MidRange,TRẦN  hải   nam  ,119,2,11500000,0,23000000,19320000,1560000,4.6,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1236,2025-08-24,Q3-2025,Hải Phòng,Cửa hàng Flagship,DDV-Laptop-VanPhong,  trịnh   quốc  LAN ,61,1,17900000,0,17900000,15390000,1210000,4.6,Hoàn trả,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1024,2025-12-21,Q4-2025,Hà Nội,Shopee,DDV-Smartphone-MidRange,  hoàng   thanh  THẢO ,42,1,11500000,580000,10920000,9660000,470000,3.6,Đã hủy,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1053,03/05/2025,Q2-2025,HN,Shopee,DDV-Laptop-VanPhong,TRỊNH  thu   lan  ,85,2,17900000,1790000,34010000,30790000,1800000,4.7,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1136,04-20-2025,Q2-2025,Đà Nẵng,Shopee Mall,DDV-Smartphone-MidRange,NGÔ  ngọc   quân  ,352,5,11500000,2880000,54620000,48300000,2020000,3.9,Hoàn trả,Cửa hàng mặt tiền trục đường chính
+DING13-1214,2025-10-16,Q4-2025,Hà Nội,TikTok Shop,DDV-PhuKien-BaoHanhVIP,DƯƠNG  quốc   hưng  ,40,1,2990000,0,2990000,1850000,200000,4.3,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1130,10-24-2025,Q4-2025,HN,Shopee,DDV-Smartphone-Flagship,  BÙI ĐỨC   TUẤN ,51,1,26500000,1320000,25180000,22790000,1010000,3.6,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1069, 15/09/2025 ,Q3-2025,HCM,Shopee Mall,DDV-Smartphone-Flagship, Lý   GIA  Huyền ,104,2,26500000,1590000,51410000,45580000,1810000,4.3,Đã hủy,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1056,08-28-2025,Q3-2025,HN,Shopee,DDV-Smartphone-Flagship,  PHẠM BẢO   LAN ,66,1,26500000,1320000,25180000,22790000,1300000,4.3,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1035,02/11/2025,Q4-2025,HN,Website Chính thức,DDV-Smartphone-MidRange,  PHAN PHƯƠNG   MAI ,57,2,11500000,0,23000000,19320000,830000,4.5,hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1073,05/01/2025,Q1-2025,Hải Phòng,TikTok Shop,DDV-Smartphone-MidRange,  PHAN ĐỨC   SƠN ,64,,11500000,0,11500000,9660000,430000,3.7,hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1181,2025-01-19,Q1-2025,Hải Phòng,Shopee,DDV-Laptop-VanPhong,NGUYỄN  tuấn   tùng  ,32,1,17900000,0,17900000,15390000,1050000,3.6,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1215,02/11/2025,Q4-2025,TP.HCM,Shopee Mall,DDV-Laptop-VanPhong,  đỗ   khánh  VY ,83,2,17900000,1070000,34730000,30790000,1530000,3.6,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1061,20/01/2025,Q1-2025,TP.HCM,web,DDV-Smartphone-Flagship,  PHẠM ĐỨC   TUẤN ,58,2,26500000,0,53000000,45580000,1730000,4.1,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1292, 16/04/2025 ,Q2-2025,Hải Phòng,TikTok Shop,DDV-Smartphone-MidRange, Đặng   MINH  Chi ,77,2,11500000,690000,22310000,19320000,680000,3.7,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1002,02-01-2025,Q1-2025,HCM,Shopee,DDV-PhuKien-BaoHanhVIP,  BÙI HOÀNG   SƠN ,126,4,2990000,0,11960000,7420000,490000,3.7,Hoàn trả,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1021,09-12-2025,Q3-2025,TP.HCM,Website Chính thức,DDV-Laptop-VanPhong, Ngô   MAI  Chi ,152,3,17900000,1610000,52090000,46180000,1760000,3.8,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1308, 09/08/2025 ,Q3-2025,HCM,Shopee,DDV-Smartphone-Flagship,PHAN  ngọc   yến  ,33,1,26500000,0,26500000,22790000,1560000,4.0,hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1316,11/04/2025,Q2-2025,Cần Thơ,TikTok Shop,DDV-Smartphone-MidRange,HỒ  quốc   yến  ,53,1,11500000,340000,11160000,9660000,720000,4.7,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1302,2025-02-07,Q1-2025,Hải Phòng,web,DDV-Laptop-VanPhong,  lê   văn  TUẤN ,225,3,17900000,0,53700000,46180000,1640000,3.8,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1341, 2025-05-06 ,Q2-2025,DN,cua hang,DDV-Smartphone-Flagship,  HOÀNG THANH   NAM ,38,1,26500000,0,26500000,22790000,1430000,4.9,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1307,07-13-2025,Q3-2025,Hà Nội,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP,LÊ  văn   trang  ,101,2,2990000,180000,5800000,3710000,230000,4.8,Hoàn trả,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1256,04-23-2025,Q2-2025,Đà Nẵng,TikTok Shop,DDV-Laptop-VanPhong,  VÕ GIA   BÌNH ,119,2,17900000,1070000,34730000,30790000,2080000,3.9,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1015,03-27-2025,Q1-2025,HN,Shopee,DDV-Smartphone-Flagship,  HOÀNG MAI   GIANG ,279,4,26500000,3180000,102820000,91160000,3380000,4.6,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1261,14/09/2025,Q3-2025,HCM,TikTok Shop,DDV-Smartphone-MidRange,ĐẶNG  thị   khoa  ,132,3,11500000,1040000,33460000,28980000,1130000,4.2,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1091, 06/07/2025 ,Q3-2025,Cần Thơ,TikTok Shop,DDV-Laptop-VanPhong,LÊ  đức   phúc  ,63,1,17900000,540000,17360000,15390000,700000,4.7,hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1134,2025-02-08,Q1-2025,Hà Nội,web,DDV-Smartphone-Flagship,VÕ  bảo   bình  ,73,1,26500000,1320000,25180000,22790000,760000,4.4,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1259, 07-18-2025 ,Q3-2025,HN,cua hang,DDV-Smartphone-MidRange,  TRẦN THỊ   LAN ,29,1,11500000,340000,11160000,9660000,660000,4.9,Đã hủy,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1358,10-25-2025,Q4-2025,DN,cua hang,DDV-PhuKien-BaoHanhVIP, Bùi   THANH  Hưng ,53,1,2990000,150000,2840000,1850000,110000,5.0,Hoàn trả,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1180,28/12/2025,Q4-2025,Đà Nẵng,web,DDV-Laptop-VanPhong,  trần   phương  THẢO ,67,2,17900000,1790000,34010000,30790000,1040000,4.5,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1010, 10-05-2025 ,Q4-2025,Đà Nẵng,web,DDV-Smartphone-Flagship,  phạm   hải  NAM ,101,2,26500000,1590000,51410000,45580000,2620000,4.1,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1344,2025-08-28,Q3-2025,HCM,cua hang,DDV-PhuKien-BaoHanhVIP,TRỊNH  quốc   ngân  ,90,2,2990000,180000,5800000,3710000,300000,5.0,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1334, 10-09-2025 ,Q4-2025,Đà Nẵng,cua hang,DDV-Smartphone-Flagship, Trần   GIA  Khoa ,59,2,26500000,1590000,51410000,45580000,1810000,4.7,Hoàn trả,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1145,2025-01-21,Q1-2025,HCM,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP,  vũ   khánh  ĐẠT ,35,1,2990000,90000,2900000,1850000,170000,4.7,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1055,2025-07-18,Q3-2025,HCM,Cửa hàng Flagship,DDV-Smartphone-Flagship,  PHAN TUẤN   AN ,74,2,26500000,1590000,51410000,45580000,2470000,4.0,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1030,06-08-2025,Q2-2025,TP.HCM,Website Chính thức,DDV-PhuKien-BaoHanhVIP,  trần   hải  THẢO ,106,2,2990000,0,5980000,3710000,270000,4.4,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1192, 12-17-2025 ,Q4-2025,TP.HCM,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP,  đinh   thanh  LONG ,142,5,2990000,450000,14500000,9270000,880000,3.8,hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1197,01/05/2025,Q2-2025,HN,web,DDV-Laptop-VanPhong,  hoàng   mai  BÌNH ,187,3,17900000,1610000,52090000,46180000,1890000,3.8,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1049,14/01/2025,Q1-2025,Đà Nẵng,web,DDV-Smartphone-MidRange,  hoàng   thu  AN ,261,4,11500000,0,46000000,38640000,2240000,4.4,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1076,02/04/2025,Q2-2025,Hà Nội,TikTok Shop,DDV-Laptop-VanPhong, Bùi   NGỌC  Đạt ,165,5,17900000,4480000,85020000,76970000,4610000,3.7,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1127,20/07/2025,Q3-2025,Cần Thơ,Website Chính thức,DDV-Smartphone-Flagship,  PHẠM BẢO   BÌNH ,170,3,26500000,0,79500000,68370000,3340000,4.3,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1059,2025-11-04,Q4-2025,Đà Nẵng,cua hang,DDV-PhuKien-BaoHanhVIP, Đinh   KHÁNH  Thảo ,62,2,2990000,0,5980000,3710000,350000,3.6,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1163,07-26-2025,Q3-2025,TP.HCM,Website Chính thức,DDV-PhuKien-BaoHanhVIP,  phan   văn  TRANG ,42,1,2990000,150000,2840000,1850000,190000,4.0,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1158, 01/02/2025 ,Q1-2025,Đà Nẵng,Website Chính thức,DDV-PhuKien-BaoHanhVIP,  NGUYỄN BẢO   LAN ,94,2,2990000,300000,5680000,3710000,200000,3.6,hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1139, 07-28-2025 ,Q3-2025,Hà Nội,Website Chính thức,DDV-Smartphone-Flagship,  NGUYỄN ĐỨC   KIỆT ,51,1,26500000,800000,25700000,22790000,1730000,4.3,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1018,06-09-2025,Q2-2025,DN,cua hang,DDV-Smartphone-Flagship, Đỗ   ANH  Ngân ,58,1,26500000,1320000,25180000,22790000,1170000,4.3,Đã hủy,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1284,08-21-2025,Q3-2025,DN,Website Chính thức,DDV-Smartphone-MidRange,TRỊNH  thanh   lan  ,102,2,11500000,1150000,21850000,19320000,870000,3.9,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1047,19/11/2025,Q4-2025,HCM,Shopee Mall,DDV-Laptop-VanPhong,PHAN  bảo   giang  ,53,1,17900000,540000,17360000,15390000,1030000,3.8,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1217,16/01/2025,Q1-2025,Đà Nẵng,Shopee,DDV-PhuKien-BaoHanhVIP,VÕ  thị   đạt  ,32,1,2990000,90000,2900000,1850000,180000,3.9,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1026,02-18-2025,Q1-2025,DN,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP,ĐỖ  khánh   quân  ,34,1,2990000,90000,2900000,1850000,110000,4.5,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1062,02-11-2025,Q1-2025,HCM,Cửa hàng Flagship,DDV-Smartphone-MidRange,  hoàng   phương  ĐẠT ,31,1,11500000,0,11500000,9660000,480000,4.4,Hoàn trả,Cửa hàng mặt tiền trục đường chính
+DING13-1093,15/09/2025,Q3-2025,HN,cua hang,DDV-Smartphone-Flagship,BÙI  quốc   chi  ,55,1,26500000,0,26500000,22790000,850000,4.3,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1311,11-13-2025,Q4-2025,TP.HCM,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP,  lý   bảo  TUẤN ,41,1,2990000,90000,2900000,1850000,90000,4.3,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1270,24/06/2025,Q2-2025,Đà Nẵng,Cửa hàng Flagship,DDV-Smartphone-MidRange, Đỗ   ĐỨC  Mai ,137,3,11500000,1040000,33460000,28980000,2080000,5.0,hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1106,02/10/2025,Q4-2025,Cần Thơ,Website Chính thức,DDV-PhuKien-BaoHanhVIP,  LÊ HOÀNG   TUẤN ,256,4,2990000,600000,11360000,7420000,420000,4.1,Đã hủy,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1001, 01-02-2025 ,Q1-2025,HN,cua hang,DDV-Laptop-VanPhong,  PHAN ĐỨC   GIANG ,39,1,17900000,0,17900000,15390000,580000,4.2,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1238,22/10/2025,Q4-2025,TP.HCM,cua hang,DDV-Smartphone-Flagship,NGUYỄN  khánh   ngân  ,37,1,26500000,0,26500000,22790000,1360000,3.7,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1273, 2025-09-15 ,Q3-2025,HCM,web,DDV-Smartphone-MidRange,  HỒ BẢO   DŨNG ,61,1,11500000,580000,10920000,9660000,340000,4.0,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1087,2025-03-11,Q1-2025,TP.HCM,Cửa hàng Flagship,DDV-Laptop-VanPhong,PHẠM  tuấn   hà  ,58,1,17900000,540000,17360000,15390000,820000,4.7,Hoàn trả,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1211,24/07/2025,Q3-2025,Đà Nẵng,Shopee,DDV-Laptop-VanPhong, Lý   BẢO  Chi ,180,4,17900000,0,71600000,61580000,4780000,4.1,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1207,2025-03-05,Q1-2025,Đà Nẵng,Website Chính thức,DDV-PhuKien-BaoHanhVIP,BÙI  hoàng   sơn  ,50,1,2990000,90000,2900000,1850000,200000,4.2,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1258,2025-06-14,Q2-2025,Cần Thơ,Shopee Mall,DDV-PhuKien-BaoHanhVIP,VÕ  mai   dũng  ,96,2,2990000,0,5980000,3710000,350000,4.4,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1011,11-01-2025,Q4-2025,Cần Thơ,Shopee Mall,DDV-PhuKien-BaoHanhVIP,  TRẦN THỊ   TUẤN ,252,4,2990000,360000,11600000,7420000,520000,4.9,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1141,2025-09-25,Q3-2025,Hải Phòng,TikTok Shop,DDV-Smartphone-Flagship, Hồ   MAI  Mai ,36,1,26500000,0,26500000,22790000,960000,4.3,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1146, 2025-02-24 ,Q1-2025,Hà Nội,cua hang,DDV-PhuKien-BaoHanhVIP,PHẠM  mai   vy  ,46,1,2990000,0,2990000,1850000,180000,4.5,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1202,10-24-2025,Q4-2025,HCM,web,DDV-Smartphone-Flagship,  dương   bảo  MAI ,144,4,26500000,0,106000000,91160000,6880000,3.6,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1090,03/06/2025,Q2-2025,Hà Nội,Cửa hàng Flagship,DDV-Smartphone-MidRange,NGUYỄN  mai   đạt  ,187,4,11500000,1380000,44620000,38640000,2150000,3.9,Đã hủy,Cửa hàng mặt tiền trục đường chính
+DING13-1250,10-16-2025,Q4-2025,Cần Thơ,cua hang,DDV-Smartphone-Flagship,  ĐẶNG KHÁNH   LONG ,216,4,26500000,3180000,102820000,91160000,6390000,4.0,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1312,12-17-2025,Q4-2025,Đà Nẵng,Shopee,DDV-Smartphone-Flagship, Dương   MINH  Quân ,48,1,26500000,800000,25700000,22790000,910000,5.0,Hoàn trả,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1342,10/06/2025,Q2-2025,HN,Shopee,DDV-PhuKien-BaoHanhVIP,  PHAN NGỌC   CHI ,152,3,2990000,450000,8520000,5560000,560000,3.7,hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1243,2025-03-03,Q1-2025,Hải Phòng,cua hang,DDV-PhuKien-BaoHanhVIP, Đặng   ĐỨC  Yến ,262,4,2990000,600000,11360000,7420000,390000,4.4,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1287,2025-11-12,Q4-2025,DN,Website Chính thức,DDV-Smartphone-MidRange,LÊ  bảo   nam  ,142,2,11500000,1150000,21850000,19320000,920000,5.0,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1364,04-01-2025,Q2-2025,HCM,Shopee Mall,DDV-Smartphone-MidRange,DƯƠNG  bảo   an  ,141,4,11500000,1380000,44620000,38640000,1950000,4.0,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1154,2025-10-22,Q4-2025,Đà Nẵng,Shopee Mall,DDV-Smartphone-Flagship, Hoàng   NGỌC  Dũng ,250,5,26500000,0,132500000,113950000,4160000,3.9,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1164,07/08/2025,Q3-2025,HN,cua hang,DDV-PhuKien-BaoHanhVIP,  lê   minh  HUYỀN ,33,1,2990000,150000,2840000,1850000,190000,3.8,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1188,16/08/2025,Q3-2025,Hà Nội,web,DDV-PhuKien-BaoHanhVIP,  HỒ VĂN   AN ,69,1,2990000,90000,2900000,1850000,180000,4.1,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1239,22/11/2025,Q4-2025,Hải Phòng,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP, Đặng   THANH  Hà ,145,2,2990000,180000,5800000,3710000,290000,4.8,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1041,2025-05-08,Q2-2025,HCM,cua hang,DDV-Smartphone-MidRange,  HỒ ĐỨC   MAI ,47,1,11500000,580000,10920000,9660000,700000,3.8,Hoàn thành,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1161,2025-05-06,Q2-2025,Hải Phòng,Shopee,DDV-PhuKien-BaoHanhVIP,  ĐINH QUỐC   NAM ,222,5,2990000,450000,14500000,9270000,500000,4.0,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1145,2025-01-21,Q1-2025,HCM,Cửa hàng Flagship,DDV-PhuKien-BaoHanhVIP,  vũ   khánh  ĐẠT ,35,1,2990000,90000,2900000,1850000,170000,4.7,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1283,2025-07-13,Q3-2025,DN,TikTok Shop,DDV-Laptop-VanPhong,  TRẦN KHÁNH   MAI ,89,3,17900000,1610000,52090000,46180000,3430000,3.7,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1051,13/03/2025,Q1-2025,DN,Shopee Mall,DDV-Smartphone-MidRange,TRẦN  ngọc   tùng  ,57,1,11500000,580000,10920000,9660000,380000,3.7,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1036, 12-18-2025 ,Q4-2025,HCM,web,DDV-Laptop-VanPhong, Đỗ   THỊ  Ngân ,68,1,17900000,0,17900000,15390000,770000,4.0,Hoàn thành,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1269, 11/05/2025 ,Q2-2025,Đà Nẵng,cua hang,DDV-Laptop-VanPhong,  ngô   quốc  BÌNH ,29,1,17900000,0,17900000,15390000,700000,3.6,Hoàn thành,Cửa hàng mặt tiền trục đường chính
+DING13-1124, 04-28-2025 ,Q2-2025,HN,Cửa hàng Flagship,DDV-Laptop-VanPhong,  NGUYỄN HOÀNG   ĐẠT ,57,1,17900000,900000,17000000,15390000,1020000,3.9,Hoàn trả,Hiệu suất doanh thu/m2 đạt chuẩn
+DING13-1183,03-09-2025,Q1-2025,TP.HCM,Cửa hàng Flagship,DDV-Laptop-VanPhong,  DƯƠNG HẢI   GIANG ,75,1,17900000,900000,17000000,15390000,1170000,3.8,Đã hủy,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1
+DING13-1309,09-11-2025,Q3-2025,Đà Nẵng,Shopee,DDV-Laptop-VanPhong,TRẦN  bảo   yến  ,102,2,17900000,1790000,34010000,30790000,1700000,4.9,Hoàn trả,Chi phí mặt bằng cao cần tăng tỷ lệ phụ kiện
+DING13-1209,05-23-2025,Q2-2025,DN,web,DDV-Smartphone-Flagship, Trần   BẢO  Châu ,36,1,26500000,1320000,25180000,22790000,1460000,4.1,Hoàn thành,Đẩy mạnh gói bảo hành rơi vỡ 1 đổi 1

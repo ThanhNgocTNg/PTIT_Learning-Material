@@ -1,0 +1,41 @@
+store_id,store_name,region,province,store_format,store_size_m2,open_year
+ST_001,MWG Chi nhanh 1,Mien Trung,Da Nang,The Gioi Di Dong,150,2018
+ST_002,MWG Chi nhanh 2,Mien Nam,Binh Duong,Dien May Xanh,250,2019
+ST_003,MWG Chi nhanh 3,Tay Nguyen,Lam Dong,TopZone,350,2020
+ST_004,MWG Chi nhanh 4,Mien Tay,Tien Giang,Superstore,500,2021
+ST_005,MWG Chi nhanh 5,Mien Bac,Ha Noi,The Gioi Di Dong,150,2022
+ST_006,MWG Chi nhanh 6,Mien Trung,Hue,Dien May Xanh,250,2023
+ST_007,MWG Chi nhanh 7,Mien Nam,Dong Nai,TopZone,350,2018
+ST_008,MWG Chi nhanh 8,Tay Nguyen,Kon Tum,Superstore,500,2019
+ST_009,MWG Chi nhanh 9,Mien Tay,Can Tho,The Gioi Di Dong,150,2020
+ST_010,MWG Chi nhanh 10,Mien Bac,Hai Phong,Dien May Xanh,250,2021
+ST_011,MWG Chi nhanh 11,Mien Trung,Quang Nam,TopZone,350,2022
+ST_012,MWG Chi nhanh 12,Mien Nam,Ba Ria - Vung Tau,Superstore,500,2023
+ST_013,MWG Chi nhanh 13,Tay Nguyen,Dak Lak,The Gioi Di Dong,150,2018
+ST_014,MWG Chi nhanh 14,Mien Tay,An Giang,Dien May Xanh,250,2019
+ST_015,MWG Chi nhanh 15,Mien Bac,Bac Ninh,TopZone,350,2020
+ST_016,MWG Chi nhanh 16,Mien Trung,Khanh Hoa,Superstore,500,2021
+ST_017,MWG Chi nhanh 17,Mien Nam,TP.HCM,The Gioi Di Dong,150,2022
+ST_018,MWG Chi nhanh 18,Tay Nguyen,Gia Lai,Dien May Xanh,250,2023
+ST_019,MWG Chi nhanh 19,Mien Tay,Kien Giang,TopZone,350,2018
+ST_020,MWG Chi nhanh 20,Mien Bac,Quang Ninh,Superstore,500,2019
+ST_021,MWG Chi nhanh 21,Mien Trung,Da Nang,The Gioi Di Dong,150,2020
+ST_022,MWG Chi nhanh 22,Mien Nam,Binh Duong,Dien May Xanh,250,2021
+ST_023,MWG Chi nhanh 23,Tay Nguyen,Lam Dong,TopZone,350,2022
+ST_024,MWG Chi nhanh 24,Mien Tay,Tien Giang,Superstore,500,2023
+ST_025,MWG Chi nhanh 25,Mien Bac,Ha Noi,The Gioi Di Dong,150,2018
+ST_026,MWG Chi nhanh 26,Mien Trung,Hue,Dien May Xanh,250,2019
+ST_027,MWG Chi nhanh 27,Mien Nam,Dong Nai,TopZone,350,2020
+ST_028,MWG Chi nhanh 28,Tay Nguyen,Kon Tum,Superstore,500,2021
+ST_029,MWG Chi nhanh 29,Mien Tay,Can Tho,The Gioi Di Dong,150,2022
+ST_030,MWG Chi nhanh 30,Mien Bac,Hai Phong,Dien May Xanh,250,2023
+ST_031,MWG Chi nhanh 31,Mien Trung,Quang Nam,TopZone,350,2018
+ST_032,MWG Chi nhanh 32,Mien Nam,Ba Ria - Vung Tau,Superstore,500,2019
+ST_033,MWG Chi nhanh 33,Tay Nguyen,Dak Lak,The Gioi Di Dong,150,2020
+ST_034,MWG Chi nhanh 34,Mien Tay,An Giang,Dien May Xanh,250,2021
+ST_035,MWG Chi nhanh 35,Mien Bac,Bac Ninh,TopZone,350,2022
+ST_036,MWG Chi nhanh 36,Mien Trung,Khanh Hoa,Superstore,500,2023
+ST_037,MWG Chi nhanh 37,Mien Nam,TP.HCM,The Gioi Di Dong,150,2018
+ST_038,MWG Chi nhanh 38,Tay Nguyen,Gia Lai,Dien May Xanh,250,2019
+ST_039,MWG Chi nhanh 39,Mien Tay,Kien Giang,TopZone,350,2020
+ST_040,MWG Chi nhanh 40,Mien Bac,Quang Ninh,Superstore,500,2021

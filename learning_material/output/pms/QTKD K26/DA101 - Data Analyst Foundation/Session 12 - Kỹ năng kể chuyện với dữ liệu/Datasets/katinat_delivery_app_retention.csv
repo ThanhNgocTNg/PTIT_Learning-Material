@@ -1,0 +1,381 @@
+﻿Record_ID,Order_Date,Quarter,Region,Sales_Channel,Product_Combo,Customer_Name,Traffic_Visits,Quantity,Unit_Price_VND,Discount_VND,Net_Revenue_VND,COGS_VND,Marketing_Cost_VND,Customer_Rating_5,Order_Status,Customer_Note
+KATI12-1001,2025-01-26,Q1-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Hoàng Thị Quân,74,1,680000,50000,630000,394000,65000,4.6,Đã hủy,Khách hài lòng tốc độ phục vụ
+KATI12-1002,2025-02-12,Q1-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Bùi Quốc Hưng,45,1,350000,20000,330000,224000,28000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1003,2025-03-07,Q1-2025,Đà Nẵng,Shopee Mall,Dòng Mới Ra mắt 2025,Trần Bảo Đạt,99,2,520000,0,1040000,572000,62000,3.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1004,2025-04-12,Q2-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Lê Mai Huyền,100,3,190000,0,570000,274000,35000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1005,2025-05-11,Q2-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Phan Minh Dũng,58,2,680000,0,1360000,789000,169000,4.9,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1006,2025-06-03,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lý Thanh Tùng,41,1,350000,0,350000,224000,19000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1007,2025-07-04,Q3-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Trần Hoàng Long,44,1,520000,0,520000,286000,58000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1008,2025-08-08,Q3-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Đặng Khánh Tuấn,133,2,190000,50000,330000,182000,42000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1009,2025-09-26,Q3-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Trịnh Quốc Đạt,30,1,680000,50000,630000,394000,54000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1010,2025-10-06,Q4-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lý Thu Long,132,2,350000,0,700000,448000,88000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1011,2025-11-24,Q4-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Hoàng Anh Dũng,125,3,520000,0,1560000,858000,150000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1012,2025-12-03,Q4-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Nguyễn Khánh Huyền,74,2,190000,20000,360000,182000,48000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1013,2025-01-28,Q1-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Ngô Gia Chi,36,1,680000,0,680000,394000,58000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1014,2025-02-14,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lý Bảo Nam,270,4,350000,0,1400000,896000,121000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1015,2025-03-12,Q1-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Vũ Minh Nam,29,1,520000,0,520000,286000,24000,3.9,Đã hủy,Phản hồi giao chậm giờ cao điểm
+KATI12-1016,2025-04-11,Q2-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Ngô Thu Dũng,52,1,190000,50000,140000,91000,10000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1017,2025-05-10,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lý Anh Sơn,249,4,680000,0,2720000,1578000,134000,5.0,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+KATI12-1018,2025-06-02,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Lý Tuấn Bình,70,1,350000,0,350000,224000,23000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1019,2025-07-22,Q3-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Đặng Anh Long,128,4,520000,0,2080000,1144000,195000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1020,2025-08-09,Q3-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Hoàng Thu Hà,74,1,190000,0,190000,91000,19000,4.4,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1021,2025-09-22,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Ngô Hải Hưng,69,2,680000,0,1360000,789000,60000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1022,2025-10-17,Q4-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Lê Hải Chi,145,2,350000,0,700000,448000,35000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1023,2025-11-07,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Đinh Minh An,135,3,520000,0,1560000,858000,194000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1024,2025-12-19,Q4-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Đinh Minh Châu,93,3,190000,20000,550000,274000,43000,4.8,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+KATI12-1025,2025-01-11,Q1-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Võ Văn Nam,71,2,680000,0,1360000,789000,161000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1026,2025-02-19,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trần Gia Phúc,139,2,350000,0,700000,448000,70000,4.7,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1027,2025-03-23,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hoàng Mai Nam,33,1,520000,0,520000,286000,27000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1028,2025-04-20,Q2-2025,Hải Phòng,Website Chính thức,Nhóm Phụ kiện & Combo,Nguyễn Hải Kiệt,58,1,190000,20000,170000,91000,14000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1029,2025-05-14,Q2-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Đặng Gia Tùng,43,1,680000,0,680000,394000,88000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1030,2025-06-15,Q2-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Lê Thị Đạt,146,2,350000,0,700000,448000,39000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1031,2025-07-24,Q3-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Nguyễn Ngọc Lan,57,1,520000,0,520000,286000,36000,4.2,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1032,2025-08-26,Q3-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Nguyễn Thu Phúc,61,1,190000,0,190000,91000,18000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1033,2025-09-03,Q3-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Vũ Bảo Ngân,295,4,680000,50000,2670000,1578000,285000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1034,2025-10-03,Q4-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Hồ Phương Hưng,60,1,350000,0,350000,224000,24000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1035,2025-11-09,Q4-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Phạm Minh Khoa,42,1,520000,0,520000,286000,64000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1036,2025-12-23,Q4-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Võ Anh Mai,33,1,190000,20000,170000,91000,12000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1037,2025-01-22,Q1-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Hồ Hải Dũng,68,1,680000,0,680000,394000,82000,3.7,Hoàn trả,Khách hài lòng tốc độ phục vụ
+KATI12-1038,2025-02-25,Q1-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Hoàng Mai Trang,148,2,350000,0,700000,448000,34000,4.9,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1039,2025-03-08,Q1-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Đỗ Thu Lan,39,1,520000,50000,470000,286000,61000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1040,2025-04-02,Q2-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Lý Khánh Tuấn,45,1,190000,20000,170000,91000,14000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1041,2025-05-28,Q2-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Lê Tuấn Kiệt,144,5,680000,0,3400000,1972000,281000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1042,2025-06-06,Q2-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Hoàng Gia Tùng,29,1,350000,0,350000,224000,27000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1043,2025-07-21,Q3-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Vũ Phương Bình,196,3,520000,0,1560000,858000,201000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1044,2025-08-16,Q3-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Đỗ Hải Đạt,106,2,190000,50000,330000,182000,44000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1045,2025-09-03,Q3-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Vũ Hải An,35,1,680000,0,680000,394000,40000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1046,2025-10-10,Q4-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Bùi Minh Tuấn,127,2,350000,50000,650000,448000,62000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1047,2025-11-23,Q4-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Trần Thanh Hưng,83,2,520000,50000,990000,572000,49000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1048,2025-12-09,Q4-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hoàng Tuấn Sơn,39,1,190000,0,190000,91000,20000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1049,2025-01-27,Q1-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Hồ Đức Lan,35,1,680000,20000,660000,394000,78000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1050,2025-02-10,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trần Thu Bình,114,3,350000,20000,1030000,672000,135000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1051,2025-03-03,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Ngô Gia Yến,48,1,520000,0,520000,286000,23000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1052,2025-04-23,Q2-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Võ Minh Long,65,2,190000,0,380000,182000,42000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1053,2025-05-17,Q2-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Trần Văn Long,196,5,680000,0,3400000,1972000,179000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1054,2025-06-22,Q2-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Trần Ngọc Dũng,163,3,350000,0,1050000,672000,101000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1055,2025-07-17,Q3-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Nguyễn Hải Dũng,37,1,520000,0,520000,286000,60000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1056,2025-08-17,Q3-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Lý Phương Nam,73,1,190000,0,190000,91000,11000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1057,2025-09-21,Q3-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Vũ Văn Châu,207,3,680000,0,2040000,1183000,127000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1058,2025-10-03,Q4-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Lý Ngọc Thảo,62,1,350000,0,350000,224000,43000,4.1,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1059,2025-11-01,Q4-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Phan Gia Mai,97,2,520000,0,1040000,572000,140000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1060,2025-12-28,Q4-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đỗ Phương Đạt,200,3,190000,0,570000,274000,34000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1061,2025-01-28,Q1-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Bùi Văn Dũng,72,2,680000,50000,1310000,789000,153000,5.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1062,2025-02-06,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Phan Gia Yến,109,2,350000,50000,650000,448000,89000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1063,2025-03-12,Q1-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Bùi Gia Thảo,90,2,520000,0,1040000,572000,65000,3.7,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1064,2025-04-23,Q2-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Trần Văn Nam,120,2,190000,0,380000,182000,48000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1065,2025-05-24,Q2-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Nguyễn Hải Tùng,57,1,680000,0,680000,394000,73000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1066,2025-06-25,Q2-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Bùi Quốc Kiệt,49,1,350000,0,350000,224000,45000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1067,2025-07-11,Q3-2025,Đà Nẵng,Shopee Mall,Dòng Mới Ra mắt 2025,Nguyễn Đức Châu,70,2,520000,0,1040000,572000,112000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1068,2025-08-20,Q3-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Phạm Tuấn Đạt,155,3,190000,0,570000,274000,74000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1069,2025-09-03,Q3-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Vũ Mai Dũng,166,3,680000,0,2040000,1183000,243000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1070,2025-10-04,Q4-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Nguyễn Gia Tuấn,46,1,350000,20000,330000,224000,39000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1071,2025-11-25,Q4-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lý Hoàng Bình,68,1,520000,0,520000,286000,54000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1072,2025-12-01,Q4-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Hồ Hải Kiệt,56,1,190000,0,190000,91000,8000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1073,2025-01-02,Q1-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Lý Quốc Tuấn,105,3,680000,50000,1990000,1183000,158000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1074,2025-02-08,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Bùi Phương An,116,2,350000,0,700000,448000,93000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1075,2025-03-09,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Lý Đức Giang,74,2,520000,20000,1020000,572000,60000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1076,2025-04-16,Q2-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Nguyễn Văn Châu,46,1,190000,0,190000,91000,16000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1077,2025-05-02,Q2-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Dương Mai Dũng,223,3,680000,0,2040000,1183000,104000,4.3,Đã hủy,Phản hồi giao chậm giờ cao điểm
+KATI12-1078,2025-06-17,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Hồ Mai An,69,1,350000,0,350000,224000,22000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1079,2025-07-12,Q3-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Lê Quốc Sơn,75,1,520000,0,520000,286000,40000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1080,2025-08-02,Q3-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Phạm Khánh Phúc,37,1,190000,0,190000,91000,24000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1081,2025-09-15,Q3-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Trần Anh Châu,35,1,680000,0,680000,394000,81000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1082,2025-10-18,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Dương Hải Lan,42,1,350000,50000,300000,224000,20000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1083,2025-11-10,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Vũ Anh Quân,71,1,520000,50000,470000,286000,48000,4.4,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1084,2025-12-26,Q4-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Lý Thị An,156,5,190000,0,950000,456000,133000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1085,2025-01-10,Q1-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Nguyễn Hải Dũng,164,3,680000,0,2040000,1183000,153000,3.7,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1086,2025-02-25,Q1-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Trịnh Quốc Bình,58,1,350000,0,350000,224000,32000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1087,2025-03-14,Q1-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Phạm Gia Khoa,291,4,520000,0,2080000,1144000,215000,4.6,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1088,2025-04-20,Q2-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Trịnh Hải Yến,71,2,190000,20000,360000,182000,29000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1089,2025-05-24,Q2-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Lê Đức Phúc,152,3,680000,20000,2020000,1183000,144000,4.8,Đã hủy,Khách hài lòng tốc độ phục vụ
+KATI12-1090,2025-06-07,Q2-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Lý Quốc Hà,112,2,350000,50000,650000,448000,49000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1091,2025-07-22,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Bùi Thị Thảo,180,5,520000,0,2600000,1430000,294000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1092,2025-08-17,Q3-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Phạm Minh Chi,70,2,190000,0,380000,182000,32000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1093,2025-09-22,Q3-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Lê Minh Quân,109,2,680000,0,1360000,789000,119000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1094,2025-10-06,Q4-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Dương Tuấn Tùng,173,4,350000,0,1400000,896000,61000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1095,2025-11-18,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Nguyễn Đức Tùng,222,3,520000,0,1560000,858000,188000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1096,2025-12-25,Q4-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Lê Hải Sơn,75,2,190000,50000,330000,182000,46000,4.9,Đã hủy,Khách hài lòng tốc độ phục vụ
+KATI12-1097,2025-01-24,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hoàng Văn Thảo,58,1,680000,50000,630000,394000,27000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1098,2025-02-19,Q1-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Ngô Minh Linh,62,2,350000,0,700000,448000,46000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1099,2025-03-03,Q1-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Hoàng Hải Dũng,235,5,520000,0,2600000,1430000,338000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1100,2025-04-06,Q2-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Trần Thị Trang,133,4,190000,0,760000,365000,69000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1101,2025-05-20,Q2-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Trần Phương Thảo,147,4,680000,0,2720000,1578000,174000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1102,2025-06-23,Q2-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Hoàng Hải Đạt,34,1,350000,20000,330000,224000,15000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1103,2025-07-02,Q3-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Đỗ Mai Huyền,125,2,520000,0,1040000,572000,72000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1104,2025-08-23,Q3-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Đặng Tuấn Nam,100,3,190000,20000,550000,274000,32000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1105,2025-09-19,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lý Anh Đạt,114,3,680000,0,2040000,1183000,260000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1106,2025-10-11,Q4-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Võ Khánh Hà,82,2,350000,0,700000,448000,81000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1107,2025-11-26,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Hồ Văn Khoa,70,1,520000,20000,500000,286000,62000,3.9,Hoàn trả,Khách hài lòng tốc độ phục vụ
+KATI12-1108,2025-12-07,Q4-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Bùi Minh Long,48,1,190000,0,190000,91000,24000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1109,2025-01-02,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hoàng Văn Quân,28,1,680000,0,680000,394000,85000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1110,2025-02-10,Q1-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Phạm Quốc Tuấn,80,2,350000,0,700000,448000,62000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1111,2025-03-24,Q1-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Đặng Thu Nam,40,1,520000,0,520000,286000,29000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1112,2025-04-28,Q2-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Trịnh Khánh Ngân,41,1,190000,50000,140000,91000,16000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1113,2025-05-24,Q2-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hoàng Hoàng Chi,294,4,680000,0,2720000,1578000,367000,4.9,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+KATI12-1114,2025-06-18,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Phan Hoàng Mai,73,1,350000,0,350000,224000,27000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1115,2025-07-24,Q3-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Phạm Đức Dũng,322,5,520000,0,2600000,1430000,321000,3.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1116,2025-08-17,Q3-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Phạm Hải Châu,134,2,190000,20000,360000,182000,24000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1117,2025-09-17,Q3-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Dương Hoàng Thảo,148,4,680000,0,2720000,1578000,352000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1118,2025-10-03,Q4-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Phạm Mai Long,298,4,350000,0,1400000,896000,77000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1119,2025-11-19,Q4-2025,Đà Nẵng,Shopee Mall,Dòng Mới Ra mắt 2025,Đặng Tuấn An,61,2,520000,20000,1020000,572000,50000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1120,2025-12-07,Q4-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Ngô Gia Nam,37,1,190000,20000,170000,91000,14000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1121,2025-01-09,Q1-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Hồ Hoàng Ngân,280,4,680000,0,2720000,1578000,343000,4.1,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1122,2025-02-15,Q1-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Trịnh Văn Giang,148,3,350000,0,1050000,672000,97000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1123,2025-03-05,Q1-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Phan Thị Lan,61,1,520000,0,520000,286000,48000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1124,2025-04-01,Q2-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Hồ Tuấn Đạt,62,1,190000,20000,170000,91000,11000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1125,2025-05-10,Q2-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Trần Thị Thảo,69,1,680000,50000,630000,394000,70000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1126,2025-06-03,Q2-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Hoàng Gia Ngân,51,1,350000,0,350000,224000,46000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1127,2025-07-15,Q3-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Võ Hoàng Sơn,213,3,520000,20000,1540000,858000,86000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1128,2025-08-08,Q3-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Võ Bảo Bình,152,3,190000,50000,520000,274000,25000,4.2,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1129,2025-09-21,Q3-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Đỗ Đức Linh,127,2,680000,0,1360000,789000,108000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1130,2025-10-25,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Hoàng Hải Linh,57,1,350000,50000,300000,224000,39000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1131,2025-11-07,Q4-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Vũ Văn Đạt,111,2,520000,0,1040000,572000,77000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1132,2025-12-23,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hoàng Đức Tuấn,48,1,190000,0,190000,91000,15000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1133,2025-01-12,Q1-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Đỗ Minh Linh,70,1,680000,50000,630000,394000,63000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1134,2025-02-09,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Nguyễn Hải Hà,34,1,350000,0,350000,224000,46000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1135,2025-03-01,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Võ Anh Vy,73,1,520000,0,520000,286000,34000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1136,2025-04-28,Q2-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Phan Thanh Lan,72,2,190000,0,380000,182000,24000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1137,2025-05-09,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Nguyễn Hải Sơn,47,1,680000,0,680000,394000,68000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1138,2025-06-24,Q2-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Dương Hải Hà,299,4,350000,0,1400000,896000,150000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1139,2025-07-09,Q3-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Nguyễn Anh Phúc,32,1,520000,0,520000,286000,64000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1140,2025-08-23,Q3-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Vũ Tuấn Long,217,4,190000,0,760000,365000,45000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1141,2025-09-23,Q3-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Dương Đức Linh,133,4,680000,0,2720000,1578000,243000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1142,2025-10-28,Q4-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Đinh Gia Huyền,92,2,350000,0,700000,448000,72000,4.4,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1143,2025-11-18,Q4-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Phan Bảo Nam,90,2,520000,20000,1020000,572000,42000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1144,2025-12-27,Q4-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Dương Minh Giang,182,3,190000,0,570000,274000,47000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1145,2025-01-12,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Trần Minh Yến,227,4,680000,0,2720000,1578000,342000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1146,2025-02-06,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Bùi Phương Long,59,1,350000,0,350000,224000,18000,4.3,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1147,2025-03-07,Q1-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Lê Gia Mai,265,5,520000,0,2600000,1430000,139000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1148,2025-04-28,Q2-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Vũ Đức Dũng,142,2,190000,0,380000,182000,21000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1149,2025-05-20,Q2-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Đỗ Đức Dũng,99,2,680000,0,1360000,789000,173000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1150,2025-06-16,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Đinh Phương An,40,1,350000,0,350000,224000,44000,4.6,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1151,2025-07-02,Q3-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Dương Bảo Yến,125,2,520000,0,1040000,572000,51000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1152,2025-08-16,Q3-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Lê Thị Huyền,80,2,190000,50000,330000,182000,37000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1153,2025-09-13,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Dương Minh Huyền,30,1,680000,0,680000,394000,67000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1154,2025-10-08,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đinh Quốc Tùng,43,1,350000,0,350000,224000,33000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1155,2025-11-12,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đặng Gia Thảo,66,1,520000,0,520000,286000,35000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1156,2025-12-03,Q4-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Ngô Hoàng Long,305,5,190000,0,950000,456000,71000,4.9,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1157,2025-01-17,Q1-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Vũ Bảo Châu,269,4,680000,50000,2670000,1578000,340000,4.6,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1158,2025-02-13,Q1-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Ngô Khánh Ngân,44,1,350000,0,350000,224000,39000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1159,2025-03-13,Q1-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Trần Thị Tùng,52,1,520000,20000,500000,286000,50000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1160,2025-04-26,Q2-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Dương Quốc Hưng,227,4,190000,0,760000,365000,93000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1161,2025-05-07,Q2-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Phan Bảo Tuấn,57,1,680000,0,680000,394000,51000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1162,2025-06-28,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Nguyễn Phương Dũng,210,3,350000,0,1050000,672000,90000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1163,2025-07-27,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Bùi Quốc Giang,168,3,520000,0,1560000,858000,96000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1164,2025-08-25,Q3-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Phan Hải Bình,138,3,190000,0,570000,274000,66000,4.6,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1165,2025-09-18,Q3-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Võ Thanh Thảo,125,2,680000,0,1360000,789000,162000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1166,2025-10-24,Q4-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Dương Anh Đạt,138,2,350000,0,700000,448000,73000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1167,2025-11-16,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lý Văn Kiệt,92,2,520000,0,1040000,572000,118000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1168,2025-12-28,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đỗ Anh Tùng,55,1,190000,0,190000,91000,8000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1169,2025-01-07,Q1-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Vũ Quốc Ngân,125,2,680000,50000,1310000,789000,74000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1170,2025-02-27,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lê Minh Ngân,71,2,350000,0,700000,448000,95000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1171,2025-03-04,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Ngô Mai Hà,62,1,520000,0,520000,286000,69000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1172,2025-04-14,Q2-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Dương Phương Sơn,153,4,190000,0,760000,365000,62000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1173,2025-05-27,Q2-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Lý Thu Hưng,61,2,680000,0,1360000,789000,168000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1174,2025-06-22,Q2-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Phan Anh Thảo,118,2,350000,50000,650000,448000,56000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1175,2025-07-22,Q3-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Vũ Đức Đạt,117,2,520000,0,1040000,572000,85000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1176,2025-08-21,Q3-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Dương Tuấn Yến,89,3,190000,0,570000,274000,76000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1177,2025-09-12,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hoàng Ngọc Chi,63,1,680000,20000,660000,394000,37000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1178,2025-10-04,Q4-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Đặng Tuấn Phúc,48,1,350000,0,350000,224000,42000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1179,2025-11-07,Q4-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Đỗ Thanh Đạt,31,1,520000,0,520000,286000,60000,4.0,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1180,2025-12-08,Q4-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Lê Tuấn Trang,131,2,190000,50000,330000,182000,24000,4.2,Đã hủy,Phản hồi giao chậm giờ cao điểm
+KATI12-1181,2025-01-26,Q1-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Ngô Hải Long,234,4,680000,0,2720000,1578000,168000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1182,2025-02-19,Q1-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Đặng Minh Quân,31,1,350000,0,350000,224000,36000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1183,2025-03-26,Q1-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Nguyễn Hải Chi,134,2,520000,0,1040000,572000,108000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1184,2025-04-05,Q2-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Nguyễn Gia Ngân,59,2,190000,0,380000,182000,50000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1185,2025-05-24,Q2-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Đỗ Tuấn Quân,98,2,680000,0,1360000,789000,86000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1186,2025-06-17,Q2-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Dương Anh Chi,34,1,350000,0,350000,224000,16000,4.4,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1187,2025-07-08,Q3-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Phạm Thị Tuấn,165,4,520000,0,2080000,1144000,149000,4.3,Hoàn trả,Khách hài lòng tốc độ phục vụ
+KATI12-1188,2025-08-04,Q3-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Phạm Ngọc Yến,99,2,190000,0,380000,182000,20000,3.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1189,2025-09-01,Q3-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Bùi Văn Linh,201,3,680000,0,2040000,1183000,147000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1190,2025-10-20,Q4-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Hồ Anh Đạt,211,3,350000,0,1050000,672000,73000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1191,2025-11-03,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hồ Bảo Tùng,45,1,520000,0,520000,286000,71000,3.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1192,2025-12-25,Q4-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Hoàng Bảo Nam,60,1,190000,0,190000,91000,25000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1193,2025-01-23,Q1-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Lê Hoàng Thảo,45,1,680000,0,680000,394000,38000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1194,2025-02-28,Q1-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Hồ Minh Linh,157,3,350000,0,1050000,672000,131000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1195,2025-03-08,Q1-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Phan Tuấn Kiệt,139,2,520000,0,1040000,572000,87000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1196,2025-04-02,Q2-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Đặng Thanh Kiệt,337,5,190000,0,950000,456000,76000,4.3,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1197,2025-05-27,Q2-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Phan Hoàng Châu,54,1,680000,20000,660000,394000,42000,3.7,Đã hủy,Khách hài lòng tốc độ phục vụ
+KATI12-1198,2025-06-21,Q2-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Đặng Khánh Giang,91,2,350000,0,700000,448000,95000,3.7,Đã hủy,Phản hồi giao chậm giờ cao điểm
+KATI12-1199,2025-07-06,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Ngô Văn Châu,68,2,520000,0,1040000,572000,55000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1200,2025-08-13,Q3-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Ngô Minh Đạt,56,1,190000,0,190000,91000,12000,4.5,Đã hủy,Khách hài lòng tốc độ phục vụ
+KATI12-1201,2025-09-16,Q3-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Trịnh Bảo Long,38,1,680000,0,680000,394000,92000,4.7,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1202,2025-10-01,Q4-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Đinh Anh Phúc,176,4,350000,20000,1380000,896000,182000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1203,2025-11-03,Q4-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Hồ Thanh Tuấn,72,1,520000,0,520000,286000,40000,3.8,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1204,2025-12-16,Q4-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Trịnh Minh An,72,2,190000,0,380000,182000,45000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1205,2025-01-24,Q1-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Lý Văn Hưng,168,3,680000,0,2040000,1183000,144000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1206,2025-02-27,Q1-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Bùi Gia Châu,83,2,350000,50000,650000,448000,79000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1207,2025-03-15,Q1-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Hồ Minh Tùng,63,1,520000,50000,470000,286000,53000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1208,2025-04-14,Q2-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Phạm Ngọc Hưng,63,1,190000,0,190000,91000,15000,5.0,Đã hủy,Khách hài lòng tốc độ phục vụ
+KATI12-1209,2025-05-25,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Lê Thanh Kiệt,142,2,680000,20000,1340000,789000,114000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1210,2025-06-18,Q2-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Hồ Hoàng Lan,181,3,350000,50000,1000000,672000,86000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1211,2025-07-10,Q3-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Trần Gia Ngân,140,2,520000,0,1040000,572000,61000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1212,2025-08-25,Q3-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Nguyễn Bảo Vy,134,2,190000,0,380000,182000,27000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1213,2025-09-14,Q3-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Trần Bảo Linh,59,1,680000,0,680000,394000,39000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1214,2025-10-16,Q4-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Phạm Thanh Phúc,78,2,350000,0,700000,448000,33000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1215,2025-11-21,Q4-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Phan Minh Dũng,72,1,520000,0,520000,286000,71000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1216,2025-12-22,Q4-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Đinh Tuấn Linh,46,1,190000,0,190000,91000,20000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1217,2025-01-02,Q1-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Đinh Minh Mai,40,1,680000,0,680000,394000,63000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1218,2025-02-10,Q1-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Lý Mai Nam,58,1,350000,50000,300000,224000,31000,5.0,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1219,2025-03-13,Q1-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Bùi Khánh Sơn,52,1,520000,20000,500000,286000,58000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1220,2025-04-05,Q2-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Bùi Anh Tùng,52,1,190000,0,190000,91000,21000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1221,2025-05-22,Q2-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Dương Anh Nam,67,2,680000,0,1360000,789000,184000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1222,2025-06-15,Q2-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Phan Thu Châu,86,3,350000,0,1050000,672000,61000,4.5,Đã hủy,Phản hồi giao chậm giờ cao điểm
+KATI12-1223,2025-07-16,Q3-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Dương Quốc Yến,50,1,520000,0,520000,286000,63000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1224,2025-08-11,Q3-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Phan Minh Ngân,72,2,190000,0,380000,182000,44000,4.1,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1225,2025-09-05,Q3-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Hoàng Tuấn Mai,32,1,680000,50000,630000,394000,37000,4.8,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+KATI12-1226,2025-10-08,Q4-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Đinh Văn Lan,345,5,350000,0,1750000,1120000,224000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1227,2025-11-03,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đặng Thanh Thảo,222,4,520000,0,2080000,1144000,243000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1228,2025-12-03,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Lý Quốc Hà,115,2,190000,20000,360000,182000,16000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1229,2025-01-17,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Nguyễn Phương Vy,107,2,680000,0,1360000,789000,172000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1230,2025-02-27,Q1-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Phan Đức Kiệt,104,2,350000,0,700000,448000,57000,4.4,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1231,2025-03-07,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Trịnh Thị Tùng,116,3,520000,0,1560000,858000,113000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1232,2025-04-07,Q2-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Ngô Anh Lan,137,2,190000,0,380000,182000,15000,4.6,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1233,2025-05-23,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lê Ngọc Bình,68,2,680000,0,1360000,789000,92000,4.0,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1234,2025-06-25,Q2-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Đỗ Anh Tùng,66,1,350000,0,350000,224000,17000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1235,2025-07-18,Q3-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Võ Quốc Dũng,54,1,520000,20000,500000,286000,27000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1236,2025-08-04,Q3-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Nguyễn Thanh Giang,126,2,190000,0,380000,182000,52000,4.7,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1237,2025-09-27,Q3-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Đỗ Văn Yến,62,1,680000,0,680000,394000,43000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1238,2025-10-12,Q4-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Dương Thu Tùng,68,1,350000,0,350000,224000,34000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1239,2025-11-01,Q4-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Phạm Thị Kiệt,32,1,520000,0,520000,286000,26000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1240,2025-12-14,Q4-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Đỗ Thanh Ngân,61,1,190000,20000,170000,91000,9000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1241,2025-01-12,Q1-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Võ Bảo Khoa,285,4,680000,0,2720000,1578000,306000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1242,2025-02-17,Q1-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Trần Mai Châu,213,3,350000,50000,1000000,672000,135000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1243,2025-03-08,Q1-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Bùi Mai Ngân,58,2,520000,0,1040000,572000,80000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1244,2025-04-02,Q2-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Bùi Gia Châu,85,2,190000,20000,360000,182000,24000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1245,2025-05-26,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lý Bảo An,141,2,680000,20000,1340000,789000,132000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1246,2025-06-23,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đinh Phương Chi,105,2,350000,0,700000,448000,66000,4.3,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1247,2025-07-09,Q3-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Trần Minh Châu,170,3,520000,0,1560000,858000,172000,4.2,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1248,2025-08-03,Q3-2025,Hải Phòng,Website Chính thức,Nhóm Phụ kiện & Combo,Nguyễn Hải Sơn,133,4,190000,20000,740000,365000,52000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1249,2025-09-15,Q3-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Nguyễn Quốc Huyền,119,4,680000,0,2720000,1578000,201000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1250,2025-10-02,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Ngô Hải Khoa,137,2,350000,20000,680000,448000,77000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1251,2025-11-01,Q4-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Phạm Thanh Linh,57,1,520000,0,520000,286000,63000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1252,2025-12-12,Q4-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Ngô Hải Tuấn,57,1,190000,0,190000,91000,26000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1253,2025-01-14,Q1-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Đỗ Hải Khoa,94,3,680000,0,2040000,1183000,257000,4.0,Đã hủy,Phản hồi giao chậm giờ cao điểm
+KATI12-1254,2025-02-28,Q1-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Phan Hải Linh,68,1,350000,0,350000,224000,28000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1255,2025-03-18,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hồ Mai Châu,49,1,520000,0,520000,286000,40000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1256,2025-04-27,Q2-2025,Hải Phòng,Website Chính thức,Nhóm Phụ kiện & Combo,Trịnh Tuấn Bình,102,2,190000,0,380000,182000,42000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1257,2025-05-20,Q2-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Phạm Mai Ngân,122,3,680000,0,2040000,1183000,83000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1258,2025-06-21,Q2-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Đinh Phương Long,59,1,350000,50000,300000,224000,38000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1259,2025-07-09,Q3-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Đặng Khánh Hà,140,2,520000,0,1040000,572000,100000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1260,2025-08-22,Q3-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Lý Ngọc Nam,114,2,190000,0,380000,182000,52000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1261,2025-09-12,Q3-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Trịnh Hải Linh,61,1,680000,0,680000,394000,55000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1262,2025-10-09,Q4-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Vũ Văn Mai,125,2,350000,0,700000,448000,75000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1263,2025-11-09,Q4-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Nguyễn Tuấn Dũng,58,2,520000,0,1040000,572000,128000,4.8,Đã hủy,Phản hồi giao chậm giờ cao điểm
+KATI12-1264,2025-12-02,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Phạm Hải Dũng,66,1,190000,0,190000,91000,13000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1265,2025-01-18,Q1-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Đặng Đức Khoa,289,5,680000,0,3400000,1972000,291000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1266,2025-02-21,Q1-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Vũ Đức Phúc,49,1,350000,50000,300000,224000,35000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1267,2025-03-16,Q1-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Dương Văn Chi,187,3,520000,50000,1510000,858000,178000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1268,2025-04-02,Q2-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Võ Anh Dũng,121,3,190000,0,570000,274000,39000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1269,2025-05-05,Q2-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Dương Hoàng Giang,36,1,680000,0,680000,394000,90000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1270,2025-06-27,Q2-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Phan Gia Quân,48,1,350000,0,350000,224000,38000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1271,2025-07-15,Q3-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Trần Tuấn Khoa,33,1,520000,50000,470000,286000,45000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1272,2025-08-23,Q3-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Nguyễn Minh Mai,54,1,190000,0,190000,91000,11000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1273,2025-09-07,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lê Ngọc Linh,67,1,680000,50000,630000,394000,48000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1274,2025-10-10,Q4-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Phan Khánh Vy,59,1,350000,20000,330000,224000,27000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1275,2025-11-09,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Trịnh Văn Chi,75,2,520000,20000,1020000,572000,114000,5.0,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1276,2025-12-06,Q4-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Vũ Thu Nam,61,2,190000,0,380000,182000,43000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1277,2025-01-27,Q1-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Phan Anh Trang,28,1,680000,0,680000,394000,87000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1278,2025-02-12,Q1-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Nguyễn Gia Dũng,122,3,350000,20000,1030000,672000,112000,4.8,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1279,2025-03-21,Q1-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Đặng Anh Quân,34,1,520000,0,520000,286000,63000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1280,2025-04-18,Q2-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Nguyễn Văn Dũng,55,1,190000,0,190000,91000,15000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1281,2025-05-23,Q2-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Trần Phương Vy,105,2,680000,0,1360000,789000,139000,3.9,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1282,2025-06-16,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lý Tuấn Dũng,146,2,350000,0,700000,448000,57000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1283,2025-07-02,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đỗ Thu Sơn,143,3,520000,0,1560000,858000,110000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1284,2025-08-04,Q3-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Dương Minh Hưng,216,3,190000,0,570000,274000,52000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1285,2025-09-11,Q3-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Đinh Thu Ngân,29,1,680000,20000,660000,394000,83000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1286,2025-10-08,Q4-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Đặng Bảo Châu,120,2,350000,0,700000,448000,41000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1287,2025-11-28,Q4-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Bùi Hoàng Trang,38,1,520000,0,520000,286000,39000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1288,2025-12-21,Q4-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Phạm Bảo Khoa,257,4,190000,20000,740000,365000,77000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1289,2025-01-09,Q1-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Phan Đức Nam,90,3,680000,0,2040000,1183000,194000,4.3,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1290,2025-02-14,Q1-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Dương Minh Hưng,212,3,350000,50000,1000000,672000,58000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1291,2025-03-03,Q1-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Hoàng Gia Trang,39,1,520000,0,520000,286000,26000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1292,2025-04-08,Q2-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Phạm Anh Dũng,168,3,190000,0,570000,274000,28000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1293,2025-05-09,Q2-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Trần Gia Dũng,62,1,680000,50000,630000,394000,32000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1294,2025-06-02,Q2-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Lý Minh Hưng,69,1,350000,0,350000,224000,24000,3.9,Đã hủy,Phản hồi giao chậm giờ cao điểm
+KATI12-1295,2025-07-19,Q3-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Nguyễn Tuấn Kiệt,208,4,520000,0,2080000,1144000,154000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1296,2025-08-11,Q3-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Bùi Thanh Khoa,30,1,190000,50000,140000,91000,16000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1297,2025-09-24,Q3-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Võ Khánh Quân,50,1,680000,50000,630000,394000,78000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1298,2025-10-24,Q4-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Trịnh Đức Bình,184,4,350000,0,1400000,896000,74000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1299,2025-11-07,Q4-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Trần Quốc Phúc,114,2,520000,0,1040000,572000,138000,4.8,Hoàn trả,Khách hài lòng tốc độ phục vụ
+KATI12-1300,2025-12-13,Q4-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Đặng Đức Yến,227,4,190000,0,760000,365000,69000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1301,2025-01-20,Q1-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Bùi Văn Tùng,143,3,680000,20000,2020000,1183000,186000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1302,2025-02-16,Q1-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Đinh Quốc An,31,1,350000,20000,330000,224000,44000,4.6,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1303,2025-03-14,Q1-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Lê Hoàng Tuấn,160,4,520000,0,2080000,1144000,237000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1304,2025-04-19,Q2-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Dương Anh Tùng,80,2,190000,0,380000,182000,39000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1305,2025-05-18,Q2-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Đặng Thu Châu,32,1,680000,0,680000,394000,90000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1306,2025-06-14,Q2-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Dương Anh Phúc,30,1,350000,0,350000,224000,27000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1307,2025-07-08,Q3-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Bùi Hoàng Tùng,208,4,520000,0,2080000,1144000,237000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1308,2025-08-28,Q3-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Phan Hải Hưng,72,1,190000,0,190000,91000,16000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1309,2025-09-13,Q3-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Lý Hải Vy,112,2,680000,0,1360000,789000,59000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1310,2025-10-08,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Hoàng Ngọc Nam,29,1,350000,0,350000,224000,27000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1311,2025-11-26,Q4-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Nguyễn Gia Dũng,72,1,520000,0,520000,286000,46000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1312,2025-12-08,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đặng Minh Kiệt,67,2,190000,0,380000,182000,35000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1313,2025-01-16,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Phan Thu Lan,104,3,680000,0,2040000,1183000,178000,4.7,Đã hủy,Phản hồi giao chậm giờ cao điểm
+KATI12-1314,2025-02-04,Q1-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Vũ Bảo Khoa,85,3,350000,0,1050000,672000,101000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1315,2025-03-21,Q1-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Phan Minh Khoa,102,2,520000,0,1040000,572000,140000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1316,2025-04-14,Q2-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Đỗ Thanh Nam,344,5,190000,20000,930000,456000,76000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1317,2025-05-23,Q2-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Trịnh Minh Sơn,74,1,680000,0,680000,394000,92000,3.8,Đã hủy,Phản hồi giao chậm giờ cao điểm
+KATI12-1318,2025-06-26,Q2-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Dương Đức Hưng,198,4,350000,20000,1380000,896000,163000,5.0,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1319,2025-07-16,Q3-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Phan Gia Giang,131,2,520000,50000,990000,572000,46000,5.0,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1320,2025-08-21,Q3-2025,Hải Phòng,Website Chính thức,Nhóm Phụ kiện & Combo,Ngô Quốc Yến,91,2,190000,0,380000,182000,47000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1321,2025-09-22,Q3-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Hoàng Hải Tuấn,124,2,680000,0,1360000,789000,110000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1322,2025-10-26,Q4-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Đinh Phương Châu,70,1,350000,50000,300000,224000,22000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1323,2025-11-21,Q4-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Hoàng Tuấn Linh,118,2,520000,0,1040000,572000,142000,4.5,Đã hủy,Khách hài lòng tốc độ phục vụ
+KATI12-1324,2025-12-03,Q4-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Võ Minh Khoa,156,3,190000,0,570000,274000,42000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1325,2025-01-27,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Phạm Hải Kiệt,60,1,680000,0,680000,394000,78000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1326,2025-02-01,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Hồ Phương Tùng,122,2,350000,0,700000,448000,39000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1327,2025-03-11,Q1-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Bùi Bảo Tuấn,50,1,520000,0,520000,286000,61000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1328,2025-04-18,Q2-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Đỗ Tuấn Vy,95,2,190000,0,380000,182000,52000,4.7,Đã hủy,Khách hài lòng tốc độ phục vụ
+KATI12-1329,2025-05-25,Q2-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Phạm Hải Nam,200,3,680000,0,2040000,1183000,126000,4.0,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1330,2025-06-28,Q2-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Hồ Văn An,54,1,350000,0,350000,224000,28000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1331,2025-07-17,Q3-2025,Đà Nẵng,Shopee Mall,Dòng Mới Ra mắt 2025,Ngô Quốc Quân,211,4,520000,0,2080000,1144000,140000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1332,2025-08-02,Q3-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Trịnh Hoàng Thảo,35,1,190000,0,190000,91000,14000,4.4,Hoàn trả,Khách hài lòng tốc độ phục vụ
+KATI12-1333,2025-09-24,Q3-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Đặng Mai Đạt,222,4,680000,0,2720000,1578000,111000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1334,2025-10-14,Q4-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Phan Khánh Hà,216,3,350000,50000,1000000,672000,119000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1335,2025-11-21,Q4-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Lý Gia Tuấn,146,2,520000,0,1040000,572000,77000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1336,2025-12-15,Q4-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Đinh Gia Ngân,69,1,190000,20000,170000,91000,16000,5.0,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1337,2025-01-01,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Phạm Anh Huyền,58,1,680000,50000,630000,394000,55000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1338,2025-02-08,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Hồ Mai Chi,64,1,350000,0,350000,224000,14000,3.9,Đã hủy,Phản hồi giao chậm giờ cao điểm
+KATI12-1339,2025-03-25,Q1-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Hoàng Thị Hà,264,4,520000,20000,2060000,1144000,189000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1340,2025-04-07,Q2-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Đỗ Phương Tuấn,30,1,190000,0,190000,91000,17000,3.9,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+KATI12-1341,2025-05-09,Q2-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Phan Đức Chi,124,2,680000,50000,1310000,789000,130000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1342,2025-06-12,Q2-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lê Anh Châu,159,4,350000,0,1400000,896000,155000,3.9,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1343,2025-07-18,Q3-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Trần Tuấn Kiệt,33,1,520000,20000,500000,286000,59000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1344,2025-08-11,Q3-2025,Hải Phòng,Website Chính thức,Nhóm Phụ kiện & Combo,Ngô Phương Châu,101,2,190000,0,380000,182000,18000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1345,2025-09-19,Q3-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Nguyễn Văn Hà,48,1,680000,50000,630000,394000,26000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1346,2025-10-17,Q4-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Đinh Thanh Trang,44,1,350000,20000,330000,224000,29000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1347,2025-11-22,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Vũ Ngọc Hưng,36,1,520000,0,520000,286000,25000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1348,2025-12-20,Q4-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Lê Phương Đạt,74,2,190000,0,380000,182000,21000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1349,2025-01-21,Q1-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Hoàng Minh Bình,49,1,680000,0,680000,394000,52000,4.2,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+KATI12-1350,2025-02-05,Q1-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Ngô Tuấn Châu,35,1,350000,0,350000,224000,37000,4.0,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1351,2025-03-04,Q1-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Hoàng Đức Phúc,62,1,520000,0,520000,286000,36000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1352,2025-04-24,Q2-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Võ Mai Huyền,140,2,190000,50000,330000,182000,20000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1353,2025-05-24,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Đặng Văn Huyền,78,2,680000,0,1360000,789000,160000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1354,2025-06-20,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Trần Khánh Ngân,53,1,350000,0,350000,224000,30000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1355,2025-07-15,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Vũ Văn Linh,270,4,520000,0,2080000,1144000,277000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1356,2025-08-14,Q3-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trịnh Gia Phúc,72,1,190000,0,190000,91000,8000,3.7,Đã hủy,Khách hài lòng tốc độ phục vụ
+KATI12-1357,2025-09-08,Q3-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Hồ Thanh Lan,37,1,680000,0,680000,394000,34000,3.8,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+KATI12-1358,2025-10-05,Q4-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Phan Phương Hưng,133,2,350000,0,700000,448000,88000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1359,2025-11-22,Q4-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Đỗ Hoàng Hà,49,1,520000,0,520000,286000,49000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1360,2025-12-18,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hoàng Ngọc Dũng,75,1,190000,0,190000,91000,23000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1361,2025-01-17,Q1-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Nguyễn Đức Phúc,276,4,680000,0,2720000,1578000,350000,4.0,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+KATI12-1362,2025-02-05,Q1-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Trần Khánh Chi,50,1,350000,0,350000,224000,38000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1363,2025-03-08,Q1-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Đinh Văn Ngân,61,1,520000,0,520000,286000,43000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1364,2025-04-05,Q2-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trịnh Hải An,44,1,190000,20000,170000,91000,20000,5.0,Đã hủy,Khách hài lòng tốc độ phục vụ
+KATI12-1365,2025-05-18,Q2-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Đinh Hải Chi,279,4,680000,20000,2700000,1578000,192000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1366,2025-06-14,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trần Thị Chi,112,3,350000,0,1050000,672000,142000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1367,2025-07-25,Q3-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Nguyễn Hoàng Trang,129,2,520000,50000,990000,572000,52000,4.6,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1368,2025-08-25,Q3-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Phan Văn Hưng,78,2,190000,0,380000,182000,28000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+KATI12-1369,2025-09-24,Q3-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Lý Hoàng Trang,329,5,680000,0,3400000,1972000,196000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1370,2025-10-15,Q4-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Ngô Thu An,51,1,350000,0,350000,224000,32000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1371,2025-11-02,Q4-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Phạm Gia Đạt,162,4,520000,0,2080000,1144000,215000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1372,2025-12-02,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Vũ Thị Bình,105,2,190000,50000,330000,182000,29000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1373,2025-01-12,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đinh Hải Mai,35,1,680000,0,680000,394000,35000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1374,2025-02-03,Q1-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Lê Gia Yến,36,1,350000,0,350000,224000,47000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1375,2025-03-17,Q1-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Bùi Phương Huyền,136,3,520000,0,1560000,858000,141000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+KATI12-1376,2025-04-19,Q2-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Phạm Anh Phúc,133,4,190000,20000,740000,365000,53000,5.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1377,2025-05-08,Q2-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Nguyễn Bảo Mai,88,3,680000,50000,1990000,1183000,139000,3.8,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+KATI12-1378,2025-06-11,Q2-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Nguyễn Bảo Vy,102,3,350000,50000,1000000,672000,99000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+KATI12-1379,2025-07-02,Q3-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Đinh Thu Dũng,325,5,520000,0,2600000,1430000,348000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+KATI12-1380,2025-08-11,Q3-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Lê Đức Tuấn,52,1,190000,0,190000,91000,10000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ

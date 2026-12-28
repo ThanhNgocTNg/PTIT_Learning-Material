@@ -1,0 +1,25 @@
+﻿rep_or_unit_id,unit_or_rep_name,city,region,shift_group,tenure_months,sales_approach_note
+UNIT_08_01,Đội/Điểm bán Base.vn #01 (Dương Thu Tú),TP. Hồ Chí Minh,Miền Nam,Ca hành chính (08h-18h),19,Kịch bản SPIN & Upsell chuẩn
+UNIT_08_02,Đội/Điểm bán Base.vn #02 (Trần Tuấn Long),Hà Nội,Miền Bắc,Ca hành chính (08h-18h),13,Kịch bản SPIN & Upsell chuẩn
+UNIT_08_03,Đội/Điểm bán Base.vn #03 (Phạm Quốc An),Đà Nẵng,Miền Trung,Ca hành chính (08h-18h),2,Chưa tuân thủ SPIN / Tư vấn rập khuôn
+UNIT_08_04,Đội/Điểm bán Base.vn #04 (Đỗ Thu Đạt),Hải Phòng,Miền Bắc,Ca tối (18h-23h),28,Kịch bản SPIN & Upsell chuẩn
+UNIT_08_05,Đội/Điểm bán Base.vn #05 (Hoàng Phương Thảo),Cần Thơ,Miền Nam,Ca hành chính (08h-18h),27,Kịch bản SPIN & Upsell chuẩn
+UNIT_08_06,Đội/Điểm bán Base.vn #06 (Đỗ Minh Hiếu),Bình Dương,Miền Nam,Ca hành chính (08h-18h),2,Chưa tuân thủ SPIN / Tư vấn rập khuôn
+UNIT_08_07,Đội/Điểm bán Base.vn #07 (Bùi Khánh Uyên),TP. Hồ Chí Minh,Miền Nam,Ca hành chính (08h-18h),25,Kịch bản SPIN & Upsell chuẩn
+UNIT_08_08,Đội/Điểm bán Base.vn #08 (Phạm Khánh Hà),Hà Nội,Miền Bắc,Ca tối (18h-23h),9,Kịch bản SPIN & Upsell chuẩn
+UNIT_08_09,Đội/Điểm bán Base.vn #09 (Vũ Ngọc Vy),Đà Nẵng,Miền Trung,Ca hành chính (08h-18h),3,Chưa tuân thủ SPIN / Tư vấn rập khuôn
+UNIT_08_10,Đội/Điểm bán Base.vn #10 (Trần Đức Đạt),Hải Phòng,Miền Bắc,Ca hành chính (08h-18h),12,Kịch bản SPIN & Upsell chuẩn
+UNIT_08_11,Đội/Điểm bán Base.vn #11 (Huỳnh Gia Sơn),Cần Thơ,Miền Nam,Ca hành chính (08h-18h),32,Kịch bản SPIN & Upsell chuẩn
+UNIT_08_12,Đội/Điểm bán Base.vn #12 (Bùi Quốc Trang),Bình Dương,Miền Nam,Ca tối (18h-23h),2,Chưa tuân thủ SPIN / Tư vấn rập khuôn
+UNIT_08_13,Đội/Điểm bán Base.vn #13 (Hoàng Thị Hà),TP. Hồ Chí Minh,Miền Nam,Ca hành chính (08h-18h),10,Kịch bản SPIN & Upsell chuẩn
+UNIT_08_14,Đội/Điểm bán Base.vn #14 (Vũ Quốc Trang),Hà Nội,Miền Bắc,Ca hành chính (08h-18h),35,Kịch bản SPIN & Upsell chuẩn
+UNIT_08_15,Đội/Điểm bán Base.vn #15 (Phan Phương Trang),Đà Nẵng,Miền Trung,Ca hành chính (08h-18h),4,Chưa tuân thủ SPIN / Tư vấn rập khuôn
+UNIT_08_16,Đội/Điểm bán Base.vn #16 (Đặng Minh Hải),Hải Phòng,Miền Bắc,Ca tối (18h-23h),26,Kịch bản SPIN & Upsell chuẩn
+UNIT_08_17,Đội/Điểm bán Base.vn #17 (Hoàng Thu Ngân),Cần Thơ,Miền Nam,Ca hành chính (08h-18h),24,Kịch bản SPIN & Upsell chuẩn
+UNIT_08_18,Đội/Điểm bán Base.vn #18 (Đỗ Khánh Hải),Bình Dương,Miền Nam,Ca hành chính (08h-18h),4,Chưa tuân thủ SPIN / Tư vấn rập khuôn
+UNIT_08_19,Đội/Điểm bán Base.vn #19 (Dương Gia Ngân),TP. Hồ Chí Minh,Miền Nam,Ca hành chính (08h-18h),17,Kịch bản SPIN & Upsell chuẩn
+UNIT_08_20,Đội/Điểm bán Base.vn #20 (Huỳnh Khánh Đạt),Hà Nội,Miền Bắc,Ca tối (18h-23h),36,Kịch bản SPIN & Upsell chuẩn
+UNIT_08_21,Đội/Điểm bán Base.vn #21 (Phạm Hoàng Thảo),Đà Nẵng,Miền Trung,Ca hành chính (08h-18h),5,Chưa tuân thủ SPIN / Tư vấn rập khuôn
+UNIT_08_22,Đội/Điểm bán Base.vn #22 (Đặng Gia Sơn),Hải Phòng,Miền Bắc,Ca hành chính (08h-18h),29,Kịch bản SPIN & Upsell chuẩn
+UNIT_08_23,Đội/Điểm bán Base.vn #23 (Huỳnh Bảo Hương),Cần Thơ,Miền Nam,Ca hành chính (08h-18h),14,Kịch bản SPIN & Upsell chuẩn
+UNIT_08_24,Đội/Điểm bán Base.vn #24 (Dương Khánh Uyên),Bình Dương,Miền Nam,Ca tối (18h-23h),3,Chưa tuân thủ SPIN / Tư vấn rập khuôn

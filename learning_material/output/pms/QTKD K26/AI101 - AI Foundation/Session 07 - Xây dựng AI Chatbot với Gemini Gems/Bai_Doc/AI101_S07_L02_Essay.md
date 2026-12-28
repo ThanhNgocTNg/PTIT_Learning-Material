@@ -1,0 +1,15 @@
+# Câu hỏi bài đọc: Lesson 2 - Xây dựng Knowledge Base cho Chatbot
+
+## Danh sách câu hỏi tự luận
+
+### Câu 1: Ảnh hưởng của tài liệu nháp chưa làm sạch tới cơ chế truy xuất RAG của Chatbot
+**Câu hỏi:** Tại Aurelia Jewelry, tệp nháp ban đầu `aurelia_raw_uncleaned_policy_drafts.md` vẫn còn lưu thông báo ưu đãi mùa lễ hội năm 2023 (+5% tỷ lệ thu đổi vàng tây 18K) nằm chung với bảng quy chế năm 2026, đồng thời còn sót dòng ghi chú mật khẩu nội bộ ở cuối tệp. Dựa trên cơ chế truy xuất RAG (Lewis et al., 2020; Gao et al., 2023), điều này gây ra những rủi ro gì khi đính kèm trực tiếp vào mục `Knowledge`?
+**Câu trả lời:** Trong cơ chế RAG, hệ thống chia tệp `Knowledge` thành các đoạn văn bản nhỏ và tìm những đoạn có từ khóa tương đồng với câu hỏi của khách để ghép vào ngữ cảnh sinh câu trả lời. Khi cả đoạn thông báo hết hạn năm 2023 lẫn đoạn quy chế hiện hành năm 2026 đều chứa cụm từ *"tỷ lệ thu đổi vàng tây 18K"*, bộ truy xuất rất dễ lấy nhầm hoặc trộn lẫn cả hai đoạn khiến Chatbot báo sai tỷ lệ thu mua thực tế cho khách hàng. Nghiêm trọng hơn, các dòng ghi chú mật khẩu quầy giao dịch và SĐT cá nhân còn sót trong tệp `Knowledge` có nguy cơ bị mô hình trích xuất lộ ra ngoài khi gặp câu hỏi dò tìm thông tin nội bộ.
+
+### Câu 2: Tiêu chuẩn "3 Không – 3 Có" khi chuẩn hóa tệp `Knowledge Base`
+**Câu hỏi:** Trước khi tải tệp `Aurelia_Clean_Policy_KB_v2.md` lên mục `Knowledge` của Gemini Gems, bạn `Operations Intern` cần rà soát tài liệu theo bộ tiêu chuẩn đối xứng "3 Không – 3 Có" gồm những nội dung cụ thể nào?
+**Câu trả lời:** Bộ tiêu chuẩn "3 Không" bắt buộc loại bỏ gồm: (1) Không lưu chồng chéo các văn bản khuyến mãi cũ đã hết hiệu lực hoặc bản nháp chưa duyệt; (2) Không để sót PII và thông tin bảo mật nội bộ như mật khẩu, SĐT cá nhân, giá vốn mật; (3) Không dùng bảng gộp ô phức tạp nhiều tầng, ảnh chụp mờ hoặc chữ viết tắt tối nghĩa. Đối ứng lại, bộ tiêu chuẩn "3 Có" bắt buộc trang bị gồm: (1) Có mã định danh điều khoản rõ ràng (như `[AUR_POL_01]` đến `[AUR_POL_06]`) kèm trạng thái hiệu lực; (2) Có cấu trúc tiêu đề phân mục phẳng, mỗi dòng bảng lặp lại đủ tên dòng trang sức để cắt đoạn không mất ngữ cảnh; và (3) Có mục riêng quy định rõ danh mục ngoại lệ ngoài thẩm quyền Chatbot.
+
+### Câu 3: Kết hợp Bám sát tài liệu nguồn (`Grounding`) với Trích dẫn mã nguồn (`Attribution`) và quản lý tệp trên Gem
+**Câu hỏi:** Sau khi đã biên tập xong tệp `Aurelia_Clean_Policy_KB_v2.md`, vì sao bạn `QA Intern` phải nhấn dấu `X` gỡ hẳn tệp nháp cũ ra khỏi mục `Knowledge` của Gem và bổ sung thêm quy tắc `Attribution` vào Khối 3 của `Instructions`?
+**Câu trả lời:** Nếu chỉ tải thêm tệp `v2.0` mà không nhấn dấu `X` gỡ tệp nháp `v1.0` cũ khỏi mục `Knowledge`, cả hai tệp sẽ cùng tồn tại song song trong kho truy xuất của Gem, khiến xung đột số liệu năm 2023 và năm 2026 vẫn tiếp diễn. Đồng thời, việc bổ sung quy tắc `Grounding & Attribution` vào Khối 3 của `Instructions` (bắt buộc mọi tỷ lệ thu đổi, bảo hành phải lấy từ tệp `Knowledge` kèm ghi rõ mã điều khoản như `[AUR_POL_02]`, và báo chưa quy định qua chat nếu ngoài tài liệu) giúp khóa chặt mô hình không tự suy diễn ngoại lai và giúp đội ngũ QA kiểm tra nhanh nguồn gốc từng câu trả lời.

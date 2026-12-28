@@ -1,0 +1,85 @@
+# Bài tập về nhà: Milestone 1 - Thống kê mô tả và đo lường phân bổ doanh thu chuỗi cửa hàng Phúc Long
+
+## 1. Mục tiêu bài tập
+- Vận dụng kiến thức về Milestone 1 - Thống kê mô tả và đo lường phân bổ doanh thu chuỗi cửa hàng Phúc Long vào giải quyết bài toán kinh doanh cụ thể tại Chuỗi Cà phê và Trà Phúc Long (Phúc Long Coffee & Tea).
+- Rèn luyện kỹ năng phối hợp công cụ phân tích dữ liệu cùng AI Agent nhằm tự động hóa quy trình tác nghiệp và đảm bảo tính chính xác của số liệu.
+- Hoàn thành đầy đủ các yêu cầu kỹ thuật và xuất bản sản phẩm phân tích đạt chuẩn trong thời gian tối đa 45 phút.
+
+## 2. Bối cảnh nghiệp vụ
+Tại Chuỗi Cà phê và Trà Phúc Long (Phúc Long Coffee & Tea), bộ phận Phân tích Dữ liệu và Hỗ trợ Ra quyết định đang triển khai giai đoạn nâng cao năng lực quản trị thông minh. Với quy mô vận hành lớn và khối lượng dữ liệu phát sinh liên tục hàng ngày, đội ngũ chuyên viên cần xây dựng quy trình phân tích chuẩn mực, có khả năng tự động hóa cao và hạn chế tối đa sai sót do thao tác thủ công. Trong bài tập này, sinh viên đóng vai trò là Chuyên viên Phân tích Dữ liệu (Data Analyst) phụ trách xử lý tập dữ liệu nghiệp vụ thực tế, áp dụng các nguyên tắc phân tích khoa học để đưa ra các nhận định sắc bén và khuyến nghị hành động thiết thực cho ban quản lý.
+
+## 3. Dữ liệu đầu vào
+- **Thư mục Dataset Google Drive (Session 04):** [Mở thư mục Datasets trên Google Drive](https://drive.google.com/drive/folders/1A8q0kZvDy_JFJ7-N-Q7TRAGmzvgpEzc0)
+- **Tệp dữ liệu sử dụng (Truy cập trực tiếp Google Sheets hoặc tải CSV):**
+  - **`phuclong_pos_orders.csv`** *(460 dòng, 12 cột)*: [Mở bằng Google Sheets](https://docs.google.com/spreadsheets/d/120JGls_onrGAqn4Rk0hEvb1ly-DmrLbRzP0VMMiSU9Y/edit) | [Tải tệp CSV gốc](https://drive.google.com/file/d/1dWMWpHYerOHPlj5SpscOFw4Z_0DL3gdg/view)
+  - **`phuclong_menu_items.csv`** *(35 dòng, 6 cột)*: [Mở bằng Google Sheets](https://docs.google.com/spreadsheets/d/14Dovz963429Iicov1vYTYsLzscl1pKWgiw6h7iah7yg/edit) | [Tải tệp CSV gốc](https://drive.google.com/file/d/1Chl22qr1Jqn5tLs4sIPrfDUxW5Dus6hZ/view)
+- **Từ điển dữ liệu & Quy tắc nghiệp vụ:** [Xem DATA_DICTIONARY.md trên Google Drive](https://drive.google.com/file/d/1HR_ANpp76mB_GJ8hJQ3Tjs5R_UUvnbrB/view)
+
+#### Bảng 3.1: Trích xuất mẫu dữ liệu `phuclong_pos_orders.csv` (5/460 dòng đầu)
+| Order_Code | Store_Code | Store_Format | Order_Channel | Order_Date | Hour_Of_Day | SKU | Quantity |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| PL_ORD_10001 | PL_STR_13 | Kiosk_Express | Dine_In | 2024-10-21 | 11 | SKU_PL_16 | 1 |
+| PL_ORD_10002 | PL_STR_15 | Kiosk_Express | Dine_In | 2024-10-02 | 19 | SKU_PL_19 | 1 |
+| PL_ORD_10003 | PL_STR_07 | Kiosk_Express | GrabFood | 2024-10-26 | 9 | SKU_PL_02 | 1 |
+| PL_ORD_10004 | PL_STR_08 | Kiosk_Express | Dine_In | 2024-10-18 | 12 | SKU_PL_21 | 2 |
+| PL_ORD_10005 | PL_STR_14 | Street_Front | Dine_In | 2024-10-28 | 12 | SKU_PL_20 | 2 |
+
+#### Bảng 3.2: Trích xuất mẫu dữ liệu `phuclong_menu_items.csv` (5/35 dòng đầu)
+| SKU | Item_Name | Category | Base_Cost | Selling_Price | Margin_Pct |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| SKU_PL_01 | Tra Sua Phuc Long | Tra Sua | 12,000 | 45,000 | 73.33 |
+| SKU_PL_02 | Tra Dao Cam Sa | Tra Trai Cay | 11,000 | 50,000 | 78 |
+| SKU_PL_03 | Tra Vai Sen | Tra Trai Cay | 11,500 | 50,000 | 77 |
+| SKU_PL_04 | Tra Oolong Sua | Tra Sua | 13,000 | 48,000 | 72.92 |
+| SKU_PL_05 | Tra Lai Dac Biet | Tra Nguyen Ban | 8,000 | 35,000 | 77.14 |
+
+#### Chỉ số đối soát dữ liệu chuẩn (Control Totals):
+- **Tệp `phuclong_pos_orders.csv` (460 đơn):**
+  - Tổng doanh thu thuần (`SUM(Net_Amount)`): **31,823,000 VNĐ**
+  - Tổng sản lượng món bán (`SUM(Quantity)`): **683 sản phẩm**
+  - Tỷ lệ đơn giao hàng qua ứng dụng (`GrabFood` / `ShopeeFood`): **47.4%**
+  - Món Best-seller đóng góp doanh thu lớn nhất: Trà Sữa Phúc Long (`SKU_PL_01`) và Trà Đào Cam Sả (`SKU_PL_02`).
+- **Tệp `phuclong_customer_ratings.csv` (460 phiếu đánh giá):**
+  - Điểm hài lòng trung bình toàn chuỗi (`MEAN(Customer_Rating)`): **4.40 / 5.0 điểm**
+  - Thời gian chờ trung bình (`MEAN(Prep_Wait_Minutes)`): **12.47 phút**
+  - Tỷ lệ đơn hàng đạt đánh giá tích cực (`Customer_Rating >= 4.0`): **89.3%**
+
+*Quy tắc bắt buộc: Sinh viên tải dữ liệu từ liên kết Google Drive / Google Sheets ở trên và thực thi 100% phép tính thống kê, lọc chuẩn hóa qua Python Sandbox trong Google Antigravity, tuyệt đối không tính nhẩm hoặc để mô hình ngôn ngữ tự suy diễn số liệu.*
+
+## 4. Nhiệm vụ thực hành chi tiết
+- **Nhiệm vụ 1: Tiếp nhận và tiền kiểm tra dữ liệu (10 phút)**
+  - Tải tệp dữ liệu vào không gian làm việc của AI Agent.
+  - Kiểm tra số lượng dòng, số lượng cột và đối chiếu kiểu dữ liệu của từng trường với tài liệu đặc tả.
+  - Phát hiện các bất thường ban đầu (nếu có) như giá trị bị thiếu, định dạng không đồng nhất hoặc các bản ghi ngoại lai.
+- **Nhiệm vụ 2: Thực thi quy trình phân tích trọng tâm theo Milestone (25 phút)**
+  - Áp dụng các phương pháp và công cụ chuyên môn phù hợp để giải quyết yêu cầu kỹ thuật của bài toán: Tính toán các chỉ số thống kê mô tả (Mean, Median, Mode, Std, IQR) cho doanh thu và số lượng ly theo từng cửa hàng Phúc Long.
+  - Tính toán chính xác các chỉ số định lượng, đối soát tổng số liệu và xây dựng các bảng biểu hoặc biểu đồ minh họa rõ ràng.
+  - Phân tích nguyên nhân đằng sau các diễn biến số liệu và rút ra ít nhất 02 nhận định kinh doanh then chốt.
+- **Nhiệm vụ 3: Đóng gói kết quả và đề xuất khuyến nghị quản trị (10 phút)**
+  - Tổng hợp toàn bộ quá trình phân tích thành một báo cáo súc tích, tuân thủ nguyên tắc trình bày mạch lạc và hướng tới đối tượng người đọc.
+  - Đưa ra khuyến nghị hành động cụ thể cho ban điều hành Chuỗi Cà phê và Trà Phúc Long (Phúc Long Coffee & Tea), nêu rõ thứ tự ưu tiên, nguồn lực cần thiết và tác động tài chính kỳ vọng.
+
+## 5. Yêu cầu sản phẩm bàn giao
+- Tệp báo cáo kết quả thực hành định dạng Markdown hoặc PDF có cấu trúc hoàn chỉnh gồm 3 phần: (1) Tóm tắt phương pháp và kết quả tính toán, (2) Nhận định chuyên sâu kèm minh chứng số liệu, (3) Khuyến nghị hành động.
+- Bảng tóm tắt chỉ số phân bổ thống kê doanh thu và phân vị giá trị đơn hàng.
+- Ảnh chụp màn hình minh chứng các bước phối hợp thao tác cùng AI Agent trong quá trình thực hiện nhiệm vụ.
+
+## 6. Hướng dẫn nộp bài
+- Sinh viên đóng gói toàn bộ sản phẩm bàn giao vào một thư mục đặt tên theo định dạng chuẩn: `DA301_S04_BTVN_M1_BT1_[MãSinhViên]`.
+- Nén thư mục thành tệp định dạng `.zip` và tải lên đúng vị trí quy định trên cổng hệ thống học tập LMS trước hạn chót được thông báo.
+- Đảm bảo quyền truy cập tệp ở chế độ công khai để giảng viên và trợ giảng có thể tải về chấm điểm thuận tiện.
+
+## 7. Tiêu chí đánh giá sản phẩm (Rubric)
+- Tiêu chí 1 - Mức độ hoàn thành quy trình kỹ thuật và độ chính xác số liệu (Đánh giá tối đa 4.0 điểm):
+  - Tiếp nhận và xử lý đầy đủ các trường dữ liệu theo đúng yêu cầu đề bài (1.0 điểm).
+  - Kết quả tính toán các chỉ số thống kê, bảng số liệu và biểu đồ hoàn toàn chính xác, không có sai số số học (2.0 điểm).
+  - Thao tác công cụ mượt mà, lưu vết đầy đủ các bước thực hiện trong báo cáo (1.0 điểm).
+- Tiêu chí 2 - Độ sâu sắc của nhận định kinh doanh và chất lượng khuyến nghị (Đánh giá tối đa 4.0 điểm):
+  - Nhận định chỉ ra đúng bản chất nguyên nhân, dựa trên bằng chứng dữ liệu xác thực, không suy diễn cảm tính (2.0 điểm).
+  - Đề xuất được giải pháp hành động khả thi, phù hợp với bối cảnh kinh doanh thực tế của doanh nghiệp (2.0 điểm).
+- Tiêu chí 3 - Kỹ năng trình bày và tính chuyên nghiệp của hồ sơ nộp bài (Đánh giá tối đa 2.0 điểm):
+  - Báo cáo có bố cục mạch lạc, văn phong chuẩn mực kinh doanh, không lỗi chính tả (1.0 điểm).
+  - Đặt tên tệp đúng quy cách, đóng gói sản phẩm ngăn nắp và nộp bài đúng hạn quy định (1.0 điểm).
+
+---
+*Ghi chú: Dữ liệu giả định phục vụ mục đích học tập và thực hành phân tích kinh doanh cùng AI Agent.*

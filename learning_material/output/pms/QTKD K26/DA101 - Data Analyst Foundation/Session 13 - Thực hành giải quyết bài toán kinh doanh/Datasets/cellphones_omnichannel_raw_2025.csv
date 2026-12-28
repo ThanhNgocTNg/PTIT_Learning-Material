@@ -1,0 +1,625 @@
+﻿Order_ID,Order_Date_Raw,Region_Raw,Channel_Raw,Category_SKU_Combo,Customer_Segment,Quantity,Unit_Price_Raw,COGS_VND,Marketing_Cost_VND,Warranty_Attach,Order_Status_Raw
+CPS25-6466,2025-03-27,HN,Sàn TMĐT,Smartphone-IP16,Khách cá nhân,1,"22,500,000 VND",18112000,1583000,Yes,Hoàn thành
+CPS25-6559,01-01-2025,TP.HCM,Shopee,Tablet-IPAD,Sinh viên - Văn phòng,2, 13.500.000 VNĐ ,21870000,1659000,No,Hoàn thành
+CPS25-6415,09/04/2025,HN,Online,Smartphone-IP16,Khách cá nhân,1,22500000,19125000,2129000,No,Hoàn thành
+CPS25-6433, 04-09-2025 ,TP.HCM,Online,Smartphone-S25,Khách cá nhân,1,19800000,16632000,1773000,No,Đã hủy
+CPS25-6284,2025-02-09,Đà Nẵng,Cửa hàng trực tiếp,Smartphone-IP16,Khách cá nhân,1,"22,500,000 VND",19125000,792000,No,Hoàn thành
+CPS25-6045, 10/05/2025 ,TP.HCM,Cua hang,Smartphone-IP16,Khách cá nhân,1,22.500.000đ,18112000,697000,Yes,Hoàn thành
+CPS25-6489, 2025-02-08 ,HN,Website & Online,Smartphone-S25,Sinh viên - Văn phòng,1,19.800.000đ,16632000,1044000,No,Hoàn thành
+CPS25-6120,02-25-2025,TP.HCM,Shopee,Smartphone-IP16,Sinh viên - Văn phòng,2,22.500.000 đ,38250000,3101000,No,Đã hủy
+CPS25-6482, 28/02/2025 ,Hà Nội,Shopee,Smartphone-IP16,Sinh viên - Văn phòng,2,22.500.000đ,38250000,3064000,No,Hoàn thành
+CPS25-6198,2025-06-24,TP.HCM,Sàn TMĐT,Smartphone-S25,Khách cá nhân,1,19.800.000đ,16632000,1153000,No,Hoàn thành
+CPS25-6235, 05-20-2025 ,HN,Shopee,PhuKien-SAC,Khách cá nhân,1,890.000đ,481000,59000,No,Hoàn thành
+CPS25-6303,2025-01-01,Đà Nẵng,Shopee,Smartphone-S25,Khách Smember,1,19.800.000đ,16632000,1266000,No,Hoàn thành
+CPS25-6327,07/06/2025,HCM,Cua hang,PhuKien-TAINGHE,Khách cá nhân,1,"1,650,000 VND",883000,46000,Yes,Hoàn thành
+CPS25-6437,04/04/2025,Đà Nẵng,Online,Laptop-MACM3,Sinh viên - Văn phòng,1, 27.900.000 VNĐ ,23157000,2174000,No,Hoàn thành
+CPS25-6458,03-21-2025,TP.HCM,Online,Smartphone-IP16,Sinh viên - Văn phòng,1,22.500.000 đ,19125000,1406000,No,Hoàn thành
+CPS25-6587,2025-02-09,TP.HCM,Cua hang,PhuKien-TAINGHE,Sinh viên - Văn phòng,1,"1,650,000 VND",883000,38000,Yes,Hoàn thành
+CPS25-6095, 08/05/2025 ,Hà Nội,Cửa hàng trực tiếp,PhuKien-TAINGHE,Khách Smember,1, 1.650.000 VNĐ ,957000,59000,No,Hoàn thành
+CPS25-6054, 01-22-2025 ,Đà Nẵng,Online,Smartphone-S25,Khách Smember,1,19.800.000 đ,16632000,1242000,No,Hoàn thành
+CPS25-6226, 05-05-2025 ,Đà Nẵng,Online,Laptop-ASUSVIVO,Khách Smember,2,15.900.000 đ,24645000,2472000,Yes,Hoàn thành
+CPS25-6507, 2025-03-20 ,HN,Online,Smartphone-IP16,Sinh viên - Văn phòng,1, 22.500.000 VNĐ ,18112000,1477000,Yes,Đã hủy
+CPS25-6521,05-18-2025,DN,Sàn TMĐT,Laptop-MACM3,Khách Smember,2,"27,900,000 VND",46314000,3100000,No,Hoàn thành
+CPS25-6008,05-28-2025,DN,Website & Online,Smartphone-S25,Khách cá nhân,1,19.800.000đ,16632000,1402000,No,hoàn thành
+CPS25-6497,01-24-2025,TP.HCM,Sàn TMĐT,PhuKien-SAC,Khách cá nhân,1,890.000 đ,441000,64000,Yes,hoàn thành
+CPS25-6121,16/03/2025,DN,Website & Online,Smartphone-IP16,Khách cá nhân,2,"22,500,000 VND",38250000,2319000,No,Hoàn thành
+CPS25-6579, 25/06/2025 ,HN,Cửa hàng trực tiếp,Laptop-ASUSVIVO,Khách Smember,3,15900000,36967000,1369000,Yes,Hoàn thành
+CPS25-6189,01/03/2025,TP.HCM,Shopee,Smartphone-IP16,Khách cá nhân,1,"22,500,000 VND",19125000,1502000,No,Hoàn thành
+CPS25-6003, 2025-03-17 ,Đà Nẵng,Sàn TMĐT,Smartphone-IP16,Khách cá nhân,1,22.500.000đ,19125000,1212000,No,Hoàn thành
+CPS25-6004,2025-02-09,DN,Sàn TMĐT,Laptop-MACM3,Sinh viên - Văn phòng,1,"27,900,000 VND",23157000,1966000,No,Hoàn thành
+CPS25-6349, 01/03/2025 ,TP.HCM,Sàn TMĐT,PhuKien-SAC,Sinh viên - Văn phòng,3, 890.000 VNĐ ,1442000,178000,No,Hoàn thành
+CPS25-6228,05-13-2025,HCM,Cua hang,Tablet-IPAD,Khách Smember,1,13500000,10935000,426000,No,Đã hủy
+CPS25-6582, 23/04/2025 ,TP.HCM,Sàn TMĐT,Smartphone-IP16,Khách cá nhân,2,22500000,36225000,3141000,Yes,Hoàn thành
+CPS25-6516,11/02/2025,Hà Nội,Shopee,PhuKien-SAC,Sinh viên - Văn phòng,1,890.000 đ,441000,61000,Yes,Hoàn thành
+CPS25-6574, 2025-04-11 ,HN,Cua hang,Smartphone-IP16,Khách cá nhân,1,22.500.000đ,18112000,737000,Yes,Hoàn thành
+CPS25-6531,01-10-2025,Hà Nội,Cửa hàng trực tiếp,Laptop-ASUSVIVO,Khách cá nhân,1,"15,900,000 VND",12322000,586000,Yes,Hoàn thành
+CPS25-6459, 2025-03-01 ,DN,Sàn TMĐT,PhuKien-SAC,Khách cá nhân,1,"890,000 VND",481000,59000,No,Đã hủy
+CPS25-6435,04-09-2025,HN,Cua hang,Laptop-MACM3,Khách Smember,1,27900000,21901000,1024000,Yes,Hoàn thành
+CPS25-6096,03-21-2025,Hà Nội,Cửa hàng trực tiếp,PhuKien-TAINGHE,Khách Smember,1, 1.650.000 VNĐ ,883000,50000,Yes,Hoàn thành
+CPS25-6021,13/06/2025,TP.HCM,Online,PhuKien-TAINGHE,Khách Smember,2,"1,650,000 VND",1765000,310000,Yes,Hoàn thành
+CPS25-6511, 2025-04-12 ,Đà Nẵng,Shopee,Tablet-IPAD,Khách Smember,1,"13,500,000 VND",10935000,872000,No,Hoàn thành
+CPS25-6417, 02-27-2025 ,HN,Online,PhuKien-SAC,Sinh viên - Văn phòng,1, 890.000 VNĐ ,441000,60000,Yes,hoàn thành
+CPS25-6569,26/03/2025,DN,Cua hang,Laptop-MACM3,Sinh viên - Văn phòng,1,27.900.000đ,23157000,911000,No,Đã hủy
+CPS25-6006,2025-01-27,Hà Nội,Shopee,Smartphone-IP16,Khách Smember,1,"22,500,000 VND",18112000,1464000,Yes,Đã hủy
+CPS25-6103, 2025-05-24 ,HN,Cua hang,PhuKien-SAC,Khách cá nhân,1,890.000 đ,441000,28000,Yes,Hoàn thành
+CPS25-6419, 2025-05-28 ,Đà Nẵng,Shopee,Smartphone-S25,Khách cá nhân,1,19.800.000 đ,15741000,953000,Yes,Hoàn thành
+CPS25-6024,2025-04-13,TP.HCM,Cửa hàng trực tiếp,Smartphone-S25,Khách cá nhân,1,19800000,15741000,462000,Yes,hoàn thành
+CPS25-6108,27/03/2025,HN,Shopee,PhuKien-SAC,Sinh viên - Văn phòng,1, 890.000 VNĐ ,441000,56000,Yes,Hoàn thành
+CPS25-6547,2025-04-17,Đà Nẵng,Online,Smartphone-IP16,Sinh viên - Văn phòng,1,22500000,18112000,2042000,Yes,hoàn thành
+CPS25-6381, 2025-05-04 ,DN,Website & Online,PhuKien-SAC,Khách Smember,1,890.000đ,481000,66000,No,Hoàn thành
+CPS25-6484,28/02/2025,DN,Online,Tablet-IPAD,Khách Smember,2,13.500.000đ,21870000,1819000,No,Hoàn thành
+CPS25-6296,16/06/2025,DN,Cửa hàng trực tiếp,Smartphone-S25,Khách cá nhân,1,"19,800,000 VND",15741000,505000,Yes,Hoàn thành
+CPS25-6164,2025-03-14,TP.HCM,Online,Smartphone-IP16,Khách cá nhân,1,22.500.000đ,19125000,1431000,No,Hoàn thành
+CPS25-6492,2025-02-18,Hà Nội,Cửa hàng trực tiếp,PhuKien-TAINGHE,Khách cá nhân,2, 1.650.000 VNĐ ,1765000,118000,Yes,Đã hủy
+CPS25-6548, 04/05/2025 ,HN,Sàn TMĐT,PhuKien-SAC,Khách cá nhân,2,890.000 đ,961000,104000,No,Hoàn thành
+CPS25-6278,05/06/2025,DN,Sàn TMĐT,Laptop-MACM3,Khách cá nhân,1,27900000,23157000,1492000,No,Hoàn thành
+CPS25-6340, 06-02-2025 ,Đà Nẵng,Sàn TMĐT,Smartphone-S25,Khách cá nhân,1, 19.800.000 VNĐ ,15741000,1107000,Yes,Hoàn thành
+CPS25-6099,04-27-2025,Hà Nội,Cửa hàng trực tiếp,Laptop-MACM3,Sinh viên - Văn phòng,3,27900000,69471000,2540000,No,Đã hủy
+CPS25-6109,03-06-2025,HN,Cua hang,Laptop-MACM3,Khách Smember,2,27.900.000đ,46314000,1697000,No,hoàn thành
+CPS25-6589, 02-21-2025 ,HCM,Shopee,Tablet-IPAD,Sinh viên - Văn phòng,2,13500000,21870000,1577000,No,Đã hủy
+CPS25-6346,2025-04-25,HCM,Shopee,Smartphone-S25,Khách Smember,1, 19.800.000 VNĐ ,16632000,1384000,No,Hoàn thành
+CPS25-6012,2025-06-16,DN,Online,Smartphone-IP16,Khách Smember,3,22.500.000 đ,54337000,5565000,Yes,Hoàn thành
+CPS25-6261, 06-11-2025 ,TP.HCM,Cua hang,Smartphone-IP16,Khách Smember,1,"22,500,000 VND",19125000,622000,No,Hoàn thành
+CPS25-6267,2025-02-21,DN,Online,Smartphone-IP16,Khách cá nhân,1,22.500.000đ,18112000,1481000,Yes,Hoàn thành
+CPS25-6365,04-20-2025,HCM,Sàn TMĐT,PhuKien-TAINGHE,Khách cá nhân,1,1.650.000 đ,957000,108000,No,Hoàn thành
+CPS25-6093,08/04/2025,Hà Nội,Sàn TMĐT,Tablet-IPAD,Khách cá nhân,1, 13.500.000 VNĐ ,10935000,694000,No,Hoàn thành
+CPS25-6239,06-01-2025,HN,Shopee,PhuKien-SAC,Sinh viên - Văn phòng,1,890000,481000,46000,No,Hoàn thành
+CPS25-6023, 2025-04-28 ,HCM,Sàn TMĐT,PhuKien-SAC,Khách Smember,2, 890.000 VNĐ ,961000,126000,No,Hoàn thành
+CPS25-6517,03-04-2025,TP.HCM,Cửa hàng trực tiếp,Laptop-MACM3,Khách cá nhân,1,"27,900,000 VND",21901000,627000,Yes,Hoàn thành
+CPS25-6344,04-15-2025,Đà Nẵng,Sàn TMĐT,Smartphone-S25,Khách cá nhân,1, 19.800.000 VNĐ ,16632000,1221000,No,Hoàn thành
+CPS25-6550,05-21-2025,TP.HCM,Website & Online,Smartphone-IP16,Sinh viên - Văn phòng,1,22500000,19125000,2021000,No,Hoàn thành
+CPS25-6593,2025-02-22,Hà Nội,Website & Online,Laptop-MACM3,Khách cá nhân,3,"27,900,000 VND",65704000,5464000,Yes,Hoàn thành
+CPS25-6302, 2025-04-03 ,TP.HCM,Sàn TMĐT,Smartphone-S25,Khách Smember,1, 19.800.000 VNĐ ,15741000,983000,Yes,Hoàn thành
+CPS25-6020,19/01/2025,Đà Nẵng,Cửa hàng trực tiếp,Laptop-MACM3,Khách cá nhân,2,"27,900,000 VND",46314000,1609000,No,Hoàn thành
+CPS25-6152,2025-01-06,Hà Nội,Shopee,Smartphone-IP16,Sinh viên - Văn phòng,1,"22,500,000 VND",19125000,1199000,No,Hoàn thành
+CPS25-6415,09/04/2025,HN,Online,Smartphone-IP16,Khách cá nhân,1,22500000,19125000,2129000,No,Hoàn thành
+CPS25-6236,21/06/2025,DN,Online,Smartphone-IP16,Khách Smember,2,22.500.000đ,36225000,3109000,Yes,Hoàn thành
+CPS25-6181, 2025-04-01 ,Đà Nẵng,Website & Online,Smartphone-S25,Khách cá nhân,3, 19.800.000 VNĐ ,49896000,4382000,No,Hoàn thành
+CPS25-6336,04-08-2025,Hà Nội,Cua hang,Smartphone-IP16,Khách Smember,2,22.500.000 đ,36225000,1311000,Yes,Đã hủy
+CPS25-6117,2025-04-06,HCM,Sàn TMĐT,Smartphone-IP16,Khách cá nhân,2,22500000,36225000,2818000,Yes,Hoàn thành
+CPS25-6583,2025-06-17,Hà Nội,Cua hang,Smartphone-IP16,Khách Smember,1,22.500.000 đ,18112000,653000,Yes,Hoàn thành
+CPS25-6272,2025-02-08,HN,Online,Smartphone-IP16,Khách Smember,1,22.500.000đ,19125000,1187000,No,Hoàn thành
+CPS25-6319,01-04-2025,HCM,Website & Online,Tablet-IPAD,Sinh viên - Văn phòng,-2,13.500.000đ,10935000,786000,No,Hoàn thành
+CPS25-6153, 01-01-2025 ,TP.HCM,Shopee,Smartphone-S25,Khách Smember,2,19.800.000 đ,33264000,2340000,No,Hoàn thành
+CPS25-6275, 10/05/2025 ,HCM,Online,Tablet-IPAD,Khách cá nhân,1,"13,500,000 VND",10935000,1023000,No,Hoàn thành
+CPS25-6562, 01-09-2025 ,Đà Nẵng,Cua hang,PhuKien-SAC,Sinh viên - Văn phòng,2,890000,881000,63000,Yes,Hoàn thành
+CPS25-6024,2025-04-13,TP.HCM,Cửa hàng trực tiếp,Smartphone-S25,Khách cá nhân,1,19800000,15741000,462000,Yes,hoàn thành
+CPS25-6196,2025-03-07,DN,Sàn TMĐT,Smartphone-S25,Khách Smember,2,"19,800,000 VND",31482000,2037000,Yes,Hoàn thành
+CPS25-6363, 2025-02-21 ,HCM,Cửa hàng trực tiếp,Tablet-IPAD,Khách Smember,1,13.500.000đ,10328000,335000,Yes,Hoàn thành
+CPS25-6427,2025-06-06,HCM,Website & Online,PhuKien-SAC,Sinh viên - Văn phòng,1,"890,000 VND",481000,71000,No,Hoàn thành
+CPS25-6212,04-17-2025,TP.HCM,Online,Smartphone-S25,Khách cá nhân,2,19.800.000đ,33264000,3087000,No,Hoàn thành
+CPS25-6320,08/05/2025,HN,Cửa hàng trực tiếp,Tablet-IPAD,Sinh viên - Văn phòng,2, 13.500.000 VNĐ ,20655000,765000,Yes,hoàn thành
+CPS25-6215,2025-06-18,TP.HCM,Cua hang,Smartphone-IP16,Khách Smember,1,"22,500,000 VND",19125000,734000,No,Đã hủy
+CPS25-6143, 05/05/2025 ,Hà Nội,Sàn TMĐT,Smartphone-S25,Khách cá nhân,1,"19,800,000 VND",16632000,1011000,No,hoàn thành
+CPS25-6035, 05-11-2025 ,HN,Shopee,Laptop-ASUSVIVO,Khách cá nhân,1, 15.900.000 VNĐ ,13038000,1127000,No,Hoàn thành
+CPS25-6288,05-09-2025,DN,Cửa hàng trực tiếp,Smartphone-S25,Khách cá nhân,3,19.800.000đ,49896000,1757000,No,hoàn thành
+CPS25-6568,06-24-2025,TP.HCM,Website & Online,Laptop-ASUSVIVO,Khách Smember,1,15.900.000đ,13038000,1157000,No,Hoàn thành
+CPS25-6379, 03-19-2025 ,HCM,Online,Smartphone-IP16,Khách cá nhân,1,22.500.000đ,19125000,1430000,No,hoàn thành
+CPS25-6570,24/02/2025,HN,Website & Online,Smartphone-IP16,Khách cá nhân,1, 22.500.000 VNĐ ,19125000,1505000,No,hoàn thành
+CPS25-6394, 01-05-2025 ,DN,Cửa hàng trực tiếp,PhuKien-SAC,Khách Smember,1,890.000 đ,441000,21000,Yes,hoàn thành
+CPS25-6147,2025-02-04,Đà Nẵng,Shopee,Laptop-ASUSVIVO,Khách cá nhân,2,"15,900,000 VND",26076000,1529000,No,hoàn thành
+CPS25-6398,2025-03-23,Hà Nội,Cửa hàng trực tiếp,PhuKien-SAC,Khách Smember,1,890000,441000,20000,Yes,Hoàn thành
+CPS25-6241,22/02/2025,DN,Sàn TMĐT,Tablet-IPAD,Khách cá nhân,1,13.500.000 đ,10935000,937000,No,Đã hủy
+CPS25-6218,04-21-2025,HN,Shopee,Laptop-ASUSVIVO,Khách cá nhân,1, 15.900.000 VNĐ ,12322000,1041000,Yes,Hoàn thành
+CPS25-6436, 04-04-2025 ,HN,Online,Smartphone-IP16,Khách cá nhân,1,22500000,19125000,1909000,No,Hoàn thành
+CPS25-6209, 16/05/2025 ,Đà Nẵng,Cua hang,Smartphone-S25,Khách Smember,1, 19.800.000 VNĐ ,15741000,563000,Yes,Đã hủy
+CPS25-6028,15/06/2025,TP.HCM,Cửa hàng trực tiếp,Tablet-IPAD,Khách Smember,1,13.500.000 đ,10328000,340000,Yes,hoàn thành
+CPS25-6431,2025-06-26,HN,Shopee,Smartphone-IP16,Khách cá nhân,2,22.500.000đ,38250000,3153000,No,Hoàn thành
+CPS25-6078,06-16-2025,Đà Nẵng,Online,Smartphone-IP16,Sinh viên - Văn phòng,1, 22.500.000 VNĐ ,19125000,1544000,No,Hoàn thành
+CPS25-6560,03-03-2025,TP.HCM,Website & Online,Smartphone-IP16,Sinh viên - Văn phòng,3,"22,500,000 VND",54337000,4332000,Yes,Hoàn thành
+CPS25-6047,26/05/2025,HCM,Shopee,Smartphone-IP16,Khách cá nhân,1,22.500.000 đ,19125000,1119000,No,Hoàn thành
+CPS25-6551,17/06/2025,Đà Nẵng,Online,Tablet-IPAD,Khách Smember,1,13.500.000 đ,10328000,1064000,Yes,Hoàn thành
+CPS25-6185, 01-23-2025 ,TP.HCM,Sàn TMĐT,Laptop-MACM3,Khách cá nhân,1, 27.900.000 VNĐ ,23157000,1518000,No,Hoàn thành
+CPS25-6233,2025-05-02,Hà Nội,Cửa hàng trực tiếp,Smartphone-IP16,Khách Smember,2,"22,500,000 VND",36225000,1140000,Yes,hoàn thành
+CPS25-6584,2025-02-19,HN,Online,Smartphone-IP16,Khách Smember,1,22.500.000 đ,19125000,1471000,No,Hoàn thành
+CPS25-6341,2025-06-04,HN,Shopee,Laptop-ASUSVIVO,Khách Smember,1, 15.900.000 VNĐ ,12322000,901000,Yes,Hoàn thành
+CPS25-6082,02-02-2025,HCM,Sàn TMĐT,Laptop-ASUSVIVO,Khách cá nhân,1,"15,900,000 VND",13038000,779000,No,Hoàn thành
+CPS25-6481,12/06/2025,DN,Cửa hàng trực tiếp,Laptop-MACM3,Khách cá nhân,2,"27,900,000 VND",46314000,1486000,No,Hoàn thành
+CPS25-6386,07/02/2025,HCM,Sàn TMĐT,Smartphone-S25,Khách cá nhân,3,"19,800,000 VND",47223000,4272000,Yes,Hoàn thành
+CPS25-6290,03-14-2025,HN,Cửa hàng trực tiếp,PhuKien-SAC,Khách cá nhân,1,890000,441000,28000,Yes,Hoàn thành
+CPS25-6230,2025-05-28,TP.HCM,Shopee,Smartphone-S25,Sinh viên - Văn phòng,1, 19.800.000 VNĐ ,16632000,1329000,No,Hoàn thành
+CPS25-6571,09/04/2025,TP.HCM,Online,PhuKien-SAC,Khách Smember,1,890.000đ,481000,80000,No,Hoàn thành
+CPS25-6265,2025-04-01,DN,Cua hang,Tablet-IPAD,Sinh viên - Văn phòng,1,13500000,10935000,349000,No,Hoàn thành
+CPS25-6452,06-26-2025,DN,Shopee,Laptop-ASUSVIVO,Khách Smember,1,15900000,13038000,1099000,No,Hoàn thành
+CPS25-6407,01-09-2025,Đà Nẵng,Website & Online,Laptop-ASUSVIVO,Sinh viên - Văn phòng,1,15900000,13038000,966000,No,Hoàn thành
+CPS25-6352,2025-06-14,HCM,Online,Smartphone-IP16,Sinh viên - Văn phòng,2, 22.500.000 VNĐ ,38250000,3577000,No,Hoàn thành
+CPS25-6194, 01/03/2025 ,DN,Cua hang,Smartphone-S25,Khách cá nhân,1,"19,800,000 VND",16632000,581000,No,hoàn thành
+CPS25-6549, 19/02/2025 ,TP.HCM,Cửa hàng trực tiếp,Laptop-MACM3,Khách Smember,1,27900000,23157000,871000,No,Đã hủy
+CPS25-6070, 01-24-2025 ,HCM,Shopee,Laptop-ASUSVIVO,Sinh viên - Văn phòng,3, 15.900.000 VNĐ ,39114000,2377000,No,Đã hủy
+CPS25-6146,2025-04-26,HN,Online,Smartphone-S25,Khách cá nhân,2,19.800.000đ,31482000,3666000,Yes,Hoàn thành
+CPS25-6567,03-16-2025,HCM,Sàn TMĐT,Smartphone-IP16,Sinh viên - Văn phòng,1,22.500.000đ,18112000,1532000,Yes,Hoàn thành
+CPS25-6331,18/06/2025,DN,Cua hang,PhuKien-SAC,Sinh viên - Văn phòng,1,890.000 đ,481000,30000,No,Hoàn thành
+CPS25-6360, 02/05/2025 ,Hà Nội,Sàn TMĐT,Smartphone-IP16,Khách Smember,3,22500000,57375000,4138000,No,Hoàn thành
+CPS25-6193,2025-04-18,Hà Nội,Cua hang,Laptop-ASUSVIVO,Khách Smember,1,15.900.000 đ,12322000,547000,Yes,Hoàn thành
+CPS25-6009,04-19-2025,HN,Website & Online,Laptop-ASUSVIVO,Khách cá nhân,1, 15.900.000 VNĐ ,13038000,1242000,No,Hoàn thành
+CPS25-6250, 2025-01-18 ,Đà Nẵng,Cua hang,Tablet-IPAD,Sinh viên - Văn phòng,2,13.500.000 đ,21870000,854000,No,Hoàn thành
+CPS25-6281, 2025-05-24 ,HCM,Cửa hàng trực tiếp,Smartphone-IP16,Khách cá nhân,3,22.500.000 đ,57375000,1580000,No,Hoàn thành
+CPS25-6316, 2025-03-26 ,TP.HCM,Sàn TMĐT,Smartphone-S25,Khách Smember,2,19800000,33264000,2224000,No,Hoàn thành
+CPS25-6530,2025-04-08,TP.HCM,Online,Laptop-ASUSVIVO,Sinh viên - Văn phòng,2,"15,900,000 VND",26076000,2932000,No,Hoàn thành
+CPS25-6166, 03-03-2025 ,Đà Nẵng,Cửa hàng trực tiếp,Laptop-MACM3,Sinh viên - Văn phòng,1,27900000,21901000,971000,Yes,Hoàn thành
+CPS25-6576, 05-24-2025 ,Hà Nội,Sàn TMĐT,Smartphone-IP16,Khách Smember,1,"22,500,000 VND",19125000,1596000,No,hoàn thành
+CPS25-6254, 04-05-2025 ,HCM,Sàn TMĐT,Smartphone-IP16,Khách Smember,2,22.500.000 đ,38250000,2892000,No,hoàn thành
+CPS25-6277,19/01/2025,HN,Sàn TMĐT,PhuKien-TAINGHE,Khách cá nhân,3,1650000,2871000,278000,No,Hoàn thành
+CPS25-6199,2025-04-12,Đà Nẵng,Shopee,Laptop-MACM3,Sinh viên - Văn phòng,2,"27,900,000 VND",46314000,3445000,No,Hoàn thành
+CPS25-6462,05-11-2025,TP.HCM,Website & Online,Laptop-ASUSVIVO,Sinh viên - Văn phòng,1, 15.900.000 VNĐ ,13038000,1095000,No,Hoàn thành
+CPS25-6094,01-22-2025,Đà Nẵng,Cửa hàng trực tiếp,Smartphone-IP16,Khách cá nhân,2,22.500.000đ,38250000,1619000,No,Đã hủy
+CPS25-6112, 2025-06-15 ,DN,Cửa hàng trực tiếp,Tablet-IPAD,Sinh viên - Văn phòng,2,13.500.000 đ,20655000,676000,Yes,Hoàn thành
+CPS25-6441, 03-25-2025 ,HCM,Cửa hàng trực tiếp,Smartphone-S25,Khách cá nhân,1, 19.800.000 VNĐ ,16632000,506000,No,hoàn thành
+CPS25-6221, 2025-04-15 ,Hà Nội,Shopee,Smartphone-IP16,Khách Smember,1, 22.500.000 VNĐ ,19125000,1484000,No,Hoàn thành
+CPS25-6086,04-22-2025,HCM,Cua hang,Laptop-MACM3,Khách cá nhân,1,27900000,23157000,948000,No,Hoàn thành
+CPS25-6204, 13/06/2025 ,DN,Cua hang,Smartphone-IP16,Khách Smember,1, 22.500.000 VNĐ ,18112000,539000,Yes,Đã hủy
+CPS25-6457,14/04/2025,TP.HCM,Website & Online,PhuKien-TAINGHE,Khách Smember,1, 1.650.000 VNĐ ,957000,113000,No,hoàn thành
+CPS25-6503,06-17-2025,Đà Nẵng,Cửa hàng trực tiếp,Smartphone-IP16,Khách cá nhân,2,22.500.000 đ,36225000,1609000,Yes,hoàn thành
+CPS25-6451,2025-03-10,DN,Online,Laptop-ASUSVIVO,Sinh viên - Văn phòng,1,15900000,13038000,967000,No,Hoàn thành
+CPS25-6262,04-23-2025,Đà Nẵng,Cửa hàng trực tiếp,PhuKien-TAINGHE,Khách cá nhân,2,1.650.000đ,1914000,114000,No,Hoàn thành
+CPS25-6536,06/05/2025,Hà Nội,Shopee,Smartphone-IP16,Khách Smember,1, 22.500.000 VNĐ ,19125000,1358000,No,Đã hủy
+CPS25-6251,2025-02-23,TP.HCM,Shopee,Laptop-ASUSVIVO,Khách Smember,1, 15.900.000 VNĐ ,13038000,1110000,No,Đã hủy
+CPS25-6376,2025-05-25,TP.HCM,Cửa hàng trực tiếp,PhuKien-SAC,Sinh viên - Văn phòng,3, 890.000 VNĐ ,1322000,74000,Yes,hoàn thành
+CPS25-6077,2025-02-13,HN,Cửa hàng trực tiếp,Tablet-IPAD,Khách Smember,2,13.500.000 đ,20655000,805000,Yes,Hoàn thành
+CPS25-6351,2025-03-23,HN,Sàn TMĐT,Smartphone-IP16,Khách Smember,1,22.500.000đ,19125000,1428000,No,Hoàn thành
+CPS25-6326,2025-02-26,HCM,Sàn TMĐT,Smartphone-IP16,Sinh viên - Văn phòng,1,22500000,19125000,1390000,No,Hoàn thành
+CPS25-6498,05/04/2025,TP.HCM,Cua hang,PhuKien-SAC,Sinh viên - Văn phòng,1,"890,000 VND",481000,21000,No,Hoàn thành
+CPS25-6440,2025-04-09,HCM,Shopee,PhuKien-SAC,Sinh viên - Văn phòng,1,890000,481000,52000,No,Hoàn thành
+CPS25-6596,22/05/2025,TP.HCM,Shopee,Smartphone-S25,Sinh viên - Văn phòng,2,"19,800,000 VND",33264000,2827000,No,hoàn thành
+CPS25-6032, 01-21-2025 ,Đà Nẵng,Sàn TMĐT,Smartphone-IP16,Khách cá nhân,1,"22,500,000 VND",19125000,1405000,No,Hoàn thành
+CPS25-6123,2025-04-14,HCM,Cua hang,Laptop-ASUSVIVO,Khách cá nhân,1,15.900.000đ,12322000,590000,Yes,Hoàn thành
+CPS25-6129,2025-01-21,Hà Nội,Online,Smartphone-IP16,Sinh viên - Văn phòng,2, 22.500.000 VNĐ ,38250000,2788000,No,Hoàn thành
+CPS25-6208,17/03/2025,Hà Nội,Cửa hàng trực tiếp,PhuKien-TAINGHE,Khách cá nhân,1,1.650.000 đ,957000,51000,No,Hoàn thành
+CPS25-6553,14/05/2025,Đà Nẵng,Online,Laptop-MACM3,Sinh viên - Văn phòng,2, 27.900.000 VNĐ ,46314000,3806000,No,Hoàn thành
+CPS25-6107, 06-22-2025 ,HN,Cua hang,Laptop-MACM3,Khách Smember,2, 27.900.000 VNĐ ,46314000,1353000,No,hoàn thành
+CPS25-6247,09/04/2025,DN,Website & Online,Tablet-IPAD,Khách Smember,2, 13.500.000 VNĐ ,21870000,2163000,No,Hoàn thành
+CPS25-6491,2025-06-03,HN,Website & Online,Smartphone-IP16,Sinh viên - Văn phòng,2, 22.500.000 VNĐ ,36225000,3168000,Yes,Hoàn thành
+CPS25-6300,2025-04-16,TP.HCM,Website & Online,Laptop-ASUSVIVO,Khách Smember,2,"15,900,000 VND",26076000,2483000,No,Hoàn thành
+CPS25-6454,2025-03-03,TP.HCM,Online,Smartphone-IP16,Sinh viên - Văn phòng,3,22.500.000 đ,54337000,4135000,Yes,Hoàn thành
+CPS25-6439, 05-13-2025 ,TP.HCM,Website & Online,Laptop-ASUSVIVO,Khách Smember,1, 15.900.000 VNĐ ,13038000,1082000,No,Hoàn thành
+CPS25-6420,07/04/2025,HN,Online,Smartphone-IP16,Khách Smember,1,22.500.000 đ,19125000,1928000,No,Hoàn thành
+CPS25-6325,05-20-2025,TP.HCM,Shopee,Tablet-IPAD,Khách Smember,1,13.500.000 đ,10935000,912000,No,hoàn thành
+CPS25-6537, 05-18-2025 ,HCM,Website & Online,PhuKien-TAINGHE,Sinh viên - Văn phòng,1, 1.650.000 VNĐ ,883000,130000,Yes,Hoàn thành
+CPS25-6219,2025-03-20,Hà Nội,Cua hang,Laptop-ASUSVIVO,Sinh viên - Văn phòng,1,15900000,13038000,432000,No,Hoàn thành
+CPS25-6158, 2025-06-22 ,Đà Nẵng,Sàn TMĐT,PhuKien-TAINGHE,Sinh viên - Văn phòng,1,1650000,957000,89000,No,hoàn thành
+CPS25-6590,27/06/2025,Hà Nội,Shopee,PhuKien-TAINGHE,Sinh viên - Văn phòng,2,1.650.000đ,1914000,230000,No,hoàn thành
+CPS25-6124, 2025-01-04 ,HN,Website & Online,Smartphone-IP16,Khách Smember,1,"22,500,000 VND",19125000,1259000,No,Đã hủy
+CPS25-6565,15/03/2025,Đà Nẵng,Cửa hàng trực tiếp,Laptop-MACM3,Sinh viên - Văn phòng,1,27.900.000 đ,21901000,640000,Yes,Đã hủy
+CPS25-6359,14/05/2025,DN,Website & Online,PhuKien-TAINGHE,Khách Smember,1, 1.650.000 VNĐ ,957000,142000,No,Hoàn thành
+CPS25-6508,2025-02-24,TP.HCM,Cua hang,PhuKien-SAC,Khách cá nhân,1, 890.000 VNĐ ,441000,23000,Yes,hoàn thành
+CPS25-6048, 13/05/2025 ,TP.HCM,Cửa hàng trực tiếp,Smartphone-IP16,Khách Smember,1,"22,500,000 VND",18112000,695000,Yes,Hoàn thành
+CPS25-6105, 04-20-2025 ,Đà Nẵng,Sàn TMĐT,Smartphone-S25,Khách Smember,1, 19.800.000 VNĐ ,15741000,1133000,Yes,Hoàn thành
+CPS25-6167,2025-03-22,Hà Nội,Cua hang,Smartphone-S25,Khách Smember,1,19.800.000đ,15741000,612000,Yes,Hoàn thành
+CPS25-6163,06-27-2025,TP.HCM,Online,Laptop-ASUSVIVO,Sinh viên - Văn phòng,1,15900000,12322000,1280000,Yes,Hoàn thành
+CPS25-6273,13/04/2025,TP.HCM,Sàn TMĐT,Tablet-IPAD,Khách cá nhân,1,13.500.000 đ,10328000,885000,Yes,Hoàn thành
+CPS25-6001,2025-04-11,TP.HCM,Online,PhuKien-SAC,Khách Smember,2,890.000đ,961000,160000,No,hoàn thành
+CPS25-6413, 19/02/2025 ,TP.HCM,Shopee,Smartphone-IP16,Khách Smember,1,"22,500,000 VND",19125000,1400000,No,Hoàn thành
+CPS25-6067, 05-10-2025 ,HCM,Website & Online,Smartphone-IP16,Khách Smember,2,"22,500,000 VND",36225000,3154000,Yes,Hoàn thành
+CPS25-6133, 2025-06-24 ,HN,Sàn TMĐT,Smartphone-IP16,Khách cá nhân,1,22.500.000đ,19125000,1566000,No,Hoàn thành
+CPS25-6268,01-15-2025,Đà Nẵng,Cửa hàng trực tiếp,Smartphone-IP16,Khách cá nhân,1, 22.500.000 VNĐ ,19125000,774000,No,Hoàn thành
+CPS25-6500, 26/04/2025 ,HCM,Website & Online,Laptop-MACM3,Sinh viên - Văn phòng,1, 27.900.000 VNĐ ,23157000,2490000,No,hoàn thành
+CPS25-6429,06/03/2025,HCM,Cua hang,Laptop-MACM3,Sinh viên - Văn phòng,1,27.900.000 đ,21901000,750000,Yes,Hoàn thành
+CPS25-6307,03-24-2025,HCM,Cửa hàng trực tiếp,Tablet-IPAD,Sinh viên - Văn phòng,1,13.500.000 đ,10328000,497000,Yes,hoàn thành
+CPS25-6172,2025-01-05,HN,Online,Tablet-IPAD,Khách cá nhân,1,13.500.000đ,10935000,649000,No,Hoàn thành
+CPS25-6412,16/03/2025,HCM,Cua hang,Smartphone-S25,Sinh viên - Văn phòng,1, 19.800.000 VNĐ ,15741000,734000,Yes,Hoàn thành
+CPS25-6141, 2025-03-07 ,TP.HCM,Cửa hàng trực tiếp,Laptop-MACM3,Khách cá nhân,1, 27.900.000 VNĐ ,23157000,965000,No,Hoàn thành
+CPS25-6408, 2025-03-19 ,Đà Nẵng,Shopee,PhuKien-SAC,Sinh viên - Văn phòng,2,"890,000 VND",961000,115000,No,Hoàn thành
+CPS25-6423, 2025-01-13 ,DN,Online,Smartphone-IP16,Sinh viên - Văn phòng,3,22500000,57375000,3329000,No,Đã hủy
+CPS25-6405, 05-05-2025 ,HN,Online,Smartphone-S25,Khách cá nhân,3,19800000,49896000,4599000,No,hoàn thành
+CPS25-6387, 12/03/2025 ,HN,Cua hang,Smartphone-S25,Khách Smember,1,19.800.000 đ,15741000,516000,Yes,Hoàn thành
+CPS25-6348, 2025-03-17 ,Đà Nẵng,Cua hang,Smartphone-S25,Khách cá nhân,1, 19.800.000 VNĐ ,15741000,490000,Yes,Hoàn thành
+CPS25-6390,2025-03-02,DN,Cua hang,Tablet-IPAD,Khách Smember,1,13.500.000đ,10328000,476000,Yes,Đã hủy
+CPS25-6055,23/02/2025,Hà Nội,Shopee,Smartphone-S25,Sinh viên - Văn phòng,,"19,800,000 VND",33264000,2752000,No,Hoàn thành
+CPS25-6080,03/06/2025,HCM,Website & Online,Laptop-MACM3,Khách cá nhân,1,27.900.000đ,23157000,2042000,No,Đã hủy
+CPS25-6306, 2025-04-09 ,DN,Shopee,Laptop-ASUSVIVO,Sinh viên - Văn phòng,3,15.900.000đ,39114000,2907000,No,Hoàn thành
+CPS25-6171, 03/04/2025 ,DN,Cửa hàng trực tiếp,Laptop-ASUSVIVO,Khách cá nhân,1,15.900.000 đ,12322000,401000,Yes,Hoàn thành
+CPS25-6197, 11/04/2025 ,HCM,Cửa hàng trực tiếp,Smartphone-S25,Sinh viên - Văn phòng,1,19800000,16632000,468000,No,Hoàn thành
+CPS25-6529,03-16-2025,HCM,Cửa hàng trực tiếp,Laptop-MACM3,Sinh viên - Văn phòng,3,"27,900,000 VND",69471000,3127000,No,Hoàn thành
+CPS25-6203,19/02/2025,TP.HCM,Online,Laptop-ASUSVIVO,Khách cá nhân,1,15.900.000đ,13038000,826000,No,hoàn thành
+CPS25-6438,2025-01-01,Đà Nẵng,Sàn TMĐT,Smartphone-S25,Khách Smember,2,19.800.000đ,33264000,2743000,No,Hoàn thành
+CPS25-6118,19/06/2025,TP.HCM,Cua hang,Laptop-ASUSVIVO,Khách cá nhân,2,15.900.000đ,26076000,874000,No,Hoàn thành
+CPS25-6175,24/05/2025,TP.HCM,Cửa hàng trực tiếp,Tablet-IPAD,Khách cá nhân,1,13.500.000đ,10328000,340000,Yes,Hoàn thành
+CPS25-6076, 04/06/2025 ,HN,Sàn TMĐT,Tablet-IPAD,Khách Smember,1,13.500.000đ,10935000,907000,No,Hoàn thành
+CPS25-6116, 05-23-2025 ,HCM,Shopee,Smartphone-IP16,Khách Smember,2,22500000,38250000,2819000,No,Hoàn thành
+CPS25-6476,02-02-2025,Hà Nội,Online,Smartphone-IP16,Khách cá nhân,1,"22,500,000 VND",18112000,1157000,Yes,Hoàn thành
+CPS25-6368, 2025-04-24 ,HCM,Shopee,PhuKien-TAINGHE,Sinh viên - Văn phòng,1, 1.650.000 VNĐ ,883000,118000,Yes,Hoàn thành
+CPS25-6530,2025-04-08,TP.HCM,Online,Laptop-ASUSVIVO,Sinh viên - Văn phòng,2,"15,900,000 VND",26076000,2932000,No,Hoàn thành
+CPS25-6488,2025-05-11,Đà Nẵng,Shopee,Smartphone-IP16,Khách cá nhân,1,22.500.000đ,19125000,1089000,No,Đã hủy
+CPS25-6600, 2025-02-04 ,TP.HCM,Cửa hàng trực tiếp,PhuKien-SAC,Khách Smember,1,890.000đ,481000,26000,No,Đã hủy
+CPS25-6354,2025-04-13,TP.HCM,Shopee,Tablet-IPAD,Khách cá nhân,1,13.500.000đ,10935000,720000,No,Hoàn thành
+CPS25-6514,04-26-2025,HN,Cửa hàng trực tiếp,Laptop-MACM3,Sinh viên - Văn phòng,1,"27,900,000 VND",23157000,1058000,No,Hoàn thành
+CPS25-6297,2025-04-05,Hà Nội,Cửa hàng trực tiếp,PhuKien-SAC,Khách cá nhân,1,890.000 đ,441000,27000,Yes,Đã hủy
+CPS25-6276,06/06/2025,HN,Sàn TMĐT,Smartphone-IP16,Sinh viên - Văn phòng,1,22500000,19125000,1486000,No,Hoàn thành
+CPS25-6081,23/03/2025,HCM,Cua hang,Tablet-IPAD,Khách cá nhân,1,13500000,10328000,353000,Yes,hoàn thành
+CPS25-6411,05-28-2025,Đà Nẵng,Sàn TMĐT,Smartphone-S25,Sinh viên - Văn phòng,2,19800000,33264000,2265000,No,Hoàn thành
+CPS25-6011,01-28-2025,HCM,Shopee,Smartphone-IP16,Khách cá nhân,2,"22,500,000 VND",38250000,2899000,No,Đã hủy
+CPS25-6013,15/06/2025,Hà Nội,Online,Tablet-IPAD,Khách Smember,1,13.500.000 đ,10935000,1176000,No,hoàn thành
+CPS25-6244,2025-04-28,DN,Shopee,Laptop-MACM3,Sinh viên - Văn phòng,2,"27,900,000 VND",43803000,2938000,Yes,hoàn thành
+CPS25-6541,2025-06-12,Đà Nẵng,Shopee,Laptop-MACM3,Sinh viên - Văn phòng,1,27900000,23157000,1823000,No,Hoàn thành
+CPS25-6256,17/06/2025,HN,Website & Online,Smartphone-IP16,Khách Smember,1,"22,500,000 VND",19125000,1926000,No,Hoàn thành
+CPS25-6062,2025-03-27,Đà Nẵng,Website & Online,PhuKien-SAC,Sinh viên - Văn phòng,2, 890.000 VNĐ ,961000,106000,No,Hoàn thành
+CPS25-6227,03-14-2025,DN,Online,Smartphone-S25,Sinh viên - Văn phòng,1,19.800.000 đ,16632000,1067000,No,Hoàn thành
+CPS25-6373,2025-01-08,Đà Nẵng,Cửa hàng trực tiếp,PhuKien-SAC,Sinh viên - Văn phòng,1, 890.000 VNĐ ,441000,25000,Yes,Hoàn thành
+CPS25-6206,04/03/2025,HCM,Cửa hàng trực tiếp,Smartphone-IP16,Sinh viên - Văn phòng,1,22500000,19125000,640000,No,hoàn thành
+CPS25-6513, 19/02/2025 ,Đà Nẵng,Cua hang,PhuKien-SAC,Khách Smember,2,890000,881000,45000,Yes,Hoàn thành
+CPS25-6063,03-13-2025,Đà Nẵng,Cua hang,PhuKien-TAINGHE,Khách cá nhân,1,1.650.000 đ,883000,55000,Yes,Hoàn thành
+CPS25-6505,2025-06-16,HCM,Cửa hàng trực tiếp,Smartphone-IP16,Sinh viên - Văn phòng,,22.500.000đ,18112000,654000,Yes,Hoàn thành
+CPS25-6263,09/04/2025,DN,Cua hang,Smartphone-IP16,Khách Smember,1,22.500.000đ,19125000,626000,No,Hoàn thành
+CPS25-6091,27/05/2025,DN,Cửa hàng trực tiếp,Tablet-IPAD,Khách Smember,1,13500000,10935000,496000,No,hoàn thành
+CPS25-6064,2025-02-20,Hà Nội,Shopee,Smartphone-IP16,Khách Smember,1,"22,500,000 VND",19125000,1489000,No,Hoàn thành
+CPS25-6473,05-01-2025,HN,Sàn TMĐT,Laptop-MACM3,Khách cá nhân,2,"27,900,000 VND",46314000,3402000,No,hoàn thành
+CPS25-6364, 03-23-2025 ,DN,Cua hang,Smartphone-S25,Sinh viên - Văn phòng,1,19.800.000đ,15741000,619000,Yes,Hoàn thành
+CPS25-6314,04-25-2025,DN,Shopee,Smartphone-S25,Khách cá nhân,1, 19.800.000 VNĐ ,15741000,1421000,Yes,hoàn thành
+CPS25-6044, 05-23-2025 ,DN,Shopee,Laptop-ASUSVIVO,Sinh viên - Văn phòng,2,15.900.000 đ,26076000,2266000,No,Hoàn thành
+CPS25-6180,23/04/2025,HCM,Cửa hàng trực tiếp,Smartphone-IP16,Khách cá nhân,1,22.500.000đ,19125000,600000,No,Hoàn thành
+CPS25-6057, 2025-06-05 ,TP.HCM,Online,Smartphone-IP16,Khách Smember,2,22.500.000 đ,36225000,3626000,Yes,Hoàn thành
+CPS25-6254, 04-05-2025 ,HCM,Sàn TMĐT,Smartphone-IP16,Khách Smember,2,22.500.000 đ,38250000,2892000,No,hoàn thành
+CPS25-6499,10/02/2025,DN,Online,Laptop-ASUSVIVO,Khách cá nhân,1,15.900.000 đ,13038000,840000,No,Đã hủy
+CPS25-6186,04-17-2025,TP.HCM,Cửa hàng trực tiếp,Smartphone-IP16,Khách Smember,1, 22.500.000 VNĐ ,19125000,811000,No,Hoàn thành
+CPS25-6469,2025-01-27,TP.HCM,Website & Online,Smartphone-S25,Khách Smember,-1,"19,800,000 VND",15741000,1347000,Yes,Đã hủy
+CPS25-6259,11/01/2025,TP.HCM,Online,Laptop-MACM3,Khách cá nhân,1,27.900.000 đ,23157000,1349000,No,Hoàn thành
+CPS25-6335, 05-03-2025 ,DN,Online,PhuKien-TAINGHE,Khách cá nhân,2,1.650.000đ,1765000,284000,Yes,Hoàn thành
+CPS25-6504, 01-02-2025 ,DN,Cua hang,Smartphone-IP16,Sinh viên - Văn phòng,2, 22.500.000 VNĐ ,38250000,1371000,No,Hoàn thành
+CPS25-6192, 03-21-2025 ,Hà Nội,Online,Laptop-MACM3,Khách cá nhân,1,27.900.000đ,23157000,1766000,No,Hoàn thành
+CPS25-6456, 05-28-2025 ,TP.HCM,Cửa hàng trực tiếp,Smartphone-IP16,Khách Smember,1,22.500.000 đ,19125000,630000,No,Đã hủy
+CPS25-6356,22/02/2025,DN,Online,Smartphone-S25,Khách cá nhân,3,"19,800,000 VND",49896000,4232000,No,Hoàn thành
+CPS25-6538,04-06-2025,TP.HCM,Cua hang,Smartphone-IP16,Khách Smember,1, 22.500.000 VNĐ ,19125000,739000,No,Hoàn thành
+CPS25-6404,15/05/2025,Đà Nẵng,Cửa hàng trực tiếp,Smartphone-IP16,Khách cá nhân,1,22.500.000đ,18112000,803000,Yes,Hoàn thành
+CPS25-6564,05-16-2025,Hà Nội,Website & Online,Laptop-ASUSVIVO,Sinh viên - Văn phòng,1, 15.900.000 VNĐ ,13038000,1340000,No,Hoàn thành
+CPS25-6161, 2025-03-16 ,HN,Sàn TMĐT,Smartphone-IP16,Khách cá nhân,1,22.500.000 đ,19125000,1318000,No,Hoàn thành
+CPS25-6369,2025-05-22,DN,Cua hang,Laptop-ASUSVIVO,Khách cá nhân,2,15.900.000đ,26076000,846000,No,Hoàn thành
+CPS25-6001,2025-04-11,TP.HCM,Online,PhuKien-SAC,Khách Smember,2,890.000đ,961000,160000,No,hoàn thành
+CPS25-6089, 2025-01-08 ,HCM,Sàn TMĐT,Tablet-IPAD,Khách Smember,1,13.500.000 đ,10935000,970000,No,hoàn thành
+CPS25-6480, 2025-05-16 ,Đà Nẵng,Shopee,PhuKien-TAINGHE,Khách Smember,1, 1.650.000 VNĐ ,957000,82000,No,Hoàn thành
+CPS25-6190, 01/01/2025 ,HCM,Cửa hàng trực tiếp,Laptop-MACM3,Khách Smember,1,27900000,21901000,757000,Yes,Hoàn thành
+CPS25-6334,10/06/2025,HN,Online,Laptop-MACM3,Khách cá nhân,1,27.900.000 đ,23157000,2502000,No,Hoàn thành
+CPS25-6361,26/03/2025,Đà Nẵng,Sàn TMĐT,PhuKien-SAC,Khách Smember,1,890.000 đ,481000,59000,No,Hoàn thành
+CPS25-6300,2025-04-16,TP.HCM,Website & Online,Laptop-ASUSVIVO,Khách Smember,2,"15,900,000 VND",26076000,2483000,No,Hoàn thành
+CPS25-6231,06-03-2025,HN,Shopee,Laptop-MACM3,Sinh viên - Văn phòng,2,"27,900,000 VND",46314000,3846000,No,Hoàn thành
+CPS25-6222, 2025-01-10 ,HN,Online,Smartphone-S25,Khách cá nhân,1, 19.800.000 VNĐ ,15741000,1210000,Yes,Hoàn thành
+CPS25-6472, 02-01-2025 ,DN,Cua hang,Laptop-MACM3,Sinh viên - Văn phòng,2,27900000,46314000,1662000,No,Hoàn thành
+CPS25-6463,23/06/2025,Hà Nội,Cua hang,PhuKien-TAINGHE,Sinh viên - Văn phòng,1,1.650.000đ,883000,53000,Yes,hoàn thành
+CPS25-6330, 10/04/2025 ,DN,Sàn TMĐT,PhuKien-TAINGHE,Khách Smember,1,1650000,957000,80000,No,Hoàn thành
+CPS25-6581,2025-04-10,Hà Nội,Cua hang,PhuKien-SAC,Khách cá nhân,1,890000,441000,21000,Yes,Hoàn thành
+CPS25-6383, 04/06/2025 ,HN,Cua hang,Smartphone-S25,Khách cá nhân,1, 19.800.000 VNĐ ,15741000,626000,Yes,Hoàn thành
+CPS25-6323,2025-06-11,HN,Cửa hàng trực tiếp,PhuKien-SAC,Khách cá nhân,1, 890.000 VNĐ ,441000,23000,Yes,hoàn thành
+CPS25-6092, 2025-03-17 ,HN,Sàn TMĐT,Laptop-MACM3,Khách cá nhân,2,27.900.000đ,46314000,3169000,No,Hoàn thành
+CPS25-6274,03-12-2025,HN,Cửa hàng trực tiếp,Tablet-IPAD,Khách cá nhân,1,13500000,10935000,320000,No,Hoàn thành
+CPS25-6353,01/02/2025,HN,Cửa hàng trực tiếp,Smartphone-S25,Sinh viên - Văn phòng,1,19800000,15741000,668000,Yes,Hoàn thành
+CPS25-6134, 2025-01-24 ,Hà Nội,Sàn TMĐT,Smartphone-IP16,Khách Smember,1,22500000,19125000,1105000,No,Đã hủy
+CPS25-6217,04-19-2025,HN,Cua hang,Smartphone-S25,Khách Smember,1,19.800.000đ,16632000,715000,No,Hoàn thành
+CPS25-6036,2025-05-18,DN,Online,Smartphone-IP16,Sinh viên - Văn phòng,1,22500000,19125000,1588000,No,Hoàn thành
+CPS25-6495,09/05/2025,Hà Nội,Cửa hàng trực tiếp,Smartphone-S25,Khách cá nhân,1, 19.800.000 VNĐ ,15741000,496000,Yes,Hoàn thành
+CPS25-6137,28/04/2025,DN,Sàn TMĐT,PhuKien-TAINGHE,Sinh viên - Văn phòng,1,1.650.000đ,883000,90000,Yes,Hoàn thành
+CPS25-6119,04-06-2025,TP.HCM,Shopee,Smartphone-IP16,Khách Smember,1,"22,500,000 VND",19125000,1523000,No,Hoàn thành
+CPS25-6578,2025-01-10,Hà Nội,Cửa hàng trực tiếp,Laptop-MACM3,Khách cá nhân,1,27.900.000đ,21901000,717000,Yes,Hoàn thành
+CPS25-6400, 01/06/2025 ,Đà Nẵng,Sàn TMĐT,Smartphone-S25,Khách cá nhân,1,"19,800,000 VND",16632000,1377000,No,Hoàn thành
+CPS25-6098, 2025-03-11 ,Đà Nẵng,Cua hang,Smartphone-S25,Khách Smember,3,"19,800,000 VND",47223000,1539000,Yes,Hoàn thành
+CPS25-6380,19/04/2025,DN,Online,Smartphone-IP16,Khách cá nhân,2,"22,500,000 VND",38250000,3723000,No,Hoàn thành
+CPS25-6460,04-06-2025,HN,Cua hang,Smartphone-S25,Khách Smember,1, 19.800.000 VNĐ ,15741000,437000,Yes,Hoàn thành
+CPS25-6255,02-18-2025,HN,Website & Online,Smartphone-IP16,Sinh viên - Văn phòng,1,22500000,19125000,1339000,No,Đã hủy
+CPS25-6173,05-07-2025,HCM,Sàn TMĐT,Smartphone-IP16,Sinh viên - Văn phòng,1,22.500.000đ,19125000,1545000,No,Hoàn thành
+CPS25-6539, 02-13-2025 ,HN,Website & Online,Smartphone-IP16,Sinh viên - Văn phòng,1,22500000,18112000,1472000,Yes,Hoàn thành
+CPS25-6279,2025-06-09,HCM,Sàn TMĐT,Smartphone-IP16,Sinh viên - Văn phòng,1,22.500.000đ,18112000,1300000,Yes,Hoàn thành
+CPS25-6494,26/01/2025,HCM,Online,Smartphone-IP16,Sinh viên - Văn phòng,2, 22.500.000 VNĐ ,38250000,2654000,No,Hoàn thành
+CPS25-6448,21/01/2025,TP.HCM,Cửa hàng trực tiếp,Smartphone-IP16,Khách cá nhân,1, 22.500.000 VNĐ ,19125000,755000,No,Hoàn thành
+CPS25-6034, 2025-01-15 ,HN,Shopee,PhuKien-TAINGHE,Khách cá nhân,1,1.650.000đ,957000,110000,No,Hoàn thành
+CPS25-6128, 22/05/2025 ,HCM,Sàn TMĐT,Smartphone-IP16,Khách cá nhân,2, 22.500.000 VNĐ ,38250000,2895000,No,hoàn thành
+CPS25-6075,2025-03-10,TP.HCM,Website & Online,PhuKien-SAC,Sinh viên - Văn phòng,1,890.000 đ,441000,51000,Yes,Hoàn thành
+CPS25-6195,25/02/2025,HN,Website & Online,Laptop-ASUSVIVO,Sinh viên - Văn phòng,1,"15,900,000 VND",12322000,803000,Yes,hoàn thành
+CPS25-6509,01/06/2025,HN,Website & Online,Laptop-ASUSVIVO,Khách Smember,1,"15,900,000 VND",13038000,1505000,No,hoàn thành
+CPS25-6127, 2025-02-25 ,DN,Shopee,Laptop-MACM3,Khách Smember,1,27.900.000đ,23157000,1538000,No,Hoàn thành
+CPS25-6333,06-22-2025,HCM,Sàn TMĐT,Smartphone-IP16,Sinh viên - Văn phòng,1, 22.500.000 VNĐ ,19125000,1276000,No,Hoàn thành
+CPS25-6026,2025-02-05,HCM,Website & Online,Smartphone-S25,Sinh viên - Văn phòng,1,19.800.000 đ,16632000,1422000,No,Hoàn thành
+CPS25-6444,24/01/2025,HN,Shopee,Smartphone-IP16,Sinh viên - Văn phòng,1,22500000,18112000,1092000,Yes,Hoàn thành
+CPS25-6179,2025-05-25,TP.HCM,Cua hang,Smartphone-S25,Sinh viên - Văn phòng,1,19800000,15741000,465000,Yes,Hoàn thành
+CPS25-6324, 06-05-2025 ,HN,Cửa hàng trực tiếp,Smartphone-IP16,Sinh viên - Văn phòng,1,22.500.000đ,19125000,670000,No,Hoàn thành
+CPS25-6072,2025-04-24,Hà Nội,Sàn TMĐT,Smartphone-IP16,Khách Smember,1,"22,500,000 VND",19125000,1616000,No,Hoàn thành
+CPS25-6220, 07/05/2025 ,DN,Cửa hàng trực tiếp,Tablet-IPAD,Khách cá nhân,2,13.500.000 đ,20655000,945000,Yes,Hoàn thành
+CPS25-6299,2025-03-01,Hà Nội,Online,Tablet-IPAD,Sinh viên - Văn phòng,1,13.500.000 đ,10935000,933000,No,hoàn thành
+CPS25-6599, 2025-01-09 ,HN,Sàn TMĐT,Laptop-ASUSVIVO,Khách Smember,2,15900000,26076000,1726000,No,Hoàn thành
+CPS25-6484,28/02/2025,DN,Online,Tablet-IPAD,Khách Smember,2,13.500.000đ,21870000,1819000,No,Hoàn thành
+CPS25-6321,02-17-2025,HCM,Sàn TMĐT,Smartphone-IP16,Sinh viên - Văn phòng,1, 22.500.000 VNĐ ,18112000,1282000,Yes,Hoàn thành
+CPS25-6065,03-11-2025,HN,Website & Online,Smartphone-IP16,Khách cá nhân,1,"22,500,000 VND",19125000,1391000,No,Hoàn thành
+CPS25-6542, 2025-03-10 ,DN,Website & Online,Smartphone-S25,Khách Smember,2,19.800.000 đ,33264000,1908000,No,Hoàn thành
+CPS25-6156, 2025-05-27 ,DN,Cửa hàng trực tiếp,Laptop-MACM3,Sinh viên - Văn phòng,1,"27,900,000 VND",21901000,800000,Yes,Hoàn thành
+CPS25-6369,2025-05-22,DN,Cua hang,Laptop-ASUSVIVO,Khách cá nhân,2,15.900.000đ,26076000,846000,No,Hoàn thành
+CPS25-6512,01/03/2025,Hà Nội,Cửa hàng trực tiếp,PhuKien-SAC,Khách Smember,1,"890,000 VND",481000,26000,No,Hoàn thành
+CPS25-6101,2025-04-16,HN,Website & Online,Laptop-ASUSVIVO,Khách cá nhân,2,15.900.000đ,26076000,2693000,No,Hoàn thành
+CPS25-6142,2025-05-21,HN,Cửa hàng trực tiếp,PhuKien-TAINGHE,Khách cá nhân,3,1.650.000 đ,2648000,131000,Yes,Hoàn thành
+CPS25-6269, 2025-01-18 ,HN,Online,Smartphone-S25,Khách Smember,2,19800000,33264000,2053000,No,Đã hủy
+CPS25-6485,2025-05-19,HN,Cửa hàng trực tiếp,Laptop-MACM3,Khách cá nhân,1,27.900.000đ,21901000,696000,Yes,Đã hủy
+CPS25-6210,02-14-2025,DN,Online,Smartphone-S25,Khách Smember,1, 19.800.000 VNĐ ,16632000,1230000,No,Hoàn thành
+CPS25-6084,21/02/2025,HN,Cửa hàng trực tiếp,Tablet-IPAD,Khách Smember,1,"13,500,000 VND",10935000,331000,No,Hoàn thành
+CPS25-6031,05/01/2025,HCM,Website & Online,Smartphone-IP16,Khách cá nhân,1, 22.500.000 VNĐ ,19125000,1309000,No,Đã hủy
+CPS25-6475,2025-06-07,Hà Nội,Sàn TMĐT,Laptop-MACM3,Khách cá nhân,1, 27.900.000 VNĐ ,23157000,1776000,No,Đã hủy
+CPS25-6090, 2025-01-12 ,HN,Cua hang,Smartphone-IP16,Sinh viên - Văn phòng,3, 22.500.000 VNĐ ,57375000,1846000,No,Hoàn thành
+CPS25-6243,03-27-2025,DN,Website & Online,Smartphone-IP16,Khách Smember,1,22500000,19125000,1378000,No,Hoàn thành
+CPS25-6510,12/01/2025,HN,Shopee,PhuKien-TAINGHE,Khách cá nhân,1,1650000,957000,86000,No,Đã hủy
+CPS25-6422,01-13-2025,TP.HCM,Website & Online,PhuKien-SAC,Khách cá nhân,1,890.000đ,481000,52000,No,Đã hủy
+CPS25-6159,08/03/2025,DN,Website & Online,PhuKien-TAINGHE,Khách Smember,2,1.650.000 đ,1914000,161000,No,Hoàn thành
+CPS25-6575,2025-06-17,DN,Website & Online,Smartphone-S25,Khách cá nhân,3,19800000,49896000,4582000,No,Đã hủy
+CPS25-6308,14/01/2025,HN,Cua hang,PhuKien-TAINGHE,Khách cá nhân,1,"1,650,000 VND",957000,43000,No,Hoàn thành
+CPS25-6527,03-26-2025,DN,Website & Online,Smartphone-S25,Sinh viên - Văn phòng,1, 19.800.000 VNĐ ,16632000,1421000,No,Hoàn thành
+CPS25-6374,06-10-2025,TP.HCM,Online,Laptop-MACM3,Khách Smember,2,27900000,46314000,5054000,No,Hoàn thành
+CPS25-6047,26/05/2025,HCM,Shopee,Smartphone-IP16,Khách cá nhân,1,22.500.000 đ,19125000,1119000,No,Hoàn thành
+CPS25-6447,05-05-2025,HN,Cửa hàng trực tiếp,Smartphone-S25,Sinh viên - Văn phòng,1,19.800.000đ,16632000,600000,No,Hoàn thành
+CPS25-6543,22/02/2025,Đà Nẵng,Shopee,Smartphone-IP16,Sinh viên - Văn phòng,2,22.500.000 đ,38250000,2615000,No,Đã hủy
+CPS25-6434,2025-03-06,DN,Cửa hàng trực tiếp,Tablet-IPAD,Sinh viên - Văn phòng,1,"13,500,000 VND",10328000,385000,Yes,Hoàn thành
+CPS25-6240,20/04/2025,Hà Nội,Website & Online,Laptop-MACM3,Khách Smember,1,27.900.000đ,23157000,2238000,No,Hoàn thành
+CPS25-6114, 2025-03-04 ,Đà Nẵng,Website & Online,Smartphone-IP16,Khách Smember,2, 22.500.000 VNĐ ,36225000,2253000,Yes,hoàn thành
+CPS25-6350, 2025-06-14 ,Hà Nội,Sàn TMĐT,Smartphone-S25,Khách Smember,1,19.800.000 đ,15741000,962000,Yes,Đã hủy
+CPS25-6586,2025-05-17,Hà Nội,Shopee,Laptop-ASUSVIVO,Khách cá nhân,1,15900000,13038000,1144000,No,Đã hủy
+CPS25-6332,2025-01-19,TP.HCM,Shopee,Smartphone-S25,Khách Smember,1,"19,800,000 VND",15741000,985000,Yes,Hoàn thành
+CPS25-6402,04-20-2025,HN,Website & Online,PhuKien-SAC,Khách Smember,2,890000,961000,142000,No,hoàn thành
+CPS25-6291, 26/04/2025 ,Hà Nội,Cua hang,Smartphone-IP16,Khách Smember,2,22.500.000 đ,38250000,1172000,No,Hoàn thành
+CPS25-6093,08/04/2025,Hà Nội,Sàn TMĐT,Tablet-IPAD,Khách cá nhân,1, 13.500.000 VNĐ ,10935000,694000,No,Hoàn thành
+CPS25-6396, 05-14-2025 ,Hà Nội,Shopee,Smartphone-IP16,Sinh viên - Văn phòng,2,22.500.000 đ,38250000,2242000,No,Hoàn thành
+CPS25-6188,01-24-2025,HCM,Shopee,PhuKien-TAINGHE,Khách cá nhân,1,"1,650,000 VND",883000,81000,Yes,Hoàn thành
+CPS25-6252,03-22-2025,TP.HCM,Online,Smartphone-S25,Sinh viên - Văn phòng,3,19.800.000 đ,49896000,3104000,No,Hoàn thành
+CPS25-6544,16/05/2025,HCM,Online,PhuKien-SAC,Sinh viên - Văn phòng,1,890.000 đ,481000,79000,No,Hoàn thành
+CPS25-6049,05-21-2025,Đà Nẵng,Sàn TMĐT,Smartphone-S25,Khách Smember,1,19.800.000đ,16632000,1407000,No,Hoàn thành
+CPS25-6401,2025-03-06,TP.HCM,Shopee,PhuKien-TAINGHE,Khách cá nhân,2,"1,650,000 VND",1765000,211000,Yes,Hoàn thành
+CPS25-6329, 20/04/2025 ,DN,Website & Online,Smartphone-IP16,Khách Smember,2,22.500.000 đ,36225000,3623000,Yes,Hoàn thành
+CPS25-6384, 2025-04-03 ,Đà Nẵng,Cửa hàng trực tiếp,Laptop-ASUSVIVO,Sinh viên - Văn phòng,1, 15.900.000 VNĐ ,12322000,490000,Yes,Hoàn thành
+CPS25-6231,06-03-2025,HN,Shopee,Laptop-MACM3,Sinh viên - Văn phòng,2,"27,900,000 VND",46314000,3846000,No,Hoàn thành
+CPS25-6260,01-20-2025,Hà Nội,Cửa hàng trực tiếp,PhuKien-TAINGHE,Khách Smember,1,1.650.000đ,883000,54000,Yes,Hoàn thành
+CPS25-6554,09/04/2025,Đà Nẵng,Cửa hàng trực tiếp,Smartphone-IP16,Khách Smember,1,22500000,19125000,519000,No,Đã hủy
+CPS25-6016,06/01/2025,HN,Cửa hàng trực tiếp,Smartphone-S25,Khách Smember,1,19.800.000đ,15741000,521000,Yes,Hoàn thành
+CPS25-6337,2025-01-06,HN,Online,Tablet-IPAD,Khách cá nhân,0,"13,500,000 VND",21870000,1473000,No,Hoàn thành
+CPS25-6393, 03-27-2025 ,HN,Online,Smartphone-S25,Khách Smember,1,19.800.000 đ,16632000,1266000,No,Hoàn thành
+CPS25-6298,02-05-2025,Đà Nẵng,Cua hang,Laptop-MACM3,Khách cá nhân,1,27.900.000 đ,23157000,918000,No,Hoàn thành
+CPS25-6295,28/02/2025,HN,Sàn TMĐT,Laptop-MACM3,Sinh viên - Văn phòng,3,27900000,69471000,5436000,No,Hoàn thành
+CPS25-6294, 2025-03-12 ,HCM,Cửa hàng trực tiếp,Smartphone-S25,Khách cá nhân,1, 19.800.000 VNĐ ,16632000,528000,No,hoàn thành
+CPS25-6223,24/04/2025,Hà Nội,Cua hang,PhuKien-SAC,Khách cá nhân,1, 890.000 VNĐ ,481000,30000,No,Hoàn thành
+CPS25-6464,04/04/2025,HCM,Cua hang,Smartphone-IP16,Khách Smember,1,22500000,18112000,787000,Yes,Hoàn thành
+CPS25-6289,01-16-2025,HN,Cua hang,Laptop-ASUSVIVO,Sinh viên - Văn phòng,1,15.900.000 đ,12322000,365000,Yes,hoàn thành
+CPS25-6138,05/05/2025,DN,Website & Online,Smartphone-IP16,Sinh viên - Văn phòng,1,22500000,19125000,2005000,No,Hoàn thành
+CPS25-6116, 05-23-2025 ,HCM,Shopee,Smartphone-IP16,Khách Smember,2,22500000,38250000,2819000,No,Hoàn thành
+CPS25-6367,02-01-2025,HCM,Shopee,PhuKien-TAINGHE,Khách cá nhân,2,1650000,1914000,203000,No,Đã hủy
+CPS25-6029,2025-06-15,TP.HCM,Cua hang,PhuKien-TAINGHE,Sinh viên - Văn phòng,1, 1.650.000 VNĐ ,883000,45000,Yes,Hoàn thành
+CPS25-6558,06-22-2025,HCM,Shopee,Laptop-MACM3,Khách cá nhân,1,"27,900,000 VND",23157000,1651000,No,Hoàn thành
+CPS25-6059, 04-06-2025 ,Đà Nẵng,Cua hang,Smartphone-IP16,Khách cá nhân,3,22.500.000 đ,54337000,2486000,Yes,Hoàn thành
+CPS25-6155,03-06-2025,TP.HCM,Sàn TMĐT,PhuKien-TAINGHE,Khách Smember,1, 1.650.000 VNĐ ,957000,86000,No,Hoàn thành
+CPS25-6216,2025-06-12,HCM,Online,Smartphone-IP16,Khách cá nhân,2,22.500.000 đ,38250000,3695000,No,Hoàn thành
+CPS25-6304, 03-16-2025 ,DN,Shopee,Smartphone-IP16,Sinh viên - Văn phòng,1,22500000,19125000,1274000,No,Hoàn thành
+CPS25-6126,23/03/2025,HN,Cửa hàng trực tiếp,Laptop-ASUSVIVO,Sinh viên - Văn phòng,1,"15,900,000 VND",13038000,365000,No,hoàn thành
+CPS25-6385,2025-03-20,HCM,Sàn TMĐT,Smartphone-IP16,Sinh viên - Văn phòng,1,22.500.000 đ,19125000,1436000,No,Hoàn thành
+CPS25-6409,2025-04-26,DN,Shopee,Laptop-ASUSVIVO,Sinh viên - Văn phòng,1,15.900.000 đ,12322000,1081000,Yes,Hoàn thành
+CPS25-6597,04-27-2025,HN,Cua hang,Smartphone-IP16,Khách cá nhân,1,22.500.000đ,19125000,819000,No,hoàn thành
+CPS25-6277,19/01/2025,HN,Sàn TMĐT,PhuKien-TAINGHE,Khách cá nhân,3,1650000,2871000,278000,No,Hoàn thành
+CPS25-6043,05-14-2025,Hà Nội,Cua hang,Laptop-MACM3,Khách cá nhân,2,27.900.000đ,46314000,2114000,No,Hoàn thành
+CPS25-6339, 24/04/2025 ,Hà Nội,Online,Smartphone-S25,Khách Smember,3,19800000,49896000,4345000,No,Hoàn thành
+CPS25-6391, 2025-01-17 ,HCM,Shopee,Laptop-MACM3,Sinh viên - Văn phòng,1,"27,900,000 VND",23157000,1991000,No,Hoàn thành
+CPS25-6449,04-06-2025,HN,Cửa hàng trực tiếp,PhuKien-TAINGHE,Sinh viên - Văn phòng,3, 1.650.000 VNĐ ,2648000,122000,Yes,Hoàn thành
+CPS25-6366,2025-01-02,Hà Nội,Cửa hàng trực tiếp,Smartphone-S25,Sinh viên - Văn phòng,2,"19,800,000 VND",33264000,1333000,No,Hoàn thành
+CPS25-6060,15/06/2025,Hà Nội,Website & Online,PhuKien-SAC,Sinh viên - Văn phòng,2,890.000đ,961000,123000,No,Hoàn thành
+CPS25-6338,2025-04-12,HCM,Shopee,PhuKien-SAC,Khách Smember,1,"890,000 VND",441000,45000,Yes,Hoàn thành
+CPS25-6187,2025-01-09,TP.HCM,Cua hang,Smartphone-S25,Khách cá nhân,0,19.800.000 đ,15741000,721000,Yes,hoàn thành
+CPS25-6169,24/02/2025,TP.HCM,Cua hang,Laptop-ASUSVIVO,Khách cá nhân,-1,15.900.000đ,36967000,1762000,Yes,hoàn thành
+CPS25-6346,2025-04-25,HCM,Shopee,Smartphone-S25,Khách Smember,1, 19.800.000 VNĐ ,16632000,1384000,No,Hoàn thành
+CPS25-6149,15/03/2025,TP.HCM,Cua hang,Tablet-IPAD,Sinh viên - Văn phòng,3,"13,500,000 VND",32805000,1030000,No,Hoàn thành
+CPS25-6446,02-26-2025,HCM,Online,PhuKien-SAC,Khách cá nhân,1,890000,481000,60000,No,hoàn thành
+CPS25-6007, 2025-06-09 ,Hà Nội,Online,Smartphone-S25,Khách Smember,1,19.800.000 đ,16632000,1745000,No,Hoàn thành
+CPS25-6139, 02-03-2025 ,HCM,Sàn TMĐT,Smartphone-S25,Sinh viên - Văn phòng,1, 19.800.000 VNĐ ,15741000,1026000,Yes,Hoàn thành
+CPS25-6234,2025-03-27,DN,Shopee,Laptop-ASUSVIVO,Khách Smember,3,15900000,36967000,3335000,Yes,Hoàn thành
+CPS25-6154,2025-02-02,HN,Sàn TMĐT,PhuKien-TAINGHE,Khách cá nhân,2,"1,650,000 VND",1765000,164000,Yes,Hoàn thành
+CPS25-6519,12/01/2025,Hà Nội,Website & Online,Laptop-MACM3,Khách cá nhân,1,27.900.000đ,21901000,1700000,Yes,Đã hủy
+CPS25-6322,04-11-2025,Đà Nẵng,Cua hang,Laptop-ASUSVIVO,Khách Smember,1,15900000,13038000,532000,No,Hoàn thành
+CPS25-6477,20/02/2025,Hà Nội,Sàn TMĐT,Smartphone-IP16,Khách cá nhân,1,22.500.000đ,18112000,1194000,Yes,Hoàn thành
+CPS25-6200, 2025-02-03 ,Hà Nội,Cửa hàng trực tiếp,Laptop-ASUSVIVO,Khách Smember,2,"15,900,000 VND",24645000,983000,Yes,Hoàn thành
+CPS25-6050,06/02/2025,DN,Sàn TMĐT,Smartphone-IP16,Sinh viên - Văn phòng,2,22500000,36225000,3159000,Yes,Hoàn thành
+CPS25-6483,2025-05-01,DN,Shopee,PhuKien-TAINGHE,Khách cá nhân,2,1.650.000đ,1914000,231000,No,hoàn thành
+CPS25-6425,2025-01-15,Hà Nội,Shopee,Smartphone-S25,Khách Smember,1,19.800.000đ,16632000,1411000,No,hoàn thành
+CPS25-6424, 02-09-2025 ,Đà Nẵng,Shopee,Smartphone-S25,Sinh viên - Văn phòng,1,19.800.000 đ,16632000,1189000,No,Hoàn thành
+CPS25-6362, 01/06/2025 ,HCM,Website & Online,Tablet-IPAD,Sinh viên - Văn phòng,2,13500000,21870000,2384000,No,Hoàn thành
+CPS25-6079,2025-04-26,TP.HCM,Cửa hàng trực tiếp,Smartphone-IP16,Sinh viên - Văn phòng,1,22500000,19125000,529000,No,Đã hủy
+CPS25-6110, 2025-01-08 ,HCM,Online,PhuKien-TAINGHE,Khách cá nhân,1, 1.650.000 VNĐ ,957000,110000,No,Hoàn thành
+CPS25-6139, 02-03-2025 ,HCM,Sàn TMĐT,Smartphone-S25,Sinh viên - Văn phòng,1, 19.800.000 VNĐ ,15741000,1026000,Yes,Hoàn thành
+CPS25-6403,2025-05-07,Đà Nẵng,Website & Online,PhuKien-TAINGHE,Khách Smember,1,"1,650,000 VND",957000,120000,No,Hoàn thành
+CPS25-6416,02-10-2025,HCM,Cửa hàng trực tiếp,PhuKien-TAINGHE,Khách cá nhân,1,1.650.000đ,883000,61000,Yes,Hoàn thành
+CPS25-6015,13/02/2025,Đà Nẵng,Sàn TMĐT,PhuKien-SAC,Sinh viên - Văn phòng,3,890.000đ,1322000,128000,Yes,Hoàn thành
+CPS25-6371,2025-01-12,HN,Online,Smartphone-S25,Khách cá nhân,1,19.800.000đ,16632000,1189000,No,Đã hủy
+CPS25-6525,2025-03-03,Đà Nẵng,Cua hang,PhuKien-TAINGHE,Sinh viên - Văn phòng,1,1.650.000 đ,883000,58000,Yes,Hoàn thành
+CPS25-6242,18/01/2025,Đà Nẵng,Sàn TMĐT,Smartphone-IP16,Sinh viên - Văn phòng,1,"22,500,000 VND",19125000,1460000,No,Hoàn thành
+CPS25-6030,06-14-2025,DN,Website & Online,Smartphone-IP16,Khách Smember,1,22.500.000 đ,19125000,1585000,No,Hoàn thành
+CPS25-6535,2025-05-26,Đà Nẵng,Online,Smartphone-IP16,Sinh viên - Văn phòng,1, 22.500.000 VNĐ ,19125000,1983000,No,Hoàn thành
+CPS25-6229, 08/01/2025 ,HN,Shopee,Laptop-MACM3,Khách cá nhân,1,"27,900,000 VND",23157000,1996000,No,Đã hủy
+CPS25-6225,17/05/2025,HN,Online,Laptop-ASUSVIVO,Sinh viên - Văn phòng,2,15.900.000 đ,26076000,2303000,No,Hoàn thành
+CPS25-6474,03-05-2025,TP.HCM,Sàn TMĐT,Laptop-ASUSVIVO,Sinh viên - Văn phòng,1, 15.900.000 VNĐ ,13038000,957000,No,Hoàn thành
+CPS25-6372, 17/03/2025 ,Đà Nẵng,Shopee,Smartphone-S25,Sinh viên - Văn phòng,1,19.800.000 đ,16632000,1120000,No,Hoàn thành
+CPS25-6595,23/02/2025,DN,Shopee,Smartphone-S25,Khách Smember,1,19.800.000đ,16632000,1301000,No,Hoàn thành
+CPS25-6399,01-28-2025,Đà Nẵng,Sàn TMĐT,Tablet-IPAD,Khách cá nhân,2,13.500.000 đ,21870000,1788000,No,Hoàn thành
+CPS25-6073,09/06/2025,HN,Cua hang,Smartphone-IP16,Khách cá nhân,1,"22,500,000 VND",19125000,723000,No,Hoàn thành
+CPS25-6592,25/04/2025,DN,Website & Online,Smartphone-S25,Sinh viên - Văn phòng,1,19800000,16632000,1449000,No,Hoàn thành
+CPS25-6580,2025-06-05,HCM,Shopee,Laptop-ASUSVIVO,Khách cá nhân,1,"15,900,000 VND",13038000,982000,No,hoàn thành
+CPS25-6249,03-16-2025,Hà Nội,Cua hang,Tablet-IPAD,Khách Smember,1,13500000,10328000,458000,Yes,Đã hủy
+CPS25-6160, 2025-02-24 ,Hà Nội,Cua hang,Laptop-ASUSVIVO,Khách cá nhân,3,"15,900,000 VND",36967000,1640000,Yes,Hoàn thành
+CPS25-6039,2025-01-18,HCM,Online,Tablet-IPAD,Khách cá nhân,1,"13,500,000 VND",10328000,754000,Yes,hoàn thành
+CPS25-6421,03-18-2025,TP.HCM,Website & Online,Laptop-ASUSVIVO,Khách cá nhân,2,15.900.000 đ,26076000,2261000,No,hoàn thành
+CPS25-6253,11/04/2025,TP.HCM,Shopee,Smartphone-IP16,Sinh viên - Văn phòng,1,22500000,19125000,1449000,No,Đã hủy
+CPS25-6266,06/02/2025,TP.HCM,Sàn TMĐT,Laptop-MACM3,Khách cá nhân,1,27.900.000 đ,23157000,1600000,No,Hoàn thành
+CPS25-6388,14/04/2025,DN,Online,PhuKien-SAC,Khách Smember,1,"890,000 VND",441000,70000,Yes,Hoàn thành
+CPS25-6185, 01-23-2025 ,TP.HCM,Sàn TMĐT,Laptop-MACM3,Khách cá nhân,1, 27.900.000 VNĐ ,23157000,1518000,No,Hoàn thành
+CPS25-6145,05-06-2025,DN,Website & Online,Smartphone-IP16,Sinh viên - Văn phòng,2,22500000,38250000,3827000,No,Hoàn thành
+CPS25-6113, 06-17-2025 ,Hà Nội,Website & Online,Smartphone-S25,Khách cá nhân,2, 19.800.000 VNĐ ,33264000,3645000,No,Hoàn thành
+CPS25-6442,03-19-2025,HCM,Online,Smartphone-S25,Khách cá nhân,1,19.800.000 đ,16632000,1356000,No,Hoàn thành
+CPS25-6174,2025-06-03,Hà Nội,Sàn TMĐT,Smartphone-S25,Khách Smember,1,19800000,16632000,1358000,No,Hoàn thành
+CPS25-6522,05/04/2025,Hà Nội,Cửa hàng trực tiếp,PhuKien-SAC,Khách Smember,2, 890.000 VNĐ ,961000,65000,No,Hoàn thành
+CPS25-6130,04/06/2025,TP.HCM,Cua hang,Tablet-IPAD,Sinh viên - Văn phòng,1,13.500.000đ,10328000,476000,Yes,hoàn thành
+CPS25-6178,2025-04-27,HN,Cua hang,PhuKien-TAINGHE,Khách Smember,3,1.650.000 đ,2648000,110000,Yes,Hoàn thành
+CPS25-6453,05/01/2025,HCM,Sàn TMĐT,Smartphone-IP16,Khách cá nhân,1,22500000,18112000,1379000,Yes,Hoàn thành
+CPS25-6490, 21/05/2025 ,TP.HCM,Shopee,Laptop-MACM3,Sinh viên - Văn phòng,1,27900000,23157000,1448000,No,hoàn thành
+CPS25-6014,2025-06-15,HCM,Sàn TMĐT,Smartphone-S25,Khách Smember,1,"19,800,000 VND",16632000,1225000,No,hoàn thành
+CPS25-6248,02-16-2025,HCM,Sàn TMĐT,Smartphone-IP16,Sinh viên - Văn phòng,1,22.500.000 đ,19125000,1397000,No,Hoàn thành
+CPS25-6540, 01-21-2025 ,DN,Website & Online,Laptop-ASUSVIVO,Khách cá nhân,1,15.900.000đ,12322000,914000,Yes,Hoàn thành
+CPS25-6176,2025-06-24,DN,Cửa hàng trực tiếp,Laptop-MACM3,Sinh viên - Văn phòng,1,27.900.000đ,23157000,1018000,No,Đã hủy
+CPS25-6461,06-19-2025,TP.HCM,Website & Online,Laptop-MACM3,Sinh viên - Văn phòng,1,27.900.000 đ,23157000,1992000,No,hoàn thành
+CPS25-6286,09/06/2025,HCM,Shopee,Laptop-ASUSVIVO,Khách cá nhân,3,"15,900,000 VND",39114000,3268000,No,Hoàn thành
+CPS25-6312,03-22-2025,TP.HCM,Cua hang,Laptop-MACM3,Khách cá nhân,1,"27,900,000 VND",23157000,871000,No,Hoàn thành
+CPS25-6162,12/06/2025,Hà Nội,Cua hang,Laptop-ASUSVIVO,Khách cá nhân,1,"15,900,000 VND",12322000,383000,Yes,Hoàn thành
+CPS25-6041,05-08-2025,DN,Cua hang,Laptop-MACM3,Khách Smember,1,"27,900,000 VND",23157000,755000,No,Hoàn thành
+CPS25-6577,03-18-2025,Đà Nẵng,Shopee,Smartphone-S25,Sinh viên - Văn phòng,1,"19,800,000 VND",16632000,1276000,No,Hoàn thành
+CPS25-6068,27/05/2025,DN,Cửa hàng trực tiếp,PhuKien-TAINGHE,Khách Smember,1, 1.650.000 VNĐ ,957000,54000,No,hoàn thành
+CPS25-6377, 2025-03-22 ,HN,Website & Online,PhuKien-SAC,Sinh viên - Văn phòng,1,890.000đ,481000,50000,No,Hoàn thành
+CPS25-6357,2025-02-03,TP.HCM,Cửa hàng trực tiếp,Laptop-ASUSVIVO,Sinh viên - Văn phòng,2,15.900.000đ,24645000,1065000,Yes,Hoàn thành
+CPS25-6213,05-12-2025,HCM,Online,Smartphone-IP16,Khách Smember,1, 22.500.000 VNĐ ,18112000,1765000,Yes,Hoàn thành
+CPS25-6467,2025-04-15,Đà Nẵng,Website & Online,Smartphone-S25,Khách Smember,1,"19,800,000 VND",16632000,1777000,No,hoàn thành
+CPS25-6010, 2025-05-22 ,HCM,Shopee,PhuKien-SAC,Sinh viên - Văn phòng,1, 890.000 VNĐ ,441000,60000,Yes,Đã hủy
+CPS25-6106,26/01/2025,TP.HCM,Website & Online,Tablet-IPAD,Khách Smember,2,13.500.000 đ,21870000,1458000,No,hoàn thành
+CPS25-6083, 25/04/2025 ,Hà Nội,Online,Smartphone-S25,Khách cá nhân,2,19.800.000đ,33264000,2979000,No,hoàn thành
+CPS25-6150,23/03/2025,Hà Nội,Cua hang,Smartphone-S25,Khách Smember,1,19800000,15741000,496000,Yes,Đã hủy
+CPS25-6428, 01-21-2025 ,HCM,Shopee,Smartphone-S25,Khách Smember,1,19800000,16632000,1280000,No,Hoàn thành
+CPS25-6414,05-22-2025,HCM,Sàn TMĐT,Tablet-IPAD,Sinh viên - Văn phòng,2,13.500.000đ,21870000,1652000,No,hoàn thành
+CPS25-6111, 04-24-2025 ,Đà Nẵng,Website & Online,Tablet-IPAD,Sinh viên - Văn phòng,1,"13,500,000 VND",10328000,1058000,Yes,Hoàn thành
+CPS25-6214,2025-04-15,Hà Nội,Shopee,Smartphone-IP16,Sinh viên - Văn phòng,1,22.500.000 đ,19125000,1128000,No,hoàn thành
+CPS25-6555,25/06/2025,HCM,Shopee,PhuKien-SAC,Khách Smember,1,890.000 đ,481000,47000,No,Hoàn thành
+CPS25-6478,2025-05-22,TP.HCM,Website & Online,Smartphone-IP16,Khách cá nhân,1,22.500.000đ,19125000,2044000,No,Hoàn thành
+CPS25-6532,18/04/2025,DN,Website & Online,PhuKien-SAC,Khách cá nhân,1,890000,481000,78000,No,Hoàn thành
+CPS25-6270, 2025-06-01 ,Đà Nẵng,Sàn TMĐT,Smartphone-IP16,Khách Smember,2,"22,500,000 VND",38250000,2695000,No,Hoàn thành
+CPS25-6293, 2025-05-03 ,Đà Nẵng,Online,Smartphone-IP16,Khách cá nhân,1, 22.500.000 VNĐ ,19125000,1870000,No,Hoàn thành
+CPS25-6465, 01-27-2025 ,HCM,Cửa hàng trực tiếp,Laptop-ASUSVIVO,Khách cá nhân,3,15.900.000đ,36967000,1654000,Yes,Hoàn thành
+CPS25-6523, 2025-04-24 ,HCM,Sàn TMĐT,Smartphone-IP16,Khách cá nhân,1,"22,500,000 VND",19125000,1410000,No,Hoàn thành
+CPS25-6131,01-08-2025,DN,Cửa hàng trực tiếp,Laptop-MACM3,Khách cá nhân,1,27.900.000đ,23157000,1060000,No,Hoàn thành
+CPS25-6061, 05/01/2025 ,Đà Nẵng,Online,Smartphone-IP16,Sinh viên - Văn phòng,3,"22,500,000 VND",57375000,3962000,No,Hoàn thành
+CPS25-6342,05-25-2025,TP.HCM,Online,Laptop-MACM3,Khách Smember,2,27.900.000 đ,46314000,3879000,No,hoàn thành
+CPS25-6182,05/02/2025,HCM,Shopee,Laptop-MACM3,Khách Smember,1,27900000,23157000,1626000,No,Hoàn thành
+CPS25-6534,2025-06-14,HN,Cua hang,Laptop-MACM3,Khách Smember,1,27900000,23157000,617000,No,Hoàn thành
+CPS25-6046,07/02/2025,HCM,Cửa hàng trực tiếp,Smartphone-S25,Khách cá nhân,2,19800000,31482000,1169000,Yes,Hoàn thành
+CPS25-6389,24/04/2025,HN,Shopee,Smartphone-IP16,Sinh viên - Văn phòng,2,"22,500,000 VND",38250000,2967000,No,hoàn thành
+CPS25-6563,02-07-2025,DN,Cua hang,Smartphone-IP16,Sinh viên - Văn phòng,1,"22,500,000 VND",18112000,855000,Yes,hoàn thành
+CPS25-6070, 01-24-2025 ,HCM,Shopee,Laptop-ASUSVIVO,Sinh viên - Văn phòng,3, 15.900.000 VNĐ ,39114000,2377000,No,Đã hủy
+CPS25-6097,04-17-2025,HN,Cửa hàng trực tiếp,Smartphone-S25,Khách cá nhân,1,19.800.000 đ,15741000,547000,Yes,Đã hủy
+CPS25-6395, 2025-05-24 ,HN,Cua hang,Smartphone-S25,Sinh viên - Văn phòng,3,19800000,47223000,1884000,Yes,Hoàn thành
+CPS25-6520,06-10-2025,TP.HCM,Cửa hàng trực tiếp,Laptop-MACM3,Khách Smember,1,27900000,21901000,877000,Yes,Hoàn thành
+CPS25-6135, 2025-02-07 ,Hà Nội,Cửa hàng trực tiếp,Laptop-MACM3,Khách cá nhân,1,27900000,23157000,729000,No,hoàn thành
+CPS25-6479,2025-03-18,Hà Nội,Cua hang,Tablet-IPAD,Sinh viên - Văn phòng,3, 13.500.000 VNĐ ,32805000,1237000,No,Hoàn thành
+CPS25-6066,04/05/2025,HCM,Website & Online,Smartphone-S25,Sinh viên - Văn phòng,1, 19.800.000 VNĐ ,16632000,1608000,No,Hoàn thành
+CPS25-6144,03-16-2025,HCM,Shopee,Smartphone-S25,Khách cá nhân,2,19800000,33264000,2136000,No,Hoàn thành
+CPS25-6115, 2025-03-10 ,TP.HCM,Online,Smartphone-IP16,Sinh viên - Văn phòng,1, 22.500.000 VNĐ ,19125000,1513000,No,Hoàn thành
+CPS25-6088,2025-06-17,HN,Website & Online,Laptop-MACM3,Khách cá nhân,3,27900000,69471000,5996000,No,hoàn thành
+CPS25-6202,25/05/2025,Đà Nẵng,Cửa hàng trực tiếp,Tablet-IPAD,Khách cá nhân,1,13500000,10328000,491000,Yes,Hoàn thành
+CPS25-6132,2025-05-25,Hà Nội,Website & Online,Laptop-ASUSVIVO,Khách cá nhân,2,15.900.000đ,26076000,2658000,No,hoàn thành
+CPS25-6283,2025-03-02,DN,Online,Smartphone-S25,Khách Smember,1,"19,800,000 VND",16632000,1419000,No,Hoàn thành
+CPS25-6257,03-23-2025,TP.HCM,Sàn TMĐT,Smartphone-IP16,Khách Smember,1,22500000,18112000,1115000,Yes,Đã hủy
+CPS25-6501,2025-05-03,HN,Cua hang,Tablet-IPAD,Khách cá nhân,1,"13,500,000 VND",10328000,430000,Yes,Đã hủy
+CPS25-6370,2025-02-14,HN,Sàn TMĐT,Laptop-ASUSVIVO,Khách Smember,1, 15.900.000 VNĐ ,13038000,1100000,No,Hoàn thành
+CPS25-6170,2025-04-05,DN,Online,Smartphone-IP16,Khách Smember,1,22500000,18112000,1734000,Yes,Hoàn thành
+CPS25-6318, 06/06/2025 ,HN,Cua hang,Tablet-IPAD,Khách Smember,1,13.500.000 đ,10328000,493000,Yes,Đã hủy
+CPS25-6426,2025-05-23,Hà Nội,Cua hang,Tablet-IPAD,Khách cá nhân,1, 13.500.000 VNĐ ,10935000,496000,No,hoàn thành
+CPS25-6309, 01-22-2025 ,DN,Sàn TMĐT,PhuKien-TAINGHE,Khách cá nhân,1,1650000,957000,112000,No,Đã hủy
+CPS25-6518,2025-03-25,DN,Shopee,PhuKien-TAINGHE,Khách Smember,1,1650000,957000,102000,No,Hoàn thành
+CPS25-6515,2025-04-01,HCM,Shopee,Tablet-IPAD,Khách Smember,1,13.500.000đ,10935000,802000,No,Hoàn thành
+CPS25-6347, 05/05/2025 ,HCM,Cửa hàng trực tiếp,PhuKien-TAINGHE,Khách Smember,3,1.650.000đ,2871000,125000,No,hoàn thành
+CPS25-6018,06-06-2025,DN,Shopee,Laptop-ASUSVIVO,Khách Smember,1,15.900.000 đ,13038000,946000,No,Hoàn thành
+CPS25-6025,2025-04-11,Đà Nẵng,Website & Online,PhuKien-TAINGHE,Khách cá nhân,2,1.650.000 đ,1914000,233000,No,Hoàn thành
+CPS25-6287,07/06/2025,HCM,Cua hang,PhuKien-SAC,Sinh viên - Văn phòng,1,890.000đ,441000,26000,Yes,Hoàn thành
+CPS25-6271, 05-18-2025 ,HN,Cua hang,Tablet-IPAD,Khách cá nhân,2,13.500.000đ,21870000,702000,No,Hoàn thành
+CPS25-6177, 01/02/2025 ,DN,Cửa hàng trực tiếp,Smartphone-IP16,Khách cá nhân,1, 22.500.000 VNĐ ,18112000,669000,Yes,Hoàn thành
+CPS25-6040,08/05/2025,DN,Online,Smartphone-IP16,Khách cá nhân,1,22.500.000 đ,19125000,1558000,No,Hoàn thành
+CPS25-6486, 2025-06-15 ,HCM,Sàn TMĐT,PhuKien-SAC,Sinh viên - Văn phòng,1,890000,441000,63000,Yes,Hoàn thành
+CPS25-6085,02-09-2025,HN,Sàn TMĐT,Smartphone-IP16,Sinh viên - Văn phòng,1,"22,500,000 VND",19125000,1169000,No,Hoàn thành
+CPS25-6305,11/02/2025,Đà Nẵng,Online,Smartphone-S25,Khách Smember,2,19.800.000đ,33264000,2134000,No,Đã hủy
+CPS25-6470, 06-21-2025 ,TP.HCM,Shopee,Smartphone-IP16,Sinh viên - Văn phòng,1,"22,500,000 VND",19125000,1278000,No,Hoàn thành
+CPS25-6168,2025-02-20,Hà Nội,Cua hang,Smartphone-IP16,Khách cá nhân,1,22.500.000đ,19125000,520000,No,hoàn thành
+CPS25-6382,06-11-2025,Đà Nẵng,Online,Smartphone-IP16,Sinh viên - Văn phòng,1,22.500.000đ,18112000,1675000,Yes,hoàn thành
+CPS25-6345,24/05/2025,Đà Nẵng,Cua hang,Tablet-IPAD,Khách cá nhân,2,13.500.000 đ,20655000,801000,Yes,Hoàn thành
+CPS25-6100,13/06/2025,Đà Nẵng,Shopee,Smartphone-IP16,Sinh viên - Văn phòng,1,22.500.000đ,19125000,1477000,No,Hoàn thành
+CPS25-6069,01/04/2025,Hà Nội,Website & Online,Smartphone-S25,Khách cá nhân,3,"19,800,000 VND",49896000,5275000,No,hoàn thành
+CPS25-6392,04-05-2025,TP.HCM,Website & Online,Smartphone-IP16,Khách Smember,1, 22.500.000 VNĐ ,19125000,1929000,No,Đã hủy
+CPS25-6245,2025-05-24,TP.HCM,Cua hang,Tablet-IPAD,Khách cá nhân,1, 13.500.000 VNĐ ,10935000,423000,No,hoàn thành
+CPS25-6445,2025-06-11,Hà Nội,Sàn TMĐT,Smartphone-IP16,Khách cá nhân,2,"22,500,000 VND",38250000,2412000,No,Hoàn thành
+CPS25-6546, 05-24-2025 ,HN,Cửa hàng trực tiếp,Smartphone-IP16,Khách Smember,2,22500000,36225000,1242000,Yes,Hoàn thành
+CPS25-6552,2025-03-16,DN,Online,Tablet-IPAD,Sinh viên - Văn phòng,1,13.500.000đ,10935000,942000,No,Hoàn thành
+CPS25-6588,27/04/2025,TP.HCM,Cua hang,Tablet-IPAD,Khách Smember,1,"13,500,000 VND",10935000,370000,No,Hoàn thành
+CPS25-6323,2025-06-11,HN,Cửa hàng trực tiếp,PhuKien-SAC,Khách cá nhân,1, 890.000 VNĐ ,441000,23000,Yes,hoàn thành
+CPS25-6311,2025-02-04,TP.HCM,Shopee,Laptop-ASUSVIVO,Khách cá nhân,1, 15.900.000 VNĐ ,13038000,904000,No,Hoàn thành
+CPS25-6328,02-14-2025,HCM,Sàn TMĐT,PhuKien-SAC,Khách cá nhân,1,890000,481000,60000,No,Hoàn thành
+CPS25-6406,03-06-2025,HCM,Cửa hàng trực tiếp,Smartphone-S25,Khách cá nhân,1,19800000,15741000,605000,Yes,Hoàn thành
+CPS25-6598, 03/06/2025 ,DN,Cửa hàng trực tiếp,Laptop-MACM3,Khách cá nhân,2, 27.900.000 VNĐ ,43803000,1895000,Yes,Hoàn thành
+CPS25-6087,16/03/2025,Hà Nội,Website & Online,PhuKien-SAC,Khách cá nhân,1, 890.000 VNĐ ,441000,51000,Yes,Hoàn thành
+CPS25-6487,02/05/2025,HN,Online,Smartphone-S25,Khách cá nhân,0, 19.800.000 VNĐ ,16632000,1711000,No,Hoàn thành
+CPS25-6232,01-23-2025,Đà Nẵng,Website & Online,Smartphone-S25,Khách Smember,2,19.800.000đ,31482000,1975000,Yes,Hoàn thành
+CPS25-6301, 24/02/2025 ,TP.HCM,Shopee,PhuKien-TAINGHE,Khách Smember,1,1.650.000 đ,957000,88000,No,Hoàn thành
+CPS25-6019,09/05/2025,HN,Shopee,Smartphone-S25,Khách cá nhân,-1,19800000,31482000,2446000,Yes,Hoàn thành
+CPS25-6136,2025-04-03,Hà Nội,Online,Laptop-ASUSVIVO,Sinh viên - Văn phòng,1,15.900.000 đ,13038000,1179000,No,hoàn thành
+CPS25-6208,17/03/2025,Hà Nội,Cửa hàng trực tiếp,PhuKien-TAINGHE,Khách cá nhân,1,1.650.000 đ,957000,51000,No,Hoàn thành
+CPS25-6280, 05-24-2025 ,Đà Nẵng,Sàn TMĐT,PhuKien-SAC,Khách Smember,1,890000,481000,59000,No,Hoàn thành
+CPS25-6410,05-27-2025,TP.HCM,Cua hang,Smartphone-IP16,Khách Smember,2,22.500.000 đ,38250000,1056000,No,Hoàn thành
+CPS25-6461,06-19-2025,TP.HCM,Website & Online,Laptop-MACM3,Sinh viên - Văn phòng,1,27.900.000 đ,23157000,1992000,No,hoàn thành
+CPS25-6238,07/06/2025,DN,Online,Smartphone-IP16,Khách Smember,1,"22,500,000 VND",18112000,1873000,Yes,hoàn thành
+CPS25-6148,2025-06-14,HN,Website & Online,Smartphone-IP16,Khách Smember,2,"22,500,000 VND",38250000,3697000,No,Hoàn thành
+CPS25-6496, 2025-01-21 ,Hà Nội,Cửa hàng trực tiếp,Tablet-IPAD,Sinh viên - Văn phòng,1,13.500.000 đ,10935000,403000,No,Hoàn thành
+CPS25-6455,2025-05-07,DN,Website & Online,Laptop-MACM3,Sinh viên - Văn phòng,2,27.900.000 đ,46314000,4035000,No,Đã hủy
+CPS25-6002,05-06-2025,DN,Sàn TMĐT,Tablet-IPAD,Khách Smember,1,"13,500,000 VND",10935000,716000,No,Hoàn thành
+CPS25-6005,2025-01-14,DN,Website & Online,Smartphone-S25,Khách cá nhân,2,19.800.000 đ,33264000,1997000,No,Hoàn thành
+CPS25-6343,01-09-2025,Hà Nội,Website & Online,PhuKien-TAINGHE,Khách cá nhân,1, 1.650.000 VNĐ ,957000,110000,No,Hoàn thành
+CPS25-6183,23/02/2025,HCM,Sàn TMĐT,Tablet-IPAD,Sinh viên - Văn phòng,1,13.500.000 đ,10935000,698000,No,hoàn thành
+CPS25-6205,2025-04-01,Đà Nẵng,Cua hang,Smartphone-S25,Khách Smember,,19.800.000 đ,15741000,526000,Yes,hoàn thành
+CPS25-6125,07/05/2025,Hà Nội,Cua hang,Laptop-ASUSVIVO,Sinh viên - Văn phòng,1,15900000,12322000,531000,Yes,Hoàn thành
+CPS25-6157,01/01/2025,Hà Nội,Cua hang,Smartphone-S25,Khách cá nhân,2,19.800.000đ,31482000,1119000,Yes,Hoàn thành
+CPS25-6591,2025-03-14,Đà Nẵng,Online,Laptop-ASUSVIVO,Khách cá nhân,1,15.900.000đ,13038000,1134000,No,Hoàn thành
+CPS25-6191,01-09-2025,HN,Shopee,Smartphone-S25,Sinh viên - Văn phòng,2,19800000,33264000,2717000,No,Hoàn thành
+CPS25-6038,2025-05-10,TP.HCM,Cửa hàng trực tiếp,PhuKien-SAC,Khách Smember,1,890.000 đ,481000,26000,No,hoàn thành
+CPS25-6201,2025-06-12,Đà Nẵng,Cửa hàng trực tiếp,Laptop-ASUSVIVO,Sinh viên - Văn phòng,1,15.900.000 đ,13038000,485000,No,Hoàn thành
+CPS25-6572,2025-05-24,DN,Online,PhuKien-SAC,Khách Smember,1, 890.000 VNĐ ,481000,77000,No,Hoàn thành
+CPS25-6071,03-20-2025,DN,Online,PhuKien-TAINGHE,Khách cá nhân,1,1.650.000đ,957000,91000,No,Hoàn thành
+CPS25-6545,11/06/2025,Đà Nẵng,Cua hang,Smartphone-IP16,Khách Smember,1,"22,500,000 VND",18112000,783000,Yes,hoàn thành
+CPS25-6074,01-11-2025,Đà Nẵng,Cửa hàng trực tiếp,Laptop-MACM3,Sinh viên - Văn phòng,2,27.900.000 đ,43803000,1813000,Yes,Hoàn thành
+CPS25-6566,01-26-2025,Đà Nẵng,Shopee,Laptop-ASUSVIVO,Khách cá nhân,2,15.900.000 đ,26076000,1601000,No,Hoàn thành
+CPS25-6438,2025-01-01,Đà Nẵng,Sàn TMĐT,Smartphone-S25,Khách Smember,2,19.800.000đ,33264000,2743000,No,Hoàn thành
+CPS25-6315, 24/01/2025 ,TP.HCM,Sàn TMĐT,Smartphone-S25,Khách Smember,1,19.800.000đ,16632000,958000,No,Đã hủy
+CPS25-6502,06-08-2025,HN,Cửa hàng trực tiếp,Smartphone-S25,Sinh viên - Văn phòng,1,"19,800,000 VND",15741000,669000,Yes,Hoàn thành
+CPS25-6211,07/02/2025,DN,Sàn TMĐT,PhuKien-TAINGHE,Khách Smember,1,1650000,957000,115000,No,Hoàn thành
+CPS25-6556,02-02-2025,DN,Sàn TMĐT,Tablet-IPAD,Khách cá nhân,1,13.500.000đ,10935000,947000,No,Hoàn thành
+CPS25-6151,02-12-2025,DN,Cửa hàng trực tiếp,Tablet-IPAD,Khách Smember,2,13.500.000đ,21870000,728000,No,Hoàn thành
+CPS25-6051, 2025-06-24 ,HN,Cửa hàng trực tiếp,Laptop-ASUSVIVO,Khách cá nhân,1,"15,900,000 VND",12322000,550000,Yes,Hoàn thành
+CPS25-6493,14/06/2025,Hà Nội,Cua hang,Tablet-IPAD,Sinh viên - Văn phòng,1,"13,500,000 VND",10328000,502000,Yes,Hoàn thành
+CPS25-6165, 08/06/2025 ,Đà Nẵng,Cua hang,Smartphone-IP16,Sinh viên - Văn phòng,1, 22.500.000 VNĐ ,19125000,704000,No,Hoàn thành
+CPS25-6392,04-05-2025,TP.HCM,Website & Online,Smartphone-IP16,Khách Smember,1, 22.500.000 VNĐ ,19125000,1929000,No,Đã hủy
+CPS25-6224,2025-05-11,TP.HCM,Sàn TMĐT,Smartphone-S25,Khách Smember,1,19800000,16632000,1281000,No,Hoàn thành
+CPS25-6317,05-08-2025,HN,Sàn TMĐT,Laptop-ASUSVIVO,Khách Smember,1,"15,900,000 VND",13038000,1120000,No,Đã hủy
+CPS25-6471, 2025-05-16 ,DN,Cua hang,Laptop-MACM3,Khách Smember,1,27.900.000đ,21901000,944000,Yes,Hoàn thành
+CPS25-6594, 06-08-2025 ,Đà Nẵng,Cua hang,Smartphone-IP16,Khách cá nhân,1,22.500.000đ,19125000,831000,No,hoàn thành
+CPS25-6533,2025-05-18,HN,Cua hang,Smartphone-S25,Khách cá nhân,3,19.800.000đ,49896000,1415000,No,Hoàn thành
+CPS25-6104,05-10-2025,HN,Sàn TMĐT,Tablet-IPAD,Khách cá nhân,1,13.500.000đ,10935000,812000,No,hoàn thành
+CPS25-6310,06-27-2025,Hà Nội,Sàn TMĐT,Laptop-MACM3,Khách cá nhân,1,27.900.000đ,23157000,1975000,No,Đã hủy
+CPS25-6450, 2025-04-28 ,HN,Cua hang,Smartphone-IP16,Khách Smember,2,22.500.000đ,38250000,1078000,No,Hoàn thành
+CPS25-6140,02-21-2025,HN,Website & Online,Smartphone-S25,Sinh viên - Văn phòng,1,"19,800,000 VND",16632000,1237000,No,Hoàn thành
+CPS25-6056,01-11-2025,HCM,Cua hang,Laptop-ASUSVIVO,Khách Smember,1,15.900.000 đ,13038000,381000,No,Hoàn thành
+CPS25-6524,16/06/2025,HCM,Cua hang,Laptop-MACM3,Sinh viên - Văn phòng,1, 27.900.000 VNĐ ,23157000,1057000,No,Hoàn thành
+CPS25-6258,2025-04-06,HN,Website & Online,PhuKien-SAC,Sinh viên - Văn phòng,1, 890.000 VNĐ ,481000,76000,No,hoàn thành
+CPS25-6282,26/02/2025,Đà Nẵng,Sàn TMĐT,PhuKien-TAINGHE,Khách Smember,1,1.650.000đ,957000,85000,No,Đã hủy
+CPS25-6237,02/03/2025,Đà Nẵng,Cua hang,Laptop-MACM3,Sinh viên - Văn phòng,2,"27,900,000 VND",43803000,2109000,Yes,hoàn thành
+CPS25-6432,04-27-2025,HN,Cửa hàng trực tiếp,Smartphone-S25,Khách cá nhân,2,19.800.000đ,33264000,1085000,No,hoàn thành
+CPS25-6292,28/01/2025,Hà Nội,Website & Online,Smartphone-IP16,Khách Smember,1, 22.500.000 VNĐ ,19125000,1563000,No,Hoàn thành
+CPS25-6162,12/06/2025,Hà Nội,Cua hang,Laptop-ASUSVIVO,Khách cá nhân,1,"15,900,000 VND",12322000,383000,Yes,Hoàn thành
+CPS25-6017,2025-02-07,Đà Nẵng,Website & Online,PhuKien-SAC,Sinh viên - Văn phòng,1,890000,441000,61000,Yes,Hoàn thành
+CPS25-6507, 2025-03-20 ,HN,Online,Smartphone-IP16,Sinh viên - Văn phòng,1, 22.500.000 VNĐ ,18112000,1477000,Yes,Đã hủy
+CPS25-6184, 03-25-2025 ,DN,Cửa hàng trực tiếp,PhuKien-SAC,Khách cá nhân,1,890.000 đ,441000,22000,Yes,hoàn thành
+CPS25-6027,2025-03-22,DN,Cua hang,Laptop-MACM3,Khách cá nhân,1,27.900.000 đ,21901000,813000,Yes,hoàn thành
+CPS25-6355,2025-03-13,TP.HCM,Shopee,Laptop-MACM3,Khách Smember,,"27,900,000 VND",23157000,1522000,No,Hoàn thành
+CPS25-6264, 26/06/2025 ,Hà Nội,Shopee,Smartphone-S25,Sinh viên - Văn phòng,3,19.800.000 đ,49896000,3333000,No,Đã hủy
+CPS25-6122,01-05-2025,DN,Shopee,Smartphone-S25,Khách Smember,3,"19,800,000 VND",47223000,3533000,Yes,hoàn thành
+CPS25-6053,07/05/2025,TP.HCM,Website & Online,Smartphone-S25,Sinh viên - Văn phòng,1,"19,800,000 VND",16632000,1569000,No,Hoàn thành
+CPS25-6375,17/01/2025,HN,Sàn TMĐT,PhuKien-TAINGHE,Sinh viên - Văn phòng,1, 1.650.000 VNĐ ,883000,91000,Yes,hoàn thành
+CPS25-6358,2025-01-22,HN,Cửa hàng trực tiếp,Tablet-IPAD,Sinh viên - Văn phòng,2,13500000,20655000,846000,Yes,Đã hủy
+CPS25-6246,2025-03-11,HN,Cửa hàng trực tiếp,Laptop-ASUSVIVO,Sinh viên - Văn phòng,1,15.900.000đ,12322000,374000,Yes,hoàn thành
+CPS25-6037,10/01/2025,Hà Nội,Online,Smartphone-S25,Khách cá nhân,0,19800000,16632000,1358000,No,Hoàn thành
+CPS25-6557,03-16-2025,HN,Sàn TMĐT,Laptop-ASUSVIVO,Khách cá nhân,1,15.900.000đ,13038000,942000,No,Hoàn thành
+CPS25-6207, 04-08-2025 ,HCM,Shopee,Laptop-MACM3,Khách Smember,1, 27.900.000 VNĐ ,23157000,1360000,No,Hoàn thành
+CPS25-6052, 11/06/2025 ,Hà Nội,Cửa hàng trực tiếp,Laptop-MACM3,Khách cá nhân,2,27.900.000 đ,46314000,1561000,No,Đã hủy
+CPS25-6573, 2025-05-24 ,HCM,Website & Online,Smartphone-IP16,Sinh viên - Văn phòng,2,22.500.000 đ,38250000,3943000,No,Đã hủy
+CPS25-6042,14/01/2025,HCM,Shopee,Smartphone-S25,Khách cá nhân,1, 19.800.000 VNĐ ,16632000,1317000,No,Đã hủy
+CPS25-6313,28/01/2025,TP.HCM,Shopee,Smartphone-S25,Sinh viên - Văn phòng,3, 19.800.000 VNĐ ,49896000,3942000,No,Hoàn thành
+CPS25-6430,03-26-2025,TP.HCM,Cua hang,Tablet-IPAD,Khách Smember,1,13.500.000 đ,10328000,322000,Yes,hoàn thành
+CPS25-6378, 08/02/2025 ,HN,Cửa hàng trực tiếp,Laptop-ASUSVIVO,Khách cá nhân,3,15.900.000đ,36967000,1589000,Yes,Hoàn thành
+CPS25-6585,03-22-2025,Hà Nội,Website & Online,Laptop-MACM3,Sinh viên - Văn phòng,1, 27.900.000 VNĐ ,23157000,1477000,No,hoàn thành
+CPS25-6443,05-03-2025,HCM,Shopee,Smartphone-S25,Khách Smember,2,19800000,33264000,1943000,No,Hoàn thành
+CPS25-6022,2025-02-16,HCM,Cua hang,Laptop-ASUSVIVO,Sinh viên - Văn phòng,1, 15.900.000 VNĐ ,12322000,502000,Yes,Đã hủy
+CPS25-6285, 21/04/2025 ,TP.HCM,Sàn TMĐT,Smartphone-IP16,Khách cá nhân,1,22500000,18112000,1391000,Yes,Hoàn thành
+CPS25-6506,04-26-2025,TP.HCM,Sàn TMĐT,Smartphone-IP16,Sinh viên - Văn phòng,3,22.500.000đ,57375000,3660000,No,hoàn thành
+CPS25-6468,2025-04-04,HN,Online,Smartphone-S25,Khách Smember,1, 19.800.000 VNĐ ,16632000,1738000,No,Hoàn thành
+CPS25-6526,2025-02-01,HN,Shopee,Smartphone-S25,Sinh viên - Văn phòng,1,19800000,15741000,1056000,Yes,Hoàn thành
+CPS25-6528, 06-19-2025 ,Đà Nẵng,Website & Online,PhuKien-SAC,Khách Smember,1,"890,000 VND",441000,72000,Yes,Hoàn thành
+CPS25-6418,16/04/2025,DN,Cửa hàng trực tiếp,Smartphone-IP16,Khách Smember,1, 22.500.000 VNĐ ,18112000,506000,Yes,Hoàn thành
+CPS25-6561,02-20-2025,Hà Nội,Shopee,Smartphone-IP16,Khách Smember,1,22.500.000đ,18112000,1583000,Yes,Hoàn thành
+CPS25-6102,04-11-2025,Hà Nội,Shopee,Laptop-MACM3,Sinh viên - Văn phòng,1,27.900.000đ,21901000,1682000,Yes,hoàn thành
+CPS25-6397,03-26-2025,Đà Nẵng,Website & Online,Smartphone-S25,Khách cá nhân,2,"19,800,000 VND",33264000,2834000,No,hoàn thành
+CPS25-6033, 07/04/2025 ,TP.HCM,Shopee,PhuKien-SAC,Khách Smember,1,890000,481000,44000,No,Hoàn thành
+CPS25-6058,05-14-2025,Đà Nẵng,Online,Smartphone-S25,Sinh viên - Văn phòng,1,19800000,16632000,1478000,No,Hoàn thành

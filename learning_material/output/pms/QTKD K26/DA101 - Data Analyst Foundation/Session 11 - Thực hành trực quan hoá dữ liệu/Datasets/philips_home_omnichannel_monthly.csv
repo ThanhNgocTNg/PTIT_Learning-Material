@@ -1,0 +1,401 @@
+﻿Record_ID,Order_Date,Quarter,Region,Sales_Channel,Product_Combo,Customer_Name,Traffic_Visits,Quantity,Unit_Price_VND,Discount_VND,Net_Revenue_VND,COGS_VND,Marketing_Cost_VND,Customer_Rating_5,Order_Status,Customer_Note
+PHIL11-1001,2025-01-24,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Nguyễn Hải Thảo,75,2,680000,0,1360000,789000,89000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1002,2025-02-14,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lý Minh Yến,30,1,350000,20000,330000,224000,23000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1003,2025-03-10,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lê Bảo Lan,40,1,520000,0,520000,286000,44000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1004,2025-04-03,Q2-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Lý Ngọc Linh,44,1,190000,20000,170000,91000,21000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1005,2025-05-14,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đinh Thu Giang,54,1,680000,0,680000,394000,36000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1006,2025-06-12,Q2-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Hồ Hoàng Vy,206,3,350000,20000,1030000,672000,43000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1007,2025-07-11,Q3-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Hồ Đức Chi,73,1,520000,0,520000,286000,31000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1008,2025-08-02,Q3-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Ngô Thu Linh,109,3,190000,0,570000,274000,33000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1009,2025-09-23,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lê Khánh Nam,47,1,680000,0,680000,394000,93000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1010,2025-10-15,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Phạm Khánh Kiệt,58,1,350000,50000,300000,224000,24000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1011,2025-11-26,Q4-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đặng Hải Mai,43,1,520000,0,520000,286000,64000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1012,2025-12-19,Q4-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Ngô Anh Dũng,137,2,190000,0,380000,182000,23000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1013,2025-01-17,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Lý Văn An,169,4,680000,0,2720000,1578000,147000,4.9,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1014,2025-02-14,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lê Đức Bình,70,1,350000,0,350000,224000,21000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1015,2025-03-14,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đỗ Mai Linh,66,1,520000,0,520000,286000,38000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1016,2025-04-26,Q2-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Lê Văn Khoa,143,5,190000,20000,930000,456000,117000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1017,2025-05-04,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hồ Anh Sơn,144,3,680000,0,2040000,1183000,85000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1018,2025-06-06,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Vũ Hoàng Trang,294,4,350000,0,1400000,896000,80000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1019,2025-07-02,Q3-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Vũ Minh Giang,48,1,520000,50000,470000,286000,65000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1020,2025-08-22,Q3-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Đỗ Tuấn Long,310,5,190000,0,950000,456000,60000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1021,2025-09-05,Q3-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đặng Phương Ngân,44,1,680000,0,680000,394000,79000,4.9,Đã hủy,Khách hài lòng tốc độ phục vụ
+PHIL11-1022,2025-10-21,Q4-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Phạm Ngọc Kiệt,212,3,350000,20000,1030000,672000,138000,4.5,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1023,2025-11-24,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Võ Mai An,137,2,520000,0,1040000,572000,128000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1024,2025-12-10,Q4-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Đỗ Văn Huyền,74,1,190000,0,190000,91000,13000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1025,2025-01-09,Q1-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Trần Hải Lan,52,1,680000,0,680000,394000,39000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1026,2025-02-25,Q1-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Trịnh Thanh Linh,57,1,350000,0,350000,224000,31000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1027,2025-03-21,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đặng Văn Quân,110,2,520000,50000,990000,572000,102000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1028,2025-04-28,Q2-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Vũ Thanh Đạt,251,4,190000,0,760000,365000,98000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1029,2025-05-24,Q2-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Dương Bảo Bình,125,4,680000,0,2720000,1578000,356000,4.7,Đã hủy,Khách hài lòng tốc độ phục vụ
+PHIL11-1030,2025-06-27,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Bùi Hải Sơn,247,4,350000,0,1400000,896000,132000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1031,2025-07-18,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Ngô Phương Kiệt,63,1,520000,0,520000,286000,29000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1032,2025-08-04,Q3-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Ngô Mai Giang,84,2,190000,0,380000,182000,52000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1033,2025-09-22,Q3-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Phạm Anh Mai,150,3,680000,0,2040000,1183000,116000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1034,2025-10-21,Q4-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Hồ Phương Tuấn,93,2,350000,0,700000,448000,49000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1035,2025-11-07,Q4-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Đỗ Mai Long,55,1,520000,0,520000,286000,35000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1036,2025-12-17,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trịnh Thị Linh,90,2,190000,0,380000,182000,41000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1037,2025-01-20,Q1-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Phạm Thị Châu,36,1,680000,0,680000,394000,92000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1038,2025-02-11,Q1-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Dương Quốc Quân,98,2,350000,0,700000,448000,51000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1039,2025-03-02,Q1-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Trần Hải Kiệt,97,2,520000,0,1040000,572000,93000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1040,2025-04-02,Q2-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Đỗ Hải Hà,112,2,190000,0,380000,182000,53000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1041,2025-05-09,Q2-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Dương Thu Tuấn,34,1,680000,0,680000,394000,88000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1042,2025-06-11,Q2-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Phạm Ngọc An,118,3,350000,0,1050000,672000,93000,4.6,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1043,2025-07-26,Q3-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Trịnh Minh Linh,116,2,520000,0,1040000,572000,102000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1044,2025-08-20,Q3-2025,Hải Phòng,Website Chính thức,Nhóm Phụ kiện & Combo,Võ Khánh Châu,108,2,190000,0,380000,182000,39000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1045,2025-09-16,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đặng Đức Khoa,139,3,680000,50000,1990000,1183000,175000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1046,2025-10-09,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Phan Minh Châu,73,1,350000,0,350000,224000,44000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1047,2025-11-22,Q4-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Đặng Ngọc Quân,103,2,520000,0,1040000,572000,70000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1048,2025-12-02,Q4-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Dương Tuấn Quân,134,2,190000,0,380000,182000,37000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1049,2025-01-19,Q1-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Đỗ Gia Kiệt,86,2,680000,0,1360000,789000,105000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1050,2025-02-26,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Nguyễn Thị Lan,126,3,350000,0,1050000,672000,98000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1051,2025-03-22,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Đặng Anh Linh,62,2,520000,0,1040000,572000,102000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1052,2025-04-27,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Lê Bảo Huyền,46,1,190000,50000,140000,91000,19000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1053,2025-05-14,Q2-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Lý Văn Giang,138,2,680000,20000,1340000,789000,158000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1054,2025-06-11,Q2-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Phan Phương Đạt,50,1,350000,0,350000,224000,27000,3.9,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1055,2025-07-01,Q3-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Hoàng Phương Ngân,145,2,520000,0,1040000,572000,77000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1056,2025-08-02,Q3-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hoàng Hoàng Dũng,59,1,190000,0,190000,91000,18000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1057,2025-09-08,Q3-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Vũ Thu Khoa,126,3,680000,0,2040000,1183000,122000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1058,2025-10-25,Q4-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Phạm Thu Đạt,62,2,350000,20000,680000,448000,90000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1059,2025-11-23,Q4-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Võ Khánh Mai,162,3,520000,0,1560000,858000,160000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1060,2025-12-16,Q4-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Đinh Gia Mai,66,2,190000,0,380000,182000,48000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1061,2025-01-25,Q1-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Dương Mai Châu,55,1,680000,0,680000,394000,83000,4.8,Đã hủy,Phản hồi giao chậm giờ cao điểm
+PHIL11-1062,2025-02-22,Q1-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Đặng Tuấn Giang,142,2,350000,50000,650000,448000,36000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1063,2025-03-16,Q1-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Trịnh Mai Dũng,62,1,520000,50000,470000,286000,32000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1064,2025-04-25,Q2-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Bùi Minh Tuấn,29,1,190000,50000,140000,91000,12000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1065,2025-05-10,Q2-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Lê Thanh Hà,59,1,680000,50000,630000,394000,50000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1066,2025-06-12,Q2-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Vũ Quốc Tùng,40,1,350000,20000,330000,224000,46000,3.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1067,2025-07-17,Q3-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Nguyễn Thu Lan,64,1,520000,0,520000,286000,47000,3.9,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1068,2025-08-11,Q3-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Trần Mai Trang,133,3,190000,0,570000,274000,77000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1069,2025-09-26,Q3-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Dương Đức Thảo,101,2,680000,0,1360000,789000,138000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1070,2025-10-18,Q4-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Vũ Quốc Tuấn,57,2,350000,0,700000,448000,85000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1071,2025-11-04,Q4-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Trần Bảo Linh,219,3,520000,0,1560000,858000,160000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1072,2025-12-26,Q4-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Lý Văn Tuấn,254,4,190000,20000,740000,365000,56000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1073,2025-01-10,Q1-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Lê Tuấn Vy,42,1,680000,0,680000,394000,77000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1074,2025-02-10,Q1-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Dương Quốc Bình,65,2,350000,0,700000,448000,36000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1075,2025-03-18,Q1-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Trần Mai Hà,123,2,520000,0,1040000,572000,123000,4.0,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1076,2025-04-25,Q2-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Dương Quốc Bình,53,1,190000,0,190000,91000,12000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1077,2025-05-01,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Lê Minh Đạt,56,1,680000,0,680000,394000,83000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1078,2025-06-05,Q2-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Trần Hoàng Mai,74,1,350000,50000,300000,224000,15000,5.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1079,2025-07-04,Q3-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đinh Tuấn Chi,32,1,520000,0,520000,286000,72000,4.8,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+PHIL11-1080,2025-08-12,Q3-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Hoàng Phương Tùng,143,2,190000,0,380000,182000,25000,3.8,Đã hủy,Khách hài lòng tốc độ phục vụ
+PHIL11-1081,2025-09-06,Q3-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Phạm Ngọc Yến,117,2,680000,0,1360000,789000,111000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1082,2025-10-05,Q4-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Nguyễn Gia Hà,209,3,350000,0,1050000,672000,72000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1083,2025-11-22,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lê Hoàng Mai,258,5,520000,0,2600000,1430000,131000,5.0,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1084,2025-12-18,Q4-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Lý Anh Ngân,101,2,190000,0,380000,182000,25000,4.2,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+PHIL11-1085,2025-01-15,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Vũ Thu Phúc,42,1,680000,0,680000,394000,65000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1086,2025-02-13,Q1-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Phan Bảo Ngân,75,1,350000,0,350000,224000,17000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1087,2025-03-16,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Nguyễn Hoàng Khoa,225,3,520000,0,1560000,858000,187000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1088,2025-04-18,Q2-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Võ Khánh Châu,74,1,190000,0,190000,91000,12000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1089,2025-05-23,Q2-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Trần Khánh Linh,67,1,680000,0,680000,394000,65000,3.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1090,2025-06-14,Q2-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Võ Ngọc Đạt,68,1,350000,50000,300000,224000,20000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1091,2025-07-21,Q3-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Dương Phương Linh,62,1,520000,0,520000,286000,28000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1092,2025-08-09,Q3-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Đỗ Phương Kiệt,133,3,190000,50000,520000,274000,31000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1093,2025-09-13,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hồ Mai Dũng,65,1,680000,0,680000,394000,50000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1094,2025-10-12,Q4-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Phan Phương Kiệt,204,3,350000,0,1050000,672000,121000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1095,2025-11-04,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Nguyễn Thu Phúc,69,1,520000,0,520000,286000,71000,4.7,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1096,2025-12-15,Q4-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Lý Gia Bình,71,1,190000,0,190000,91000,12000,3.6,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+PHIL11-1097,2025-01-22,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Trần Khánh Khoa,30,1,680000,20000,660000,394000,80000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1098,2025-02-14,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Phan Quốc Bình,51,1,350000,0,350000,224000,26000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1099,2025-03-15,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hồ Bảo Bình,67,1,520000,0,520000,286000,38000,4.9,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1100,2025-04-01,Q2-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Đặng Thị Thảo,70,1,190000,20000,170000,91000,8000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1101,2025-05-21,Q2-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Đinh Thu Nam,56,1,680000,0,680000,394000,49000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1102,2025-06-23,Q2-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Dương Thanh Huyền,252,4,350000,50000,1350000,896000,157000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1103,2025-07-09,Q3-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Lê Mai Linh,136,2,520000,0,1040000,572000,61000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1104,2025-08-26,Q3-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đặng Tuấn An,70,1,190000,0,190000,91000,8000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1105,2025-09-21,Q3-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Phạm Thanh Huyền,39,1,680000,50000,630000,394000,56000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1106,2025-10-05,Q4-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Phạm Đức Bình,33,1,350000,0,350000,224000,37000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1107,2025-11-07,Q4-2025,Đà Nẵng,Shopee Mall,Dòng Mới Ra mắt 2025,Nguyễn Hải Linh,87,2,520000,50000,990000,572000,108000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1108,2025-12-04,Q4-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Phạm Hải Mai,133,4,190000,0,760000,365000,73000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1109,2025-01-27,Q1-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Võ Đức Huyền,148,2,680000,0,1360000,789000,95000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1110,2025-02-28,Q1-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Trần Thu Lan,133,3,350000,50000,1000000,672000,79000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1111,2025-03-18,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Bùi Tuấn Mai,40,1,520000,0,520000,286000,49000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1112,2025-04-26,Q2-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Nguyễn Gia Tuấn,270,4,190000,0,760000,365000,101000,4.4,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1113,2025-05-12,Q2-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Đặng Mai Nam,163,3,680000,0,2040000,1183000,210000,4.8,Hoàn trả,Khách hài lòng tốc độ phục vụ
+PHIL11-1114,2025-06-13,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Lý Mai Châu,137,2,350000,0,700000,448000,71000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1115,2025-07-21,Q3-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Nguyễn Bảo Ngân,204,4,520000,0,2080000,1144000,91000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1116,2025-08-18,Q3-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Ngô Văn Trang,52,1,190000,0,190000,91000,14000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1117,2025-09-01,Q3-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Đỗ Gia Long,144,2,680000,0,1360000,789000,135000,4.1,Đã hủy,Khách hài lòng tốc độ phục vụ
+PHIL11-1118,2025-10-11,Q4-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lý Văn Vy,140,5,350000,0,1750000,1120000,228000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1119,2025-11-07,Q4-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lê Gia Trang,84,3,520000,0,1560000,858000,199000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1120,2025-12-20,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đặng Tuấn Yến,147,3,190000,0,570000,274000,48000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1121,2025-01-20,Q1-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Hồ Văn Thảo,147,3,680000,0,2040000,1183000,281000,4.3,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1122,2025-02-23,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Hồ Hải Chi,64,1,350000,50000,300000,224000,26000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1123,2025-03-03,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Đặng Thanh Châu,347,5,520000,0,2600000,1430000,251000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1124,2025-04-07,Q2-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Dương Minh Đạt,34,1,190000,20000,170000,91000,18000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1125,2025-05-08,Q2-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Đặng Mai Kiệt,109,2,680000,50000,1310000,789000,165000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1126,2025-06-18,Q2-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Lý Thu Kiệt,29,1,350000,0,350000,224000,45000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1127,2025-07-05,Q3-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Hoàng Minh Đạt,54,1,520000,0,520000,286000,60000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1128,2025-08-07,Q3-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đinh Thị Long,221,3,190000,0,570000,274000,26000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1129,2025-09-10,Q3-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Phạm Minh Dũng,206,5,680000,20000,3380000,1972000,313000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1130,2025-10-03,Q4-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Dương Khánh Yến,73,2,350000,0,700000,448000,79000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1131,2025-11-12,Q4-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Trần Anh Vy,51,1,520000,0,520000,286000,57000,4.9,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1132,2025-12-25,Q4-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Võ Thị Tùng,124,2,190000,20000,360000,182000,34000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1133,2025-01-07,Q1-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Vũ Văn Long,127,2,680000,0,1360000,789000,137000,4.6,Đã hủy,Phản hồi giao chậm giờ cao điểm
+PHIL11-1134,2025-02-03,Q1-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Trần Hoàng Châu,166,3,350000,0,1050000,672000,78000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1135,2025-03-07,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hồ Ngọc Tuấn,31,1,520000,0,520000,286000,50000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1136,2025-04-28,Q2-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Hồ Phương Kiệt,139,2,190000,0,380000,182000,33000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1137,2025-05-24,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Nguyễn Thu Hà,173,3,680000,0,2040000,1183000,245000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1138,2025-06-27,Q2-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Hồ Phương Phúc,89,2,350000,0,700000,448000,87000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1139,2025-07-16,Q3-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đỗ Minh Nam,144,4,520000,0,2080000,1144000,95000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1140,2025-08-15,Q3-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Lê Thanh Sơn,56,1,190000,20000,170000,91000,8000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1141,2025-09-28,Q3-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Trịnh Thị An,31,1,680000,0,680000,394000,91000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1142,2025-10-17,Q4-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Đặng Anh Đạt,317,5,350000,0,1750000,1120000,178000,3.8,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1143,2025-11-15,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Hoàng Hải Huyền,33,1,520000,50000,470000,286000,61000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1144,2025-12-15,Q4-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Đặng Bảo Nam,74,1,190000,0,190000,91000,23000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1145,2025-01-18,Q1-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Vũ Quốc Bình,233,5,680000,0,3400000,1972000,185000,4.2,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1146,2025-02-12,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Phạm Anh Dũng,205,3,350000,0,1050000,672000,95000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1147,2025-03-08,Q1-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Đặng Văn Châu,74,2,520000,20000,1020000,572000,93000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1148,2025-04-18,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trịnh Minh Bình,43,1,190000,0,190000,91000,22000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1149,2025-05-11,Q2-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Phạm Bảo Yến,89,2,680000,0,1360000,789000,144000,4.8,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1150,2025-06-12,Q2-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Trần Khánh An,64,2,350000,0,700000,448000,91000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1151,2025-07-10,Q3-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Ngô Bảo Hà,92,2,520000,0,1040000,572000,66000,3.8,Hoàn trả,Khách hài lòng tốc độ phục vụ
+PHIL11-1152,2025-08-21,Q3-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Ngô Phương Bình,126,2,190000,20000,360000,182000,41000,3.6,Hoàn trả,Khách hài lòng tốc độ phục vụ
+PHIL11-1153,2025-09-12,Q3-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Lê Bảo Mai,117,2,680000,0,1360000,789000,108000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1154,2025-10-20,Q4-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Lê Đức Tùng,86,3,350000,50000,1000000,672000,105000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1155,2025-11-12,Q4-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Dương Khánh Thảo,44,1,520000,0,520000,286000,35000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1156,2025-12-05,Q4-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Hồ Ngọc Tuấn,76,2,190000,0,380000,182000,50000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1157,2025-01-14,Q1-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Đặng Ngọc Quân,198,4,680000,0,2720000,1578000,342000,3.9,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1158,2025-02-12,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Đặng Hải Mai,165,3,350000,0,1050000,672000,119000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1159,2025-03-14,Q1-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Hoàng Gia Hưng,65,1,520000,0,520000,286000,50000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1160,2025-04-24,Q2-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Trịnh Mai Linh,135,2,190000,50000,330000,182000,14000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1161,2025-05-12,Q2-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Ngô Minh Trang,62,1,680000,0,680000,394000,56000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1162,2025-06-14,Q2-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Đinh Phương Mai,41,1,350000,20000,330000,224000,41000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1163,2025-07-11,Q3-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Đinh Mai Lan,87,2,520000,0,1040000,572000,127000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1164,2025-08-03,Q3-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Phan Bảo Châu,53,1,190000,0,190000,91000,13000,4.8,Đã hủy,Khách hài lòng tốc độ phục vụ
+PHIL11-1165,2025-09-23,Q3-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Võ Văn Ngân,43,1,680000,0,680000,394000,40000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1166,2025-10-14,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Trần Thanh Mai,32,1,350000,50000,300000,224000,22000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1167,2025-11-17,Q4-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Hoàng Hải Huyền,97,2,520000,0,1040000,572000,50000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1168,2025-12-07,Q4-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Lý Ngọc Long,55,1,190000,0,190000,91000,16000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1169,2025-01-27,Q1-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Bùi Phương Quân,100,2,680000,20000,1340000,789000,87000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1170,2025-02-26,Q1-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Đỗ Văn Tuấn,255,4,350000,0,1400000,896000,150000,4.5,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1171,2025-03-01,Q1-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Võ Gia Quân,140,2,520000,0,1040000,572000,76000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1172,2025-04-26,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Võ Ngọc Hưng,33,1,190000,0,190000,91000,24000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1173,2025-05-20,Q2-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Đặng Quốc Lan,144,2,680000,0,1360000,789000,90000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1174,2025-06-08,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Bùi Thu Quân,45,1,350000,0,350000,224000,22000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1175,2025-07-16,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Trần Ngọc Long,89,2,520000,0,1040000,572000,115000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1176,2025-08-07,Q3-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Trịnh Thu Kiệt,41,1,190000,0,190000,91000,22000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1177,2025-09-11,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lý Quốc Trang,139,2,680000,0,1360000,789000,105000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1178,2025-10-08,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đỗ Ngọc Lan,63,1,350000,0,350000,224000,28000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1179,2025-11-17,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Dương Mai Trang,93,2,520000,50000,990000,572000,111000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1180,2025-12-28,Q4-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Ngô Minh Linh,85,2,190000,0,380000,182000,38000,3.8,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1181,2025-01-17,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Dương Minh Đạt,59,1,680000,0,680000,394000,40000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1182,2025-02-08,Q1-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Đặng Khánh Quân,191,3,350000,0,1050000,672000,65000,4.9,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1183,2025-03-28,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Nguyễn Khánh Sơn,30,1,520000,0,520000,286000,51000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1184,2025-04-02,Q2-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Đinh Minh Linh,147,2,190000,50000,330000,182000,28000,3.8,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1185,2025-05-24,Q2-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Vũ Thanh Hà,101,2,680000,0,1360000,789000,57000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1186,2025-06-03,Q2-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Dương Văn Quân,45,1,350000,0,350000,224000,15000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1187,2025-07-20,Q3-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Lê Đức Long,148,3,520000,0,1560000,858000,110000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1188,2025-08-14,Q3-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Hoàng Quốc Thảo,148,2,190000,0,380000,182000,36000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1189,2025-09-12,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Võ Thị Phúc,61,2,680000,50000,1310000,789000,171000,4.7,Đã hủy,Khách hài lòng tốc độ phục vụ
+PHIL11-1190,2025-10-02,Q4-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Đinh Hải Hà,148,2,350000,50000,650000,448000,89000,3.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1191,2025-11-28,Q4-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Võ Anh Yến,42,1,520000,0,520000,286000,58000,3.9,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1192,2025-12-11,Q4-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Ngô Mai Mai,70,1,190000,0,190000,91000,22000,4.1,Hoàn trả,Khách hài lòng tốc độ phục vụ
+PHIL11-1193,2025-01-12,Q1-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Đỗ Ngọc Lan,226,5,680000,0,3400000,1972000,354000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1194,2025-02-09,Q1-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Nguyễn Khánh Chi,270,4,350000,0,1400000,896000,97000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1195,2025-03-26,Q1-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Lý Tuấn Hà,148,2,520000,0,1040000,572000,100000,4.1,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1196,2025-04-27,Q2-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Phạm Hải Hưng,37,1,190000,0,190000,91000,26000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1197,2025-05-05,Q2-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Ngô Mai Ngân,62,1,680000,20000,660000,394000,52000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1198,2025-06-17,Q2-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Hoàng Thị Quân,38,1,350000,0,350000,224000,33000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1199,2025-07-24,Q3-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Trịnh Ngọc Kiệt,162,3,520000,50000,1510000,858000,111000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1200,2025-08-25,Q3-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Dương Khánh Sơn,45,1,190000,0,190000,91000,24000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1201,2025-09-06,Q3-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Hoàng Hải Dũng,66,2,680000,0,1360000,789000,151000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1202,2025-10-12,Q4-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Ngô Ngọc Chi,70,1,350000,0,350000,224000,14000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1203,2025-11-04,Q4-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Trịnh Thị Quân,39,1,520000,0,520000,286000,26000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1204,2025-12-13,Q4-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Trần Phương Vy,34,1,190000,50000,140000,91000,9000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1205,2025-01-25,Q1-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Hồ Văn Phúc,56,1,680000,20000,660000,394000,74000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1206,2025-02-08,Q1-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Dương Tuấn Sơn,360,5,350000,50000,1700000,1120000,185000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1207,2025-03-21,Q1-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Phạm Mai Bình,79,2,520000,0,1040000,572000,69000,4.2,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1208,2025-04-02,Q2-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Trần Bảo Đạt,69,1,190000,20000,170000,91000,19000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1209,2025-05-14,Q2-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Vũ Thị Quân,222,3,680000,20000,2020000,1183000,176000,3.9,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1210,2025-06-25,Q2-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Phạm Thị Ngân,187,5,350000,50000,1700000,1120000,160000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1211,2025-07-23,Q3-2025,Đà Nẵng,Shopee Mall,Dòng Mới Ra mắt 2025,Đỗ Đức Dũng,48,1,520000,0,520000,286000,34000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1212,2025-08-16,Q3-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Hồ Minh Tuấn,60,1,190000,0,190000,91000,13000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1213,2025-09-25,Q3-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Bùi Ngọc Long,165,3,680000,0,2040000,1183000,141000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1214,2025-10-07,Q4-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Hồ Mai Huyền,297,4,350000,0,1400000,896000,112000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1215,2025-11-27,Q4-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Võ Anh Giang,34,1,520000,0,520000,286000,45000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1216,2025-12-07,Q4-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Trịnh Ngọc Dũng,147,2,190000,50000,330000,182000,37000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1217,2025-01-12,Q1-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Lê Đức Đạt,154,3,680000,0,2040000,1183000,192000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1218,2025-02-18,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Bùi Thu Châu,59,2,350000,0,700000,448000,84000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1219,2025-03-08,Q1-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Đinh Bảo Đạt,62,1,520000,0,520000,286000,47000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1220,2025-04-16,Q2-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hoàng Thị Quân,100,2,190000,0,380000,182000,32000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1221,2025-05-09,Q2-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Trịnh Ngọc Sơn,221,4,680000,0,2720000,1578000,147000,4.8,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1222,2025-06-10,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Đinh Văn An,64,2,350000,0,700000,448000,90000,3.6,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+PHIL11-1223,2025-07-06,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Trịnh Quốc Chi,339,5,520000,0,2600000,1430000,239000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1224,2025-08-20,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Lê Đức Tuấn,36,1,190000,0,190000,91000,22000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1225,2025-09-02,Q3-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Phan Quốc Dũng,46,1,680000,0,680000,394000,90000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1226,2025-10-10,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trần Bảo Giang,150,2,350000,20000,680000,448000,62000,3.7,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1227,2025-11-28,Q4-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Lê Hoàng Khoa,37,1,520000,0,520000,286000,39000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1228,2025-12-24,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hoàng Ngọc Tuấn,210,3,190000,20000,550000,274000,45000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1229,2025-01-09,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Phạm Hải Quân,201,3,680000,0,2040000,1183000,234000,3.8,Hoàn trả,Khách hài lòng tốc độ phục vụ
+PHIL11-1230,2025-02-17,Q1-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Bùi Anh An,51,1,350000,0,350000,224000,22000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1231,2025-03-22,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Phạm Thu Thảo,36,1,520000,0,520000,286000,54000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1232,2025-04-09,Q2-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đỗ Hoàng Tuấn,66,2,190000,0,380000,182000,44000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1233,2025-05-27,Q2-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Trần Mai Chi,29,1,680000,20000,660000,394000,67000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1234,2025-06-10,Q2-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Võ Hoàng Hà,34,1,350000,50000,300000,224000,28000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1235,2025-07-28,Q3-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Phạm Thanh Sơn,114,2,520000,0,1040000,572000,141000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1236,2025-08-05,Q3-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Ngô Văn Phúc,60,1,190000,0,190000,91000,26000,3.7,Đã hủy,Phản hồi giao chậm giờ cao điểm
+PHIL11-1237,2025-09-27,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đỗ Ngọc Long,31,1,680000,0,680000,394000,48000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1238,2025-10-12,Q4-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Dương Gia Trang,242,4,350000,0,1400000,896000,108000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1239,2025-11-24,Q4-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Hoàng Hoàng An,142,2,520000,0,1040000,572000,135000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1240,2025-12-17,Q4-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Vũ Thanh Vy,112,2,190000,20000,360000,182000,27000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1241,2025-01-24,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Vũ Hoàng Tùng,75,2,680000,0,1360000,789000,164000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1242,2025-02-22,Q1-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Lê Quốc Thảo,160,3,350000,0,1050000,672000,128000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1243,2025-03-05,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Vũ Gia Hà,88,3,520000,0,1560000,858000,201000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1244,2025-04-24,Q2-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Lý Văn Ngân,67,1,190000,0,190000,91000,9000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1245,2025-05-28,Q2-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Nguyễn Hải Yến,167,3,680000,20000,2020000,1183000,188000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1246,2025-06-03,Q2-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Trần Bảo Hưng,50,1,350000,0,350000,224000,42000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1247,2025-07-04,Q3-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Đinh Bảo Bình,189,4,520000,0,2080000,1144000,102000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1248,2025-08-04,Q3-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Bùi Thu Phúc,199,3,190000,0,570000,274000,24000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1249,2025-09-24,Q3-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hoàng Đức An,58,1,680000,0,680000,394000,33000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1250,2025-10-05,Q4-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Trần Thanh Chi,72,1,350000,0,350000,224000,45000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1251,2025-11-09,Q4-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Ngô Văn Long,81,2,520000,0,1040000,572000,98000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1252,2025-12-01,Q4-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Vũ Tuấn Tùng,89,2,190000,0,380000,182000,53000,4.3,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1253,2025-01-03,Q1-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Đặng Mai Yến,29,1,680000,20000,660000,394000,59000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1254,2025-02-08,Q1-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Đinh Thị Mai,121,2,350000,0,700000,448000,98000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1255,2025-03-24,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Ngô Thị Khoa,116,2,520000,0,1040000,572000,47000,4.9,Đã hủy,Phản hồi giao chậm giờ cao điểm
+PHIL11-1256,2025-04-21,Q2-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Hoàng Minh Tuấn,29,1,190000,20000,170000,91000,22000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1257,2025-05-10,Q2-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Trần Khánh Vy,115,2,680000,0,1360000,789000,81000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1258,2025-06-13,Q2-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Vũ Đức Huyền,65,1,350000,0,350000,224000,44000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1259,2025-07-26,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Dương Hoàng Chi,54,1,520000,0,520000,286000,44000,4.0,Đã hủy,Khách hài lòng tốc độ phục vụ
+PHIL11-1260,2025-08-12,Q3-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Đinh Đức Vy,208,3,190000,20000,550000,274000,69000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1261,2025-09-19,Q3-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Dương Hải Hưng,253,5,680000,20000,3380000,1972000,289000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1262,2025-10-02,Q4-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Ngô Anh Phúc,62,1,350000,0,350000,224000,22000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1263,2025-11-16,Q4-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đỗ Đức Thảo,43,1,520000,20000,500000,286000,42000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1264,2025-12-01,Q4-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Trịnh Anh Mai,32,1,190000,0,190000,91000,24000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1265,2025-01-02,Q1-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Phạm Ngọc Quân,113,2,680000,0,1360000,789000,94000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1266,2025-02-21,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Hoàng Ngọc Lan,54,1,350000,50000,300000,224000,38000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1267,2025-03-21,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Dương Khánh Trang,72,1,520000,0,520000,286000,54000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1268,2025-04-03,Q2-2025,Hải Phòng,Website Chính thức,Nhóm Phụ kiện & Combo,Lê Thị Nam,129,2,190000,50000,330000,182000,43000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1269,2025-05-26,Q2-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Dương Tuấn Phúc,47,1,680000,20000,660000,394000,53000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1270,2025-06-28,Q2-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Lý Anh Ngân,34,1,350000,50000,300000,224000,34000,3.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1271,2025-07-11,Q3-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Phan Tuấn Giang,53,1,520000,0,520000,286000,51000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1272,2025-08-03,Q3-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Phạm Gia An,53,1,190000,0,190000,91000,18000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1273,2025-09-07,Q3-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Trịnh Đức Trang,66,1,680000,0,680000,394000,66000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1274,2025-10-07,Q4-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Võ Đức Đạt,51,1,350000,0,350000,224000,26000,3.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1275,2025-11-22,Q4-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Phạm Văn Sơn,98,2,520000,50000,990000,572000,128000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1276,2025-12-10,Q4-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Đinh Quốc Linh,43,1,190000,0,190000,91000,26000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1277,2025-01-03,Q1-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Đỗ Thanh Hà,139,2,680000,20000,1340000,789000,58000,4.8,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1278,2025-02-05,Q1-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Võ Mai Kiệt,99,2,350000,0,700000,448000,67000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1279,2025-03-07,Q1-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Phạm Thị Hà,347,5,520000,0,2600000,1430000,109000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1280,2025-04-08,Q2-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Lê Anh Dũng,213,3,190000,0,570000,274000,39000,3.9,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1281,2025-05-25,Q2-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Nguyễn Khánh Hưng,128,4,680000,50000,2670000,1578000,216000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1282,2025-06-25,Q2-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Nguyễn Văn Long,55,1,350000,0,350000,224000,41000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1283,2025-07-11,Q3-2025,Đà Nẵng,Shopee Mall,Dòng Mới Ra mắt 2025,Đỗ Tuấn Linh,80,2,520000,50000,990000,572000,53000,4.3,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1284,2025-08-20,Q3-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Vũ Anh Mai,44,1,190000,20000,170000,91000,23000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1285,2025-09-08,Q3-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Trịnh Anh Hà,138,2,680000,20000,1340000,789000,121000,4.6,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+PHIL11-1286,2025-10-27,Q4-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Võ Gia Linh,121,4,350000,0,1400000,896000,132000,4.7,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1287,2025-11-22,Q4-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Vũ Thanh Yến,40,1,520000,0,520000,286000,32000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1288,2025-12-23,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Phạm Thanh Bình,118,3,190000,0,570000,274000,57000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1289,2025-01-05,Q1-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Trịnh Quốc Yến,52,1,680000,0,680000,394000,30000,4.2,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1290,2025-02-15,Q1-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Dương Gia Ngân,81,2,350000,0,700000,448000,54000,4.2,Đã hủy,Khách hài lòng tốc độ phục vụ
+PHIL11-1291,2025-03-09,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Đỗ Thị An,115,2,520000,50000,990000,572000,103000,4.1,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1292,2025-04-27,Q2-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Trịnh Mai Hà,203,4,190000,0,760000,365000,64000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1293,2025-05-22,Q2-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Phạm Mai Mai,200,3,680000,0,2040000,1183000,280000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1294,2025-06-04,Q2-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Trần Gia Tùng,52,1,350000,0,350000,224000,36000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1295,2025-07-07,Q3-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Vũ Gia Mai,130,3,520000,20000,1540000,858000,72000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1296,2025-08-15,Q3-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Hồ Văn Yến,139,2,190000,0,380000,182000,17000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1297,2025-09-03,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Ngô Minh Đạt,36,1,680000,0,680000,394000,62000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1298,2025-10-10,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Phạm Thanh Yến,58,2,350000,0,700000,448000,87000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1299,2025-11-21,Q4-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Bùi Phương Linh,50,1,520000,0,520000,286000,70000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1300,2025-12-18,Q4-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Đỗ Minh Chi,61,1,190000,50000,140000,91000,16000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1301,2025-01-09,Q1-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Trần Minh Giang,186,3,680000,20000,2020000,1183000,259000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1302,2025-02-01,Q1-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Trần Bảo Đạt,33,1,350000,0,350000,224000,31000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1303,2025-03-07,Q1-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Phan Mai Bình,69,1,520000,0,520000,286000,69000,4.4,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1304,2025-04-12,Q2-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Ngô Thị Trang,49,1,190000,0,190000,91000,9000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1305,2025-05-25,Q2-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Vũ Gia Vy,58,1,680000,0,680000,394000,55000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1306,2025-06-27,Q2-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lê Đức An,53,1,350000,20000,330000,224000,42000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1307,2025-07-16,Q3-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Hoàng Anh Chi,31,1,520000,0,520000,286000,38000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1308,2025-08-16,Q3-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Võ Anh Đạt,74,1,190000,0,190000,91000,14000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1309,2025-09-21,Q3-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Ngô Quốc Hưng,104,3,680000,0,2040000,1183000,230000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1310,2025-10-27,Q4-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Bùi Anh Ngân,58,1,350000,0,350000,224000,17000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1311,2025-11-03,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Nguyễn Ngọc Linh,65,1,520000,0,520000,286000,68000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1312,2025-12-07,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Bùi Bảo Tùng,52,1,190000,0,190000,91000,10000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1313,2025-01-18,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Lê Thị Huyền,71,1,680000,0,680000,394000,35000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1314,2025-02-23,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trần Bảo Phúc,72,2,350000,20000,680000,448000,60000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1315,2025-03-24,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Hoàng Bảo Hưng,137,2,520000,50000,990000,572000,90000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1316,2025-04-05,Q2-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Phạm Khánh Dũng,135,3,190000,0,570000,274000,78000,4.0,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1317,2025-05-25,Q2-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Võ Ngọc Phúc,123,2,680000,0,1360000,789000,58000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1318,2025-06-17,Q2-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Phạm Văn Kiệt,59,1,350000,0,350000,224000,28000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1319,2025-07-11,Q3-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Trần Mai Linh,121,2,520000,0,1040000,572000,92000,3.6,Đã hủy,Khách hài lòng tốc độ phục vụ
+PHIL11-1320,2025-08-26,Q3-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Trần Gia Trang,64,1,190000,0,190000,91000,20000,3.7,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1321,2025-09-13,Q3-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Võ Gia Ngân,43,1,680000,0,680000,394000,42000,4.7,Đã hủy,Phản hồi giao chậm giờ cao điểm
+PHIL11-1322,2025-10-12,Q4-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trần Thanh Dũng,115,2,350000,50000,650000,448000,47000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1323,2025-11-05,Q4-2025,Đà Nẵng,Shopee Mall,Dòng Mới Ra mắt 2025,Vũ Mai Đạt,60,1,520000,50000,470000,286000,36000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1324,2025-12-15,Q4-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Phạm Hoàng Lan,224,3,190000,0,570000,274000,79000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1325,2025-01-05,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lý Thị Sơn,126,2,680000,0,1360000,789000,93000,3.7,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1326,2025-02-02,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lý Tuấn Vy,58,2,350000,0,700000,448000,30000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1327,2025-03-08,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Vũ Mai Ngân,63,1,520000,0,520000,286000,63000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1328,2025-04-25,Q2-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Phan Quốc Hà,98,2,190000,0,380000,182000,37000,4.2,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1329,2025-05-25,Q2-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Phạm Tuấn Ngân,36,1,680000,0,680000,394000,30000,4.0,Hoàn trả,Khách hài lòng tốc độ phục vụ
+PHIL11-1330,2025-06-05,Q2-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Bùi Hoàng An,47,1,350000,20000,330000,224000,17000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1331,2025-07-14,Q3-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Lê Khánh Kiệt,217,3,520000,0,1560000,858000,101000,3.7,Đã hủy,Khách hài lòng tốc độ phục vụ
+PHIL11-1332,2025-08-23,Q3-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Hồ Phương Long,83,2,190000,20000,360000,182000,20000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1333,2025-09-13,Q3-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Võ Hoàng Dũng,64,1,680000,0,680000,394000,38000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1334,2025-10-14,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Võ Tuấn Phúc,66,1,350000,50000,300000,224000,23000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1335,2025-11-13,Q4-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Trần Mai Quân,291,5,520000,20000,2580000,1430000,345000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1336,2025-12-22,Q4-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Võ Minh Quân,42,1,190000,0,190000,91000,14000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1337,2025-01-02,Q1-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Nguyễn Hoàng Sơn,73,1,680000,0,680000,394000,55000,3.9,Đã hủy,Phản hồi giao chậm giờ cao điểm
+PHIL11-1338,2025-02-27,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Phạm Mai Giang,53,1,350000,0,350000,224000,15000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1339,2025-03-19,Q1-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Hoàng Thu Giang,33,1,520000,0,520000,286000,51000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1340,2025-04-13,Q2-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Võ Thanh Nam,30,1,190000,20000,170000,91000,18000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1341,2025-05-15,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Đỗ Đức Châu,93,2,680000,0,1360000,789000,99000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1342,2025-06-01,Q2-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Bùi Khánh Sơn,136,4,350000,20000,1380000,896000,171000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1343,2025-07-07,Q3-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Phan Bảo Long,129,2,520000,20000,1020000,572000,129000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1344,2025-08-27,Q3-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Phan Gia Lan,62,1,190000,0,190000,91000,26000,3.7,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1345,2025-09-01,Q3-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Dương Hải Hà,150,2,680000,0,1360000,789000,83000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1346,2025-10-02,Q4-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Lý Anh Yến,40,1,350000,0,350000,224000,33000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1347,2025-11-16,Q4-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Trần Ngọc Bình,59,2,520000,50000,990000,572000,56000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1348,2025-12-24,Q4-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Võ Minh Vy,114,2,190000,0,380000,182000,44000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1349,2025-01-10,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Ngô Văn Tùng,144,4,680000,0,2720000,1578000,225000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1350,2025-02-20,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đinh Hải Châu,36,1,350000,0,350000,224000,40000,4.7,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1351,2025-03-20,Q1-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Ngô Bảo Linh,131,4,520000,0,2080000,1144000,237000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1352,2025-04-21,Q2-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Trịnh Phương Dũng,36,1,190000,0,190000,91000,20000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1353,2025-05-12,Q2-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Đinh Gia Quân,148,2,680000,0,1360000,789000,79000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1354,2025-06-10,Q2-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Đặng Đức Tùng,195,3,350000,50000,1000000,672000,91000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1355,2025-07-03,Q3-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Lê Quốc Thảo,114,3,520000,0,1560000,858000,142000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1356,2025-08-26,Q3-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Bùi Tuấn Bình,148,5,190000,20000,930000,456000,106000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1357,2025-09-20,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hồ Hoàng Châu,49,1,680000,0,680000,394000,73000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1358,2025-10-05,Q4-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Võ Phương Huyền,350,5,350000,0,1750000,1120000,72000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1359,2025-11-26,Q4-2025,Đà Nẵng,Shopee Mall,Dòng Mới Ra mắt 2025,Trịnh Thu Đạt,218,4,520000,50000,2030000,1144000,251000,5.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1360,2025-12-16,Q4-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Lê Anh Trang,143,2,190000,20000,360000,182000,42000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1361,2025-01-14,Q1-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Trịnh Minh Thảo,34,1,680000,20000,660000,394000,32000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1362,2025-02-06,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Dương Minh Huyền,98,2,350000,0,700000,448000,34000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1363,2025-03-19,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Hoàng Hoàng An,38,1,520000,0,520000,286000,40000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1364,2025-04-18,Q2-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Đặng Đức Sơn,141,2,190000,20000,360000,182000,26000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1365,2025-05-08,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Bùi Thu Giang,64,1,680000,0,680000,394000,52000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1366,2025-06-05,Q2-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Hoàng Hải Thảo,32,1,350000,50000,300000,224000,33000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1367,2025-07-16,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lý Tuấn Lan,47,1,520000,0,520000,286000,53000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1368,2025-08-16,Q3-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Phan Tuấn Kiệt,145,2,190000,0,380000,182000,22000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1369,2025-09-23,Q3-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Vũ Mai Phúc,46,1,680000,0,680000,394000,28000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1370,2025-10-06,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Nguyễn Anh Giang,72,1,350000,0,350000,224000,38000,3.6,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+PHIL11-1371,2025-11-04,Q4-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Nguyễn Quốc Trang,108,2,520000,0,1040000,572000,138000,3.7,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1372,2025-12-01,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trịnh Hải Châu,31,1,190000,50000,140000,91000,8000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1373,2025-01-25,Q1-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Lê Hải Yến,48,1,680000,0,680000,394000,63000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1374,2025-02-11,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lý Anh Quân,73,2,350000,0,700000,448000,44000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1375,2025-03-13,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Trịnh Thu Vy,130,2,520000,0,1040000,572000,141000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1376,2025-04-09,Q2-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Phạm Khánh Dũng,90,3,190000,0,570000,274000,77000,4.5,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+PHIL11-1377,2025-05-16,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hồ Hoàng Hà,110,2,680000,0,1360000,789000,89000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1378,2025-06-10,Q2-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Lê Thanh Yến,135,2,350000,0,700000,448000,57000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+PHIL11-1379,2025-07-11,Q3-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Hoàng Gia Tùng,32,1,520000,0,520000,286000,55000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1380,2025-08-25,Q3-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Dương Mai Bình,30,1,190000,0,190000,91000,13000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1381,2025-09-24,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Bùi Mai Tuấn,110,2,680000,0,1360000,789000,184000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1382,2025-10-04,Q4-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Đỗ Đức Ngân,103,3,350000,50000,1000000,672000,64000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1383,2025-11-05,Q4-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Vũ Hải Quân,40,1,520000,0,520000,286000,26000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1384,2025-12-26,Q4-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Vũ Thị Hà,93,2,190000,0,380000,182000,46000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1385,2025-01-10,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Dương Ngọc Kiệt,203,3,680000,20000,2020000,1183000,250000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1386,2025-02-16,Q1-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Bùi Quốc Vy,73,2,350000,0,700000,448000,42000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1387,2025-03-17,Q1-2025,Đà Nẵng,Shopee Mall,Dòng Mới Ra mắt 2025,Phan Văn Hưng,176,3,520000,0,1560000,858000,127000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1388,2025-04-17,Q2-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Võ Ngọc Trang,65,1,190000,0,190000,91000,20000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1389,2025-05-09,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đặng Thanh Trang,89,2,680000,0,1360000,789000,148000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1390,2025-06-27,Q2-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Phạm Hải Lan,63,1,350000,0,350000,224000,15000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1391,2025-07-10,Q3-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Phan Thị Hà,59,1,520000,20000,500000,286000,48000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1392,2025-08-28,Q3-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đỗ Minh Trang,111,2,190000,0,380000,182000,48000,4.2,Đã hủy,Khách hài lòng tốc độ phục vụ
+PHIL11-1393,2025-09-09,Q3-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Phan Quốc Bình,72,1,680000,0,680000,394000,50000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1394,2025-10-04,Q4-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Đặng Quốc Giang,85,3,350000,0,1050000,672000,92000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+PHIL11-1395,2025-11-01,Q4-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Đỗ Mai Hà,53,1,520000,0,520000,286000,42000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+PHIL11-1396,2025-12-09,Q4-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Võ Phương Hà,68,1,190000,20000,170000,91000,18000,4.9,Đã hủy,Phản hồi giao chậm giờ cao điểm
+PHIL11-1397,2025-01-15,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Hồ Hoàng Linh,67,1,680000,0,680000,394000,37000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1398,2025-02-10,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Hồ Phương Phúc,321,5,350000,0,1750000,1120000,162000,3.7,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+PHIL11-1399,2025-03-27,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hồ Hải Ngân,31,1,520000,0,520000,286000,52000,4.1,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+PHIL11-1400,2025-04-22,Q2-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Nguyễn Tuấn Ngân,149,2,190000,0,380000,182000,32000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi

@@ -1,0 +1,541 @@
+﻿Order_ID,Order_Date_Raw,Channel_Raw,Customer_Full_Info,SKU_Spec_Combo,Quantity,Unit_Price_Raw,Promo_Discount_Raw,Order_Status_Raw
+BHQ1-4087,21/01/2025,Website,LÝ  thu   huyền   | HP,HSW25-Street-Trang-43,3, 999.000 VNĐ ,50.000 đ,hoàn thành
+BHQ1-4086,01-13-2025,cua hang, Trịnh   BẢO  Tuấn  | DN,HSM25-HunterX-Xam-43,2,1390000,50000,Hoàn thành
+BHQ1-4325,2025-03-27,Shopee, Hoàng   THỊ  Long  | HP,HSM25-HunterX-Den-38,1,"1,390,000 VND",0đ,Đã hủy
+BHQ1-4375, 02-26-2025 ,web, Võ   PHƯƠNG  Chi  | HN,HSW25-Street-Trang-42,1, 999.000 VNĐ ,"50,000 VND",Hoàn thành
+BHQ1-4398,2025-03-04,Store,HỒ  đức   nam   | HP,HSM25-HunterX-Xam-43,1,1390000,"100,000 VND",Hoàn thành
+BHQ1-4262,2025-02-23,Website,  PHAN TUẤN   NAM  | CT,HSW25-Street-Kem-42,3,999.000đ,50.000 đ,Hoàn thành
+BHQ1-4520,22/01/2025,cua hang,  HỒ HOÀNG   PHÚC  | HN,HSW25-Street-Kem-38,1,999000,50000,Hoàn thành
+BHQ1-4276, 2025-01-14 ,Shopee, Hồ   ĐỨC  Trang  | CT,HSM25-Running-Cam-43,2,"1,590,000 VND",100000,Hoàn thành
+BHQ1-4396,2025-01-23,cua hang,HỒ  hoàng   dũng   | HN,HSM25-Running-Cam-40,1,1.590.000đ,100.000đ,hoàn thành
+BHQ1-4108, 09/01/2025 ,Shopee,  bùi   hải  PHÚC  | CT,HSM25-Running-Cam-40,1,1.590.000 đ,50000,Hoàn thành
+BHQ1-4229,2025-03-08,cua hang, Bùi   TUẤN  Giang  | HP,HSM25-HunterX-Den-42,2,1390000,0đ,Hoàn thành
+BHQ1-4449,2025-03-15,Shopee Mall, Lê   KHÁNH  Nam  | DN,HSM25-Core-Xanh-43,1,"1,150,000 VND",50000,da huy
+BHQ1-4102,02-20-2025,Website,NGÔ  thị   đạt   | HP,HSM25-Running-Cam-42,1,1.590.000 đ,"100,000 VND",hoàn thành
+BHQ1-4508,03-21-2025,Shopee,  trịnh   quốc  HÀ  | HCM,HSW25-Street-Kem-40,2,"999,000 VND",50.000đ,Hoàn thành
+BHQ1-4457,13/01/2025,cua hang,  vũ   khánh  LAN  | HP,HSM25-HunterX-Den-43,1, 1.390.000 VNĐ ,0đ,hoàn thành
+BHQ1-4022,2025-03-21,Store,  LÊ THỊ   QUÂN  | DN,HSW25-Street-Kem-42,1, 999.000 VNĐ ,0 VND,Hoàn thành
+BHQ1-4233,25/01/2025,web, Võ   HẢI  Chi  | HP,HSM25-Core-Xanh-38,1,1150000,"100,000 VND",Hoàn thành
+BHQ1-4072,01-04-2025,Cửa hàng,  VŨ TUẤN   HUYỀN  | HN,HSM25-Running-Cam-42,1,1.590.000 đ,0,Đã hủy
+BHQ1-4129, 01-14-2025 ,web,  NGÔ HOÀNG   YẾN  | DN,HSW25-Street-Trang-39,3,999.000 đ,100.000đ,Đã hủy
+BHQ1-4153,02-06-2025,Cửa hàng,  dương   gia  AN  | DN,HSW25-Street-Trang-41,3,999000,50.000đ,Hoàn thành
+BHQ1-4303,26/03/2025,Shopee Mall, Nguyễn   MAI  Phúc  | HN,HSW25-Street-Trang-39,1,"999,000 VND",0,Hoàn thành
+BHQ1-4128,2025-01-13,Cửa hàng,  NGUYỄN TUẤN   AN  | CT,HSM25-HunterX-Xam-41,1,"1,390,000 VND",50.000 đ,Hoàn thành
+BHQ1-4426,2025-02-20,Shopee,LÊ  phương   long   | DN,HSM25-Running-Cam-41,3,1.590.000đ,"50,000 VND",Hoàn thành
+BHQ1-4157,02-01-2025,Cửa hàng,  ngô   thị  TRANG  | CT,HSM25-HunterX-Den-40,1,1390000, 0 VNĐ ,Đã hủy
+BHQ1-4355,02-02-2025,Shopee,  DƯƠNG BẢO   VY  | HP,HSM25-HunterX-Den-41,1,"1,390,000 VND",100000,Hoàn thành
+BHQ1-4096,02-19-2025,Shopee, Bùi   THỊ  Linh  | HN,HSM25-Running-Cam-41,,1.590.000 đ,0,Hoàn thành
+BHQ1-4514, 03-22-2025 ,Cửa hàng,  nguyễn   mai  MAI  | CT,HSW25-Street-Kem-38,1, 999.000 VNĐ ,100.000 đ,Hoàn thành
+BHQ1-4011, 2025-01-17 ,Store,DƯƠNG  tuấn   hà   | HCM,HSM25-Core-Xanh-39,1,"1,150,000 VND",100.000đ,da huy
+BHQ1-4232, 24/02/2025 ,Cửa hàng,ĐINH  thu   mai   | DN,HSW25-Street-Kem-41,1,999.000 đ,100.000đ,Hoàn thành
+BHQ1-4386,01-07-2025,Shopee,VÕ  gia   tuấn   | DN,HSM25-HunterX-Xam-41,, 1.390.000 VNĐ ,100000,hoàn thành
+BHQ1-4336,2025-02-01,Cửa hàng,  ĐINH THU   LONG  | HN,HSM25-Running-Cam-42,1,"1,590,000 VND",0,Hoàn thành
+BHQ1-4171, 17/01/2025 ,Shopee, Võ   HOÀNG  Linh  | HP,HSW25-Street-Trang-42,2,999000,0 đ,Đã hủy
+BHQ1-4323,07/01/2025,Shopee, Trịnh   TUẤN  Bình  | DN,HSM25-Core-Xanh-40,1,1.150.000đ,0,Hoàn thành
+BHQ1-4230, 2025-02-24 ,Website,  vũ   thu  TÙNG  | DN,HSM25-HunterX-Xam-38,2, 1.390.000 VNĐ , 50.000 VNĐ ,Hoàn thành
+BHQ1-4332, 02-22-2025 ,cua hang,  bùi   anh  VY  | HCM,HSM25-HunterX-Xam-38,1,1.390.000 đ,0,hoàn thành
+BHQ1-4360, 2025-02-14 ,Shopee,  DƯƠNG HOÀNG   AN  | HCM,HSM25-Running-Cam-38,1,1590000,50.000đ,hoàn thành
+BHQ1-4015,08/01/2025,Cửa hàng,VÕ  khánh   tùng   | HP,HSW25-Street-Trang-41,1,999.000 đ, 100.000 VNĐ ,Hoàn thành
+BHQ1-4203,15/01/2025,cua hang, Dương   THỊ  Bình  | HCM,HSM25-Core-Xanh-38,2,"1,150,000 VND",0 đ,Hoàn thành
+BHQ1-4213,25/01/2025,Store, Đỗ   THU  Mai  | HCM,HSW25-Street-Trang-43,2, 999.000 VNĐ ,50.000 đ,Hoàn thành
+BHQ1-4499,2025-02-10,Shopee, Trịnh   KHÁNH  Linh  | HCM,HSM25-HunterX-Den-43,3,1390000,50.000đ,Hoàn thành
+BHQ1-4136,09/02/2025,Website, Đinh   HẢI  Nam  | HCM,HSW25-Street-Kem-39,2,"999,000 VND",50.000 đ,Hoàn thành
+BHQ1-4284,28/01/2025,cua hang,  lý   bảo  KIỆT  | CT,HSM25-HunterX-Xam-41,2,1.390.000đ,100.000 đ,Hoàn thành
+BHQ1-4214,02-27-2025,Website,  bùi   thu  THẢO  | HN,HSW25-Street-Kem-38,2, 999.000 VNĐ ,100.000 đ,Hoàn thành
+BHQ1-4384,02-28-2025,Shopee Mall,  TRẦN THU   NAM  | HP,HSM25-Running-Cam-40,1,1.590.000 đ,0 đ,Hoàn thành
+BHQ1-4141,13/01/2025,cua hang, Vũ   KHÁNH  Dũng  | HCM,HSW25-Street-Trang-39,1,999000,100.000 đ,Hoàn thành
+BHQ1-4070,21/03/2025,web,ĐỖ  gia   khoa   | HCM,HSW25-Street-Kem-39,2,999000, 50.000 VNĐ ,Hoàn thành
+BHQ1-4212,01-01-2025,Shopee Mall,  đặng   mai  YẾN  | HCM,HSM25-HunterX-Xam-42,2,"1,390,000 VND",50.000đ,Hoàn thành
+BHQ1-4001,01/02/2025,Shopee Mall,  phạm   gia  DŨNG  | HP,HSM25-HunterX-Den-40,1, 1.390.000 VNĐ ,50.000 đ,Hoàn thành
+BHQ1-4050, 01-13-2025 ,Website,  trịnh   mai  HƯNG  | HN,HSM25-HunterX-Xam-39,3,1390000,100.000 đ,Hoàn thành
+BHQ1-4478,02-16-2025,Store, Bùi   MINH  Yến  | HCM,HSW25-Street-Kem-40,1,999.000đ,100000,hoàn thành
+BHQ1-4224, 2025-02-22 ,Website,  ĐẶNG THỊ   BÌNH  | HN,HSM25-HunterX-Xam-38,2,1390000,100000,Hoàn thành
+BHQ1-4130,02-26-2025,cua hang, Ngô   PHƯƠNG  Hà  | HCM,HSW25-Street-Kem-42,1,999.000 đ,"50,000 VND",hoàn thành
+BHQ1-4014, 11/03/2025 ,Shopee,LÝ  mai   mai   | HN,HSM25-HunterX-Xam-42,1,"1,390,000 VND", 0 VNĐ ,Hoàn thành
+BHQ1-4227,03-01-2025,cua hang,ĐINH  khánh   huyền   | HP,HSM25-Core-Xanh-42,2,1.150.000đ,"100,000 VND",Hoàn thành
+BHQ1-4257, 2025-01-07 ,Website,  phạm   minh  HƯNG  | HCM,HSM25-Core-Xanh-39,2, 1.150.000 VNĐ ,"50,000 VND",hoàn thành
+BHQ1-4466,2025-01-13,web,  đỗ   anh  DŨNG  | HP,HSW25-Street-Kem-40,1,999.000đ,0 đ,Hoàn thành
+BHQ1-4195,2025-03-16,Cửa hàng,PHAN  minh   linh   | HCM,HSW25-Street-Trang-38,2, 999.000 VNĐ ,0đ,Hoàn thành
+BHQ1-4194,03-12-2025,cua hang,HỒ  ngọc   hưng   | DN,HSM25-HunterX-Xam-39,1,1.390.000 đ,0,Đã hủy
+BHQ1-4123, 02-28-2025 ,web,NGUYỄN  đức   nam   | CT,HSW25-Street-Trang-38,2, 999.000 VNĐ , 100.000 VNĐ ,Hoàn thành
+BHQ1-4060,01-04-2025,Cửa hàng,ĐINH  minh   huyền   | HP,HSM25-Running-Cam-39,1, 1.590.000 VNĐ , 50.000 VNĐ ,Hoàn thành
+BHQ1-4468,02-23-2025,Cửa hàng,PHẠM  văn   hưng   | HP,HSM25-Running-Cam-40,1,"1,590,000 VND",100.000đ,hoàn thành
+BHQ1-4444,2025-03-07,Shopee,  PHẠM THU   LONG  | HN,HSM25-Running-Cam-42,2,1.590.000 đ,0 VND,Đã hủy
+BHQ1-4124,2025-02-16,Shopee Mall, Đặng   NGỌC  Kiệt  | CT,HSW25-Street-Kem-42,2,999.000đ,50.000đ,Hoàn thành
+BHQ1-4313,2025-03-24,web,  BÙI TUẤN   NAM  | CT,HSM25-HunterX-Den-41,2,1.390.000đ,"50,000 VND",Hoàn thành
+BHQ1-4036, 01-17-2025 ,Shopee Mall,  lý   mai  BÌNH  | HP,HSM25-Running-Cam-38,0, 1.590.000 VNĐ ,50.000 đ,Hoàn thành
+BHQ1-4328,2025-03-10,cua hang,TRẦN  quốc   châu   | HP,HSW25-Street-Kem-40,1, 999.000 VNĐ , 50.000 VNĐ ,Hoàn thành
+BHQ1-4302,02/02/2025,Store, Võ   THỊ  Linh  | DN,HSM25-HunterX-Xam-43,2,1390000,50.000đ,hoàn thành
+BHQ1-4148,03-28-2025,Store,  hoàng   thị  DŨNG  | CT,HSW25-Street-Kem-42,1,"999,000 VND",0 VND,Hoàn thành
+BHQ1-4040,03-08-2025,Shopee Mall,LÝ  hoàng   yến   | DN,HSW25-Street-Kem-42,2,"999,000 VND",100.000 đ,hoàn thành
+BHQ1-4451, 14/02/2025 ,Shopee Mall,  hồ   quốc  TUẤN  | HP,HSM25-HunterX-Den-38,1,"1,390,000 VND","50,000 VND",Hoàn thành
+BHQ1-4068, 02/03/2025 ,cua hang,  LÊ HẢI   CHÂU  | HP,HSM25-HunterX-Xam-42,3,1390000,"100,000 VND",Hoàn thành
+BHQ1-4452, 03-20-2025 ,Cửa hàng, Nguyễn   THU  Khoa  | HCM,HSM25-HunterX-Xam-43,1,1.390.000đ,100000,Hoàn thành
+BHQ1-4140,03-13-2025,Shopee Mall,PHẠM  hải   huyền   | HP,HSM25-HunterX-Xam-41,1,"1,390,000 VND",100.000 đ,Hoàn thành
+BHQ1-4174,28/03/2025,Cửa hàng,  PHAN THU   LONG  | HCM,HSM25-Running-Cam-39,1,1.590.000đ, 100.000 VNĐ ,Hoàn thành
+BHQ1-4075,03-22-2025,web, Dương   THỊ  Sơn  | HN,HSW25-Street-Trang-43,2,999000, 0 VNĐ ,Hoàn thành
+BHQ1-4106,2025-02-23,Website,VŨ  tuấn   ngân   | HCM,HSW25-Street-Kem-40,1,"999,000 VND","50,000 VND",Hoàn thành
+BHQ1-4056, 01-09-2025 ,Cửa hàng,HỒ  thanh   tùng   | DN,HSM25-HunterX-Xam-43,-1,1390000,50.000 đ,Hoàn thành
+BHQ1-4269, 18/03/2025 ,cua hang,  vũ   văn  LAN  | HN,HSM25-Core-Xanh-39,1,1.150.000 đ,100000,Hoàn thành
+BHQ1-4202,2025-01-11,Website,  hồ   khánh  HƯNG  | HN,HSW25-Street-Kem-41,3, 999.000 VNĐ ,0,Hoàn thành
+BHQ1-4408, 24/02/2025 ,web,  HOÀNG HOÀNG   LONG  | HP,HSM25-Running-Cam-38,2,1590000, 100.000 VNĐ ,da huy
+BHQ1-4322, 2025-01-02 ,Website, Đinh   THỊ  Vy  | HCM,HSW25-Street-Kem-42,2,999000,0đ,Hoàn thành
+BHQ1-4038,02-26-2025,web, Bùi   VĂN  Châu  | HP,HSM25-HunterX-Xam-43,1, 1.390.000 VNĐ ,50000,Đã hủy
+BHQ1-4402,2025-02-05,Shopee Mall,  DƯƠNG KHÁNH   LAN  | DN,HSM25-Running-Cam-41,1,1.590.000đ,0 VND,Hoàn thành
+BHQ1-4407,02-10-2025,Cửa hàng,  phạm   văn  DŨNG  | HN,HSM25-Core-Xanh-40,1,"1,150,000 VND",50.000 đ,Hoàn thành
+BHQ1-4412,2025-02-27,Shopee Mall,  PHAN ANH   CHI  | HCM,HSW25-Street-Kem-43,1, 999.000 VNĐ ,50.000 đ,Hoàn thành
+BHQ1-4430,2025-01-03,Shopee Mall,  nguyễn   bảo  YẾN  | HCM,HSW25-Street-Kem-43,1,999.000 đ,50.000đ,Hoàn thành
+BHQ1-4260,15/01/2025,cua hang,  nguyễn   minh  NAM  | HN,HSM25-HunterX-Xam-38,1,"1,390,000 VND",50000,hoàn thành
+BHQ1-4477,01/01/2025,Shopee,  võ   thị  KHOA  | HP,HSW25-Street-Trang-39,1, 999.000 VNĐ ,100000,hoàn thành
+BHQ1-4039, 2025-01-02 ,web,  NGUYỄN HOÀNG   HƯNG  | CT,HSW25-Street-Trang-38,2,999000,50.000 đ,Hoàn thành
+BHQ1-4097,04/01/2025,Shopee Mall, Hồ   QUỐC  An  | HP,HSM25-HunterX-Den-43,3,1.390.000 đ,"100,000 VND",Hoàn thành
+BHQ1-4448, 2025-01-07 ,Website,  ngô   anh  QUÂN  | HN,HSW25-Street-Kem-39,2,999000,0đ,hoàn thành
+BHQ1-4189,02-19-2025,cua hang,  nguyễn   phương  BÌNH  | HN,HSW25-Street-Trang-41,1,999.000 đ,0 VND,Hoàn thành
+BHQ1-4285, 2025-03-02 ,cua hang, Đinh   THỊ  Kiệt  | HCM,HSW25-Street-Trang-41,1,999.000đ,50.000 đ,Hoàn thành
+BHQ1-4241,2025-03-23,Shopee Mall,  đặng   văn  KHOA  | HN,HSM25-HunterX-Den-42,1,1.390.000đ,0,Đã hủy
+BHQ1-4453,01-07-2025,Shopee Mall,VŨ  bảo   huyền   | HN,HSW25-Street-Trang-40,1,999.000 đ,100.000đ,Đã hủy
+BHQ1-4178,17/02/2025,cua hang,PHẠM  mai   quân   | CT,HSW25-Street-Kem-40,2,999.000 đ,0 đ,Đã hủy
+BHQ1-4145,16/02/2025,Store,  HỒ TUẤN   HƯNG  | HN,HSM25-HunterX-Den-40,1, 1.390.000 VNĐ , 100.000 VNĐ ,Hoàn thành
+BHQ1-4246, 2025-01-14 ,Shopee, Đặng   THỊ  Yến  | HP,HSM25-Running-Cam-39,1,1.590.000 đ,50.000đ,Hoàn thành
+BHQ1-4395,2025-03-28,Cửa hàng,  BÙI PHƯƠNG   AN  | HCM,HSM25-Core-Xanh-43,1, 1.150.000 VNĐ ,0 VND,Hoàn thành
+BHQ1-4515, 2025-03-21 ,web,  NGÔ HOÀNG   PHÚC  | DN,HSM25-Core-Xanh-42,2,1150000,0đ,Đã hủy
+BHQ1-4080,03/02/2025,Store,  TRẦN QUỐC   QUÂN  | CT,HSM25-HunterX-Xam-39,2, 1.390.000 VNĐ , 0 VNĐ ,Hoàn thành
+BHQ1-4247,2025-02-11,Cửa hàng,  LÊ KHÁNH   LAN  | HN,HSM25-HunterX-Den-39,1,"1,390,000 VND",50000,Đã hủy
+BHQ1-4361,03-06-2025,Cửa hàng, Đinh   THANH  Ngân  | HN,HSM25-HunterX-Den-39,2,"1,390,000 VND","100,000 VND",da huy
+BHQ1-4007,01-22-2025,Shopee Mall,TRỊNH  thu   mai   | HN,HSM25-HunterX-Den-42,2,1.390.000 đ,0 đ,Hoàn thành
+BHQ1-4457,13/01/2025,cua hang,  vũ   khánh  LAN  | HP,HSM25-HunterX-Den-43,1, 1.390.000 VNĐ ,0đ,hoàn thành
+BHQ1-4289, 02-11-2025 ,web,DƯƠNG  bảo   hà   | HN,HSM25-HunterX-Den-39,1,1.390.000đ,50.000đ,Hoàn thành
+BHQ1-4300, 04/03/2025 ,Shopee,HOÀNG  văn   long   | HP,HSM25-Running-Cam-38,1,1590000,"50,000 VND",Hoàn thành
+BHQ1-4266,08/02/2025,cua hang,  hoàng   bảo  BÌNH  | HP,HSM25-HunterX-Xam-43,0,1.390.000 đ, 50.000 VNĐ ,Hoàn thành
+BHQ1-4351, 09/02/2025 ,Shopee,  ĐỖ NGỌC   THẢO  | DN,HSW25-Street-Trang-40,1,"999,000 VND", 50.000 VNĐ ,da huy
+BHQ1-4376,2025-02-07,web, Bùi   VĂN  Tuấn  | HN,HSW25-Street-Kem-40,2,"999,000 VND","50,000 VND",Hoàn thành
+BHQ1-4492, 2025-01-14 ,Shopee,  vũ   quốc  DŨNG  | HN,HSM25-Running-Cam-39,2, 1.590.000 VNĐ ,"50,000 VND",da huy
+BHQ1-4439, 2025-01-05 ,Store,  VÕ THỊ   HÀ  | DN,HSM25-HunterX-Den-38,1,"1,390,000 VND", 100.000 VNĐ ,Đã hủy
+BHQ1-4495,01-04-2025,cua hang, Hoàng   VĂN  Phúc  | HN,HSW25-Street-Trang-38,1,999.000đ,50.000đ,Hoàn thành
+BHQ1-4231,16/01/2025,Shopee Mall,  vũ   ngọc  AN  | DN,HSW25-Street-Trang-41,2,999.000đ,0đ,Đã hủy
+BHQ1-4443,03-13-2025,Shopee Mall,  hồ   hải  YẾN  | HN,HSM25-Core-Xanh-40,1,1.150.000đ,50.000 đ,da huy
+BHQ1-4158, 22/02/2025 ,Cửa hàng,  ngô   thanh  CHÂU  | CT,HSM25-HunterX-Xam-39,1, 1.390.000 VNĐ ,0 VND,Hoàn thành
+BHQ1-4163,2025-02-18,Shopee Mall, Đỗ   HẢI  Đạt  | HN,HSM25-HunterX-Den-43,3,1.390.000đ,0 đ,Hoàn thành
+BHQ1-4280,18/01/2025,Store,  DƯƠNG THANH   CHI  | CT,HSW25-Street-Kem-43,2, 999.000 VNĐ ,50000,Đã hủy
+BHQ1-4065,14/01/2025,cua hang,  nguyễn   hoàng  SƠN  | DN,HSM25-Core-Xanh-42,1,"1,150,000 VND",100.000đ,Hoàn thành
+BHQ1-4288,02-20-2025,Shopee,  NGUYỄN PHƯƠNG   LAN  | HP,HSM25-Running-Cam-38,1,1.590.000đ,0đ,hoàn thành
+BHQ1-4344, 24/01/2025 ,Shopee,  HOÀNG HOÀNG   NAM  | DN,HSM25-HunterX-Xam-41,1,1.390.000 đ,0đ,hoàn thành
+BHQ1-4121, 16/01/2025 ,Shopee Mall,TRẦN  thanh   đạt   | HN,HSM25-HunterX-Den-43,2,1.390.000đ,100.000 đ,Hoàn thành
+BHQ1-4094,02/02/2025,Shopee Mall,ĐẶNG  tuấn   thảo   | HN,HSW25-Street-Kem-38,1,999.000đ, 100.000 VNĐ ,Hoàn thành
+BHQ1-4369, 01-20-2025 ,cua hang,VŨ  ngọc   ngân   | HP,HSW25-Street-Trang-43,1,999000,0 đ,Hoàn thành
+BHQ1-4248,2025-01-26,Website, Nguyễn   KHÁNH  Quân  | HP,HSM25-HunterX-Xam-41,2,1.390.000đ,100.000đ,Hoàn thành
+BHQ1-4217,02-12-2025,Cửa hàng,  trịnh   quốc  BÌNH  | DN,HSM25-HunterX-Den-38,1,1390000,0 VND,hoàn thành
+BHQ1-4062,16/03/2025,cua hang, Võ   ĐỨC  Nam  | HP,HSM25-HunterX-Xam-42,1,1390000,0đ,hoàn thành
+BHQ1-4316,2025-02-25,Store,  đặng   anh  PHÚC  | CT,HSW25-Street-Kem-39,1,999.000 đ,0 đ,Hoàn thành
+BHQ1-4192,2025-03-21,cua hang,LÊ  văn   tuấn   | CT,HSM25-Running-Cam-39,2, 1.590.000 VNĐ ,50.000đ,hoàn thành
+BHQ1-4198,03-15-2025,Cửa hàng, Lê   GIA  Trang  | HCM,HSM25-Running-Cam-41,1,1.590.000đ,50000,Hoàn thành
+BHQ1-4456,11/01/2025,Shopee Mall,  PHAN GIA   YẾN  | HCM,HSM25-Running-Cam-42,-1,"1,590,000 VND",0 VND,hoàn thành
+BHQ1-4364,01-11-2025,Website,PHẠM  khánh   an   | DN,HSW25-Street-Kem-38,2,999000,100.000đ,Hoàn thành
+BHQ1-4107,03-10-2025,Shopee Mall,  TRỊNH HẢI   ĐẠT  | HN,HSM25-Core-Xanh-41,3, 1.150.000 VNĐ ,50.000 đ,hoàn thành
+BHQ1-4199,15/01/2025,cua hang,  phạm   ngọc  CHI  | HP,HSM25-HunterX-Den-39,1,"1,390,000 VND",100000,Hoàn thành
+BHQ1-4146, 21/03/2025 ,web,  ĐINH PHƯƠNG   TUẤN  | DN,HSM25-HunterX-Xam-39,0,1.390.000đ,100000,Hoàn thành
+BHQ1-4025, 2025-01-13 ,Shopee,VÕ  văn   trang   | HN,HSM25-HunterX-Den-43,2,1.390.000 đ,0 VND,Hoàn thành
+BHQ1-4491,22/01/2025,web,VÕ  phương   long   | HCM,HSM25-Core-Xanh-42,2,1150000,0,hoàn thành
+BHQ1-4505,13/03/2025,cua hang, Hoàng   PHƯƠNG  An  | CT,HSM25-HunterX-Den-41,1, 1.390.000 VNĐ ,50.000đ,Hoàn thành
+BHQ1-4255,2025-02-19,Store, Bùi   PHƯƠNG  Thảo  | CT,HSW25-Street-Trang-38,1,"999,000 VND", 100.000 VNĐ ,Hoàn thành
+BHQ1-4442,12/03/2025,web, Dương   GIA  Tuấn  | DN,HSW25-Street-Kem-39,1,999.000 đ,100.000đ,Đã hủy
+BHQ1-4179,02/01/2025,web, Phan   KHÁNH  An  | HN,HSM25-Core-Xanh-39,3,1150000,100000,Hoàn thành
+BHQ1-4251,01-27-2025,Store,  TRẦN HOÀNG   CHÂU  | DN,HSM25-Core-Xanh-40,2,"1,150,000 VND",0,hoàn thành
+BHQ1-4338,10/02/2025,web,  đỗ   gia  HÀ  | HP,HSM25-HunterX-Xam-42,2, 1.390.000 VNĐ ,0,hoàn thành
+BHQ1-4098,26/01/2025,Shopee Mall,  LÊ THỊ   CHÂU  | DN,HSM25-HunterX-Xam-41,1,1.390.000 đ,50.000đ,da huy
+BHQ1-4350,11/02/2025,Website,  trịnh   thị  VY  | HP,HSM25-HunterX-Xam-41,1, 1.390.000 VNĐ ,0 VND,Hoàn thành
+BHQ1-4119,03-01-2025,cua hang, Trần   ANH  Nam  | HN,HSM25-Core-Xanh-41,2,1150000,100.000 đ,Hoàn thành
+BHQ1-4286,03-27-2025,Cửa hàng,  HOÀNG HOÀNG   SƠN  | CT,HSW25-Street-Kem-40,2,999000,0 VND,Hoàn thành
+BHQ1-4117, 19/02/2025 ,web, Vũ   QUỐC  Nam  | DN,HSW25-Street-Trang-38,2, 999.000 VNĐ , 0 VNĐ ,da huy
+BHQ1-4023,01-25-2025,Cửa hàng,  NGÔ QUỐC   TÙNG  | HN,HSM25-Core-Xanh-41,1,1.150.000 đ,100000,Hoàn thành
+BHQ1-4481,03/01/2025,Website,  ĐINH TUẤN   NGÂN  | HCM,HSM25-HunterX-Den-41,3, 1.390.000 VNĐ ,50.000đ,Hoàn thành
+BHQ1-4053,2025-01-26,Shopee,  TRỊNH HẢI   LONG  | HN,HSM25-Core-Xanh-43,1,1150000,"50,000 VND",Hoàn thành
+BHQ1-4500,08/01/2025,Shopee, Vũ   HẢI  Bình  | HN,HSM25-HunterX-Xam-41,2,1.390.000 đ,100.000đ,Hoàn thành
+BHQ1-4309,01-28-2025,Cửa hàng,ĐẶNG  đức   long   | CT,HSW25-Street-Trang-40,1,999000,0 VND,Hoàn thành
+BHQ1-4423,03-16-2025,cua hang, Võ   THU  Trang  | HN,HSW25-Street-Trang-39,1,999000,0 VND,Hoàn thành
+BHQ1-4263, 03-02-2025 ,Store,NGÔ  anh   linh   | DN,HSM25-Core-Xanh-39,2,"1,150,000 VND",100000,Hoàn thành
+BHQ1-4145,16/02/2025,Store,  HỒ TUẤN   HƯNG  | HN,HSM25-HunterX-Den-40,1, 1.390.000 VNĐ , 100.000 VNĐ ,Hoàn thành
+BHQ1-4371,08/02/2025,Shopee Mall,HOÀNG  khánh   phúc   | HCM,HSM25-Core-Xanh-43,1,1.150.000đ,100.000 đ,da huy
+BHQ1-4223,26/01/2025,Store,  PHAN BẢO   VY  | CT,HSM25-HunterX-Den-42,3,"1,390,000 VND",100.000đ,Hoàn thành
+BHQ1-4265,03-03-2025,Store,VÕ  bảo   kiệt   | DN,HSM25-HunterX-Den-42,1, 1.390.000 VNĐ ,50.000đ,da huy
+BHQ1-4473,01-07-2025,Store, Đỗ   BẢO  Đạt  | HN,HSM25-Core-Xanh-40,1,1.150.000đ, 100.000 VNĐ ,Hoàn thành
+BHQ1-4209,01-08-2025,Store,NGÔ  bảo   mai   | HN,HSM25-Core-Xanh-39,1,1.150.000 đ,0đ,Hoàn thành
+BHQ1-4184,2025-01-25,Website,  BÙI VĂN   BÌNH  | HP,HSW25-Street-Kem-38,3,999.000 đ, 50.000 VNĐ ,Hoàn thành
+BHQ1-4502,2025-01-24,cua hang,HỒ  thanh   thảo   | DN,HSW25-Street-Kem-43,2,999.000 đ,0,Hoàn thành
+BHQ1-4454,01-05-2025,Shopee,  HỒ QUỐC   CHI  | HCM,HSW25-Street-Kem-40,3,999.000đ,0 đ,Hoàn thành
+BHQ1-4242,01-07-2025,Shopee,PHẠM  bảo   an   | HCM,HSM25-HunterX-Xam-42,1, 1.390.000 VNĐ , 100.000 VNĐ ,Hoàn thành
+BHQ1-4413,17/02/2025,cua hang,  HOÀNG KHÁNH   HÀ  | CT,HSM25-Core-Xanh-38,2,1.150.000đ,100.000 đ,hoàn thành
+BHQ1-4208,03-03-2025,Website, Lý   NGỌC  Huyền  | HP,HSW25-Street-Kem-41,1,999.000 đ,100000,Hoàn thành
+BHQ1-4427,01-05-2025,Shopee,ĐỖ  thanh   long   | HCM,HSM25-HunterX-Den-38,3,1.390.000 đ,100.000 đ,Hoàn thành
+BHQ1-4475,02-16-2025,cua hang, Ngô   PHƯƠNG  Long  | HP,HSM25-HunterX-Den-43,1,1.390.000đ,0 VND,da huy
+BHQ1-4330,01-25-2025,Shopee Mall,ĐẶNG  thanh   hưng   | HP,HSM25-Running-Cam-42,2, 1.590.000 VNĐ ,"50,000 VND",Hoàn thành
+BHQ1-4342, 03-01-2025 ,Cửa hàng, Dương   THU  Nam  | HCM,HSM25-Running-Cam-39,1,1.590.000 đ,0 đ,Hoàn thành
+BHQ1-4026,05/01/2025,Cửa hàng, Trần   HẢI  Phúc  | HCM,HSM25-HunterX-Xam-39,3,1390000,"50,000 VND",Hoàn thành
+BHQ1-4471,25/03/2025,Shopee Mall, Phạm   KHÁNH  Thảo  | CT,HSW25-Street-Trang-41,1,999.000đ,"100,000 VND",Đã hủy
+BHQ1-4061, 02-18-2025 ,Website,  đặng   minh  BÌNH  | CT,HSM25-HunterX-Den-38,2, 1.390.000 VNĐ ,0,Hoàn thành
+BHQ1-4111,2025-03-11,Shopee,LÊ  khánh   dũng   | DN,HSW25-Street-Trang-39,3,999.000 đ, 50.000 VNĐ ,Hoàn thành
+BHQ1-4416, 2025-03-09 ,Cửa hàng,HOÀNG  tuấn   phúc   | HN,HSM25-HunterX-Xam-38,0,"1,390,000 VND",50.000 đ,Đã hủy
+BHQ1-4422,22/01/2025,web,ĐỖ  bảo   huyền   | HN,HSM25-HunterX-Xam-41,3,1.390.000đ,50.000đ,Đã hủy
+BHQ1-4339,14/03/2025,Shopee Mall, Phạm   TUẤN  Thảo  | HP,HSW25-Street-Trang-42,2, 999.000 VNĐ , 0 VNĐ ,da huy
+BHQ1-4083,2025-03-24,Website,  HOÀNG HOÀNG   HÀ  | CT,HSM25-Core-Xanh-42,1, 1.150.000 VNĐ ,0 đ,hoàn thành
+BHQ1-4216,18/03/2025,Website,  phạm   anh  MAI  | CT,HSM25-Running-Cam-40,,"1,590,000 VND",50000,Hoàn thành
+BHQ1-4432,03-26-2025,cua hang, Ngô   MAI  Quân  | HCM,HSM25-Running-Cam-40,2, 1.590.000 VNĐ , 100.000 VNĐ ,Hoàn thành
+BHQ1-4455,02-10-2025,web,  TRẦN THU   DŨNG  | HCM,HSM25-Core-Xanh-41,3,"1,150,000 VND", 100.000 VNĐ ,Hoàn thành
+BHQ1-4486, 26/01/2025 ,Store,  VÕ THỊ   LAN  | HP,HSM25-Running-Cam-38,1,1.590.000 đ,100.000đ,Hoàn thành
+BHQ1-4352,02-09-2025,cua hang,  dương   mai  MAI  | HCM,HSW25-Street-Kem-41,1,999.000đ,0đ,hoàn thành
+BHQ1-4109,2025-02-01,Website,  NGÔ GIA   LINH  | CT,HSM25-HunterX-Den-42,1,1.390.000 đ,50.000đ,Hoàn thành
+BHQ1-4073,2025-01-10,Shopee,  ĐỖ PHƯƠNG   TRANG  | HP,HSM25-HunterX-Den-39,1,"1,390,000 VND",0đ,Hoàn thành
+BHQ1-4134, 2025-02-23 ,web,  PHAN NGỌC   CHI  | DN,HSM25-HunterX-Xam-39,1, 1.390.000 VNĐ ,0,Hoàn thành
+BHQ1-4333,2025-03-01,Cửa hàng, Hoàng   TUẤN  Kiệt  | CT,HSW25-Street-Trang-40,3, 999.000 VNĐ ,0đ,hoàn thành
+BHQ1-4064, 2025-01-14 ,cua hang,  đỗ   minh  HƯNG  | HP,HSW25-Street-Kem-41,1, 999.000 VNĐ ,50.000 đ,Hoàn thành
+BHQ1-4437,28/03/2025,web, Bùi   TUẤN  Vy  | CT,HSM25-Core-Xanh-42,2,"1,150,000 VND","100,000 VND",Hoàn thành
+BHQ1-4470,2025-01-27,Store,ĐINH  khánh   phúc   | CT,HSM25-HunterX-Xam-41,1,"1,390,000 VND","100,000 VND",Hoàn thành
+BHQ1-4069, 2025-03-03 ,Shopee, Vũ   THỊ  Bình  | CT,HSW25-Street-Trang-39,3,"999,000 VND",50.000 đ,Hoàn thành
+BHQ1-4204,03-03-2025,Website,  phan   ngọc  KIỆT  | HCM,HSM25-Running-Cam-40,1,"1,590,000 VND", 100.000 VNĐ ,Hoàn thành
+BHQ1-4200,28/01/2025,cua hang,ĐẶNG  anh   long   | CT,HSM25-HunterX-Xam-40,2,1390000, 0 VNĐ ,Hoàn thành
+BHQ1-4155,2025-03-28,Website,  ĐINH HOÀNG   DŨNG  | DN,HSM25-Core-Xanh-39,2,"1,150,000 VND", 50.000 VNĐ ,Hoàn thành
+BHQ1-4490,2025-02-15,Cửa hàng,LÝ  đức   bình   | HN,HSW25-Street-Kem-41,2,999000,50000,Hoàn thành
+BHQ1-4002,2025-01-23,Cửa hàng, Trịnh   MAI  Hưng  | HN,HSM25-HunterX-Xam-38,1,1.390.000 đ, 0 VNĐ ,Hoàn thành
+BHQ1-4018, 04/01/2025 ,Store,  HOÀNG NGỌC   LONG  | DN,HSM25-Running-Cam-43,1,1590000,"50,000 VND",Đã hủy
+BHQ1-4472,03-23-2025,Store,  VÕ KHÁNH   NGÂN  | HP,HSW25-Street-Kem-41,2,999.000 đ,50.000đ,Hoàn thành
+BHQ1-4282,01-28-2025,Shopee Mall,  đặng   văn  LAN  | HCM,HSM25-Running-Cam-43,1, 1.590.000 VNĐ ,50000,Hoàn thành
+BHQ1-4009,02-27-2025,web, Trần   NGỌC  Hưng  | CT,HSW25-Street-Trang-41,3,"999,000 VND",0đ,hoàn thành
+BHQ1-4315,2025-02-14,cua hang,  ĐỖ MINH   THẢO  | CT,HSW25-Street-Trang-39,1,999000,50000,Đã hủy
+BHQ1-4373, 2025-02-09 ,Store,DƯƠNG  thị   mai   | DN,HSM25-HunterX-Den-38,1,"1,390,000 VND","50,000 VND",Hoàn thành
+BHQ1-4049, 01-26-2025 ,web, Đỗ   QUỐC  Long  | DN,HSM25-HunterX-Den-39,2,"1,390,000 VND",0 đ,Hoàn thành
+BHQ1-4517, 01-24-2025 ,Shopee Mall,PHẠM  mai   linh   | HN,HSM25-HunterX-Den-42,2,1.390.000 đ,50000,hoàn thành
+BHQ1-4414,2025-01-12,Shopee, Võ   HOÀNG  Nam  | HP,HSM25-Running-Cam-41,2,1.590.000 đ,0đ,hoàn thành
+BHQ1-4274, 03-21-2025 ,Website, Ngô   NGỌC  Đạt  | HN,HSW25-Street-Kem-40,2,999.000 đ,"50,000 VND",Hoàn thành
+BHQ1-4156, 05/01/2025 ,Cửa hàng,TRỊNH  mai   an   | CT,HSM25-Running-Cam-42,2,"1,590,000 VND",0đ,Hoàn thành
+BHQ1-4510, 2025-01-28 ,cua hang,  hồ   thu  HƯNG  | HN,HSM25-Running-Cam-41,1,"1,590,000 VND",100000,Hoàn thành
+BHQ1-4483,2025-01-10,cua hang, Hoàng   MAI  Hà  | CT,HSW25-Street-Trang-41,1,999.000đ,100000,Hoàn thành
+BHQ1-4435,2025-01-16,Cửa hàng, Đặng   GIA  Long  | CT,HSW25-Street-Trang-42,2, 999.000 VNĐ , 0 VNĐ ,Hoàn thành
+BHQ1-4385, 02-15-2025 ,Shopee Mall, Đỗ   MINH  Huyền  | HP,HSM25-HunterX-Den-40,1,1.390.000đ,0 VND,Hoàn thành
+BHQ1-4403,03-04-2025,cua hang,HOÀNG  phương   long   | HN,HSM25-HunterX-Den-43,2,"1,390,000 VND","100,000 VND",Hoàn thành
+BHQ1-4001,01/02/2025,Shopee Mall,  phạm   gia  DŨNG  | HP,HSM25-HunterX-Den-40,1, 1.390.000 VNĐ ,50.000 đ,Hoàn thành
+BHQ1-4066,2025-03-02,Website, Bùi   PHƯƠNG  Long  | HN,HSM25-Running-Cam-38,2,1.590.000đ,0 đ,Hoàn thành
+BHQ1-4512,2025-03-24,Website,PHẠM  hoàng   trang   | DN,HSM25-HunterX-Xam-39,1,1.390.000 đ,50000,Hoàn thành
+BHQ1-4206,09/02/2025,cua hang,VŨ  thanh   ngân   | DN,HSM25-HunterX-Xam-38,1, 1.390.000 VNĐ ,100000,Hoàn thành
+BHQ1-4273,02-04-2025,Shopee,  hoàng   thanh  HÀ  | HP,HSW25-Street-Trang-41,1,"999,000 VND",0 đ,Hoàn thành
+BHQ1-4051,05/02/2025,Store, Vũ   VĂN  Lan  | CT,HSW25-Street-Trang-38,1, 999.000 VNĐ ,100.000 đ,Hoàn thành
+BHQ1-4082,2025-02-01,web,  nguyễn   minh  THẢO  | DN,HSW25-Street-Kem-43,1,999.000 đ,100000,Đã hủy
+BHQ1-4049, 01-26-2025 ,web, Đỗ   QUỐC  Long  | DN,HSM25-HunterX-Den-39,2,"1,390,000 VND",0 đ,Hoàn thành
+BHQ1-4327,23/01/2025,Shopee,  ngô   hoàng  LINH  | HP,HSW25-Street-Trang-38,1, 999.000 VNĐ ,0 VND,Hoàn thành
+BHQ1-4519,18/03/2025,Cửa hàng,  lý   đức  TRANG  | HN,HSW25-Street-Trang-40,2,"999,000 VND",100.000đ,hoàn thành
+BHQ1-4012,12/03/2025,Store, Trần   KHÁNH  Nam  | HP,HSM25-Running-Cam-40,1,"1,590,000 VND", 50.000 VNĐ ,Đã hủy
+BHQ1-4299,2025-02-22,Shopee,  TRỊNH NGỌC   TRANG  | HN,HSM25-Core-Xanh-43,1, 1.150.000 VNĐ ,100.000đ,Hoàn thành
+BHQ1-4464, 01-04-2025 ,Shopee, Đinh   THỊ  Quân  | HCM,HSM25-HunterX-Xam-43,1,1.390.000 đ,0 VND,hoàn thành
+BHQ1-4103, 2025-01-12 ,Cửa hàng,  LÊ MINH   KIỆT  | HCM,HSM25-HunterX-Den-41,3,1.390.000đ,"100,000 VND",Hoàn thành
+BHQ1-4217,02-12-2025,Cửa hàng,  trịnh   quốc  BÌNH  | DN,HSM25-HunterX-Den-38,1,1390000,0 VND,hoàn thành
+BHQ1-4218,12/03/2025,Shopee, Phạm   ĐỨC  Linh  | HP,HSM25-HunterX-Xam-42,1, 1.390.000 VNĐ ,0,Hoàn thành
+BHQ1-4099, 02-14-2025 ,Cửa hàng, Vũ   ANH  Kiệt  | DN,HSW25-Street-Trang-39,1, 999.000 VNĐ ,100000,Hoàn thành
+BHQ1-4105, 22/02/2025 ,cua hang,  võ   đức  ĐẠT  | DN,HSW25-Street-Trang-38,2,"999,000 VND",0 VND,Đã hủy
+BHQ1-4467,01-18-2025,web,  ngô   tuấn  KHOA  | CT,HSM25-Core-Xanh-39,1,1.150.000 đ, 0 VNĐ ,Hoàn thành
+BHQ1-4008,01-06-2025,Cửa hàng,  phạm   đức  KIỆT  | HN,HSM25-HunterX-Xam-42,1, 1.390.000 VNĐ ,100.000 đ,Đã hủy
+BHQ1-4161,02-23-2025,Shopee,  BÙI KHÁNH   VY  | CT,HSM25-Core-Xanh-38,2, 1.150.000 VNĐ ,100.000 đ,Hoàn thành
+BHQ1-4160, 26/02/2025 ,Website,  đinh   minh  LINH  | HCM,HSW25-Street-Kem-42,1,999.000đ,"50,000 VND",Đã hủy
+BHQ1-4238,2025-03-12,web,  DƯƠNG HẢI   VY  | CT,HSW25-Street-Kem-39,1,"999,000 VND",50.000 đ,Hoàn thành
+BHQ1-4059,2025-03-02,Shopee Mall,  HỒ THANH   BÌNH  | HCM,HSM25-Core-Xanh-39,1,"1,150,000 VND", 100.000 VNĐ ,hoàn thành
+BHQ1-4035, 2025-01-13 ,Website, Hoàng   PHƯƠNG  Chi  | DN,HSM25-Core-Xanh-38,1,1150000,"50,000 VND",Hoàn thành
+BHQ1-4445, 2025-02-10 ,Shopee Mall, Hoàng   TUẤN  An  | CT,HSM25-HunterX-Den-40,2, 1.390.000 VNĐ , 100.000 VNĐ ,Hoàn thành
+BHQ1-4496,2025-03-06,Cửa hàng,  DƯƠNG PHƯƠNG   AN  | HN,HSW25-Street-Kem-43,1,999.000 đ,"50,000 VND",Hoàn thành
+BHQ1-4463,22/02/2025,cua hang,  VŨ ĐỨC   HÀ  | DN,HSM25-HunterX-Den-38,3,1.390.000đ,50.000đ,Hoàn thành
+BHQ1-4381,2025-03-23,Shopee Mall, Hồ   PHƯƠNG  Trang  | CT,HSW25-Street-Trang-40,1, 999.000 VNĐ ,50.000 đ,Hoàn thành
+BHQ1-4320,2025-03-10,Cửa hàng, Ngô   ĐỨC  Châu  | HN,HSM25-HunterX-Xam-38,3, 1.390.000 VNĐ ,100000,Hoàn thành
+BHQ1-4501,24/02/2025,Shopee Mall,  hồ   bảo  TRANG  | DN,HSW25-Street-Trang-40,1,999.000đ, 0 VNĐ ,Hoàn thành
+BHQ1-4013, 19/02/2025 ,Website, Trần   HOÀNG  Giang  | HN,HSM25-HunterX-Den-43,2,"1,390,000 VND",0 VND,Hoàn thành
+BHQ1-4033,03-24-2025,Shopee,DƯƠNG  hải   nam   | HCM,HSW25-Street-Trang-42,1,999000, 50.000 VNĐ ,Hoàn thành
+BHQ1-4431,2025-01-21,Shopee Mall, Phạm   ĐỨC  Đạt  | CT,HSM25-Core-Xanh-41,1, 1.150.000 VNĐ ,100000,Hoàn thành
+BHQ1-4088, 02-13-2025 ,web,  phạm   bảo  NGÂN  | HP,HSW25-Street-Kem-41,1, 999.000 VNĐ ,0,Hoàn thành
+BHQ1-4405,2025-03-28,cua hang,TRỊNH  thu   linh   | DN,HSW25-Street-Trang-41,3,999.000 đ,100.000 đ,Đã hủy
+BHQ1-4132,2025-02-22,Shopee, Ngô   TUẤN  Sơn  | HN,HSM25-Running-Cam-43,1,1590000,100.000đ,Hoàn thành
+BHQ1-4025, 2025-01-13 ,Shopee,VÕ  văn   trang   | HN,HSM25-HunterX-Den-43,2,1.390.000 đ,0 VND,Hoàn thành
+BHQ1-4045,2025-03-28,Store,  BÙI ANH   KIỆT  | HP,HSW25-Street-Trang-38,2,999000,0đ,Hoàn thành
+BHQ1-4004,2025-03-12,Shopee Mall, Phạm   MINH  Kiệt  | DN,HSW25-Street-Kem-41,1,999000,50.000 đ,hoàn thành
+BHQ1-4168,02-02-2025,Shopee,  đặng   khánh  CHÂU  | HN,HSM25-Running-Cam-38,1,1.590.000đ,50000,hoàn thành
+BHQ1-4191,03-10-2025,Shopee,  lý   thu  QUÂN  | HP,HSM25-Core-Xanh-39,1,1.150.000 đ, 0 VNĐ ,Hoàn thành
+BHQ1-4031,2025-02-13,Store,  phan   anh  LONG  | CT,HSM25-HunterX-Den-41,2,1.390.000đ, 50.000 VNĐ ,Hoàn thành
+BHQ1-4434,18/03/2025,Website, Vũ   VĂN  Châu  | DN,HSM25-HunterX-Xam-38,3,1.390.000 đ, 50.000 VNĐ ,da huy
+BHQ1-4513,21/02/2025,Store,PHAN  đức   linh   | HN,HSW25-Street-Trang-38,1,999000,0đ,hoàn thành
+BHQ1-4334,03-08-2025,Shopee Mall,  võ   minh  DŨNG  | HP,HSW25-Street-Kem-43,2, 999.000 VNĐ ,50000,hoàn thành
+BHQ1-4207,2025-03-09,Website,  VÕ THỊ   DŨNG  | HCM,HSW25-Street-Trang-40,1,999000,0đ,Hoàn thành
+BHQ1-4506,07/02/2025,Website,PHẠM  văn   châu   | HCM,HSM25-HunterX-Xam-38,3,"1,390,000 VND",50000,Hoàn thành
+BHQ1-4090,2025-02-08,Cửa hàng,LÝ  phương   giang   | DN,HSM25-Running-Cam-39,1,1590000,50.000đ,Đã hủy
+BHQ1-4507,12/01/2025,Website,  trịnh   thu  LONG  | DN,HSW25-Street-Trang-41,1,999000,50.000 đ,Hoàn thành
+BHQ1-4441,26/01/2025,cua hang,  đinh   đức  HƯNG  | DN,HSW25-Street-Trang-41,1,999.000 đ,0 VND,da huy
+BHQ1-4182,17/01/2025,web,  lý   đức  TUẤN  | HP,HSM25-HunterX-Xam-39,1,1.390.000 đ,"100,000 VND",Hoàn thành
+BHQ1-4005,02-18-2025,Website,  nguyễn   bảo  THẢO  | HP,HSM25-Core-Xanh-41,1,"1,150,000 VND",0,hoàn thành
+BHQ1-4162,07/01/2025,Shopee,  TRỊNH ĐỨC   THẢO  | CT,HSM25-Running-Cam-42,2,1.590.000 đ, 0 VNĐ ,Hoàn thành
+BHQ1-4252,22/02/2025,Store,  nguyễn   hoàng  DŨNG  | HN,HSM25-Running-Cam-40,1,1590000,"50,000 VND",Đã hủy
+BHQ1-4077,2025-01-02,Store,  BÙI QUỐC   PHÚC  | DN,HSM25-Core-Xanh-42,1,1.150.000 đ,100000,Hoàn thành
+BHQ1-4054,2025-01-11,Shopee Mall, Ngô   THANH  Dũng  | HCM,HSM25-Running-Cam-40,1,1.590.000 đ,0,hoàn thành
+BHQ1-4193,14/03/2025,Shopee,  ĐẶNG KHÁNH   BÌNH  | HCM,HSM25-HunterX-Den-38,2,"1,390,000 VND",0,Đã hủy
+BHQ1-4438,02-13-2025,Shopee Mall,  hồ   đức  HÀ  | HP,HSM25-Running-Cam-41,3,1590000,50.000đ,Hoàn thành
+BHQ1-4250, 18/03/2025 ,Shopee,HỒ  thu   lan   | HP,HSW25-Street-Kem-38,2,"999,000 VND",50000,Hoàn thành
+BHQ1-4433, 13/03/2025 ,Shopee,  HỒ KHÁNH   KIỆT  | HN,HSM25-HunterX-Den-41,1,"1,390,000 VND",100000,Hoàn thành
+BHQ1-4089, 22/01/2025 ,Shopee,  LÝ MINH   ĐẠT  | HCM,HSM25-Core-Xanh-38,2, 1.150.000 VNĐ , 100.000 VNĐ ,Hoàn thành
+BHQ1-4335,28/01/2025,Cửa hàng,LÝ  đức   phúc   | HP,HSM25-Core-Xanh-42,1,1.150.000đ,100.000 đ,Đã hủy
+BHQ1-4417,2025-03-04,Shopee,  ĐẶNG NGỌC   TÙNG  | CT,HSW25-Street-Trang-38,1,999.000đ,0,Hoàn thành
+BHQ1-4149, 01/01/2025 ,web,NGUYỄN  hoàng   phúc   | CT,HSM25-Core-Xanh-43,1,"1,150,000 VND",0 VND,hoàn thành
+BHQ1-4474, 2025-03-05 ,cua hang, Trịnh   THANH  Phúc  | HCM,HSM25-Running-Cam-41,1, 1.590.000 VNĐ ,"50,000 VND",Hoàn thành
+BHQ1-4196, 03-12-2025 ,Store, Lê   TUẤN  Ngân  | HP,HSW25-Street-Kem-43,1,999.000đ,100.000 đ,Hoàn thành
+BHQ1-4181, 03-10-2025 ,web, Đỗ   BẢO  Bình  | HP,HSM25-HunterX-Den-40,2,1.390.000 đ,0,Đã hủy
+BHQ1-4032,01-04-2025,Shopee Mall,  LÊ VĂN   YẾN  | HN,HSM25-HunterX-Xam-41,1, 1.390.000 VNĐ ,0 đ,Hoàn thành
+BHQ1-4143,2025-01-18,Store,  đỗ   tuấn  PHÚC  | DN,HSM25-Core-Xanh-43,1,"1,150,000 VND",0 VND,Hoàn thành
+BHQ1-4112,02-17-2025,cua hang,ĐẶNG  phương   quân   | HP,HSW25-Street-Kem-39,2,"999,000 VND", 100.000 VNĐ ,Hoàn thành
+BHQ1-4385, 02-15-2025 ,Shopee Mall, Đỗ   MINH  Huyền  | HP,HSM25-HunterX-Den-40,1,1.390.000đ,0 VND,Hoàn thành
+BHQ1-4318,2025-01-18,Store, Phạm   MAI  Mai  | HN,HSM25-Running-Cam-42,1,"1,590,000 VND",0 VND,Đã hủy
+BHQ1-4142, 03-10-2025 ,Shopee Mall,PHẠM  minh   vy   | HCM,HSW25-Street-Kem-41,1,999000,50.000 đ,Hoàn thành
+BHQ1-4027,2025-02-20,Cửa hàng,ĐẶNG  đức   tuấn   | DN,HSW25-Street-Trang-38,1,999.000đ,"50,000 VND",hoàn thành
+BHQ1-4028,2025-02-24,Shopee,LÊ  gia   linh   | DN,HSW25-Street-Kem-38,2,999.000đ,100000,Hoàn thành
+BHQ1-4240, 03-17-2025 ,cua hang,PHẠM  anh   ngân   | CT,HSM25-Running-Cam-42,2,1.590.000đ,"50,000 VND",Hoàn thành
+BHQ1-4118,2025-03-28,Store,TRỊNH  mai   linh   | CT,HSW25-Street-Kem-40,1,"999,000 VND",0,Hoàn thành
+BHQ1-4283,01-20-2025,cua hang,  phan   phương  NAM  | HCM,HSM25-HunterX-Den-42,1,1.390.000đ,"100,000 VND",Hoàn thành
+BHQ1-4341,02-03-2025,Website, Đinh   HẢI  Dũng  | DN,HSM25-Core-Xanh-39,1,1.150.000đ,100.000 đ,da huy
+BHQ1-4092,03/01/2025,Store,  VÕ GIA   TÙNG  | CT,HSM25-HunterX-Xam-38,1,1390000,50000,Hoàn thành
+BHQ1-4271,23/01/2025,Shopee Mall, Đặng   GIA  Khoa  | CT,HSM25-HunterX-Den-39,1,1.390.000đ,100.000đ,Hoàn thành
+BHQ1-4093, 12/02/2025 ,Cửa hàng,  NGUYỄN KHÁNH   CHI  | HP,HSW25-Street-Trang-43,2,"999,000 VND",0đ,hoàn thành
+BHQ1-4259,2025-01-08,Store,ĐINH  hải   ngân   | CT,HSM25-HunterX-Den-43,1,1.390.000 đ,50000,Hoàn thành
+BHQ1-4138,22/01/2025,cua hang, Phạm   VĂN  Tuấn  | DN,HSM25-Running-Cam-39,1,1.590.000 đ,50.000 đ,Hoàn thành
+BHQ1-4131,2025-02-22,Website,  LÊ PHƯƠNG   ĐẠT  | DN,HSM25-Core-Xanh-38,1,1.150.000đ,0đ,Hoàn thành
+BHQ1-4504,2025-01-22,Store,PHAN  minh   quân   | DN,HSM25-Running-Cam-38,2,"1,590,000 VND",100.000 đ,Hoàn thành
+BHQ1-4393, 03-12-2025 ,cua hang,  ĐỖ PHƯƠNG   LINH  | HCM,HSW25-Street-Trang-40,2,999.000 đ,0 VND,Hoàn thành
+BHQ1-4243,2025-01-01,Website,  HOÀNG KHÁNH   VY  | DN,HSW25-Street-Trang-42,1, 999.000 VNĐ ,"100,000 VND",Đã hủy
+BHQ1-4379,06/01/2025,cua hang,HOÀNG  thị   phúc   | CT,HSM25-HunterX-Den-43,2,"1,390,000 VND", 50.000 VNĐ ,Đã hủy
+BHQ1-4429,2025-03-03,Store,  nguyễn   thu  BÌNH  | CT,HSW25-Street-Trang-38,1, 999.000 VNĐ ,100000,Hoàn thành
+BHQ1-4314,02-17-2025,Shopee Mall,PHAN  văn   giang   | DN,HSM25-HunterX-Xam-40,2, 1.390.000 VNĐ ,50.000 đ,Hoàn thành
+BHQ1-4244, 01-08-2025 ,Store,  LÊ PHƯƠNG   THẢO  | CT,HSW25-Street-Kem-40,3,"999,000 VND", 100.000 VNĐ ,Hoàn thành
+BHQ1-4356, 2025-03-04 ,Store, Trần   TUẤN  Nam  | DN,HSM25-HunterX-Xam-43,3,1.390.000 đ, 50.000 VNĐ ,Hoàn thành
+BHQ1-4183,03-10-2025,cua hang,  NGÔ ĐỨC   GIANG  | CT,HSW25-Street-Trang-38,1,999000,100.000 đ,Hoàn thành
+BHQ1-4173, 2025-02-08 ,Shopee Mall, Ngô   VĂN  Dũng  | HCM,HSM25-Core-Xanh-41,2,1150000, 0 VNĐ ,Hoàn thành
+BHQ1-4193,14/03/2025,Shopee,  ĐẶNG KHÁNH   BÌNH  | HCM,HSM25-HunterX-Den-38,2,"1,390,000 VND",0,Đã hủy
+BHQ1-4137, 03-19-2025 ,Shopee Mall,ĐỖ  gia   châu   | CT,HSM25-Core-Xanh-43,1,1150000, 100.000 VNĐ ,Hoàn thành
+BHQ1-4150, 05/01/2025 ,web,  LÊ ANH   THẢO  | HN,HSM25-Running-Cam-42,2,1590000,"50,000 VND",Hoàn thành
+BHQ1-4425,03-21-2025,Website, Phạm   QUỐC  Yến  | DN,HSM25-Core-Xanh-43,2,1.150.000đ, 0 VNĐ ,Hoàn thành
+BHQ1-4480, 01-03-2025 ,Cửa hàng,  đỗ   quốc  LONG  | HN,HSM25-Running-Cam-42,1,1.590.000 đ,0đ,hoàn thành
+BHQ1-4041,03-13-2025,cua hang,  bùi   anh  TRANG  | CT,HSM25-Core-Xanh-39,1,1150000, 0 VNĐ ,Hoàn thành
+BHQ1-4116,03-04-2025,web,HỒ  hoàng   quân   | HP,HSM25-HunterX-Xam-41,2,1390000, 0 VNĐ ,hoàn thành
+BHQ1-4419,02-19-2025,cua hang, Hồ   THANH  Khoa  | CT,HSM25-Core-Xanh-42,1,"1,150,000 VND","50,000 VND",Hoàn thành
+BHQ1-4374,01-08-2025,Shopee Mall,LÊ  hải   vy   | HCM,HSM25-HunterX-Xam-40,1,1.390.000đ,0 VND,Hoàn thành
+BHQ1-4256, 2025-02-22 ,Shopee Mall, Đinh   PHƯƠNG  Thảo  | DN,HSW25-Street-Kem-39,1,"999,000 VND",100.000đ,da huy
+BHQ1-4185, 02-15-2025 ,Store,  trần   thu  NGÂN  | HP,HSM25-Core-Xanh-40,2,1.150.000đ,100.000 đ,Hoàn thành
+BHQ1-4311,07/01/2025,Website,PHAN  bảo   tuấn   | HCM,HSM25-Core-Xanh-42,1,"1,150,000 VND",50.000 đ,da huy
+BHQ1-4073,2025-01-10,Shopee,  ĐỖ PHƯƠNG   TRANG  | HP,HSM25-HunterX-Den-39,1,"1,390,000 VND",0đ,Hoàn thành
+BHQ1-4253,03-17-2025,Cửa hàng, Lý   THU  Sơn  | HN,HSM25-HunterX-Den-39,3,1.390.000 đ,0 VND,Hoàn thành
+BHQ1-4446,2025-02-09,cua hang, Dương   VĂN  Vy  | HP,HSM25-HunterX-Xam-40,1,1.390.000đ,"50,000 VND",da huy
+BHQ1-4394,2025-01-15,Website,HỒ  thu   đạt   | HCM,HSW25-Street-Kem-43,3,999000,100000,Hoàn thành
+BHQ1-4176, 02-21-2025 ,Store,VŨ  văn   kiệt   | HP,HSM25-HunterX-Xam-42,-2,1.390.000 đ,0 đ,Đã hủy
+BHQ1-4337,2025-03-21,cua hang,NGÔ  gia   yến   | CT,HSM25-HunterX-Den-39,1,1.390.000đ, 100.000 VNĐ ,Hoàn thành
+BHQ1-4509, 03-22-2025 ,cua hang,DƯƠNG  bảo   đạt   | CT,HSM25-Core-Xanh-42,1,1.150.000đ,50000,Hoàn thành
+BHQ1-4211, 2025-03-24 ,web,BÙI  hoàng   trang   | CT,HSM25-HunterX-Den-42,1,1.390.000 đ,100000,Hoàn thành
+BHQ1-4133,03-03-2025,Shopee Mall,  ĐINH THỊ   HƯNG  | HCM,HSM25-HunterX-Den-39,1, 1.390.000 VNĐ ,0,Hoàn thành
+BHQ1-4052,2025-01-01,cua hang,  trần   hải  HUYỀN  | DN,HSW25-Street-Kem-42,1,999.000đ,"50,000 VND",Hoàn thành
+BHQ1-4436, 08/01/2025 ,cua hang,  HOÀNG QUỐC   CHÂU  | CT,HSW25-Street-Kem-40,1,999000,50.000đ,Hoàn thành
+BHQ1-4387,2025-03-13,Shopee, Trịnh   THANH  Đạt  | DN,HSW25-Street-Trang-43,3,999.000 đ,0 đ,Hoàn thành
+BHQ1-4304,25/02/2025,Shopee,  PHAN ĐỨC   KIỆT  | HCM,HSW25-Street-Kem-42,1,999.000 đ,100.000đ,Hoàn thành
+BHQ1-4221, 2025-02-16 ,Shopee,  PHAN VĂN   TRANG  | CT,HSM25-Core-Xanh-39,1,1150000,50.000 đ,Hoàn thành
+BHQ1-4367,03-11-2025,Shopee Mall,TRỊNH  đức   tuấn   | HCM,HSM25-HunterX-Den-39,2, 1.390.000 VNĐ ,"50,000 VND",Hoàn thành
+BHQ1-4170,09/03/2025,Shopee,  đinh   ngọc  VY  | DN,HSM25-HunterX-Xam-42,1,1390000, 50.000 VNĐ ,Hoàn thành
+BHQ1-4197,02-03-2025,Website,HỒ  văn   dũng   | HCM,HSM25-Core-Xanh-41,1,"1,150,000 VND",0đ,Đã hủy
+BHQ1-4295, 27/02/2025 ,Shopee Mall,  vũ   minh  HÀ  | HN,HSM25-HunterX-Den-39,2, 1.390.000 VNĐ ,50000,Hoàn thành
+BHQ1-4167,2025-01-08,Website, Lý   BẢO  Tuấn  | DN,HSM25-Core-Xanh-38,1,"1,150,000 VND",0,Hoàn thành
+BHQ1-4340,01-19-2025,Shopee,  trịnh   gia  HUYỀN  | HN,HSW25-Street-Kem-43,1,999000,100000,da huy
+BHQ1-4337,2025-03-21,cua hang,NGÔ  gia   yến   | CT,HSM25-HunterX-Den-39,1,1.390.000đ, 100.000 VNĐ ,Hoàn thành
+BHQ1-4245,01-15-2025,Shopee Mall,ĐINH  văn   hưng   | DN,HSM25-Core-Xanh-42,1,1.150.000đ,0,Hoàn thành
+BHQ1-4447,22/01/2025,Shopee, Vũ   TUẤN  Đạt  | HN,HSW25-Street-Trang-42,2,999.000 đ,0,da huy
+BHQ1-4254, 2025-03-12 ,Cửa hàng, Võ   MINH  Phúc  | CT,HSM25-HunterX-Xam-41,1,1.390.000 đ, 100.000 VNĐ ,Đã hủy
+BHQ1-4021,2025-02-25,Website,  PHẠM QUỐC   TÙNG  | CT,HSW25-Street-Trang-42,2,999.000 đ,50.000đ,Hoàn thành
+BHQ1-4125,02-28-2025,cua hang,ĐỖ  văn   nam   | DN,HSM25-Core-Xanh-39,1,1.150.000đ,0,Đã hủy
+BHQ1-4368,01-03-2025,cua hang,  PHAN PHƯƠNG   MAI  | CT,HSM25-HunterX-Xam-38,1,1390000,0,Hoàn thành
+BHQ1-4312,2025-01-26,web,ĐẶNG  văn   sơn   | HP,HSM25-Running-Cam-40,1,1590000,"100,000 VND",da huy
+BHQ1-4511,02-15-2025,web,  ĐẶNG MINH   CHÂU  | HCM,HSM25-HunterX-Den-41,1,"1,390,000 VND", 100.000 VNĐ ,Đã hủy
+BHQ1-4079,02-02-2025,Store,  đặng   khánh  TUẤN  | HCM,HSM25-HunterX-Den-39,2,"1,390,000 VND",0,Hoàn thành
+BHQ1-4078, 21/01/2025 ,Shopee, Phan   HẢI  Quân  | HP,HSM25-Running-Cam-40,1,1590000,0,Hoàn thành
+BHQ1-4391,2025-03-21,Store,ĐỖ  mai   ngân   | HP,HSM25-HunterX-Den-38,2,"1,390,000 VND",50.000 đ,Hoàn thành
+BHQ1-4225,05/01/2025,Store, Phạm   GIA  Yến  | HN,HSW25-Street-Trang-39,1,999.000 đ,"100,000 VND",Hoàn thành
+BHQ1-4063,05/02/2025,Cửa hàng, Lê   ANH  Sơn  | HN,HSW25-Street-Trang-43,1, 999.000 VNĐ , 0 VNĐ ,hoàn thành
+BHQ1-4281,2025-03-10,Shopee,  TRỊNH MAI   LAN  | HCM,HSM25-Core-Xanh-43,2,1.150.000đ,50000,Hoàn thành
+BHQ1-4331,02-05-2025,Store,NGÔ  quốc   yến   | DN,HSM25-HunterX-Den-39,1,1390000,0đ,da huy
+BHQ1-4037,03-23-2025,web,  vũ   đức  VY  | HP,HSM25-HunterX-Den-39,2,1390000, 100.000 VNĐ ,Đã hủy
+BHQ1-4326,2025-03-25,web, Hồ   NGỌC  Khoa  | HN,HSM25-HunterX-Xam-43,3,1.390.000 đ,0 đ,Hoàn thành
+BHQ1-4019,2025-02-14,Shopee,  võ   đức  PHÚC  | HP,HSM25-HunterX-Den-42,1, 1.390.000 VNĐ ,50000,Hoàn thành
+BHQ1-4415, 02-09-2025 ,Cửa hàng,PHẠM  quốc   bình   | DN,HSM25-HunterX-Den-39,1,1.390.000 đ, 50.000 VNĐ ,hoàn thành
+BHQ1-4219,2025-01-09,Store,DƯƠNG  văn   sơn   | HN,HSW25-Street-Trang-41,2,999000, 0 VNĐ ,Hoàn thành
+BHQ1-4409,17/02/2025,cua hang,  TRẦN MINH   LONG  | HN,HSM25-HunterX-Den-43,2, 1.390.000 VNĐ ,100.000 đ,Hoàn thành
+BHQ1-4147,03-11-2025,Shopee Mall,  NGUYỄN NGỌC   KHOA  | HN,HSW25-Street-Trang-38,2,999.000đ,100000,Đã hủy
+BHQ1-4279,05/01/2025,Shopee, Vũ   ĐỨC  Yến  | HP,HSW25-Street-Trang-41,2,999.000 đ,50.000 đ,Hoàn thành
+BHQ1-4268, 03-13-2025 ,Store,PHAN  khánh   linh   | HN,HSW25-Street-Kem-43,1,"999,000 VND", 50.000 VNĐ ,Đã hủy
+BHQ1-4343,02-09-2025,Store,  phạm   bảo  CHÂU  | DN,HSM25-HunterX-Den-42,2, 1.390.000 VNĐ , 50.000 VNĐ ,Hoàn thành
+BHQ1-4359, 2025-01-18 ,Website,VÕ  thị   kiệt   | HCM,HSM25-Core-Xanh-42,3, 1.150.000 VNĐ ,50.000 đ,Hoàn thành
+BHQ1-4024,28/03/2025,web,  ĐINH HẢI   YẾN  | DN,HSM25-Running-Cam-40,1,1.590.000 đ,0 VND,Hoàn thành
+BHQ1-4424,01-24-2025,Cửa hàng,ĐỖ  minh   lan   | HN,HSW25-Street-Kem-39,1, 999.000 VNĐ ,0đ,hoàn thành
+BHQ1-4017, 02-06-2025 ,Shopee,  hồ   minh  HÀ  | HCM,HSM25-Core-Xanh-41,1,1.150.000đ, 50.000 VNĐ ,Hoàn thành
+BHQ1-4104,02/02/2025,Shopee,  NGÔ THỊ   LINH  | HN,HSM25-HunterX-Xam-42,1, 1.390.000 VNĐ ,50000,Hoàn thành
+BHQ1-4420,08/03/2025,Website,  BÙI PHƯƠNG   VY  | DN,HSM25-Running-Cam-39,1,1.590.000đ, 50.000 VNĐ ,Hoàn thành
+BHQ1-4362, 13/01/2025 ,Cửa hàng,  phan   thu  HÀ  | CT,HSM25-HunterX-Xam-41,1, 1.390.000 VNĐ ,100.000đ,da huy
+BHQ1-4289, 02-11-2025 ,web,DƯƠNG  bảo   hà   | HN,HSM25-HunterX-Den-39,1,1.390.000đ,50.000đ,Hoàn thành
+BHQ1-4377,2025-01-26,Website, Dương   TUẤN  Châu  | HCM,HSM25-Core-Xanh-43,2,1.150.000 đ,"100,000 VND",hoàn thành
+BHQ1-4239, 01-15-2025 ,cua hang,TRỊNH  mai   quân   | HN,HSM25-Core-Xanh-39,2,1.150.000 đ,0,Hoàn thành
+BHQ1-4084, 25/01/2025 ,cua hang,VÕ  bảo   vy   | HN,HSM25-Running-Cam-43,1,1590000,"100,000 VND",Hoàn thành
+BHQ1-4164, 12/01/2025 ,Shopee Mall,PHẠM  thị   phúc   | DN,HSM25-HunterX-Xam-43,1, 1.390.000 VNĐ ,"50,000 VND",Hoàn thành
+BHQ1-4034,18/01/2025,Website,ĐẶNG  văn   kiệt   | CT,HSW25-Street-Kem-41,1,"999,000 VND",100000,Hoàn thành
+BHQ1-4277,2025-03-03,Shopee,  phạm   tuấn  BÌNH  | HP,HSM25-HunterX-Den-43,1,"1,390,000 VND",100.000 đ,Hoàn thành
+BHQ1-4498,2025-01-20,web, Bùi   THU  Mai  | HP,HSM25-Running-Cam-40,1,1.590.000 đ,100000,Hoàn thành
+BHQ1-4267,01-08-2025,cua hang, Lý   MINH  Linh  | HP,HSW25-Street-Trang-43,1,"999,000 VND", 0 VNĐ ,Hoàn thành
+BHQ1-4346,01-20-2025,cua hang,TRỊNH  mai   kiệt   | DN,HSW25-Street-Kem-39,1,999.000đ,50000,da huy
+BHQ1-4057,03-13-2025,Shopee, Hoàng   ĐỨC  Bình  | HP,HSW25-Street-Trang-39,1,999.000 đ,0 VND,Hoàn thành
+BHQ1-4307,10/01/2025,cua hang,VŨ  phương   ngân   | CT,HSM25-HunterX-Den-40,1,1.390.000 đ,100000,Hoàn thành
+BHQ1-4465,2025-03-14,web,  TRẦN BẢO   NGÂN  | DN,HSW25-Street-Trang-42,1,999000,0,Hoàn thành
+BHQ1-4382, 06/03/2025 ,Website,  bùi   minh  HUYỀN  | HP,HSW25-Street-Kem-41,1,"999,000 VND",100000,Hoàn thành
+BHQ1-4440,2025-02-08,Store, Phan   THU  Đạt  | HP,HSM25-HunterX-Xam-39,3,"1,390,000 VND",50.000đ,Hoàn thành
+BHQ1-4321, 01-07-2025 ,Shopee Mall,  ĐINH GIA   TRANG  | DN,HSW25-Street-Trang-40,2,999000,50.000đ,Hoàn thành
+BHQ1-4177,01-20-2025,web,  hồ   hải  CHI  | HP,HSW25-Street-Trang-40,1,999.000 đ,0 VND,da huy
+BHQ1-4482, 02-14-2025 ,web,  TRỊNH ANH   VY  | HP,HSM25-HunterX-Xam-43,1, 1.390.000 VNĐ ,50.000 đ,Hoàn thành
+BHQ1-4348,26/01/2025,Shopee,  trịnh   bảo  LAN  | HN,HSM25-Running-Cam-39,1,1.590.000đ,50.000đ,Hoàn thành
+BHQ1-4205,2025-02-16,Cửa hàng,  võ   mai  AN  | HN,HSM25-HunterX-Den-38,2,1390000, 50.000 VNĐ ,Hoàn thành
+BHQ1-4121, 16/01/2025 ,Shopee Mall,TRẦN  thanh   đạt   | HN,HSM25-HunterX-Den-43,2,1.390.000đ,100.000 đ,Hoàn thành
+BHQ1-4366,2025-01-10,Website,TRỊNH  ngọc   lan   | CT,HSM25-Running-Cam-40,2, 1.590.000 VNĐ , 0 VNĐ ,Hoàn thành
+BHQ1-4058,03-11-2025,Cửa hàng,DƯƠNG  phương   nam   | HN,HSW25-Street-Kem-41,1,999.000đ,0 đ,Hoàn thành
+BHQ1-4319, 01-27-2025 ,Shopee,NGÔ  thu   tùng   | HP,HSM25-HunterX-Den-42,2,"1,390,000 VND", 0 VNĐ ,Hoàn thành
+BHQ1-4047, 2025-02-12 ,Cửa hàng,ĐINH  văn   đạt   | HCM,HSM25-Core-Xanh-39,1,1150000, 50.000 VNĐ ,Hoàn thành
+BHQ1-4347,2025-02-27,Shopee, Vũ   HOÀNG  Bình  | HP,HSM25-Core-Xanh-43,2, 1.150.000 VNĐ ,50.000 đ,Hoàn thành
+BHQ1-4020,14/02/2025,Shopee Mall,LÊ  hoàng   châu   | HCM,HSM25-HunterX-Xam-40,1,1.390.000đ,0 đ,Đã hủy
+BHQ1-4298,2025-01-05,Website, Lê   HOÀNG  An  | HP,HSW25-Street-Kem-40,3,999.000 đ,0 VND,Hoàn thành
+BHQ1-4497,2025-02-08,cua hang,  đinh   văn  CHI  | DN,HSM25-Core-Xanh-42,1,1.150.000đ,50.000đ,Hoàn thành
+BHQ1-4042, 01-21-2025 ,cua hang,  đỗ   gia  AN  | CT,HSM25-Running-Cam-43,2,"1,590,000 VND",50000,Hoàn thành
+BHQ1-4101,13/02/2025,Shopee, Phạm   HẢI  Long  | HCM,HSM25-Core-Xanh-43,1,1.150.000đ,"50,000 VND",Đã hủy
+BHQ1-4428, 2025-03-24 ,Store, Ngô   GIA  Mai  | DN,HSM25-HunterX-Xam-38,2,1.390.000 đ,50.000đ,Hoàn thành
+BHQ1-4215, 2025-03-12 ,web,  đỗ   thanh  NAM  | HP,HSM25-Core-Xanh-40,1,1150000,0đ,Hoàn thành
+BHQ1-4399,12/01/2025,Website, Phạm   VĂN  Bình  | CT,HSW25-Street-Trang-39,1,999.000 đ,0đ,Hoàn thành
+BHQ1-4349, 14/03/2025 ,Website,  võ   tuấn  KHOA  | CT,HSM25-HunterX-Den-39,2,1.390.000 đ,"50,000 VND",da huy
+BHQ1-4154,11/02/2025,Store,LÊ  minh   sơn   | HP,HSW25-Street-Kem-38,2,999.000 đ,100.000 đ,hoàn thành
+BHQ1-4139,2025-03-16,Website, Hồ   PHƯƠNG  Hà  | DN,HSM25-HunterX-Den-42,1,1.390.000đ, 0 VNĐ ,hoàn thành
+BHQ1-4201,01/02/2025,Cửa hàng, Dương   ĐỨC  Tuấn  | HN,HSW25-Street-Trang-40,1,999.000 đ,0 đ,hoàn thành
+BHQ1-4485,23/01/2025,Cửa hàng,HỒ  anh   hà   | HCM,HSM25-Core-Xanh-42,2,1.150.000đ,100000,Hoàn thành
+BHQ1-4291,01-16-2025,Shopee Mall, Ngô   VĂN  Châu  | HP,HSW25-Street-Trang-38,1, 999.000 VNĐ ,0 VND,Hoàn thành
+BHQ1-4188,12/02/2025,Website,  hoàng   anh  LINH  | CT,HSM25-HunterX-Xam-42,2,1390000,"100,000 VND",da huy
+BHQ1-4010,01-17-2025,Shopee, Hoàng   ANH  Kiệt  | HN,HSW25-Street-Kem-43,1,"999,000 VND",0 đ,Hoàn thành
+BHQ1-4169,02-18-2025,Website,LÊ  khánh   hưng   | CT,HSM25-HunterX-Den-40,1,1.390.000 đ,50000,Hoàn thành
+BHQ1-4484,03-24-2025,Shopee,  lý   anh  PHÚC  | HP,HSW25-Street-Kem-42,1,999.000đ,100000,Hoàn thành
+BHQ1-4390, 18/02/2025 ,Cửa hàng, Hoàng   HOÀNG  Bình  | HCM,HSM25-Running-Cam-39,1,"1,590,000 VND", 100.000 VNĐ ,hoàn thành
+BHQ1-4234,03-14-2025,web,ĐỖ  quốc   vy   | DN,HSM25-Running-Cam-41,2,1590000, 0 VNĐ ,hoàn thành
+BHQ1-4378,2025-01-11,Store,  PHAN MAI   DŨNG  | HCM,HSM25-Running-Cam-40,3,1590000,100000,Hoàn thành
+BHQ1-4003,16/02/2025,Shopee,  HỒ THỊ   YẾN  | HCM,HSW25-Street-Trang-43,1, 999.000 VNĐ ,100000,Hoàn thành
+BHQ1-4357, 2025-01-23 ,web,  phạm   thị  HÀ  | HP,HSW25-Street-Trang-41,2,999.000 đ,0,Đã hủy
+BHQ1-4462, 03-11-2025 ,web,PHAN  ngọc   hưng   | HP,HSM25-Running-Cam-40,2,1590000,50.000đ,Đã hủy
+BHQ1-4461,2025-03-20,Shopee, Lê   THANH  Yến  | HP,HSM25-Core-Xanh-38,2,1150000, 100.000 VNĐ ,Đã hủy
+BHQ1-4296,2025-03-02,Shopee, Phan   THỊ  Dũng  | HP,HSM25-HunterX-Xam-43,-1,1.390.000 đ,100.000đ,hoàn thành
+BHQ1-4272,01-07-2025,Cửa hàng,ĐINH  tuấn   giang   | DN,HSM25-HunterX-Xam-43,1, 1.390.000 VNĐ , 0 VNĐ ,hoàn thành
+BHQ1-4479,2025-02-02,Shopee,  phan   hoàng  CHÂU  | HN,HSM25-Core-Xanh-41,3,"1,150,000 VND",0đ,Hoàn thành
+BHQ1-4388,03-02-2025,web,ĐỖ  văn   vy   | HP,HSW25-Street-Kem-43,1, 999.000 VNĐ ,100.000đ,Đã hủy
+BHQ1-4120, 2025-03-16 ,Shopee Mall, Đặng   THANH  Long  | DN,HSM25-Running-Cam-41,2,1.590.000đ,"100,000 VND",Hoàn thành
+BHQ1-4487,13/02/2025,Website,  ĐINH KHÁNH   HUYỀN  | HCM,HSM25-HunterX-Den-43,2,1.390.000 đ,"100,000 VND",hoàn thành
+BHQ1-4187,2025-01-18,cua hang,  đặng   văn  PHÚC  | HCM,HSM25-HunterX-Den-40,1,1.390.000 đ,100000,Hoàn thành
+BHQ1-4046,2025-01-14,cua hang, Đặng   ĐỨC  Lan  | DN,HSW25-Street-Kem-43,2,999000, 100.000 VNĐ ,hoàn thành
+BHQ1-4055,2025-01-04,Website,  TRẦN VĂN   VY  | DN,HSM25-HunterX-Den-40,1,1.390.000 đ, 0 VNĐ ,Hoàn thành
+BHQ1-4210,01-13-2025,Store,  TRỊNH KHÁNH   NAM  | HCM,HSM25-Running-Cam-38,3,1.590.000đ,"100,000 VND",hoàn thành
+BHQ1-4076,01-18-2025,Website,  HỒ VĂN   HƯNG  | HP,HSW25-Street-Kem-43,2, 999.000 VNĐ ,50.000 đ,Hoàn thành
+BHQ1-4418,2025-01-07,Website,  dương   văn  MAI  | HCM,HSW25-Street-Kem-38,3,999000,0,Hoàn thành
+BHQ1-4308,2025-01-15,Shopee Mall,HOÀNG  quốc   hưng   | HP,HSM25-HunterX-Xam-39,3,1390000,"50,000 VND",Hoàn thành
+BHQ1-4294, 02-24-2025 ,web,  LÊ TUẤN   ĐẠT  | DN,HSM25-Running-Cam-40,2,1590000,50.000đ,Hoàn thành
+BHQ1-4353,01-18-2025,web,  ĐỖ ANH   GIANG  | CT,HSM25-Core-Xanh-40,1,1150000,0 VND,Hoàn thành
+BHQ1-4372,02-10-2025,Shopee,  PHAN HẢI   THẢO  | CT,HSM25-Running-Cam-42,1,1590000,0,Hoàn thành
+BHQ1-4489,2025-02-03,Cửa hàng, Võ   MAI  Khoa  | DN,HSW25-Street-Trang-38,1,"999,000 VND",50.000đ,Hoàn thành
+BHQ1-4503, 20/03/2025 ,cua hang, Phan   THU  Nam  | CT,HSM25-Core-Xanh-40,3, 1.150.000 VNĐ ,100.000đ,Hoàn thành
+BHQ1-4006, 2025-02-08 ,Cửa hàng,  đặng   thu  SƠN  | HN,HSM25-Running-Cam-42,2,1.590.000đ,100.000 đ,hoàn thành
+BHQ1-4290,14/01/2025,web, Đinh   KHÁNH  Ngân  | HN,HSM25-HunterX-Xam-43,1,1.390.000 đ,100000,Hoàn thành
+BHQ1-4135, 2025-01-17 ,Cửa hàng,  VŨ THANH   HUYỀN  | DN,HSW25-Street-Trang-40,1,"999,000 VND",100000,da huy
+BHQ1-4361,03-06-2025,Cửa hàng, Đinh   THANH  Ngân  | HN,HSM25-HunterX-Den-39,2,"1,390,000 VND","100,000 VND",da huy
+BHQ1-4114,21/02/2025,Cửa hàng,VŨ  ngọc   hưng   | DN,HSM25-Running-Cam-42,3,1.590.000 đ,0 đ,Hoàn thành
+BHQ1-4071,02/01/2025,Website,  TRỊNH ANH   CHI  | HN,HSM25-Core-Xanh-42,1,"1,150,000 VND",100000,Hoàn thành
+BHQ1-4074,2025-02-20,Website, Hồ   ĐỨC  Chi  | DN,HSM25-HunterX-Xam-42,1,1.390.000 đ,"50,000 VND",Đã hủy
+BHQ1-4493,2025-01-24,Shopee,  bùi   thanh  ĐẠT  | CT,HSM25-HunterX-Den-38,1,1.390.000đ,50.000 đ,Hoàn thành
+BHQ1-4329,17/02/2025,Shopee Mall, Ngô   MAI  Khoa  | HN,HSM25-Core-Xanh-42,1,1.150.000 đ,0 đ,Hoàn thành
+BHQ1-4287,01-04-2025,Cửa hàng,  hồ   văn  CHÂU  | DN,HSM25-Core-Xanh-43,1,1.150.000đ, 100.000 VNĐ ,hoàn thành
+BHQ1-4044,02/01/2025,cua hang,  HỒ ANH   QUÂN  | DN,HSM25-HunterX-Xam-41,1,"1,390,000 VND",100000,hoàn thành
+BHQ1-4048,03-01-2025,Cửa hàng,DƯƠNG  hoàng   đạt   | HN,HSM25-Running-Cam-43,1,1.590.000đ,50000,hoàn thành
+BHQ1-4186,2025-01-08,Shopee,  NGÔ HẢI   KIỆT  | HCM,HSM25-Running-Cam-43,1, 1.590.000 VNĐ ,0đ,Đã hủy
+BHQ1-4278, 11/02/2025 ,Cửa hàng,PHẠM  gia   lan   | HCM,HSM25-HunterX-Xam-40,3,1390000, 50.000 VNĐ ,da huy
+BHQ1-4097,04/01/2025,Shopee Mall, Hồ   QUỐC  An  | HP,HSM25-HunterX-Den-43,3,1.390.000 đ,"100,000 VND",Hoàn thành
+BHQ1-4169,02-18-2025,Website,LÊ  khánh   hưng   | CT,HSM25-HunterX-Den-40,1,1.390.000 đ,50000,Hoàn thành
+BHQ1-4165,05/01/2025,web,  dương   tuấn  KIỆT  | DN,HSW25-Street-Trang-40,1,"999,000 VND", 50.000 VNĐ ,hoàn thành
+BHQ1-4115, 04/01/2025 ,Shopee Mall,  VÕ MAI   THẢO  | HN,HSM25-HunterX-Den-43,2,1.390.000 đ,0 đ,Hoàn thành
+BHQ1-4127,01-26-2025,web,  lý   đức  CHI  | HCM,HSM25-HunterX-Den-41,2, 1.390.000 VNĐ , 100.000 VNĐ ,Hoàn thành
+BHQ1-4389,10/01/2025,Website,  VÕ KHÁNH   ĐẠT  | HP,HSM25-Core-Xanh-41,3,1.150.000 đ,0,hoàn thành
+BHQ1-4358,05/02/2025,Shopee Mall,HOÀNG  hải   long   | HP,HSW25-Street-Kem-41,2,"999,000 VND", 0 VNĐ ,Hoàn thành
+BHQ1-4324, 01-10-2025 ,web,  phạm   văn  QUÂN  | HP,HSM25-Running-Cam-39,2,1.590.000 đ, 50.000 VNĐ ,Hoàn thành
+BHQ1-4220, 02-08-2025 ,Shopee Mall,  TRẦN TUẤN   HUYỀN  | HN,HSW25-Street-Kem-40,1,999000,0đ,Hoàn thành
+BHQ1-4516,01-08-2025,cua hang,  dương   đức  HƯNG  | HCM,HSM25-Running-Cam-41,2,1590000,0,Hoàn thành
+BHQ1-4190,03-09-2025,cua hang,TRỊNH  thị   vy   | HP,HSW25-Street-Kem-38,2,999.000đ,50.000đ,Hoàn thành
+BHQ1-4126,08/02/2025,Website,  LÝ PHƯƠNG   NGÂN  | HCM,HSM25-Running-Cam-42,2,"1,590,000 VND",0đ,Hoàn thành
+BHQ1-4122,2025-01-18,Website,PHẠM  gia   hà   | HCM,HSM25-HunterX-Xam-41,1, 1.390.000 VNĐ ,0đ,Hoàn thành
+BHQ1-4261,01-11-2025,Shopee,  VŨ NGỌC   HUYỀN  | HP,HSW25-Street-Trang-39,1,999.000đ, 100.000 VNĐ ,Hoàn thành
+BHQ1-4494, 02-01-2025 ,Shopee, Vũ   ANH  Vy  | HN,HSM25-HunterX-Xam-41,1, 1.390.000 VNĐ ,50.000đ,Hoàn thành
+BHQ1-4392,01-09-2025,Website,  lý   hải  HUYỀN  | HN,HSM25-HunterX-Xam-39,2,1.390.000 đ, 50.000 VNĐ ,Hoàn thành
+BHQ1-4469,2025-02-28,Shopee Mall,  TRỊNH ĐỨC   HƯNG  | CT,HSM25-HunterX-Den-43,1,1390000,0 đ,Hoàn thành
+BHQ1-4029,2025-03-16,web,  ĐỖ HOÀNG   ĐẠT  | HCM,HSM25-Core-Xanh-39,1,1150000, 50.000 VNĐ ,Hoàn thành
+BHQ1-4180,2025-03-24,Shopee Mall,  DƯƠNG THU   AN  | HCM,HSM25-Running-Cam-38,1,1.590.000đ,100000,hoàn thành
+BHQ1-4166,24/01/2025,Cửa hàng,  hồ   khánh  HƯNG  | HN,HSW25-Street-Kem-43,2,999.000 đ,50000,Hoàn thành
+BHQ1-4175, 06/02/2025 ,Cửa hàng,  LÝ BẢO   YẾN  | HP,HSM25-HunterX-Den-42,1,1390000, 100.000 VNĐ ,Hoàn thành
+BHQ1-4383,2025-03-25,Shopee,NGUYỄN  đức   chi   | HP,HSM25-Core-Xanh-39,1,1.150.000đ, 0 VNĐ ,Hoàn thành
+BHQ1-4409,17/02/2025,cua hang,  TRẦN MINH   LONG  | HN,HSM25-HunterX-Den-43,2, 1.390.000 VNĐ ,100.000 đ,Hoàn thành
+BHQ1-4305,03-26-2025,Shopee Mall,LÊ  hải   thảo   | DN,HSM25-Core-Xanh-40,1,"1,150,000 VND",50000,Hoàn thành
+BHQ1-4433, 13/03/2025 ,Shopee,  HỒ KHÁNH   KIỆT  | HN,HSM25-HunterX-Den-41,1,"1,390,000 VND",100000,Hoàn thành
+BHQ1-4081,20/03/2025,web,  VÕ MAI   TUẤN  | DN,HSW25-Street-Trang-43,1,"999,000 VND", 100.000 VNĐ ,Hoàn thành
+BHQ1-4421,28/01/2025,Shopee, Hồ   MINH  Thảo  | HP,HSM25-HunterX-Den-42,2, 1.390.000 VNĐ ,"100,000 VND",Hoàn thành
+BHQ1-4310,28/02/2025,web,  lý   gia  TUẤN  | HP,HSW25-Street-Kem-43,1,999000,0 đ,Hoàn thành
+BHQ1-4067,20/03/2025,Store, Bùi   HẢI  Hà  | HCM,HSM25-HunterX-Den-39,1, 1.390.000 VNĐ ,100000,Hoàn thành
+BHQ1-4110,14/03/2025,Store,  lý   văn  HƯNG  | CT,HSM25-HunterX-Xam-42,1,1390000,"50,000 VND",hoàn thành
+BHQ1-4292, 2025-03-06 ,Shopee, Hồ   PHƯƠNG  Mai  | HCM,HSW25-Street-Kem-39,1,"999,000 VND","100,000 VND",hoàn thành
+BHQ1-4226,02-27-2025,Shopee Mall,TRỊNH  thu   yến   | HP,HSW25-Street-Kem-42,2,999.000 đ, 50.000 VNĐ ,Hoàn thành
+BHQ1-4258,01-05-2025,cua hang,TRẦN  thị   long   | HP,HSM25-Running-Cam-38,1,1590000,100.000đ,Hoàn thành
+BHQ1-4313,2025-03-24,web,  BÙI TUẤN   NAM  | CT,HSM25-HunterX-Den-41,2,1.390.000đ,"50,000 VND",Hoàn thành
+BHQ1-4152, 2025-02-16 ,Website,VŨ  minh   linh   | HP,HSM25-HunterX-Xam-42,1,1.390.000 đ,50.000 đ,Hoàn thành
+BHQ1-4016,02-13-2025,web,ĐỖ  văn   hà   | HCM,HSW25-Street-Kem-41,, 999.000 VNĐ ,"100,000 VND",Hoàn thành
+BHQ1-4270,2025-02-08,cua hang, Hồ   VĂN  Lan  | CT,HSM25-Running-Cam-39,3,1.590.000đ,50.000đ,hoàn thành
+BHQ1-4363, 02-12-2025 ,web,  LÊ ĐỨC   KIỆT  | CT,HSW25-Street-Trang-43,2,999000,0 đ,hoàn thành
+BHQ1-4241,2025-03-23,Shopee Mall,  đặng   văn  KHOA  | HN,HSM25-HunterX-Den-42,1,1.390.000đ,0,Đã hủy
+BHQ1-4095, 14/02/2025 ,Cửa hàng,  NGUYỄN HẢI   AN  | DN,HSM25-Core-Xanh-38,2,1150000,"50,000 VND",Hoàn thành
+BHQ1-4301,01-13-2025,web,  VÕ VĂN   SƠN  | DN,HSM25-HunterX-Den-38,1,1.390.000đ, 50.000 VNĐ ,Hoàn thành
+BHQ1-4235, 01-13-2025 ,web, Bùi   KHÁNH  Yến  | CT,HSM25-HunterX-Den-38,1,"1,390,000 VND",50.000đ,hoàn thành
+BHQ1-4406,2025-01-04,Website, Vũ   HẢI  Linh  | HCM,HSW25-Street-Kem-40,1,999000,100000,Hoàn thành
+BHQ1-4237, 2025-01-28 ,Cửa hàng,  trịnh   khánh  TUẤN  | HP,HSW25-Street-Trang-39,1,999.000đ,"100,000 VND",Đã hủy
+BHQ1-4404, 02-07-2025 ,cua hang,  LÊ ANH   THẢO  | DN,HSM25-HunterX-Xam-38,2,1.390.000 đ, 0 VNĐ ,Hoàn thành
+BHQ1-4354,17/03/2025,web,  đỗ   văn  NAM  | HN,HSM25-Running-Cam-39,2,1.590.000 đ,0 VND,Đã hủy
+BHQ1-4236,2025-01-04,Website,  hoàng   minh  GIANG  | HN,HSM25-HunterX-Xam-38,1, 1.390.000 VNĐ , 100.000 VNĐ ,Hoàn thành
+BHQ1-4030,2025-03-26,Website,BÙI  thanh   yến   | HN,HSM25-Running-Cam-41,1,1590000,50.000đ,Hoàn thành
+BHQ1-4411, 01-05-2025 ,Shopee Mall,LÝ  thanh   thảo   | HCM,HSW25-Street-Trang-43,1, 999.000 VNĐ , 0 VNĐ ,Hoàn thành
+BHQ1-4397,01-28-2025,Website,  phan   ngọc  MAI  | CT,HSM25-HunterX-Den-43,1,1.390.000đ,0 đ,Hoàn thành
+BHQ1-4275,04/03/2025,Store,NGÔ  gia   giang   | DN,HSM25-Core-Xanh-42,2,1.150.000 đ,50.000đ,hoàn thành
+BHQ1-4459,23/01/2025,Cửa hàng,  trịnh   khánh  TRANG  | HP,HSW25-Street-Trang-41,2,999.000đ,50.000đ,da huy
+BHQ1-4410,2025-01-07,web, Đỗ   KHÁNH  Phúc  | HP,HSM25-HunterX-Xam-41,1,"1,390,000 VND",100.000 đ,Hoàn thành
+BHQ1-4365,02-22-2025,Cửa hàng,  ngô   văn  LAN  | CT,HSM25-Core-Xanh-43,1, 1.150.000 VNĐ ,"100,000 VND",Hoàn thành
+BHQ1-4450,01-03-2025,Shopee Mall,  phan   khánh  LINH  | HN,HSM25-Running-Cam-42,1,1590000,0,Hoàn thành
+BHQ1-4488, 27/01/2025 ,Shopee Mall,BÙI  gia   vy   | HN,HSM25-HunterX-Xam-40,1,"1,390,000 VND",100.000 đ,Hoàn thành
+BHQ1-4113,02-03-2025,Shopee,  TRỊNH VĂN   AN  | HP,HSM25-Core-Xanh-41,1, 1.150.000 VNĐ ,100.000đ,Hoàn thành
+BHQ1-4091,01-13-2025,cua hang,  lý   quốc  HÀ  | HP,HSM25-HunterX-Den-42,1,1.390.000 đ,0,Hoàn thành
+BHQ1-4159,2025-01-26,Shopee Mall, Hồ   THANH  Phúc  | HP,HSW25-Street-Trang-43,1,999000, 50.000 VNĐ ,Hoàn thành
+BHQ1-4293,03-24-2025,Store, Phan   THANH  Bình  | HCM,HSM25-Core-Xanh-38,3, 1.150.000 VNĐ , 50.000 VNĐ ,hoàn thành
+BHQ1-4306,01-05-2025,Shopee,  bùi   gia  LINH  | HCM,HSM25-Running-Cam-41,2,"1,590,000 VND","100,000 VND",Hoàn thành
+BHQ1-4100,27/02/2025,Store, Vũ   MAI  Hà  | HP,HSW25-Street-Kem-40,1,"999,000 VND", 100.000 VNĐ ,hoàn thành
+BHQ1-4265,03-03-2025,Store,VÕ  bảo   kiệt   | DN,HSM25-HunterX-Den-42,1, 1.390.000 VNĐ ,50.000đ,da huy
+BHQ1-4264,03-03-2025,Website,VÕ  văn   lan   | HP,HSM25-Running-Cam-41,1,1.590.000đ, 100.000 VNĐ ,Hoàn thành
+BHQ1-4144,02-21-2025,Store,  phạm   khánh  LINH  | DN,HSM25-Running-Cam-42,1, 1.590.000 VNĐ ,0 VND,Hoàn thành
+BHQ1-4297, 02-10-2025 ,web, Trần   THỊ  Yến  | HN,HSW25-Street-Trang-39,2,999.000 đ,0đ,Hoàn thành
+BHQ1-4458,01-19-2025,Shopee Mall,  HỒ ANH   KIỆT  | HCM,HSM25-HunterX-Xam-38,1,1.390.000 đ,50.000đ,Hoàn thành
+BHQ1-4085,01/02/2025,Store, Vũ   NGỌC  Tuấn  | DN,HSM25-HunterX-Den-40,2, 1.390.000 VNĐ ,100000,Hoàn thành
+BHQ1-4317,18/03/2025,cua hang, Võ   GIA  Bình  | HN,HSM25-Core-Xanh-42,1,"1,150,000 VND", 50.000 VNĐ ,Hoàn thành
+BHQ1-4222,02-20-2025,Store,  HỒ PHƯƠNG   HUYỀN  | HP,HSM25-Running-Cam-43,2,1.590.000 đ,50000,Hoàn thành
+BHQ1-4370,03-07-2025,Website, Đinh   THU  Hưng  | HP,HSW25-Street-Kem-40,2, 999.000 VNĐ ,50000,da huy
+BHQ1-4401,2025-03-18,Shopee Mall,ĐINH  thị   quân   | HP,HSM25-Core-Xanh-38,3,"1,150,000 VND", 0 VNĐ ,Hoàn thành
+BHQ1-4172,2025-01-13,Cửa hàng, Hoàng   HOÀNG  Khoa  | HCM,HSW25-Street-Kem-43,1,999.000 đ, 50.000 VNĐ ,Hoàn thành
+BHQ1-4228, 11/01/2025 ,web,  lý   tuấn  THẢO  | HCM,HSM25-Running-Cam-40,1, 1.590.000 VNĐ ,0,Hoàn thành
+BHQ1-4043,2025-03-08,Shopee,  vũ   tuấn  CHÂU  | HP,HSM25-HunterX-Den-41,2,1.390.000đ, 0 VNĐ ,Hoàn thành
+BHQ1-4460,01-05-2025,Cửa hàng,HOÀNG  đức   khoa   | DN,HSW25-Street-Kem-40,2,999.000 đ,50000,Đã hủy
+BHQ1-4380, 10/02/2025 ,Shopee Mall, Phan   MINH  Bình  | HN,HSM25-HunterX-Xam-39,1, 1.390.000 VNĐ ,0,Hoàn thành
+BHQ1-4476,01-02-2025,cua hang,  nguyễn   mai  TRANG  | DN,HSM25-HunterX-Xam-39,2,1.390.000đ,50000,Hoàn thành
+BHQ1-4249, 2025-03-08 ,Shopee Mall,  ĐẶNG ĐỨC   THẢO  | HP,HSW25-Street-Trang-41,1,999.000 đ, 100.000 VNĐ ,Hoàn thành
+BHQ1-4400,26/01/2025,Website,  phan   hoàng  CHÂU  | DN,HSW25-Street-Kem-39,2,"999,000 VND",0 VND,Hoàn thành
+BHQ1-4518,2025-01-24,Shopee,LÝ  hải   ngân   | HCM,HSM25-HunterX-Xam-40,1,1.390.000đ,50.000 đ,da huy
+BHQ1-4151,02-28-2025,Shopee Mall,  NGUYỄN PHƯƠNG   LAN  | HP,HSM25-HunterX-Den-43,2, 1.390.000 VNĐ ,100000,hoàn thành
+BHQ1-4345,2025-03-25,web,NGÔ  thanh   bình   | HP,HSW25-Street-Trang-41,1,999.000 đ,"100,000 VND",Đã hủy

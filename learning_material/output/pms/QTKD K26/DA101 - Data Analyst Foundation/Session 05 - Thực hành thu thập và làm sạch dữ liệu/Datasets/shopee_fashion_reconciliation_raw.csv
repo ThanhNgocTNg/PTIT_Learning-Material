@@ -1,0 +1,401 @@
+﻿Record_ID,Order_Date,Quarter,Region,Sales_Channel,Product_Combo,Customer_Name,Traffic_Visits,Quantity,Unit_Price_VND,Discount_VND,Net_Revenue_VND,COGS_VND,Marketing_Cost_VND,Customer_Rating_5,Order_Status,Customer_Note
+SHOP05-1308,08-08-2025,Q3-2025,Hải Phòng,Cửa hàng Flagship,SP04-PhuKienCombo-TieuChuan,  đinh   khánh  CHÂU ,61,1,190.000 đ,0,190000,91000,8000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1335, 2025-11-09 ,Q4-2025,DN,TikTok Shop,SP03-MoiRaMat-TieuChuan,LÝ  minh   kiệt  ,252,5,"520,000 VND",0,2600000,1430000,349000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1295,07-16-2025,Q3-2025,Hà Nội,Cửa hàng Flagship,SP03-MoiRaMat-SizeL,LÝ  đức   thảo  ,179,3,520.000đ,0,1560000,858000,63000,4.7,Hoàn trả,Khách hài lòng tốc độ phục vụ
+SHOP05-1270, 2025-06-01 ,Q2-2025,Hải Phòng,Shopee Mall,SP02-PhoThong-SizeM,  đặng   gia  KIỆT ,114,2, 350.000 VNĐ ,20000,680000,448000,82000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1097,2025-01-23,Q1-2025,DN,Website Chính thức,SP01-ChuLuc-SizeL, Bùi   QUỐC  Linh ,132,3, 680.000 VNĐ ,0,2040000,1183000,223000,4.0,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1285,14/09/2025,Q3-2025,Cần Thơ,Website Chính thức,SP01-ChuLuc-SizeM, Phạm   THANH  Châu ,173,3,680.000 đ,0,2040000,1183000,246000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1010,2025-10-10,Q4-2025,Hà Nội,cua hang,SP02-PhoThong-SizeL,  nguyễn   văn  BÌNH ,72,1, 350.000 VNĐ ,0,350000,224000,43000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1052,2025-04-08,Q2-2025,HN,Shopee,SP04-PhuKienCombo-SizeL,ĐỖ  đức   chi  ,42,1, 190.000 VNĐ ,0,190000,91000,20000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1293,2025-05-21,Q2-2025,Hà Nội,cua hang,SP01-ChuLuc-TieuChuan, Đinh   TUẤN  Sơn ,36,1,680000,0,680000,394000,84000,5.0,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1156,25/12/2025,Q4-2025,DN,Shopee,SP04-PhuKienCombo-SizeM,  LÝ TUẤN   NAM ,64,2,190.000đ,0,380000,182000,47000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1150,24/06/2025,Q2-2025,Cần Thơ,Website Chính thức,SP02-PhoThong-SizeM,  LÊ ANH   BÌNH ,248,4,350.000đ,50000,1350000,896000,110000,3.9,Đã hủy,Khách hài lòng tốc độ phục vụ
+SHOP05-1319,2025-07-16,Q3-2025,TP.HCM,Shopee,SP03-MoiRaMat-SizeL,  bùi   quốc  TÙNG ,125,3,"520,000 VND",0,1560000,858000,174000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1098,02-26-2025,Q1-2025,Hà Nội,Shopee,SP02-PhoThong-TieuChuan,PHẠM  anh   tùng  ,46,1,350.000đ,0,350000,224000,34000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1129, 2025-09-15 ,Q3-2025,HN,cua hang,SP01-ChuLuc-SizeM,  lê   khánh  VY ,94,3, 680.000 VNĐ ,0,2040000,1183000,114000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1252, 12-09-2025 ,Q4-2025,DN,cua hang,SP04-PhuKienCombo-SizeM, Võ   HẢI  Khoa ,206,3,190.000đ,0,570000,274000,59000,5.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1032,08-16-2025,Q3-2025,Đà Nẵng,cua hang,SP04-PhuKienCombo-TieuChuan,LÊ  tuấn   đạt  ,81,2,190.000đ,0,380000,182000,41000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1251,11-20-2025,Q4-2025,DN,Shopee Mall,SP03-MoiRaMat-TieuChuan,  phạm   đức  KHOA ,193,4,520.000 đ,0,2080000,1144000,213000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1181,10/01/2025,Q1-2025,HCM,TikTok Shop,SP01-ChuLuc-SizeL,ĐỖ  minh   sơn  ,54,1,680.000đ,20000,660000,394000,63000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1211, 07-23-2025 ,Q3-2025,Hà Nội,TikTok Shop,SP03-MoiRaMat-SizeL,  LÝ ANH   HÀ ,147,2,520.000 đ,20000,1020000,572000,115000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1222,2025-06-08,Q2-2025,DN,Shopee Mall,SP02-PhoThong-SizeM, Trần   MAI  Mai ,118,2,350.000 đ,0,700000,448000,45000,4.1,hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1042, 06-20-2025 ,Q2-2025,Hà Nội,cua hang,SP02-PhoThong-SizeM, Đinh   TUẤN  Long ,72,1,"350,000 VND",50000,300000,224000,17000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1045,2025-09-21,Q3-2025,Cần Thơ,Shopee,SP01-ChuLuc-SizeM, Nguyễn   THỊ  Phúc ,87,3,680.000đ,0,2040000,1183000,241000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1163,07-10-2025,Q3-2025,Hải Phòng,web,SP03-MoiRaMat-SizeL, Đặng   BẢO  Huyền ,266,4,520000,20000,2060000,1144000,202000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1085,2025-01-06,Q1-2025,HCM,Cửa hàng Flagship,SP01-ChuLuc-SizeL, Đinh   PHƯƠNG  Châu ,105,2,680.000 đ,20000,1340000,789000,63000,4.9,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1199,2025-07-22,Q3-2025,Cần Thơ,Shopee,SP03-MoiRaMat-SizeL,  phạm   phương  BÌNH ,149,2,"520,000 VND",50000,990000,572000,46000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1340,04-01-2025,Q2-2025,Đà Nẵng,Website Chính thức,SP04-PhuKienCombo-SizeL,  NGUYỄN PHƯƠNG   MAI ,30,1, 190.000 VNĐ ,0,190000,91000,24000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1005,14/05/2025,Q2-2025,Hải Phòng,Website Chính thức,SP01-ChuLuc-TieuChuan, Bùi   NGỌC  Nam ,73,2,"680,000 VND",50000,1310000,789000,176000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1078, 2025-06-26 ,Q2-2025,Đà Nẵng,Shopee,SP02-PhoThong-SizeM, Dương   THU  Nam ,55,1, 350.000 VNĐ ,50000,300000,224000,26000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1314, 28/02/2025 ,Q1-2025,HCM,web,SP02-PhoThong-TieuChuan,  TRẦN MAI   MAI ,49,1,350.000đ,0,350000,224000,25000,3.7,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1088,21/04/2025,Q2-2025,Hải Phòng,web,SP04-PhuKienCombo-SizeL,ĐINH  khánh   chi  ,230,4,"190,000 VND",0,760000,365000,74000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1334, 2025-10-21 ,Q4-2025,HN,Cửa hàng Flagship,SP02-PhoThong-SizeL,  bùi   đức  BÌNH ,205,4,"350,000 VND",50000,1350000,896000,117000,4.9,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1145,2025-01-12,Q1-2025,HN,Shopee Mall,SP01-ChuLuc-SizeL,VŨ  thanh   vy  ,67,2, 680.000 VNĐ ,0,1360000,789000,99000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1369,2025-09-21,Q3-2025,HN,cua hang,SP01-ChuLuc-SizeM,  lê   thanh  CHÂU ,88,2,"680,000 VND",50000,1310000,789000,78000,4.8,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1027, 03-27-2025 ,Q1-2025,DN,cua hang,SP03-MoiRaMat-SizeM, Đỗ   HOÀNG  Nam ,115,2, 520.000 VNĐ ,0,1040000,572000,95000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1115, 07-14-2025 ,Q3-2025,DN,TikTok Shop,SP03-MoiRaMat-SizeL,  VÕ TUẤN   ĐẠT ,49,1, 520.000 VNĐ ,0,520000,286000,46000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1311,2025-11-06,Q4-2025,TP.HCM,cua hang,SP03-MoiRaMat-TieuChuan,  hoàng   văn  VY ,134,2,520.000đ,0,1040000,572000,44000,4.2,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1320,16/08/2025,Q3-2025,Đà Nẵng,Shopee Mall,SP04-PhuKienCombo-TieuChuan,PHAN  thị   ngân  ,90,2,190000,50000,330000,182000,16000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1171,2025-03-26,Q1-2025,HN,Shopee,SP03-MoiRaMat-SizeM, Võ   VĂN  Chi ,72,1,520.000 đ,0,520000,286000,39000,4.6,Đã hủy,Khách hài lòng tốc độ phục vụ
+SHOP05-1021,10/09/2025,Q3-2025,Cần Thơ,TikTok Shop,SP01-ChuLuc-SizeM,  ĐỖ TUẤN   HƯNG ,30,1,680.000 đ,0,680000,394000,52000,4.7,hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1102,03/06/2025,Q2-2025,Hải Phòng,cua hang,SP02-PhoThong-SizeM,  lê   ngọc  LONG ,175,3, 350.000 VNĐ ,0,1050000,672000,74000,4.7,Đã hủy,Khách hài lòng tốc độ phục vụ
+SHOP05-1318,26/06/2025,Q2-2025,Hải Phòng,Cửa hàng Flagship,SP02-PhoThong-SizeM,TRỊNH  thanh   dũng  ,72,1,350.000đ,0,350000,224000,14000,4.7,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1126,16/06/2025,Q2-2025,Đà Nẵng,Cửa hàng Flagship,SP02-PhoThong-SizeM,  BÙI MINH   HUYỀN ,92,2, 350.000 VNĐ ,0,700000,448000,65000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1232,09/04/2025,Q2-2025,HN,cua hang,SP04-PhuKienCombo-SizeL,  ĐỖ THỊ   CHÂU ,220,4,190.000đ,0,760000,365000,101000,4.3,Đã hủy,Khách hài lòng tốc độ phục vụ
+SHOP05-1300,27/12/2025,Q4-2025,Cần Thơ,cua hang,SP04-PhuKienCombo-SizeM,  ĐINH THANH   SƠN ,55,1,190.000đ,0,190000,91000,14000,3.9,hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1384, 25/12/2025 ,Q4-2025,Hà Nội,TikTok Shop,SP04-PhuKienCombo-SizeM, Ngô   TUẤN  Kiệt ,28,1,"190,000 VND",0,190000,91000,8000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1109,03/01/2025,Q1-2025,Cần Thơ,Cửa hàng Flagship,SP01-ChuLuc-SizeL, Hoàng   NGỌC  Kiệt ,97,2,"680,000 VND",0,1360000,789000,92000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1145,2025-01-12,Q1-2025,HN,Shopee Mall,SP01-ChuLuc-SizeL,VŨ  thanh   vy  ,67,2, 680.000 VNĐ ,0,1360000,789000,99000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1366, 06-18-2025 ,Q2-2025,DN,Cửa hàng Flagship,SP02-PhoThong-SizeM,  LÊ VĂN   LINH ,266,4,"350,000 VND",50000,1350000,896000,54000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1305,07/05/2025,Q2-2025,HCM,Shopee Mall,SP01-ChuLuc-TieuChuan, Vũ   TUẤN  Mai ,61,1,680.000 đ,0,680000,394000,40000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1253,01-27-2025,Q1-2025,Hà Nội,Website Chính thức,SP01-ChuLuc-SizeL,LÊ  gia   long  ,216,-2,"680,000 VND",0,0,0,181000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1367,08/07/2025,Q3-2025,Đà Nẵng,Website Chính thức,SP03-MoiRaMat-SizeL,  phan   hoàng  PHÚC ,72,2,"520,000 VND",0,1040000,572000,132000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1139, 02/07/2025 ,Q3-2025,DN,TikTok Shop,SP03-MoiRaMat-SizeL,PHAN  tuấn   hưng  ,31,1,"520,000 VND",0,520000,286000,73000,4.0,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1116, 13/08/2025 ,Q3-2025,Cần Thơ,Website Chính thức,SP04-PhuKienCombo-TieuChuan,  BÙI VĂN   NAM ,126,2, 190.000 VNĐ ,0,380000,182000,34000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1353, 2025-05-21 ,Q2-2025,Hải Phòng,TikTok Shop,SP01-ChuLuc-TieuChuan,  NGÔ GIA   MAI ,102,2,680.000đ,0,1360000,789000,167000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1304,2025-04-06,Q2-2025,Hải Phòng,web,SP04-PhuKienCombo-SizeL,ĐỖ  thanh   trang  ,114,2, 190.000 VNĐ ,0,380000,182000,23000,3.8,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1370, 10-02-2025 ,Q4-2025,Cần Thơ,Cửa hàng Flagship,SP02-PhoThong-SizeL,  phan   phương  HUYỀN ,62,1,350.000 đ,0,350000,224000,41000,3.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1352,2025-04-07,Q2-2025,Hải Phòng,Website Chính thức,SP04-PhuKienCombo-SizeL,PHẠM  văn   lan  ,69,2,190.000 đ,0,380000,182000,42000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1128,2025-08-23,Q3-2025,DN,TikTok Shop,SP04-PhuKienCombo-TieuChuan,ĐẶNG  tuấn   hưng  ,65,1,190000,0,190000,91000,21000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1292,09/04/2025,Q2-2025,HCM,Website Chính thức,SP04-PhuKienCombo-SizeL,  BÙI QUỐC   HÀ ,138,3, 190.000 VNĐ ,20000,550000,274000,41000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1327,03-24-2025,Q1-2025,DN,TikTok Shop,SP03-MoiRaMat-SizeM, Nguyễn   QUỐC  Lan ,82,2,520.000 đ,0,1040000,572000,52000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1081,17/09/2025,Q3-2025,HCM,Shopee,SP01-ChuLuc-SizeM, Phạm   MINH  Long ,71,2,680.000đ,0,1360000,789000,96000,4.4,hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1163,07-10-2025,Q3-2025,Hải Phòng,web,SP03-MoiRaMat-SizeL, Đặng   BẢO  Huyền ,266,4,520000,20000,2060000,1144000,202000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1180, 2025-12-22 ,Q4-2025,TP.HCM,Shopee,SP04-PhuKienCombo-SizeM, Dương   TUẤN  Kiệt ,122,2,190000,50000,330000,182000,40000,4.2,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1107,13/11/2025,Q4-2025,Hà Nội,Cửa hàng Flagship,SP03-MoiRaMat-TieuChuan, Đinh   GIA  Phúc ,44,1,"520,000 VND",0,520000,286000,46000,4.3,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1086,2025-02-14,Q1-2025,Cần Thơ,TikTok Shop,SP02-PhoThong-TieuChuan,  TRỊNH PHƯƠNG   HÀ ,59,2,350.000đ,0,700000,448000,39000,5.0,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1250,10-16-2025,Q4-2025,DN,Shopee Mall,SP02-PhoThong-SizeL,  nguyễn   thanh  CHÂU ,75,2,350000,50000,650000,448000,34000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1028,20/04/2025,Q2-2025,TP.HCM,Shopee,SP04-PhuKienCombo-SizeL, Phạm   THỊ  Kiệt ,35,1, 190.000 VNĐ ,0,190000,91000,10000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1219,27/03/2025,Q1-2025,Hải Phòng,Shopee Mall,SP03-MoiRaMat-SizeM,PHAN  anh   dũng  ,160,3,520000,0,1560000,858000,113000,4.5,Đã hủy,Khách hài lòng tốc độ phục vụ
+SHOP05-1307,07-26-2025,Q3-2025,HN,web,SP03-MoiRaMat-SizeL,  bùi   khánh  KHOA ,84,2,520.000đ,50000,990000,572000,102000,4.5,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1064,04-08-2025,Q2-2025,Cần Thơ,Website Chính thức,SP04-PhuKienCombo-SizeL,NGÔ  phương   hưng  ,215,3,190000,0,570000,274000,34000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1178,26/10/2025,Q4-2025,HN,Shopee,SP02-PhoThong-SizeL,  ĐẶNG ĐỨC   THẢO ,80,2, 350.000 VNĐ ,0,700000,448000,79000,4.6,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1079,07-26-2025,Q3-2025,Cần Thơ,cua hang,SP03-MoiRaMat-SizeL,  nguyễn   phương  YẾN ,141,2,"520,000 VND",50000,990000,572000,68000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1271, 07-08-2025 ,Q3-2025,Hà Nội,web,SP03-MoiRaMat-SizeL, Ngô   VĂN  Giang ,150,2,520.000 đ,0,1040000,572000,71000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1134, 02-19-2025 ,Q1-2025,Hà Nội,Shopee Mall,SP02-PhoThong-TieuChuan,  VÕ HOÀNG   NGÂN ,117,3,350.000 đ,0,1050000,672000,82000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1069,2025-09-23,Q3-2025,DN,Shopee Mall,SP01-ChuLuc-SizeM,  VŨ THỊ   CHÂU ,141,2,680.000 đ,0,1360000,789000,68000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1332,15/08/2025,Q3-2025,Hà Nội,Cửa hàng Flagship,SP04-PhuKienCombo-TieuChuan,  TRẦN TUẤN   LAN ,196,3,190.000 đ,0,570000,274000,74000,5.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1029, 05/05/2025 ,Q2-2025,Hà Nội,Shopee,SP01-ChuLuc-TieuChuan, Đinh   MINH  Thảo ,72,2,680000,50000,1310000,789000,170000,3.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1041,2025-05-16,Q2-2025,HN,Shopee Mall,SP01-ChuLuc-TieuChuan,LÊ  khánh   an  ,36,1,680.000đ,0,680000,394000,54000,4.4,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1260,17/08/2025,Q3-2025,TP.HCM,Website Chính thức,SP04-PhuKienCombo-TieuChuan,  ngô   thu  NGÂN ,29,1, 190.000 VNĐ ,0,190000,91000,26000,4.4,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1130,16/10/2025,Q4-2025,Hà Nội,TikTok Shop,SP02-PhoThong-SizeL,  phạm   thu  THẢO ,32,1, 350.000 VNĐ ,0,350000,224000,27000,4.0,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1291, 24/03/2025 ,Q1-2025,Hải Phòng,Cửa hàng Flagship,SP03-MoiRaMat-SizeM,PHẠM  phương   tùng  ,125,2,520.000 đ,0,1040000,572000,117000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1158,21/02/2025,Q1-2025,DN,TikTok Shop,SP02-PhoThong-TieuChuan,  PHAN KHÁNH   VY ,231,5,350000,50000,1700000,1120000,193000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1117,2025-09-05,Q3-2025,HN,cua hang,SP01-ChuLuc-SizeM,ĐẶNG  thu   trang  ,82,2,680.000 đ,0,1360000,789000,87000,4.9,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1207,24/03/2025,Q1-2025,TP.HCM,Shopee Mall,SP03-MoiRaMat-SizeM,  đinh   quốc  LINH ,126,3,520000,0,1560000,858000,165000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1175,07-19-2025,Q3-2025,Hải Phòng,Website Chính thức,SP03-MoiRaMat-SizeL,  NGÔ QUỐC   GIANG ,167,4,"520,000 VND",20000,2060000,1144000,127000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1131,24/11/2025,Q4-2025,TP.HCM,Shopee,SP03-MoiRaMat-TieuChuan,  TRẦN THANH   CHÂU ,125,2,520.000 đ,50000,990000,572000,108000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1344,08/08/2025,Q3-2025,TP.HCM,Shopee,SP04-PhuKienCombo-TieuChuan, Vũ   QUỐC  Kiệt ,121,2,190.000đ,0,380000,182000,45000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1203, 14/11/2025 ,Q4-2025,Đà Nẵng,Shopee Mall,SP03-MoiRaMat-TieuChuan,  lê   đức  THẢO ,51,1,520.000đ,0,520000,286000,54000,4.1,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1241,2025-01-24,Q1-2025,Hà Nội,Cửa hàng Flagship,SP01-ChuLuc-SizeL,  võ   mai  CHÂU ,45,1,"680,000 VND",0,680000,394000,89000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1013,01-23-2025,Q1-2025,DN,Shopee,SP01-ChuLuc-SizeL,  LÊ VĂN   VY ,132,, 680.000 VNĐ ,0,1360000,789000,98000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1034,2025-10-15,Q4-2025,HN,Cửa hàng Flagship,SP02-PhoThong-SizeL,  VÕ QUỐC   TÙNG ,51,1,350.000đ,0,350000,224000,48000,4.3,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1358,08/10/2025,Q4-2025,Hà Nội,Shopee,SP02-PhoThong-SizeL, Dương   GIA  Trang ,146,2,350.000đ,0,700000,448000,84000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1329, 06/05/2025 ,Q2-2025,Cần Thơ,TikTok Shop,SP01-ChuLuc-TieuChuan,  BÙI KHÁNH   CHÂU ,152,3,680000,0,2040000,1183000,210000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1289,03/01/2025,Q1-2025,Hải Phòng,Shopee,SP01-ChuLuc-SizeL,BÙI  gia   bình  ,59,1,"680,000 VND",20000,660000,394000,36000,5.0,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1195,13/03/2025,Q1-2025,Cần Thơ,TikTok Shop,SP03-MoiRaMat-SizeM,  ĐẶNG VĂN   NAM ,137,2,520.000đ,0,1040000,572000,47000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1189, 2025-09-10 ,Q3-2025,Đà Nẵng,Shopee,SP01-ChuLuc-SizeM,  trần   hải  SƠN ,97,2,680.000đ,0,1360000,789000,168000,4.0,Hoàn trả,Khách hài lòng tốc độ phục vụ
+SHOP05-1376,2025-04-10,Q2-2025,Hải Phòng,cua hang,SP04-PhuKienCombo-SizeL,  LÊ MINH   THẢO ,137,3,190.000đ,0,570000,274000,37000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1014,08/02/2025,Q1-2025,Cần Thơ,Shopee,SP02-PhoThong-TieuChuan, Phan   VĂN  An ,39,1,"350,000 VND",0,350000,224000,17000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1101,24/05/2025,Q2-2025,Đà Nẵng,Website Chính thức,SP01-ChuLuc-TieuChuan,  DƯƠNG HOÀNG   TÙNG ,84,2, 680.000 VNĐ ,0,1360000,789000,88000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1214, 10-15-2025 ,Q4-2025,Đà Nẵng,TikTok Shop,SP02-PhoThong-SizeL, Lê   GIA  Nam ,71,1,350.000 đ,0,350000,224000,33000,4.7,hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1212, 25/08/2025 ,Q3-2025,Cần Thơ,TikTok Shop,SP04-PhuKienCombo-TieuChuan, Đặng   BẢO  Mai ,55,1, 190.000 VNĐ ,0,190000,91000,22000,4.8,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1051, 12/03/2025 ,Q1-2025,DN,cua hang,SP03-MoiRaMat-SizeM,ĐINH  phương   khoa  ,135,2,520.000 đ,0,1040000,572000,106000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1276,05/12/2025,Q4-2025,TP.HCM,Cửa hàng Flagship,SP04-PhuKienCombo-SizeM, Nguyễn   HOÀNG  Nam ,29,1,190000,0,190000,91000,9000,4.3,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1147,21/03/2025,Q1-2025,HCM,Shopee,SP03-MoiRaMat-SizeM,  trần   gia  PHÚC ,117,3, 520.000 VNĐ ,0,1560000,858000,163000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1068, 11/08/2025 ,Q3-2025,Hà Nội,cua hang,SP04-PhuKienCombo-TieuChuan,  đặng   quốc  LONG ,127,2, 190.000 VNĐ ,0,380000,182000,17000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1006,16/06/2025,Q2-2025,HN,Cửa hàng Flagship,SP02-PhoThong-SizeM,  võ   quốc  LAN ,77,2, 350.000 VNĐ ,0,700000,448000,73000,4.1,hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1073, 2025-01-17 ,Q1-2025,HCM,Cửa hàng Flagship,SP01-ChuLuc-SizeL,LÝ  hoàng   thảo  ,121,,680000,0,1360000,789000,89000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1084,12-11-2025,Q4-2025,DN,web,SP04-PhuKienCombo-SizeM,NGÔ  thanh   quân  ,34,1,190000,0,190000,91000,16000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1339,08/03/2025,Q1-2025,TP.HCM,Website Chính thức,SP03-MoiRaMat-SizeM,PHAN  văn   mai  ,168,5,"520,000 VND",50000,2550000,1430000,275000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1328,2025-04-11,Q2-2025,Hà Nội,Cửa hàng Flagship,SP04-PhuKienCombo-SizeL, Trịnh   HOÀNG  Quân ,66,1,"190,000 VND",50000,140000,91000,19000,4.6,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1302,02-24-2025,Q1-2025,Hà Nội,Shopee Mall,SP02-PhoThong-TieuChuan,  VÕ HẢI   LINH ,78,2,350.000 đ,20000,680000,448000,42000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1143,12/11/2025,Q4-2025,Cần Thơ,Cửa hàng Flagship,SP03-MoiRaMat-TieuChuan,BÙI  gia   trang  ,128,2,520000,0,1040000,572000,100000,4.5,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1348,2025-12-06,Q4-2025,TP.HCM,TikTok Shop,SP04-PhuKienCombo-SizeM, Vũ   MINH  Khoa ,112,2,"190,000 VND",50000,330000,182000,17000,4.8,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1313,06/01/2025,Q1-2025,TP.HCM,Shopee,SP01-ChuLuc-SizeL, Bùi   QUỐC  Linh ,130,0,680.000đ,0,0,0,62000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1002, 02-09-2025 ,Q1-2025,DN,web,SP02-PhoThong-TieuChuan,  NGUYỄN THỊ   HÀ ,62,2, 350.000 VNĐ ,50000,650000,448000,68000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1343,2025-07-04,Q3-2025,HCM,Shopee Mall,SP03-MoiRaMat-SizeL,  ĐẶNG BẢO   TÙNG ,56,1,520000,0,520000,286000,53000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1181,10/01/2025,Q1-2025,HCM,TikTok Shop,SP01-ChuLuc-SizeL,ĐỖ  minh   sơn  ,54,1,680.000đ,20000,660000,394000,63000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1075,2025-03-21,Q1-2025,Hải Phòng,Website Chính thức,SP03-MoiRaMat-SizeM,  DƯƠNG HẢI   YẾN ,70,1,520000,0,520000,286000,26000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1055,2025-07-04,Q3-2025,Hải Phòng,cua hang,SP03-MoiRaMat-SizeL,ĐINH  thị   quân  ,122,3,"520,000 VND",0,1560000,858000,190000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1374,18/02/2025,Q1-2025,Hà Nội,Shopee Mall,SP02-PhoThong-TieuChuan, Lý   QUỐC  Giang ,66,1,350.000đ,0,350000,224000,44000,3.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1325,2025-01-26,Q1-2025,HCM,TikTok Shop,SP01-ChuLuc-SizeL,ĐINH  quốc   linh  ,133,3, 680.000 VNĐ ,0,2040000,1183000,247000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1312,05/12/2025,Q4-2025,DN,web,SP04-PhuKienCombo-SizeM,  dương   thu  PHÚC ,354,5,190000,0,950000,456000,46000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1201, 2025-09-11 ,Q3-2025,HN,web,SP01-ChuLuc-SizeM,  NGÔ KHÁNH   KHOA ,100,3,"680,000 VND",20000,2020000,1183000,260000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1359, 11-18-2025 ,Q4-2025,DN,Cửa hàng Flagship,SP03-MoiRaMat-TieuChuan,  phạm   đức  GIANG ,85,2,520.000 đ,0,1040000,572000,59000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1264, 2025-12-16 ,Q4-2025,Đà Nẵng,cua hang,SP04-PhuKienCombo-SizeM, Bùi   ĐỨC  Sơn ,36,1,190.000 đ,0,190000,91000,23000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1267,2025-03-12,Q1-2025,Cần Thơ,Shopee Mall,SP03-MoiRaMat-SizeM,  ĐẶNG ĐỨC   CHI ,193,3,520000,0,1560000,858000,211000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1363,18/03/2025,Q1-2025,TP.HCM,Shopee Mall,SP03-MoiRaMat-SizeM,  BÙI QUỐC   THẢO ,210,3,"520,000 VND",50000,1510000,858000,85000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1011,2025-11-15,Q4-2025,DN,TikTok Shop,SP03-MoiRaMat-TieuChuan,HỒ  khánh   hà  ,94,2, 520.000 VNĐ ,0,1040000,572000,91000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1244,09/04/2025,Q2-2025,Hà Nội,cua hang,SP04-PhuKienCombo-SizeL, Lý   HẢI  Linh ,222,4,"190,000 VND",0,760000,365000,76000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1019,07-07-2025,Q3-2025,HN,TikTok Shop,SP03-MoiRaMat-SizeL,  HỒ MAI   TUẤN ,179,3,520.000đ,0,1560000,858000,204000,3.9,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+SHOP05-1215,11-06-2025,Q4-2025,Hà Nội,web,SP03-MoiRaMat-TieuChuan, Vũ   PHƯƠNG  Huyền ,63,1,520.000đ,0,520000,286000,53000,3.8,hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1059,11-16-2025,Q4-2025,TP.HCM,TikTok Shop,SP03-MoiRaMat-TieuChuan,VŨ  phương   bình  ,181,4, 520.000 VNĐ ,20000,2060000,1144000,124000,4.7,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1155,11-04-2025,Q4-2025,Hải Phòng,Shopee,SP03-MoiRaMat-TieuChuan,  lý   quốc  NAM ,84,2,"520,000 VND",0,1040000,572000,50000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1378, 2025-06-27 ,Q2-2025,Cần Thơ,web,SP02-PhoThong-SizeM,  ĐỖ THU   HƯNG ,82,2,350000,0,700000,448000,66000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1202,27/10/2025,Q4-2025,DN,Shopee,SP02-PhoThong-SizeL,  đỗ   ngọc  TUẤN ,60,1,350.000đ,0,350000,224000,43000,3.8,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1144,12-25-2025,Q4-2025,Hải Phòng,Shopee,SP04-PhuKienCombo-SizeM,  HỒ BẢO   HÀ ,47,1,190000,0,190000,91000,14000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1205,01-02-2025,Q1-2025,HN,Cửa hàng Flagship,SP01-ChuLuc-SizeL,  phan   hải  ĐẠT ,97,2,680000,20000,1340000,789000,169000,3.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1138, 06-27-2025 ,Q2-2025,Cần Thơ,cua hang,SP02-PhoThong-SizeM,  võ   bảo  LAN ,196,3,350000,0,1050000,672000,137000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1271, 07-08-2025 ,Q3-2025,Hà Nội,web,SP03-MoiRaMat-SizeL, Ngô   VĂN  Giang ,150,2,520.000 đ,0,1040000,572000,71000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1015,01/03/2025,Q1-2025,TP.HCM,cua hang,SP03-MoiRaMat-SizeM, Võ   MAI  Phúc ,99,3,"520,000 VND",20000,1540000,858000,167000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1256,18/04/2025,Q2-2025,TP.HCM,cua hang,SP04-PhuKienCombo-SizeL,  TRẦN THỊ   ĐẠT ,58,1,190.000đ,0,190000,91000,12000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1337,01-12-2025,Q1-2025,HCM,TikTok Shop,SP01-ChuLuc-SizeL,  hoàng   hoàng  CHÂU ,94,2,680.000 đ,0,1360000,789000,181000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1018, 02/06/2025 ,Q2-2025,DN,Cửa hàng Flagship,SP02-PhoThong-SizeM,  DƯƠNG PHƯƠNG   CHÂU ,204,5,"350,000 VND",0,1750000,1120000,139000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1033,2025-09-10,Q3-2025,Đà Nẵng,web,SP01-ChuLuc-SizeM,VÕ  phương   an  ,137,2,680.000đ,0,1360000,789000,113000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1190,2025-10-24,Q4-2025,DN,Website Chính thức,SP02-PhoThong-SizeL,  lý   hải  NAM ,110,2,350.000 đ,50000,650000,448000,50000,4.3,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1133, 05/01/2025 ,Q1-2025,HCM,Cửa hàng Flagship,SP01-ChuLuc-SizeL, Phạm   MAI  Trang ,120,0,680.000đ,0,0,0,147000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1154,01/10/2025,Q4-2025,DN,Shopee Mall,SP02-PhoThong-SizeL,  LÝ ĐỨC   KIỆT ,102,2,350000,0,700000,448000,94000,4.4,Đã hủy,Phản hồi giao chậm giờ cao điểm
+SHOP05-1330,2025-06-26,Q2-2025,Đà Nẵng,Shopee Mall,SP02-PhoThong-SizeM, Dương   ĐỨC  Vy ,109,2,350.000đ,0,700000,448000,97000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1123,2025-03-23,Q1-2025,Hà Nội,Cửa hàng Flagship,SP03-MoiRaMat-SizeM,  TRẦN ĐỨC   THẢO ,31,1,520.000 đ,0,520000,286000,34000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1185,05-20-2025,Q2-2025,,web,SP01-ChuLuc-TieuChuan,  lý   hoàng  VY ,124,4,680000,0,2720000,1578000,293000,4.8,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1351,09/03/2025,Q1-2025,Đà Nẵng,Shopee,SP03-MoiRaMat-SizeM,  đỗ   hoàng  TRANG ,254,5,520000,0,2600000,1430000,196000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1347, 10/11/2025 ,Q4-2025,Hải Phòng,Website Chính thức,SP03-MoiRaMat-TieuChuan,PHAN  anh   phúc  ,99,2,520.000đ,0,1040000,572000,116000,4.0,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+SHOP05-1233,05-01-2025,Q2-2025,Hải Phòng,Website Chính thức,SP01-ChuLuc-TieuChuan,VŨ  hải   đạt  ,117,2,"680,000 VND",0,1360000,789000,142000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1227, 2025-11-23 ,Q4-2025,HN,Shopee Mall,SP03-MoiRaMat-TieuChuan,  bùi   minh  LINH ,37,1, 520.000 VNĐ ,50000,470000,286000,51000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1003,03-10-2025,Q1-2025,HCM,Shopee,SP03-MoiRaMat-SizeM,  phạm   văn  TRANG ,38,1,520.000 đ,50000,470000,286000,60000,4.6,Đã hủy,Phản hồi giao chậm giờ cao điểm
+SHOP05-1356,03/08/2025,Q3-2025,TP.HCM,TikTok Shop,SP04-PhuKienCombo-TieuChuan,  DƯƠNG ĐỨC   NGÂN ,45,1,190.000đ,0,190000,91000,21000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1383, 07/11/2025 ,Q4-2025,HN,Website Chính thức,SP03-MoiRaMat-TieuChuan,  BÙI VĂN   CHI ,37,1, 520.000 VNĐ ,0,520000,286000,32000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1274,2025-10-18,Q4-2025,HN,web,SP02-PhoThong-SizeL, Trần   ANH  Hà ,123,3,350000,50000,1000000,672000,98000,4.6,hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1193,2025-01-23,Q1-2025,Đà Nẵng,Cửa hàng Flagship,SP01-ChuLuc-SizeL,VÕ  văn   châu  ,107,-1,680000,0,0,0,87000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1108, 2025-12-05 ,Q4-2025,DN,Shopee Mall,SP04-PhuKienCombo-SizeM,  NGUYỄN ANH   CHÂU ,29,1,190000,20000,170000,91000,23000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1183,2025-03-04,Q1-2025,Hà Nội,Shopee,SP03-MoiRaMat-SizeM,  lê   văn  MAI ,63,1,520.000 đ,0,520000,286000,53000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1371,2025-11-03,Q4-2025,Hải Phòng,web,SP03-MoiRaMat-TieuChuan, Trần   QUỐC  Giang ,55,1,"520,000 VND",0,520000,286000,54000,4.4,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1176,08-19-2025,Q3-2025,TP.HCM,TikTok Shop,SP04-PhuKienCombo-TieuChuan,PHẠM  mai   yến  ,209,4, 190.000 VNĐ ,0,760000,365000,53000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1142, 27/10/2025 ,Q4-2025,HN,Shopee Mall,SP02-PhoThong-SizeL,PHAN  hải   yến  ,35,1,"350,000 VND",0,350000,224000,39000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1277, 01-03-2025 ,Q1-2025,HCM,Shopee Mall,SP01-ChuLuc-SizeL,ĐẶNG  phương   long  ,41,1,680.000 đ,0,680000,394000,85000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1345, 2025-09-27 ,Q3-2025,HCM,Website Chính thức,SP01-ChuLuc-SizeM,HỒ  bảo   chi  ,59,2,"680,000 VND",20000,1340000,789000,97000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1191,11-07-2025,Q4-2025,HCM,Shopee,SP03-MoiRaMat-TieuChuan, Hồ   HOÀNG  Long ,161,5, 520.000 VNĐ ,20000,2580000,1430000,143000,3.7,hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1022,2025-10-23,Q4-2025,Đà Nẵng,cua hang,SP02-PhoThong-SizeL,  đặng   thanh  KIỆT ,260,4,350.000 đ,0,1400000,896000,125000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1299,06/11/2025,Q4-2025,Cần Thơ,web,SP03-MoiRaMat-TieuChuan,DƯƠNG  tuấn   ngân  ,230,4,520000,0,2080000,1144000,270000,4.1,hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1288,2025-12-04,Q4-2025,TP.HCM,TikTok Shop,SP04-PhuKienCombo-SizeM,LÝ  văn   thảo  ,82,2,190.000 đ,0,380000,182000,36000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1125,2025-05-05,Q2-2025,Đà Nẵng,web,SP01-ChuLuc-TieuChuan,  hồ   thu  GIANG ,95,2,680.000đ,0,1360000,789000,104000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1218, 20/02/2025 ,Q1-2025,HN,Cửa hàng Flagship,SP02-PhoThong-TieuChuan,  VÕ HẢI   CHI ,101,2, 350.000 VNĐ ,0,700000,448000,78000,4.4,Đã hủy,Phản hồi giao chậm giờ cao điểm
+SHOP05-1279, 03-27-2025 ,Q1-2025,DN,Website Chính thức,SP03-MoiRaMat-SizeM, Hồ   HẢI  Nam ,274,4,520000,0,2080000,1144000,159000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1166,2025-10-05,Q4-2025,DN,TikTok Shop,SP02-PhoThong-SizeL,  phạm   khánh  NAM ,63,1,350000,0,350000,224000,20000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1016,09/04/2025,Q2-2025,TP.HCM,Cửa hàng Flagship,SP04-PhuKienCombo-SizeL,NGÔ  đức   dũng  ,68,1,190.000đ,0,190000,91000,24000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1263, 11-06-2025 ,Q4-2025,Đà Nẵng,web,SP03-MoiRaMat-TieuChuan,VŨ  hoàng   ngân  ,43,1,"520,000 VND",0,520000,286000,55000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1213, 16/09/2025 ,Q3-2025,TP.HCM,Website Chính thức,SP01-ChuLuc-SizeM,  đặng   anh  PHÚC ,140,2,"680,000 VND",20000,1340000,789000,165000,4.1,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1091,07-26-2025,Q3-2025,Đà Nẵng,cua hang,SP03-MoiRaMat-SizeL, Ngô   BẢO  Trang ,113,2,520.000đ,0,1040000,572000,53000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1198, 05/06/2025 ,Q2-2025,Cần Thơ,Shopee,SP02-PhoThong-SizeM,  lý   quốc  CHÂU ,75,1,350000,50000,300000,224000,39000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1360,2025-12-11,Q4-2025,HN,Shopee Mall,SP04-PhuKienCombo-SizeM,  đinh   thu  PHÚC ,57,2, 190.000 VNĐ ,20000,360000,182000,40000,3.6,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1323,11-04-2025,Q4-2025,TP.HCM,Cửa hàng Flagship,SP03-MoiRaMat-TieuChuan,  NGUYỄN NGỌC   QUÂN ,38,1, 520.000 VNĐ ,0,520000,286000,37000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1067,22/07/2025,Q3-2025,TP.HCM,Shopee Mall,SP03-MoiRaMat-SizeL,  HOÀNG THU   VY ,100,2,"520,000 VND",0,1040000,572000,87000,3.8,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1216,12-16-2025,Q4-2025,TP.HCM,TikTok Shop,SP04-PhuKienCombo-SizeM,  đỗ   thanh  THẢO ,118,2,190.000 đ,20000,360000,182000,30000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1124,04-21-2025,Q2-2025,TP.HCM,Shopee Mall,SP04-PhuKienCombo-SizeL,  hoàng   anh  NGÂN ,53,1,190.000đ,0,190000,91000,21000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1072,2025-12-01,Q4-2025,Hà Nội,TikTok Shop,SP04-PhuKienCombo-SizeM,NGUYỄN  thanh   khoa  ,42,1,190000,0,190000,91000,9000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1209,2025-05-28,Q2-2025,HCM,cua hang,SP01-ChuLuc-TieuChuan,BÙI  hoàng   ngân  ,39,1, 680.000 VNĐ ,0,680000,394000,58000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1136,23/04/2025,Q2-2025,Cần Thơ,TikTok Shop,SP04-PhuKienCombo-SizeL, Hồ   HOÀNG  Sơn ,101,2,190000,50000,330000,182000,40000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1235,2025-07-25,Q3-2025,Hà Nội,Shopee Mall,SP03-MoiRaMat-SizeL,VŨ  bảo   hà  ,64,1,520000,0,520000,286000,51000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1199,2025-07-22,Q3-2025,Cần Thơ,Shopee,SP03-MoiRaMat-SizeL,  phạm   phương  BÌNH ,149,2,"520,000 VND",50000,990000,572000,46000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1056,25/08/2025,Q3-2025,TP.HCM,Shopee Mall,SP04-PhuKienCombo-TieuChuan,  NGUYỄN ĐỨC   YẾN ,40,1,190.000 đ,0,190000,91000,19000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1321,09-25-2025,Q3-2025,HN,Website Chính thức,SP01-ChuLuc-SizeM, Hồ   HOÀNG  Huyền ,126,3, 680.000 VNĐ ,0,2040000,1183000,155000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1025,01-11-2025,Q1-2025,,Shopee,SP01-ChuLuc-SizeL,  PHAN NGỌC   HUYỀN ,166,4,"680,000 VND",0,2720000,1578000,309000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1087,15/03/2025,Q1-2025,Hà Nội,web,SP03-MoiRaMat-SizeM,  ĐINH HOÀNG   VY ,212,3, 520.000 VNĐ ,20000,1540000,858000,164000,4.4,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1362,2025-02-28,Q1-2025,Cần Thơ,TikTok Shop,SP02-PhoThong-TieuChuan,PHẠM  minh   huyền  ,53,1,350000,20000,330000,224000,41000,4.5,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1083,11-12-2025,Q4-2025,HN,cua hang,SP03-MoiRaMat-TieuChuan, Phạm   ĐỨC  Linh ,55,1,"520,000 VND",0,520000,286000,56000,4.7,hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1221,2025-05-18,Q2-2025,Hà Nội,Cửa hàng Flagship,SP01-ChuLuc-TieuChuan, Đỗ   GIA  Sơn ,66,1, 680.000 VNĐ ,0,680000,394000,64000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1105,09-12-2025,Q3-2025,,cua hang,SP01-ChuLuc-SizeM,ĐẶNG  đức   khoa  ,50,1, 680.000 VNĐ ,20000,660000,394000,50000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1310,2025-10-17,Q4-2025,HN,Cửa hàng Flagship,SP02-PhoThong-SizeL,  đặng   thị  NAM ,75,1,350000,0,350000,224000,23000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1368,14/08/2025,Q3-2025,HN,Cửa hàng Flagship,SP04-PhuKienCombo-TieuChuan, Đỗ   THU  Hưng ,173,3,190000,0,570000,274000,77000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1280,10/04/2025,Q2-2025,HCM,web,SP04-PhuKienCombo-SizeL,  trần   khánh  CHÂU ,64,1,190000,0,190000,91000,21000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1273,09-17-2025,Q3-2025,Đà Nẵng,Shopee Mall,SP01-ChuLuc-SizeM,  HOÀNG TUẤN   KIỆT ,45,1,"680,000 VND",0,680000,394000,86000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1284,11/08/2025,Q3-2025,HN,Website Chính thức,SP04-PhuKienCombo-TieuChuan,  TRẦN GIA   NGÂN ,244,4,190.000đ,0,760000,365000,37000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1001,10/01/2025,Q1-2025,HCM,Shopee,SP01-ChuLuc-SizeL,VŨ  minh   linh  ,32,1,"680,000 VND",0,680000,394000,48000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1132,2025-12-20,Q4-2025,Đà Nẵng,web,SP04-PhuKienCombo-SizeM,  HỒ THỊ   TÙNG ,176,5,"190,000 VND",50000,900000,456000,46000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1060,2025-12-26,Q4-2025,DN,TikTok Shop,SP04-PhuKienCombo-SizeM,  nguyễn   thu  PHÚC ,60,1, 190.000 VNĐ ,0,190000,91000,18000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1242,2025-02-12,Q1-2025,Cần Thơ,Shopee Mall,SP02-PhoThong-TieuChuan, Dương   THU  Sơn ,270,4,"350,000 VND",0,1400000,896000,94000,4.6,hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1184,2025-04-15,Q2-2025,Cần Thơ,TikTok Shop,SP04-PhuKienCombo-SizeL,  nguyễn   mai  CHI ,257,4,190.000đ,0,760000,365000,57000,3.9,Đã hủy,Phản hồi giao chậm giờ cao điểm
+SHOP05-1137,2025-05-06,Q2-2025,Hà Nội,Shopee,SP01-ChuLuc-TieuChuan,LÝ  đức   an  ,128,4,680.000đ,20000,2700000,1578000,116000,4.4,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1196,05/04/2025,Q2-2025,HN,cua hang,SP04-PhuKienCombo-SizeL, Đặng   MINH  Long ,124,3,"190,000 VND",20000,550000,274000,55000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1364,2025-04-26,Q2-2025,Hà Nội,Shopee Mall,SP04-PhuKienCombo-SizeL,  trần   gia  TÙNG ,96,2, 190.000 VNĐ ,20000,360000,182000,24000,4.8,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1379, 01/07/2025 ,Q3-2025,Hà Nội,TikTok Shop,SP03-MoiRaMat-SizeL,  ĐINH PHƯƠNG   KIỆT ,69,1,520000,0,520000,286000,51000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1282,06-28-2025,Q2-2025,Hà Nội,cua hang,SP02-PhoThong-SizeM,TRẦN  ngọc   giang  ,72,1,350.000đ,0,350000,224000,46000,3.8,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1062,02-25-2025,Q1-2025,HN,Cửa hàng Flagship,SP02-PhoThong-TieuChuan,  vũ   gia  KIỆT ,50,1,350.000 đ,50000,300000,224000,15000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1044,2025-08-09,Q3-2025,Hà Nội,Website Chính thức,SP04-PhuKienCombo-TieuChuan,  đặng   hải  HÀ ,32,1,190000,20000,170000,91000,8000,4.1,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1253,01-27-2025,Q1-2025,Hà Nội,Website Chính thức,SP01-ChuLuc-SizeL,LÊ  gia   long  ,216,-2,"680,000 VND",0,0,0,181000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1054, 2025-06-07 ,Q2-2025,Đà Nẵng,TikTok Shop,SP02-PhoThong-SizeM,NGÔ  khánh   mai  ,115,2,350.000đ,0,700000,448000,91000,4.0,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1365,2025-05-03,Q2-2025,Cần Thơ,TikTok Shop,SP01-ChuLuc-TieuChuan,  LÝ ĐỨC   LAN ,210,4,"680,000 VND",0,2720000,1578000,173000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1017,2025-05-09,Q2-2025,Đà Nẵng,TikTok Shop,SP01-ChuLuc-TieuChuan, Dương   THỊ  Tuấn ,130,2,680.000 đ,0,1360000,789000,112000,4.2,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1208,2025-04-10,Q2-2025,Cần Thơ,Shopee Mall,SP04-PhuKienCombo-SizeL,PHAN  tuấn   khoa  ,71,1,"190,000 VND",20000,170000,91000,21000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1229,2025-01-01,Q1-2025,Cần Thơ,Website Chính thức,SP01-ChuLuc-SizeL,ĐỖ  gia   tuấn  ,175,3,680000,0,2040000,1183000,114000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1121,2025-01-22,Q1-2025,Hà Nội,cua hang,SP01-ChuLuc-SizeL,  phạm   ngọc  AN ,60,2,"680,000 VND",20000,1340000,789000,172000,4.7,hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1167,02/11/2025,Q4-2025,Hải Phòng,Cửa hàng Flagship,SP03-MoiRaMat-TieuChuan,  LÊ KHÁNH   THẢO ,102,3,"520,000 VND",0,1560000,858000,66000,4.2,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1377, 2025-05-15 ,Q2-2025,Hà Nội,Shopee Mall,SP01-ChuLuc-TieuChuan,  NGUYỄN ĐỨC   AN ,149,5,680.000 đ,0,3400000,1972000,225000,4.8,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1035,2025-11-12,Q4-2025,DN,Cửa hàng Flagship,SP03-MoiRaMat-TieuChuan,  đỗ   anh  LAN ,278,5,520000,20000,2580000,1430000,316000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1127,07-08-2025,Q3-2025,Cần Thơ,Shopee,SP03-MoiRaMat-SizeL,  BÙI MAI   ĐẠT ,89,2,"520,000 VND",0,1040000,572000,130000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1331,06/07/2025,Q3-2025,TP.HCM,Website Chính thức,SP03-MoiRaMat-SizeL,  BÙI HẢI   TÙNG ,72,2,520000,50000,990000,572000,130000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1246, 2025-06-28 ,Q2-2025,DN,web,SP02-PhoThong-SizeM, Lý   TUẤN  Hà ,29,1,350000,50000,300000,224000,21000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1326,02-11-2025,Q1-2025,Cần Thơ,Shopee,SP02-PhoThong-TieuChuan,  ĐẶNG VĂN   YẾN ,120,3,350000,0,1050000,672000,134000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1275,22/11/2025,Q4-2025,Cần Thơ,cua hang,SP03-MoiRaMat-TieuChuan, Hoàng   NGỌC  Sơn ,60,2, 520.000 VNĐ ,20000,1020000,572000,77000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1093,09-04-2025,Q3-2025,Hà Nội,Website Chính thức,SP01-ChuLuc-SizeM, Dương   MINH  Lan ,79,2,"680,000 VND",0,1360000,789000,161000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1357,26/09/2025,Q3-2025,Hà Nội,Website Chính thức,SP01-ChuLuc-SizeM,ĐẶNG  gia   sơn  ,47,1,680000,20000,660000,394000,72000,4.1,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1261,2025-09-27,Q3-2025,TP.HCM,cua hang,SP01-ChuLuc-SizeM,  TRỊNH THỊ   NAM ,41,1,680000,0,680000,394000,34000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1104,07/08/2025,Q3-2025,HN,cua hang,SP04-PhuKienCombo-TieuChuan,  phan   minh  SƠN ,125,3,190.000đ,0,570000,274000,57000,3.9,hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1160, 20/04/2025 ,Q2-2025,HCM,Shopee Mall,SP04-PhuKienCombo-SizeL,  NGÔ MAI   CHI ,45,1,190000,0,190000,91000,16000,4.8,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1026,02-18-2025,Q1-2025,Đà Nẵng,Website Chính thức,SP02-PhoThong-TieuChuan,  TRẦN KHÁNH   CHÂU ,31,1,350.000đ,20000,330000,224000,45000,3.7,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1004,05/04/2025,Q2-2025,Hà Nội,cua hang,SP04-PhuKienCombo-SizeL,NGÔ  hải   giang  ,114,2, 190.000 VNĐ ,50000,330000,182000,35000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1298,07/10/2025,Q4-2025,Hải Phòng,cua hang,SP02-PhoThong-SizeL,  DƯƠNG THU   KHOA ,70,2, 350.000 VNĐ ,20000,680000,448000,55000,4.6,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1324, 2025-12-06 ,Q4-2025,Cần Thơ,cua hang,SP04-PhuKienCombo-SizeM, Đặng   MINH  Hà ,149,2,190000,0,380000,182000,33000,4.3,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1152,08-07-2025,Q3-2025,Hà Nội,Cửa hàng Flagship,SP04-PhuKienCombo-TieuChuan,  lê   anh  KHOA ,52,1,190.000đ,0,190000,91000,21000,4.5,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+SHOP05-1238,10-19-2025,Q4-2025,HCM,Website Chính thức,SP02-PhoThong-SizeL,HỒ  khánh   bình  ,31,1,350000,0,350000,224000,28000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1249,26/09/2025,Q3-2025,TP.HCM,Website Chính thức,SP01-ChuLuc-SizeM,DƯƠNG  bảo   nam  ,142,2,680.000đ,0,1360000,789000,67000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1346,2025-10-18,Q4-2025,Đà Nẵng,Website Chính thức,SP02-PhoThong-SizeL, Trịnh   ĐỨC  Ngân ,128,3, 350.000 VNĐ ,0,1050000,672000,119000,4.4,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1255,2025-03-03,Q1-2025,Cần Thơ,web,SP03-MoiRaMat-SizeM, Phan   PHƯƠNG  Lan ,202,3,520.000 đ,0,1560000,858000,125000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1168,09/12/2025,Q4-2025,DN,web,SP04-PhuKienCombo-SizeM,  lý   hoàng  NAM ,94,2, 190.000 VNĐ ,0,380000,182000,34000,4.2,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1040,22/04/2025,Q2-2025,Cần Thơ,Shopee Mall,SP04-PhuKienCombo-SizeL, Vũ   NGỌC  Sơn ,251,4,"190,000 VND",0,760000,365000,91000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1217,2025-01-28,Q1-2025,Hà Nội,Website Chính thức,SP01-ChuLuc-SizeL,  LÊ HOÀNG   TUẤN ,43,1, 680.000 VNĐ ,0,680000,394000,38000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1361, 2025-01-28 ,Q1-2025,Hà Nội,Cửa hàng Flagship,SP01-ChuLuc-SizeL,  lê   mai  ĐẠT ,93,2,"680,000 VND",0,1360000,789000,91000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1210,04/06/2025,Q2-2025,Cần Thơ,web,SP02-PhoThong-SizeM, Đặng   THỊ  Kiệt ,53,1, 350.000 VNĐ ,20000,330000,224000,25000,4.9,Đã hủy,Phản hồi giao chậm giờ cao điểm
+SHOP05-1243, 03-20-2025 ,Q1-2025,Hải Phòng,Cửa hàng Flagship,SP03-MoiRaMat-SizeM,NGUYỄN  mai   bình  ,43,1,520000,50000,470000,286000,22000,3.9,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1239, 11-16-2025 ,Q4-2025,Hà Nội,Website Chính thức,SP03-MoiRaMat-TieuChuan,  TRỊNH ĐỨC   QUÂN ,141,2, 520.000 VNĐ ,50000,990000,572000,83000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1373,24/01/2025,Q1-2025,Hải Phòng,TikTok Shop,SP01-ChuLuc-SizeL,  PHAN THU   BÌNH ,127,3,680.000đ,20000,2020000,1183000,160000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1257, 05-19-2025 ,Q2-2025,Đà Nẵng,Cửa hàng Flagship,SP01-ChuLuc-TieuChuan, Dương   HẢI  An ,33,1,680.000đ,0,680000,394000,89000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1076,04-08-2025,Q2-2025,HCM,Shopee,SP04-PhuKienCombo-SizeL,ĐỖ  thị   dũng  ,137,2,190.000 đ,0,380000,182000,32000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1354, 2025-06-16 ,Q2-2025,Hà Nội,Shopee Mall,SP02-PhoThong-SizeM,  nguyễn   mai  SƠN ,81,2, 350.000 VNĐ ,0,700000,448000,37000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1247,07-09-2025,Q3-2025,Cần Thơ,Shopee,SP03-MoiRaMat-SizeL,NGUYỄN  mai   nam  ,46,1,"520,000 VND",50000,470000,286000,66000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1135,2025-03-17,Q1-2025,Đà Nẵng,cua hang,SP03-MoiRaMat-SizeM,  vũ   minh  HƯNG ,138,2,520.000 đ,0,1040000,572000,64000,4.5,hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1122,02-09-2025,Q1-2025,HCM,Website Chính thức,SP02-PhoThong-TieuChuan, Lý   THỊ  Tuấn ,43,1, 350.000 VNĐ ,0,350000,224000,49000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1290,26/02/2025,Q1-2025,TP.HCM,TikTok Shop,SP02-PhoThong-TieuChuan, Trần   KHÁNH  Yến ,110,3, 350.000 VNĐ ,0,1050000,672000,143000,4.7,Đã hủy,Khách hài lòng tốc độ phục vụ
+SHOP05-1179,05/11/2025,Q4-2025,HN,Website Chính thức,SP03-MoiRaMat-TieuChuan,  LÝ ĐỨC   NAM ,119,3, 520.000 VNĐ ,0,1560000,858000,126000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1030,06-28-2025,Q2-2025,Hải Phòng,Cửa hàng Flagship,SP02-PhoThong-SizeM,  trịnh   ngọc  NGÂN ,57,1,"350,000 VND",0,350000,224000,23000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1231,03-01-2025,Q1-2025,HN,web,SP03-MoiRaMat-SizeM,  BÙI BẢO   VY ,65,1, 520.000 VNĐ ,0,520000,286000,49000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1066, 21/06/2025 ,Q2-2025,Cần Thơ,Shopee Mall,SP02-PhoThong-SizeM,ĐINH  tuấn   khoa  ,35,1,350.000 đ,0,350000,224000,26000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1049, 02/01/2025 ,Q1-2025,TP.HCM,Shopee,SP01-ChuLuc-SizeL, Đặng   VĂN  Lan ,35,1, 680.000 VNĐ ,20000,660000,394000,83000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1306, 2025-06-09 ,Q2-2025,Cần Thơ,web,SP02-PhoThong-SizeM,  đỗ   tuấn  KHOA ,48,1, 350.000 VNĐ ,20000,330000,224000,28000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1082,10-28-2025,Q4-2025,Hải Phòng,Cửa hàng Flagship,SP02-PhoThong-SizeL, Phan   TUẤN  Giang ,72,1,350.000 đ,0,350000,224000,19000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1164,2025-08-09,Q3-2025,Đà Nẵng,Cửa hàng Flagship,SP04-PhuKienCombo-TieuChuan, Trịnh   NGỌC  Hưng ,136,2, 190.000 VNĐ ,0,380000,182000,38000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1172,09/04/2025,Q2-2025,Hải Phòng,Shopee Mall,SP04-PhuKienCombo-SizeL, Trần   QUỐC  Bình ,31,1,"190,000 VND",0,190000,91000,24000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1355,07-22-2025,Q3-2025,DN,cua hang,SP03-MoiRaMat-SizeL,LÝ  minh   ngân  ,72,1,520000,0,520000,286000,70000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1023,2025-11-05,Q4-2025,Cần Thơ,cua hang,SP03-MoiRaMat-TieuChuan,DƯƠNG  bảo   dũng  ,34,1,"520,000 VND",0,520000,286000,43000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1151,2025-07-21,Q3-2025,Hải Phòng,TikTok Shop,SP03-MoiRaMat-SizeL,  lê   đức  NGÂN ,61,2, 520.000 VNĐ ,0,1040000,572000,103000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1114,17/06/2025,Q2-2025,Hà Nội,Shopee Mall,SP02-PhoThong-SizeM,  đinh   hải  SƠN ,49,1,350000,0,350000,224000,34000,4.1,Hoàn trả,Khách hài lòng tốc độ phục vụ
+SHOP05-1043,2025-07-20,Q3-2025,Hà Nội,cua hang,SP03-MoiRaMat-SizeL, Đặng   VĂN  Bình ,120,3,520000,0,1560000,858000,87000,4.1,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1127,07-08-2025,Q3-2025,Cần Thơ,Shopee,SP03-MoiRaMat-SizeL,  BÙI MAI   ĐẠT ,89,2,"520,000 VND",0,1040000,572000,130000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1169,01-26-2025,Q1-2025,HN,Cửa hàng Flagship,SP01-ChuLuc-SizeL,ĐẶNG  minh   nam  ,241,4, 680.000 VNĐ ,50000,2670000,1578000,138000,3.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1265,2025-01-09,Q1-2025,,web,SP01-ChuLuc-SizeL,  NGUYỄN TUẤN   HÀ ,51,1,680000,20000,660000,394000,29000,4.6,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1092, 14/08/2025 ,Q3-2025,HN,TikTok Shop,SP04-PhuKienCombo-TieuChuan,  lý   quốc  NAM ,113,2,190000,0,380000,182000,29000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1058,03/10/2025,Q4-2025,Cần Thơ,Shopee Mall,SP02-PhoThong-SizeL, Đặng   ANH  Tuấn ,36,1,"350,000 VND",0,350000,224000,42000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1287, 11-12-2025 ,Q4-2025,Cần Thơ,cua hang,SP03-MoiRaMat-TieuChuan,DƯƠNG  gia   bình  ,126,2, 520.000 VNĐ ,0,1040000,572000,87000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1111,2025-03-07,Q1-2025,Đà Nẵng,Shopee,SP03-MoiRaMat-SizeM,  PHAN THỊ   GIANG ,162,3,"520,000 VND",0,1560000,858000,177000,4.9,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1047,23/11/2025,Q4-2025,DN,Shopee Mall,SP03-MoiRaMat-TieuChuan,  VÕ PHƯƠNG   THẢO ,74,1, 520.000 VNĐ ,0,520000,286000,55000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1001,10/01/2025,Q1-2025,HCM,Shopee,SP01-ChuLuc-SizeL,VŨ  minh   linh  ,32,1,"680,000 VND",0,680000,394000,48000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1309, 2025-09-04 ,Q3-2025,HCM,Shopee,SP01-ChuLuc-SizeM,  hoàng   thanh  TRANG ,143,2,"680,000 VND",0,1360000,789000,90000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1165, 24/09/2025 ,Q3-2025,DN,cua hang,SP01-ChuLuc-SizeM,  ĐỖ GIA   YẾN ,51,1,"680,000 VND",0,680000,394000,34000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1099,2025-03-05,Q1-2025,Hà Nội,Cửa hàng Flagship,SP03-MoiRaMat-SizeM,ĐẶNG  hoàng   hà  ,93,2, 520.000 VNĐ ,0,1040000,572000,107000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1119,11-15-2025,Q4-2025,DN,cua hang,SP03-MoiRaMat-TieuChuan,  ĐINH ĐỨC   LAN ,181,3,520.000đ,50000,1510000,858000,77000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1187,07-23-2025,Q3-2025,TP.HCM,Shopee,SP03-MoiRaMat-SizeL, Phan   GIA  Hưng ,47,1,"520,000 VND",50000,470000,286000,30000,5.0,hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1146,02-16-2025,Q1-2025,TP.HCM,Shopee,SP02-PhoThong-TieuChuan, Lê   VĂN  Lan ,58,2,"350,000 VND",50000,650000,448000,53000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1157, 2025-01-24 ,Q1-2025,Hải Phòng,Website Chính thức,SP01-ChuLuc-SizeL, Hoàng   TUẤN  Huyền ,101,3,680.000 đ,20000,2020000,1183000,281000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1206,02-04-2025,Q1-2025,Hải Phòng,Cửa hàng Flagship,SP02-PhoThong-TieuChuan,LÊ  gia   đạt  ,73,1,350000,0,350000,224000,34000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1341,27/05/2025,Q2-2025,HN,Shopee Mall,SP01-ChuLuc-TieuChuan,  phạm   thanh  GIANG ,54,1,680000,0,680000,394000,52000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1381,2025-09-01,Q3-2025,Hà Nội,TikTok Shop,SP01-ChuLuc-SizeM,  đặng   gia  PHÚC ,257,4,680000,0,2720000,1578000,290000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1024,2025-12-08,Q4-2025,Đà Nẵng,Cửa hàng Flagship,SP04-PhuKienCombo-SizeM, Hoàng   GIA  Chi ,199,4,190000,0,760000,365000,88000,4.1,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1225, 2025-09-03 ,Q3-2025,DN,Shopee,SP01-ChuLuc-SizeM,  nguyễn   gia  PHÚC ,52,1,680.000 đ,0,680000,394000,36000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1237,28/09/2025,Q3-2025,Cần Thơ,Shopee Mall,SP01-ChuLuc-SizeM, Hồ   THU  Long ,122,3,680.000đ,0,2040000,1183000,191000,4.2,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1037,23/01/2025,Q1-2025,Cần Thơ,Website Chính thức,SP01-ChuLuc-SizeL,TRẦN  anh   kiệt  ,62,1,680.000đ,0,680000,394000,58000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1141,09-25-2025,Q3-2025,DN,web,SP01-ChuLuc-SizeM,  TRỊNH GIA   TÙNG ,151,4,680.000đ,20000,2700000,1578000,226000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1317,05-25-2025,Q2-2025,TP.HCM,Website Chính thức,SP01-ChuLuc-TieuChuan,  BÙI MAI   DŨNG ,219,3,"680,000 VND",50000,1990000,1183000,178000,3.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1096,2025-12-04,Q4-2025,HN,cua hang,SP04-PhuKienCombo-SizeM,  NGUYỄN VĂN   HƯNG ,88,2,"190,000 VND",0,380000,182000,18000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1240,2025-12-21,Q4-2025,HN,cua hang,SP04-PhuKienCombo-SizeM,  lý   thị  GIANG ,146,3,190000,0,570000,274000,76000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1153,2025-09-01,Q3-2025,HCM,TikTok Shop,SP01-ChuLuc-SizeM,  VŨ MINH   CHI ,48,1,680.000đ,0,680000,394000,58000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1333, 09-15-2025 ,Q3-2025,Hà Nội,Website Chính thức,SP01-ChuLuc-SizeM, Đinh   QUỐC  Dũng ,51,1,680.000 đ,0,680000,394000,34000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1262,2025-10-09,Q4-2025,Cần Thơ,web,SP02-PhoThong-SizeL,ĐẶNG  mai   thảo  ,36,1,350.000 đ,0,350000,224000,35000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1063,2025-03-26,Q1-2025,Cần Thơ,Cửa hàng Flagship,SP03-MoiRaMat-SizeM,  VŨ VĂN   KHOA ,52,1,520.000đ,50000,470000,286000,50000,4.8,Hoàn trả,Khách hài lòng tốc độ phục vụ
+SHOP05-1380,2025-08-24,Q3-2025,TP.HCM,cua hang,SP04-PhuKienCombo-TieuChuan,  TRỊNH QUỐC   LONG ,73,1,190000,0,190000,91000,21000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1350,02-23-2025,Q1-2025,Cần Thơ,Shopee,SP02-PhoThong-TieuChuan,  hoàng   hải  SƠN ,185,3,350.000đ,0,1050000,672000,142000,4.8,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1039,2025-03-16,Q1-2025,Cần Thơ,Shopee,SP03-MoiRaMat-SizeM,  VÕ MINH   MAI ,166,3,520000,0,1560000,858000,139000,4.1,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1110,2025-02-15,Q1-2025,Đà Nẵng,Website Chính thức,SP02-PhoThong-TieuChuan,  PHẠM ĐỨC   DŨNG ,114,4,350.000 đ,0,1400000,896000,184000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1050,2025-02-04,Q1-2025,DN,Shopee,SP02-PhoThong-TieuChuan, Phan   MAI  Ngân ,45,1,350.000đ,50000,300000,224000,13000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1036,07/12/2025,Q4-2025,Đà Nẵng,Website Chính thức,SP04-PhuKienCombo-SizeM, Hồ   ANH  Yến ,74,2,190.000đ,0,380000,182000,44000,4.4,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1055,2025-07-04,Q3-2025,Hải Phòng,cua hang,SP03-MoiRaMat-SizeL,ĐINH  thị   quân  ,122,3,"520,000 VND",0,1560000,858000,190000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1118,10-28-2025,Q4-2025,DN,Shopee,SP02-PhoThong-SizeL,  hồ   văn  HÀ ,133,2, 350.000 VNĐ ,0,700000,448000,31000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1186,25/06/2025,Q2-2025,Hải Phòng,Shopee Mall,SP02-PhoThong-SizeM,HOÀNG  gia   lan  ,60,2,350.000 đ,0,700000,448000,74000,5.0,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1031,07-24-2025,Q3-2025,Đà Nẵng,Shopee,SP03-MoiRaMat-SizeL,ĐINH  bảo   vy  ,271,4,520000,50000,2030000,1144000,124000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1046,23/10/2025,Q4-2025,Cần Thơ,web,SP02-PhoThong-SizeL,  LÊ HOÀNG   CHI ,49,1,350.000đ,0,350000,224000,21000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1220,02/04/2025,Q2-2025,TP.HCM,Shopee Mall,SP04-PhuKienCombo-SizeL,  đinh   quốc  KHOA ,107,2,190000,0,380000,182000,30000,3.9,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1020,2025-08-27,Q3-2025,Hà Nội,Shopee Mall,SP04-PhuKienCombo-TieuChuan,  lý   văn  TUẤN ,108,2,190.000 đ,0,380000,182000,45000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1315,05/03/2025,Q1-2025,Hải Phòng,Cửa hàng Flagship,SP03-MoiRaMat-SizeM,  đinh   gia  GIANG ,186,3,"520,000 VND",0,1560000,858000,92000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1182, 26/02/2025 ,Q1-2025,Hà Nội,Cửa hàng Flagship,SP02-PhoThong-TieuChuan,BÙI  gia   bình  ,35,1,350.000 đ,0,350000,224000,47000,4.6,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1266,02-18-2025,Q1-2025,TP.HCM,web,SP02-PhoThong-TieuChuan,  NGUYỄN HOÀNG   NAM ,214,3,350.000 đ,50000,1000000,672000,90000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1248,2025-08-13,Q3-2025,Hà Nội,Shopee,SP04-PhuKienCombo-TieuChuan, Trần   THỊ  Huyền ,96,2,190.000đ,20000,360000,182000,16000,4.3,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1303,07/03/2025,Q1-2025,Hải Phòng,web,SP03-MoiRaMat-SizeM,  LÊ PHƯƠNG   MAI ,168,3,520.000đ,0,1560000,858000,150000,3.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1294,2025-06-10,Q2-2025,HN,Website Chính thức,SP02-PhoThong-SizeM, Vũ   NGỌC  Huyền ,244,5,350.000đ,0,1750000,1120000,78000,4.8,hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1224,13/08/2025,Q3-2025,DN,cua hang,SP04-PhuKienCombo-TieuChuan,PHAN  thị   an  ,57,1,"190,000 VND",20000,170000,91000,7000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1217,2025-01-28,Q1-2025,Hà Nội,Website Chính thức,SP01-ChuLuc-SizeL,  LÊ HOÀNG   TUẤN ,43,1, 680.000 VNĐ ,0,680000,394000,38000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1283,2025-07-15,Q3-2025,HCM,cua hang,SP03-MoiRaMat-SizeL,HOÀNG  minh   nam  ,147,2,520.000 đ,0,1040000,572000,45000,4.9,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1074,2025-02-11,Q1-2025,Hải Phòng,cua hang,SP02-PhoThong-TieuChuan,  LÝ ĐỨC   BÌNH ,72,1,350000,0,350000,224000,28000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1109,03/01/2025,Q1-2025,Cần Thơ,Cửa hàng Flagship,SP01-ChuLuc-SizeL, Hoàng   NGỌC  Kiệt ,97,2,"680,000 VND",0,1360000,789000,92000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1080,2025-08-18,Q3-2025,Hải Phòng,Shopee,SP04-PhuKienCombo-TieuChuan,  nguyễn   thị  QUÂN ,131,3, 190.000 VNĐ ,0,570000,274000,58000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1204, 12-09-2025 ,Q4-2025,Cần Thơ,Shopee,SP04-PhuKienCombo-SizeM,TRỊNH  đức   dũng  ,233,4, 190.000 VNĐ ,0,760000,365000,47000,3.9,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1268,2025-04-23,Q2-2025,TP.HCM,TikTok Shop,SP04-PhuKienCombo-SizeL,  VŨ HOÀNG   GIANG ,147,2,"190,000 VND",0,380000,182000,37000,4.5,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1106,10-26-2025,Q4-2025,Cần Thơ,Shopee Mall,SP02-PhoThong-SizeL,  PHẠM VĂN   LONG ,29,1,350000,0,350000,224000,23000,4.7,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1245,05-11-2025,Q2-2025,HCM,Cửa hàng Flagship,SP01-ChuLuc-TieuChuan, Hoàng   NGỌC  An ,308,5,680000,20000,3380000,1972000,287000,3.7,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1278,2025-02-11,Q1-2025,HN,Shopee Mall,SP02-PhoThong-TieuChuan, Lý   THU  Tùng ,63,1,350.000 đ,0,350000,224000,30000,4.7,Đã hủy,Khách hài lòng tốc độ phục vụ
+SHOP05-1148,2025-04-20,Q2-2025,DN,Cửa hàng Flagship,SP04-PhuKienCombo-SizeL,  ĐINH TUẤN   PHÚC ,58,1,"190,000 VND",0,190000,91000,9000,3.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1235,2025-07-25,Q3-2025,Hà Nội,Shopee Mall,SP03-MoiRaMat-SizeL,VŨ  bảo   hà  ,64,1,520000,0,520000,286000,51000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1170,02-18-2025,Q1-2025,Đà Nẵng,Website Chính thức,SP02-PhoThong-TieuChuan, Hồ   MINH  Hà ,74,2,350000,0,700000,448000,31000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1008,08-11-2025,Q3-2025,HN,TikTok Shop,SP04-PhuKienCombo-TieuChuan,  BÙI MINH   PHÚC ,161,3, 190.000 VNĐ ,20000,550000,274000,38000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1188,2025-08-22,Q3-2025,HCM,TikTok Shop,SP04-PhuKienCombo-TieuChuan,LÝ  tuấn   kiệt  ,162,3,190.000đ,20000,550000,274000,25000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1113,01/05/2025,Q2-2025,Cần Thơ,Shopee,SP01-ChuLuc-TieuChuan,ĐỖ  mai   khoa  ,128,2,680.000 đ,0,1360000,789000,127000,4.1,hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1012,07/12/2025,Q4-2025,DN,Shopee,SP04-PhuKienCombo-SizeM, Lý   MINH  Ngân ,171,3,"190,000 VND",20000,550000,274000,65000,3.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1269,05-22-2025,Q2-2025,HCM,cua hang,SP01-ChuLuc-TieuChuan,PHẠM  văn   phúc  ,87,3,"680,000 VND",0,2040000,1183000,148000,5.0,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1254,24/02/2025,Q1-2025,Cần Thơ,Shopee,SP02-PhoThong-TieuChuan, Nguyễn   PHƯƠNG  Nam ,281,5, 350.000 VNĐ ,0,1750000,1120000,97000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1071,2025-11-01,Q4-2025,HCM,web,SP03-MoiRaMat-TieuChuan,HỒ  gia   đạt  ,62,1,520.000 đ,20000,500000,286000,68000,4.9,Đã hủy,Khách hài lòng tốc độ phục vụ
+SHOP05-1149, 05-02-2025 ,Q2-2025,TP.HCM,Website Chính thức,SP01-ChuLuc-TieuChuan, Lê   NGỌC  Linh ,223,5,"680,000 VND",50000,3350000,1972000,336000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1089,13/05/2025,Q2-2025,Cần Thơ,Website Chính thức,SP01-ChuLuc-TieuChuan,  dương   gia  NGÂN ,68,1,680000,50000,630000,394000,52000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1236,2025-08-03,Q3-2025,Hà Nội,web,SP04-PhuKienCombo-TieuChuan,ĐỖ  đức   sơn  ,79,2, 190.000 VNĐ ,0,380000,182000,21000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1057,09-08-2025,Q3-2025,Đà Nẵng,TikTok Shop,SP01-ChuLuc-SizeM,NGÔ  đức   giang  ,72,1,680.000 đ,0,680000,394000,81000,4.7,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1112,04-22-2025,Q2-2025,Hải Phòng,web,SP04-PhuKienCombo-SizeL,  LÝ MINH   HÀ ,207,3, 190.000 VNĐ ,0,570000,274000,67000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1297, 13/09/2025 ,Q3-2025,DN,Cửa hàng Flagship,SP01-ChuLuc-SizeM, Đinh   HẢI  Hưng ,91,2,"680,000 VND",0,1360000,789000,130000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1338,2025-02-12,Q1-2025,Cần Thơ,Shopee Mall,SP02-PhoThong-TieuChuan, Bùi   HOÀNG  Hà ,58,1,350.000đ,0,350000,224000,37000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1286,10-02-2025,Q4-2025,Hải Phòng,Shopee Mall,SP02-PhoThong-SizeL,  đỗ   khánh  KIỆT ,96,2,350.000đ,20000,680000,448000,55000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1100, 24/04/2025 ,Q2-2025,DN,cua hang,SP04-PhuKienCombo-SizeL,  VÕ TUẤN   THẢO ,191,3,"190,000 VND",0,570000,274000,63000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1091,07-26-2025,Q3-2025,Đà Nẵng,cua hang,SP03-MoiRaMat-SizeL, Ngô   BẢO  Trang ,113,2,520.000đ,0,1040000,572000,53000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1140, 02/08/2025 ,Q3-2025,Cần Thơ,Shopee,SP04-PhuKienCombo-TieuChuan, Nguyễn   MAI  Huyền ,41,1,"190,000 VND",20000,170000,91000,23000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1077, 13/05/2025 ,Q2-2025,Đà Nẵng,Shopee Mall,SP01-ChuLuc-TieuChuan, Ngô   VĂN  Huyền ,130,3, 680.000 VNĐ ,0,2040000,1183000,194000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1173,05-27-2025,Q2-2025,Hải Phòng,web,SP01-ChuLuc-TieuChuan,  phan   ngọc  KIỆT ,32,1,680000,20000,660000,394000,77000,4.3,Hoàn trả,Khách hài lòng tốc độ phục vụ
+SHOP05-1197, 05-25-2025 ,Q2-2025,Hải Phòng,Cửa hàng Flagship,SP01-ChuLuc-TieuChuan,  vũ   tuấn  SƠN ,41,1,680.000 đ,0,680000,394000,62000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1281,05-01-2025,Q2-2025,Đà Nẵng,Website Chính thức,SP01-ChuLuc-TieuChuan, Bùi   MINH  Yến ,48,1,"680,000 VND",50000,630000,394000,74000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1272, 08-23-2025 ,Q3-2025,HCM,Cửa hàng Flagship,SP04-PhuKienCombo-TieuChuan,  BÙI NGỌC   HƯNG ,73,1,190.000 đ,0,190000,91000,25000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1065,2025-05-04,Q2-2025,TP.HCM,Shopee Mall,SP01-ChuLuc-TieuChuan,LÊ  thị   huyền  ,74,1,680.000 đ,20000,660000,394000,86000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1019,07-07-2025,Q3-2025,HN,TikTok Shop,SP03-MoiRaMat-SizeL,  HỒ MAI   TUẤN ,179,3,520.000đ,0,1560000,858000,204000,3.9,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+SHOP05-1372,09/12/2025,Q4-2025,Đà Nẵng,Shopee Mall,SP04-PhuKienCombo-SizeM, Nguyễn   PHƯƠNG  Trang ,107,2,"190,000 VND",0,380000,182000,27000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1159,23/03/2025,Q1-2025,Hà Nội,Shopee,SP03-MoiRaMat-SizeM,NGUYỄN  bảo   châu  ,69,1, 520.000 VNĐ ,50000,470000,286000,39000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1073, 2025-01-17 ,Q1-2025,HCM,Cửa hàng Flagship,SP01-ChuLuc-SizeL,LÝ  hoàng   thảo  ,121,,680000,0,1360000,789000,89000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1053,2025-05-18,Q2-2025,Đà Nẵng,Shopee Mall,SP01-ChuLuc-TieuChuan,  đinh   hải  LINH ,291,4, 680.000 VNĐ ,50000,2670000,1578000,334000,3.7,Đã hủy,Khách hài lòng tốc độ phục vụ
+SHOP05-1120,07/12/2025,Q4-2025,TP.HCM,Website Chính thức,SP04-PhuKienCombo-SizeM,  võ   bảo  HÀ ,114,2,190000,0,380000,182000,25000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1234,2025-06-20,Q2-2025,DN,cua hang,SP02-PhoThong-SizeM, Lý   QUỐC  Kiệt ,86,2,350.000 đ,0,700000,448000,40000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1258, 2025-06-26 ,Q2-2025,DN,Cửa hàng Flagship,SP02-PhoThong-SizeM, Ngô   THỊ  An ,53,1,"350,000 VND",0,350000,224000,43000,4.5,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1174, 06-27-2025 ,Q2-2025,Đà Nẵng,cua hang,SP02-PhoThong-SizeM,  HOÀNG THANH   TÙNG ,153,3,350.000 đ,0,1050000,672000,51000,4.3,Hoàn trả,Khách hài lòng tốc độ phục vụ
+SHOP05-1070,10-21-2025,Q4-2025,Đà Nẵng,cua hang,SP02-PhoThong-SizeL,  ĐỖ MAI   THẢO ,42,1,350.000 đ,0,350000,224000,17000,4.2,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+SHOP05-1230,24/02/2025,Q1-2025,Hà Nội,Website Chính thức,SP02-PhoThong-TieuChuan, Dương   BẢO  Quân ,335,5,350.000 đ,0,1750000,1120000,179000,4.4,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1037,23/01/2025,Q1-2025,Cần Thơ,Website Chính thức,SP01-ChuLuc-SizeL,TRẦN  anh   kiệt  ,62,1,680.000đ,0,680000,394000,58000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1316, 2025-04-16 ,Q2-2025,TP.HCM,Shopee,SP04-PhuKienCombo-SizeL,  lê   văn  TRANG ,48,1,190.000đ,0,190000,91000,12000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1094,2025-10-11,Q4-2025,HN,TikTok Shop,SP02-PhoThong-SizeL,  ĐỖ ĐỨC   NGÂN ,229,4,350.000 đ,0,1400000,896000,87000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1336, 01/12/2025 ,Q4-2025,Hải Phòng,Website Chính thức,SP04-PhuKienCombo-SizeM,  đỗ   hải  ĐẠT ,88,2, 190.000 VNĐ ,0,380000,182000,41000,4.8,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1007, 2025-07-17 ,Q3-2025,TP.HCM,Cửa hàng Flagship,SP03-MoiRaMat-SizeL,ĐỖ  thu   quân  ,216,4,520.000đ,0,2080000,1144000,225000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1259,07-27-2025,Q3-2025,DN,web,SP03-MoiRaMat-SizeL,NGUYỄN  gia   hà  ,97,2, 520.000 VNĐ ,0,1040000,572000,75000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1048,2025-12-02,Q4-2025,HCM,TikTok Shop,SP04-PhuKienCombo-SizeM,ĐẶNG  thị   ngân  ,43,1,190000,0,190000,91000,26000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1192,12-10-2025,Q4-2025,HN,Shopee,SP04-PhuKienCombo-SizeM,  HOÀNG TUẤN   LONG ,137,2,190.000đ,0,380000,182000,36000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1095,2025-11-03,Q4-2025,DN,TikTok Shop,SP03-MoiRaMat-TieuChuan,TRỊNH  văn   linh  ,210,4,520000,20000,2060000,1144000,177000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1296,19/08/2025,Q3-2025,TP.HCM,Cửa hàng Flagship,SP04-PhuKienCombo-TieuChuan,TRẦN  thị   giang  ,213,5, 190.000 VNĐ ,0,950000,456000,39000,4.7,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1342,2025-06-06,Q2-2025,HN,web,SP02-PhoThong-SizeM,  đinh   bảo  LAN ,120,2,"350,000 VND",0,700000,448000,88000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1226,20/10/2025,Q4-2025,Hải Phòng,Cửa hàng Flagship,SP02-PhoThong-SizeL,HỒ  bảo   sơn  ,52,1, 350.000 VNĐ ,0,350000,224000,25000,3.7,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1228,11/12/2025,Q4-2025,TP.HCM,Website Chính thức,SP04-PhuKienCombo-SizeM,LÝ  văn   khoa  ,101,2,190000,0,380000,182000,47000,4.5,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1322,2025-10-27,Q4-2025,Đà Nẵng,Shopee Mall,SP02-PhoThong-SizeL,ĐINH  bảo   khoa  ,66,1, 350.000 VNĐ ,0,350000,224000,32000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1103,2025-07-26,Q3-2025,Đà Nẵng,cua hang,SP03-MoiRaMat-SizeL,  vũ   khánh  LINH ,95,2,520.000đ,20000,1020000,572000,48000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1382,14/10/2025,Q4-2025,DN,Website Chính thức,SP02-PhoThong-SizeL, Ngô   PHƯƠNG  Vy ,36,1, 350.000 VNĐ ,0,350000,224000,18000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1375,03-04-2025,Q1-2025,HN,web,SP03-MoiRaMat-SizeM, Phan   MAI  Bình ,94,2,"520,000 VND",50000,990000,572000,118000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+SHOP05-1162,18/06/2025,Q2-2025,Đà Nẵng,TikTok Shop,SP02-PhoThong-SizeM, Hoàng   ANH  Tuấn ,219,4,"350,000 VND",0,1400000,896000,191000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1061,01-10-2025,Q1-2025,Hải Phòng,web,SP01-ChuLuc-SizeL,PHẠM  mai   đạt  ,48,1,680.000 đ,20000,660000,394000,62000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1090,05/06/2025,Q2-2025,HN,Shopee,SP02-PhoThong-SizeM,VÕ  phương   trang  ,44,1,"350,000 VND",0,350000,224000,34000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1009,09-14-2025,Q3-2025,HCM,TikTok Shop,SP01-ChuLuc-SizeM, Hoàng   ANH  Vy ,184,4,680.000đ,0,2720000,1578000,357000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1194,17/02/2025,Q1-2025,HN,TikTok Shop,SP02-PhoThong-TieuChuan,  TRỊNH THỊ   DŨNG ,94,3,"350,000 VND",0,1050000,672000,115000,4.2,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+SHOP05-1301,01-25-2025,Q1-2025,HN,cua hang,SP01-ChuLuc-SizeL,  vũ   đức  LONG ,73,2,"680,000 VND",0,1360000,789000,96000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+SHOP05-1038,2025-02-25,Q1-2025,DN,Cửa hàng Flagship,SP02-PhoThong-TieuChuan,  nguyễn   hoàng  QUÂN ,76,2,350.000đ,20000,680000,448000,48000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+SHOP05-1161,2025-05-28,Q2-2025,HN,Shopee Mall,SP01-ChuLuc-TieuChuan,TRỊNH  bảo   hà  ,59,1,"680,000 VND",0,680000,394000,58000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+SHOP05-1200, 09/08/2025 ,Q3-2025,TP.HCM,Website Chính thức,SP04-PhuKienCombo-TieuChuan,  PHẠM QUỐC   THẢO ,102,2,"190,000 VND",0,380000,182000,46000,4.8,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1177, 2025-09-22 ,Q3-2025,HN,Shopee Mall,SP01-ChuLuc-SizeM,  ngô   ngọc  CHI ,217,3,680000,0,2040000,1183000,116000,4.6,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1349,2025-01-10,Q1-2025,Hải Phòng,Cửa hàng Flagship,SP01-ChuLuc-SizeL,DƯƠNG  gia   lan  ,243,4,680.000 đ,0,2720000,1578000,235000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+SHOP05-1223, 2025-07-13 ,Q3-2025,Cần Thơ,TikTok Shop,SP03-MoiRaMat-SizeL, Vũ   NGỌC  Đạt ,224,4,520000,20000,2060000,1144000,205000,4.7,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi

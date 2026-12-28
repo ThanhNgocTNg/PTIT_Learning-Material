@@ -1,0 +1,61 @@
+﻿ticket_id,customer_name,customer_tier,subject,department,severity_level,sentiment_ground_truth,timestamp
+TCK-MVP-001,Phan Thị Em,Enterprise,Mạng chập chờn không vào được phần mềm,Kỹ thuật,Cao,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-002,Đặng Quốc Hải,Standard,Hỏi hóa đơn giá trị gia tăng tháng trước chưa nhận được qua email,Kế toán,Trung bình,Trung lập,2024-10-25 09:30:00
+TCK-MVP-003,Đặng Xuân Sơn,SME,Muốn nâng cấp gói dung lượng lưu trữ đám mây cho công ty,Kinh doanh,Cao,Tích cực,2024-10-25 09:30:00
+TCK-MVP-004,Huỳnh Thanh Khoa,Enterprise,Tài khoản nhân viên bị khóa do nhập sai mật khẩu 5 lần,Kỹ thuật,Khẩn cấp,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-005,Huỳnh Quốc Linh,SME,Tư vấn thời gian bảo hành thiết bị định vị trên xe tải,Hỗ trợ khách hàng,Thấp,Trung lập,2024-10-25 09:30:00
+TCK-MVP-006,Hồ Minh Hải,Standard,Mạng chập chờn không vào được phần mềm,Kỹ thuật,Cao,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-007,Phạm Anh Em,Standard,Hỏi hóa đơn giá trị gia tăng tháng trước chưa nhận được qua email,Kế toán,Trung bình,Trung lập,2024-10-25 09:30:00
+TCK-MVP-008,Đặng Văn Hải,SME,Muốn nâng cấp gói dung lượng lưu trữ đám mây cho công ty,Kinh doanh,Cao,Tích cực,2024-10-25 09:30:00
+TCK-MVP-009,Võ Hoàng Cường,Standard,Tài khoản nhân viên bị khóa do nhập sai mật khẩu 5 lần,Kỹ thuật,Khẩn cấp,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-010,Phạm Đức Quân,Standard,Tư vấn thời gian bảo hành thiết bị định vị trên xe tải,Hỗ trợ khách hàng,Thấp,Trung lập,2024-10-25 09:30:00
+TCK-MVP-011,Hồ Ngọc Linh,Standard,Mạng chập chờn không vào được phần mềm,Kỹ thuật,Cao,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-012,Dương Thị Quân,SME,Hỏi hóa đơn giá trị gia tăng tháng trước chưa nhận được qua email,Kế toán,Trung bình,Trung lập,2024-10-25 09:30:00
+TCK-MVP-013,Nguyễn Quốc Vinh,Enterprise,Muốn nâng cấp gói dung lượng lưu trữ đám mây cho công ty,Kinh doanh,Cao,Tích cực,2024-10-25 09:30:00
+TCK-MVP-014,Phan Thanh Hương,Standard,Tài khoản nhân viên bị khóa do nhập sai mật khẩu 5 lần,Kỹ thuật,Khẩn cấp,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-015,Phạm Văn Dũng,SME,Tư vấn thời gian bảo hành thiết bị định vị trên xe tải,Hỗ trợ khách hàng,Thấp,Trung lập,2024-10-25 09:30:00
+TCK-MVP-016,Phạm Đức Nam,Standard,Mạng chập chờn không vào được phần mềm,Kỹ thuật,Cao,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-017,Nguyễn Thị Phúc,Standard,Hỏi hóa đơn giá trị gia tăng tháng trước chưa nhận được qua email,Kế toán,Trung bình,Trung lập,2024-10-25 09:30:00
+TCK-MVP-018,Vũ Gia Khoa,Standard,Muốn nâng cấp gói dung lượng lưu trữ đám mây cho công ty,Kinh doanh,Cao,Tích cực,2024-10-25 09:30:00
+TCK-MVP-019,Trần Xuân Cường,Enterprise,Tài khoản nhân viên bị khóa do nhập sai mật khẩu 5 lần,Kỹ thuật,Khẩn cấp,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-020,Vũ Minh Khoa,SME,Tư vấn thời gian bảo hành thiết bị định vị trên xe tải,Hỗ trợ khách hàng,Thấp,Trung lập,2024-10-25 09:30:00
+TCK-MVP-021,Phan Anh Quân,SME,Mạng chập chờn không vào được phần mềm,Kỹ thuật,Cao,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-022,Phan Bảo Khoa,Standard,Hỏi hóa đơn giá trị gia tăng tháng trước chưa nhận được qua email,Kế toán,Trung bình,Trung lập,2024-10-25 09:30:00
+TCK-MVP-023,Phạm Hồng Bình,Standard,Muốn nâng cấp gói dung lượng lưu trữ đám mây cho công ty,Kinh doanh,Cao,Tích cực,2024-10-25 09:30:00
+TCK-MVP-024,Võ Thị Bình,Enterprise,Tài khoản nhân viên bị khóa do nhập sai mật khẩu 5 lần,Kỹ thuật,Khẩn cấp,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-025,Ngô Anh Hải,Enterprise,Tư vấn thời gian bảo hành thiết bị định vị trên xe tải,Hỗ trợ khách hàng,Thấp,Trung lập,2024-10-25 09:30:00
+TCK-MVP-026,Lê Hồng Vinh,Enterprise,Mạng chập chờn không vào được phần mềm,Kỹ thuật,Cao,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-027,Phạm Quốc An,SME,Hỏi hóa đơn giá trị gia tăng tháng trước chưa nhận được qua email,Kế toán,Trung bình,Trung lập,2024-10-25 09:30:00
+TCK-MVP-028,Lê Xuân An,Enterprise,Muốn nâng cấp gói dung lượng lưu trữ đám mây cho công ty,Kinh doanh,Cao,Tích cực,2024-10-25 09:30:00
+TCK-MVP-029,Đặng Bảo Giang,Enterprise,Tài khoản nhân viên bị khóa do nhập sai mật khẩu 5 lần,Kỹ thuật,Khẩn cấp,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-030,Hoàng Hoàng Vinh,SME,Tư vấn thời gian bảo hành thiết bị định vị trên xe tải,Hỗ trợ khách hàng,Thấp,Trung lập,2024-10-25 09:30:00
+TCK-MVP-031,Ngô Thị Phúc,Standard,Mạng chập chờn không vào được phần mềm,Kỹ thuật,Cao,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-032,Trần Ngọc Cường,Standard,Hỏi hóa đơn giá trị gia tăng tháng trước chưa nhận được qua email,Kế toán,Trung bình,Trung lập,2024-10-25 09:30:00
+TCK-MVP-033,Trần Minh Linh,Enterprise,Muốn nâng cấp gói dung lượng lưu trữ đám mây cho công ty,Kinh doanh,Cao,Tích cực,2024-10-25 09:30:00
+TCK-MVP-034,Phạm Thành Hải,SME,Tài khoản nhân viên bị khóa do nhập sai mật khẩu 5 lần,Kỹ thuật,Khẩn cấp,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-035,Bùi Hồng Vinh,SME,Tư vấn thời gian bảo hành thiết bị định vị trên xe tải,Hỗ trợ khách hàng,Thấp,Trung lập,2024-10-25 09:30:00
+TCK-MVP-036,Hoàng Văn Hải,SME,Mạng chập chờn không vào được phần mềm,Kỹ thuật,Cao,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-037,Phan Thị Quân,Enterprise,Hỏi hóa đơn giá trị gia tăng tháng trước chưa nhận được qua email,Kế toán,Trung bình,Trung lập,2024-10-25 09:30:00
+TCK-MVP-038,Lý Gia Dũng,SME,Muốn nâng cấp gói dung lượng lưu trữ đám mây cho công ty,Kinh doanh,Cao,Tích cực,2024-10-25 09:30:00
+TCK-MVP-039,Phạm Minh Vinh,SME,Tài khoản nhân viên bị khóa do nhập sai mật khẩu 5 lần,Kỹ thuật,Khẩn cấp,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-040,Trần Thị Minh,SME,Tư vấn thời gian bảo hành thiết bị định vị trên xe tải,Hỗ trợ khách hàng,Thấp,Trung lập,2024-10-25 09:30:00
+TCK-MVP-041,Phạm Thành Cường,SME,Mạng chập chờn không vào được phần mềm,Kỹ thuật,Cao,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-042,Phạm Minh Em,Standard,Hỏi hóa đơn giá trị gia tăng tháng trước chưa nhận được qua email,Kế toán,Trung bình,Trung lập,2024-10-25 09:30:00
+TCK-MVP-043,Phạm Gia Linh,Enterprise,Muốn nâng cấp gói dung lượng lưu trữ đám mây cho công ty,Kinh doanh,Cao,Tích cực,2024-10-25 09:30:00
+TCK-MVP-044,Hoàng Hồng Sơn,Standard,Tài khoản nhân viên bị khóa do nhập sai mật khẩu 5 lần,Kỹ thuật,Khẩn cấp,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-045,Nguyễn Đức Tùng,Standard,Tư vấn thời gian bảo hành thiết bị định vị trên xe tải,Hỗ trợ khách hàng,Thấp,Trung lập,2024-10-25 09:30:00
+TCK-MVP-046,Lê Hồng Cường,Enterprise,Mạng chập chờn không vào được phần mềm,Kỹ thuật,Cao,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-047,Hoàng Thành Vinh,SME,Hỏi hóa đơn giá trị gia tăng tháng trước chưa nhận được qua email,Kế toán,Trung bình,Trung lập,2024-10-25 09:30:00
+TCK-MVP-048,Đặng Thanh Em,SME,Muốn nâng cấp gói dung lượng lưu trữ đám mây cho công ty,Kinh doanh,Cao,Tích cực,2024-10-25 09:30:00
+TCK-MVP-049,Lê Xuân Hải,SME,Tài khoản nhân viên bị khóa do nhập sai mật khẩu 5 lần,Kỹ thuật,Khẩn cấp,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-050,Lý Thành Tùng,SME,Tư vấn thời gian bảo hành thiết bị định vị trên xe tải,Hỗ trợ khách hàng,Thấp,Trung lập,2024-10-25 09:30:00
+TCK-MVP-051,Lý Quốc Linh,SME,Mạng chập chờn không vào được phần mềm,Kỹ thuật,Cao,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-052,Phan Gia Cường,Enterprise,Hỏi hóa đơn giá trị gia tăng tháng trước chưa nhận được qua email,Kế toán,Trung bình,Trung lập,2024-10-25 09:30:00
+TCK-MVP-053,Lê Văn Thảo,SME,Muốn nâng cấp gói dung lượng lưu trữ đám mây cho công ty,Kinh doanh,Cao,Tích cực,2024-10-25 09:30:00
+TCK-MVP-054,Phạm Bảo Phúc,Enterprise,Tài khoản nhân viên bị khóa do nhập sai mật khẩu 5 lần,Kỹ thuật,Khẩn cấp,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-055,Đặng Đức Hương,Standard,Tư vấn thời gian bảo hành thiết bị định vị trên xe tải,Hỗ trợ khách hàng,Thấp,Trung lập,2024-10-25 09:30:00
+TCK-MVP-056,Hoàng Thị Nam,SME,Mạng chập chờn không vào được phần mềm,Kỹ thuật,Cao,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-057,Trần Thị Hương,Enterprise,Hỏi hóa đơn giá trị gia tăng tháng trước chưa nhận được qua email,Kế toán,Trung bình,Trung lập,2024-10-25 09:30:00
+TCK-MVP-058,Bùi Minh Minh,Enterprise,Muốn nâng cấp gói dung lượng lưu trữ đám mây cho công ty,Kinh doanh,Cao,Tích cực,2024-10-25 09:30:00
+TCK-MVP-059,Ngô Gia Quân,Standard,Tài khoản nhân viên bị khóa do nhập sai mật khẩu 5 lần,Kỹ thuật,Khẩn cấp,Tiêu cực,2024-10-25 09:30:00
+TCK-MVP-060,Huỳnh Quốc Cường,SME,Tư vấn thời gian bảo hành thiết bị định vị trên xe tải,Hỗ trợ khách hàng,Thấp,Trung lập,2024-10-25 09:30:00

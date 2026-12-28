@@ -1,0 +1,71 @@
+﻿prospect_id,enterprise_name,sector,employee_count,annual_it_security_budget_vnd,soc_maturity_level,decree_13_compliance_status,key_contact_name,key_contact_role,phone,target_deal_size_vnd
+BD-PR-001,Công ty Chứng khoán Tân Á 1,Công ty Chứng khoán,2241,3359000000,Cấp 2 (SOC cơ bản),Chưa triển khai,Dương Thanh Phúc,Trưởng phòng An toàn Thông tin,0981412092,1511550000
+BD-PR-002,Sàn Thương mại Điện tử Quốc Tế 2,Sàn Thương mại Điện tử,578,1510000000,Cấp 4 (SOC nội bộ),Đang lập báo cáo,Lê Thị Em,Giám đốc Khối CNTT,0974470657,679500000
+BD-PR-003,Công ty Bảo hiểm Quốc Tế 3,Công ty Bảo hiểm,2128,1726000000,Cấp 4 (SOC nội bộ),Đã hoàn tất nộp hồ sơ,Phạm Anh Sơn,Giám đốc Khối CNTT,0902930810,776700000
+BD-PR-004,Ngân hàng TMCP Sài Gòn 4,Ngân hàng TMCP,3628,1705000000,Cấp 1 (Chưa có SOC),Đã hoàn tất nộp hồ sơ,Huỳnh Ngọc Hương,Trưởng phòng An toàn Thông tin,0988153291,767250000
+BD-PR-005,Sàn Thương mại Điện tử Tân Á 5,Sàn Thương mại Điện tử,1099,1959000000,Cấp 2 (SOC cơ bản),Đã hoàn tất nộp hồ sơ,Huỳnh Bảo Quân,Trưởng phòng An toàn Thông tin,0978206700,881550000
+BD-PR-006,Sàn Thương mại Điện tử Sài Gòn 6,Sàn Thương mại Điện tử,168,3186000000,Cấp 2 (SOC cơ bản),Đã hoàn tất nộp hồ sơ,Phan Hồng Cường,Trưởng phòng An toàn Thông tin,0986469119,1433700000
+BD-PR-007,Công ty Chứng khoán Sài Gòn 7,Công ty Chứng khoán,2024,766000000,Cấp 3 (SOC thuê ngoài),Đang lập báo cáo,Lý Hoàng Minh,Phó TGĐ Rủi ro,0932916496,344700000
+BD-PR-008,Bệnh viện Đa khoa Quốc tế Thịnh Vượng 8,Bệnh viện Đa khoa Quốc tế,1591,2175000000,Cấp 2 (SOC cơ bản),Chưa triển khai,Đặng Gia Yên,Trưởng phòng An toàn Thông tin,0982977390,978750000
+BD-PR-009,Công ty Chứng khoán Sài Gòn 9,Công ty Chứng khoán,1400,779000000,Cấp 2 (SOC cơ bản),Đang lập báo cáo,Đỗ Ngọc Em,Phó TGĐ Rủi ro,0933313029,350550000
+BD-PR-010,Công ty Bảo hiểm Đông Dương 10,Công ty Bảo hiểm,1721,2032000000,Cấp 2 (SOC cơ bản),Chưa triển khai,Lý Bảo Vinh,Trưởng phòng An toàn Thông tin,0933799538,914400000
+BD-PR-011,Sàn Thương mại Điện tử Sài Gòn 11,Sàn Thương mại Điện tử,1333,874000000,Cấp 2 (SOC cơ bản),Đã hoàn tất nộp hồ sơ,Bùi Thành Sơn,Giám đốc Khối CNTT,0909130388,393300000
+BD-PR-012,Công ty Chứng khoán Tân Á 12,Công ty Chứng khoán,949,1872000000,Cấp 4 (SOC nội bộ),Chưa triển khai,Ngô Bảo Thảo,Phó TGĐ Rủi ro,0973806047,842400000
+BD-PR-013,Ngân hàng TMCP Á Châu 13,Ngân hàng TMCP,2465,426000000,Cấp 2 (SOC cơ bản),Chưa triển khai,Đặng Văn Khoa,Giám đốc Khối CNTT,0918672579,191700000
+BD-PR-014,Công ty Bảo hiểm Quốc Tế 14,Công ty Bảo hiểm,3191,3464000000,Cấp 4 (SOC nội bộ),Chưa triển khai,Phạm Gia Dũng,Giám đốc Khối CNTT,0931698108,1558800000
+BD-PR-015,Tập đoàn Bất động sản Quốc Tế 15,Tập đoàn Bất động sản,1957,2537000000,Cấp 2 (SOC cơ bản),Đã hoàn tất nộp hồ sơ,Ngô Thị Hương,Phó TGĐ Rủi ro,0986848151,1141650000
+BD-PR-016,Ngân hàng TMCP Đông Dương 16,Ngân hàng TMCP,1948,780000000,Cấp 2 (SOC cơ bản),Đang lập báo cáo,Phan Xuân Yên,Phó TGĐ Rủi ro,0913335975,351000000
+BD-PR-017,Công ty Chứng khoán Sài Gòn 17,Công ty Chứng khoán,3482,1147000000,Cấp 1 (Chưa có SOC),Chưa triển khai,Đỗ Hoàng Khoa,Trưởng phòng An toàn Thông tin,0985909595,516150000
+BD-PR-018,Bệnh viện Đa khoa Quốc tế Thịnh Vượng 18,Bệnh viện Đa khoa Quốc tế,2495,1395000000,Cấp 1 (Chưa có SOC),Đang lập báo cáo,Hoàng Xuân Quân,Trưởng phòng An toàn Thông tin,0883226183,627750000
+BD-PR-019,Công ty Chứng khoán Tân Á 19,Công ty Chứng khoán,749,3213000000,Cấp 3 (SOC thuê ngoài),Đã hoàn tất nộp hồ sơ,Vũ Xuân Phúc,Giám đốc Khối CNTT,0887949543,1445850000
+BD-PR-020,Sàn Thương mại Điện tử Đông Dương 20,Sàn Thương mại Điện tử,2001,609000000,Cấp 1 (Chưa có SOC),Đang lập báo cáo,Hồ Hoàng Khoa,Phó TGĐ Rủi ro,0976491002,274050000
+BD-PR-021,Công ty Bảo hiểm An Bình 21,Công ty Bảo hiểm,160,3470000000,Cấp 1 (Chưa có SOC),Đã hoàn tất nộp hồ sơ,Dương Bảo Nam,Phó TGĐ Rủi ro,0918208215,1561500000
+BD-PR-022,Công ty Chứng khoán Sài Gòn 22,Công ty Chứng khoán,2176,1399000000,Cấp 3 (SOC thuê ngoài),Đã hoàn tất nộp hồ sơ,Đặng Thanh Vinh,Phó TGĐ Rủi ro,0866766993,629550000
+BD-PR-023,Tập đoàn Bất động sản Thịnh Vượng 23,Tập đoàn Bất động sản,3272,498000000,Cấp 1 (Chưa có SOC),Đã hoàn tất nộp hồ sơ,Phạm Bảo Sơn,Trưởng phòng An toàn Thông tin,0978659103,224100000
+BD-PR-024,Ngân hàng TMCP Thịnh Vượng 24,Ngân hàng TMCP,1902,1128000000,Cấp 2 (SOC cơ bản),Chưa triển khai,Đặng Đức Khoa,Giám đốc Khối CNTT,0982382787,507600000
+BD-PR-025,Bệnh viện Đa khoa Quốc tế Đông Dương 25,Bệnh viện Đa khoa Quốc tế,2871,2957000000,Cấp 2 (SOC cơ bản),Chưa triển khai,Trần Quốc Linh,Trưởng phòng An toàn Thông tin,0972530068,1330650000
+BD-PR-026,Tập đoàn Bất động sản Sài Gòn 26,Tập đoàn Bất động sản,539,304000000,Cấp 2 (SOC cơ bản),Đã hoàn tất nộp hồ sơ,Lý Thị Em,Phó TGĐ Rủi ro,0901135267,136800000
+BD-PR-027,Tập đoàn Bất động sản Á Châu 27,Tập đoàn Bất động sản,1557,793000000,Cấp 4 (SOC nội bộ),Đang lập báo cáo,Hoàng Anh Cường,CISO,0882718442,356850000
+BD-PR-028,Ngân hàng TMCP Đông Dương 28,Ngân hàng TMCP,1433,1805000000,Cấp 3 (SOC thuê ngoài),Chưa triển khai,Hoàng Quốc Em,Trưởng phòng An toàn Thông tin,0909900451,812250000
+BD-PR-029,Công ty Bảo hiểm Đông Dương 29,Công ty Bảo hiểm,184,2799000000,Cấp 2 (SOC cơ bản),Chưa triển khai,Dương Thanh Hải,Trưởng phòng An toàn Thông tin,0978421969,1259550000
+BD-PR-030,Công ty Chứng khoán Quốc Tế 30,Công ty Chứng khoán,505,711000000,Cấp 2 (SOC cơ bản),Đang lập báo cáo,Phạm Gia Phúc,Giám đốc Khối CNTT,0863345961,319950000
+BD-PR-031,Công ty Chứng khoán An Bình 31,Công ty Chứng khoán,1284,2940000000,Cấp 1 (Chưa có SOC),Chưa triển khai,Vũ Hoàng Linh,CISO,0866060836,1323000000
+BD-PR-032,Công ty Chứng khoán An Bình 32,Công ty Chứng khoán,2270,2785000000,Cấp 2 (SOC cơ bản),Đã hoàn tất nộp hồ sơ,Hồ Hồng Bình,Phó TGĐ Rủi ro,0972891524,1253250000
+BD-PR-033,Công ty Chứng khoán Á Châu 33,Công ty Chứng khoán,2196,2913000000,Cấp 1 (Chưa có SOC),Đang lập báo cáo,Nguyễn Thanh Minh,Phó TGĐ Rủi ro,0983898604,1310850000
+BD-PR-034,Sàn Thương mại Điện tử Á Châu 34,Sàn Thương mại Điện tử,3305,598000000,Cấp 1 (Chưa có SOC),Đã hoàn tất nộp hồ sơ,Lê Văn Khoa,CISO,0867676912,269100000
+BD-PR-035,Công ty Bảo hiểm Thịnh Vượng 35,Công ty Bảo hiểm,1323,2874000000,Cấp 4 (SOC nội bộ),Chưa triển khai,Ngô Ngọc Phúc,Trưởng phòng An toàn Thông tin,0982402526,1293300000
+BD-PR-036,Bệnh viện Đa khoa Quốc tế Tân Á 36,Bệnh viện Đa khoa Quốc tế,473,2394000000,Cấp 2 (SOC cơ bản),Chưa triển khai,Hoàng Hoàng Minh,CISO,0988339797,1077300000
+BD-PR-037,Tập đoàn Bất động sản Thịnh Vượng 37,Tập đoàn Bất động sản,3617,1277000000,Cấp 1 (Chưa có SOC),Đang lập báo cáo,Vũ Thị Quân,CISO,0983946849,574650000
+BD-PR-038,Ngân hàng TMCP Quốc Tế 38,Ngân hàng TMCP,201,3199000000,Cấp 2 (SOC cơ bản),Chưa triển khai,Nguyễn Đức Thảo,Giám đốc Khối CNTT,0917238933,1439550000
+BD-PR-039,Công ty Chứng khoán Quốc Tế 39,Công ty Chứng khoán,3221,3499000000,Cấp 3 (SOC thuê ngoài),Đang lập báo cáo,Phạm Xuân An,Giám đốc Khối CNTT,0932071594,1574550000
+BD-PR-040,Bệnh viện Đa khoa Quốc tế Quốc Tế 40,Bệnh viện Đa khoa Quốc tế,3067,2661000000,Cấp 1 (Chưa có SOC),Đã hoàn tất nộp hồ sơ,Lý Anh Tùng,Phó TGĐ Rủi ro,0863799805,1197450000
+BD-PR-041,Bệnh viện Đa khoa Quốc tế Thịnh Vượng 41,Bệnh viện Đa khoa Quốc tế,794,1344000000,Cấp 1 (Chưa có SOC),Đã hoàn tất nộp hồ sơ,Phạm Minh Tùng,CISO,0911771442,604800000
+BD-PR-042,Sàn Thương mại Điện tử Sài Gòn 42,Sàn Thương mại Điện tử,1640,1868000000,Cấp 2 (SOC cơ bản),Chưa triển khai,Huỳnh Thành Bình,Phó TGĐ Rủi ro,0916398941,840600000
+BD-PR-043,Công ty Chứng khoán Sài Gòn 43,Công ty Chứng khoán,1854,3250000000,Cấp 3 (SOC thuê ngoài),Đang lập báo cáo,Võ Thành Cường,CISO,0931883692,1462500000
+BD-PR-044,Công ty Chứng khoán An Bình 44,Công ty Chứng khoán,1064,2412000000,Cấp 1 (Chưa có SOC),Đang lập báo cáo,Hồ Thị Sơn,Giám đốc Khối CNTT,0982449308,1085400000
+BD-PR-045,Công ty Bảo hiểm An Bình 45,Công ty Bảo hiểm,2020,332000000,Cấp 3 (SOC thuê ngoài),Đang lập báo cáo,Phan Hồng Yên,Trưởng phòng An toàn Thông tin,0977178606,149400000
+BD-PR-046,Công ty Bảo hiểm Tân Á 46,Công ty Bảo hiểm,2170,3464000000,Cấp 2 (SOC cơ bản),Đã hoàn tất nộp hồ sơ,Vũ Đức An,Trưởng phòng An toàn Thông tin,0936812025,1558800000
+BD-PR-047,Tập đoàn Bất động sản An Bình 47,Tập đoàn Bất động sản,3588,3140000000,Cấp 1 (Chưa có SOC),Chưa triển khai,Bùi Văn Phúc,Giám đốc Khối CNTT,0904442590,1413000000
+BD-PR-048,Công ty Bảo hiểm Thịnh Vượng 48,Công ty Bảo hiểm,1125,2019000000,Cấp 4 (SOC nội bộ),Đã hoàn tất nộp hồ sơ,Trần Đức Khoa,Trưởng phòng An toàn Thông tin,0869720112,908550000
+BD-PR-049,Sàn Thương mại Điện tử Sài Gòn 49,Sàn Thương mại Điện tử,3020,1825000000,Cấp 4 (SOC nội bộ),Đã hoàn tất nộp hồ sơ,Lê Gia Dũng,Phó TGĐ Rủi ro,0902044933,821250000
+BD-PR-050,Sàn Thương mại Điện tử An Bình 50,Sàn Thương mại Điện tử,2863,835000000,Cấp 2 (SOC cơ bản),Đang lập báo cáo,Đặng Hồng Minh,Giám đốc Khối CNTT,0988596016,375750000
+BD-PR-051,Bệnh viện Đa khoa Quốc tế Thịnh Vượng 51,Bệnh viện Đa khoa Quốc tế,1106,605000000,Cấp 2 (SOC cơ bản),Đã hoàn tất nộp hồ sơ,Hoàng Xuân Yên,CISO,0918542478,272250000
+BD-PR-052,Sàn Thương mại Điện tử Tân Á 52,Sàn Thương mại Điện tử,1436,1965000000,Cấp 1 (Chưa có SOC),Đang lập báo cáo,Đỗ Xuân Hải,Phó TGĐ Rủi ro,0983011815,884250000
+BD-PR-053,Ngân hàng TMCP Á Châu 53,Ngân hàng TMCP,795,3110000000,Cấp 3 (SOC thuê ngoài),Đã hoàn tất nộp hồ sơ,Trần Minh Minh,Trưởng phòng An toàn Thông tin,0987647878,1399500000
+BD-PR-054,Công ty Bảo hiểm Thịnh Vượng 54,Công ty Bảo hiểm,350,3073000000,Cấp 3 (SOC thuê ngoài),Đang lập báo cáo,Võ Thành Giang,Phó TGĐ Rủi ro,0935191831,1382850000
+BD-PR-055,Ngân hàng TMCP An Bình 55,Ngân hàng TMCP,2042,717000000,Cấp 2 (SOC cơ bản),Đã hoàn tất nộp hồ sơ,Phạm Văn Bình,Trưởng phòng An toàn Thông tin,0917720647,322650000
+BD-PR-056,Bệnh viện Đa khoa Quốc tế Thịnh Vượng 56,Bệnh viện Đa khoa Quốc tế,2961,2881000000,Cấp 1 (Chưa có SOC),Đã hoàn tất nộp hồ sơ,Võ Thành Cường,Trưởng phòng An toàn Thông tin,0888439543,1296450000
+BD-PR-057,Công ty Chứng khoán Á Châu 57,Công ty Chứng khoán,526,1658000000,Cấp 1 (Chưa có SOC),Chưa triển khai,Trần Anh Bình,Phó TGĐ Rủi ro,0867626978,746100000
+BD-PR-058,Sàn Thương mại Điện tử Á Châu 58,Sàn Thương mại Điện tử,270,1867000000,Cấp 4 (SOC nội bộ),Đang lập báo cáo,Huỳnh Thanh Hải,Giám đốc Khối CNTT,0973493621,840150000
+BD-PR-059,Ngân hàng TMCP Sài Gòn 59,Ngân hàng TMCP,2665,2836000000,Cấp 2 (SOC cơ bản),Đang lập báo cáo,Đặng Anh Quân,CISO,0905693862,1276200000
+BD-PR-060,Sàn Thương mại Điện tử An Bình 60,Sàn Thương mại Điện tử,712,2017000000,Cấp 2 (SOC cơ bản),Đã hoàn tất nộp hồ sơ,Vũ Bảo Vinh,Phó TGĐ Rủi ro,0867024901,907650000
+BD-PR-061,Sàn Thương mại Điện tử Quốc Tế 61,Sàn Thương mại Điện tử,2380,3500000000,Cấp 4 (SOC nội bộ),Đang lập báo cáo,Đỗ Gia Tùng,Giám đốc Khối CNTT,0911437264,1575000000
+BD-PR-062,Bệnh viện Đa khoa Quốc tế Sài Gòn 62,Bệnh viện Đa khoa Quốc tế,2595,1197000000,Cấp 1 (Chưa có SOC),Đang lập báo cáo,Võ Văn Thảo,Trưởng phòng An toàn Thông tin,0912679975,538650000
+BD-PR-063,Công ty Chứng khoán Sài Gòn 63,Công ty Chứng khoán,2840,1287000000,Cấp 3 (SOC thuê ngoài),Đang lập báo cáo,Trần Xuân Hương,Giám đốc Khối CNTT,0863914404,579150000
+BD-PR-064,Công ty Chứng khoán Đông Dương 64,Công ty Chứng khoán,1118,2726000000,Cấp 3 (SOC thuê ngoài),Chưa triển khai,Đỗ Gia An,Giám đốc Khối CNTT,0933384080,1226700000
+BD-PR-065,Công ty Bảo hiểm Thịnh Vượng 65,Công ty Bảo hiểm,921,2316000000,Cấp 3 (SOC thuê ngoài),Đã hoàn tất nộp hồ sơ,Huỳnh Anh Bình,Trưởng phòng An toàn Thông tin,0934671004,1042200000
+BD-PR-066,Ngân hàng TMCP An Bình 66,Ngân hàng TMCP,2306,2257000000,Cấp 1 (Chưa có SOC),Đã hoàn tất nộp hồ sơ,Bùi Gia Hải,Giám đốc Khối CNTT,0883977282,1015650000
+BD-PR-067,Bệnh viện Đa khoa Quốc tế An Bình 67,Bệnh viện Đa khoa Quốc tế,393,389000000,Cấp 2 (SOC cơ bản),Chưa triển khai,Hoàng Xuân Dũng,Giám đốc Khối CNTT,0907267813,175050000
+BD-PR-068,Tập đoàn Bất động sản Á Châu 68,Tập đoàn Bất động sản,2862,1920000000,Cấp 1 (Chưa có SOC),Đã hoàn tất nộp hồ sơ,Bùi Hồng Minh,Phó TGĐ Rủi ro,0869173859,864000000
+BD-PR-069,Tập đoàn Bất động sản An Bình 69,Tập đoàn Bất động sản,1449,1013000000,Cấp 3 (SOC thuê ngoài),Đã hoàn tất nộp hồ sơ,Vũ Bảo Yên,Phó TGĐ Rủi ro,0985941179,455850000
+BD-PR-070,Công ty Chứng khoán Thịnh Vượng 70,Công ty Chứng khoán,877,3285000000,Cấp 1 (Chưa có SOC),Đã hoàn tất nộp hồ sơ,Hồ Thành Yên,Giám đốc Khối CNTT,0864706007,1478250000

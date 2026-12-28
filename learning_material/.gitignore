@@ -30,7 +30,7 @@ reading-result/
 slide_result/
 scratch/
 .trash/
-output/
+# output/  <-- tracked in PTIT_Learning-Material repo
 lecture_deck_demo/
 .coverage
 .coverage.*

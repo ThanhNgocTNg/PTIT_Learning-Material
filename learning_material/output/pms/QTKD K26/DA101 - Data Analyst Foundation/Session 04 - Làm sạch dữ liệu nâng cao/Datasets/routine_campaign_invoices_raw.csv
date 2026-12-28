@@ -1,0 +1,381 @@
+﻿Invoice_ID,Invoice_Date_Raw,Quarter,Store_Region,Campaign_Name,SKU_Combo,Customer_Name_Raw,Promo_Code,Quantity,Unit_Price_VND,Discount_VND,Net_Revenue_VND,COGS_VND,Marketing_Cost_VND,Invoice_Rating_5,Order_Status,Invoice_Note
+ROUT04-1061,2025-08-18,Q3-2025,TP.HCM,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31, hồ   THU  Hùng ,MEMBER50K,1,599000,50000,549000,288000,74000,4.0,Hoàn thành,Khách mua combo công sở
+ROUT04-1076,06/01/2025,Q1-2025,Hà Nội,Flash Sale Ngày Đôi,RT01-AoSoMiLinen-Trang-L,  VÕ QUỐC   TRANG ,MEMBER50K,1,499000,80000,419000,235000,51000,4.7,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1209,02/08/2025,Q3-2025,Cần Thơ,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L,LÊ  văn   long  ,DOUBLE15,2,499000,80000,918000,469000,74000,3.8,hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1341,12-21-2025,Q4-2025,Hải Phòng,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31,  Nguyễn   Thị  TUẤN ,NONE,3,599000,0,1797000,863000,124000,4.1,Hoàn trả,Khách mua combo công sở
+ROUT04-1083,2025-08-11,Q3-2025,Cần Thơ,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31,  LÝ VĂN   LONG ,DOUBLE15,3,599000,30000,1767000,863000,186000,4.9,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1347,13/05/2025,Q2-2025,Cần Thơ,Flash Sale Ngày Đôi,RT03-AoPoloPique-XanhNavy-M,  HOÀNG MINH   LONG ,RT10OFF,1,399000,50000,349000,184000,42000,3.8,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1107,08/01/2025,Q1-2025,TP.HCM,Flash Sale Ngày Đôi,RT01-AoSoMiLinen-Trang-L,PHẠM  ngọc   vy  ,MEMBER50K,3,499000,50000,1447000,704000,125000,4.7,hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1281,2025-04-28,Q2-2025,Đà Nẵng,Xả kho Cuối mùa,RT02-QuanTaySlim-Den-31,  Trần   Ngọc  YẾN ,RT10OFF,3,599000,80000,1717000,863000,199000,4.1,Hoàn thành,Khách mua combo công sở
+ROUT04-1050,14/11/2025,Q4-2025,Hà Nội,Xả kho Cuối mùa,RT04-QuanJeanStraight-Xanh-32, lê   ANH  Dũng ,MEMBER50K,3,649000,30000,1917000,954000,121000,4.6,hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1057,02-16-2025,Q1-2025,TP.HCM,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L,  Ngô   Gia  KHOA ,MEMBER50K,2,299000,50000,548000,269000,55000,4.6,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1207,2025-05-18,Q2-2025,Hải Phòng,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L, hồ   PHƯƠNG  Tùng ,NONE,2,299000,0,598000,269000,54000,4.8,hoàn thành,Khách mua combo công sở
+ROUT04-1171,09-04-2025,Q3-2025,Hà Nội,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L,  Phạm   Đức  GIANG ,NONE,1,299000,0,299000,135000,18000,3.8,Đã hủy,Khách mua combo công sở
+ROUT04-1068,22/03/2025,Q1-2025,Hải Phòng,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M,PHẠM  gia   huyền  ,NONE,1,399000,0,399000,184000,51000,4.1,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1241,2025-09-22,Q3-2025,Cần Thơ,Flash Sale Ngày Đôi,RT03-AoPoloPique-XanhNavy-M,PHAN  thu   tùng  ,NONE,1,399000,0,399000,184000,39000,4.3,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1154,01-01-2025,Q1-2025,Đà Nẵng,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32,  Đặng   Bảo  MAI ,MEMBER50K,1,649000,30000,619000,318000,64000,4.9,Đã hủy,Khách mua combo công sở
+ROUT04-1185,07/05/2025,Q2-2025,Hà Nội,Xả kho Cuối mùa,RT04-QuanJeanStraight-Xanh-32,  Đặng   Quốc  NAM ,RT10OFF,1,649000,80000,569000,318000,44000,4.9,Hoàn thành,Khách mua combo công sở
+ROUT04-1267,2025-01-27,Q1-2025,Hải Phòng,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L,NGÔ  anh   an  ,NONE,1,499000,0,499000,235000,40000,4.3,Hoàn trả,Xuất hóa đơn điện tử VAT
+ROUT04-1210,18/12/2025,Q4-2025,Cần Thơ,Xả kho Cuối mùa,RT04-QuanJeanStraight-Xanh-32,  Võ   Văn  TÙNG ,RT10OFF,1,649000,80000,569000,318000,35000,3.7,Hoàn thành,Khách mua combo công sở
+ROUT04-1202,2025-10-11,Q4-2025,Cần Thơ,Chiến dịch Xuân Hè 2025,RT02-QuanTaySlim-Den-31, đỗ   THỊ  Giang ,RT10OFF,1,599000,80000,519000,288000,51000,4.0,Đã hủy,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1278,2025-01-18,Q1-2025,Hải Phòng,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,HUỲNH  văn   phúc  ,DOUBLE15,3,299000,30000,867000,404000,72000,4.7,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1265,2025-03-03,Q1-2025,Cần Thơ,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L,  HỒ GIA   DŨNG ,DOUBLE15,3,299000,30000,867000,404000,95000,4.2,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1364,09/07/2025,Q3-2025,TP.HCM,Tri ân Hội viên Routine,RT01-AoSoMiLinen-Trang-L,  NGÔ NGỌC   HUYỀN ,NONE,2,499000,0,998000,469000,94000,4.0,Hoàn thành,Khách mua combo công sở
+ROUT04-1255,2025-03-17,Q1-2025,Hà Nội,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L, huỳnh   ANH  Châu ,MEMBER50K,1,299000,30000,269000,135000,27000,4.3,Đã hủy,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1175,2025-02-03,Q1-2025,Cần Thơ,Tri ân Hội viên Routine,RT01-AoSoMiLinen-Trang-L,LÝ  ngọc   vy  ,DOUBLE15,3,499000,30000,1467000,704000,144000,3.9,hoàn thành,Khách mua combo công sở
+ROUT04-1194,11-22-2025,Q4-2025,TP.HCM,Xả kho Cuối mùa,RT01-AoSoMiLinen-Trang-L,  Phạm   Quốc  LAN ,NONE,1,499000,0,499000,235000,31000,4.8,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1152,2025-01-08,Q1-2025,TP.HCM,Flash Sale Ngày Đôi,RT04-QuanJeanStraight-Xanh-32, đặng   THU  Trang ,NONE,1,649000,0,649000,318000,52000,3.9,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1295,01-23-2025,Q1-2025,Hải Phòng,Chiến dịch Xuân Hè 2025,RT05-AoThunBasic-Be-L,NGUYỄN  minh   linh  ,RT10OFF,2,299000,50000,548000,269000,56000,4.7,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1187,12-27-2025,Q4-2025,TP.HCM,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31,PHẠM  hải   thảo  ,MEMBER50K,3,599000,80000,1717000,863000,196000,4.5,Hoàn thành,Khách mua combo công sở
+ROUT04-1092,2025-10-24,Q4-2025,Cần Thơ,Flash Sale Ngày Đôi,RT04-QuanJeanStraight-Xanh-32,  VŨ ĐỨC   PHÚC ,RT10OFF,2,649000,50000,1248000,636000,85000,4.9,Hoàn thành,Khách mua combo công sở
+ROUT04-1055,2025-04-06,Q2-2025,Đà Nẵng,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M, trần   GIA  Hưng ,DOUBLE15,2,399000,50000,748000,367000,61000,3.8,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1111,03-28-2025,Q1-2025,Đà Nẵng,Flash Sale Ngày Đôi,RT03-AoPoloPique-XanhNavy-M,  Vũ   Văn  TUẤN ,DOUBLE15,3,399000,30000,1167000,551000,91000,4.5,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1223,2025-09-08,Q3-2025,Đà Nẵng,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L,  Bùi   Hải  TUẤN ,DOUBLE15,3,299000,50000,847000,404000,84000,4.7,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1292,10-02-2025,Q4-2025,Cần Thơ,Flash Sale Ngày Đôi,RT02-QuanTaySlim-Den-31,  Lê   Phương  PHÚC ,MEMBER50K,3,599000,50000,1747000,863000,233000,4.4,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1098,11-04-2025,Q4-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32,  Đỗ   Gia  QUÂN ,NONE,3,649000,0,1947000,954000,145000,4.1,Hoàn thành,Khách mua combo công sở
+ROUT04-1104,04/10/2025,Q4-2025,Đà Nẵng,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L,  Đặng   Gia  VY ,RT10OFF,2,499000,50000,948000,469000,109000,5.0,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1340,2025-10-28,Q4-2025,Hải Phòng,Flash Sale Ngày Đôi,RT03-AoPoloPique-XanhNavy-M,NGÔ  hoàng   ngân  ,MEMBER50K,1,399000,80000,319000,184000,20000,4.2,Hoàn thành,Khách mua combo công sở
+ROUT04-1151,03-07-2025,Q1-2025,TP.HCM,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L,  LÊ THU   GIANG ,DOUBLE15,3,299000,50000,847000,404000,57000,4.1,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1228,2025-02-23,Q1-2025,Đà Nẵng,Tri ân Hội viên Routine,RT01-AoSoMiLinen-Trang-L,  LÊ MINH   TRANG ,NONE,1,499000,0,499000,235000,63000,4.8,Hoàn trả,Hóa đơn đối soát sàn TMĐT
+ROUT04-1030,01-25-2025,Q1-2025,TP.HCM,Flash Sale Ngày Đôi,RT01-AoSoMiLinen-Trang-L,NGUYỄN  thanh   quân  ,MEMBER50K,3,499000,80000,1417000,704000,107000,4.3,hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1016,2025-04-12,Q2-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT02-QuanTaySlim-Den-31,TRẦN  bảo   tùng  ,RT10OFF,2,599000,30000,1168000,575000,97000,4.2,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1289,11-27-2025,Q4-2025,TP.HCM,Tri ân Hội viên Routine,RT01-AoSoMiLinen-Trang-L, lý   VĂN  Châu ,DOUBLE15,2,499000,30000,968000,469000,62000,3.8,Hoàn trả,Khách mua combo công sở
+ROUT04-1320,2025-11-01,Q4-2025,TP.HCM,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32, dương   VĂN  Long ,RT10OFF,1,649000,80000,569000,318000,54000,4.5,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1177,07/11/2025,Q4-2025,Đà Nẵng,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L, hoàng   BẢO  Bình ,MEMBER50K,3,299000,80000,817000,404000,103000,4.7,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1201,02-12-2025,Q1-2025,TP.HCM,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32, vũ   THU  Quân ,NONE,3,649000,0,1947000,954000,265000,4.9,hoàn thành,Khách mua combo công sở
+ROUT04-1293,11/07/2025,Q3-2025,Đà Nẵng,Xả kho Cuối mùa,RT02-QuanTaySlim-Den-31,  Đỗ   Gia  THẢO ,DOUBLE15,1,599000,50000,549000,288000,56000,4.1,Hoàn trả,Xuất hóa đơn điện tử VAT
+ROUT04-1203,07-14-2025,Q3-2025,Hà Nội,Tri ân Hội viên Routine,RT01-AoSoMiLinen-Trang-L,PHẠM  thanh   long  ,RT10OFF,3,499000,80000,1417000,704000,153000,4.5,hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1059,07-01-2025,Q3-2025,Hải Phòng,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32, hoàng   QUỐC  Huyền ,MEMBER50K,2,649000,80000,1218000,636000,107000,4.6,Hoàn thành,Khách mua combo công sở
+ROUT04-1245,2025-01-11,Q1-2025,Cần Thơ,Xả kho Cuối mùa,RT01-AoSoMiLinen-Trang-L, võ   PHƯƠNG  Linh ,NONE,2,499000,0,998000,469000,106000,4.1,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1208,06-03-2025,Q2-2025,Cần Thơ,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L,  Vũ   Quốc  VY ,RT10OFF,2,299000,50000,548000,269000,75000,4.0,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1178,02/01/2025,Q1-2025,Hà Nội,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M,  Đỗ   Minh  DŨNG ,RT10OFF,2,399000,80000,718000,367000,97000,4.7,Hoàn thành,Khách mua combo công sở
+ROUT04-1125,2025-02-06,Q1-2025,Cần Thơ,Flash Sale Ngày Đôi,RT01-AoSoMiLinen-Trang-L,  HOÀNG VĂN   LONG ,DOUBLE15,2,499000,50000,948000,469000,85000,4.1,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1160,05-27-2025,Q2-2025,TP.HCM,Xả kho Cuối mùa,RT01-AoSoMiLinen-Trang-L,  Đặng   Văn  HƯNG ,DOUBLE15,2,499000,50000,948000,469000,93000,3.8,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1269,22/01/2025,Q1-2025,Hải Phòng,Xả kho Cuối mùa,RT02-QuanTaySlim-Den-31,LÊ  thị   giang  ,MEMBER50K,3,599000,50000,1747000,863000,204000,4.8,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1195,28/08/2025,Q3-2025,TP.HCM,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L, nguyễn   THANH  Trang ,DOUBLE15,3,299000,80000,817000,404000,89000,4.2,hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1321,11/05/2025,Q2-2025,Hải Phòng,Chiến dịch Xuân Hè 2025,RT05-AoThunBasic-Be-L,NGÔ  văn   hưng  ,RT10OFF,1,299000,74750,224250,135000,15000,4.8,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1155,25/03/2025,Q1-2025,Hà Nội,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L,  Bùi   Đức  QUÂN ,MEMBER50K,1,499000,50000,449000,235000,51000,3.8,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1139,2025-11-19,Q4-2025,Cần Thơ,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L,  Trần   Gia  HÙNG ,RT10OFF,3,499000,50000,1447000,704000,111000,3.8,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1294,2025-04-14,Q2-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L,  DƯƠNG MINH   TRANG ,DOUBLE15,3,499000,30000,1467000,704000,131000,5.0,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1308,23/10/2025,Q4-2025,Hải Phòng,Flash Sale Ngày Đôi,RT01-AoSoMiLinen-Trang-L, võ   ĐỨC  Sơn ,RT10OFF,1,499000,50000,449000,235000,28000,4.4,hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1085,09/03/2025,Q1-2025,TP.HCM,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M, trần   NGỌC  Thảo ,RT10OFF,3,399000,30000,1167000,551000,161000,4.7,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1317,21/05/2025,Q2-2025,Hải Phòng,Xả kho Cuối mùa,RT04-QuanJeanStraight-Xanh-32,  HỒ KHÁNH   DŨNG ,MEMBER50K,1,649000,80000,569000,318000,64000,3.9,Hoàn trả,Xuất hóa đơn điện tử VAT
+ROUT04-1099,02-28-2025,Q1-2025,Cần Thơ,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L,HỒ  hải   hưng  ,NONE,3,299000,0,897000,404000,95000,4.7,Hoàn trả,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1305,10-20-2025,Q4-2025,Cần Thơ,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L, hoàng   GIA  Trang ,RT10OFF,3,299000,30000,867000,404000,84000,4.0,hoàn thành,Khách mua combo công sở
+ROUT04-1108,04-15-2025,Q2-2025,Cần Thơ,Flash Sale Ngày Đôi,RT02-QuanTaySlim-Den-31,  NGÔ VĂN   AN ,MEMBER50K,1,599000,80000,519000,288000,33000,4.8,Đã hủy,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1361,12-12-2025,Q4-2025,Cần Thơ,Chiến dịch Xuân Hè 2025,RT05-AoThunBasic-Be-L, trần   HẢI  Mai ,NONE,1,299000,0,299000,135000,31000,4.1,Đã hủy,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1331,2025-01-06,Q1-2025,Cần Thơ,Tri ân Hội viên Routine,RT01-AoSoMiLinen-Trang-L,HỒ  thanh   huyền  ,RT10OFF,2,499000,30000,968000,469000,121000,4.1,hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1220,09-25-2025,Q3-2025,Hải Phòng,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L,  HỒ VĂN   LAN ,RT10OFF,2,299000,30000,568000,269000,57000,3.7,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1143,19/07/2025,Q3-2025,Cần Thơ,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L,  LÝ GIA   TUẤN ,NONE,1,299000,0,299000,135000,25000,4.8,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1170,2025-03-12,Q1-2025,TP.HCM,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L,TRẦN  ngọc   phúc  ,NONE,3,299000,0,897000,404000,120000,4.6,Hoàn thành,Khách mua combo công sở
+ROUT04-1017,03-12-2025,Q1-2025,Hải Phòng,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32,TRẦN  văn   châu  ,NONE,3,649000,0,1947000,954000,207000,3.7,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1081,02-02-2025,Q1-2025,Cần Thơ,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L,ĐỖ  hoàng   trang  ,DOUBLE15,2,499000,80000,918000,469000,57000,4.2,Hoàn trả,Khách mua combo công sở
+ROUT04-1192,02/10/2025,Q4-2025,Cần Thơ,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31, lý   BẢO  Mai ,NONE,1,599000,0,599000,288000,83000,5.0,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1213,19/06/2025,Q2-2025,Đà Nẵng,Tri ân Hội viên Routine,RT01-AoSoMiLinen-Trang-L,VÕ  văn   tuấn  ,NONE,2,499000,0,998000,469000,103000,4.5,Đã hủy,Xuất hóa đơn điện tử VAT
+ROUT04-1225,03/09/2025,Q3-2025,Hà Nội,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32,HUỲNH  thu   phúc  ,DOUBLE15,1,649000,50000,599000,318000,82000,3.8,hoàn thành,Khách mua combo công sở
+ROUT04-1286,25/03/2025,Q1-2025,Cần Thơ,Xả kho Cuối mùa,RT01-AoSoMiLinen-Trang-L, lê   ANH  Hùng ,DOUBLE15,1,499000,50000,449000,235000,63000,4.3,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1348,05-07-2025,Q2-2025,Cần Thơ,Tri ân Hội viên Routine,RT01-AoSoMiLinen-Trang-L,  VÕ MINH   SƠN ,RT10OFF,1,499000,80000,419000,235000,48000,4.0,Hoàn trả,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1040,2025-09-21,Q3-2025,Đà Nẵng,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L, dương   ANH  Vy ,DOUBLE15,1,299000,50000,249000,135000,31000,4.0,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1222,01-06-2025,Q1-2025,Đà Nẵng,Chiến dịch Xuân Hè 2025,RT02-QuanTaySlim-Den-31,  DƯƠNG THỊ   AN ,NONE,1,599000,0,599000,288000,40000,3.8,hoàn thành,Khách mua combo công sở
+ROUT04-1239,04-12-2025,Q2-2025,Hải Phòng,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,  Lý   Minh  CHÂU ,NONE,3,299000,0,897000,404000,73000,4.3,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1135,03/03/2025,Q1-2025,TP.HCM,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L, nguyễn   HOÀNG  Dũng ,MEMBER50K,3,299000,30000,867000,404000,55000,3.7,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1047,2025-04-13,Q2-2025,TP.HCM,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31,ĐỖ  văn   huyền  ,MEMBER50K,1,599000,80000,519000,288000,49000,5.0,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1219,25/01/2025,Q1-2025,Hà Nội,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,PHAN  thu   phúc  ,MEMBER50K,1,299000,74750,224250,135000,20000,4.4,hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1199,25/07/2025,Q3-2025,Cần Thơ,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,  Hoàng   Văn  HƯNG ,MEMBER50K,2,299000,30000,568000,269000,70000,4.1,Hoàn trả,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1183,04/12/2025,Q4-2025,Hải Phòng,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32, trần   KHÁNH  Ngân ,RT10OFF,3,649000,30000,1917000,954000,209000,4.0,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1070,2025-08-19,Q3-2025,Hà Nội,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32,  VŨ THANH   TRANG ,MEMBER50K,2,649000,80000,1218000,636000,109000,4.1,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1191,08/06/2025,Q2-2025,Cần Thơ,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,  Bùi   Anh  YẾN ,DOUBLE15,1,299000,30000,269000,135000,17000,4.0,Hoàn thành,Khách mua combo công sở
+ROUT04-1363,09-28-2025,Q3-2025,Hải Phòng,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M, võ   ĐỨC  Ngân ,NONE,3,399000,0,1197000,551000,165000,4.5,hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1204,15/12/2025,Q4-2025,Cần Thơ,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,  Võ   Gia  HÀ ,NONE,1,299000,0,299000,135000,25000,3.8,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1338,2025-10-19,Q4-2025,Cần Thơ,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31,  ĐỖ QUỐC   CHÂU ,MEMBER50K,2,599000,50000,1148000,575000,139000,4.1,Hoàn thành,Khách mua combo công sở
+ROUT04-1141,2025-06-11,Q2-2025,TP.HCM,Xả kho Cuối mùa,RT02-QuanTaySlim-Den-31,NGÔ  gia   linh  ,DOUBLE15,1,599000,80000,519000,288000,48000,4.9,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1246,15/05/2025,Q2-2025,Hà Nội,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,VÕ  đức   an  ,MEMBER50K,2,399000,30000,768000,367000,91000,4.6,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1355,14/01/2025,Q1-2025,Hà Nội,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31,HỒ  thu   thảo  ,NONE,3,599000,0,1797000,863000,193000,4.8,Hoàn thành,Khách mua combo công sở
+ROUT04-1114,16/02/2025,Q1-2025,Hà Nội,Xả kho Cuối mùa,RT04-QuanJeanStraight-Xanh-32,  Hoàng   Khánh  MAI ,NONE,3,649000,0,1947000,954000,122000,4.2,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1310,03-26-2025,Q1-2025,Đà Nẵng,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32, nguyễn   HẢI  Lan ,DOUBLE15,1,649000,30000,619000,318000,55000,4.8,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1234,12/10/2025,Q4-2025,Hà Nội,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L, vũ   ANH  Hùng ,MEMBER50K,2,499000,80000,918000,469000,81000,4.1,hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1258,22/09/2025,Q3-2025,Đà Nẵng,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32, lý   QUỐC  Hùng ,DOUBLE15,1,649000,50000,599000,318000,68000,4.8,hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1250,2025-09-09,Q3-2025,TP.HCM,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,  VŨ THỊ   CHÂU ,RT10OFF,3,399000,80000,1117000,551000,90000,3.8,hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1011,04-21-2025,Q2-2025,Đà Nẵng,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L,  Dương   Thanh  DŨNG ,NONE,1,499000,0,499000,235000,65000,3.8,hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1196,07-23-2025,Q3-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M, lê   HẢI  Huyền ,NONE,1,399000,0,399000,184000,51000,5.0,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1353,09-26-2025,Q3-2025,Đà Nẵng,Chiến dịch Xuân Hè 2025,RT05-AoThunBasic-Be-L,  LÊ PHƯƠNG   PHÚC ,DOUBLE15,1,299000,74750,224250,135000,22000,4.7,Đã hủy,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1271,24/07/2025,Q3-2025,TP.HCM,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L,NGÔ  phương   sơn  ,MEMBER50K,3,299000,30000,867000,404000,74000,4.4,Hoàn thành,Khách mua combo công sở
+ROUT04-1046,16/08/2025,Q3-2025,TP.HCM,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,HUỲNH  quốc   ngân  ,MEMBER50K,1,399000,50000,349000,184000,38000,4.7,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1091,02/08/2025,Q3-2025,Đà Nẵng,Xả kho Cuối mùa,RT01-AoSoMiLinen-Trang-L,  Đặng   Phương  TÙNG ,MEMBER50K,2,499000,50000,948000,469000,79000,3.9,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1049,03-13-2025,Q1-2025,Đà Nẵng,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32,  PHAN THANH   HÙNG ,RT10OFF,2,649000,30000,1268000,636000,144000,4.7,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1319,08/04/2025,Q2-2025,Hải Phòng,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31, lý   THỊ  Ngân ,DOUBLE15,0,599000,0,0,0,0,4.4,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1165,23/06/2025,Q2-2025,Đà Nẵng,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,ĐỖ  thu   hùng  ,NONE,1,399000,0,399000,184000,39000,4.0,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1004,20/09/2025,Q3-2025,Đà Nẵng,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,  Dương   Khánh  PHÚC ,RT10OFF,1,399000,30000,369000,184000,44000,5.0,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1036,10-01-2025,Q4-2025,Hải Phòng,Flash Sale Ngày Đôi,RT04-QuanJeanStraight-Xanh-32, hoàng   GIA  Tùng ,DOUBLE15,2,649000,50000,1248000,636000,90000,4.6,Hoàn trả,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1299,15/11/2025,Q4-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT02-QuanTaySlim-Den-31, phan   THỊ  Thảo ,NONE,1,599000,0,599000,288000,39000,3.8,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1232,14/08/2025,Q3-2025,Hà Nội,Flash Sale Ngày Đôi,RT01-AoSoMiLinen-Trang-L, hồ   MINH  Huyền ,DOUBLE15,0,499000,0,0,0,0,4.0,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1255,2025-03-17,Q1-2025,Hà Nội,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L, huỳnh   ANH  Châu ,MEMBER50K,1,299000,30000,269000,135000,27000,4.3,Đã hủy,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1121,2025-07-19,Q3-2025,Cần Thơ,Xả kho Cuối mùa,RT01-AoSoMiLinen-Trang-L, võ   MINH  An ,NONE,1,499000,0,499000,235000,69000,3.7,Hoàn trả,Hóa đơn đối soát sàn TMĐT
+ROUT04-1362,22/10/2025,Q4-2025,Hải Phòng,Tri ân Hội viên Routine,RT01-AoSoMiLinen-Trang-L, phạm   BẢO  Phúc ,RT10OFF,2,499000,50000,948000,469000,107000,4.3,Đã hủy,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1354,2025-09-14,Q3-2025,Hà Nội,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L,  PHẠM PHƯƠNG   THẢO ,DOUBLE15,1,499000,50000,449000,235000,46000,4.3,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1129,07-06-2025,Q3-2025,TP.HCM,Xả kho Cuối mùa,RT03-AoPoloPique-XanhNavy-M,  Đỗ   Thanh  DŨNG ,RT10OFF,3,399000,50000,1147000,551000,125000,3.8,hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1102,2025-10-10,Q4-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT02-QuanTaySlim-Den-31,  BÙI THANH   KHOA ,DOUBLE15,3,599000,30000,1767000,863000,154000,4.2,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1257,21/05/2025,Q2-2025,Đà Nẵng,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,  Lý   Văn  PHÚC ,MEMBER50K,1,299000,74750,224250,135000,28000,4.0,hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1086,09-07-2025,Q3-2025,Cần Thơ,Chiến dịch Xuân Hè 2025,RT05-AoThunBasic-Be-L,  VÕ BẢO   NAM ,NONE,3,299000,0,897000,404000,63000,3.8,Hoàn thành,Khách mua combo công sở
+ROUT04-1240,2025-07-18,Q3-2025,Hải Phòng,Xả kho Cuối mùa,RT03-AoPoloPique-XanhNavy-M,  ĐỖ KHÁNH   QUÂN ,MEMBER50K,2,399000,30000,768000,367000,87000,4.8,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1325,01/05/2025,Q2-2025,TP.HCM,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L,  PHẠM THỊ   HƯNG ,RT10OFF,2,299000,30000,568000,269000,42000,3.7,Hoàn trả,Hóa đơn đối soát sàn TMĐT
+ROUT04-1186,09/01/2025,Q1-2025,Cần Thơ,Flash Sale Ngày Đôi,RT03-AoPoloPique-XanhNavy-M,  TRẦN VĂN   GIANG ,DOUBLE15,1,399000,30000,369000,184000,37000,4.2,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1018,03-26-2025,Q1-2025,Hà Nội,Xả kho Cuối mùa,RT04-QuanJeanStraight-Xanh-32,  Dương   Quốc  VY ,RT10OFF,-2,649000,0,0,0,0,4.1,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1134,18/02/2025,Q1-2025,Đà Nẵng,Chiến dịch Xuân Hè 2025,RT02-QuanTaySlim-Den-31,  Lý   Quốc  LAN ,RT10OFF,3,599000,30000,1767000,863000,120000,4.5,hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1095,25/09/2025,Q3-2025,Cần Thơ,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32,  LÊ MINH   LAN ,NONE,1,649000,0,649000,318000,71000,4.6,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1054,2025-09-10,Q3-2025,Hải Phòng,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31,LÝ  thị   sơn  ,DOUBLE15,3,599000,80000,1717000,863000,106000,4.7,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1198,02-19-2025,Q1-2025,Cần Thơ,Tri ân Hội viên Routine,RT01-AoSoMiLinen-Trang-L,  HỒ HOÀNG   DŨNG ,NONE,2,499000,0,998000,469000,87000,4.8,Hoàn trả,Hóa đơn đối soát sàn TMĐT
+ROUT04-1190,2025-05-23,Q2-2025,Đà Nẵng,Tri ân Hội viên Routine,RT01-AoSoMiLinen-Trang-L,  LÊ VĂN   THẢO ,RT10OFF,2,499000,80000,918000,469000,70000,4.1,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1120,15/05/2025,Q2-2025,Hà Nội,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M,  Lý   Ngọc  PHÚC ,NONE,3,399000,0,1197000,551000,126000,4.8,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1336,17/01/2025,Q1-2025,Hải Phòng,Flash Sale Ngày Đôi,RT01-AoSoMiLinen-Trang-L,  DƯƠNG KHÁNH   HUYỀN ,RT10OFF,3,499000,80000,1417000,704000,119000,4.2,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1276,27/06/2025,Q2-2025,Đà Nẵng,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32, ngô   THU  Tùng ,NONE,1,649000,0,649000,318000,43000,4.5,Hoàn thành,Khách mua combo công sở
+ROUT04-1328,03/01/2025,Q1-2025,Đà Nẵng,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L, đỗ   PHƯƠNG  Thảo ,MEMBER50K,1,299000,30000,269000,135000,18000,4.4,Hoàn thành,Khách mua combo công sở
+ROUT04-1273,18/01/2025,Q1-2025,Cần Thơ,Xả kho Cuối mùa,RT03-AoPoloPique-XanhNavy-M, võ   ANH  Hà ,RT10OFF,2,399000,50000,748000,367000,53000,4.6,Hoàn thành,Khách mua combo công sở
+ROUT04-1197,09-27-2025,Q3-2025,TP.HCM,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,  Đỗ   Phương  HÙNG ,NONE,3,299000,0,897000,404000,91000,4.1,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1349,20/08/2025,Q3-2025,Hải Phòng,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L,NGUYỄN  hoàng   châu  ,DOUBLE15,1,299000,74750,224250,135000,22000,4.6,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1301,04/01/2025,Q1-2025,Hà Nội,Xả kho Cuối mùa,RT02-QuanTaySlim-Den-31, dương   THU  Dũng ,RT10OFF,1,599000,30000,569000,288000,74000,4.2,hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1037,14/08/2025,Q3-2025,Hà Nội,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L,  HOÀNG NGỌC   PHÚC ,MEMBER50K,3,299000,80000,817000,404000,72000,4.8,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1029,2025-09-28,Q3-2025,Hải Phòng,Xả kho Cuối mùa,RT01-AoSoMiLinen-Trang-L,  TRẦN PHƯƠNG   PHÚC ,NONE,3,499000,0,1497000,704000,158000,4.2,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1322,20/10/2025,Q4-2025,Hà Nội,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32,  Dương   Minh  MAI ,RT10OFF,3,649000,80000,1867000,954000,261000,4.0,Đã hủy,Khách mua combo công sở
+ROUT04-1259,05-07-2025,Q2-2025,TP.HCM,Xả kho Cuối mùa,RT04-QuanJeanStraight-Xanh-32,  NGUYỄN GIA   TÙNG ,DOUBLE15,1,649000,80000,569000,318000,66000,5.0,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1065,17/05/2025,Q2-2025,Hải Phòng,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,LÝ  hoàng   nam  ,DOUBLE15,1,299000,50000,249000,135000,30000,4.8,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1113,01-07-2025,Q1-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT05-AoThunBasic-Be-L,  TRẦN VĂN   TÙNG ,RT10OFF,3,299000,30000,867000,404000,53000,4.7,Đã hủy,Khách mua combo công sở
+ROUT04-1161,10-11-2025,Q4-2025,Hà Nội,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L,NGÔ  quốc   dũng  ,RT10OFF,3,499000,50000,1447000,704000,176000,4.7,Hoàn trả,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1342,12-05-2025,Q4-2025,Đà Nẵng,Flash Sale Ngày Đôi,RT02-QuanTaySlim-Den-31,  Phan   Đức  LAN ,DOUBLE15,2,599000,30000,1168000,575000,156000,4.9,hoàn thành,Khách mua combo công sở
+ROUT04-1303,08/03/2025,Q1-2025,Cần Thơ,Flash Sale Ngày Đôi,RT02-QuanTaySlim-Den-31,  NGÔ ANH   QUÂN ,NONE,1,599000,0,599000,288000,64000,3.7,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1205,12-22-2025,Q4-2025,Cần Thơ,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L, lý   ĐỨC  Trang ,MEMBER50K,1,299000,74750,224250,135000,17000,3.7,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1097,2025-01-28,Q1-2025,Đà Nẵng,Chiến dịch Xuân Hè 2025,RT05-AoThunBasic-Be-L,  Phạm   Đức  KHOA ,DOUBLE15,1,299000,74750,224250,135000,15000,4.1,Đã hủy,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1073,28/11/2025,Q4-2025,Hải Phòng,Chiến dịch Xuân Hè 2025,RT05-AoThunBasic-Be-L,  TRẦN MINH   LINH ,DOUBLE15,1,299000,30000,269000,135000,29000,4.4,Hoàn trả,Hóa đơn đối soát sàn TMĐT
+ROUT04-1358,20/11/2025,Q4-2025,TP.HCM,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L,  NGÔ ĐỨC   LAN ,DOUBLE15,2,299000,80000,518000,269000,67000,4.1,hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1131,2025-12-23,Q4-2025,Hải Phòng,Xả kho Cuối mùa,RT01-AoSoMiLinen-Trang-L,  TRẦN QUỐC   NGÂN ,MEMBER50K,3,499000,80000,1417000,704000,111000,4.9,Hoàn trả,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1067,01-14-2025,Q1-2025,Đà Nẵng,Xả kho Cuối mùa,RT03-AoPoloPique-XanhNavy-M,  DƯƠNG QUỐC   KHOA ,NONE,1,399000,0,399000,184000,30000,4.9,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1291,2025-11-11,Q4-2025,TP.HCM,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L, dương   THỊ  Khoa ,DOUBLE15,2,299000,50000,548000,269000,41000,4.6,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1004,20/09/2025,Q3-2025,Đà Nẵng,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,  Dương   Khánh  PHÚC ,RT10OFF,1,399000,30000,369000,184000,44000,5.0,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1119,03-21-2025,Q1-2025,Cần Thơ,Flash Sale Ngày Đôi,RT04-QuanJeanStraight-Xanh-32,  Ngô   Ngọc  TÙNG ,NONE,2,649000,0,1298000,636000,107000,4.3,Hoàn thành,Khách mua combo công sở
+ROUT04-1158,18/08/2025,Q3-2025,Cần Thơ,Xả kho Cuối mùa,RT04-QuanJeanStraight-Xanh-32,  PHAN PHƯƠNG   CHÂU ,NONE,1,649000,0,649000,318000,67000,4.6,hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1350,2025-02-03,Q1-2025,Hà Nội,Flash Sale Ngày Đôi,RT02-QuanTaySlim-Den-31,  NGUYỄN THỊ   TUẤN ,RT10OFF,1,599000,50000,549000,288000,47000,3.8,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1077,2025-02-07,Q1-2025,Cần Thơ,Chiến dịch Xuân Hè 2025,RT05-AoThunBasic-Be-L,  Nguyễn   Quốc  PHÚC ,DOUBLE15,2,299000,80000,518000,269000,54000,4.5,Hoàn trả,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1344,10-17-2025,Q4-2025,Cần Thơ,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,  Trần   Ngọc  LONG ,DOUBLE15,2,299000,50000,548000,269000,50000,4.7,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1031,25/12/2025,Q4-2025,Đà Nẵng,Flash Sale Ngày Đôi,RT01-AoSoMiLinen-Trang-L, huỳnh   THỊ  Phúc ,DOUBLE15,2,499000,50000,948000,469000,124000,4.0,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1084,06-02-2025,Q2-2025,Hà Nội,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,LÝ  hoàng   hùng  ,NONE,-2,299000,0,0,0,0,4.1,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1311,09/06/2025,Q2-2025,Cần Thơ,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L,  Bùi   Thu  CHÂU ,MEMBER50K,3,299000,50000,847000,404000,71000,4.7,hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1043,2025-12-16,Q4-2025,Hải Phòng,Tri ân Hội viên Routine,RT01-AoSoMiLinen-Trang-L,  NGÔ VĂN   DŨNG ,MEMBER50K,3,499000,80000,1417000,704000,102000,4.9,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1020,03-11-2025,Q1-2025,TP.HCM,Xả kho Cuối mùa,RT01-AoSoMiLinen-Trang-L, lê   MINH  Phúc ,DOUBLE15,3,499000,50000,1447000,704000,123000,5.0,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1323,2025-12-01,Q4-2025,Đà Nẵng,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,  Lý   Thanh  LONG ,DOUBLE15,3,399000,50000,1147000,551000,115000,4.4,Đã hủy,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1254,17/09/2025,Q3-2025,Hải Phòng,Flash Sale Ngày Đôi,RT02-QuanTaySlim-Den-31, hồ   VĂN  Quân ,NONE,1,599000,0,599000,288000,56000,4.6,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1288,2025-12-26,Q4-2025,TP.HCM,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31,  PHAN THỊ   THẢO ,MEMBER50K,2,599000,30000,1168000,575000,147000,4.8,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1306,21/04/2025,Q2-2025,TP.HCM,Xả kho Cuối mùa,RT04-QuanJeanStraight-Xanh-32, lý   HẢI  Ngân ,NONE,2,649000,0,1298000,636000,158000,4.8,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1148,10-11-2025,Q4-2025,Cần Thơ,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32,  NGUYỄN ĐỨC   LONG ,RT10OFF,3,649000,50000,1897000,954000,234000,4.8,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1130,01/05/2025,Q2-2025,Hà Nội,Xả kho Cuối mùa,RT02-QuanTaySlim-Den-31,LÝ  đức   nam  ,NONE,1,599000,0,599000,288000,58000,4.0,Hoàn thành,Khách mua combo công sở
+ROUT04-1318,2025-02-19,Q1-2025,TP.HCM,Flash Sale Ngày Đôi,RT04-QuanJeanStraight-Xanh-32, lý   BẢO  Vy ,DOUBLE15,3,649000,50000,1897000,954000,173000,4.0,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1277,06/08/2025,Q3-2025,Hà Nội,Xả kho Cuối mùa,RT03-AoPoloPique-XanhNavy-M,  BÙI NGỌC   KHOA ,MEMBER50K,2,399000,80000,718000,367000,77000,4.2,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1042,01-18-2025,Q1-2025,Hải Phòng,Xả kho Cuối mùa,RT03-AoPoloPique-XanhNavy-M, đỗ   THU  Hùng ,MEMBER50K,3,399000,50000,1147000,551000,97000,4.1,Hoàn trả,Khách mua combo công sở
+ROUT04-1100,2025-03-28,Q1-2025,Hà Nội,Flash Sale Ngày Đôi,RT03-AoPoloPique-XanhNavy-M,VŨ  khánh   sơn  ,DOUBLE15,2,399000,80000,718000,367000,51000,4.8,Hoàn trả,Xuất hóa đơn điện tử VAT
+ROUT04-1284,19/09/2025,Q3-2025,Cần Thơ,Tri ân Hội viên Routine,RT01-AoSoMiLinen-Trang-L,  Ngô   Anh  KHOA ,RT10OFF,3,499000,80000,1417000,704000,133000,4.5,Đã hủy,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1157,07/03/2025,Q1-2025,Hải Phòng,Xả kho Cuối mùa,RT04-QuanJeanStraight-Xanh-32,  Hồ   Hải  NGÂN ,MEMBER50K,3,649000,50000,1897000,954000,163000,4.5,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1149,05-15-2025,Q2-2025,Hà Nội,Flash Sale Ngày Đôi,RT01-AoSoMiLinen-Trang-L,VŨ  văn   dũng  ,RT10OFF,2,499000,80000,918000,469000,98000,4.2,hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1256,09-04-2025,Q3-2025,Hà Nội,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M, trần   GIA  Ngân ,MEMBER50K,2,399000,30000,768000,367000,62000,3.9,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1132,2025-03-19,Q1-2025,Đà Nẵng,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L,  HUỲNH NGỌC   LONG ,DOUBLE15,2,299000,50000,548000,269000,40000,4.3,Hoàn thành,Khách mua combo công sở
+ROUT04-1270,2025-12-13,Q4-2025,Hải Phòng,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32,  ĐẶNG BẢO   TÙNG ,DOUBLE15,2,649000,30000,1268000,636000,154000,4.2,Hoàn trả,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1006,10/05/2025,Q2-2025,Hà Nội,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L,  ĐỖ ĐỨC   NAM ,NONE,3,499000,0,1497000,704000,197000,4.5,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1227,2025-08-14,Q3-2025,TP.HCM,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32,  DƯƠNG QUỐC   DŨNG ,RT10OFF,1,649000,50000,599000,318000,54000,4.3,Hoàn trả,Hóa đơn đối soát sàn TMĐT
+ROUT04-1176,12/09/2025,Q3-2025,Hải Phòng,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M,  Nguyễn   Bảo  CHÂU ,RT10OFF,2,399000,30000,768000,367000,69000,4.1,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1346,2025-01-06,Q1-2025,Đà Nẵng,Flash Sale Ngày Đôi,RT02-QuanTaySlim-Den-31,  DƯƠNG NGỌC   HÙNG ,RT10OFF,2,599000,80000,1118000,575000,86000,4.6,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1329,2025-02-16,Q1-2025,Đà Nẵng,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32,  Lê   Bảo  TÙNG ,DOUBLE15,1,649000,80000,569000,318000,40000,3.9,Hoàn thành,Khách mua combo công sở
+ROUT04-1339,05/01/2025,Q1-2025,Hà Nội,Xả kho Cuối mùa,RT02-QuanTaySlim-Den-31, võ   ANH  Huyền ,RT10OFF,2,599000,30000,1168000,575000,162000,3.7,Hoàn trả,Hóa đơn đối soát sàn TMĐT
+ROUT04-1279,05-18-2025,Q2-2025,Đà Nẵng,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L,  PHẠM MINH   CHÂU ,MEMBER50K,3,499000,50000,1447000,704000,202000,4.2,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1044,2025-01-09,Q1-2025,Đà Nẵng,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31,DƯƠNG  hải   an  ,DOUBLE15,1,599000,50000,549000,288000,57000,4.3,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1262,06-14-2025,Q2-2025,Cần Thơ,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L,  Đặng   Gia  HÙNG ,DOUBLE15,1,499000,30000,469000,235000,38000,4.7,hoàn thành,Khách mua combo công sở
+ROUT04-1242,08/07/2025,Q3-2025,Hải Phòng,Xả kho Cuối mùa,RT04-QuanJeanStraight-Xanh-32,  TRẦN BẢO   SƠN ,RT10OFF,3,649000,80000,1867000,954000,138000,4.9,Đã hủy,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1316,11-06-2025,Q4-2025,Hải Phòng,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M,  Lý   Thanh  LINH ,RT10OFF,3,399000,50000,1147000,551000,120000,4.9,Hoàn trả,Khách mua combo công sở
+ROUT04-1169,02-23-2025,Q1-2025,Đà Nẵng,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L, trần   MINH  Châu ,NONE,2,299000,0,598000,269000,60000,4.0,Hoàn trả,Hóa đơn đối soát sàn TMĐT
+ROUT04-1302,07/03/2025,Q1-2025,Cần Thơ,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M,  Bùi   Minh  TRANG ,RT10OFF,2,399000,50000,748000,367000,73000,4.4,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1352,28/01/2025,Q1-2025,Đà Nẵng,Xả kho Cuối mùa,RT01-AoSoMiLinen-Trang-L, lý   ANH  Giang ,MEMBER50K,3,499000,30000,1467000,704000,135000,4.3,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1050,14/11/2025,Q4-2025,Hà Nội,Xả kho Cuối mùa,RT04-QuanJeanStraight-Xanh-32, lê   ANH  Dũng ,MEMBER50K,3,649000,30000,1917000,954000,121000,4.6,hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1188,2025-02-17,Q1-2025,Hà Nội,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L,VŨ  ngọc   an  ,DOUBLE15,3,299000,50000,847000,404000,114000,4.9,Hoàn trả,Khách mua combo công sở
+ROUT04-1010,2025-12-15,Q4-2025,Cần Thơ,Chiến dịch Xuân Hè 2025,RT02-QuanTaySlim-Den-31, nguyễn   KHÁNH  Linh ,MEMBER50K,2,599000,80000,1118000,575000,119000,4.5,Hoàn thành,Khách mua combo công sở
+ROUT04-1088,06/10/2025,Q4-2025,TP.HCM,Flash Sale Ngày Đôi,RT03-AoPoloPique-XanhNavy-M,  HỒ PHƯƠNG   TÙNG ,RT10OFF,3,399000,50000,1147000,551000,72000,4.3,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1176,12/09/2025,Q3-2025,Hải Phòng,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M,  Nguyễn   Bảo  CHÂU ,RT10OFF,2,399000,30000,768000,367000,69000,4.1,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1263,12-20-2025,Q4-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT05-AoThunBasic-Be-L,  Hoàng   Minh  TUẤN ,RT10OFF,2,299000,30000,568000,269000,47000,4.8,Đã hủy,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1056,11/07/2025,Q3-2025,Cần Thơ,Xả kho Cuối mùa,RT03-AoPoloPique-XanhNavy-M,  Đỗ   Minh  AN ,RT10OFF,3,399000,50000,1147000,551000,97000,4.7,Hoàn thành,Khách mua combo công sở
+ROUT04-1233,2025-11-24,Q4-2025,TP.HCM,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L,  Lê   Minh  HƯNG ,RT10OFF,2,299000,30000,568000,269000,53000,4.8,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1110,2025-05-05,Q2-2025,Đà Nẵng,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,  Phan   Thị  QUÂN ,RT10OFF,3,299000,80000,817000,404000,76000,3.8,hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1248,01-21-2025,Q1-2025,TP.HCM,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L, phạm   NGỌC  Mai ,MEMBER50K,2,299000,50000,548000,269000,64000,4.7,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1335,11-24-2025,Q4-2025,Hà Nội,Flash Sale Ngày Đôi,RT01-AoSoMiLinen-Trang-L,PHAN  văn   bình  ,MEMBER50K,3,499000,30000,1467000,704000,88000,4.3,Hoàn thành,Khách mua combo công sở
+ROUT04-1060,09-17-2025,Q3-2025,Đà Nẵng,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31,  DƯƠNG THỊ   HÙNG ,DOUBLE15,1,599000,80000,519000,288000,65000,4.2,Đã hủy,Hóa đơn đối soát sàn TMĐT
+ROUT04-1355,14/01/2025,Q1-2025,Hà Nội,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31,HỒ  thu   thảo  ,NONE,3,599000,0,1797000,863000,193000,4.8,Hoàn thành,Khách mua combo công sở
+ROUT04-1298,05-22-2025,Q2-2025,Hà Nội,Xả kho Cuối mùa,RT04-QuanJeanStraight-Xanh-32,  TRẦN MINH   HÙNG ,NONE,1,649000,0,649000,318000,78000,4.8,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1115,08/02/2025,Q1-2025,Cần Thơ,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32,  Hồ   Văn  HƯNG ,MEMBER50K,2,649000,50000,1248000,636000,83000,4.9,Hoàn trả,Xuất hóa đơn điện tử VAT
+ROUT04-1271,24/07/2025,Q3-2025,TP.HCM,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L,NGÔ  phương   sơn  ,MEMBER50K,3,299000,30000,867000,404000,74000,4.4,Hoàn thành,Khách mua combo công sở
+ROUT04-1315,26/04/2025,Q2-2025,Cần Thơ,Xả kho Cuối mùa,RT01-AoSoMiLinen-Trang-L,VÕ  văn   tuấn  ,DOUBLE15,2,499000,50000,948000,469000,62000,4.2,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1290,10-18-2025,Q4-2025,Hà Nội,Flash Sale Ngày Đôi,RT03-AoPoloPique-XanhNavy-M,  HUỲNH ANH   DŨNG ,RT10OFF,2,399000,80000,718000,367000,90000,4.2,hoàn thành,Khách mua combo công sở
+ROUT04-1124,21/11/2025,Q4-2025,Cần Thơ,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,  TRẦN THU   TUẤN ,MEMBER50K,1,299000,74750,224250,135000,14000,4.9,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1312,2025-07-13,Q3-2025,Đà Nẵng,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31,LÝ  thị   an  ,NONE,1,599000,0,599000,288000,39000,4.9,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1260,18/08/2025,Q3-2025,Cần Thơ,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L,HOÀNG  ngọc   huyền  ,DOUBLE15,2,499000,80000,918000,469000,100000,4.7,Hoàn trả,Hóa đơn đối soát sàn TMĐT
+ROUT04-1064,07-20-2025,Q3-2025,Hải Phòng,Tri ân Hội viên Routine,RT01-AoSoMiLinen-Trang-L, đặng   ĐỨC  Nam ,RT10OFF,1,499000,80000,419000,235000,56000,4.9,hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1313,10-15-2025,Q4-2025,Đà Nẵng,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L,ĐỖ  phương   dũng  ,NONE,3,299000,0,897000,404000,69000,4.6,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1126,27/07/2025,Q3-2025,Hải Phòng,Flash Sale Ngày Đôi,RT04-QuanJeanStraight-Xanh-32, phan   THANH  Bình ,RT10OFF,3,649000,30000,1917000,954000,156000,4.0,Hoàn thành,Khách mua combo công sở
+ROUT04-1344,10-17-2025,Q4-2025,Cần Thơ,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,  Trần   Ngọc  LONG ,DOUBLE15,2,299000,50000,548000,269000,50000,4.7,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1028,09-09-2025,Q3-2025,Đà Nẵng,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M,  Nguyễn   Thu  MAI ,RT10OFF,3,399000,30000,1167000,551000,81000,5.0,Hoàn thành,Khách mua combo công sở
+ROUT04-1138,26/01/2025,Q1-2025,Đà Nẵng,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,ĐỖ  anh   nam  ,NONE,3,299000,0,897000,404000,113000,4.6,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1071,2025-01-01,Q1-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M, ngô   THU  Lan ,DOUBLE15,1,399000,50000,349000,184000,26000,4.6,hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1147,2025-11-28,Q4-2025,Hà Nội,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32,  Lê   Hoàng  TUẤN ,MEMBER50K,2,649000,50000,1248000,636000,172000,4.9,Đã hủy,Hóa đơn đối soát sàn TMĐT
+ROUT04-1013,09/12/2025,Q4-2025,TP.HCM,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L,  Võ   Đức  THẢO ,NONE,3,299000,0,897000,404000,91000,4.0,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1215,09/01/2025,Q1-2025,Hà Nội,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,  LÝ QUỐC   THẢO ,RT10OFF,1,399000,50000,349000,184000,38000,4.2,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1118,05/11/2025,Q4-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L,  LÝ PHƯƠNG   HUYỀN ,RT10OFF,1,499000,30000,469000,235000,38000,4.6,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1007,18/12/2025,Q4-2025,TP.HCM,Xả kho Cuối mùa,RT01-AoSoMiLinen-Trang-L, phạm   VĂN  Vy ,RT10OFF,1,499000,80000,419000,235000,52000,3.9,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1136,2025-09-06,Q3-2025,Cần Thơ,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L, lý   VĂN  Hà ,RT10OFF,1,299000,30000,269000,135000,22000,5.0,Đã hủy,Hóa đơn đối soát sàn TMĐT
+ROUT04-1027,16/02/2025,Q1-2025,Cần Thơ,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L,HUỲNH  thu   quân  ,DOUBLE15,1,299000,74750,224250,135000,27000,4.4,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1005,2025-12-03,Q4-2025,Hà Nội,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L,  VŨ THỊ   HƯNG ,MEMBER50K,1,299000,30000,269000,135000,20000,3.8,Đã hủy,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1089,11-09-2025,Q4-2025,Đà Nẵng,Xả kho Cuối mùa,RT03-AoPoloPique-XanhNavy-M,VŨ  minh   khoa  ,NONE,2,399000,0,798000,367000,49000,4.2,hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1179,2025-10-20,Q4-2025,Hải Phòng,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L, đặng   THỊ  Hưng ,RT10OFF,3,299000,80000,817000,404000,80000,4.0,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1307,2025-06-01,Q2-2025,TP.HCM,Xả kho Cuối mùa,RT04-QuanJeanStraight-Xanh-32, hồ   THU  Yến ,MEMBER50K,1,649000,80000,569000,318000,54000,4.6,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1211,15/05/2025,Q2-2025,Cần Thơ,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L, huỳnh   BẢO  Sơn ,NONE,3,299000,0,897000,404000,92000,5.0,hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1304,2025-12-27,Q4-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32,  PHAN BẢO   TRANG ,NONE,1,649000,0,649000,318000,46000,4.5,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1182,09-17-2025,Q3-2025,Đà Nẵng,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32,  Dương   Thanh  HÀ ,NONE,3,649000,0,1947000,954000,176000,3.8,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1001,28/07/2025,Q3-2025,Cần Thơ,Chiến dịch Xuân Hè 2025,RT05-AoThunBasic-Be-L,  ĐỖ KHÁNH   PHÚC ,MEMBER50K,1,299000,30000,269000,135000,24000,3.7,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1214,2025-07-03,Q3-2025,Cần Thơ,Flash Sale Ngày Đôi,RT03-AoPoloPique-XanhNavy-M,  PHẠM HOÀNG   MAI ,NONE,1,399000,0,399000,184000,29000,3.8,hoàn thành,Khách mua combo công sở
+ROUT04-1285,2025-01-05,Q1-2025,Đà Nẵng,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L, phạm   GIA  Vy ,MEMBER50K,2,299000,50000,548000,269000,53000,4.1,Hoàn thành,Khách mua combo công sở
+ROUT04-1145,27/10/2025,Q4-2025,Hà Nội,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32, đặng   BẢO  Mai ,RT10OFF,2,649000,80000,1218000,636000,118000,3.8,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1141,2025-06-11,Q2-2025,TP.HCM,Xả kho Cuối mùa,RT02-QuanTaySlim-Den-31,NGÔ  gia   linh  ,DOUBLE15,1,599000,80000,519000,288000,48000,4.9,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1080,10-19-2025,Q4-2025,Cần Thơ,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L,HỒ  bảo   yến  ,DOUBLE15,2,299000,80000,518000,269000,51000,4.6,Hoàn trả,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1052,01/04/2025,Q2-2025,Cần Thơ,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,TRẦN  ngọc   khoa  ,MEMBER50K,1,399000,30000,369000,184000,23000,4.7,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1172,01/07/2025,Q3-2025,TP.HCM,Xả kho Cuối mùa,RT03-AoPoloPique-XanhNavy-M, đỗ   PHƯƠNG  Phúc ,RT10OFF,3,399000,30000,1167000,551000,96000,4.4,Hoàn thành,Khách mua combo công sở
+ROUT04-1103,08/06/2025,Q2-2025,Hải Phòng,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L, ngô   THỊ  Vy ,MEMBER50K,1,499000,30000,469000,235000,51000,4.0,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1142,07-11-2025,Q3-2025,Hải Phòng,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32,  BÙI VĂN   CHÂU ,NONE,1,649000,0,649000,318000,67000,4.9,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1216,2025-11-07,Q4-2025,TP.HCM,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31,  Đặng   Ngọc  YẾN ,MEMBER50K,2,599000,80000,1118000,575000,122000,4.7,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1078,05-11-2025,Q2-2025,Hải Phòng,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,  PHẠM PHƯƠNG   LAN ,NONE,1,299000,0,299000,135000,32000,4.3,Hoàn thành,Khách mua combo công sở
+ROUT04-1324,15/06/2025,Q2-2025,Cần Thơ,Flash Sale Ngày Đôi,RT02-QuanTaySlim-Den-31,  PHAN BẢO   THẢO ,RT10OFF,1,599000,80000,519000,288000,67000,5.0,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1200,2025-01-22,Q1-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT02-QuanTaySlim-Den-31,DƯƠNG  thị   linh  ,NONE,2,599000,0,1198000,575000,91000,4.1,hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1072,01-09-2025,Q1-2025,TP.HCM,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L, ngô   THU  Long ,MEMBER50K,2,299000,50000,548000,269000,72000,4.4,Đã hủy,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1112,07-06-2025,Q3-2025,Cần Thơ,Xả kho Cuối mùa,RT03-AoPoloPique-XanhNavy-M,TRẦN  văn   linh  ,RT10OFF,2,399000,30000,768000,367000,54000,3.9,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1162,2025-03-23,Q1-2025,Hà Nội,Xả kho Cuối mùa,RT04-QuanJeanStraight-Xanh-32,ĐẶNG  thanh   nam  ,MEMBER50K,1,649000,80000,569000,318000,44000,4.7,hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1251,2025-02-22,Q1-2025,TP.HCM,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,  HOÀNG VĂN   TUẤN ,DOUBLE15,2,299000,80000,518000,269000,55000,4.9,Hoàn trả,Xuất hóa đơn điện tử VAT
+ROUT04-1128,2025-02-26,Q1-2025,TP.HCM,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L,  ĐẶNG KHÁNH   BÌNH ,RT10OFF,3,299000,50000,847000,404000,60000,4.5,Hoàn trả,Xuất hóa đơn điện tử VAT
+ROUT04-1034,2025-05-06,Q2-2025,Hà Nội,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,  PHẠM THỊ   LAN ,DOUBLE15,1,399000,30000,369000,184000,23000,3.9,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1287,08-01-2025,Q3-2025,Đà Nẵng,Xả kho Cuối mùa,RT03-AoPoloPique-XanhNavy-M, đỗ   KHÁNH  Châu ,MEMBER50K,2,399000,30000,768000,367000,66000,3.8,Đã hủy,Xuất hóa đơn điện tử VAT
+ROUT04-1218,08-03-2025,Q3-2025,Hà Nội,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M,ĐẶNG  hoàng   vy  ,NONE,1,399000,0,399000,184000,39000,4.7,hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1122,11-18-2025,Q4-2025,Đà Nẵng,Xả kho Cuối mùa,RT03-AoPoloPique-XanhNavy-M, hồ   GIA  Long ,DOUBLE15,2,399000,30000,768000,367000,97000,3.8,hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1282,03/03/2025,Q1-2025,Hà Nội,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32,  Đặng   Anh  TUẤN ,RT10OFF,1,649000,30000,619000,318000,77000,4.4,Đã hủy,Hóa đơn đối soát sàn TMĐT
+ROUT04-1096,08-10-2025,Q3-2025,Hải Phòng,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M,LÝ  bảo   hà  ,NONE,2,399000,0,798000,367000,65000,4.3,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1272,04-17-2025,Q2-2025,Đà Nẵng,Flash Sale Ngày Đôi,RT01-AoSoMiLinen-Trang-L,NGUYỄN  minh   an  ,RT10OFF,2,499000,50000,948000,469000,94000,4.4,Hoàn thành,Khách mua combo công sở
+ROUT04-1063,03-06-2025,Q1-2025,Hải Phòng,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L,PHẠM  thu   trang  ,NONE,3,299000,0,897000,404000,88000,4.8,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1009,06-09-2025,Q2-2025,Cần Thơ,Flash Sale Ngày Đôi,RT01-AoSoMiLinen-Trang-L,NGÔ  thu   vy  ,NONE,1,499000,0,499000,235000,46000,4.3,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1066,12-10-2025,Q4-2025,Cần Thơ,Xả kho Cuối mùa,RT04-QuanJeanStraight-Xanh-32, ngô   MINH  Hùng ,MEMBER50K,2,649000,80000,1218000,636000,81000,4.9,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1283,2025-04-25,Q2-2025,TP.HCM,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32,  Bùi   Minh  QUÂN ,RT10OFF,2,649000,50000,1248000,636000,86000,4.6,Hoàn trả,Xuất hóa đơn điện tử VAT
+ROUT04-1012,05-22-2025,Q2-2025,Cần Thơ,Xả kho Cuối mùa,RT03-AoPoloPique-XanhNavy-M, phạm   MINH  Giang ,NONE,3,399000,0,1197000,551000,141000,4.9,Đã hủy,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1033,01-09-2025,Q1-2025,Cần Thơ,Flash Sale Ngày Đôi,RT01-AoSoMiLinen-Trang-L,BÙI  khánh   dũng  ,RT10OFF,1,499000,50000,449000,235000,30000,4.8,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1325,01/05/2025,Q2-2025,TP.HCM,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L,  PHẠM THỊ   HƯNG ,RT10OFF,2,299000,30000,568000,269000,42000,3.7,Hoàn trả,Hóa đơn đối soát sàn TMĐT
+ROUT04-1252,10/02/2025,Q1-2025,Hà Nội,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32,VŨ  minh   an  ,NONE,1,649000,0,649000,318000,75000,4.7,hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1019,2025-08-03,Q3-2025,Cần Thơ,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32,DƯƠNG  hoàng   mai  ,MEMBER50K,1,649000,30000,619000,318000,62000,4.9,hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1062,07/11/2025,Q4-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M,  Đặng   Minh  DŨNG ,DOUBLE15,1,399000,80000,319000,184000,20000,4.7,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1093,2025-04-04,Q2-2025,Hải Phòng,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,  Lê   Khánh  HƯNG ,RT10OFF,1,299000,74750,224250,135000,30000,4.9,hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1280,04-20-2025,Q2-2025,Hải Phòng,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31,  Đỗ   Gia  QUÂN ,DOUBLE15,1,599000,80000,519000,288000,63000,4.8,hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1230,2025-03-20,Q1-2025,Đà Nẵng,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,HOÀNG  đức   hưng  ,NONE,1,399000,0,399000,184000,38000,4.0,Đã hủy,Xuất hóa đơn điện tử VAT
+ROUT04-1075,02-19-2025,Q1-2025,Đà Nẵng,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32,NGUYỄN  thanh   tuấn  ,MEMBER50K,3,649000,80000,1867000,954000,172000,3.7,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1058,12-04-2025,Q4-2025,Đà Nẵng,Flash Sale Ngày Đôi,RT02-QuanTaySlim-Den-31, nguyễn   PHƯƠNG  Tuấn ,MEMBER50K,1,599000,80000,519000,288000,62000,4.0,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1247,01-27-2025,Q1-2025,Cần Thơ,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M,HỒ  phương   phúc  ,RT10OFF,1,399000,30000,369000,184000,33000,4.7,Đã hủy,Khách mua combo công sở
+ROUT04-1137,2025-05-03,Q2-2025,Hà Nội,Flash Sale Ngày Đôi,RT01-AoSoMiLinen-Trang-L,BÙI  quốc   ngân  ,DOUBLE15,2,499000,80000,918000,469000,79000,4.4,Hoàn thành,Khách mua combo công sở
+ROUT04-1053,01-06-2025,Q1-2025,Cần Thơ,Flash Sale Ngày Đôi,RT04-QuanJeanStraight-Xanh-32,  HỒ KHÁNH   BÌNH ,NONE,3,649000,0,1947000,954000,123000,4.9,Hoàn thành,Khách mua combo công sở
+ROUT04-1221,06-04-2025,Q2-2025,Hà Nội,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32,VÕ  phương   bình  ,DOUBLE15,3,649000,50000,1897000,954000,214000,4.4,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1041,07/05/2025,Q2-2025,Hải Phòng,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32,  NGUYỄN QUỐC   BÌNH ,MEMBER50K,1,649000,80000,569000,318000,72000,4.2,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1008,2025-08-10,Q3-2025,Cần Thơ,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,  ĐẶNG VĂN   VY ,MEMBER50K,1,299000,74750,224250,135000,18000,4.4,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1166,2025-09-06,Q3-2025,TP.HCM,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,LÝ  anh   quân  ,NONE,1,399000,0,399000,184000,31000,5.0,hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1015,08/09/2025,Q3-2025,Hải Phòng,Xả kho Cuối mùa,RT02-QuanTaySlim-Den-31,  Lý   Thị  HÀ ,NONE,2,599000,0,1198000,575000,109000,4.2,hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1238,11/11/2025,Q4-2025,Cần Thơ,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M, đặng   VĂN  Nam ,DOUBLE15,2,399000,50000,748000,367000,78000,4.8,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1237,11-20-2025,Q4-2025,TP.HCM,Xả kho Cuối mùa,RT02-QuanTaySlim-Den-31,  BÙI BẢO   GIANG ,DOUBLE15,1,599000,50000,549000,288000,48000,4.7,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1274,2025-11-28,Q4-2025,Hà Nội,Flash Sale Ngày Đôi,RT02-QuanTaySlim-Den-31,  Phạm   Hoàng  AN ,DOUBLE15,1,599000,50000,549000,288000,47000,4.8,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1360,2025-12-15,Q4-2025,Đà Nẵng,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L,  Hồ   Thị  TUẤN ,DOUBLE15,1,299000,50000,249000,135000,17000,4.1,Hoàn thành,Khách mua combo công sở
+ROUT04-1309,01-03-2025,Q1-2025,Cần Thơ,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,  HUỲNH MINH   YẾN ,NONE,2,299000,0,598000,269000,69000,4.7,Hoàn thành,Khách mua combo công sở
+ROUT04-1167,04/07/2025,Q3-2025,Cần Thơ,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L, huỳnh   THANH  Ngân ,MEMBER50K,3,299000,50000,847000,404000,115000,4.1,Hoàn trả,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1032,03/10/2025,Q4-2025,TP.HCM,Xả kho Cuối mùa,RT01-AoSoMiLinen-Trang-L, hồ   PHƯƠNG  Hùng ,NONE,3,499000,0,1497000,704000,193000,4.8,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1173,2025-09-19,Q3-2025,Cần Thơ,Xả kho Cuối mùa,RT02-QuanTaySlim-Den-31, nguyễn   VĂN  Hà ,NONE,1,599000,0,599000,288000,65000,4.8,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1074,2025-01-17,Q1-2025,Hà Nội,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L,  Đỗ   Phương  HÀ ,RT10OFF,2,299000,50000,548000,269000,61000,4.0,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1116,2025-06-24,Q2-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M,  Lý   Quốc  HÙNG ,NONE,3,399000,0,1197000,551000,110000,4.6,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1357,16/01/2025,Q1-2025,Cần Thơ,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M, hoàng   VĂN  Khoa ,DOUBLE15,3,399000,80000,1117000,551000,125000,4.7,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1025,2025-12-21,Q4-2025,Hải Phòng,Xả kho Cuối mùa,RT04-QuanJeanStraight-Xanh-32,  Huỳnh   Văn  PHÚC ,MEMBER50K,1,649000,30000,619000,318000,60000,4.5,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1180,2025-09-01,Q3-2025,Cần Thơ,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,NGUYỄN  thanh   hưng  ,NONE,2,399000,0,798000,367000,74000,4.4,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1106,08-11-2025,Q3-2025,Cần Thơ,Flash Sale Ngày Đôi,RT01-AoSoMiLinen-Trang-L,  HUỲNH ANH   VY ,DOUBLE15,1,499000,50000,449000,235000,39000,4.7,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1168,2025-06-03,Q2-2025,Cần Thơ,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L, ngô   ANH  Vy ,DOUBLE15,3,299000,30000,867000,404000,99000,4.9,Đã hủy,Xuất hóa đơn điện tử VAT
+ROUT04-1090,2025-11-12,Q4-2025,Cần Thơ,Xả kho Cuối mùa,RT04-QuanJeanStraight-Xanh-32,  TRẦN HẢI   LAN ,RT10OFF,2,649000,80000,1218000,636000,126000,3.8,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1023,2025-03-11,Q1-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L, hồ   MINH  Sơn ,DOUBLE15,1,499000,30000,469000,235000,63000,4.3,Hoàn trả,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1249,27/12/2025,Q4-2025,Cần Thơ,Flash Sale Ngày Đôi,RT04-QuanJeanStraight-Xanh-32,  Hoàng   Hải  PHÚC ,MEMBER50K,3,649000,50000,1897000,954000,169000,4.6,hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1327,26/09/2025,Q3-2025,Hải Phòng,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32,  LÝ HOÀNG   NGÂN ,NONE,3,649000,0,1947000,954000,173000,3.9,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1106,08-11-2025,Q3-2025,Cần Thơ,Flash Sale Ngày Đôi,RT01-AoSoMiLinen-Trang-L,  HUỲNH ANH   VY ,DOUBLE15,1,499000,50000,449000,235000,39000,4.7,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1024,07-20-2025,Q3-2025,Cần Thơ,Xả kho Cuối mùa,RT01-AoSoMiLinen-Trang-L,  PHAN PHƯƠNG   TRANG ,DOUBLE15,3,499000,50000,1447000,704000,133000,4.3,Đã hủy,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1039,07-21-2025,Q3-2025,Cần Thơ,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32,  Huỳnh   Gia  SƠN ,RT10OFF,3,649000,80000,1867000,954000,182000,4.9,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1022,20/07/2025,Q3-2025,TP.HCM,Flash Sale Ngày Đôi,RT02-QuanTaySlim-Den-31,ĐẶNG  văn   long  ,RT10OFF,2,599000,80000,1118000,575000,71000,4.7,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1184,2025-11-24,Q4-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M,  NGÔ HẢI   LINH ,DOUBLE15,2,399000,80000,718000,367000,80000,4.1,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1002,18/03/2025,Q1-2025,Cần Thơ,Flash Sale Ngày Đôi,RT04-QuanJeanStraight-Xanh-32,PHẠM  quốc   thảo  ,RT10OFF,3,649000,30000,1917000,954000,196000,4.6,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1334,09-13-2025,Q3-2025,Hà Nội,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,  VŨ BẢO   TUẤN ,NONE,3,399000,0,1197000,551000,151000,4.4,Đã hủy,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1101,2025-07-01,Q3-2025,Hà Nội,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L, lê   HẢI  Lan ,MEMBER50K,2,299000,50000,548000,269000,40000,3.7,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1261,2025-01-18,Q1-2025,TP.HCM,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M, đỗ   ĐỨC  Lan ,MEMBER50K,2,399000,30000,768000,367000,98000,4.1,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1244,2025-02-06,Q1-2025,Hải Phòng,Flash Sale Ngày Đôi,RT02-QuanTaySlim-Den-31,VŨ  gia   hùng  ,NONE,3,599000,0,1797000,863000,236000,4.5,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1235,2025-06-14,Q2-2025,TP.HCM,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M, ngô   KHÁNH  Hùng ,RT10OFF,3,399000,80000,1117000,551000,96000,4.3,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1133,2025-04-05,Q2-2025,Cần Thơ,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,HOÀNG  thanh   nam  ,RT10OFF,2,299000,50000,548000,269000,74000,4.7,Đã hủy,Hóa đơn đối soát sàn TMĐT
+ROUT04-1014,05-19-2025,Q2-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32,  Ngô   Quốc  TRANG ,RT10OFF,1,649000,50000,599000,318000,54000,3.8,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1102,2025-10-10,Q4-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT02-QuanTaySlim-Den-31,  BÙI THANH   KHOA ,DOUBLE15,3,599000,30000,1767000,863000,154000,4.2,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1217,10/07/2025,Q3-2025,Hải Phòng,Flash Sale Ngày Đôi,RT05-AoThunBasic-Be-L,  NGÔ HOÀNG   TUẤN ,DOUBLE15,1,299000,74750,224250,135000,24000,4.2,Hoàn thành,Khách mua combo công sở
+ROUT04-1264,08-18-2025,Q3-2025,Cần Thơ,Xả kho Cuối mùa,RT02-QuanTaySlim-Den-31,  PHẠM KHÁNH   VY ,RT10OFF,2,599000,30000,1168000,575000,137000,4.1,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1356,08-24-2025,Q3-2025,Hải Phòng,Flash Sale Ngày Đôi,RT03-AoPoloPique-XanhNavy-M, phan   VĂN  Quân ,RT10OFF,1,399000,50000,349000,184000,32000,4.3,Đã hủy,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1189,05-16-2025,Q2-2025,TP.HCM,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31,  DƯƠNG GIA   DŨNG ,RT10OFF,3,599000,50000,1747000,863000,244000,4.6,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1127,13/05/2025,Q2-2025,Hà Nội,Flash Sale Ngày Đôi,RT03-AoPoloPique-XanhNavy-M, huỳnh   MINH  Thảo ,RT10OFF,2,399000,30000,768000,367000,104000,3.8,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1330,12/12/2025,Q4-2025,Đà Nẵng,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32, phạm   MINH  Huyền ,NONE,3,649000,0,1947000,954000,218000,4.5,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1156,12-14-2025,Q4-2025,Hà Nội,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L, lê   ĐỨC  Huyền ,MEMBER50K,2,299000,80000,518000,269000,54000,4.0,Hoàn thành,Khách mua combo công sở
+ROUT04-1039,07-21-2025,Q3-2025,Cần Thơ,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32,  Huỳnh   Gia  SƠN ,RT10OFF,3,649000,80000,1867000,954000,182000,4.9,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1231,10-15-2025,Q4-2025,Đà Nẵng,Chiến dịch Xuân Hè 2025,RT05-AoThunBasic-Be-L,  ĐỖ THỊ   NAM ,MEMBER50K,1,299000,50000,249000,135000,22000,5.0,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1105,04/07/2025,Q3-2025,Đà Nẵng,Xả kho Cuối mùa,RT01-AoSoMiLinen-Trang-L,  Lý   Quốc  TUẤN ,MEMBER50K,3,499000,30000,1467000,704000,199000,3.7,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1206,2025-12-26,Q4-2025,Đà Nẵng,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L,LÊ  gia   hưng  ,NONE,3,299000,0,897000,404000,108000,4.2,hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1314,2025-03-20,Q1-2025,Cần Thơ,Tri ân Hội viên Routine,RT01-AoSoMiLinen-Trang-L, huỳnh   BẢO  Long ,DOUBLE15,2,499000,30000,968000,469000,111000,4.9,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1243,10/02/2025,Q1-2025,TP.HCM,Tri ân Hội viên Routine,RT01-AoSoMiLinen-Trang-L,  TRẦN ĐỨC   YẾN ,DOUBLE15,1,499000,50000,449000,235000,53000,4.6,Hoàn thành,Khách mua combo công sở
+ROUT04-1163,12-12-2025,Q4-2025,Hà Nội,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,HOÀNG  hải   phúc  ,NONE,3,399000,0,1197000,551000,120000,4.7,Đã hủy,Xuất hóa đơn điện tử VAT
+ROUT04-1021,22/12/2025,Q4-2025,Hải Phòng,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32,  Vũ   Minh  YẾN ,NONE,2,649000,0,1298000,636000,117000,4.1,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1236,05-04-2025,Q2-2025,Cần Thơ,Flash Sale Ngày Đôi,RT03-AoPoloPique-XanhNavy-M,  VŨ HẢI   HƯNG ,NONE,3,399000,0,1197000,551000,93000,4.4,Hoàn thành,Khách mua combo công sở
+ROUT04-1140,2025-10-15,Q4-2025,Cần Thơ,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32, nguyễn   THANH  Châu ,DOUBLE15,2,649000,80000,1218000,636000,93000,4.5,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1193,03/01/2025,Q1-2025,Hải Phòng,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L,TRẦN  khánh   sơn  ,MEMBER50K,1,299000,50000,249000,135000,24000,3.7,Hoàn thành,Khách mua combo công sở
+ROUT04-1359,08-03-2025,Q3-2025,Hải Phòng,Flash Sale Ngày Đôi,RT03-AoPoloPique-XanhNavy-M,  Lê   Thu  BÌNH ,DOUBLE15,2,399000,30000,768000,367000,107000,4.4,Đã hủy,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1003,07-16-2025,Q3-2025,TP.HCM,Xả kho Cuối mùa,RT02-QuanTaySlim-Den-31,  VŨ KHÁNH   PHÚC ,MEMBER50K,1,599000,80000,519000,288000,42000,4.4,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1337,2025-07-03,Q3-2025,Hải Phòng,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M, hoàng   GIA  Tùng ,DOUBLE15,1,399000,80000,319000,184000,28000,4.1,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1164,2025-10-27,Q4-2025,Hà Nội,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M,  HỒ PHƯƠNG   BÌNH ,RT10OFF,2,399000,30000,768000,367000,52000,4.5,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1035,04-23-2025,Q2-2025,Cần Thơ,Xả kho Cuối mùa,RT01-AoSoMiLinen-Trang-L,  Lê   Khánh  GIANG ,MEMBER50K,3,499000,30000,1467000,704000,196000,3.9,Hoàn thành,Khách mua combo công sở
+ROUT04-1150,01-28-2025,Q1-2025,Hà Nội,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,  PHAN QUỐC   THẢO ,NONE,1,399000,0,399000,184000,48000,4.4,Đã hủy,Khách mua combo công sở
+ROUT04-1333,2025-10-15,Q4-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M,  ĐỖ PHƯƠNG   HÙNG ,RT10OFF,1,399000,50000,349000,184000,31000,4.6,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1146,05-08-2025,Q2-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT02-QuanTaySlim-Den-31, bùi   PHƯƠNG  Mai ,NONE,2,599000,0,1198000,575000,76000,4.0,Hoàn trả,Khách mua combo công sở
+ROUT04-1087,26/07/2025,Q3-2025,Cần Thơ,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,PHAN  gia   thảo  ,RT10OFF,2,399000,80000,718000,367000,88000,4.8,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1082,2025-08-01,Q3-2025,Đà Nẵng,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L,DƯƠNG  thị   khoa  ,RT10OFF,1,299000,50000,249000,135000,22000,4.9,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1332,22/08/2025,Q3-2025,Đà Nẵng,Xả kho Cuối mùa,RT03-AoPoloPique-XanhNavy-M,  HUỲNH GIA   TUẤN ,MEMBER50K,3,399000,50000,1147000,551000,157000,4.4,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1266,07/09/2025,Q3-2025,Hải Phòng,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32, hoàng   ĐỨC  Khoa ,RT10OFF,2,649000,30000,1268000,636000,137000,4.6,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1123,2025-03-20,Q1-2025,TP.HCM,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,  Bùi   Ngọc  MAI ,DOUBLE15,2,399000,50000,748000,367000,100000,3.8,Hoàn thành,Khách mua combo công sở
+ROUT04-1159,28/06/2025,Q2-2025,Hải Phòng,Xả kho Cuối mùa,RT01-AoSoMiLinen-Trang-L, vũ   HẢI  Châu ,MEMBER50K,-2,499000,0,0,0,0,3.8,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1297,23/06/2025,Q2-2025,Cần Thơ,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32,  DƯƠNG BẢO   GIANG ,RT10OFF,1,649000,80000,569000,318000,48000,4.3,hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1094,2025-10-19,Q4-2025,Đà Nẵng,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31, ngô   PHƯƠNG  Hưng ,NONE,3,599000,0,1797000,863000,190000,4.8,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1300,2025-02-11,Q1-2025,Đà Nẵng,Xả kho Cuối mùa,RT03-AoPoloPique-XanhNavy-M, dương   VĂN  Sơn ,RT10OFF,2,399000,80000,718000,367000,57000,4.9,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1048,10-18-2025,Q4-2025,Đà Nẵng,Xả kho Cuối mùa,RT02-QuanTaySlim-Den-31, đỗ   MINH  Yến ,RT10OFF,2,599000,30000,1168000,575000,105000,4.7,Hoàn trả,Hóa đơn đối soát sàn TMĐT
+ROUT04-1275,2025-06-11,Q2-2025,TP.HCM,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M,  VÕ HOÀNG   PHÚC ,DOUBLE15,2,399000,80000,718000,367000,58000,4.0,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1092,2025-10-24,Q4-2025,Cần Thơ,Flash Sale Ngày Đôi,RT04-QuanJeanStraight-Xanh-32,  VŨ ĐỨC   PHÚC ,RT10OFF,2,649000,50000,1248000,636000,85000,4.9,Hoàn thành,Khách mua combo công sở
+ROUT04-1351,2025-04-08,Q2-2025,Hà Nội,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31,VŨ  quốc   mai  ,RT10OFF,2,599000,30000,1168000,575000,109000,4.6,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1224,27/09/2025,Q3-2025,TP.HCM,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,  NGUYỄN THU   HƯNG ,NONE,2,399000,0,798000,367000,72000,5.0,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1345,12-26-2025,Q4-2025,Hải Phòng,Chiến dịch Xuân Hè 2025,RT02-QuanTaySlim-Den-31,BÙI  đức   mai  ,MEMBER50K,1,599000,80000,519000,288000,57000,4.1,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1268,2025-12-08,Q4-2025,Cần Thơ,Tri ân Hội viên Routine,RT01-AoSoMiLinen-Trang-L,  TRẦN VĂN   LINH ,MEMBER50K,2,499000,30000,968000,469000,123000,4.7,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1326,14/12/2025,Q4-2025,Hải Phòng,Tri ân Hội viên Routine,RT01-AoSoMiLinen-Trang-L, hồ   THỊ  Hùng ,RT10OFF,2,499000,50000,948000,469000,67000,4.5,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1272,04-17-2025,Q2-2025,Đà Nẵng,Flash Sale Ngày Đôi,RT01-AoSoMiLinen-Trang-L,NGUYỄN  minh   an  ,RT10OFF,2,499000,50000,948000,469000,94000,4.4,Hoàn thành,Khách mua combo công sở
+ROUT04-1038,05/11/2025,Q4-2025,TP.HCM,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,  Vũ   Văn  LAN ,NONE,3,399000,0,1197000,551000,124000,5.0,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1296,07-24-2025,Q3-2025,Cần Thơ,Xả kho Cuối mùa,RT05-AoThunBasic-Be-L, vũ   NGỌC  Tùng ,MEMBER50K,3,299000,30000,867000,404000,119000,4.5,hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1017,03-12-2025,Q1-2025,Hải Phòng,Chiến dịch Xuân Hè 2025,RT04-QuanJeanStraight-Xanh-32,TRẦN  văn   châu  ,NONE,3,649000,0,1947000,954000,207000,3.7,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1253,2025-11-16,Q4-2025,Hải Phòng,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L,NGÔ  bảo   linh  ,NONE,1,499000,0,499000,235000,60000,4.8,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1343,24/03/2025,Q1-2025,Cần Thơ,Xả kho Cuối mùa,RT03-AoPoloPique-XanhNavy-M,  NGUYỄN MINH   NGÂN ,MEMBER50K,1,399000,80000,319000,184000,35000,3.7,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1045,12-26-2025,Q4-2025,Đà Nẵng,Tri ân Hội viên Routine,RT02-QuanTaySlim-Den-31,  HOÀNG HOÀNG   LAN ,NONE,2,599000,0,1198000,575000,128000,4.0,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1079,2025-03-04,Q1-2025,Hải Phòng,Flash Sale Ngày Đôi,RT02-QuanTaySlim-Den-31,  TRẦN BẢO   THẢO ,MEMBER50K,2,599000,80000,1118000,575000,110000,4.2,Hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1226,09/05/2025,Q2-2025,TP.HCM,Tri ân Hội viên Routine,RT04-QuanJeanStraight-Xanh-32,  Ngô   Bảo  LAN ,MEMBER50K,2,649000,30000,1268000,636000,175000,4.3,hoàn thành,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1212,06-18-2025,Q2-2025,TP.HCM,Xả kho Cuối mùa,RT02-QuanTaySlim-Den-31, lê   QUỐC  Hùng ,DOUBLE15,2,599000,50000,1148000,575000,87000,4.6,Đã hủy,Khách mua combo công sở
+ROUT04-1174,2025-12-14,Q4-2025,Hải Phòng,Flash Sale Ngày Đôi,RT03-AoPoloPique-XanhNavy-M,  Phạm   Thị  AN ,RT10OFF,1,399000,30000,369000,184000,47000,4.1,hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1181,10/07/2025,Q3-2025,Cần Thơ,Tri ân Hội viên Routine,RT05-AoThunBasic-Be-L, trần   BẢO  Long ,MEMBER50K,2,299000,50000,548000,269000,39000,4.0,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1153,07/09/2025,Q3-2025,Đà Nẵng,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,HỒ  thị   an  ,NONE,2,399000,0,798000,367000,74000,3.9,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1117,27/02/2025,Q1-2025,TP.HCM,Tri ân Hội viên Routine,RT03-AoPoloPique-XanhNavy-M,  LÊ NGỌC   HÀ ,NONE,1,399000,0,399000,184000,26000,4.6,Hoàn thành,Đổi size tại cửa hàng trong 7 ngày
+ROUT04-1026,2025-08-25,Q3-2025,Hà Nội,Chiến dịch Xuân Hè 2025,RT01-AoSoMiLinen-Trang-L,TRẦN  anh   phúc  ,MEMBER50K,1,499000,80000,419000,235000,54000,4.5,Hoàn thành,Hóa đơn đối soát sàn TMĐT
+ROUT04-1144,2025-10-10,Q4-2025,Cần Thơ,Chiến dịch Xuân Hè 2025,RT03-AoPoloPique-XanhNavy-M,  Đỗ   Thanh  VY ,MEMBER50K,3,399000,30000,1167000,551000,124000,3.7,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1109,08-28-2025,Q3-2025,Cần Thơ,Chiến dịch Xuân Hè 2025,RT02-QuanTaySlim-Den-31, phan   NGỌC  Dũng ,DOUBLE15,2,599000,80000,1118000,575000,151000,4.7,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1264,08-18-2025,Q3-2025,Cần Thơ,Xả kho Cuối mùa,RT02-QuanTaySlim-Den-31,  PHẠM KHÁNH   VY ,RT10OFF,2,599000,30000,1168000,575000,137000,4.1,Hoàn thành,Xuất hóa đơn điện tử VAT
+ROUT04-1229,01-15-2025,Q1-2025,Hà Nội,Flash Sale Ngày Đôi,RT02-QuanTaySlim-Den-31,  HUỲNH ANH   DŨNG ,RT10OFF,1,599000,30000,569000,288000,38000,4.9,Đã hủy,Áp mã ưu đãi chiến dịch hợp lệ
+ROUT04-1069,10-17-2025,Q4-2025,Hà Nội,Tri ân Hội viên Routine,RT01-AoSoMiLinen-Trang-L,  Trần   Hải  TÙNG ,DOUBLE15,1,499000,50000,449000,235000,56000,4.0,Hoàn trả,Xuất hóa đơn điện tử VAT
+ROUT04-1051,06-21-2025,Q2-2025,Cần Thơ,Flash Sale Ngày Đôi,RT03-AoPoloPique-XanhNavy-M,  VÕ PHƯƠNG   LINH ,RT10OFF,3,399000,80000,1117000,551000,153000,4.4,Hoàn trả,Áp mã ưu đãi chiến dịch hợp lệ

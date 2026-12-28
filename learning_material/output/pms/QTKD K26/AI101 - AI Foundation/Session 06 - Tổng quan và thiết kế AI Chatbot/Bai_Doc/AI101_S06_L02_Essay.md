@@ -1,0 +1,15 @@
+# Câu hỏi bài đọc: Lesson 2 - Tư duy thiết kế AI Chatbot
+
+## Danh sách câu hỏi tự luận
+
+### Câu 1: Phân hóa thiết kế hội thoại và bảo mật thông tin cho ba nhóm người dùng tại SwiftPost
+**Câu hỏi:** Khi lập bản thiết kế nghiệp vụ cho trợ lý hội thoại tại SwiftPost, nhóm `Business Analyst Intern` chuẩn hóa thống nhất ba nhãn nhóm người dùng là `Chủ shop mới`, `Đối tác VIP` và `Người nhận cuối`. Bạn hãy nêu sự khác biệt về cách thiết kế phản hồi và ranh giới bảo mật thông tin giữa ba nhóm này.
+**Câu trả lời:** Với `Chủ shop mới`, phản hồi cần giải thích từng bước dễ hiểu, hạn chế thuật ngữ viết tắt và hướng dẫn rõ quy cách đóng gói, thông số cần chuẩn bị trước khi gửi hàng. Với `Đối tác VIP` gửi sản lượng lớn, phản hồi cần súc tích dạng gạch đầu dòng đi thẳng vào cam kết thời gian toàn trình (`SLA`), chu kỳ đối soát COD và chuyển đầu mối Quản lý tài khoản (`AM`) khi có yêu cầu đàm phán chiết khấu riêng. Với `Người nhận cuối`, bot chỉ hỗ trợ hướng dẫn tra cứu hành trình giao phát và quy định đồng kiểm tiêu chuẩn, đồng thời tuyệt đối bảo mật không tiết lộ biểu phí chiết khấu hợp đồng hay số dư ví thu hộ COD của chủ shop gửi hàng.
+
+### Câu 2: Phân định phạm vi `In-Scope` và `Out-of-Scope` trong bản thiết kế Chatbot
+**Câu hỏi:** Trước khi viết câu lệnh cấu hình kỹ thuật, bản đồ phạm vi của Chatbot giao vận tại SwiftPost cần xếp những nhóm câu hỏi nào vào vùng `In-Scope` (tự động tư vấn) và những nhóm nào vào vùng `Out-of-Scope` (bắt buộc chuyển nhân sự)?
+**Câu trả lời:** Vùng `In-Scope` bao gồm các tác vụ tra cứu quy chế công khai và tiêu chuẩn cố định: tra biểu phí niêm yết và khoảng thời gian giao hàng dự kiến (`SLA`) theo bảng chuẩn, hướng dẫn quy cách bọc lót hàng dễ vỡ/chất lỏng, danh mục hàng cấm vận chuyển và lịch chuyển tiền đối soát COD định kỳ. Ngược lại, vùng `Out-of-Scope` bao gồm mọi yêu cầu vượt thẩm quyền tự động: phê duyệt hoặc hứa mức tiền bồi thường hư hỏng – thất lạc, can thiệp sửa số điện thoại/địa chỉ người nhận trên vận đơn đang vận hành, tra cứu số dư tài chính riêng tư hoặc đàm phán giá hợp đồng B2B ngoại lệ.
+
+### Câu 3: Thiết kế nhánh hội thoại hỏi bù thông số khuyết và diễn đạt thời gian giao hàng dự kiến
+**Câu hỏi:** Khi một `Chủ shop mới` nhắn hỏi *"Gửi thùng hàng xốp nặng 1,5 kg này đi mất bao nhiêu tiền và mấy giờ ngày mai tới nơi?"* mà chưa nêu địa phương gửi – nhận và kích thước thùng, luồng hội thoại được thiết kế tốt cần phản ứng như thế nào ở cả hai vế câu hỏi?
+**Câu trả lời:** Ở vế tính phí, Chatbot kích hoạt nhánh hỏi bù thông số khuyết (`Missing-Slot Path`): tuyệt đối không tự đoán tuyến đường để tự ước lượng mức giá, mà lịch sự hỏi tối đa 2 câu ngắn gọn để thu đủ tỉnh/thành gửi – nhận và quy cách kích thước thùng nhằm đối chiếu đúng dòng trọng lượng tính cước đã lập sẵn trên bảng giá chuẩn (hoặc hướng dẫn nhập 3 chiều vào ô tính cước trên ứng dụng). Ở vế thời gian giao hàng, sau khi biết tuyến đường, Chatbot chỉ cung cấp khoảng thời gian toàn trình dự kiến theo bảng `SLA` (ví dụ *"dự kiến 3–4 ngày làm việc, không tính Chủ nhật và ngày lễ"*), không cam kết một mốc giờ giao tuyệt đối để tránh rủi ro bất khả kháng về giao thông và thời tiết.

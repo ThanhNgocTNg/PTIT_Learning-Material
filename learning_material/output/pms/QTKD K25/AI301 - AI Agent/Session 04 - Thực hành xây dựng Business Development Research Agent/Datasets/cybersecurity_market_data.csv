@@ -1,0 +1,9 @@
+﻿category,metric_name,value
+general,market_name,Thị trường Dịch vụ An toàn Thông tin & SOC tại Việt Nam
+general,market_size_usd_2024,380000000
+general,cagr_growth_rate,16.8% (2021 - 2026)
+general,regulatory_drivers,"['Nghị định 13/2023/NĐ-CP về Bảo vệ dữ liệu cá nhân (Bắt buộc lập hồ sơ đánh giá tác động)', 'Nghị định 53/2022/NĐ-CP quy định chi tiết Luật An ninh mạng (Bắt buộc lưu trữ dữ liệu tại Việt Nam)', 'Chỉ thị 09/CT-TTg của Thủ tướng Chính phủ về tăng cường bảo đảm an toàn thông tin mạng']"
+sector_breakdown_percent,Tài chính - Ngân hàng - Chứng khoán,38.2
+sector_breakdown_percent,Cơ quan Nhà nước & Hành chính công,26.5
+sector_breakdown_percent,Viễn thông & Năng lượng,17.8
+sector_breakdown_percent,"Bán lẻ, Thương mại Điện tử & Y tế",17.5

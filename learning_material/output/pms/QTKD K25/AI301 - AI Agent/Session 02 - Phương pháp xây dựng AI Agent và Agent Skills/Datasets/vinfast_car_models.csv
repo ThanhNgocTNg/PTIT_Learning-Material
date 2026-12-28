@@ -1,0 +1,11 @@
+﻿model_id,model_name,trim,msrp_battery_included_vnd,msrp_battery_subscription_vnd,battery_sub_monthly_fee_vnd,range_km,battery_kwh,segment
+VF3-BASE,VinFast VF 3,Base,322000000,240000000,900000,210,18.64,Mini-SUV điện đô thị
+VF5-PLUS,VinFast VF 5,Plus,548000000,468000000,1600000,326,37.23,A-SUV Crossover
+VF6-BASE,VinFast VF 6,Base,765000000,675000000,1800000,399,59.6,B-SUV Gia đình
+VF6-PLUS,VinFast VF 6,Plus,855000000,765000000,1800000,381,59.6,B-SUV Gia đình cao cấp
+VF7-BASE,VinFast VF 7,Base,999000000,850000000,2900000,450,75.3,C-SUV Hiện đại thể thao
+VF7-PLUS,VinFast VF 7,Plus AWD,1199000000,999000000,2900000,431,75.3,C-SUV Dẫn động 4 bánh
+VF8-ECO,VinFast VF 8,Eco,1290000000,1090000000,3500000,471,87.7,D-SUV Doanh nhân
+VF8-PLUS,VinFast VF 8,Plus,1470000000,1270000000,3500000,447,87.7,D-SUV Đẳng cấp công nghệ
+VF9-ECO,VinFast VF 9,Eco,1991000000,1589000000,4500000,438,123.0,E-SUV Full-size hạng sang
+VF9-PLUS,VinFast VF 9,Plus 6 ghế,2178000000,1786000000,4500000,423,123.0,E-SUV Cơ trưởng VIP

@@ -1,0 +1,401 @@
+﻿Record_ID,Order_Date,Quarter,Region,Sales_Channel,Product_Combo,Customer_Name,Traffic_Visits,Quantity,Unit_Price_VND,Discount_VND,Net_Revenue_VND,COGS_VND,Marketing_Cost_VND,Customer_Rating_5,Order_Status,Customer_Note
+HONG13-1375,2025-03-10,Q1-2025,Hải Phòng,web,SM-iPhone16-TradeIn, Đinh   THU  Hưng ,65,2,24990000,0,49980000,42980000,1860000,4.7,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1280,2025-04-25,Q2-2025,Hải Phòng,web,LP-MacBookAirM3-TradeIn,  HỒ GIA   YẾN ,66,1,23990000,720000,23270000,20870000,750000,3.9,Hoàn trả,Định giá thu cũ loại 1 không trầy xước
+HONG13-1273,09-18-2025,Q3-2025,Cần Thơ,TikTok Shop,PK-TaiNgheBluetooth-Combo,ĐINH  khánh   sơn  ,95,2,3490000,210000,6770000,4540000,340000,4.2,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1351, 2025-03-14 ,Q1-2025,Hải Phòng,web,LP-MacBookAirM3-TradeIn,NGUYỄN  khánh   đạt  ,62,1,23990000,1200000,22790000,20870000,1230000,4.5,Hoàn trả,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1240,12-11-2025,Q4-2025,TP.HCM,web,SM-iPhone16-TradeIn,TRẦN  phương   chi  ,66,1,24990000,1250000,23740000,21490000,1550000,3.8,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1363, 03-19-2025 ,Q1-2025,Cần Thơ,Shopee,SM-GalaxyS25-TradeIn, Hoàng   GIA  Tùng ,52,1,19990000,0,19990000,16990000,780000,4.8,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1234,2025-06-03,Q2-2025,HN,Cửa hàng Flagship,SM-GalaxyS25-TradeIn,HỒ  thanh   châu  ,164,3,19990000,0,59970000,50970000,2360000,4.2,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1033,09/09/2025,Q3-2025,Hải Phòng,Website Chính thức,PK-TaiNgheBluetooth-Combo,PHAN  phương   sơn  ,61,2,3490000,210000,6770000,4540000,240000,3.9,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1082,2025-10-15,Q4-2025,TP.HCM,web,SM-iPhone16-TradeIn,  VÕ HẢI   TUẤN ,175,3,24990000,0,74970000,64470000,3420000,4.5,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1281,05-01-2025,Q2-2025,Hải Phòng,Shopee,SM-GalaxyS25-TradeIn, Vũ   HẢI  Ngân ,75,2,19990000,0,39980000,33980000,2290000,4.9,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1376, 04-15-2025 ,Q2-2025,HCM,Website Chính thức,LP-MacBookAirM3-TradeIn,NGUYỄN  thị   ngân  ,69,1,23990000,1200000,22790000,20870000,780000,4.8,hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1306,14/06/2025,Q2-2025,HN,cua hang,SM-iPhone16-TradeIn,HOÀNG  hải   bình  ,83,2,24990000,1500000,48480000,42980000,2480000,4.6,hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1284,08-17-2025,Q3-2025,Hà Nội,web,LP-MacBookAirM3-TradeIn,BÙI  thanh   khoa  ,67,1,23990000,1200000,22790000,20870000,1040000,4.2,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1119,2025-11-13,Q4-2025,Đà Nẵng,web,SM-iPhone16-TradeIn, Đinh   ĐỨC  Quân ,134,2,24990000,2500000,47480000,42980000,2730000,4.7,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1274,2025-10-22,Q4-2025,HCM,cua hang,LP-MacBookAirM3-TradeIn,LÝ  phương   trang  ,43,1,23990000,1200000,22790000,20870000,1430000,4.1,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1283, 28/07/2025 ,Q3-2025,Đà Nẵng,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo,HỒ  mai   long  ,44,1,3490000,170000,3320000,2270000,230000,3.7,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1258,06-25-2025,Q2-2025,HN,Shopee Mall,SM-GalaxyS25-TradeIn, Lê   HOÀNG  Hưng ,106,2,19990000,1200000,38780000,33980000,2460000,4.4,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1269, 2025-05-11 ,Q2-2025,Đà Nẵng,Website Chính thức,SM-GalaxyS25-TradeIn,ĐỖ  thanh   linh  ,59,1,19990000,0,19990000,16990000,1360000,4.7,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1204,2025-12-22,Q4-2025,Cần Thơ,TikTok Shop,PK-TaiNgheBluetooth-Combo, Lê   VĂN  Lan ,44,1,3490000,170000,3320000,2270000,130000,4.1,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1188, 2025-08-24 ,Q3-2025,HCM,cua hang,PK-TaiNgheBluetooth-Combo,HỒ  hoàng   hà  ,160,3,3490000,520000,9950000,6810000,520000,3.7,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1309,28/09/2025,Q3-2025,Hải Phòng,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo,PHAN  hải   linh  ,68,1,3490000,100000,3390000,2270000,210000,4.4,Đã hủy,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1105,09-21-2025,Q3-2025,,TikTok Shop,SM-GalaxyS25-TradeIn,  VÕ ĐỨC   VY ,88,2,19990000,0,39980000,33980000,1360000,4.4,Hoàn trả,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1020,2025-08-16,Q3-2025,Hà Nội,Shopee,SM-GalaxyS25-TradeIn, Lê   GIA  Trang ,147,2,19990000,0,39980000,33980000,1280000,4.7,hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1070,10-27-2025,Q4-2025,Hải Phòng,Shopee Mall,LP-MacBookAirM3-TradeIn, Bùi   NGỌC  Linh ,74,1,23990000,1200000,22790000,20870000,1540000,4.3,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1271,10/07/2025,Q3-2025,Hải Phòng,Shopee Mall,LP-MacBookAirM3-TradeIn,  NGÔ HẢI   HÀ ,52,1,23990000,720000,23270000,20870000,770000,4.4,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1217,01-11-2025,Q1-2025,TP.HCM,Shopee,LP-MacBookAirM3-TradeIn,  LÝ HOÀNG   KIỆT ,45,1,23990000,720000,23270000,20870000,1360000,3.8,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1151,07-23-2025,Q3-2025,Hà Nội,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo, Phạm   ĐỨC  Giang ,123,3,3490000,310000,10160000,6810000,450000,4.2,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1179, 2025-11-22 ,Q4-2025,Đà Nẵng,web,PK-TaiNgheBluetooth-Combo,  HỒ THU   TÙNG ,122,3,3490000,520000,9950000,6810000,410000,3.7,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1066,06-16-2025,Q2-2025,Cần Thơ,Shopee,SM-iPhone16-TradeIn,NGÔ  thị   giang  ,73,1,24990000,0,24990000,21490000,1330000,4.7,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1120,2025-12-11,Q4-2025,Cần Thơ,Shopee Mall,PK-TaiNgheBluetooth-Combo, Hồ   MINH  Phúc ,63,1,3490000,0,3490000,2270000,130000,4.5,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1146,05/02/2025,Q1-2025,TP.HCM,Shopee Mall,LP-MacBookAirM3-TradeIn,HOÀNG  anh   kiệt  ,72,1,23990000,1200000,22790000,20870000,1030000,3.7,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1186, 26/06/2025 ,Q2-2025,DN,TikTok Shop,SM-GalaxyS25-TradeIn,  trần   hải  NGÂN ,60,1,19990000,0,19990000,16990000,1050000,4.7,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1214, 2025-10-13 ,Q4-2025,HN,TikTok Shop,SM-iPhone16-TradeIn, Đặng   VĂN  Long ,129,2,24990000,1500000,48480000,42980000,3320000,4.5,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1108,2025-12-27,Q4-2025,Đà Nẵng,Shopee,SM-GalaxyS25-TradeIn, Võ   ANH  Nam ,52,1,19990000,600000,19390000,16990000,1080000,3.9,Hoàn trả,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1357,2025-09-13,Q3-2025,HCM,Website Chính thức,SM-GalaxyS25-TradeIn,  ngô   tuấn  VY ,188,3,19990000,3000000,56970000,50970000,1750000,4.4,hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1034,16/10/2025,Q4-2025,Hà Nội,Shopee Mall,LP-MacBookAirM3-TradeIn,  LÊ ĐỨC   MAI ,195,3,23990000,3600000,68370000,62610000,4730000,3.7,Đã hủy,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1109,2025-01-23,Q1-2025,Hà Nội,Shopee Mall,SM-iPhone16-TradeIn,  hoàng   anh  LONG ,70,1,24990000,0,24990000,21490000,1080000,4.1,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1210,2025-06-24,Q2-2025,Hải Phòng,web,SM-GalaxyS25-TradeIn,  DƯƠNG KHÁNH   LAN ,163,3,19990000,1800000,58170000,50970000,2260000,3.8,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1011,2025-11-22,Q4-2025,Cần Thơ,Shopee Mall,SM-GalaxyS25-TradeIn,  ĐINH PHƯƠNG   QUÂN ,53,1,19990000,1000000,18990000,16990000,700000,4.2,Đã hủy,Định giá thu cũ loại 1 không trầy xước
+HONG13-1045,2025-09-22,Q3-2025,Đà Nẵng,Shopee Mall,SM-iPhone16-TradeIn,TRỊNH  tuấn   tuấn  ,108,2,24990000,1500000,48480000,42980000,2900000,3.6,Hoàn trả,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1261,05/09/2025,Q3-2025,DN,TikTok Shop,PK-TaiNgheBluetooth-Combo,  ĐINH THANH   TUẤN ,62,1,3490000,100000,3390000,2270000,120000,4.2,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1038,24/02/2025,Q1-2025,Hà Nội,Shopee,LP-MacBookAirM3-TradeIn,BÙI  hoàng   long  ,87,3,23990000,2160000,69810000,62610000,4370000,4.3,Đã hủy,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1190,2025-10-21,Q4-2025,Đà Nẵng,cua hang,PK-TaiNgheBluetooth-Combo,  NGUYỄN TUẤN   KHOA ,51,1,3490000,170000,3320000,2270000,160000,4.0,Hoàn trả,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1069, 2025-09-19 ,Q3-2025,Cần Thơ,cua hang,SM-iPhone16-TradeIn,  DƯƠNG THANH   TÙNG ,229,4,24990000,0,99960000,85970000,5650000,3.7,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1133,01-06-2025,Q1-2025,Đà Nẵng,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo, Phan   MAI  Bình ,158,0,3490000,0,0,0,0,3.8,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1115,2025-07-09,Q3-2025,Hà Nội,Website Chính thức,SM-iPhone16-TradeIn,  đinh   minh  TÙNG ,33,1,24990000,750000,24240000,21490000,1480000,3.8,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1199,26/07/2025,Q3-2025,DN,web,LP-MacBookAirM3-TradeIn,  đinh   đức  GIANG ,220,4,23990000,0,95960000,83490000,5420000,3.9,hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1279,2025-03-21,Q1-2025,DN,Shopee,PK-TaiNgheBluetooth-Combo,  võ   thị  SƠN ,55,1,3490000,0,3490000,2270000,230000,4.1,hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1154,20/10/2025,Q4-2025,Hà Nội,Shopee,LP-MacBookAirM3-TradeIn,  đỗ   mai  KIỆT ,163,3,23990000,3600000,68370000,62610000,3540000,3.8,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1067,24/07/2025,Q3-2025,TP.HCM,Shopee Mall,LP-MacBookAirM3-TradeIn,  LÝ HOÀNG   YẾN ,108,2,23990000,2400000,45580000,41740000,3120000,3.9,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1096,25/12/2025,Q4-2025,Hà Nội,Shopee,SM-iPhone16-TradeIn,PHẠM  quốc   khoa  ,78,2,24990000,0,49980000,42980000,2090000,3.8,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1275, 05/11/2025 ,Q4-2025,DN,cua hang,SM-iPhone16-TradeIn,PHAN  phương   chi  ,92,3,24990000,3750000,71220000,64470000,2210000,4.2,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1264, 2025-12-10 ,Q4-2025,Hà Nội,Cửa hàng Flagship,LP-MacBookAirM3-TradeIn,  ĐẶNG MINH   MAI ,60,2,23990000,2400000,45580000,41740000,2000000,4.4,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1166,2025-10-16,Q4-2025,Hà Nội,TikTok Shop,SM-GalaxyS25-TradeIn,ĐẶNG  thanh   mai  ,71,1,19990000,1000000,18990000,16990000,900000,4.2,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1297,2025-09-01,Q3-2025,HN,TikTok Shop,LP-MacBookAirM3-TradeIn,  đinh   quốc  QUÂN ,55,1,23990000,0,23990000,20870000,1670000,4.2,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1014,2025-02-10,Q1-2025,DN,Cửa hàng Flagship,SM-iPhone16-TradeIn, Phạm   THU  Bình ,60,2,24990000,1500000,48480000,42980000,2820000,4.2,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1233,2025-05-12,Q2-2025,Hải Phòng,Shopee,LP-MacBookAirM3-TradeIn,  LÝ BẢO   NGÂN ,118,2,23990000,2400000,45580000,41740000,1790000,4.3,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1061,2025-01-12,Q1-2025,Hải Phòng,Website Chính thức,SM-GalaxyS25-TradeIn, Hoàng   VĂN  Sơn ,61,1,19990000,1000000,18990000,16990000,1270000,4.9,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1187,02/07/2025,Q3-2025,Hà Nội,web,LP-MacBookAirM3-TradeIn,  DƯƠNG TUẤN   AN ,73,1,23990000,1200000,22790000,20870000,1490000,4.5,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1176,2025-08-23,Q3-2025,HN,Shopee Mall,SM-iPhone16-TradeIn, Bùi   KHÁNH  Huyền ,68,1,24990000,0,24990000,21490000,880000,4.0,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1380,2025-08-26,Q3-2025,Hải Phòng,web,PK-TaiNgheBluetooth-Combo,  lý   thanh  KIỆT ,59,1,3490000,170000,3320000,2270000,100000,4.9,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1019,2025-07-17,Q3-2025,TP.HCM,cua hang,SM-GalaxyS25-TradeIn,  võ   minh  NAM ,136,3,19990000,0,59970000,50970000,2270000,3.7,hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1093,2025-09-23,Q3-2025,Hải Phòng,Shopee Mall,PK-TaiNgheBluetooth-Combo,HỒ  văn   dũng  ,54,1,3490000,100000,3390000,2270000,190000,3.9,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1346, 2025-10-08 ,Q4-2025,HN,Shopee,PK-TaiNgheBluetooth-Combo,ĐẶNG  phương   hà  ,52,1,3490000,100000,3390000,2270000,170000,3.9,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1337,13/01/2025,Q1-2025,HN,cua hang,LP-MacBookAirM3-TradeIn,  lê   gia  TUẤN ,88,2,23990000,0,47980000,41740000,2480000,4.9,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1016,14/04/2025,Q2-2025,TP.HCM,web,SM-iPhone16-TradeIn,  võ   thị  TUẤN ,129,2,24990000,1500000,48480000,42980000,2930000,3.7,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1027,03-07-2025,Q1-2025,Cần Thơ,TikTok Shop,SM-iPhone16-TradeIn,  ĐẶNG QUỐC   THẢO ,70,1,24990000,1250000,23740000,21490000,1270000,4.8,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1097, 24/01/2025 ,Q1-2025,Hà Nội,cua hang,LP-MacBookAirM3-TradeIn,  NGUYỄN HẢI   SƠN ,54,1,23990000,0,23990000,20870000,1670000,4.9,hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1253,2025-01-06,Q1-2025,Hải Phòng,web,SM-GalaxyS25-TradeIn,  phạm   mai  CHÂU ,125,-2,19990000,0,0,0,0,4.0,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1298,15/10/2025,Q4-2025,HCM,TikTok Shop,SM-GalaxyS25-TradeIn,LÝ  thu   hưng  ,150,3,19990000,1800000,58170000,50970000,1780000,4.5,hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1335,2025-11-04,Q4-2025,Đà Nẵng,web,SM-GalaxyS25-TradeIn,  VŨ KHÁNH   VY ,59,1,19990000,1000000,18990000,16990000,1050000,4.2,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1251,2025-11-14,Q4-2025,DN,Shopee,LP-MacBookAirM3-TradeIn,  phạm   mai  VY ,145,2,23990000,0,47980000,41740000,2820000,4.9,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1212, 16/08/2025 ,Q3-2025,Hải Phòng,Shopee,PK-TaiNgheBluetooth-Combo, Trần   ANH  Hà ,64,1,3490000,100000,3390000,2270000,230000,3.6,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1174,02/06/2025,Q2-2025,Đà Nẵng,cua hang,SM-GalaxyS25-TradeIn,  trịnh   ngọc  BÌNH ,214,3,19990000,0,59970000,50970000,2720000,4.6,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1149,2025-05-23,Q2-2025,HN,Website Chính thức,PK-TaiNgheBluetooth-Combo,  HOÀNG KHÁNH   GIANG ,74,1,3490000,0,3490000,2270000,180000,4.5,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1276,04/12/2025,Q4-2025,Hải Phòng,TikTok Shop,LP-MacBookAirM3-TradeIn,  TRỊNH BẢO   THẢO ,131,4,23990000,2880000,93080000,83490000,3650000,4.6,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1129,09-10-2025,Q3-2025,Hà Nội,web,PK-TaiNgheBluetooth-Combo,NGÔ  hoàng   long  ,96,2,3490000,350000,6630000,4540000,380000,4.8,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1184,15/04/2025,Q2-2025,TP.HCM,Cửa hàng Flagship,SM-iPhone16-TradeIn, Trịnh   HOÀNG  Khoa ,209,3,24990000,0,74970000,64470000,4910000,4.4,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1201,09-05-2025,Q3-2025,TP.HCM,Shopee,PK-TaiNgheBluetooth-Combo,  bùi   hoàng  THẢO ,33,1,3490000,170000,3320000,2270000,120000,4.7,hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1253,2025-01-06,Q1-2025,Hải Phòng,web,SM-GalaxyS25-TradeIn,  phạm   mai  CHÂU ,125,-2,19990000,0,0,0,0,4.0,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1091,07-01-2025,Q3-2025,DN,Website Chính thức,SM-GalaxyS25-TradeIn,  ĐINH HẢI   PHÚC ,122,2,19990000,1200000,38780000,33980000,1640000,4.9,Hoàn trả,Định giá thu cũ loại 1 không trầy xước
+HONG13-1268,2025-04-16,Q2-2025,Cần Thơ,TikTok Shop,SM-iPhone16-TradeIn,  HOÀNG QUỐC   HƯNG ,73,1,24990000,750000,24240000,21490000,1510000,3.7,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1138,06/06/2025,Q2-2025,HCM,Website Chính thức,PK-TaiNgheBluetooth-Combo,  ĐẶNG GIA   DŨNG ,141,2,3490000,210000,6770000,4540000,310000,3.9,Đã hủy,Định giá thu cũ loại 1 không trầy xước
+HONG13-1194,2025-02-04,Q1-2025,Hải Phòng,Shopee Mall,SM-GalaxyS25-TradeIn, Hoàng   THU  Giang ,211,5,19990000,0,99950000,84960000,5500000,4.6,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1142,2025-10-12,Q4-2025,Hải Phòng,web,LP-MacBookAirM3-TradeIn,  ngô   minh  AN ,60,1,23990000,0,23990000,20870000,1030000,4.0,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1282,2025-06-17,Q2-2025,Hà Nội,Website Chính thức,SM-iPhone16-TradeIn,  ngô   văn  PHÚC ,62,1,24990000,1250000,23740000,21490000,1200000,4.9,hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1329,05-07-2025,Q2-2025,Hải Phòng,TikTok Shop,SM-iPhone16-TradeIn,  ngô   thị  HUYỀN ,160,4,24990000,0,99960000,85970000,6010000,4.5,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1304, 04-03-2025 ,Q2-2025,HCM,TikTok Shop,SM-GalaxyS25-TradeIn, Hồ   VĂN  Châu ,49,1,19990000,1000000,18990000,16990000,630000,4.8,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1113,05-12-2025,Q2-2025,Cần Thơ,Cửa hàng Flagship,SM-GalaxyS25-TradeIn,  NGÔ HOÀNG   NGÂN ,93,2,19990000,0,39980000,33980000,2180000,4.2,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1277,05/01/2025,Q1-2025,HCM,web,SM-iPhone16-TradeIn,  VÕ KHÁNH   QUÂN ,274,5,24990000,6250000,118700000,107460000,6920000,4.1,Hoàn trả,Định giá thu cũ loại 1 không trầy xước
+HONG13-1290, 19/02/2025 ,Q1-2025,Đà Nẵng,Shopee,SM-iPhone16-TradeIn,  hoàng   đức  QUÂN ,176,4,24990000,3000000,96960000,85970000,6360000,4.8,hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1041, 24/05/2025 ,Q2-2025,DN,Shopee Mall,SM-iPhone16-TradeIn,VÕ  tuấn   chi  ,108,2,24990000,1500000,48480000,42980000,2190000,4.4,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1118,2025-10-27,Q4-2025,HN,TikTok Shop,SM-iPhone16-TradeIn,NGÔ  quốc   yến  ,188,4,24990000,0,99960000,85970000,3790000,3.8,Đã hủy,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1090,2025-06-18,Q2-2025,DN,Shopee,SM-GalaxyS25-TradeIn,  BÙI MINH   BÌNH ,182,5,19990000,3000000,96950000,84960000,5900000,4.7,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1372, 12-07-2025 ,Q4-2025,TP.HCM,web,SM-iPhone16-TradeIn,HOÀNG  thu   quân  ,208,5,24990000,6250000,118700000,107460000,3650000,4.1,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1262,10-03-2025,Q4-2025,TP.HCM,Website Chính thức,SM-GalaxyS25-TradeIn,  PHAN THỊ   AN ,67,1,19990000,600000,19390000,16990000,840000,3.7,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1211,07-26-2025,Q3-2025,HCM,cua hang,LP-MacBookAirM3-TradeIn,  HỒ THANH   QUÂN ,58,1,23990000,1200000,22790000,20870000,710000,4.0,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1237,26/09/2025,Q3-2025,HN,TikTok Shop,LP-MacBookAirM3-TradeIn,  TRẦN KHÁNH   KIỆT ,148,2,23990000,1440000,46540000,41740000,2170000,4.5,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1286, 12/10/2025 ,Q4-2025,HCM,Website Chính thức,SM-GalaxyS25-TradeIn,  LÊ QUỐC   AN ,217,3,19990000,0,59970000,50970000,2950000,4.0,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1130,2025-10-15,Q4-2025,Đà Nẵng,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo,LÝ  văn   dũng  ,142,4,3490000,700000,13260000,9070000,540000,4.0,Đã hủy,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1257, 2025-05-25 ,Q2-2025,HN,Shopee,SM-GalaxyS25-TradeIn,  ĐỖ THỊ   SƠN ,48,1,19990000,600000,19390000,16990000,1020000,4.0,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1218,2025-02-21,Q1-2025,Đà Nẵng,Cửa hàng Flagship,LP-MacBookAirM3-TradeIn,ĐINH  ngọc   chi  ,171,5,23990000,0,119950000,104360000,5790000,4.3,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1366,06-25-2025,Q2-2025,DN,cua hang,SM-GalaxyS25-TradeIn, Võ   NGỌC  Đạt ,52,1,19990000,1000000,18990000,16990000,660000,4.0,hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1259, 07-15-2025 ,Q3-2025,Hà Nội,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo,  LÝ THU   TRANG ,58,1,3490000,100000,3390000,2270000,150000,4.1,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1037,2025-01-04,Q1-2025,Hải Phòng,TikTok Shop,SM-iPhone16-TradeIn, Trịnh   PHƯƠNG  Bình ,88,2,24990000,0,49980000,42980000,2870000,4.3,hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1359,24/11/2025,Q4-2025,DN,web,SM-iPhone16-TradeIn,  LÝ THANH   TÙNG ,140,2,24990000,0,49980000,42980000,1690000,4.1,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1083,24/11/2025,Q4-2025,DN,Shopee Mall,SM-GalaxyS25-TradeIn, Bùi   HOÀNG  Yến ,142,2,19990000,1200000,38780000,33980000,2600000,3.6,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1004, 2025-04-14 ,Q2-2025,Hải Phòng,web,SM-iPhone16-TradeIn, Vũ   HẢI  Đạt ,60,2,24990000,0,49980000,42980000,3250000,3.9,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1087, 03-17-2025 ,Q1-2025,Hà Nội,cua hang,LP-MacBookAirM3-TradeIn,  hoàng   hải  MAI ,72,2,23990000,2400000,45580000,41740000,3050000,4.4,Hoàn trả,Định giá thu cũ loại 1 không trầy xước
+HONG13-1060, 12-22-2025 ,Q4-2025,Hà Nội,Shopee Mall,LP-MacBookAirM3-TradeIn,LÊ  hoàng   giang  ,216,4,23990000,4800000,91160000,83490000,5600000,4.8,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1272,2025-08-13,Q3-2025,Cần Thơ,web,SM-GalaxyS25-TradeIn,  lý   tuấn  CHI ,49,1,19990000,600000,19390000,16990000,1120000,3.7,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1252,12-18-2025,Q4-2025,Đà Nẵng,Website Chính thức,PK-TaiNgheBluetooth-Combo,  VŨ THANH   HUYỀN ,74,1,3490000,100000,3390000,2270000,120000,4.9,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1379, 20/07/2025 ,Q3-2025,Hải Phòng,cua hang,PK-TaiNgheBluetooth-Combo,  võ   ngọc  VY ,203,3,3490000,520000,9950000,6810000,490000,3.8,hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1064,04-27-2025,Q2-2025,DN,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo,  hồ   thu  LONG ,219,3,3490000,310000,10160000,6810000,350000,4.6,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1012,14/12/2025,Q4-2025,HN,Website Chính thức,PK-TaiNgheBluetooth-Combo,PHẠM  mai   bình  ,62,1,3490000,170000,3320000,2270000,100000,4.0,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1178,10-23-2025,Q4-2025,DN,cua hang,PK-TaiNgheBluetooth-Combo,  LÝ HẢI   TÙNG ,59,2,3490000,210000,6770000,4540000,210000,3.9,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1228,09/12/2025,Q4-2025,Cần Thơ,Shopee,SM-GalaxyS25-TradeIn, Hồ   PHƯƠNG  Kiệt ,41,1,19990000,1000000,18990000,16990000,1240000,3.7,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1071,2025-11-20,Q4-2025,HN,Shopee Mall,SM-iPhone16-TradeIn,VÕ  gia   hà  ,144,4,24990000,3000000,96960000,85970000,3210000,4.8,Đã hủy,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1098,02-07-2025,Q1-2025,Cần Thơ,TikTok Shop,SM-GalaxyS25-TradeIn,  phan   gia  GIANG ,123,3,19990000,1800000,58170000,50970000,2430000,4.7,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1073,2025-01-15,Q1-2025,TP.HCM,cua hang,LP-MacBookAirM3-TradeIn,  bùi   thị  SƠN ,55,,23990000,1200000,22790000,20870000,730000,4.8,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1116, 01/08/2025 ,Q3-2025,HCM,Shopee Mall,LP-MacBookAirM3-TradeIn, Đinh   THỊ  Bình ,112,3,23990000,0,71970000,62610000,2540000,4.1,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1068,08-06-2025,Q3-2025,TP.HCM,Shopee,SM-GalaxyS25-TradeIn,LÊ  thị   trang  ,197,4,19990000,4000000,75960000,67970000,3650000,3.7,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1125, 05-04-2025 ,Q2-2025,Hải Phòng,Website Chính thức,PK-TaiNgheBluetooth-Combo,TRỊNH  quốc   trang  ,60,1,3490000,100000,3390000,2270000,230000,4.7,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1152,18/08/2025,Q3-2025,TP.HCM,Shopee Mall,PK-TaiNgheBluetooth-Combo, Phan   NGỌC  Thảo ,146,4,3490000,700000,13260000,9070000,800000,3.8,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1319,28/07/2025,Q3-2025,HN,Shopee,LP-MacBookAirM3-TradeIn,  lý   đức  YẾN ,79,2,23990000,1440000,46540000,41740000,1970000,3.9,hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1078,2025-06-12,Q2-2025,Hà Nội,web,PK-TaiNgheBluetooth-Combo,  phạm   đức  ĐẠT ,128,2,3490000,0,6980000,4540000,260000,4.0,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1006,08/06/2025,Q2-2025,TP.HCM,web,LP-MacBookAirM3-TradeIn,DƯƠNG  văn   long  ,84,2,23990000,0,47980000,41740000,2910000,4.7,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1140,11/08/2025,Q3-2025,Đà Nẵng,web,SM-GalaxyS25-TradeIn,PHẠM  hải   trang  ,37,1,19990000,0,19990000,16990000,660000,4.2,Đã hủy,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1032,2025-08-02,Q3-2025,Hải Phòng,web,PK-TaiNgheBluetooth-Combo,  DƯƠNG TUẤN   TRANG ,121,2,3490000,210000,6770000,4540000,360000,4.5,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1229,09/01/2025,Q1-2025,DN,Website Chính thức,SM-iPhone16-TradeIn, Đỗ   ANH  Vy ,143,2,24990000,1500000,48480000,42980000,2320000,4.0,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1086,12/02/2025,Q1-2025,Hà Nội,web,SM-iPhone16-TradeIn, Lý   QUỐC  Hà ,59,1,24990000,1250000,23740000,21490000,720000,4.8,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1231,03-12-2025,Q1-2025,DN,Cửa hàng Flagship,LP-MacBookAirM3-TradeIn, Võ   HOÀNG  Hà ,52,1,23990000,720000,23270000,20870000,1430000,4.5,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1128,08-01-2025,Q3-2025,HN,TikTok Shop,PK-TaiNgheBluetooth-Combo,  ĐẶNG VĂN   NAM ,218,3,3490000,310000,10160000,6810000,510000,4.9,Đã hủy,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1340,2025-04-07,Q2-2025,Hải Phòng,Website Chính thức,SM-iPhone16-TradeIn,  ĐẶNG HOÀNG   AN ,154,3,24990000,0,74970000,64470000,5070000,4.5,hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1370,05/10/2025,Q4-2025,Hà Nội,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo,  ĐINH TUẤN   KHOA ,58,1,3490000,0,3490000,2270000,150000,3.8,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1381,01/09/2025,Q3-2025,Hà Nội,cua hang,SM-GalaxyS25-TradeIn,  phạm   tuấn  AN ,146,3,19990000,0,59970000,50970000,2680000,4.5,hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1226,10-20-2025,Q4-2025,Cần Thơ,Website Chính thức,PK-TaiNgheBluetooth-Combo,  đặng   đức  DŨNG ,253,5,3490000,0,17450000,11340000,1080000,4.7,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1256,04-06-2025,Q2-2025,Cần Thơ,Shopee,SM-GalaxyS25-TradeIn, Vũ   BẢO  Bình ,50,1,19990000,1000000,18990000,16990000,1230000,3.6,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1369, 2025-09-05 ,Q3-2025,Hà Nội,Shopee,SM-iPhone16-TradeIn, Lê   THANH  Yến ,42,1,24990000,750000,24240000,21490000,1050000,4.6,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1191, 14/11/2025 ,Q4-2025,DN,TikTok Shop,LP-MacBookAirM3-TradeIn,  VŨ NGỌC   SƠN ,132,2,23990000,1440000,46540000,41740000,1820000,4.6,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1266,01/02/2025,Q1-2025,HN,TikTok Shop,LP-MacBookAirM3-TradeIn,  dương   bảo  CHÂU ,45,1,23990000,720000,23270000,20870000,840000,4.1,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1312,23/12/2025,Q4-2025,Hải Phòng,Website Chính thức,SM-GalaxyS25-TradeIn,  HOÀNG HẢI   LAN ,87,2,19990000,2000000,37980000,33980000,1990000,4.7,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1134,18/02/2025,Q1-2025,Hà Nội,cua hang,SM-GalaxyS25-TradeIn,PHAN  hoàng   linh  ,39,1,19990000,0,19990000,16990000,1080000,4.4,Hoàn trả,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1031,2025-07-21,Q3-2025,Hà Nội,Shopee,SM-GalaxyS25-TradeIn,  đinh   mai  CHÂU ,129,2,19990000,2000000,37980000,33980000,1770000,4.4,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1216,2025-12-09,Q4-2025,Hải Phòng,Cửa hàng Flagship,SM-iPhone16-TradeIn, Nguyễn   GIA  Vy ,31,1,24990000,0,24990000,21490000,770000,3.6,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1326,2025-02-16,Q1-2025,DN,Website Chính thức,SM-iPhone16-TradeIn,VÕ  hoàng   mai  ,57,1,24990000,0,24990000,21490000,1070000,4.5,Hoàn trả,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1058, 2025-10-04 ,Q4-2025,Cần Thơ,Shopee Mall,LP-MacBookAirM3-TradeIn,  phan   ngọc  SƠN ,71,1,23990000,1200000,22790000,20870000,1150000,4.5,hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1101,15/05/2025,Q2-2025,DN,cua hang,LP-MacBookAirM3-TradeIn,  vũ   khánh  HƯNG ,43,1,23990000,720000,23270000,20870000,1050000,4.4,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1308, 08-13-2025 ,Q3-2025,TP.HCM,Cửa hàng Flagship,SM-iPhone16-TradeIn,BÙI  anh   châu  ,33,1,24990000,750000,24240000,21490000,930000,4.8,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1313, 07/01/2025 ,Q1-2025,Hải Phòng,web,LP-MacBookAirM3-TradeIn,  phan   phương  GIANG ,56,0,23990000,0,0,0,0,4.4,hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1100,2025-04-22,Q2-2025,HN,Website Chính thức,LP-MacBookAirM3-TradeIn,  đỗ   tuấn  BÌNH ,174,4,23990000,2880000,93080000,83490000,3840000,3.7,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1026,02-06-2025,Q1-2025,HCM,Website Chính thức,SM-GalaxyS25-TradeIn,  HỒ BẢO   TUẤN ,337,5,19990000,3000000,96950000,84960000,3300000,4.3,hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1165,09-08-2025,Q3-2025,HN,cua hang,SM-iPhone16-TradeIn, Phan   HẢI  Châu ,48,1,24990000,750000,24240000,21490000,1330000,4.5,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1053, 01/05/2025 ,Q2-2025,Đà Nẵng,Cửa hàng Flagship,SM-GalaxyS25-TradeIn, Lê   MINH  Dũng ,67,1,19990000,600000,19390000,16990000,1040000,4.0,Đã hủy,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1199,26/07/2025,Q3-2025,DN,web,LP-MacBookAirM3-TradeIn,  đinh   đức  GIANG ,220,4,23990000,0,95960000,83490000,5420000,3.9,hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1007,23/07/2025,Q3-2025,HN,Shopee Mall,LP-MacBookAirM3-TradeIn,  võ   bảo  TUẤN ,246,4,23990000,4800000,91160000,83490000,2820000,4.3,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1156,2025-12-05,Q4-2025,TP.HCM,Shopee Mall,PK-TaiNgheBluetooth-Combo,TRẦN  bảo   dũng  ,203,3,3490000,520000,9950000,6810000,310000,3.8,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1361,2025-01-17,Q1-2025,Hải Phòng,web,PK-TaiNgheBluetooth-Combo,VŨ  mai   trang  ,118,2,3490000,350000,6630000,4540000,440000,3.8,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1377, 05-17-2025 ,Q2-2025,DN,Website Chính thức,PK-TaiNgheBluetooth-Combo,  ngô   thanh  NAM ,172,4,3490000,700000,13260000,9070000,450000,4.7,hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1008,2025-08-07,Q3-2025,Hà Nội,Shopee Mall,SM-iPhone16-TradeIn, Lê   QUỐC  Quân ,150,2,24990000,1500000,48480000,42980000,2200000,3.9,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1263,10/11/2025,Q4-2025,HCM,Shopee,SM-iPhone16-TradeIn,  VŨ THANH   DŨNG ,50,1,24990000,750000,24240000,21490000,910000,4.3,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1124,04-04-2025,Q2-2025,Hà Nội,Website Chính thức,SM-iPhone16-TradeIn,  lý   đức  PHÚC ,63,1,24990000,1250000,23740000,21490000,1020000,4.9,Đã hủy,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1360, 12-11-2025 ,Q4-2025,TP.HCM,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo,ĐINH  ngọc   lan  ,76,2,3490000,210000,6770000,4540000,380000,4.9,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1136,2025-04-20,Q2-2025,Hải Phòng,TikTok Shop,SM-GalaxyS25-TradeIn,PHAN  khánh   sơn  ,100,3,19990000,1800000,58170000,50970000,3460000,4.4,Hoàn trả,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1289,24/01/2025,Q1-2025,Hà Nội,TikTok Shop,SM-GalaxyS25-TradeIn,  lê   thanh  NAM ,167,4,19990000,0,79960000,67970000,3230000,3.8,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1195, 24/03/2025 ,Q1-2025,Hà Nội,Shopee Mall,LP-MacBookAirM3-TradeIn,VŨ  thu   nam  ,67,2,23990000,1440000,46540000,41740000,1490000,4.5,Đã hủy,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1192,27/12/2025,Q4-2025,HN,Shopee Mall,PK-TaiNgheBluetooth-Combo,  ngô   phương  YẾN ,370,5,3490000,870000,16580000,11340000,1060000,4.7,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1225,19/09/2025,Q3-2025,Cần Thơ,Shopee,LP-MacBookAirM3-TradeIn, Vũ   ANH  Vy ,114,2,23990000,0,47980000,41740000,2230000,4.9,Hoàn trả,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1073,2025-01-15,Q1-2025,TP.HCM,cua hang,LP-MacBookAirM3-TradeIn,  bùi   thị  SƠN ,55,,23990000,1200000,22790000,20870000,730000,4.8,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1039,2025-03-06,Q1-2025,Đà Nẵng,cua hang,SM-iPhone16-TradeIn,ĐỖ  thị   trang  ,124,2,24990000,2500000,47480000,42980000,2600000,5.0,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1292, 04-22-2025 ,Q2-2025,TP.HCM,Cửa hàng Flagship,SM-GalaxyS25-TradeIn,HOÀNG  đức   tùng  ,149,2,19990000,1200000,38780000,33980000,1890000,4.8,Đã hủy,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1160,28/04/2025,Q2-2025,Đà Nẵng,TikTok Shop,LP-MacBookAirM3-TradeIn, Hoàng   VĂN  Phúc ,93,2,23990000,2400000,45580000,41740000,1800000,4.6,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1189,09-26-2025,Q3-2025,Cần Thơ,Cửa hàng Flagship,SM-iPhone16-TradeIn,  đinh   mai  THẢO ,124,2,24990000,2500000,47480000,42980000,2690000,4.5,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1003,03-13-2025,Q1-2025,Cần Thơ,web,SM-GalaxyS25-TradeIn,BÙI  khánh   quân  ,73,1,19990000,0,19990000,16990000,1060000,4.5,hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1170,2025-02-28,Q1-2025,Đà Nẵng,cua hang,SM-iPhone16-TradeIn,VÕ  bảo   lan  ,120,3,24990000,0,74970000,64470000,3360000,3.7,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1383,2025-11-19,Q4-2025,Đà Nẵng,cua hang,PK-TaiNgheBluetooth-Combo, Lê   HOÀNG  Bình ,82,2,3490000,210000,6770000,4540000,470000,4.4,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1122,2025-02-01,Q1-2025,Hải Phòng,cua hang,SM-iPhone16-TradeIn,  VŨ HẢI   THẢO ,132,2,24990000,1500000,48480000,42980000,3330000,4.5,Hoàn trả,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1320, 11/08/2025 ,Q3-2025,HN,Shopee Mall,SM-iPhone16-TradeIn,  TRẦN PHƯƠNG   TUẤN ,115,2,24990000,0,49980000,42980000,1510000,4.9,hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1291,2025-03-06,Q1-2025,TP.HCM,Website Chính thức,SM-iPhone16-TradeIn,PHAN  anh   bình  ,49,1,24990000,750000,24240000,21490000,1590000,4.7,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1141, 09/09/2025 ,Q3-2025,HN,cua hang,PK-TaiNgheBluetooth-Combo,  võ   thanh  BÌNH ,141,3,3490000,310000,10160000,6810000,410000,4.1,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1117, 01/09/2025 ,Q3-2025,Cần Thơ,Cửa hàng Flagship,LP-MacBookAirM3-TradeIn,  TRẦN GIA   YẾN ,115,2,23990000,1440000,46540000,41740000,1670000,4.1,hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1059,11-10-2025,Q4-2025,Đà Nẵng,cua hang,LP-MacBookAirM3-TradeIn, Vũ   GIA  Long ,112,2,23990000,2400000,45580000,41740000,2960000,3.8,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1028,04-20-2025,Q2-2025,HCM,TikTok Shop,PK-TaiNgheBluetooth-Combo,  vũ   hải  CHI ,55,1,3490000,170000,3320000,2270000,160000,3.9,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1126,06-17-2025,Q2-2025,Hà Nội,Website Chính thức,SM-GalaxyS25-TradeIn,  DƯƠNG BẢO   ĐẠT ,264,4,19990000,2400000,77560000,67970000,3410000,4.0,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1331,07-04-2025,Q3-2025,HCM,cua hang,PK-TaiNgheBluetooth-Combo,  nguyễn   gia  MAI ,38,1,3490000,100000,3390000,2270000,200000,4.0,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1305,05-16-2025,Q2-2025,Hải Phòng,cua hang,LP-MacBookAirM3-TradeIn,NGÔ  hoàng   vy  ,76,2,23990000,1440000,46540000,41740000,2570000,4.2,Đã hủy,Định giá thu cũ loại 1 không trầy xước
+HONG13-1224, 08-02-2025 ,Q3-2025,Cần Thơ,Cửa hàng Flagship,SM-iPhone16-TradeIn,  vũ   quốc  NAM ,85,2,24990000,0,49980000,42980000,3020000,3.7,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1198,06-10-2025,Q2-2025,Cần Thơ,cua hang,LP-MacBookAirM3-TradeIn,  HỒ NGỌC   CHÂU ,49,1,23990000,720000,23270000,20870000,900000,4.2,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1349,01-16-2025,Q1-2025,HCM,Cửa hàng Flagship,SM-iPhone16-TradeIn, Ngô   THU  Mai ,41,1,24990000,750000,24240000,21490000,1220000,4.3,Đã hủy,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1037,2025-01-04,Q1-2025,Hải Phòng,TikTok Shop,SM-iPhone16-TradeIn, Trịnh   PHƯƠNG  Bình ,88,2,24990000,0,49980000,42980000,2870000,4.3,hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1328,02/04/2025,Q2-2025,Hải Phòng,Shopee,SM-iPhone16-TradeIn,  VÕ THANH   NGÂN ,106,2,24990000,0,49980000,42980000,2900000,4.3,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1005,20/05/2025,Q2-2025,DN,Shopee,SM-GalaxyS25-TradeIn,  võ   hoàng  HÀ ,47,1,19990000,600000,19390000,16990000,1280000,4.2,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1094,21/10/2025,Q4-2025,Cần Thơ,cua hang,SM-iPhone16-TradeIn,  võ   thanh  TUẤN ,90,2,24990000,1500000,48480000,42980000,3210000,5.0,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1029,05-10-2025,Q2-2025,HN,cua hang,SM-GalaxyS25-TradeIn, Bùi   KHÁNH  Châu ,206,4,19990000,4000000,75960000,67970000,4550000,3.8,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1081,19/09/2025,Q3-2025,Hải Phòng,web,PK-TaiNgheBluetooth-Combo,  DƯƠNG ĐỨC   TÙNG ,58,1,3490000,100000,3390000,2270000,190000,4.5,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1009, 02/09/2025 ,Q3-2025,HCM,cua hang,SM-iPhone16-TradeIn, Đỗ   HẢI  Tùng ,67,1,24990000,1250000,23740000,21490000,1580000,3.8,hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1088,2025-04-27,Q2-2025,HCM,web,SM-iPhone16-TradeIn, Đặng   KHÁNH  Phúc ,129,4,24990000,0,99960000,85970000,6930000,4.7,hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1025, 2025-01-08 ,Q1-2025,,cua hang,PK-TaiNgheBluetooth-Combo,  phạm   gia  YẾN ,66,1,3490000,0,3490000,2270000,240000,3.8,Hoàn trả,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1075,03-21-2025,Q1-2025,HCM,Website Chính thức,SM-GalaxyS25-TradeIn,  bùi   văn  YẾN ,61,2,19990000,1200000,38780000,33980000,2100000,3.8,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1040,2025-04-01,Q2-2025,Cần Thơ,TikTok Shop,LP-MacBookAirM3-TradeIn,ĐỖ  đức   an  ,65,2,23990000,0,47980000,41740000,1940000,4.5,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1206,24/02/2025,Q1-2025,Hải Phòng,Cửa hàng Flagship,SM-GalaxyS25-TradeIn,  phạm   phương  HÀ ,57,1,19990000,600000,19390000,16990000,660000,4.4,Đã hủy,Định giá thu cũ loại 1 không trầy xước
+HONG13-1246, 17/06/2025 ,Q2-2025,Cần Thơ,Cửa hàng Flagship,SM-iPhone16-TradeIn,  bùi   gia  MAI ,149,2,24990000,0,49980000,42980000,2540000,3.7,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1144,10/12/2025,Q4-2025,Hải Phòng,Shopee Mall,LP-MacBookAirM3-TradeIn,TRỊNH  quốc   lan  ,79,2,23990000,0,47980000,41740000,2390000,4.8,hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1350, 02-05-2025 ,Q1-2025,TP.HCM,TikTok Shop,PK-TaiNgheBluetooth-Combo, Võ   GIA  An ,205,4,3490000,700000,13260000,9070000,760000,3.8,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1293,05-22-2025,Q2-2025,HCM,Shopee,SM-iPhone16-TradeIn,HOÀNG  bảo   khoa  ,123,3,24990000,0,74970000,64470000,5050000,4.2,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1373,01-17-2025,Q1-2025,Đà Nẵng,Shopee,PK-TaiNgheBluetooth-Combo,  vũ   thu  TRANG ,31,1,3490000,100000,3390000,2270000,200000,3.8,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1267, 03-03-2025 ,Q1-2025,TP.HCM,TikTok Shop,PK-TaiNgheBluetooth-Combo,  VÕ QUỐC   NGÂN ,47,1,3490000,0,3490000,2270000,180000,4.0,Đã hủy,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1135,03-19-2025,Q1-2025,Hải Phòng,TikTok Shop,SM-GalaxyS25-TradeIn,  ĐẶNG MAI   TRANG ,143,2,19990000,1200000,38780000,33980000,2380000,3.9,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1080,05/08/2025,Q3-2025,Hải Phòng,Cửa hàng Flagship,SM-iPhone16-TradeIn, Phan   NGỌC  Chi ,41,1,24990000,1250000,23740000,21490000,1660000,4.3,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1112,2025-04-13,Q2-2025,Đà Nẵng,web,SM-iPhone16-TradeIn,HỒ  bảo   thảo  ,45,1,24990000,0,24990000,21490000,870000,4.5,hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1042, 01/06/2025 ,Q2-2025,Cần Thơ,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo,  đặng   đức  PHÚC ,122,2,3490000,0,6980000,4540000,350000,4.9,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1099, 2025-03-25 ,Q1-2025,Đà Nẵng,web,PK-TaiNgheBluetooth-Combo,  LÊ ANH   GIANG ,61,1,3490000,100000,3390000,2270000,180000,4.6,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1215,02/11/2025,Q4-2025,Hải Phòng,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo, Phan   BẢO  Giang ,161,3,3490000,310000,10160000,6810000,320000,4.0,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1382, 16/10/2025 ,Q4-2025,TP.HCM,Shopee Mall,PK-TaiNgheBluetooth-Combo,LÝ  hải   lan  ,139,2,3490000,350000,6630000,4540000,240000,4.3,Hoàn trả,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1121,01-17-2025,Q1-2025,HN,Cửa hàng Flagship,LP-MacBookAirM3-TradeIn,ĐỖ  bảo   dũng  ,127,3,23990000,2160000,69810000,62610000,4070000,3.9,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1015,2025-03-24,Q1-2025,HCM,Website Chính thức,SM-GalaxyS25-TradeIn,DƯƠNG  ngọc   dũng  ,87,2,19990000,1200000,38780000,33980000,1390000,3.8,Hoàn trả,Định giá thu cũ loại 1 không trầy xước
+HONG13-1107, 12/11/2025 ,Q4-2025,Hà Nội,Shopee,SM-GalaxyS25-TradeIn,ĐẶNG  gia   hà  ,95,2,19990000,1200000,38780000,33980000,1650000,4.5,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1207,24/03/2025,Q1-2025,Hà Nội,TikTok Shop,PK-TaiNgheBluetooth-Combo,  lê   quốc  QUÂN ,104,2,3490000,350000,6630000,4540000,220000,4.6,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1300,27/12/2025,Q4-2025,DN,TikTok Shop,PK-TaiNgheBluetooth-Combo,HỒ  minh   an  ,95,2,3490000,0,6980000,4540000,370000,4.6,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1163, 13/07/2025 ,Q3-2025,Hà Nội,TikTok Shop,SM-GalaxyS25-TradeIn,LÝ  ngọc   nam  ,160,4,19990000,4000000,75960000,67970000,2390000,4.3,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1334,2025-10-20,Q4-2025,Cần Thơ,cua hang,PK-TaiNgheBluetooth-Combo,ĐINH  mai   hà  ,35,1,3490000,0,3490000,2270000,210000,4.3,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1051,03-17-2025,Q1-2025,TP.HCM,web,SM-iPhone16-TradeIn,LÝ  anh   yến  ,150,4,24990000,0,99960000,85970000,5880000,4.1,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1169, 21/01/2025 ,Q1-2025,Hải Phòng,TikTok Shop,SM-GalaxyS25-TradeIn,  LÊ BẢO   LINH ,161,5,19990000,5000000,94950000,84960000,3060000,4.9,hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1384,2025-12-18,Q4-2025,TP.HCM,Cửa hàng Flagship,SM-iPhone16-TradeIn, Ngô   BẢO  Tuấn ,130,2,24990000,0,49980000,42980000,2410000,3.7,Đã hủy,Định giá thu cũ loại 1 không trầy xước
+HONG13-1232,2025-04-22,Q2-2025,HCM,web,SM-GalaxyS25-TradeIn,ĐẶNG  khánh   vy  ,117,3,19990000,0,59970000,50970000,1840000,4.6,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1163, 13/07/2025 ,Q3-2025,Hà Nội,TikTok Shop,SM-GalaxyS25-TradeIn,LÝ  ngọc   nam  ,160,4,19990000,4000000,75960000,67970000,2390000,4.3,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1159,03-05-2025,Q1-2025,Cần Thơ,Shopee Mall,SM-GalaxyS25-TradeIn, Bùi   PHƯƠNG  Nam ,99,2,19990000,0,39980000,33980000,2140000,4.2,Hoàn trả,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1177,2025-09-10,Q3-2025,Hà Nội,Shopee Mall,SM-GalaxyS25-TradeIn, Hoàng   THỊ  Đạt ,65,2,19990000,1200000,38780000,33980000,1800000,4.7,Đã hủy,Định giá thu cũ loại 1 không trầy xước
+HONG13-1091,07-01-2025,Q3-2025,DN,Website Chính thức,SM-GalaxyS25-TradeIn,  ĐINH HẢI   PHÚC ,122,2,19990000,1200000,38780000,33980000,1640000,4.9,Hoàn trả,Định giá thu cũ loại 1 không trầy xước
+HONG13-1343,07-17-2025,Q3-2025,Cần Thơ,Cửa hàng Flagship,LP-MacBookAirM3-TradeIn,ĐỖ  hải   trang  ,207,3,23990000,3600000,68370000,62610000,2340000,3.7,hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1356,27/08/2025,Q3-2025,HN,Shopee,LP-MacBookAirM3-TradeIn, Đỗ   THU  Thảo ,47,1,23990000,720000,23270000,20870000,840000,4.5,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1341,2025-05-13,Q2-2025,Cần Thơ,TikTok Shop,SM-GalaxyS25-TradeIn,TRỊNH  minh   vy  ,64,2,19990000,0,39980000,33980000,2110000,4.4,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1367,07-25-2025,Q3-2025,Cần Thơ,Shopee,SM-iPhone16-TradeIn,  hoàng   minh  PHÚC ,103,3,24990000,2250000,72720000,64470000,4960000,4.2,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1236, 20/08/2025 ,Q3-2025,Đà Nẵng,Website Chính thức,LP-MacBookAirM3-TradeIn,  TRỊNH KHÁNH   MAI ,336,5,23990000,3600000,116350000,104360000,4780000,4.9,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1193,01-25-2025,Q1-2025,TP.HCM,Shopee,SM-iPhone16-TradeIn,  phạm   thu  LONG ,91,-1,24990000,0,0,0,0,4.8,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1023,2025-11-08,Q4-2025,Hải Phòng,web,LP-MacBookAirM3-TradeIn,  VŨ ANH   SƠN ,138,2,23990000,1440000,46540000,41740000,2500000,3.8,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1333,01/09/2025,Q3-2025,Hà Nội,Website Chính thức,SM-GalaxyS25-TradeIn, Nguyễn   PHƯƠNG  Châu ,64,1,19990000,1000000,18990000,16990000,780000,4.7,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1001,01-22-2025,Q1-2025,Đà Nẵng,cua hang,LP-MacBookAirM3-TradeIn, Phạm   ĐỨC  Tuấn ,88,2,23990000,0,47980000,41740000,2860000,4.6,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1056,08-05-2025,Q3-2025,Cần Thơ,Shopee,SM-GalaxyS25-TradeIn, Phan   PHƯƠNG  Nam ,56,2,19990000,2000000,37980000,33980000,2220000,3.6,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1076,09/04/2025,Q2-2025,Hải Phòng,cua hang,SM-iPhone16-TradeIn, Bùi   THỊ  An ,34,1,24990000,1250000,23740000,21490000,940000,4.0,hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1074,02-12-2025,Q1-2025,HN,Cửa hàng Flagship,LP-MacBookAirM3-TradeIn, Võ   MINH  Lan ,65,1,23990000,0,23990000,20870000,970000,4.4,Đã hủy,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1327,03-21-2025,Q1-2025,HCM,cua hang,PK-TaiNgheBluetooth-Combo,  VÕ NGỌC   CHI ,158,4,3490000,420000,13540000,9070000,800000,4.0,Đã hủy,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1173,05-18-2025,Q2-2025,TP.HCM,Shopee,SM-GalaxyS25-TradeIn,PHAN  tuấn   mai  ,105,3,19990000,3000000,56970000,50970000,2040000,4.6,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1145,2025-01-05,Q1-2025,Đà Nẵng,Cửa hàng Flagship,SM-iPhone16-TradeIn,  VŨ QUỐC   PHÚC ,57,2,24990000,2500000,47480000,42980000,2830000,4.4,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1203,01/11/2025,Q4-2025,Hà Nội,Website Chính thức,PK-TaiNgheBluetooth-Combo,  NGUYỄN THANH   MAI ,68,2,3490000,350000,6630000,4540000,210000,4.8,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1049, 2025-01-20 ,Q1-2025,TP.HCM,Shopee,SM-iPhone16-TradeIn,VÕ  thị   dũng  ,129,3,24990000,3750000,71220000,64470000,2940000,4.2,Đã hủy,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1018, 06-21-2025 ,Q2-2025,TP.HCM,Shopee Mall,SM-iPhone16-TradeIn,  lê   anh  NGÂN ,311,5,24990000,0,124950000,107460000,5010000,4.9,Hoàn trả,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1271,10/07/2025,Q3-2025,Hải Phòng,Shopee Mall,LP-MacBookAirM3-TradeIn,  NGÔ HẢI   HÀ ,52,1,23990000,720000,23270000,20870000,770000,4.4,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1050,13/02/2025,Q1-2025,Cần Thơ,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo, Nguyễn   HẢI  Chi ,125,3,3490000,0,10470000,6810000,520000,4.7,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1002,2025-02-21,Q1-2025,DN,Website Chính thức,SM-iPhone16-TradeIn,  ngô   anh  BÌNH ,39,1,24990000,1250000,23740000,21490000,1610000,4.7,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1316,2025-04-19,Q2-2025,Hải Phòng,Website Chính thức,PK-TaiNgheBluetooth-Combo,LÝ  khánh   dũng  ,121,2,3490000,350000,6630000,4540000,310000,4.3,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1132,03/12/2025,Q4-2025,DN,Shopee Mall,PK-TaiNgheBluetooth-Combo,  phạm   đức  DŨNG ,78,2,3490000,350000,6630000,4540000,430000,4.2,hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1044,08-27-2025,Q3-2025,DN,Cửa hàng Flagship,LP-MacBookAirM3-TradeIn,  nguyễn   mai  THẢO ,227,5,23990000,6000000,113950000,104360000,6740000,4.5,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1358,10-09-2025,Q4-2025,HN,cua hang,SM-GalaxyS25-TradeIn,  ĐỖ BẢO   KHOA ,137,2,19990000,0,39980000,33980000,2520000,4.1,Hoàn trả,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1200,2025-08-07,Q3-2025,Cần Thơ,Shopee,LP-MacBookAirM3-TradeIn,  bùi   tuấn  LINH ,42,1,23990000,720000,23270000,20870000,870000,4.5,Hoàn trả,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1222,10/06/2025,Q2-2025,Hà Nội,Shopee Mall,LP-MacBookAirM3-TradeIn,  DƯƠNG PHƯƠNG   ĐẠT ,52,1,23990000,0,23990000,20870000,1170000,4.5,hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1161,05-06-2025,Q2-2025,HCM,Shopee,PK-TaiNgheBluetooth-Combo,ĐỖ  quốc   an  ,56,1,3490000,100000,3390000,2270000,140000,4.1,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1322,14/10/2025,Q4-2025,DN,web,LP-MacBookAirM3-TradeIn,ĐỖ  thu   dũng  ,88,3,23990000,3600000,68370000,62610000,3140000,4.1,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1315, 03-17-2025 ,Q1-2025,DN,cua hang,SM-GalaxyS25-TradeIn,  ngô   thanh  TÙNG ,137,2,19990000,0,39980000,33980000,2360000,4.0,Đã hủy,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1220,2025-04-11,Q2-2025,HCM,TikTok Shop,SM-GalaxyS25-TradeIn, Đỗ   THỊ  Sơn ,104,3,19990000,1800000,58170000,50970000,3160000,3.8,Đã hủy,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1213, 2025-09-22 ,Q3-2025,TP.HCM,TikTok Shop,SM-iPhone16-TradeIn,LÊ  tuấn   an  ,180,3,24990000,3750000,71220000,64470000,4280000,3.9,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1243,2025-03-28,Q1-2025,Cần Thơ,cua hang,SM-iPhone16-TradeIn,  LÊ QUỐC   VY ,58,1,24990000,1250000,23740000,21490000,1510000,4.5,hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1085,01-10-2025,Q1-2025,Đà Nẵng,Shopee Mall,LP-MacBookAirM3-TradeIn,  bùi   thị  LONG ,104,2,23990000,2400000,45580000,41740000,3040000,4.8,hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1202,10-05-2025,Q4-2025,Cần Thơ,Website Chính thức,LP-MacBookAirM3-TradeIn, Đỗ   HOÀNG  Dũng ,29,1,23990000,0,23990000,20870000,1120000,4.5,Hoàn trả,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1114,06-24-2025,Q2-2025,DN,TikTok Shop,LP-MacBookAirM3-TradeIn,  TRẦN QUỐC   CHÂU ,260,5,23990000,0,119950000,104360000,4540000,4.9,hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1035,2025-11-23,Q4-2025,HCM,web,LP-MacBookAirM3-TradeIn, Trịnh   HẢI  Chi ,73,2,23990000,1440000,46540000,41740000,3220000,3.8,hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1017, 07/05/2025 ,Q2-2025,HN,Shopee Mall,SM-iPhone16-TradeIn,HOÀNG  hải   hà  ,150,4,24990000,3000000,96960000,85970000,5660000,4.9,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1181,26/01/2025,Q1-2025,Hải Phòng,cua hang,SM-iPhone16-TradeIn,  bùi   tuấn  CHÂU ,51,1,24990000,1250000,23740000,21490000,1220000,4.5,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1062,23/02/2025,Q1-2025,HN,cua hang,SM-iPhone16-TradeIn,  HOÀNG GIA   MAI ,170,5,24990000,0,124950000,107460000,7230000,4.9,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1310,10-23-2025,Q4-2025,Cần Thơ,Shopee Mall,LP-MacBookAirM3-TradeIn,NGÔ  gia   an  ,70,2,23990000,1440000,46540000,41740000,2340000,4.9,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1265, 16/01/2025 ,Q1-2025,,TikTok Shop,SM-iPhone16-TradeIn, Ngô   PHƯƠNG  Chi ,42,1,24990000,0,24990000,21490000,780000,4.2,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1131,2025-11-20,Q4-2025,Hà Nội,cua hang,LP-MacBookAirM3-TradeIn, Bùi   VĂN  Huyền ,159,4,23990000,2880000,93080000,83490000,4460000,3.6,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1364,20/04/2025,Q2-2025,Hà Nội,TikTok Shop,PK-TaiNgheBluetooth-Combo, Hoàng   HOÀNG  Khoa ,35,1,3490000,0,3490000,2270000,190000,4.7,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1294, 15/06/2025 ,Q2-2025,HCM,Cửa hàng Flagship,SM-iPhone16-TradeIn, Ngô   THU  Đạt ,126,2,24990000,1500000,48480000,42980000,3280000,4.7,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1021,09-06-2025,Q3-2025,Hà Nội,Shopee Mall,PK-TaiNgheBluetooth-Combo,  VŨ NGỌC   ĐẠT ,61,2,3490000,350000,6630000,4540000,440000,3.9,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1063,26/03/2025,Q1-2025,Hà Nội,Shopee,SM-GalaxyS25-TradeIn,  ĐỖ THỊ   HUYỀN ,87,2,19990000,0,39980000,33980000,1530000,4.7,Hoàn trả,Định giá thu cũ loại 1 không trầy xước
+HONG13-1155, 11-23-2025 ,Q4-2025,HCM,web,PK-TaiNgheBluetooth-Combo,  DƯƠNG QUỐC   LAN ,59,2,3490000,210000,6770000,4540000,300000,3.8,hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1137, 2025-05-18 ,Q2-2025,Hà Nội,cua hang,LP-MacBookAirM3-TradeIn,  NGUYỄN PHƯƠNG   CHI ,33,1,23990000,720000,23270000,20870000,1020000,4.5,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1250,27/10/2025,Q4-2025,Cần Thơ,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo,  ĐINH THỊ   LAN ,185,4,3490000,700000,13260000,9070000,660000,4.6,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1167,11-09-2025,Q4-2025,DN,Shopee Mall,SM-iPhone16-TradeIn,  lý   hải  PHÚC ,178,3,24990000,3750000,71220000,64470000,2990000,4.4,Đã hủy,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1196,2025-04-28,Q2-2025,DN,cua hang,SM-GalaxyS25-TradeIn, Lý   ANH  Yến ,88,3,19990000,0,59970000,50970000,3270000,4.5,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1336, 12-16-2025 ,Q4-2025,HCM,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo,  LÊ ANH   KHOA ,141,5,3490000,0,17450000,11340000,550000,4.6,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1287,11-07-2025,Q4-2025,Hải Phòng,TikTok Shop,SM-GalaxyS25-TradeIn,  HOÀNG THANH   PHÚC ,170,4,19990000,2400000,77560000,67970000,2440000,4.9,hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1338,2025-02-11,Q1-2025,Đà Nẵng,Shopee,SM-GalaxyS25-TradeIn, Ngô   TUẤN  Trang ,35,1,19990000,600000,19390000,16990000,790000,3.8,Đã hủy,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1057,18/09/2025,Q3-2025,TP.HCM,Website Chính thức,PK-TaiNgheBluetooth-Combo,  ĐINH HOÀNG   SƠN ,104,3,3490000,520000,9950000,6810000,600000,4.2,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1339,03-05-2025,Q1-2025,HCM,Cửa hàng Flagship,SM-GalaxyS25-TradeIn, Nguyễn   GIA  Long ,72,2,19990000,2000000,37980000,33980000,1610000,4.2,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1242,19/02/2025,Q1-2025,Hải Phòng,Cửa hàng Flagship,SM-GalaxyS25-TradeIn,LÊ  hải   tùng  ,157,3,19990000,0,59970000,50970000,3110000,4.1,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1139,2025-07-23,Q3-2025,Hà Nội,cua hang,LP-MacBookAirM3-TradeIn,  trịnh   gia  VY ,30,1,23990000,720000,23270000,20870000,1540000,4.6,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1374, 02-02-2025 ,Q1-2025,TP.HCM,TikTok Shop,LP-MacBookAirM3-TradeIn,  phan   hải  TUẤN ,244,4,23990000,2880000,93080000,83490000,3660000,3.9,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1332, 2025-08-28 ,Q3-2025,TP.HCM,Cửa hàng Flagship,SM-iPhone16-TradeIn, Bùi   MAI  Vy ,73,2,24990000,2500000,47480000,42980000,1460000,4.7,hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1055,07-24-2025,Q3-2025,TP.HCM,Cửa hàng Flagship,SM-GalaxyS25-TradeIn,  PHAN QUỐC   YẾN ,122,3,19990000,1800000,58170000,50970000,3020000,4.5,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1244, 04-07-2025 ,Q2-2025,Hà Nội,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo,  HOÀNG TUẤN   HƯNG ,54,1,3490000,170000,3320000,2270000,160000,3.9,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1019,2025-07-17,Q3-2025,TP.HCM,cua hang,SM-GalaxyS25-TradeIn,  võ   minh  NAM ,136,3,19990000,0,59970000,50970000,2270000,3.7,hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1197,26/05/2025,Q2-2025,Hải Phòng,web,SM-GalaxyS25-TradeIn,  ĐỖ THỊ   LAN ,56,1,19990000,600000,19390000,16990000,1270000,5.0,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1048,2025-12-10,Q4-2025,Cần Thơ,cua hang,LP-MacBookAirM3-TradeIn,VÕ  anh   hà  ,80,2,23990000,0,47980000,41740000,2160000,3.6,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1164,2025-08-19,Q3-2025,Hà Nội,TikTok Shop,PK-TaiNgheBluetooth-Combo,TRỊNH  tuấn   châu  ,200,3,3490000,520000,9950000,6810000,600000,4.9,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1153, 26/09/2025 ,Q3-2025,Đà Nẵng,Shopee,SM-iPhone16-TradeIn,  trịnh   văn  TRANG ,172,5,24990000,0,124950000,107460000,7350000,4.2,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1238,21/10/2025,Q4-2025,Đà Nẵng,cua hang,PK-TaiNgheBluetooth-Combo,  võ   thanh  THẢO ,150,3,3490000,0,10470000,6810000,340000,4.8,Đã hủy,Định giá thu cũ loại 1 không trầy xước
+HONG13-1185,05-11-2025,Q2-2025,,Shopee Mall,SM-iPhone16-TradeIn, Phan   ĐỨC  Hà ,135,3,24990000,3750000,71220000,64470000,2440000,4.6,hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1102,06-17-2025,Q2-2025,Cần Thơ,Website Chính thức,SM-GalaxyS25-TradeIn,  bùi   gia  TRANG ,68,1,19990000,0,19990000,16990000,1080000,4.0,hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1314,27/02/2025,Q1-2025,DN,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo,  TRỊNH MINH   SƠN ,188,5,3490000,0,17450000,11340000,630000,4.9,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1324,2025-12-07,Q4-2025,Đà Nẵng,Website Chính thức,PK-TaiNgheBluetooth-Combo,LÝ  gia   long  ,29,1,3490000,100000,3390000,2270000,200000,4.4,Hoàn trả,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1368,2025-08-15,Q3-2025,Hà Nội,Cửa hàng Flagship,SM-iPhone16-TradeIn,  dương   hoàng  KIỆT ,105,2,24990000,0,49980000,42980000,1950000,3.7,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1150,06-18-2025,Q2-2025,HN,Website Chính thức,SM-GalaxyS25-TradeIn,VÕ  thu   trang  ,148,2,19990000,1200000,38780000,33980000,2600000,5.0,hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1180,2025-12-02,Q4-2025,Hải Phòng,cua hang,LP-MacBookAirM3-TradeIn, Dương   ANH  Bình ,71,2,23990000,0,47980000,41740000,1760000,4.2,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1172,09/04/2025,Q2-2025,Hải Phòng,TikTok Shop,PK-TaiNgheBluetooth-Combo,  đỗ   thanh  NAM ,292,4,3490000,0,13960000,9070000,760000,3.9,Hoàn trả,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1209, 21/05/2025 ,Q2-2025,Cần Thơ,TikTok Shop,LP-MacBookAirM3-TradeIn,  ĐỖ THU   CHI ,125,2,23990000,1440000,46540000,41740000,2530000,4.0,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1092,08-25-2025,Q3-2025,DN,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo,  võ   hải  TÙNG ,116,3,3490000,0,10470000,6810000,390000,4.3,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1311, 2025-11-11 ,Q4-2025,Hà Nội,web,LP-MacBookAirM3-TradeIn, Phan   PHƯƠNG  Bình ,174,4,23990000,4800000,91160000,83490000,4770000,4.6,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1239,24/11/2025,Q4-2025,DN,Shopee Mall,SM-GalaxyS25-TradeIn,HOÀNG  bảo   ngân  ,122,2,19990000,1200000,38780000,33980000,2330000,3.9,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1127,2025-07-06,Q3-2025,TP.HCM,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo,  lê   ngọc  DŨNG ,33,1,3490000,100000,3390000,2270000,230000,4.7,Đã hủy,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1254,02-19-2025,Q1-2025,Đà Nẵng,web,PK-TaiNgheBluetooth-Combo,  lê   bảo  CHI ,222,4,3490000,700000,13260000,9070000,810000,4.0,Hoàn trả,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1255,12/03/2025,Q1-2025,HN,Website Chính thức,SM-iPhone16-TradeIn,  PHẠM KHÁNH   QUÂN ,196,3,24990000,3750000,71220000,64470000,3070000,4.3,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1248,2025-08-19,Q3-2025,Đà Nẵng,Shopee,SM-iPhone16-TradeIn,  NGUYỄN QUỐC   HÀ ,85,2,24990000,1500000,48480000,42980000,2000000,4.8,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1205, 01-20-2025 ,Q1-2025,HN,Shopee Mall,PK-TaiNgheBluetooth-Combo,VÕ  thu   sơn  ,95,2,3490000,210000,6770000,4540000,220000,4.6,hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1148,17/04/2025,Q2-2025,TP.HCM,cua hang,SM-iPhone16-TradeIn, Hoàng   TUẤN  Dũng ,118,2,24990000,0,49980000,42980000,2320000,4.3,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1111,03-01-2025,Q1-2025,Hà Nội,Shopee,SM-GalaxyS25-TradeIn, Bùi   BẢO  Mai ,144,4,19990000,0,79960000,67970000,5460000,4.1,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1355,2025-07-26,Q3-2025,Hải Phòng,web,SM-GalaxyS25-TradeIn,  PHAN HẢI   NGÂN ,68,1,19990000,0,19990000,16990000,1150000,4.6,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1181,26/01/2025,Q1-2025,Hải Phòng,cua hang,SM-iPhone16-TradeIn,  bùi   tuấn  CHÂU ,51,1,24990000,1250000,23740000,21490000,1220000,4.5,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1378,26/06/2025,Q2-2025,HCM,Shopee Mall,PK-TaiNgheBluetooth-Combo, Dương   MINH  Châu ,62,2,3490000,210000,6770000,4540000,470000,3.8,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1365,05-13-2025,Q2-2025,Đà Nẵng,Shopee Mall,LP-MacBookAirM3-TradeIn,  BÙI THU   PHÚC ,122,2,23990000,1440000,46540000,41740000,2910000,4.1,Đã hủy,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1110,02-12-2025,Q1-2025,Cần Thơ,web,SM-iPhone16-TradeIn, Ngô   THỊ  Thảo ,137,2,24990000,2500000,47480000,42980000,1560000,4.9,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1342,2025-06-18,Q2-2025,Cần Thơ,Shopee,SM-GalaxyS25-TradeIn,ĐINH  gia   bình  ,45,1,19990000,1000000,18990000,16990000,1060000,3.8,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1001,01-22-2025,Q1-2025,Đà Nẵng,cua hang,LP-MacBookAirM3-TradeIn, Phạm   ĐỨC  Tuấn ,88,2,23990000,0,47980000,41740000,2860000,4.6,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1046,2025-10-10,Q4-2025,Cần Thơ,cua hang,PK-TaiNgheBluetooth-Combo,  BÙI HOÀNG   PHÚC ,31,1,3490000,170000,3320000,2270000,160000,4.1,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1109,2025-01-23,Q1-2025,Hà Nội,Shopee Mall,SM-iPhone16-TradeIn,  hoàng   anh  LONG ,70,1,24990000,0,24990000,21490000,1080000,4.1,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1158,2025-02-08,Q1-2025,HCM,Cửa hàng Flagship,SM-GalaxyS25-TradeIn,  HOÀNG MINH   KIỆT ,240,4,19990000,0,79960000,67970000,3010000,4.4,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1147,03-07-2025,Q1-2025,Đà Nẵng,Shopee,SM-iPhone16-TradeIn, Ngô   THU  Giang ,40,1,24990000,750000,24240000,21490000,1210000,4.0,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1022,22/10/2025,Q4-2025,TP.HCM,cua hang,SM-GalaxyS25-TradeIn,  NGÔ THU   VY ,68,1,19990000,1000000,18990000,16990000,1260000,4.9,hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1104,01/08/2025,Q3-2025,DN,cua hang,SM-GalaxyS25-TradeIn,ĐỖ  thanh   ngân  ,67,1,19990000,1000000,18990000,16990000,900000,4.7,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1345, 20/09/2025 ,Q3-2025,TP.HCM,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo,  bùi   hải  LAN ,62,1,3490000,0,3490000,2270000,130000,4.9,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1217,01-11-2025,Q1-2025,TP.HCM,Shopee,LP-MacBookAirM3-TradeIn,  LÝ HOÀNG   KIỆT ,45,1,23990000,720000,23270000,20870000,1360000,3.8,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1221,05-06-2025,Q2-2025,Cần Thơ,Shopee,SM-GalaxyS25-TradeIn,NGÔ  khánh   hà  ,32,1,19990000,1000000,18990000,16990000,910000,4.0,Đã hủy,Định giá thu cũ loại 1 không trầy xước
+HONG13-1354, 06-18-2025 ,Q2-2025,Hà Nội,Cửa hàng Flagship,SM-GalaxyS25-TradeIn, Đặng   MINH  Quân ,52,1,19990000,600000,19390000,16990000,940000,3.7,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1321,09-17-2025,Q3-2025,HN,Shopee,PK-TaiNgheBluetooth-Combo, Bùi   TUẤN  Tuấn ,122,3,3490000,520000,9950000,6810000,380000,4.9,Hoàn trả,Định giá thu cũ loại 1 không trầy xước
+HONG13-1145,2025-01-05,Q1-2025,Đà Nẵng,Cửa hàng Flagship,SM-iPhone16-TradeIn,  VŨ QUỐC   PHÚC ,57,2,24990000,2500000,47480000,42980000,2830000,4.4,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1036, 2025-12-11 ,Q4-2025,Đà Nẵng,cua hang,PK-TaiNgheBluetooth-Combo, Dương   TUẤN  Thảo ,65,2,3490000,0,6980000,4540000,420000,4.0,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1270,2025-06-24,Q2-2025,DN,TikTok Shop,PK-TaiNgheBluetooth-Combo,  lê   mai  CHÂU ,73,1,3490000,0,3490000,2270000,190000,4.0,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1084, 12-23-2025 ,Q4-2025,Đà Nẵng,Website Chính thức,LP-MacBookAirM3-TradeIn,  DƯƠNG TUẤN   TUẤN ,42,1,23990000,0,23990000,20870000,860000,3.7,Hoàn trả,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1318,06-02-2025,Q2-2025,HN,cua hang,PK-TaiNgheBluetooth-Combo,  NGUYỄN PHƯƠNG   VY ,217,5,3490000,0,17450000,11340000,830000,4.9,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1241, 01-25-2025 ,Q1-2025,HN,Shopee Mall,LP-MacBookAirM3-TradeIn, Lý   VĂN  Long ,29,1,23990000,1200000,22790000,20870000,1000000,3.7,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1106, 2025-10-07 ,Q4-2025,Đà Nẵng,Website Chính thức,PK-TaiNgheBluetooth-Combo, Bùi   THANH  Sơn ,114,2,3490000,0,6980000,4540000,350000,4.2,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1235,07-15-2025,Q3-2025,DN,Shopee,LP-MacBookAirM3-TradeIn, Đinh   PHƯƠNG  Bình ,100,3,23990000,2160000,69810000,62610000,3070000,4.2,Đã hủy,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1052,04-15-2025,Q2-2025,HN,TikTok Shop,PK-TaiNgheBluetooth-Combo,TRỊNH  hải   long  ,117,2,3490000,210000,6770000,4540000,290000,3.6,Đã hủy,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1348,12-23-2025,Q4-2025,Hà Nội,Shopee Mall,SM-iPhone16-TradeIn,LÝ  quốc   ngân  ,139,2,24990000,1500000,48480000,42980000,2730000,4.7,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1299,2025-11-16,Q4-2025,Đà Nẵng,web,LP-MacBookAirM3-TradeIn,  võ   tuấn  HÀ ,134,4,23990000,4800000,91160000,83490000,5830000,4.2,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1371, 11-14-2025 ,Q4-2025,Đà Nẵng,Cửa hàng Flagship,SM-GalaxyS25-TradeIn,LÝ  hoàng   kiệt  ,98,2,19990000,1200000,38780000,33980000,1220000,4.7,Đã hủy,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1182,02-13-2025,Q1-2025,Hải Phòng,Website Chính thức,PK-TaiNgheBluetooth-Combo,LÊ  khánh   linh  ,45,1,3490000,100000,3390000,2270000,150000,4.7,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1183, 03-23-2025 ,Q1-2025,Hà Nội,Shopee,SM-GalaxyS25-TradeIn, Phạm   THU  Đạt ,58,1,19990000,1000000,18990000,16990000,640000,3.8,Đã hủy,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1175,2025-07-24,Q3-2025,TP.HCM,Shopee,SM-iPhone16-TradeIn, Hồ   GIA  Nam ,71,1,24990000,1250000,23740000,21490000,1020000,4.9,Đã hủy,Định giá thu cũ loại 1 không trầy xước
+HONG13-1171,2025-03-20,Q1-2025,HN,web,SM-iPhone16-TradeIn,  VÕ PHƯƠNG   QUÂN ,356,5,24990000,6250000,118700000,107460000,3740000,4.4,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1288, 12-02-2025 ,Q4-2025,TP.HCM,TikTok Shop,LP-MacBookAirM3-TradeIn,DƯƠNG  văn   chi  ,52,1,23990000,1200000,22790000,20870000,820000,3.7,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1103,01/07/2025,Q3-2025,Cần Thơ,Shopee Mall,LP-MacBookAirM3-TradeIn,  trần   bảo  TUẤN ,97,3,23990000,0,71970000,62610000,2800000,4.9,Đã hủy,Định giá thu cũ loại 1 không trầy xước
+HONG13-1330, 11/06/2025 ,Q2-2025,Đà Nẵng,TikTok Shop,SM-iPhone16-TradeIn,BÙI  hải   giang  ,264,4,24990000,5000000,94960000,85970000,5470000,4.4,Hoàn trả,Định giá thu cũ loại 1 không trầy xước
+HONG13-1303,03-18-2025,Q1-2025,HN,Shopee Mall,SM-GalaxyS25-TradeIn,  VŨ ANH   THẢO ,146,3,19990000,0,59970000,50970000,2550000,4.3,hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1352,04-28-2025,Q2-2025,Hà Nội,Shopee,SM-GalaxyS25-TradeIn,  dương   tuấn  VY ,34,1,19990000,1000000,18990000,16990000,1090000,4.2,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1089,05-04-2025,Q2-2025,Hà Nội,Shopee Mall,SM-GalaxyS25-TradeIn, Hồ   BẢO  Long ,40,1,19990000,1000000,18990000,16990000,1090000,5.0,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1055,07-24-2025,Q3-2025,TP.HCM,Cửa hàng Flagship,SM-GalaxyS25-TradeIn,  PHAN QUỐC   YẾN ,122,3,19990000,1800000,58170000,50970000,3020000,4.5,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1219,2025-03-24,Q1-2025,Cần Thơ,Shopee Mall,SM-iPhone16-TradeIn,ĐINH  đức   linh  ,143,4,24990000,3000000,96960000,85970000,3080000,3.9,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1295,07/07/2025,Q3-2025,HN,Cửa hàng Flagship,SM-GalaxyS25-TradeIn,  hoàng   văn  CHI ,99,2,19990000,0,39980000,33980000,2460000,4.9,Đã hủy,Định giá thu cũ loại 1 không trầy xước
+HONG13-1353,2025-05-14,Q2-2025,DN,Cửa hàng Flagship,SM-iPhone16-TradeIn,NGUYỄN  minh   mai  ,134,2,24990000,2500000,47480000,42980000,1480000,4.1,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1317,2025-05-19,Q2-2025,DN,cua hang,LP-MacBookAirM3-TradeIn,PHAN  hoàng   huyền  ,34,1,23990000,0,23990000,20870000,1600000,4.0,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1245,03/05/2025,Q2-2025,TP.HCM,TikTok Shop,LP-MacBookAirM3-TradeIn,  đinh   đức  QUÂN ,96,3,23990000,0,71970000,62610000,3520000,4.0,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1208,12/04/2025,Q2-2025,Hải Phòng,web,PK-TaiNgheBluetooth-Combo,  lê   gia  QUÂN ,94,2,3490000,0,6980000,4540000,270000,4.4,Hoàn trả,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1247,07-17-2025,Q3-2025,Hà Nội,Shopee Mall,PK-TaiNgheBluetooth-Combo,  ĐẶNG MAI   HUYỀN ,113,2,3490000,210000,6770000,4540000,430000,4.4,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1344,08-06-2025,Q3-2025,TP.HCM,Website Chính thức,PK-TaiNgheBluetooth-Combo,  phạm   phương  MAI ,201,4,3490000,420000,13540000,9070000,840000,4.5,hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1301, 01-03-2025 ,Q1-2025,HCM,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo, Võ   ĐỨC  Đạt ,35,1,3490000,100000,3390000,2270000,160000,3.8,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1013,20/01/2025,Q1-2025,TP.HCM,Shopee Mall,LP-MacBookAirM3-TradeIn, Hồ   GIA  Dũng ,88,,23990000,720000,23270000,20870000,1080000,3.6,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1143,11-20-2025,Q4-2025,Đà Nẵng,Website Chính thức,LP-MacBookAirM3-TradeIn,  TRẦN MINH   TUẤN ,30,1,23990000,1200000,22790000,20870000,1280000,4.4,Đã hủy,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1095,18/11/2025,Q4-2025,Hà Nội,Cửa hàng Flagship,LP-MacBookAirM3-TradeIn,ĐỖ  minh   tùng  ,68,1,23990000,720000,23270000,20870000,1000000,4.3,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1127,2025-07-06,Q3-2025,TP.HCM,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo,  lê   ngọc  DŨNG ,33,1,3490000,100000,3390000,2270000,230000,4.7,Đã hủy,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1223,13/07/2025,Q3-2025,DN,web,PK-TaiNgheBluetooth-Combo,  lê   bảo  LINH ,58,1,3490000,0,3490000,2270000,180000,4.0,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1162,2025-06-09,Q2-2025,Hải Phòng,cua hang,LP-MacBookAirM3-TradeIn, Ngô   VĂN  Vy ,215,5,23990000,3600000,116350000,104360000,6110000,4.7,Đã hủy,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1157,27/01/2025,Q1-2025,DN,web,SM-GalaxyS25-TradeIn,  đỗ   thị  CHI ,105,3,19990000,1800000,58170000,50970000,2030000,4.7,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1323, 2025-11-05 ,Q4-2025,TP.HCM,Shopee,LP-MacBookAirM3-TradeIn, Ngô   KHÁNH  Thảo ,143,3,23990000,2160000,69810000,62610000,2710000,5.0,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1054,21/06/2025,Q2-2025,Cần Thơ,Shopee,LP-MacBookAirM3-TradeIn,  DƯƠNG QUỐC   LINH ,110,3,23990000,0,71970000,62610000,2690000,4.7,Đã hủy,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1079,2025-07-08,Q3-2025,Đà Nẵng,Cửa hàng Flagship,SM-iPhone16-TradeIn,BÙI  thị   linh  ,68,1,24990000,1250000,23740000,21490000,1590000,4.4,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1047, 13/11/2025 ,Q4-2025,HCM,web,SM-GalaxyS25-TradeIn,  PHAN MAI   GIANG ,103,2,19990000,1200000,38780000,33980000,1350000,4.4,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1077,05-13-2025,Q2-2025,TP.HCM,web,PK-TaiNgheBluetooth-Combo,HOÀNG  ngọc   dũng  ,95,2,3490000,350000,6630000,4540000,230000,4.4,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1227,24/11/2025,Q4-2025,DN,Website Chính thức,PK-TaiNgheBluetooth-Combo, Vũ   KHÁNH  Hưng ,83,2,3490000,350000,6630000,4540000,410000,4.7,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1278,26/02/2025,Q1-2025,HCM,web,SM-iPhone16-TradeIn,PHẠM  hoàng   tuấn  ,290,5,24990000,6250000,118700000,107460000,7870000,4.7,hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1065,26/05/2025,Q2-2025,HCM,Shopee,PK-TaiNgheBluetooth-Combo,  NGÔ PHƯƠNG   LONG ,174,4,3490000,700000,13260000,9070000,890000,4.7,Đã hủy,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1123,03-10-2025,Q1-2025,Hải Phòng,cua hang,SM-iPhone16-TradeIn,  VŨ ANH   TRANG ,39,1,24990000,0,24990000,21490000,900000,4.2,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1072, 2025-12-17 ,Q4-2025,Hà Nội,Cửa hàng Flagship,LP-MacBookAirM3-TradeIn,  PHẠM VĂN   HƯNG ,29,1,23990000,720000,23270000,20870000,1290000,4.1,Đã hủy,Định giá thu cũ loại 1 không trầy xước
+HONG13-1249,18/09/2025,Q3-2025,Cần Thơ,cua hang,SM-iPhone16-TradeIn,  TRỊNH TUẤN   ĐẠT ,46,1,24990000,0,24990000,21490000,1470000,3.7,hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1296,2025-08-11,Q3-2025,HN,web,SM-iPhone16-TradeIn,  TRỊNH MINH   MAI ,72,1,24990000,750000,24240000,21490000,1390000,3.9,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1230,06/02/2025,Q1-2025,Hà Nội,Shopee,SM-iPhone16-TradeIn,DƯƠNG  ngọc   khoa  ,179,3,24990000,3750000,71220000,64470000,2430000,4.5,Đã hủy,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1307,07-05-2025,Q3-2025,DN,Shopee Mall,PK-TaiNgheBluetooth-Combo,VÕ  phương   tùng  ,264,4,3490000,0,13960000,9070000,800000,4.5,Đã hủy,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1325,01-08-2025,Q1-2025,Đà Nẵng,Shopee Mall,SM-iPhone16-TradeIn,  nguyễn   minh  TUẤN ,74,1,24990000,750000,24240000,21490000,1250000,4.4,Hoàn thành,Kiểm tra máy tại quầy kỹ thuật
+HONG13-1302,05/02/2025,Q1-2025,HN,web,SM-GalaxyS25-TradeIn,  ĐINH BẢO   CHI ,58,2,19990000,2000000,37980000,33980000,1560000,3.6,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1030,2025-06-01,Q2-2025,DN,web,SM-GalaxyS25-TradeIn,HỒ  đức   hưng  ,54,1,19990000,0,19990000,16990000,720000,4.5,Hoàn trả,Định giá thu cũ loại 1 không trầy xước
+HONG13-1024,12-21-2025,Q4-2025,Hải Phòng,cua hang,LP-MacBookAirM3-TradeIn,HỒ  hoàng   hà  ,78,2,23990000,2400000,45580000,41740000,2710000,4.7,Hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1362, 12/02/2025 ,Q1-2025,HN,Website Chính thức,SM-GalaxyS25-TradeIn,HOÀNG  ngọc   mai  ,38,1,19990000,1000000,18990000,16990000,640000,4.6,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1168, 05/12/2025 ,Q4-2025,Hà Nội,TikTok Shop,LP-MacBookAirM3-TradeIn, Lý   HẢI  Vy ,39,1,23990000,0,23990000,20870000,1020000,4.1,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1285, 2025-09-16 ,Q3-2025,Đà Nẵng,cua hang,SM-iPhone16-TradeIn,ĐINH  thanh   tuấn  ,67,1,24990000,750000,24240000,21490000,950000,4.8,hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1260,2025-08-13,Q3-2025,HCM,Website Chính thức,PK-TaiNgheBluetooth-Combo,  dương   bảo  PHÚC ,190,4,3490000,700000,13260000,9070000,540000,4.5,Hoàn thành,Trợ giá thu cũ đổi mới 2 triệu
+HONG13-1347, 16/11/2025 ,Q4-2025,Đà Nẵng,Cửa hàng Flagship,PK-TaiNgheBluetooth-Combo, Lý   ANH  Ngân ,104,2,3490000,210000,6770000,4540000,250000,3.9,hoàn thành,Định giá thu cũ loại 1 không trầy xước
+HONG13-1010, 2025-10-24 ,Q4-2025,Đà Nẵng,Shopee,PK-TaiNgheBluetooth-Combo,  LÝ ĐỨC   NAM ,67,1,3490000,170000,3320000,2270000,170000,3.6,Hoàn trả,Định giá thu cũ loại 1 không trầy xước
+HONG13-1043,07-11-2025,Q3-2025,Cần Thơ,Shopee Mall,SM-GalaxyS25-TradeIn,  đinh   thanh  NGÂN ,87,3,19990000,3000000,56970000,50970000,3380000,4.8,Hoàn thành,Khách nâng cấp từ dòng cũ 2 năm
+HONG13-1235,07-15-2025,Q3-2025,DN,Shopee,LP-MacBookAirM3-TradeIn, Đinh   PHƯƠNG  Bình ,100,3,23990000,2160000,69810000,62610000,3070000,4.2,Đã hủy,Khách nâng cấp từ dòng cũ 2 năm

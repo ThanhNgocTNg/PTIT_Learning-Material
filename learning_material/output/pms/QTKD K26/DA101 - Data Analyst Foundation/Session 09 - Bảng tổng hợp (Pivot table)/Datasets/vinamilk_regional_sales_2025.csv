@@ -1,0 +1,601 @@
+﻿Record_ID,Quarter,Region,Province,Channel,Product_Line,Units_Sold_Cartons,Revenue_Million_VND,Gross_Profit_Million_VND,Order_Status
+VNM25-0011,Q3-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa bột trẻ em,765,906.45,426.44,Đã hủy/Điều chỉnh
+VNM25-0210,Q2-2025,Miền Trung,Nghệ An,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1179,629.65,263.4,Hoàn thành
+VNM25-0494,Q2-2025,Miền Bắc,Hà Nội,E-commerce,Sữa tươi,1542,605.28,183.78,Hoàn thành
+VNM25-0010,Q2-2025,Miền Nam,Cần Thơ,MT (Siêu thị),Sữa tươi,716,267.37,82.76,Đã hủy/Điều chỉnh
+VNM25-0410,Q2-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa chua,1017,336.54,120.65,Hoàn thành
+VNM25-0266,Q2-2025,Miền Trung,Khánh Hòa,MT (Siêu thị),Sữa tươi,553,216.53,65.8,Hoàn thành
+VNM25-0513,Q1-2025,Miền Bắc,Hà Nội,E-commerce,Sữa chua,1173,385.44,138.51,Hoàn thành
+VNM25-0469,Q1-2025,Miền Bắc,Quảng Ninh,GT (Truyền thống),Sữa bột trẻ em,507,567.25,261.47,Hoàn thành
+VNM25-0098,Q2-2025,Miền Bắc,Hải Phòng,MT (Siêu thị),Sữa bột trẻ em,1482,1769.56,851.79,Hoàn thành
+VNM25-0197,Q1-2025,Miền Nam,TP.HCM,E-commerce,Sữa chua,2048,679.19,239.74,Hoàn thành
+VNM25-0534,Q2-2025,Miền Nam,Cần Thơ,MT (Siêu thị),Sữa chua,677,226.38,80.59,Hoàn thành
+VNM25-0499,Q3-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1498,762.93,303.62,Hoàn thành
+VNM25-0344,Q4-2025,Miền Bắc,Bắc Ninh,E-commerce,Sữa tươi,1358,519.52,165.43,Hoàn thành
+VNM25-0215,Q3-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa bột trẻ em,1500,1693.52,777.31,Hoàn thành
+VNM25-0296,Q4-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa bột trẻ em,1887,2125.85,1029.07,Hoàn thành
+VNM25-0159,Q3-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa chua,1567,514.23,183.36,Hoàn thành
+VNM25-0553,Q1-2025,Miền Bắc,Bắc Ninh,GT (Truyền thống),Sữa hạt & Dinh dưỡng,729,378.85,155.1,Hoàn thành
+VNM25-0160,Q4-2025,Miền Trung,Đà Nẵng,MT (Siêu thị),Sữa chua,1798,634.06,223.94,Hoàn thành
+VNM25-0140,Q4-2025,Miền Nam,TP.HCM,E-commerce,Sữa chua,3240,1058.77,376.33,Hoàn thành
+VNM25-0424,Q4-2025,Miền Trung,Đà Nẵng,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1295,684.59,282.25,Hoàn thành
+VNM25-0530,Q2-2025,Miền Bắc,Hải Phòng,GT (Truyền thống),Sữa bột trẻ em,1222,1391.59,668.57,Hoàn thành
+VNM25-0397,Q1-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa chua,685,225.96,83.71,Hoàn thành
+VNM25-0314,Q2-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1072,577.11,230.16,Hoàn thành
+VNM25-0289,Q1-2025,Miền Trung,Đà Nẵng,E-commerce,Sữa bột trẻ em,956,1118.23,538.68,Hoàn thành
+VNM25-0472,Q4-2025,Miền Nam,TP.HCM,E-commerce,Sữa chua,1337,456.59,165.78,Hoàn thành
+VNM25-0241,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1291,685.37,287.19,Hoàn thành
+VNM25-0274,Q2-2025,Miền Trung,Nghệ An,E-commerce,Sữa hạt & Dinh dưỡng,1662,869.23,348.85,Hoàn thành
+VNM25-0450,Q2-2025,Miền Nam,TP.HCM,E-commerce,Sữa chua,1257,425.6,154.7,Hoàn thành
+VNM25-0195,Q3-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa bột trẻ em,1051,1215.5,582.51,Hoàn thành
+VNM25-0324,Q4-2025,Miền Bắc,Hải Phòng,MT (Siêu thị),Sữa tươi,942,350.57,110.84,Hoàn thành
+VNM25-0014,Q2-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1009,391.87,120.29,Đã hủy/Điều chỉnh
+VNM25-0294,Q2-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa hạt & Dinh dưỡng,906,487.71,202.52,Hoàn thành
+VNM25-0330,Q2-2025,Miền Trung,Khánh Hòa,GT (Truyền thống),Sữa bột trẻ em,728,855.83,402.33,Hoàn thành
+VNM25-0444,Q4-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa tươi,1447,557.57,174.8,Hoàn thành
+VNM25-0228,Q4-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa tươi,980,373.54,116.68,Hoàn thành
+VNM25-0416,Q4-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa bột trẻ em,743,849.12,396.33,Hoàn thành
+VNM25-0073,Q1-2025,Miền Bắc,Hà Nội,E-commerce,Sữa bột trẻ em,948,1099.2,530.05,Hoàn thành
+VNM25-0596,Q4-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa bột trẻ em,1994,2234.76,1025.11,Hoàn thành
+VNM25-0323,Q3-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa hạt & Dinh dưỡng,679,365.09,153.66,Hoàn thành
+VNM25-0118,Q2-2025,Miền Trung,Đà Nẵng,MT (Siêu thị),Sữa chua,868,288.2,103.45,Hoàn thành
+VNM25-0560,Q4-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa bột trẻ em,1529,1751.78,810.02,Hoàn thành
+VNM25-0381,Q1-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa tươi,1130,427.79,134.87,Hoàn thành
+VNM25-0039,Q3-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1493,768.2,309.72,Hoàn thành
+VNM25-0225,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1225,470.59,147.35,Hoàn thành
+VNM25-0509,Q1-2025,Miền Trung,Đà Nẵng,E-commerce,Sữa bột trẻ em,922,1098.82,526.82,Hoàn thành
+VNM25-0352,Q4-2025,Miền Bắc,Bắc Ninh,MT (Siêu thị),Sữa chua,594,198.18,69.83,Hoàn thành
+VNM25-0232,Q4-2025,Miền Nam,Đồng Nai,MT (Siêu thị),Sữa tươi,782,294.47,88.66,Hoàn thành
+VNM25-0577,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,565,209.36,65.41,Hoàn thành
+VNM25-0385,Q1-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa hạt & Dinh dưỡng,777,408.56,168.93,Hoàn thành
+VNM25-0328,Q4-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa chua,675,234.48,85.45,Hoàn thành
+VNM25-0171,Q3-2025,Miền Nam,Đồng Nai,MT (Siêu thị),Sữa chua,1276,429.81,159.16,Hoàn thành
+VNM25-0138,Q2-2025,Miền Nam,TP.HCM,E-commerce,Sữa tươi,2018,753.2,227.44,Hoàn thành
+VNM25-0522,Q2-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa tươi,1252,491.44,152.15,Hoàn thành
+VNM25-0088,Q4-2025,Miền Trung,Khánh Hòa,GT (Truyền thống),Sữa tươi,1437,548.46,171.56,Hoàn thành
+VNM25-0017,Q1-2025,Miền Trung,Thanh Hóa,GT (Truyền thống),Sữa tươi,662,251.77,78.22,Đã hủy/Điều chỉnh
+VNM25-0271,Q3-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1452,570.51,180.6,Hoàn thành
+VNM25-0346,Q2-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa tươi,1161,433.2,135.95,Hoàn thành
+VNM25-0448,Q4-2025,Miền Trung,Đà Nẵng,MT (Siêu thị),Sữa chua,1107,386.52,143.18,Hoàn thành
+VNM25-0178,Q2-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1170,429.21,133.48,Hoàn thành
+VNM25-0209,Q1-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa chua,485,159.83,56.94,Hoàn thành
+VNM25-0204,Q4-2025,Miền Trung,Khánh Hòa,E-commerce,Sữa bột trẻ em,2898,3341.26,1577.64,Hoàn thành
+VNM25-0357,Q1-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa bột trẻ em,1248,1433.09,677.84,Hoàn thành
+VNM25-0528,Q4-2025,Miền Bắc,Bắc Ninh,GT (Truyền thống),Sữa chua,454,159.33,56.46,Hoàn thành
+VNM25-0074,Q2-2025,Miền Bắc,Hải Phòng,GT (Truyền thống),Sữa tươi,1457,566.38,172.7,Hoàn thành
+VNM25-0379,Q3-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa hạt & Dinh dưỡng,728,375.73,155.75,Hoàn thành
+VNM25-0501,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa bột trẻ em,971,1079.89,512.08,Hoàn thành
+VNM25-0144,Q4-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa chua,1963,674.23,241.43,Hoàn thành
+VNM25-0326,Q2-2025,Miền Trung,Khánh Hòa,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1035,552.25,230.54,Hoàn thành
+VNM25-0244,Q4-2025,Miền Bắc,Quảng Ninh,GT (Truyền thống),Sữa tươi,943,349.16,106.78,Hoàn thành
+VNM25-0101,Q1-2025,Miền Bắc,Hà Nội,E-commerce,Sữa chua,1187,388.3,143.08,Hoàn thành
+VNM25-0223,Q3-2025,Miền Nam,TP.HCM,E-commerce,Sữa tươi,2117,776.48,241.53,Hoàn thành
+VNM25-0183,Q3-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa chua,1907,626.84,231.21,Hoàn thành
+VNM25-0543,Q3-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1448,764.82,316.57,Hoàn thành
+VNM25-0016,Q4-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1484,748.04,301.05,Đã hủy/Điều chỉnh
+VNM25-0506,Q2-2025,Miền Bắc,Hà Nội,E-commerce,Sữa bột trẻ em,2447,2872.35,1313.9,Hoàn thành
+VNM25-0109,Q1-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa tươi,1254,494.65,149.67,Hoàn thành
+VNM25-0134,Q2-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa bột trẻ em,986,1117.5,517.68,Hoàn thành
+VNM25-0224,Q4-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,2055,785.24,240.52,Hoàn thành
+VNM25-0068,Q4-2025,Miền Trung,Khánh Hòa,GT (Truyền thống),Sữa bột trẻ em,1047,1170.49,555.37,Hoàn thành
+VNM25-0206,Q2-2025,Miền Trung,Nghệ An,GT (Truyền thống),Sữa hạt & Dinh dưỡng,732,389.25,156.34,Hoàn thành
+VNM25-0526,Q2-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa bột trẻ em,1177,1345.92,645.82,Hoàn thành
+VNM25-0545,Q1-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa tươi,1383,544.4,164.3,Hoàn thành
+VNM25-0398,Q2-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa chua,1421,495.84,178.35,Hoàn thành
+VNM25-0245,Q1-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa tươi,678,252.45,76.42,Hoàn thành
+VNM25-0161,Q1-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa chua,748,263.12,91.9,Hoàn thành
+VNM25-0076,Q4-2025,Miền Bắc,Hà Nội,E-commerce,Sữa tươi,3893,1464.03,460.99,Hoàn thành
+VNM25-0272,Q4-2025,Miền Bắc,Bắc Ninh,MT (Siêu thị),Sữa bột trẻ em,1099,1310.6,633.18,Hoàn thành
+VNM25-0597,Q1-2025,Miền Trung,Đà Nẵng,E-commerce,Sữa tươi,1239,485.84,153.55,Hoàn thành
+VNM25-0139,Q3-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa tươi,1007,383.96,122.23,Hoàn thành
+VNM25-0265,Q1-2025,Miền Trung,Nghệ An,MT (Siêu thị),Sữa tươi,1161,439.05,137.1,Hoàn thành
+VNM25-0122,Q2-2025,Miền Nam,Bình Dương,E-commerce,Sữa bột trẻ em,1387,1533.41,730.85,Hoàn thành
+VNM25-0059,Q3-2025,Miền Bắc,Hải Phòng,MT (Siêu thị),Sữa chua,962,327.4,114.71,Hoàn thành
+VNM25-0359,Q3-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa hạt & Dinh dưỡng,2197,1110.79,462.78,Hoàn thành
+VNM25-0043,Q3-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa chua,445,146.3,51.3,Hoàn thành
+VNM25-0389,Q1-2025,Miền Nam,TP.HCM,E-commerce,Sữa chua,2086,698.1,244.06,Hoàn thành
+VNM25-0246,Q2-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1364,506.8,156.15,Hoàn thành
+VNM25-0349,Q1-2025,Miền Bắc,Hà Nội,E-commerce,Sữa chua,1392,487.75,175.36,Hoàn thành
+VNM25-0267,Q3-2025,Miền Bắc,Bắc Ninh,GT (Truyền thống),Sữa tươi,525,194.16,58.56,Hoàn thành
+VNM25-0239,Q3-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa bột trẻ em,1570,1812.48,851.97,Hoàn thành
+VNM25-0103,Q3-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa tươi,1107,424.21,131.27,Hoàn thành
+VNM25-0027,Q3-2025,Miền Nam,Bình Dương,GT (Truyền thống),Sữa tươi,1045,401.35,125.39,Đã hủy/Điều chỉnh
+VNM25-0564,Q4-2025,Miền Bắc,Hà Nội,E-commerce,Sữa tươi,2862,1058.44,327.96,Hoàn thành
+VNM25-0308,Q4-2025,Miền Nam,Đồng Nai,MT (Siêu thị),Sữa bột trẻ em,1469,1698.09,774.38,Hoàn thành
+VNM25-0196,Q4-2025,Miền Nam,Bình Dương,GT (Truyền thống),Sữa chua,572,191.1,68.03,Hoàn thành
+VNM25-0515,Q3-2025,Miền Nam,Bình Dương,E-commerce,Sữa tươi,2239,867.74,266.09,Hoàn thành
+VNM25-0539,Q3-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa chua,514,175.67,63.47,Hoàn thành
+VNM25-0021,Q1-2025,Miền Bắc,Hải Phòng,GT (Truyền thống),Sữa tươi,449,171.26,51.53,Đã hủy/Điều chỉnh
+VNM25-0451,Q3-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa chua,981,336.38,121.34,Hoàn thành
+VNM25-0428,Q4-2025,Miền Nam,Đồng Nai,MT (Siêu thị),Sữa tươi,769,288.18,90.03,Hoàn thành
+VNM25-0285,Q1-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa chua,1025,360.38,129.72,Hoàn thành
+VNM25-0492,Q4-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa bột trẻ em,659,744.77,351.91,Hoàn thành
+VNM25-0188,Q4-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa tươi,817,303.86,91.51,Hoàn thành
+VNM25-0283,Q3-2025,Miền Trung,Đà Nẵng,E-commerce,Sữa bột trẻ em,2282,2555.12,1212.93,Hoàn thành
+VNM25-0461,Q1-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa tươi,575,211.07,63.6,Hoàn thành
+VNM25-0066,Q2-2025,Miền Bắc,Quảng Ninh,E-commerce,Sữa chua,829,290.17,102.65,Hoàn thành
+VNM25-0351,Q3-2025,Miền Bắc,Hải Phòng,MT (Siêu thị),Sữa chua,1505,497.54,175.68,Hoàn thành
+VNM25-0463,Q3-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa tươi,2072,764.01,236.97,Hoàn thành
+VNM25-0254,Q2-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa chua,2112,732.9,264.69,Hoàn thành
+VNM25-0096,Q4-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa chua,1915,645.32,235.05,Hoàn thành
+VNM25-0370,Q2-2025,Miền Nam,Đồng Nai,MT (Siêu thị),Sữa bột trẻ em,470,550.12,260.4,Hoàn thành
+VNM25-0438,Q2-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa tươi,513,190.43,59.96,Hoàn thành
+VNM25-0572,Q4-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa tươi,1309,480.71,150.03,Hoàn thành
+VNM25-0415,Q3-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa bột trẻ em,1987,2312.36,1055.07,Hoàn thành
+VNM25-0562,Q2-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa tươi,680,250.34,77.25,Hoàn thành
+VNM25-0538,Q2-2025,Miền Trung,Khánh Hòa,MT (Siêu thị),Sữa chua,707,245.93,88.27,Hoàn thành
+VNM25-0489,Q1-2025,Miền Bắc,Hà Nội,E-commerce,Sữa tươi,1537,598.16,182.95,Hoàn thành
+VNM25-0028,Q4-2025,Miền Nam,Đồng Nai,E-commerce,Sữa tươi,2583,963.96,300.28,Đã hủy/Điều chỉnh
+VNM25-0291,Q3-2025,Miền Nam,Đồng Nai,E-commerce,Sữa chua,1501,513.79,179.55,Hoàn thành
+VNM25-0116,Q4-2025,Miền Trung,Khánh Hòa,GT (Truyền thống),Sữa tươi,1201,451.6,136.75,Hoàn thành
+VNM25-0024,Q4-2025,Miền Bắc,Bắc Ninh,GT (Truyền thống),Sữa hạt & Dinh dưỡng,495,266.93,109.08,Đã hủy/Điều chỉnh
+VNM25-0284,Q4-2025,Miền Trung,Nghệ An,MT (Siêu thị),Sữa tươi,1318,518.62,164.78,Hoàn thành
+VNM25-0478,Q2-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1570,795.22,326.43,Hoàn thành
+VNM25-0181,Q1-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa chua,746,261.55,93.97,Hoàn thành
+VNM25-0440,Q4-2025,Miền Nam,Bình Dương,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1169,614.42,257.37,Hoàn thành
+VNM25-0179,Q3-2025,Miền Nam,TP.HCM,E-commerce,Sữa bột trẻ em,1192,1395.65,647.76,Hoàn thành
+VNM25-0420,Q4-2025,Miền Trung,Nghệ An,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1550,836.4,348.97,Hoàn thành
+VNM25-0413,Q1-2025,Miền Bắc,Hải Phòng,GT (Truyền thống),Sữa bột trẻ em,676,759.78,353.05,Hoàn thành
+VNM25-0339,Q3-2025,Miền Nam,Bình Dương,E-commerce,Sữa tươi,2206,860.28,269.94,Hoàn thành
+VNM25-0363,Q3-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1761,683.52,211.57,Hoàn thành
+VNM25-0061,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa bột trẻ em,2079,2296.41,1061.24,Hoàn thành
+VNM25-0464,Q4-2025,Miền Bắc,Quảng Ninh,GT (Truyền thống),Sữa hạt & Dinh dưỡng,559,294.03,117.14,Hoàn thành
+VNM25-0263,Q3-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa chua,746,250.45,91.51,Hoàn thành
+VNM25-0325,Q1-2025,Miền Bắc,Quảng Ninh,E-commerce,Sữa chua,436,144.91,53.03,Hoàn thành
+VNM25-0190,Q2-2025,Miền Bắc,Hà Nội,E-commerce,Sữa tươi,1287,492.22,151.73,Hoàn thành
+VNM25-0100,Q4-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa tươi,2055,757.88,230.03,Hoàn thành
+VNM25-0034,Q2-2025,Miền Bắc,Quảng Ninh,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1414,724.39,297.55,Hoàn thành
+VNM25-0523,Q3-2025,Miền Nam,TP.HCM,E-commerce,Sữa chua,2622,889.95,328.23,Hoàn thành
+VNM25-0536,Q4-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa chua,2249,744.67,272.4,Hoàn thành
+VNM25-0166,Q2-2025,Miền Nam,TP.HCM,E-commerce,Sữa hạt & Dinh dưỡng,2022,1059.66,425.72,Hoàn thành
+VNM25-0044,Q4-2025,Miền Bắc,Hà Nội,E-commerce,Sữa bột trẻ em,1286,1521.54,734.16,Hoàn thành
+VNM25-0149,Q1-2025,Miền Trung,Thanh Hóa,GT (Truyền thống),Sữa tươi,1122,412.87,129.82,Hoàn thành
+VNM25-0260,Q4-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa hạt & Dinh dưỡng,749,389.8,156.69,Hoàn thành
+VNM25-0237,Q1-2025,Miền Trung,Đà Nẵng,MT (Siêu thị),Sữa tươi,469,173.55,53.01,Hoàn thành
+VNM25-0594,Q2-2025,Miền Bắc,Quảng Ninh,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1411,745.24,313.42,Hoàn thành
+VNM25-0361,Q1-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa chua,1702,582.12,210.04,Hoàn thành
+VNM25-0273,Q1-2025,Miền Bắc,Bắc Ninh,GT (Truyền thống),Sữa hạt & Dinh dưỡng,392,198.7,79.54,Hoàn thành
+VNM25-0023,Q3-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa chua,1029,350.03,126.67,Đã hủy/Điều chỉnh
+VNM25-0347,Q3-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1848,978.76,405.1,Hoàn thành
+VNM25-0488,Q4-2025,Miền Nam,Đồng Nai,MT (Siêu thị),Sữa bột trẻ em,1689,1951.91,940.06,Hoàn thành
+VNM25-0305,Q1-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa tươi,1771,673.96,211.12,Hoàn thành
+VNM25-0454,Q2-2025,Miền Bắc,Hà Nội,E-commerce,Sữa chua,1510,533.8,194.12,Hoàn thành
+VNM25-0374,Q2-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1794,676.63,210.02,Hoàn thành
+VNM25-0141,Q1-2025,Miền Trung,Khánh Hòa,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1128,567.34,232.92,Hoàn thành
+VNM25-0152,Q4-2025,Miền Nam,Cần Thơ,MT (Siêu thị),Sữa hạt & Dinh dưỡng,734,382.21,153.66,Hoàn thành
+VNM25-0426,Q2-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa chua,1091,356.43,127.53,Hoàn thành
+VNM25-0334,Q2-2025,Miền Nam,Đồng Nai,E-commerce,Sữa bột trẻ em,1748,1948.68,913.18,Hoàn thành
+VNM25-0259,Q3-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa chua,843,293.84,106.86,Hoàn thành
+VNM25-0301,Q1-2025,Miền Nam,TP.HCM,E-commerce,Sữa tươi,1138,415.97,130.19,Hoàn thành
+VNM25-0092,Q4-2025,Miền Trung,Khánh Hòa,GT (Truyền thống),Sữa tươi,991,371.09,114.47,Hoàn thành
+VNM25-0126,Q2-2025,Miền Trung,Nghệ An,MT (Siêu thị),Sữa chua,469,153.38,55.87,Hoàn thành
+VNM25-0568,Q4-2025,Miền Nam,Bình Dương,E-commerce,Sữa bột trẻ em,3305,3780.12,1824.2,Hoàn thành
+VNM25-0484,Q4-2025,Miền Nam,Đồng Nai,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1626,821.01,327.21,Hoàn thành
+VNM25-0243,Q3-2025,Miền Nam,Đồng Nai,MT (Siêu thị),Sữa bột trẻ em,530,603.88,282.94,Hoàn thành
+VNM25-0549,Q1-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa chua,607,207.64,74.25,Hoàn thành
+VNM25-0421,Q1-2025,Miền Trung,Đà Nẵng,MT (Siêu thị),Sữa tươi,1118,439.87,139.73,Hoàn thành
+VNM25-0558,Q2-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa chua,595,199.78,71.01,Hoàn thành
+VNM25-0249,Q1-2025,Miền Nam,TP.HCM,E-commerce,Sữa tươi,1951,746.0,238.06,Hoàn thành
+VNM25-0037,Q1-2025,Miền Bắc,Quảng Ninh,GT (Truyền thống),Sữa bột trẻ em,1110,1251.44,603.68,Hoàn thành
+VNM25-0154,Q2-2025,Miền Bắc,Bắc Ninh,MT (Siêu thị),Sữa tươi,719,273.11,83.08,Hoàn thành
+VNM25-0005,Q1-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa chua,1346,459.48,166.52,Đã hủy/Điều chỉnh
+VNM25-0112,Q4-2025,Miền Trung,Thanh Hóa,MT (Siêu thị),Sữa bột trẻ em,1258,1433.76,669.27,Hoàn thành
+VNM25-0495,Q3-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1348,711.28,283.04,Hoàn thành
+VNM25-0080,Q4-2025,Miền Nam,Bình Dương,E-commerce,Sữa tươi,2399,885.53,272.38,Hoàn thành
+VNM25-0412,Q4-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1272,638.8,254.85,Hoàn thành
+VNM25-0595,Q3-2025,Miền Trung,Thanh Hóa,GT (Truyền thống),Sữa hạt & Dinh dưỡng,975,525.32,219.61,Hoàn thành
+VNM25-0441,Q1-2025,Miền Bắc,Hải Phòng,MT (Siêu thị),Sữa tươi,1286,488.64,147.65,Hoàn thành
+VNM25-0340,Q4-2025,Miền Nam,Bình Dương,GT (Truyền thống),Sữa bột trẻ em,1150,1348.09,620.92,Hoàn thành
+VNM25-0300,Q4-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa bột trẻ em,2063,2311.6,1104.5,Hoàn thành
+VNM25-0437,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa hạt & Dinh dưỡng,920,496.51,209.59,Hoàn thành
+VNM25-0586,Q2-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1406,757.98,314.33,Hoàn thành
+VNM25-0258,Q2-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa bột trẻ em,966,1148.88,546.28,Hoàn thành
+VNM25-0157,Q1-2025,Miền Nam,Bình Dương,GT (Truyền thống),Sữa tươi,1032,397.48,126.63,Hoàn thành
+VNM25-0358,Q2-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,828,317.56,97.45,Hoàn thành
+VNM25-0411,Q3-2025,Miền Nam,Bình Dương,E-commerce,Sữa bột trẻ em,766,904.47,418.32,Hoàn thành
+VNM25-0319,Q3-2025,Miền Trung,Thanh Hóa,MT (Siêu thị),Sữa tươi,1640,636.05,192.74,Hoàn thành
+VNM25-0372,Q4-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa chua,1363,469.26,167.06,Hoàn thành
+VNM25-0105,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,2018,772.9,240.74,Hoàn thành
+VNM25-0473,Q1-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa chua,577,201.64,74.28,Hoàn thành
+VNM25-0167,Q3-2025,Miền Bắc,Hà Nội,E-commerce,Sữa chua,2370,837.49,304.02,Hoàn thành
+VNM25-0480,Q4-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa tươi,1607,627.06,192.38,Hoàn thành
+VNM25-0313,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1584,613.69,191.36,Hoàn thành
+VNM25-0125,Q1-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa tươi,1049,411.21,130.99,Hoàn thành
+VNM25-0527,Q3-2025,Miền Nam,Cần Thơ,MT (Siêu thị),Sữa chua,821,282.7,102.19,Hoàn thành
+VNM25-0493,Q1-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa tươi,671,247.15,75.69,Hoàn thành
+VNM25-0176,Q4-2025,Miền Bắc,Hải Phòng,MT (Siêu thị),Sữa chua,863,291.23,104.77,Hoàn thành
+VNM25-0143,Q3-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1480,581.32,180.84,Hoàn thành
+VNM25-0091,Q3-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1191,462.38,146.98,Hoàn thành
+VNM25-0233,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1452,561.91,178.92,Hoàn thành
+VNM25-0518,Q2-2025,Miền Nam,TP.HCM,E-commerce,Sữa hạt & Dinh dưỡng,2237,1152.06,467.58,Hoàn thành
+VNM25-0229,Q1-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa bột trẻ em,1838,2117.26,1013.19,Hoàn thành
+VNM25-0418,Q2-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa chua,1114,382.85,137.07,Hoàn thành
+VNM25-0447,Q3-2025,Miền Bắc,Hà Nội,E-commerce,Sữa hạt & Dinh dưỡng,1925,993.54,401.54,Hoàn thành
+VNM25-0455,Q3-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa bột trẻ em,1054,1223.55,582.62,Hoàn thành
+VNM25-0449,Q1-2025,Miền Nam,Bình Dương,GT (Truyền thống),Sữa chua,1380,486.21,178.04,Hoàn thành
+VNM25-0102,Q2-2025,Miền Nam,Cần Thơ,MT (Siêu thị),Sữa tươi,1385,513.23,162.06,Hoàn thành
+VNM25-0075,Q3-2025,Miền Nam,Bình Dương,GT (Truyền thống),Sữa tươi,812,309.12,94.47,Hoàn thành
+VNM25-0588,Q4-2025,Miền Trung,Khánh Hòa,E-commerce,Sữa tươi,1348,512.51,156.07,Hoàn thành
+VNM25-0163,Q3-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa bột trẻ em,1351,1521.86,708.52,Hoàn thành
+VNM25-0058,Q2-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa tươi,1044,407.34,129.93,Hoàn thành
+VNM25-0151,Q3-2025,Miền Bắc,Quảng Ninh,E-commerce,Sữa hạt & Dinh dưỡng,2035,1059.33,438.03,Hoàn thành
+VNM25-0327,Q3-2025,Miền Bắc,Quảng Ninh,E-commerce,Sữa hạt & Dinh dưỡng,2112,1125.1,448.18,Hoàn thành
+VNM25-0459,Q3-2025,Miền Bắc,Hà Nội,E-commerce,Sữa chua,2142,742.52,263.4,Hoàn thành
+VNM25-0270,Q2-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa tươi,980,378.75,115.81,Hoàn thành
+VNM25-0445,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1290,667.38,281.49,Hoàn thành
+VNM25-0369,Q1-2025,Miền Bắc,Hà Nội,E-commerce,Sữa tươi,598,226.09,70.24,Hoàn thành
+VNM25-0443,Q3-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa chua,1158,393.05,138.9,Hoàn thành
+VNM25-0354,Q2-2025,Miền Trung,Đà Nẵng,MT (Siêu thị),Sữa tươi,767,282.28,89.11,Hoàn thành
+VNM25-0417,Q1-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa chua,1019,336.63,122.12,Hoàn thành
+VNM25-0540,Q4-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa tươi,1290,494.68,150.95,Hoàn thành
+VNM25-0251,Q3-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,2073,784.05,249.17,Hoàn thành
+VNM25-0508,Q4-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,699,270.17,81.36,Hoàn thành
+VNM25-0114,Q2-2025,Miền Nam,TP.HCM,E-commerce,Sữa tươi,2773,1058.21,323.26,Hoàn thành
+VNM25-0321,Q1-2025,Miền Nam,TP.HCM,E-commerce,Sữa hạt & Dinh dưỡng,983,521.7,219.45,Hoàn thành
+VNM25-0036,Q4-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa bột trẻ em,1409,1619.8,753.41,Hoàn thành
+VNM25-0316,Q4-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa hạt & Dinh dưỡng,638,322.98,131.58,Hoàn thành
+VNM25-0269,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa chua,597,210.48,76.62,Hoàn thành
+VNM25-0580,Q4-2025,Miền Nam,TP.HCM,E-commerce,Sữa bột trẻ em,3719,4345.82,2079.89,Hoàn thành
+VNM25-0310,Q2-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa tươi,1483,578.36,178.03,Hoàn thành
+VNM25-0022,Q2-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa chua,1034,340.95,125.14,Đã hủy/Điều chỉnh
+VNM25-0052,Q4-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa bột trẻ em,2299,2702.92,1266.42,Hoàn thành
+VNM25-0202,Q2-2025,Miền Trung,Đà Nẵng,MT (Siêu thị),Sữa hạt & Dinh dưỡng,909,454.04,188.23,Hoàn thành
+VNM25-0565,Q1-2025,Miền Bắc,Hà Nội,E-commerce,Sữa bột trẻ em,584,693.0,324.78,Hoàn thành
+VNM25-0547,Q3-2025,Miền Nam,Bình Dương,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1121,562.04,226.51,Hoàn thành
+VNM25-0378,Q2-2025,Miền Nam,Đồng Nai,E-commerce,Sữa hạt & Dinh dưỡng,1741,894.68,372.23,Hoàn thành
+VNM25-0180,Q4-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa chua,1527,530.66,186.13,Hoàn thành
+VNM25-0405,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa bột trẻ em,865,985.43,452.67,Hoàn thành
+VNM25-0432,Q4-2025,Miền Bắc,Hà Nội,E-commerce,Sữa chua,2289,760.78,267.86,Hoàn thành
+VNM25-0355,Q3-2025,Miền Trung,Khánh Hòa,MT (Siêu thị),Sữa tươi,909,354.56,112.4,Hoàn thành
+VNM25-0401,Q1-2025,Miền Bắc,Hà Nội,E-commerce,Sữa hạt & Dinh dưỡng,943,483.45,203.56,Hoàn thành
+VNM25-0485,Q1-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa tươi,706,262.62,82.36,Hoàn thành
+VNM25-0456,Q4-2025,Miền Bắc,Quảng Ninh,E-commerce,Sữa tươi,1019,382.87,116.63,Hoàn thành
+VNM25-0422,Q2-2025,Miền Nam,Cần Thơ,MT (Siêu thị),Sữa tươi,555,215.97,66.1,Hoàn thành
+VNM25-0120,Q4-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa tươi,2024,789.69,239.61,Hoàn thành
+VNM25-0331,Q3-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1398,721.03,288.43,Hoàn thành
+VNM25-0184,Q4-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa chua,1117,371.09,130.52,Hoàn thành
+VNM25-0500,Q4-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa tươi,1223,468.77,146.81,Hoàn thành
+VNM25-0407,Q3-2025,Miền Bắc,Quảng Ninh,GT (Truyền thống),Sữa hạt & Dinh dưỡng,635,339.09,137.28,Hoàn thành
+VNM25-0115,Q3-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa hạt & Dinh dưỡng,2076,1120.3,472.18,Hoàn thành
+VNM25-0365,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa bột trẻ em,1770,2100.55,984.8,Hoàn thành
+VNM25-0427,Q3-2025,Miền Nam,Đồng Nai,MT (Siêu thị),Sữa chua,1331,444.87,159.78,Hoàn thành
+VNM25-0020,Q4-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa bột trẻ em,1772,1996.08,932.94,Đã hủy/Điều chỉnh
+VNM25-0079,Q3-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa tươi,1482,540.65,171.05,Hoàn thành
+VNM25-0189,Q1-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa chua,571,199.01,69.89,Hoàn thành
+VNM25-0242,Q2-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa tươi,2051,760.65,234.63,Hoàn thành
+VNM25-0222,Q2-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa hạt & Dinh dưỡng,798,425.85,169.53,Hoàn thành
+VNM25-0292,Q4-2025,Miền Nam,Đồng Nai,MT (Siêu thị),Sữa chua,1127,378.33,133.23,Hoàn thành
+VNM25-0071,Q3-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa chua,1624,562.36,206.28,Hoàn thành
+VNM25-0008,Q4-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa bột trẻ em,2502,2987.78,1391.09,Đã hủy/Điều chỉnh
+VNM25-0408,Q4-2025,Miền Nam,TP.HCM,E-commerce,Sữa chua,1989,699.01,247.56,Hoàn thành
+VNM25-0524,Q4-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa chua,1335,453.18,161.98,Hoàn thành
+VNM25-0150,Q2-2025,Miền Bắc,Hải Phòng,GT (Truyền thống),Sữa bột trẻ em,1398,1549.24,718.91,Hoàn thành
+VNM25-0133,Q1-2025,Miền Trung,Nghệ An,E-commerce,Sữa chua,871,286.11,100.99,Hoàn thành
+VNM25-0001,Q1-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa tươi,1361,511.8,160.51,Đã hủy/Điều chỉnh
+VNM25-0226,Q2-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa tươi,816,313.68,97.17,Hoàn thành
+VNM25-0064,Q4-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,2182,855.68,267.15,Hoàn thành
+VNM25-0306,Q2-2025,Miền Nam,Bình Dương,GT (Truyền thống),Sữa bột trẻ em,1435,1651.95,786.58,Hoàn thành
+VNM25-0471,Q3-2025,Miền Nam,Cần Thơ,MT (Siêu thị),Sữa hạt & Dinh dưỡng,887,467.42,191.19,Hoàn thành
+VNM25-0162,Q2-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa tươi,1428,529.34,167.54,Hoàn thành
+VNM25-0182,Q2-2025,Miền Bắc,Bắc Ninh,GT (Truyền thống),Sữa chua,1200,418.16,151.75,Hoàn thành
+VNM25-0276,Q4-2025,Miền Trung,Thanh Hóa,GT (Truyền thống),Sữa hạt & Dinh dưỡng,448,237.08,97.8,Hoàn thành
+VNM25-0257,Q1-2025,Miền Nam,Đồng Nai,E-commerce,Sữa tươi,956,353.5,111.12,Hoàn thành
+VNM25-0217,Q1-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1522,779.21,316.18,Hoàn thành
+VNM25-0491,Q3-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa bột trẻ em,1819,2017.54,967.64,Hoàn thành
+VNM25-0571,Q3-2025,Miền Nam,Cần Thơ,MT (Siêu thị),Sữa chua,609,207.48,76.35,Hoàn thành
+VNM25-0169,Q1-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa chua,1577,515.75,187.25,Hoàn thành
+VNM25-0146,Q2-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1516,573.11,181.62,Hoàn thành
+VNM25-0350,Q2-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa bột trẻ em,1329,1522.97,726.54,Hoàn thành
+VNM25-0230,Q2-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa hạt & Dinh dưỡng,807,428.5,173.75,Hoàn thành
+VNM25-0590,Q2-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa chua,510,174.58,62.95,Hoàn thành
+VNM25-0452,Q4-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa hạt & Dinh dưỡng,2299,1161.23,486.37,Hoàn thành
+VNM25-0170,Q2-2025,Miền Bắc,Hải Phòng,MT (Siêu thị),Sữa chua,1010,356.1,127.69,Hoàn thành
+VNM25-0253,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa hạt & Dinh dưỡng,688,361.9,152.58,Hoàn thành
+VNM25-0402,Q2-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa hạt & Dinh dưỡng,781,412.71,167.28,Hoàn thành
+VNM25-0041,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa chua,1094,357.7,128.62,Hoàn thành
+VNM25-0474,Q2-2025,Miền Bắc,Bắc Ninh,GT (Truyền thống),Sữa bột trẻ em,1192,1331.9,611.91,Hoàn thành
+VNM25-0107,Q3-2025,Miền Nam,Đồng Nai,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1668,870.2,364.33,Hoàn thành
+VNM25-0470,Q2-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa tươi,1101,422.65,131.41,Hoàn thành
+VNM25-0453,Q1-2025,Miền Bắc,Bắc Ninh,E-commerce,Sữa bột trẻ em,919,1084.92,519.52,Hoàn thành
+VNM25-0040,Q4-2025,Miền Trung,Đà Nẵng,MT (Siêu thị),Sữa bột trẻ em,1693,1885.43,861.88,Hoàn thành
+VNM25-0297,Q1-2025,Miền Bắc,Bắc Ninh,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1084,561.36,230.97,Hoàn thành
+VNM25-0550,Q2-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa chua,1241,432.28,155.92,Hoàn thành
+VNM25-0516,Q4-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa bột trẻ em,1898,2132.95,989.42,Hoàn thành
+VNM25-0093,Q1-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa chua,601,201.13,71.8,Hoàn thành
+VNM25-0533,Q1-2025,Miền Bắc,Hải Phòng,MT (Siêu thị),Sữa bột trẻ em,1005,1154.86,553.49,Hoàn thành
+VNM25-0303,Q3-2025,Miền Trung,Đà Nẵng,E-commerce,Sữa chua,1086,357.8,129.47,Hoàn thành
+VNM25-0511,Q3-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa tươi,1511,581.35,178.12,Hoàn thành
+VNM25-0575,Q3-2025,Miền Trung,Đà Nẵng,MT (Siêu thị),Sữa tươi,936,365.3,112.37,Hoàn thành
+VNM25-0119,Q3-2025,Miền Nam,Cần Thơ,MT (Siêu thị),Sữa chua,1344,449.9,162.33,Hoàn thành
+VNM25-0414,Q2-2025,Miền Trung,Đà Nẵng,MT (Siêu thị),Sữa chua,865,291.44,107.08,Hoàn thành
+VNM25-0003,Q3-2025,Miền Bắc,Bắc Ninh,GT (Truyền thống),Sữa tươi,1493,564.25,177.48,Đã hủy/Điều chỉnh
+VNM25-0264,Q4-2025,Miền Nam,TP.HCM,E-commerce,Sữa tươi,2111,818.1,250.58,Hoàn thành
+VNM25-0582,Q2-2025,Miền Nam,Cần Thơ,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1555,801.13,338.28,Hoàn thành
+VNM25-0532,Q4-2025,Miền Bắc,Hải Phòng,E-commerce,Sữa hạt & Dinh dưỡng,2695,1453.83,599.94,Hoàn thành
+VNM25-0497,Q1-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa bột trẻ em,1726,1990.84,926.39,Hoàn thành
+VNM25-0388,Q4-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa tươi,1526,572.68,179.05,Hoàn thành
+VNM25-0106,Q2-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa chua,792,273.83,96.5,Hoàn thành
+VNM25-0563,Q3-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa tươi,1245,477.2,147.04,Hoàn thành
+VNM25-0598,Q2-2025,Miền Trung,Nghệ An,MT (Siêu thị),Sữa hạt & Dinh dưỡng,440,226.15,94.11,Hoàn thành
+VNM25-0462,Q2-2025,Miền Bắc,Bắc Ninh,E-commerce,Sữa tươi,614,238.09,74.22,Hoàn thành
+VNM25-0576,Q4-2025,Miền Trung,Nghệ An,GT (Truyền thống),Sữa bột trẻ em,789,874.26,410.15,Hoàn thành
+VNM25-0390,Q2-2025,Miền Bắc,Bắc Ninh,MT (Siêu thị),Sữa bột trẻ em,1132,1330.1,638.84,Hoàn thành
+VNM25-0032,Q4-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa tươi,1680,640.68,201.24,Hoàn thành
+VNM25-0131,Q3-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa chua,785,270.19,99.68,Hoàn thành
+VNM25-0487,Q3-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa bột trẻ em,1191,1356.47,634.21,Hoàn thành
+VNM25-0094,Q2-2025,Miền Bắc,Quảng Ninh,MT (Siêu thị),Sữa tươi,1175,442.91,138.4,Hoàn thành
+VNM25-0581,Q1-2025,Miền Bắc,Hải Phòng,E-commerce,Sữa hạt & Dinh dưỡng,736,387.7,158.11,Hoàn thành
+VNM25-0587,Q3-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa chua,418,137.41,50.11,Hoàn thành
+VNM25-0220,Q4-2025,Miền Nam,Bình Dương,GT (Truyền thống),Sữa chua,1169,383.38,139.79,Hoàn thành
+VNM25-0070,Q2-2025,Miền Trung,Khánh Hòa,GT (Truyền thống),Sữa tươi,686,269.34,82.37,Hoàn thành
+VNM25-0479,Q3-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa tươi,1467,542.25,167.8,Hoàn thành
+VNM25-0290,Q2-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa chua,660,223.35,78.33,Hoàn thành
+VNM25-0145,Q1-2025,Miền Nam,Bình Dương,GT (Truyền thống),Sữa chua,1087,360.24,132.37,Hoàn thành
+VNM25-0252,Q4-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa tươi,1417,520.0,162.32,Hoàn thành
+VNM25-0218,Q2-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa hạt & Dinh dưỡng,979,492.46,197.32,Hoàn thành
+VNM25-0004,Q4-2025,Miền Bắc,Hải Phòng,GT (Truyền thống),Sữa tươi,1272,473.16,150.89,Đã hủy/Điều chỉnh
+VNM25-0502,Q2-2025,Miền Nam,TP.HCM,E-commerce,Sữa hạt & Dinh dưỡng,1134,606.05,252.18,Hoàn thành
+VNM25-0235,Q3-2025,Miền Bắc,Quảng Ninh,MT (Siêu thị),Sữa chua,610,213.96,77.07,Hoàn thành
+VNM25-0375,Q3-2025,Miền Nam,Đồng Nai,MT (Siêu thị),Sữa chua,1286,422.63,153.53,Hoàn thành
+VNM25-0302,Q2-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1254,643.43,262.03,Hoàn thành
+VNM25-0108,Q4-2025,Miền Bắc,Hải Phòng,MT (Siêu thị),Sữa tươi,1179,446.23,134.23,Hoàn thành
+VNM25-0201,Q1-2025,Miền Bắc,Bắc Ninh,MT (Siêu thị),Sữa chua,390,134.46,49.81,Hoàn thành
+VNM25-0548,Q4-2025,Miền Bắc,Hải Phòng,GT (Truyền thống),Sữa bột trẻ em,1065,1251.79,588.29,Hoàn thành
+VNM25-0507,Q3-2025,Miền Trung,Đà Nẵng,MT (Siêu thị),Sữa tươi,1155,456.32,138.65,Hoàn thành
+VNM25-0124,Q4-2025,Miền Bắc,Bắc Ninh,E-commerce,Sữa chua,2397,789.67,278.79,Hoàn thành
+VNM25-0240,Q4-2025,Miền Bắc,Hải Phòng,MT (Siêu thị),Sữa bột trẻ em,1143,1264.77,607.27,Hoàn thành
+VNM25-0055,Q3-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa bột trẻ em,1793,2129.74,1010.48,Hoàn thành
+VNM25-0366,Q2-2025,Miền Bắc,Hải Phòng,GT (Truyền thống),Sữa hạt & Dinh dưỡng,852,457.07,192.02,Hoàn thành
+VNM25-0288,Q4-2025,Miền Bắc,Quảng Ninh,E-commerce,Sữa tươi,2240,834.68,262.6,Hoàn thành
+VNM25-0395,Q3-2025,Miền Bắc,Hải Phòng,GT (Truyền thống),Sữa tươi,1468,547.7,174.36,Hoàn thành
+VNM25-0012,Q4-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa tươi,711,266.51,83.52,Đã hủy/Điều chỉnh
+VNM25-0367,Q3-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa bột trẻ em,1454,1607.66,753.44,Hoàn thành
+VNM25-0077,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,559,211.5,66.25,Hoàn thành
+VNM25-0050,Q2-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa chua,444,148.47,52.53,Hoàn thành
+VNM25-0046,Q2-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa chua,756,265.53,98.44,Hoàn thành
+VNM25-0185,Q1-2025,Miền Bắc,Bắc Ninh,E-commerce,Sữa tươi,884,340.52,105.9,Hoàn thành
+VNM25-0338,Q2-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa tươi,1392,530.86,166.41,Hoàn thành
+VNM25-0082,Q2-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1793,939.73,386.24,Hoàn thành
+VNM25-0187,Q3-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa tươi,1268,493.34,156.26,Hoàn thành
+VNM25-0477,Q1-2025,Miền Nam,TP.HCM,E-commerce,Sữa bột trẻ em,1637,1907.77,873.26,Hoàn thành
+VNM25-0343,Q3-2025,Miền Bắc,Quảng Ninh,GT (Truyền thống),Sữa tươi,1082,419.96,127.95,Hoàn thành
+VNM25-0353,Q1-2025,Miền Nam,Cần Thơ,MT (Siêu thị),Sữa chua,1414,463.93,162.69,Hoàn thành
+VNM25-0504,Q4-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa chua,1554,538.39,188.79,Hoàn thành
+VNM25-0341,Q1-2025,Miền Bắc,Hải Phòng,MT (Siêu thị),Sữa chua,848,279.42,100.88,Hoàn thành
+VNM25-0213,Q1-2025,Miền Bắc,Hải Phòng,GT (Truyền thống),Sữa tươi,1031,393.47,122.11,Hoàn thành
+VNM25-0476,Q4-2025,Miền Bắc,Quảng Ninh,MT (Siêu thị),Sữa chua,1642,574.94,209.15,Hoàn thành
+VNM25-0261,Q1-2025,Miền Nam,Đồng Nai,MT (Siêu thị),Sữa tươi,1439,560.61,173.13,Hoàn thành
+VNM25-0498,Q2-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa tươi,946,361.88,111.0,Hoàn thành
+VNM25-0121,Q1-2025,Miền Bắc,Quảng Ninh,GT (Truyền thống),Sữa chua,1118,369.09,135.04,Hoàn thành
+VNM25-0275,Q3-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1706,884.83,371.54,Hoàn thành
+VNM25-0446,Q2-2025,Miền Bắc,Hải Phòng,GT (Truyền thống),Sữa chua,1290,421.22,152.6,Hoàn thành
+VNM25-0216,Q4-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1508,812.35,323.65,Hoàn thành
+VNM25-0387,Q3-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1703,665.46,209.61,Hoàn thành
+VNM25-0049,Q1-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa tươi,942,370.46,112.71,Hoàn thành
+VNM25-0435,Q3-2025,Miền Bắc,Quảng Ninh,GT (Truyền thống),Sữa tươi,693,263.09,79.41,Hoàn thành
+VNM25-0026,Q2-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa chua,1280,428.87,154.17,Đã hủy/Điều chỉnh
+VNM25-0247,Q3-2025,Miền Trung,Thanh Hóa,MT (Siêu thị),Sữa tươi,1067,404.56,122.15,Hoàn thành
+VNM25-0431,Q3-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa hạt & Dinh dưỡng,834,434.77,180.26,Hoàn thành
+VNM25-0111,Q3-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa hạt & Dinh dưỡng,733,389.33,160.9,Hoàn thành
+VNM25-0555,Q3-2025,Miền Bắc,Bắc Ninh,MT (Siêu thị),Sữa chua,876,308.59,110.99,Hoàn thành
+VNM25-0281,Q1-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1392,698.38,293.73,Hoàn thành
+VNM25-0475,Q3-2025,Miền Bắc,Quảng Ninh,GT (Truyền thống),Sữa tươi,1184,462.51,139.41,Hoàn thành
+VNM25-0045,Q1-2025,Miền Bắc,Hải Phòng,GT (Truyền thống),Sữa tươi,822,307.8,96.92,Hoàn thành
+VNM25-0593,Q1-2025,Miền Nam,TP.HCM,E-commerce,Sữa hạt & Dinh dưỡng,1399,720.02,297.16,Hoàn thành
+VNM25-0186,Q2-2025,Miền Bắc,Quảng Ninh,GT (Truyền thống),Sữa chua,1366,458.25,165.82,Hoàn thành
+VNM25-0481,Q1-2025,Miền Nam,Đồng Nai,E-commerce,Sữa tươi,383,148.07,44.61,Hoàn thành
+VNM25-0546,Q2-2025,Miền Bắc,Quảng Ninh,MT (Siêu thị),Sữa bột trẻ em,1136,1270.19,600.47,Hoàn thành
+VNM25-0466,Q2-2025,Miền Nam,TP.HCM,E-commerce,Sữa chua,2302,756.89,265.94,Hoàn thành
+VNM25-0458,Q2-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa chua,571,189.0,69.33,Hoàn thành
+VNM25-0255,Q3-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa bột trẻ em,1058,1259.43,609.25,Hoàn thành
+VNM25-0191,Q3-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa tươi,1340,512.7,163.06,Hoàn thành
+VNM25-0042,Q2-2025,Miền Bắc,Quảng Ninh,MT (Siêu thị),Sữa chua,1314,455.58,159.35,Hoàn thành
+VNM25-0173,Q1-2025,Miền Trung,Đà Nẵng,E-commerce,Sữa hạt & Dinh dưỡng,666,335.13,140.23,Hoàn thành
+VNM25-0208,Q4-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa bột trẻ em,1431,1703.04,781.02,Hoàn thành
+VNM25-0599,Q3-2025,Miền Bắc,Hà Nội,E-commerce,Sữa hạt & Dinh dưỡng,1966,1003.92,411.92,Hoàn thành
+VNM25-0520,Q4-2025,Miền Trung,Khánh Hòa,E-commerce,Sữa tươi,2695,1036.41,325.88,Hoàn thành
+VNM25-0175,Q3-2025,Miền Nam,TP.HCM,E-commerce,Sữa hạt & Dinh dưỡng,1927,971.37,407.41,Hoàn thành
+VNM25-0164,Q4-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa chua,659,230.99,85.56,Hoàn thành
+VNM25-0097,Q1-2025,Miền Trung,Khánh Hòa,GT (Truyền thống),Sữa tươi,538,200.79,60.45,Hoàn thành
+VNM25-0583,Q3-2025,Miền Bắc,Quảng Ninh,E-commerce,Sữa tươi,687,257.85,78.09,Hoàn thành
+VNM25-0227,Q3-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa chua,1788,594.42,219.86,Hoàn thành
+VNM25-0312,Q4-2025,Miền Bắc,Bắc Ninh,MT (Siêu thị),Sữa chua,1109,375.68,132.58,Hoàn thành
+VNM25-0391,Q3-2025,Miền Nam,Bình Dương,E-commerce,Sữa hạt & Dinh dưỡng,2171,1166.68,490.83,Hoàn thành
+VNM25-0211,Q3-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1888,1003.42,422.65,Hoàn thành
+VNM25-0579,Q3-2025,Miền Trung,Đà Nẵng,MT (Siêu thị),Sữa tươi,1302,494.16,151.83,Hoàn thành
+VNM25-0574,Q2-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa chua,601,205.37,73.56,Hoàn thành
+VNM25-0510,Q2-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa hạt & Dinh dưỡng,2106,1060.03,435.49,Hoàn thành
+VNM25-0084,Q4-2025,Miền Bắc,Quảng Ninh,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1417,737.14,309.96,Hoàn thành
+VNM25-0392,Q4-2025,Miền Trung,Đà Nẵng,MT (Siêu thị),Sữa bột trẻ em,1959,2284.92,1091.61,Hoàn thành
+VNM25-0299,Q3-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa bột trẻ em,1424,1591.84,727.34,Hoàn thành
+VNM25-0207,Q3-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa chua,792,278.72,101.71,Hoàn thành
+VNM25-0054,Q2-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1173,627.04,260.31,Hoàn thành
+VNM25-0384,Q4-2025,Miền Nam,Bình Dương,E-commerce,Sữa tươi,2401,886.13,280.24,Hoàn thành
+VNM25-0457,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1554,612.26,193.68,Hoàn thành
+VNM25-0561,Q1-2025,Miền Nam,Cần Thơ,MT (Siêu thị),Sữa tươi,698,254.93,80.31,Hoàn thành
+VNM25-0287,Q3-2025,Miền Bắc,Bắc Ninh,GT (Truyền thống),Sữa tươi,1446,529.28,161.0,Hoàn thành
+VNM25-0439,Q3-2025,Miền Bắc,Hải Phòng,E-commerce,Sữa tươi,720,262.67,81.59,Hoàn thành
+VNM25-0552,Q4-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa bột trẻ em,852,947.25,437.6,Hoàn thành
+VNM25-0434,Q2-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa chua,906,309.2,113.28,Hoàn thành
+VNM25-0158,Q2-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa chua,1912,642.28,230.82,Hoàn thành
+VNM25-0519,Q3-2025,Miền Bắc,Quảng Ninh,E-commerce,Sữa tươi,2058,810.59,248.48,Hoàn thành
+VNM25-0304,Q4-2025,Miền Trung,Khánh Hòa,GT (Truyền thống),Sữa tươi,715,279.15,86.0,Hoàn thành
+VNM25-0203,Q3-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa tươi,1058,414.79,130.58,Hoàn thành
+VNM25-0430,Q2-2025,Miền Bắc,Quảng Ninh,GT (Truyền thống),Sữa chua,1465,509.69,182.04,Hoàn thành
+VNM25-0371,Q3-2025,Miền Nam,TP.HCM,E-commerce,Sữa tươi,1491,561.62,174.0,Hoàn thành
+VNM25-0172,Q4-2025,Miền Trung,Đà Nẵng,E-commerce,Sữa hạt & Dinh dưỡng,2366,1221.03,505.39,Hoàn thành
+VNM25-0383,Q3-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa chua,601,199.7,73.3,Hoàn thành
+VNM25-0535,Q3-2025,Miền Bắc,Hà Nội,E-commerce,Sữa tươi,2781,1061.16,335.67,Hoàn thành
+VNM25-0311,Q3-2025,Miền Trung,Nghệ An,GT (Truyền thống),Sữa hạt & Dinh dưỡng,854,429.61,180.95,Hoàn thành
+VNM25-0512,Q4-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa tươi,603,222.86,67.36,Hoàn thành
+VNM25-0556,Q4-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1334,506.9,159.58,Hoàn thành
+VNM25-0053,Q1-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa bột trẻ em,559,651.08,298.63,Hoàn thành
+VNM25-0406,Q2-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa tươi,1065,418.01,128.92,Hoàn thành
+VNM25-0153,Q1-2025,Miền Bắc,Hà Nội,E-commerce,Sữa tươi,1342,499.76,153.35,Hoàn thành
+VNM25-0293,Q1-2025,Miền Bắc,Quảng Ninh,GT (Truyền thống),Sữa bột trẻ em,635,732.84,349.34,Hoàn thành
+VNM25-0584,Q4-2025,Miền Nam,Bình Dương,GT (Truyền thống),Sữa hạt & Dinh dưỡng,503,257.2,102.3,Hoàn thành
+VNM25-0336,Q4-2025,Miền Nam,Đồng Nai,E-commerce,Sữa hạt & Dinh dưỡng,2409,1281.63,528.4,Hoàn thành
+VNM25-0194,Q2-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa bột trẻ em,2163,2517.06,1208.03,Hoàn thành
+VNM25-0156,Q4-2025,Miền Trung,Đà Nẵng,MT (Siêu thị),Sữa bột trẻ em,1596,1783.24,848.47,Hoàn thành
+VNM25-0089,Q1-2025,Miền Trung,Khánh Hòa,MT (Siêu thị),Sữa tươi,877,328.58,103.37,Hoàn thành
+VNM25-0585,Q1-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa tươi,736,289.69,90.03,Hoàn thành
+VNM25-0482,Q2-2025,Miền Bắc,Quảng Ninh,MT (Siêu thị),Sữa bột trẻ em,1135,1284.14,599.86,Hoàn thành
+VNM25-0591,Q3-2025,Miền Nam,Cần Thơ,MT (Siêu thị),Sữa chua,1552,521.89,186.2,Hoàn thành
+VNM25-0317,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa hạt & Dinh dưỡng,932,488.12,201.99,Hoàn thành
+VNM25-0051,Q3-2025,Miền Nam,Đồng Nai,E-commerce,Sữa chua,877,299.04,106.64,Hoàn thành
+VNM25-0117,Q1-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa tươi,1347,525.51,158.84,Hoàn thành
+VNM25-0525,Q1-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa tươi,706,264.19,81.21,Hoàn thành
+VNM25-0342,Q2-2025,Miền Nam,TP.HCM,E-commerce,Sữa bột trẻ em,2565,3027.61,1404.82,Hoàn thành
+VNM25-0056,Q4-2025,Miền Bắc,Quảng Ninh,GT (Truyền thống),Sữa bột trẻ em,1815,2068.09,963.97,Hoàn thành
+VNM25-0333,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa bột trẻ em,964,1065.97,507.87,Hoàn thành
+VNM25-0467,Q3-2025,Miền Bắc,Quảng Ninh,GT (Truyền thống),Sữa tươi,1490,559.09,174.36,Hoàn thành
+VNM25-0029,Q1-2025,Miền Bắc,Quảng Ninh,GT (Truyền thống),Sữa tươi,1149,421.41,130.65,Đã hủy/Điều chỉnh
+VNM25-0394,Q2-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa hạt & Dinh dưỡng,647,349.83,140.68,Hoàn thành
+VNM25-0429,Q1-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa chua,1400,494.15,175.46,Hoàn thành
+VNM25-0345,Q1-2025,Miền Bắc,Hà Nội,E-commerce,Sữa tươi,1086,399.07,121.29,Hoàn thành
+VNM25-0095,Q3-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa tươi,853,319.13,101.84,Hoàn thành
+VNM25-0295,Q3-2025,Miền Bắc,Quảng Ninh,MT (Siêu thị),Sữa bột trẻ em,1092,1232.87,580.31,Hoàn thành
+VNM25-0099,Q3-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1062,416.47,127.78,Hoàn thành
+VNM25-0205,Q1-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa chua,462,152.01,55.14,Hoàn thành
+VNM25-0136,Q4-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1260,671.58,278.89,Hoàn thành
+VNM25-0047,Q3-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa chua,1348,470.05,165.52,Hoàn thành
+VNM25-0177,Q1-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1689,865.76,355.57,Hoàn thành
+VNM25-0262,Q2-2025,Miền Trung,Thanh Hóa,MT (Siêu thị),Sữa hạt & Dinh dưỡng,815,433.64,182.49,Hoàn thành
+VNM25-0542,Q2-2025,Miền Bắc,Bắc Ninh,GT (Truyền thống),Sữa chua,489,168.74,61.12,Hoàn thành
+VNM25-0382,Q2-2025,Miền Nam,Cần Thơ,MT (Siêu thị),Sữa chua,1341,442.05,163.71,Hoàn thành
+VNM25-0219,Q3-2025,Miền Nam,TP.HCM,E-commerce,Sữa chua,1465,492.69,172.09,Hoàn thành
+VNM25-0505,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1632,868.39,364.6,Hoàn thành
+VNM25-0087,Q3-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa hạt & Dinh dưỡng,2098,1053.61,439.02,Hoàn thành
+VNM25-0009,Q1-2025,Miền Trung,Đà Nẵng,MT (Siêu thị),Sữa chua,387,131.74,48.08,Đã hủy/Điều chỉnh
+VNM25-0128,Q4-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa bột trẻ em,2477,2798.62,1292.68,Hoàn thành
+VNM25-0048,Q4-2025,Miền Trung,Khánh Hòa,MT (Siêu thị),Sữa hạt & Dinh dưỡng,805,433.13,180.62,Hoàn thành
+VNM25-0278,Q2-2025,Miền Bắc,Hà Nội,E-commerce,Sữa tươi,1723,629.67,195.52,Hoàn thành
+VNM25-0277,Q1-2025,Miền Nam,Đồng Nai,MT (Siêu thị),Sữa tươi,1321,496.26,151.05,Hoàn thành
+VNM25-0592,Q4-2025,Miền Trung,Đà Nẵng,MT (Siêu thị),Sữa tươi,1265,462.58,144.29,Hoàn thành
+VNM25-0015,Q3-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa bột trẻ em,2446,2755.87,1257.72,Đã hủy/Điều chỉnh
+VNM25-0309,Q1-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa chua,1979,690.33,245.87,Hoàn thành
+VNM25-0200,Q4-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa hạt & Dinh dưỡng,782,412.35,168.68,Hoàn thành
+VNM25-0570,Q2-2025,Miền Bắc,Hà Nội,E-commerce,Sữa tươi,1548,580.54,184.57,Hoàn thành
+VNM25-0396,Q4-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa tươi,2227,864.76,267.83,Hoàn thành
+VNM25-0174,Q2-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa bột trẻ em,1473,1691.85,779.95,Hoàn thành
+VNM25-0085,Q1-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa tươi,579,226.44,68.56,Hoàn thành
+VNM25-0031,Q3-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa bột trẻ em,1069,1216.29,569.3,Hoàn thành
+VNM25-0231,Q3-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa bột trẻ em,980,1117.49,538.02,Hoàn thành
+VNM25-0360,Q4-2025,Miền Bắc,Quảng Ninh,GT (Truyền thống),Sữa chua,534,175.76,64.57,Hoàn thành
+VNM25-0567,Q3-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1119,434.49,135.75,Hoàn thành
+VNM25-0468,Q4-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa chua,2303,766.78,281.57,Hoàn thành
+VNM25-0376,Q4-2025,Miền Nam,Bình Dương,E-commerce,Sữa chua,2097,699.52,258.2,Hoàn thành
+VNM25-0234,Q2-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa chua,1689,557.37,199.95,Hoàn thành
+VNM25-0137,Q1-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa tươi,1321,501.0,151.43,Hoàn thành
+VNM25-0165,Q1-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa chua,847,278.45,98.84,Hoàn thành
+VNM25-0409,Q1-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa chua,1112,370.39,134.99,Hoàn thành
+VNM25-0337,Q1-2025,Miền Bắc,Hải Phòng,MT (Siêu thị),Sữa tươi,484,187.52,56.7,Hoàn thành
+VNM25-0318,Q2-2025,Miền Nam,Bình Dương,GT (Truyền thống),Sữa hạt & Dinh dưỡng,514,276.0,115.62,Hoàn thành
+VNM25-0123,Q3-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa bột trẻ em,825,952.82,444.91,Hoàn thành
+VNM25-0025,Q1-2025,Miền Bắc,Quảng Ninh,GT (Truyền thống),Sữa tươi,767,300.83,95.48,Đã hủy/Điều chỉnh
+VNM25-0057,Q1-2025,Miền Bắc,Quảng Ninh,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1392,705.04,287.41,Hoàn thành
+VNM25-0380,Q4-2025,Miền Nam,TP.HCM,E-commerce,Sữa hạt & Dinh dưỡng,2395,1247.88,511.65,Hoàn thành
+VNM25-0589,Q1-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa chua,1000,332.22,120.75,Hoàn thành
+VNM25-0212,Q4-2025,Miền Nam,Cần Thơ,MT (Siêu thị),Sữa tươi,1571,613.09,194.91,Hoàn thành
+VNM25-0298,Q2-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,789,305.88,92.47,Hoàn thành
+VNM25-0198,Q2-2025,Miền Bắc,Hải Phòng,E-commerce,Sữa tươi,1366,520.04,160.24,Hoàn thành
+VNM25-0400,Q4-2025,Miền Bắc,Bắc Ninh,GT (Truyền thống),Sữa tươi,680,258.12,78.97,Hoàn thành
+VNM25-0199,Q3-2025,Miền Nam,Đồng Nai,E-commerce,Sữa hạt & Dinh dưỡng,1036,527.24,210.12,Hoàn thành
+VNM25-0531,Q3-2025,Miền Bắc,Bắc Ninh,MT (Siêu thị),Sữa bột trẻ em,980,1143.92,531.08,Hoàn thành
+VNM25-0419,Q3-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1545,820.54,327.72,Hoàn thành
+VNM25-0368,Q4-2025,Miền Bắc,Hải Phòng,GT (Truyền thống),Sữa tươi,734,280.07,87.45,Hoàn thành
+VNM25-0486,Q2-2025,Miền Trung,Khánh Hòa,GT (Truyền thống),Sữa chua,1199,414.56,145.32,Hoàn thành
+VNM25-0110,Q2-2025,Miền Nam,Bình Dương,GT (Truyền thống),Sữa tươi,682,262.08,79.93,Hoàn thành
+VNM25-0060,Q4-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa tươi,1040,394.77,123.09,Hoàn thành
+VNM25-0147,Q3-2025,Miền Nam,Đồng Nai,E-commerce,Sữa tươi,715,269.98,82.25,Hoàn thành
+VNM25-0033,Q1-2025,Miền Nam,Bình Dương,GT (Truyền thống),Sữa bột trẻ em,1050,1238.88,569.56,Hoàn thành
+VNM25-0086,Q2-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1130,578.29,233.41,Hoàn thành
+VNM25-0155,Q3-2025,Miền Nam,Bình Dương,E-commerce,Sữa tươi,1973,734.56,228.35,Hoàn thành
+VNM25-0127,Q3-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa bột trẻ em,1364,1559.52,737.66,Hoàn thành
+VNM25-0279,Q3-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1536,780.03,321.82,Hoàn thành
+VNM25-0078,Q2-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa tươi,484,177.0,55.83,Hoàn thành
+VNM25-0578,Q2-2025,Miền Bắc,Hà Nội,E-commerce,Sữa hạt & Dinh dưỡng,1914,991.95,401.37,Hoàn thành
+VNM25-0148,Q4-2025,Miền Bắc,Hải Phòng,MT (Siêu thị),Sữa hạt & Dinh dưỡng,940,477.01,190.96,Hoàn thành
+VNM25-0130,Q2-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa hạt & Dinh dưỡng,2002,1032.87,411.34,Hoàn thành
+VNM25-0193,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1660,636.64,193.84,Hoàn thành
+VNM25-0566,Q2-2025,Miền Trung,Khánh Hòa,MT (Siêu thị),Sữa tươi,928,353.69,107.03,Hoàn thành
+VNM25-0035,Q3-2025,Miền Nam,Bình Dương,E-commerce,Sữa bột trẻ em,981,1140.31,531.07,Hoàn thành
+VNM25-0236,Q4-2025,Miền Bắc,Bắc Ninh,E-commerce,Sữa tươi,2542,968.6,302.0,Hoàn thành
+VNM25-0503,Q3-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa tươi,1564,614.6,187.06,Hoàn thành
+VNM25-0425,Q1-2025,Miền Nam,Cần Thơ,MT (Siêu thị),Sữa hạt & Dinh dưỡng,802,433.23,176.82,Hoàn thành
+VNM25-0286,Q2-2025,Miền Nam,TP.HCM,E-commerce,Sữa bột trẻ em,2775,3140.12,1463.41,Hoàn thành
+VNM25-0554,Q2-2025,Miền Nam,Đồng Nai,E-commerce,Sữa bột trẻ em,920,1060.36,507.69,Hoàn thành
+VNM25-0442,Q2-2025,Miền Trung,Nghệ An,GT (Truyền thống),Sữa tươi,1503,586.75,179.19,Hoàn thành
+VNM25-0256,Q4-2025,Miền Nam,Bình Dương,E-commerce,Sữa chua,1478,514.89,185.02,Hoàn thành
+VNM25-0282,Q2-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa tươi,624,229.61,69.34,Hoàn thành
+VNM25-0315,Q3-2025,Miền Trung,Nghệ An,GT (Truyền thống),Sữa tươi,1020,390.43,123.05,Hoàn thành
+VNM25-0373,Q1-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa hạt & Dinh dưỡng,718,374.32,152.75,Hoàn thành
+VNM25-0248,Q4-2025,Miền Nam,Bình Dương,E-commerce,Sữa bột trẻ em,1973,2264.84,1048.16,Hoàn thành
+VNM25-0399,Q3-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1276,677.86,283.17,Hoàn thành
+VNM25-0514,Q2-2025,Miền Nam,TP.HCM,E-commerce,Sữa tươi,1732,656.02,200.42,Hoàn thành
+VNM25-0113,Q1-2025,Miền Nam,TP.HCM,E-commerce,Sữa tươi,1700,627.08,192.21,Hoàn thành
+VNM25-0521,Q1-2025,Miền Nam,Đồng Nai,MT (Siêu thị),Sữa tươi,1328,491.83,156.36,Hoàn thành
+VNM25-0517,Q1-2025,Miền Bắc,Bắc Ninh,GT (Truyền thống),Sữa chua,839,283.31,101.75,Hoàn thành
+VNM25-0038,Q2-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa chua,1832,603.22,223.43,Hoàn thành
+VNM25-0348,Q4-2025,Miền Trung,Đà Nẵng,GT (Truyền thống),Sữa tươi,1570,591.7,181.42,Hoàn thành
+VNM25-0002,Q2-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1545,797.88,335.89,Đã hủy/Điều chỉnh
+VNM25-0436,Q4-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa tươi,1548,589.95,181.88,Hoàn thành
+VNM25-0006,Q2-2025,Miền Trung,Nghệ An,GT (Truyền thống),Sữa tươi,692,253.76,80.37,Đã hủy/Điều chỉnh
+VNM25-0544,Q4-2025,Miền Nam,Bình Dương,GT (Truyền thống),Sữa tươi,748,282.43,86.0,Hoàn thành
+VNM25-0192,Q4-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa chua,1297,444.5,160.53,Hoàn thành
+VNM25-0537,Q1-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa chua,1181,408.32,143.03,Hoàn thành
+VNM25-0307,Q3-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa chua,1092,368.76,134.45,Hoàn thành
+VNM25-0557,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa bột trẻ em,1574,1824.29,832.8,Hoàn thành
+VNM25-0221,Q1-2025,Miền Nam,Bình Dương,GT (Truyền thống),Sữa hạt & Dinh dưỡng,988,528.83,211.89,Hoàn thành
+VNM25-0332,Q4-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa bột trẻ em,1610,1849.46,862.53,Hoàn thành
+VNM25-0268,Q4-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa tươi,860,332.32,102.74,Hoàn thành
+VNM25-0496,Q4-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa chua,1511,521.64,184.36,Hoàn thành
+VNM25-0142,Q2-2025,Miền Nam,Bình Dương,GT (Truyền thống),Sữa tươi,442,171.08,53.58,Hoàn thành
+VNM25-0104,Q4-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa chua,426,144.74,51.63,Hoàn thành
+VNM25-0280,Q4-2025,Miền Trung,Nghệ An,MT (Siêu thị),Sữa chua,833,289.13,106.03,Hoàn thành
+VNM25-0019,Q3-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1247,654.09,262.34,Đã hủy/Điều chỉnh
+VNM25-0214,Q2-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa chua,618,210.99,78.0,Hoàn thành
+VNM25-0335,Q3-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa chua,899,305.6,110.39,Hoàn thành
+VNM25-0393,Q1-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa chua,1266,424.88,150.92,Hoàn thành
+VNM25-0250,Q2-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa chua,1257,430.87,156.69,Hoàn thành
+VNM25-0129,Q1-2025,Miền Bắc,Hải Phòng,GT (Truyền thống),Sữa tươi,1149,435.46,135.36,Hoàn thành
+VNM25-0490,Q2-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa bột trẻ em,731,836.28,398.95,Hoàn thành
+VNM25-0013,Q1-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1167,597.66,247.34,Đã hủy/Điều chỉnh
+VNM25-0356,Q4-2025,Miền Trung,Nghệ An,MT (Siêu thị),Sữa tươi,1676,658.86,199.0,Hoàn thành
+VNM25-0069,Q1-2025,Miền Trung,Đà Nẵng,MT (Siêu thị),Sữa bột trẻ em,656,739.01,351.55,Hoàn thành
+VNM25-0386,Q2-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa chua,1299,434.22,156.9,Hoàn thành
+VNM25-0322,Q2-2025,Miền Bắc,Hải Phòng,MT (Siêu thị),Sữa tươi,1396,535.38,165.71,Hoàn thành
+VNM25-0065,Q1-2025,Miền Bắc,Hải Phòng,GT (Truyền thống),Sữa bột trẻ em,640,737.57,350.41,Hoàn thành
+VNM25-0135,Q3-2025,Miền Bắc,Hà Nội,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1703,906.96,368.26,Hoàn thành
+VNM25-0541,Q1-2025,Miền Bắc,Hà Nội,E-commerce,Sữa tươi,2070,806.35,243.18,Hoàn thành
+VNM25-0529,Q1-2025,Miền Bắc,Bắc Ninh,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1092,567.03,236.45,Hoàn thành
+VNM25-0460,Q4-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1780,685.92,209.43,Hoàn thành
+VNM25-0433,Q1-2025,Miền Nam,TP.HCM,MT (Siêu thị),Sữa tươi,1199,455.63,143.45,Hoàn thành
+VNM25-0377,Q1-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa bột trẻ em,612,719.12,344.82,Hoàn thành
+VNM25-0465,Q1-2025,Miền Bắc,Bắc Ninh,E-commerce,Sữa bột trẻ em,1309,1456.16,698.12,Hoàn thành
+VNM25-0483,Q3-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1025,378.12,118.37,Hoàn thành
+VNM25-0063,Q3-2025,Miền Nam,Đồng Nai,MT (Siêu thị),Sữa tươi,1390,532.84,167.73,Hoàn thành
+VNM25-0067,Q3-2025,Miền Nam,TP.HCM,E-commerce,Sữa tươi,3108,1188.76,369.25,Hoàn thành
+VNM25-0081,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa bột trẻ em,598,666.08,319.02,Hoàn thành
+VNM25-0132,Q4-2025,Miền Bắc,Quảng Ninh,E-commerce,Sữa bột trẻ em,2209,2623.07,1247.75,Hoàn thành
+VNM25-0600,Q4-2025,Miền Trung,Nghệ An,GT (Truyền thống),Sữa tươi,1593,592.61,179.05,Hoàn thành
+VNM25-0083,Q3-2025,Miền Bắc,Bắc Ninh,MT (Siêu thị),Sữa hạt & Dinh dưỡng,614,324.8,135.5,Hoàn thành
+VNM25-0551,Q3-2025,Miền Nam,Đồng Nai,GT (Truyền thống),Sữa bột trẻ em,1589,1850.4,855.35,Hoàn thành
+VNM25-0062,Q2-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa tươi,773,300.91,92.47,Hoàn thành
+VNM25-0090,Q2-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa bột trẻ em,1396,1579.11,747.74,Hoàn thành
+VNM25-0329,Q1-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa hạt & Dinh dưỡng,1236,656.77,268.29,Hoàn thành
+VNM25-0072,Q4-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa tươi,2367,930.85,295.03,Hoàn thành
+VNM25-0018,Q2-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa chua,1201,400.79,144.94,Đã hủy/Điều chỉnh
+VNM25-0320,Q4-2025,Miền Bắc,Bắc Ninh,MT (Siêu thị),Sữa hạt & Dinh dưỡng,1130,604.66,241.09,Hoàn thành
+VNM25-0423,Q3-2025,Miền Trung,Thanh Hóa,GT (Truyền thống),Sữa bột trẻ em,1732,2059.94,979.02,Hoàn thành
+VNM25-0238,Q2-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1126,411.36,124.9,Hoàn thành
+VNM25-0007,Q3-2025,Miền Trung,Thanh Hóa,E-commerce,Sữa hạt & Dinh dưỡng,1801,931.85,392.81,Đã hủy/Điều chỉnh
+VNM25-0404,Q4-2025,Miền Nam,Cần Thơ,MT (Siêu thị),Sữa tươi,1794,704.12,216.7,Hoàn thành
+VNM25-0559,Q3-2025,Miền Nam,Cần Thơ,GT (Truyền thống),Sữa tươi,513,194.48,60.86,Hoàn thành
+VNM25-0403,Q3-2025,Miền Nam,Bình Dương,MT (Siêu thị),Sữa bột trẻ em,1406,1564.21,734.15,Hoàn thành
+VNM25-0362,Q2-2025,Miền Nam,Đồng Nai,MT (Siêu thị),Sữa tươi,984,360.15,111.77,Hoàn thành
+VNM25-0569,Q1-2025,Miền Bắc,Hà Nội,MT (Siêu thị),Sữa tươi,2030,799.73,247.63,Hoàn thành
+VNM25-0168,Q4-2025,Miền Nam,Bình Dương,GT (Truyền thống),Sữa chua,1214,415.63,150.45,Hoàn thành
+VNM25-0573,Q1-2025,Miền Trung,Khánh Hòa,GT (Truyền thống),Sữa tươi,1278,494.97,155.3,Hoàn thành
+VNM25-0030,Q2-2025,Miền Trung,Đà Nẵng,MT (Siêu thị),Sữa chua,648,221.34,81.9,Đã hủy/Điều chỉnh
+VNM25-0364,Q4-2025,Miền Nam,TP.HCM,GT (Truyền thống),Sữa tươi,1065,406.65,125.72,Hoàn thành

@@ -1,0 +1,381 @@
+﻿Record_ID,Order_Date,Quarter,Region,Sales_Channel,Product_Combo,Customer_Name,Traffic_Visits,Quantity,Unit_Price_VND,Discount_VND,Net_Revenue_VND,COGS_VND,Marketing_Cost_VND,Customer_Rating_5,Order_Status,Customer_Note
+MASA09-1001,2025-01-11,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Dương Khánh Hưng,100,2,680000,0,1360000,789000,82000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1002,2025-02-20,Q1-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Vũ Minh Yến,52,1,350000,0,350000,224000,34000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1003,2025-03-23,Q1-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Nguyễn Ngọc Linh,104,3,520000,0,1560000,858000,73000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1004,2025-04-28,Q2-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Đỗ Quốc Tuấn,317,5,190000,50000,900000,456000,108000,4.2,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1005,2025-05-19,Q2-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Bùi Mai Yến,39,1,680000,0,680000,394000,39000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1006,2025-06-22,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Lê Quốc Huyền,98,2,350000,20000,680000,448000,36000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1007,2025-07-25,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đỗ Hải Thảo,92,3,520000,0,1560000,858000,112000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1008,2025-08-15,Q3-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Trần Minh Nam,97,2,190000,0,380000,182000,46000,3.7,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1009,2025-09-03,Q3-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Phạm Văn Phúc,47,1,680000,0,680000,394000,68000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1010,2025-10-15,Q4-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Phạm Thanh Yến,64,1,350000,20000,330000,224000,24000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1011,2025-11-09,Q4-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Võ Ngọc Châu,66,1,520000,0,520000,286000,42000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1012,2025-12-14,Q4-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Đỗ Thị Vy,166,4,190000,0,760000,365000,104000,3.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1013,2025-01-18,Q1-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Đỗ Quốc Vy,214,3,680000,20000,2020000,1183000,97000,3.7,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1014,2025-02-21,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Phan Tuấn Long,61,1,350000,0,350000,224000,28000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1015,2025-03-10,Q1-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Vũ Bảo Bình,145,2,520000,0,1040000,572000,47000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1016,2025-04-25,Q2-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Đặng Hoàng Giang,149,3,190000,50000,520000,274000,70000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1017,2025-05-24,Q2-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Nguyễn Gia Chi,102,3,680000,50000,1990000,1183000,176000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1018,2025-06-22,Q2-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trịnh Gia Vy,86,2,350000,0,700000,448000,94000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1019,2025-07-03,Q3-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Lý Mai Sơn,67,1,520000,50000,470000,286000,39000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1020,2025-08-15,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Phan Khánh Mai,169,4,190000,0,760000,365000,46000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1021,2025-09-24,Q3-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Võ Khánh Mai,127,4,680000,0,2720000,1578000,283000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1022,2025-10-12,Q4-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Lý Đức Trang,41,1,350000,0,350000,224000,27000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1023,2025-11-14,Q4-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đinh Anh Huyền,212,4,520000,50000,2030000,1144000,106000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1024,2025-12-07,Q4-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Đỗ Mai Ngân,93,3,190000,0,570000,274000,67000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1025,2025-01-08,Q1-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Ngô Khánh Đạt,72,1,680000,50000,630000,394000,27000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1026,2025-02-03,Q1-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Lý Khánh Vy,58,2,350000,20000,680000,448000,92000,4.9,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1027,2025-03-21,Q1-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Hồ Khánh Tùng,112,2,520000,0,1040000,572000,67000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1028,2025-04-23,Q2-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Lý Thị Chi,292,4,190000,20000,740000,365000,30000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1029,2025-05-28,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lê Thu Yến,79,2,680000,0,1360000,789000,96000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1030,2025-06-26,Q2-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Ngô Bảo Mai,73,1,350000,0,350000,224000,32000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1031,2025-07-23,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đặng Hải An,61,1,520000,0,520000,286000,31000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1032,2025-08-14,Q3-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Phạm Phương Tuấn,74,1,190000,0,190000,91000,18000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1033,2025-09-24,Q3-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Trịnh Tuấn Đạt,213,3,680000,0,2040000,1183000,175000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1034,2025-10-19,Q4-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Hoàng Anh Quân,33,1,350000,20000,330000,224000,44000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1035,2025-11-09,Q4-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Vũ Bảo Quân,90,2,520000,0,1040000,572000,84000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1036,2025-12-07,Q4-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Trịnh Tuấn Linh,113,4,190000,20000,740000,365000,37000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1037,2025-01-06,Q1-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Đỗ Minh Khoa,94,2,680000,50000,1310000,789000,98000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1038,2025-02-17,Q1-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Lê Hoàng Quân,204,5,350000,0,1750000,1120000,207000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1039,2025-03-01,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Lê Văn Linh,68,1,520000,0,520000,286000,29000,4.7,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1040,2025-04-03,Q2-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Hồ Gia Trang,37,1,190000,0,190000,91000,26000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1041,2025-05-12,Q2-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Bùi Đức Huyền,106,3,680000,0,2040000,1183000,130000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1042,2025-06-17,Q2-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Vũ Hải Tùng,97,2,350000,0,700000,448000,54000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1043,2025-07-02,Q3-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Hoàng Minh Khoa,84,2,520000,0,1040000,572000,104000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1044,2025-08-14,Q3-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Nguyễn Hải Vy,92,3,190000,0,570000,274000,69000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1045,2025-09-14,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đỗ Thu Tuấn,136,2,680000,0,1360000,789000,134000,4.1,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1046,2025-10-02,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Võ Thu Sơn,298,5,350000,0,1750000,1120000,226000,3.9,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1047,2025-11-14,Q4-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Phan Anh Tùng,69,1,520000,50000,470000,286000,46000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1048,2025-12-17,Q4-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Nguyễn Phương Bình,145,2,190000,0,380000,182000,16000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1049,2025-01-17,Q1-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Hồ Quốc Thảo,102,2,680000,20000,1340000,789000,60000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1050,2025-02-05,Q1-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Phan Anh Chi,190,3,350000,0,1050000,672000,45000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1051,2025-03-10,Q1-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Đinh Bảo Yến,330,5,520000,20000,2580000,1430000,136000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1052,2025-04-04,Q2-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Đặng Văn Huyền,149,5,190000,0,950000,456000,45000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1053,2025-05-19,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đinh Minh Tùng,113,3,680000,0,2040000,1183000,167000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1054,2025-06-04,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Trịnh Hải Sơn,136,2,350000,0,700000,448000,96000,3.7,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1055,2025-07-03,Q3-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Lý Thị Khoa,73,1,520000,0,520000,286000,39000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1056,2025-08-06,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trịnh Khánh Châu,57,1,190000,0,190000,91000,8000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1057,2025-09-27,Q3-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Lý Ngọc Phúc,316,5,680000,50000,3350000,1972000,293000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1058,2025-10-20,Q4-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Đỗ Anh Nam,269,5,350000,0,1750000,1120000,107000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1059,2025-11-23,Q4-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Lê Khánh Mai,279,4,520000,0,2080000,1144000,226000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1060,2025-12-18,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hoàng Hải Giang,103,2,190000,0,380000,182000,40000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1061,2025-01-26,Q1-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Phan Thị Lan,46,1,680000,20000,660000,394000,68000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1062,2025-02-25,Q1-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Dương Phương Trang,169,5,350000,0,1750000,1120000,128000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1063,2025-03-16,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đỗ Văn Huyền,150,3,520000,20000,1540000,858000,112000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1064,2025-04-16,Q2-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Dương Phương Long,32,1,190000,20000,170000,91000,9000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1065,2025-05-22,Q2-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Trịnh Gia Mai,31,1,680000,0,680000,394000,32000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1066,2025-06-07,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Lê Khánh Kiệt,265,4,350000,0,1400000,896000,126000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1067,2025-07-21,Q3-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Đặng Hoàng Long,150,2,520000,50000,990000,572000,99000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1068,2025-08-23,Q3-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Đỗ Khánh Mai,124,2,190000,0,380000,182000,49000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1069,2025-09-07,Q3-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Hồ Thu Bình,47,1,680000,50000,630000,394000,51000,4.7,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1070,2025-10-03,Q4-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Nguyễn Quốc Hà,147,4,350000,0,1400000,896000,58000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1071,2025-11-07,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Nguyễn Văn Kiệt,115,2,520000,0,1040000,572000,84000,4.9,Hoàn trả,Khách hài lòng tốc độ phục vụ
+MASA09-1072,2025-12-12,Q4-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Nguyễn Thanh Tùng,54,1,190000,0,190000,91000,10000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1073,2025-01-09,Q1-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Lý Đức Sơn,211,3,680000,0,2040000,1183000,154000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1074,2025-02-04,Q1-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Lý Hải Khoa,166,3,350000,0,1050000,672000,91000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1075,2025-03-18,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Võ Tuấn Sơn,134,4,520000,0,2080000,1144000,116000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1076,2025-04-27,Q2-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Nguyễn Mai Yến,215,4,190000,50000,710000,365000,35000,4.1,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1077,2025-05-05,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Nguyễn Thị Mai,57,1,680000,0,680000,394000,86000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1078,2025-06-13,Q2-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lê Thị Nam,67,2,350000,0,700000,448000,46000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1079,2025-07-08,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Phạm Hải Tuấn,101,2,520000,0,1040000,572000,60000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1080,2025-08-24,Q3-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Dương Minh Ngân,122,2,190000,0,380000,182000,35000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1081,2025-09-19,Q3-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Nguyễn Đức Phúc,92,3,680000,50000,1990000,1183000,159000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1082,2025-10-27,Q4-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Phan Mai Giang,48,1,350000,0,350000,224000,33000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1083,2025-11-17,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lý Hoàng Quân,64,1,520000,50000,470000,286000,26000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1084,2025-12-21,Q4-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Hồ Hải Dũng,84,2,190000,0,380000,182000,41000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1085,2025-01-10,Q1-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Võ Mai Chi,40,1,680000,0,680000,394000,78000,3.8,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1086,2025-02-23,Q1-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Lê Đức Linh,69,2,350000,50000,650000,448000,54000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1087,2025-03-24,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Đỗ Thu Hưng,212,3,520000,0,1560000,858000,101000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1088,2025-04-07,Q2-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Đinh Ngọc Linh,123,2,190000,0,380000,182000,16000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1089,2025-05-05,Q2-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Trần Ngọc Nam,172,4,680000,0,2720000,1578000,256000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1090,2025-06-10,Q2-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Nguyễn Tuấn Nam,32,1,350000,0,350000,224000,43000,5.0,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+MASA09-1091,2025-07-01,Q3-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Bùi Minh Yến,133,3,520000,0,1560000,858000,200000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1092,2025-08-15,Q3-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Vũ Tuấn Linh,193,5,190000,0,950000,456000,116000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1093,2025-09-01,Q3-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Bùi Thị Linh,96,2,680000,50000,1310000,789000,62000,4.3,Hoàn trả,Khách hài lòng tốc độ phục vụ
+MASA09-1094,2025-10-03,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Lê Gia Linh,33,1,350000,0,350000,224000,19000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1095,2025-11-27,Q4-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Hồ Gia Châu,275,5,520000,0,2600000,1430000,279000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1096,2025-12-25,Q4-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Lê Thanh Long,45,1,190000,20000,170000,91000,18000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1097,2025-01-02,Q1-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Nguyễn Minh Nam,221,3,680000,20000,2020000,1183000,280000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1098,2025-02-10,Q1-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Vũ Phương Lan,149,3,350000,0,1050000,672000,124000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1099,2025-03-02,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Phạm Ngọc Ngân,111,2,520000,0,1040000,572000,87000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1100,2025-04-10,Q2-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Vũ Khánh Phúc,244,4,190000,50000,710000,365000,54000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1101,2025-05-16,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đinh Phương Sơn,58,1,680000,0,680000,394000,73000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1102,2025-06-27,Q2-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Hồ Quốc Tuấn,48,1,350000,20000,330000,224000,18000,4.1,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1103,2025-07-15,Q3-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Đinh Quốc Đạt,176,3,520000,0,1560000,858000,95000,4.6,Hoàn trả,Khách hài lòng tốc độ phục vụ
+MASA09-1104,2025-08-19,Q3-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Võ Thị Nam,155,3,190000,0,570000,274000,23000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1105,2025-09-21,Q3-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Đỗ Minh Mai,59,2,680000,0,1360000,789000,104000,3.8,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1106,2025-10-02,Q4-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Phạm Minh Bình,334,5,350000,0,1750000,1120000,103000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1107,2025-11-09,Q4-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Trần Gia Dũng,70,1,520000,50000,470000,286000,42000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1108,2025-12-07,Q4-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Bùi Bảo An,70,2,190000,0,380000,182000,44000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1109,2025-01-13,Q1-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Võ Thu Khoa,68,1,680000,0,680000,394000,33000,4.9,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1110,2025-02-28,Q1-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Nguyễn Phương Tùng,68,1,350000,0,350000,224000,31000,4.0,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1111,2025-03-08,Q1-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Hoàng Thanh Vy,64,1,520000,0,520000,286000,41000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1112,2025-04-23,Q2-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Phạm Phương Hưng,133,2,190000,0,380000,182000,30000,4.9,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1113,2025-05-19,Q2-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Trịnh Hải Vy,37,1,680000,0,680000,394000,54000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1114,2025-06-03,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Đinh Tuấn Mai,207,3,350000,0,1050000,672000,51000,4.3,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1115,2025-07-09,Q3-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Dương Anh Bình,65,1,520000,0,520000,286000,69000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1116,2025-08-21,Q3-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Lý Tuấn Nam,74,1,190000,0,190000,91000,21000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1117,2025-09-22,Q3-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Đinh Tuấn Long,126,2,680000,20000,1340000,789000,152000,3.6,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1118,2025-10-01,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đỗ Khánh An,138,2,350000,0,700000,448000,91000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1119,2025-11-14,Q4-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Dương Khánh Ngân,85,2,520000,0,1040000,572000,118000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1120,2025-12-26,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hoàng Thị Kiệt,44,1,190000,0,190000,91000,17000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1121,2025-01-23,Q1-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Lý Hải Dũng,274,4,680000,0,2720000,1578000,349000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1122,2025-02-10,Q1-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Hoàng Quốc Mai,151,3,350000,0,1050000,672000,48000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1123,2025-03-05,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Ngô Thu Sơn,109,2,520000,0,1040000,572000,81000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1124,2025-04-05,Q2-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Hồ Mai Ngân,85,2,190000,50000,330000,182000,40000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1125,2025-05-10,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Bùi Đức Giang,51,1,680000,0,680000,394000,59000,3.6,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1126,2025-06-24,Q2-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Đặng Bảo Tùng,57,1,350000,0,350000,224000,48000,4.4,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1127,2025-07-05,Q3-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Hoàng Gia Ngân,63,1,520000,0,520000,286000,55000,4.9,Hoàn trả,Khách hài lòng tốc độ phục vụ
+MASA09-1128,2025-08-19,Q3-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Phạm Quốc Châu,36,1,190000,0,190000,91000,23000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1129,2025-09-25,Q3-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Lê Minh Sơn,162,3,680000,0,2040000,1183000,130000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1130,2025-10-19,Q4-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Hoàng Văn Tùng,162,4,350000,0,1400000,896000,81000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1131,2025-11-08,Q4-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Dương Anh An,102,2,520000,0,1040000,572000,53000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1132,2025-12-08,Q4-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Phạm Khánh Châu,57,1,190000,0,190000,91000,15000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1133,2025-01-07,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Lê Đức An,62,1,680000,20000,660000,394000,63000,4.4,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1134,2025-02-06,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lê Thị Châu,64,1,350000,0,350000,224000,19000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1135,2025-03-07,Q1-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Trịnh Mai Long,131,2,520000,0,1040000,572000,75000,3.6,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1136,2025-04-11,Q2-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Hồ Thu Trang,180,3,190000,0,570000,274000,44000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1137,2025-05-13,Q2-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Lý Phương Ngân,40,1,680000,0,680000,394000,35000,4.0,Đã hủy,Khách hài lòng tốc độ phục vụ
+MASA09-1138,2025-06-19,Q2-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Trần Thị Nam,125,2,350000,20000,680000,448000,89000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1139,2025-07-13,Q3-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Lê Mai Hưng,183,3,520000,20000,1540000,858000,161000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1140,2025-08-10,Q3-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Lê Khánh An,42,1,190000,0,190000,91000,25000,4.0,Đã hủy,Phản hồi giao chậm giờ cao điểm
+MASA09-1141,2025-09-07,Q3-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Đinh Hải Tuấn,98,2,680000,50000,1310000,789000,100000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1142,2025-10-20,Q4-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Vũ Tuấn Nam,40,1,350000,20000,330000,224000,40000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1143,2025-11-12,Q4-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Vũ Văn Hưng,44,1,520000,0,520000,286000,54000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1144,2025-12-07,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đinh Khánh Châu,73,1,190000,0,190000,91000,8000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1145,2025-01-17,Q1-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Đặng Hoàng Khoa,139,4,680000,0,2720000,1578000,136000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1146,2025-02-19,Q1-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Phan Văn Trang,49,1,350000,0,350000,224000,28000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1147,2025-03-21,Q1-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Đặng Thu Giang,58,1,520000,20000,500000,286000,63000,4.3,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1148,2025-04-08,Q2-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trần Mai Chi,367,5,190000,0,950000,456000,43000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1149,2025-05-10,Q2-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Nguyễn Ngọc Ngân,69,2,680000,0,1360000,789000,140000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1150,2025-06-09,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trịnh Thị Giang,54,1,350000,0,350000,224000,44000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1151,2025-07-24,Q3-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Bùi Mai Long,97,2,520000,50000,990000,572000,134000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1152,2025-08-04,Q3-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Hoàng Bảo Linh,139,3,190000,0,570000,274000,78000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1153,2025-09-14,Q3-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Hoàng Minh An,72,1,680000,0,680000,394000,42000,4.9,Đã hủy,Khách hài lòng tốc độ phục vụ
+MASA09-1154,2025-10-17,Q4-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Lý Khánh Thảo,151,3,350000,20000,1030000,672000,106000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1155,2025-11-15,Q4-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Bùi Tuấn Ngân,149,2,520000,50000,990000,572000,131000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1156,2025-12-03,Q4-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Dương Gia Tùng,132,2,190000,20000,360000,182000,21000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1157,2025-01-16,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Bùi Quốc Giang,67,2,680000,20000,1340000,789000,63000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1158,2025-02-18,Q1-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Hoàng Hoàng Giang,94,2,350000,0,700000,448000,29000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1159,2025-03-06,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đỗ Thu Quân,67,1,520000,0,520000,286000,69000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1160,2025-04-22,Q2-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Trần Khánh Yến,58,2,190000,0,380000,182000,40000,4.7,Đã hủy,Khách hài lòng tốc độ phục vụ
+MASA09-1161,2025-05-07,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Trịnh Minh Mai,56,1,680000,20000,660000,394000,31000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1162,2025-06-24,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Vũ Minh Giang,74,1,350000,0,350000,224000,15000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1163,2025-07-16,Q3-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hồ Văn Yến,114,2,520000,0,1040000,572000,88000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1164,2025-08-15,Q3-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đinh Phương Giang,55,1,190000,50000,140000,91000,9000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1165,2025-09-23,Q3-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Ngô Đức Nam,112,2,680000,0,1360000,789000,186000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1166,2025-10-15,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trịnh Phương Tùng,154,4,350000,0,1400000,896000,104000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1167,2025-11-28,Q4-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Hồ Tuấn Tùng,195,4,520000,50000,2030000,1144000,158000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1168,2025-12-21,Q4-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trần Ngọc An,56,1,190000,0,190000,91000,21000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1169,2025-01-03,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đỗ Quốc Chi,150,3,680000,0,2040000,1183000,131000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1170,2025-02-16,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lý Hoàng Hà,99,2,350000,20000,680000,448000,82000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1171,2025-03-06,Q1-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Dương Quốc Hà,37,1,520000,20000,500000,286000,42000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1172,2025-04-02,Q2-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Đỗ Thanh Huyền,70,1,190000,0,190000,91000,24000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1173,2025-05-01,Q2-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Dương Bảo Linh,217,3,680000,0,2040000,1183000,249000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1174,2025-06-21,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Ngô Ngọc Huyền,116,2,350000,0,700000,448000,60000,4.3,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+MASA09-1175,2025-07-26,Q3-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Trịnh Văn Tuấn,61,1,520000,0,520000,286000,53000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1176,2025-08-05,Q3-2025,Hải Phòng,Website Chính thức,Nhóm Phụ kiện & Combo,Lê Khánh Sơn,145,2,190000,0,380000,182000,39000,3.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1177,2025-09-14,Q3-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Võ Tuấn Yến,180,4,680000,0,2720000,1578000,309000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1178,2025-10-07,Q4-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Đinh Thu Chi,230,5,350000,0,1750000,1120000,151000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1179,2025-11-23,Q4-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Hoàng Gia Trang,130,2,520000,0,1040000,572000,135000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1180,2025-12-03,Q4-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Dương Ngọc Nam,30,1,190000,20000,170000,91000,17000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1181,2025-01-22,Q1-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Lê Hải Sơn,50,1,680000,20000,660000,394000,74000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1182,2025-02-04,Q1-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Nguyễn Minh Đạt,31,1,350000,0,350000,224000,39000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1183,2025-03-18,Q1-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Trịnh Gia Tùng,127,2,520000,0,1040000,572000,95000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1184,2025-04-04,Q2-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Trịnh Hoàng Hà,39,1,190000,0,190000,91000,14000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1185,2025-05-09,Q2-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Bùi Ngọc Nam,69,2,680000,50000,1310000,789000,148000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1186,2025-06-09,Q2-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Đặng Hoàng Lan,145,2,350000,50000,650000,448000,88000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1187,2025-07-18,Q3-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Trần Phương Kiệt,92,2,520000,50000,990000,572000,109000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1188,2025-08-22,Q3-2025,Hải Phòng,Website Chính thức,Nhóm Phụ kiện & Combo,Đinh Khánh Hưng,290,4,190000,0,760000,365000,92000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1189,2025-09-21,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lê Bảo Khoa,95,2,680000,0,1360000,789000,159000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1190,2025-10-02,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đỗ Khánh Vy,29,1,350000,0,350000,224000,37000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1191,2025-11-12,Q4-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Đinh Minh Dũng,183,3,520000,0,1560000,858000,200000,4.4,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1192,2025-12-13,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đặng Thanh Ngân,116,3,190000,20000,550000,274000,74000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1193,2025-01-27,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Võ Mai Huyền,76,2,680000,0,1360000,789000,80000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1194,2025-02-19,Q1-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Nguyễn Tuấn Dũng,32,1,350000,0,350000,224000,42000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1195,2025-03-13,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Trịnh Hoàng Phúc,140,2,520000,50000,990000,572000,111000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1196,2025-04-20,Q2-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Nguyễn Thị Thảo,46,1,190000,0,190000,91000,13000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1197,2025-05-19,Q2-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Trần Đức Thảo,96,3,680000,50000,1990000,1183000,255000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1198,2025-06-21,Q2-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Hồ Đức Châu,225,3,350000,0,1050000,672000,97000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1199,2025-07-18,Q3-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Ngô Khánh Trang,72,1,520000,0,520000,286000,39000,4.8,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1200,2025-08-01,Q3-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Võ Gia Khoa,62,1,190000,0,190000,91000,17000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1201,2025-09-17,Q3-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hoàng Gia Tuấn,117,3,680000,20000,2020000,1183000,109000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1202,2025-10-16,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Dương Anh Ngân,58,2,350000,0,700000,448000,72000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1203,2025-11-06,Q4-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Trần Tuấn Yến,39,1,520000,0,520000,286000,55000,4.0,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1204,2025-12-07,Q4-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Ngô Minh Tuấn,145,4,190000,0,760000,365000,47000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1205,2025-01-17,Q1-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Ngô Mai Hưng,61,1,680000,0,680000,394000,44000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1206,2025-02-27,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Hồ Đức Hà,113,3,350000,0,1050000,672000,51000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1207,2025-03-10,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Phạm Đức Sơn,57,2,520000,0,1040000,572000,73000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1208,2025-04-08,Q2-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Dương Bảo Long,59,2,190000,0,380000,182000,38000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1209,2025-05-25,Q2-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Vũ Anh Quân,179,3,680000,0,2040000,1183000,212000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1210,2025-06-20,Q2-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Đỗ Ngọc Sơn,70,1,350000,0,350000,224000,39000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1211,2025-07-03,Q3-2025,Đà Nẵng,Shopee Mall,Dòng Mới Ra mắt 2025,Lê Anh Huyền,91,2,520000,0,1040000,572000,122000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1212,2025-08-06,Q3-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Ngô Hải Yến,109,3,190000,0,570000,274000,43000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1213,2025-09-04,Q3-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Lê Phương Long,51,1,680000,0,680000,394000,43000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1214,2025-10-03,Q4-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Trịnh Khánh Vy,110,2,350000,0,700000,448000,98000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1215,2025-11-21,Q4-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hoàng Thị Bình,31,1,520000,0,520000,286000,56000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1216,2025-12-27,Q4-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đặng Đức Giang,64,1,190000,0,190000,91000,21000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1217,2025-01-20,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Dương Quốc Tuấn,30,1,680000,0,680000,394000,61000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1218,2025-02-15,Q1-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Trần Anh Huyền,277,4,350000,0,1400000,896000,104000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1219,2025-03-06,Q1-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Nguyễn Ngọc Thảo,90,3,520000,0,1560000,858000,209000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1220,2025-04-21,Q2-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Bùi Khánh Lan,125,3,190000,0,570000,274000,69000,4.2,Đã hủy,Khách hài lòng tốc độ phục vụ
+MASA09-1221,2025-05-09,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đinh Gia Thảo,333,5,680000,0,3400000,1972000,325000,4.6,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1222,2025-06-19,Q2-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Đinh Thu Phúc,173,4,350000,20000,1380000,896000,86000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1223,2025-07-27,Q3-2025,Đà Nẵng,Shopee Mall,Dòng Mới Ra mắt 2025,Lê Phương Thảo,150,2,520000,20000,1020000,572000,79000,4.9,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1224,2025-08-01,Q3-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Dương Mai Sơn,37,1,190000,0,190000,91000,26000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1225,2025-09-16,Q3-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Đinh Anh Tuấn,349,5,680000,0,3400000,1972000,471000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1226,2025-10-19,Q4-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Nguyễn Văn Dũng,214,4,350000,0,1400000,896000,117000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1227,2025-11-07,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Vũ Anh Mai,40,1,520000,50000,470000,286000,55000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1228,2025-12-08,Q4-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Phan Quốc An,89,2,190000,0,380000,182000,46000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1229,2025-01-05,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hồ Đức Đạt,51,1,680000,0,680000,394000,68000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1230,2025-02-27,Q1-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Võ Thanh Kiệt,71,1,350000,20000,330000,224000,37000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1231,2025-03-13,Q1-2025,Đà Nẵng,Shopee Mall,Dòng Mới Ra mắt 2025,Trịnh Ngọc Ngân,37,1,520000,0,520000,286000,46000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1232,2025-04-05,Q2-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trần Mai Quân,114,2,190000,0,380000,182000,33000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1233,2025-05-01,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Đặng Minh Huyền,193,3,680000,0,2040000,1183000,213000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1234,2025-06-20,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Dương Đức Chi,47,1,350000,20000,330000,224000,42000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1235,2025-07-15,Q3-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Võ Minh Chi,31,1,520000,20000,500000,286000,39000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1236,2025-08-01,Q3-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Bùi Thanh Nam,59,1,190000,0,190000,91000,19000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1237,2025-09-16,Q3-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Đinh Hoàng Chi,105,2,680000,20000,1340000,789000,137000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1238,2025-10-20,Q4-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Dương Tuấn Quân,57,1,350000,0,350000,224000,32000,4.6,Đã hủy,Khách hài lòng tốc độ phục vụ
+MASA09-1239,2025-11-21,Q4-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Trịnh Minh Thảo,150,2,520000,0,1040000,572000,58000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1240,2025-12-04,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đinh Mai Dũng,85,2,190000,20000,360000,182000,17000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1241,2025-01-13,Q1-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Đặng Hải Nam,93,2,680000,20000,1340000,789000,121000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1242,2025-02-13,Q1-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Lý Đức Long,33,1,350000,0,350000,224000,22000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1243,2025-03-22,Q1-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Phạm Mai An,74,1,520000,0,520000,286000,59000,4.7,Hoàn trả,Khách hài lòng tốc độ phục vụ
+MASA09-1244,2025-04-01,Q2-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Lý Mai Huyền,29,1,190000,20000,170000,91000,20000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1245,2025-05-12,Q2-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Phạm Anh Đạt,38,1,680000,0,680000,394000,40000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1246,2025-06-05,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trịnh Hoàng Tuấn,204,4,350000,0,1400000,896000,116000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1247,2025-07-01,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Nguyễn Minh Linh,54,1,520000,0,520000,286000,37000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1248,2025-08-27,Q3-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hồ Đức Đạt,169,3,190000,0,570000,274000,38000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1249,2025-09-08,Q3-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Đặng Gia Khoa,47,1,680000,50000,630000,394000,27000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1250,2025-10-14,Q4-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Trịnh Anh Đạt,31,1,350000,50000,300000,224000,18000,5.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1251,2025-11-14,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hoàng Quốc Hà,119,2,520000,0,1040000,572000,78000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1252,2025-12-08,Q4-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Bùi Hoàng Quân,29,1,190000,0,190000,91000,13000,4.5,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1253,2025-01-02,Q1-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Ngô Bảo Đạt,65,1,680000,0,680000,394000,86000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1254,2025-02-17,Q1-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Trần Thị Sơn,66,1,350000,50000,300000,224000,39000,5.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1255,2025-03-09,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Võ Thu An,42,1,520000,0,520000,286000,66000,4.4,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1256,2025-04-18,Q2-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trần Đức Đạt,171,3,190000,0,570000,274000,73000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1257,2025-05-15,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Dương Khánh Linh,217,5,680000,0,3400000,1972000,328000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1258,2025-06-10,Q2-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Hồ Gia Giang,195,3,350000,0,1050000,672000,75000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1259,2025-07-06,Q3-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Đinh Minh Kiệt,29,1,520000,50000,470000,286000,26000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1260,2025-08-08,Q3-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Trịnh Hải Khoa,71,2,190000,50000,330000,182000,28000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1261,2025-09-06,Q3-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Bùi Hoàng Hưng,52,1,680000,0,680000,394000,64000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1262,2025-10-28,Q4-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Hoàng Mai Kiệt,34,1,350000,0,350000,224000,24000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1263,2025-11-10,Q4-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Phạm Minh Lan,148,2,520000,0,1040000,572000,123000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1264,2025-12-17,Q4-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Dương Đức Huyền,118,2,190000,0,380000,182000,31000,3.9,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1265,2025-01-05,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hồ Gia Khoa,180,5,680000,0,3400000,1972000,435000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1266,2025-02-11,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Vũ Mai Châu,36,1,350000,0,350000,224000,40000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1267,2025-03-01,Q1-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Dương Anh Sơn,55,1,520000,0,520000,286000,55000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1268,2025-04-02,Q2-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Lý Khánh Nam,71,2,190000,0,380000,182000,17000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1269,2025-05-14,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Vũ Hoàng Bình,104,3,680000,0,2040000,1183000,127000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1270,2025-06-17,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trịnh Mai Yến,287,4,350000,20000,1380000,896000,65000,4.2,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1271,2025-07-21,Q3-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Đỗ Gia Hưng,73,1,520000,20000,500000,286000,28000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1272,2025-08-07,Q3-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Đặng Đức Hưng,108,3,190000,0,570000,274000,26000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1273,2025-09-23,Q3-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Võ Bảo Tuấn,135,2,680000,0,1360000,789000,113000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1274,2025-10-03,Q4-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Đặng Văn Nam,51,1,350000,0,350000,224000,44000,4.0,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1275,2025-11-25,Q4-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Phạm Thanh Đạt,137,2,520000,0,1040000,572000,106000,4.2,Hoàn trả,Khách hài lòng tốc độ phục vụ
+MASA09-1276,2025-12-04,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Ngô Khánh Thảo,206,3,190000,50000,520000,274000,31000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1277,2025-01-11,Q1-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Vũ Phương Hưng,124,4,680000,0,2720000,1578000,225000,4.4,Hoàn trả,Khách hài lòng tốc độ phục vụ
+MASA09-1278,2025-02-20,Q1-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Hoàng Hải Mai,102,3,350000,0,1050000,672000,128000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1279,2025-03-09,Q1-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Trần Tuấn Thảo,106,2,520000,0,1040000,572000,104000,4.2,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1280,2025-04-08,Q2-2025,Hải Phòng,Website Chính thức,Nhóm Phụ kiện & Combo,Nguyễn Mai Mai,52,1,190000,0,190000,91000,17000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1281,2025-05-25,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Vũ Phương Dũng,37,1,680000,20000,660000,394000,79000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1282,2025-06-03,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Đỗ Thu Mai,57,2,350000,0,700000,448000,90000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1283,2025-07-17,Q3-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Hồ Hải Mai,104,2,520000,50000,990000,572000,107000,4.8,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1284,2025-08-09,Q3-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Đặng Văn Mai,204,4,190000,0,760000,365000,71000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1285,2025-09-18,Q3-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Lê Minh Chi,42,1,680000,0,680000,394000,37000,3.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1286,2025-10-03,Q4-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Vũ Minh Kiệt,133,2,350000,50000,650000,448000,48000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1287,2025-11-04,Q4-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Vũ Tuấn Huyền,35,1,520000,0,520000,286000,59000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1288,2025-12-04,Q4-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Trịnh Thanh Mai,138,4,190000,0,760000,365000,50000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1289,2025-01-19,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Bùi Thu Hà,74,1,680000,20000,660000,394000,64000,4.3,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1290,2025-02-06,Q1-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Dương Ngọc Đạt,159,3,350000,0,1050000,672000,85000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1291,2025-03-19,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đinh Văn Bình,56,1,520000,0,520000,286000,69000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1292,2025-04-26,Q2-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Phạm Khánh Khoa,127,2,190000,50000,330000,182000,37000,4.2,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1293,2025-05-07,Q2-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Hồ Đức Giang,46,1,680000,50000,630000,394000,66000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1294,2025-06-10,Q2-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Võ Anh Trang,139,2,350000,0,700000,448000,64000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1295,2025-07-28,Q3-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Bùi Thu Khoa,68,1,520000,0,520000,286000,71000,4.1,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1296,2025-08-09,Q3-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Phạm Tuấn Long,63,2,190000,0,380000,182000,21000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1297,2025-09-14,Q3-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Bùi Đức Đạt,111,2,680000,50000,1310000,789000,156000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1298,2025-10-05,Q4-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Đặng Gia Mai,102,2,350000,20000,680000,448000,59000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1299,2025-11-15,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Phạm Ngọc Long,86,2,520000,0,1040000,572000,139000,4.8,Đã hủy,Khách hài lòng tốc độ phục vụ
+MASA09-1300,2025-12-13,Q4-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Võ Văn Tùng,38,1,190000,0,190000,91000,12000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1301,2025-01-17,Q1-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Vũ Ngọc Huyền,117,2,680000,0,1360000,789000,183000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1302,2025-02-22,Q1-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Võ Thanh Đạt,72,1,350000,0,350000,224000,23000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1303,2025-03-05,Q1-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Dương Bảo Giang,131,3,520000,0,1560000,858000,185000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1304,2025-04-26,Q2-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Ngô Gia Khoa,153,4,190000,20000,740000,365000,83000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1305,2025-05-05,Q2-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Hồ Thu Đạt,71,1,680000,0,680000,394000,84000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1306,2025-06-03,Q2-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Nguyễn Văn Long,61,1,350000,0,350000,224000,24000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1307,2025-07-08,Q3-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Đinh Anh Hà,143,2,520000,0,1040000,572000,80000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1308,2025-08-11,Q3-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Đinh Văn Kiệt,93,2,190000,0,380000,182000,40000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1309,2025-09-12,Q3-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Lê Thanh Dũng,100,2,680000,20000,1340000,789000,167000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1310,2025-10-17,Q4-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Vũ Khánh Lan,213,3,350000,50000,1000000,672000,137000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1311,2025-11-20,Q4-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Phan Phương Hà,95,2,520000,50000,990000,572000,91000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1312,2025-12-27,Q4-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Vũ Đức Thảo,39,1,190000,20000,170000,91000,7000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1313,2025-01-03,Q1-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Đặng Anh Huyền,58,1,680000,20000,660000,394000,63000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1314,2025-02-16,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Hoàng Văn Yến,253,4,350000,0,1400000,896000,99000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1315,2025-03-27,Q1-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Trịnh Thị Vy,45,1,520000,0,520000,286000,28000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1316,2025-04-25,Q2-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Trịnh Anh Hưng,82,2,190000,50000,330000,182000,16000,4.6,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+MASA09-1317,2025-05-05,Q2-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Hoàng Văn Mai,45,1,680000,0,680000,394000,57000,3.7,Đã hủy,Phản hồi giao chậm giờ cao điểm
+MASA09-1318,2025-06-13,Q2-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Nguyễn Hoàng Châu,85,2,350000,20000,680000,448000,55000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1319,2025-07-14,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Ngô Minh Khoa,74,2,520000,0,1040000,572000,146000,3.7,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1320,2025-08-10,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Võ Văn Kiệt,89,2,190000,20000,360000,182000,45000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1321,2025-09-10,Q3-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Nguyễn Quốc Châu,63,2,680000,0,1360000,789000,124000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1322,2025-10-03,Q4-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Lý Ngọc An,143,2,350000,0,700000,448000,52000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1323,2025-11-06,Q4-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Phan Quốc Hà,44,1,520000,0,520000,286000,37000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1324,2025-12-01,Q4-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Nguyễn Tuấn Trang,140,2,190000,0,380000,182000,29000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1325,2025-01-08,Q1-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Lý Khánh Dũng,227,5,680000,0,3400000,1972000,229000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1326,2025-02-04,Q1-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Võ Thị Tuấn,135,2,350000,0,700000,448000,43000,3.8,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1327,2025-03-08,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đỗ Mai Mai,62,2,520000,0,1040000,572000,104000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1328,2025-04-09,Q2-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Hoàng Thu Phúc,138,3,190000,0,570000,274000,43000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1329,2025-05-03,Q2-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lý Đức Bình,96,2,680000,0,1360000,789000,131000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1330,2025-06-28,Q2-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trịnh Thị Khoa,53,1,350000,20000,330000,224000,25000,3.7,Đã hủy,Khách hài lòng tốc độ phục vụ
+MASA09-1331,2025-07-20,Q3-2025,Đà Nẵng,Shopee Mall,Dòng Mới Ra mắt 2025,Nguyễn Thu Châu,59,1,520000,20000,500000,286000,42000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1332,2025-08-10,Q3-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Hoàng Văn Kiệt,40,1,190000,0,190000,91000,14000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1333,2025-09-16,Q3-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Nguyễn Phương Thảo,98,3,680000,0,2040000,1183000,207000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1334,2025-10-23,Q4-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Ngô Mai Quân,279,4,350000,50000,1350000,896000,98000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1335,2025-11-21,Q4-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Hoàng Thanh An,187,3,520000,0,1560000,858000,213000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1336,2025-12-18,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Bùi Gia Lan,69,1,190000,50000,140000,91000,10000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1337,2025-01-04,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Dương Mai Phúc,226,4,680000,0,2720000,1578000,120000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1338,2025-02-10,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Hoàng Thu Quân,61,1,350000,0,350000,224000,15000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1339,2025-03-02,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Phạm Quốc Tùng,39,1,520000,0,520000,286000,22000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1340,2025-04-02,Q2-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Đặng Phương Kiệt,126,3,190000,20000,550000,274000,68000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1341,2025-05-02,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Ngô Quốc Ngân,59,2,680000,20000,1340000,789000,166000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1342,2025-06-16,Q2-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đặng Thu Đạt,213,3,350000,0,1050000,672000,111000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1343,2025-07-13,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Phạm Thanh Yến,132,2,520000,0,1040000,572000,132000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1344,2025-08-24,Q3-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Vũ Quốc Vy,66,1,190000,0,190000,91000,18000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1345,2025-09-22,Q3-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Võ Mai Hưng,120,3,680000,20000,2020000,1183000,171000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1346,2025-10-04,Q4-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Vũ Minh Trang,45,1,350000,0,350000,224000,18000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1347,2025-11-22,Q4-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Phan Thị Hà,142,2,520000,50000,990000,572000,107000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1348,2025-12-20,Q4-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Hồ Minh Tùng,58,2,190000,0,380000,182000,31000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1349,2025-01-08,Q1-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Lê Tuấn Quân,40,1,680000,0,680000,394000,78000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1350,2025-02-12,Q1-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Lê Tuấn Phúc,114,3,350000,0,1050000,672000,79000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1351,2025-03-06,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hoàng Văn Phúc,40,1,520000,20000,500000,286000,57000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1352,2025-04-14,Q2-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Võ Minh Yến,123,2,190000,0,380000,182000,32000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1353,2025-05-14,Q2-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Trần Đức Sơn,80,2,680000,0,1360000,789000,63000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1354,2025-06-06,Q2-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Đỗ Minh Lan,34,1,350000,0,350000,224000,46000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1355,2025-07-06,Q3-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Trịnh Phương Yến,151,3,520000,0,1560000,858000,188000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1356,2025-08-21,Q3-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Trần Hoàng Thảo,59,1,190000,0,190000,91000,12000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1357,2025-09-14,Q3-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Dương Quốc Lan,37,1,680000,0,680000,394000,59000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1358,2025-10-13,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lê Gia Vy,83,2,350000,0,700000,448000,41000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1359,2025-11-16,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Ngô Hoàng Lan,66,1,520000,0,520000,286000,57000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1360,2025-12-26,Q4-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Đặng Quốc Tuấn,89,2,190000,0,380000,182000,37000,5.0,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1361,2025-01-01,Q1-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Hoàng Hải Khoa,72,1,680000,0,680000,394000,39000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1362,2025-02-02,Q1-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Phạm Anh Lan,124,2,350000,0,700000,448000,43000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1363,2025-03-07,Q1-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Phạm Minh Mai,63,1,520000,0,520000,286000,22000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1364,2025-04-01,Q2-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Ngô Khánh Hưng,74,1,190000,0,190000,91000,24000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1365,2025-05-05,Q2-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Đặng Anh Quân,33,1,680000,20000,660000,394000,26000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+MASA09-1366,2025-06-22,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lê Hoàng Châu,121,2,350000,20000,680000,448000,51000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1367,2025-07-13,Q3-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Ngô Thu Vy,31,1,520000,0,520000,286000,64000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1368,2025-08-01,Q3-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Dương Khánh Vy,96,2,190000,0,380000,182000,40000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1369,2025-09-14,Q3-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lý Tuấn Lan,46,1,680000,0,680000,394000,90000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1370,2025-10-21,Q4-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Hoàng Phương Hưng,140,3,350000,0,1050000,672000,126000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1371,2025-11-13,Q4-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Trần Minh Nam,163,4,520000,0,2080000,1144000,169000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1372,2025-12-25,Q4-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Đặng Ngọc Long,41,1,190000,20000,170000,91000,16000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1373,2025-01-01,Q1-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Lý Tuấn Quân,124,2,680000,0,1360000,789000,104000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1374,2025-02-23,Q1-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Đặng Khánh Trang,35,1,350000,0,350000,224000,24000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+MASA09-1375,2025-03-03,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Đinh Quốc Thảo,355,5,520000,20000,2580000,1430000,221000,4.6,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+MASA09-1376,2025-04-26,Q2-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Đặng Mai Lan,57,1,190000,20000,170000,91000,10000,4.6,Hoàn trả,Khách hài lòng tốc độ phục vụ
+MASA09-1377,2025-05-14,Q2-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Hoàng Thị Phúc,130,3,680000,50000,1990000,1183000,200000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+MASA09-1378,2025-06-20,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Phạm Thanh Châu,211,4,350000,0,1400000,896000,89000,4.0,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+MASA09-1379,2025-07-13,Q3-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Hồ Minh Chi,113,3,520000,0,1560000,858000,158000,4.0,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+MASA09-1380,2025-08-25,Q3-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Phan Văn Tùng,105,2,190000,50000,330000,182000,23000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách

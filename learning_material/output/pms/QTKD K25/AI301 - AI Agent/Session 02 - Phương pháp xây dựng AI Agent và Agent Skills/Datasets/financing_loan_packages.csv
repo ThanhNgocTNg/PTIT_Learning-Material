@@ -1,0 +1,6 @@
+﻿bank_id,bank_name,preferential_rate_year1,floating_rate,max_loan_ratio,max_term_months,prepayment_penalty_rate
+TCB,Techcombank,0.069,0.105,0.8,96,0.015
+VCB,Vietcombank,0.065,0.098,0.7,84,0.01
+MBB,MB Bank,0.072,0.108,0.85,96,0.02
+VPB,VPBank,0.075,0.115,0.85,96,0.025
+BIDV,BIDV,0.067,0.1,0.75,84,0.012

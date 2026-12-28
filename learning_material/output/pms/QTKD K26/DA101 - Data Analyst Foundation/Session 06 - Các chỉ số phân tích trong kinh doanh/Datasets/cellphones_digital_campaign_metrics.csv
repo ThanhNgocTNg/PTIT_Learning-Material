@@ -1,0 +1,381 @@
+﻿Campaign_ID,Campaign_Date,Quarter,Region,Ad_Platform,Product_Category,Impressions,Clicks,Traffic_Visits,Orders_Completed,Avg_Unit_Price_VND,Ad_Spend_VND,Net_Revenue_VND,COGS_VND,Order_Status,Campaign_Note
+CELL06-1001,2025-01-24,Q1-2025,Cần Thơ,YouTube Review Seeding,Âm thanh & Phụ kiện,119108,3823,3501,56,2950000,7540000,165200000,102420000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1002,2025-08-06,Q3-2025,Hải Phòng,TikTok Shop Live,Laptop,111362,2036,1841,34,19920000,39240000,677280000,589230000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1003,2025-03-10,Q1-2025,Cần Thơ,Meta Conversion Ads,Smartphone,83413,2154,2013,47,17050000,50480000,801350000,689160000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1004,2025-02-21,Q1-2025,Đà Nẵng,Google Search Ads,Smartphone,56712,1331,1160,14,17260000,9700000,241640000,207810000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1005,2025-02-06,Q1-2025,Hải Phòng,Meta Conversion Ads,Laptop,27262,998,831,28,21800000,31950000,610400000,531050000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1006,2025-04-13,Q2-2025,Hà Nội,Google Search Ads,Đồng hồ thông minh,106037,2680,2428,38,6210000,18040000,235980000,184060000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1007,2025-04-23,Q2-2025,Đà Nẵng,TikTok Shop Live,Smartphone,25563,942,888,25,15750000,28850000,393750000,338620000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1008,2025-09-10,Q3-2025,Đà Nẵng,YouTube Review Seeding,Đồng hồ thông minh,89110,2957,2642,81,6830000,18900000,553230000,431520000,Đã hủy,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1009,2025-12-18,Q4-2025,Cần Thơ,Google Search Ads,Âm thanh & Phụ kiện,86567,1865,1672,40,3020000,3860000,120800000,74900000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1010,2025-06-22,Q2-2025,Hải Phòng,Google Search Ads,Laptop,73550,1869,1767,22,23210000,21610000,510620000,444240000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1011,2025-05-27,Q2-2025,TP.HCM,TikTok Shop Live,Smartphone,45305,1217,1132,24,20550000,23040000,493200000,424150000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1012,2025-04-16,Q2-2025,Cần Thơ,YouTube Review Seeding,Đồng hồ thông minh,53286,2081,1859,59,6070000,15760000,358130000,279340000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1013,2025-05-08,Q2-2025,Cần Thơ,TikTok Shop Live,Smartphone,28039,1077,942,33,21330000,21470000,703890000,605350000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1014,2025-06-09,Q2-2025,Đà Nẵng,YouTube Review Seeding,Smartphone,113874,4790,3987,70,22860000,65390000,1600200000,1376170000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1015,2025-05-19,Q2-2025,TP.HCM,YouTube Review Seeding,Laptop,76848,2582,2311,30,19140000,22010000,574200000,499550000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1016,2025-07-21,Q3-2025,Hải Phòng,Google Search Ads,Âm thanh & Phụ kiện,45219,1520,1438,35,2980000,7850000,104300000,64670000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1017,2025-10-02,Q4-2025,Đà Nẵng,YouTube Review Seeding,Âm thanh & Phụ kiện,89881,2753,2308,61,2720000,13070000,165920000,102870000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1018,2025-10-15,Q4-2025,Hà Nội,Meta Conversion Ads,Âm thanh & Phụ kiện,113666,2710,2594,53,3860000,16640000,204580000,126840000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1019,2025-02-21,Q1-2025,Hải Phòng,Google Search Ads,Đồng hồ thông minh,25185,626,548,19,7000000,11070000,133000000,103740000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1020,2025-09-27,Q3-2025,TP.HCM,Meta Conversion Ads,Đồng hồ thông minh,97881,4051,3589,119,8290000,71590000,986510000,769480000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1021,2025-10-11,Q4-2025,Cần Thơ,Google Search Ads,Đồng hồ thông minh,104264,3639,3096,42,8440000,12250000,354480000,276490000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1022,2025-08-04,Q3-2025,Cần Thơ,Meta Conversion Ads,Laptop,82996,2297,1897,59,18470000,60140000,1089730000,948070000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1023,2025-03-22,Q1-2025,Cần Thơ,Meta Conversion Ads,Đồng hồ thông minh,99058,3767,3278,43,7040000,16150000,302720000,236120000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1024,2025-07-05,Q3-2025,Hà Nội,TikTok Shop Live,Âm thanh & Phụ kiện,35661,740,709,9,2810000,960000,25290000,15680000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1025,2025-03-24,Q1-2025,Hải Phòng,YouTube Review Seeding,Âm thanh & Phụ kiện,72971,1401,1240,21,2740000,3620000,57540000,35670000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1026,2025-01-09,Q1-2025,TP.HCM,YouTube Review Seeding,Âm thanh & Phụ kiện,110007,3255,2910,62,3960000,14850000,245520000,152220000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1027,2025-05-17,Q2-2025,Hà Nội,Google Search Ads,Smartphone,75753,2429,2271,60,19730000,39340000,1183800000,1018070000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1028,2025-09-03,Q3-2025,Hải Phòng,YouTube Review Seeding,Đồng hồ thông minh,91786,2553,2180,49,6130000,9760000,300370000,234290000,Đã hủy,Ưu đãi thành viên Smember
+CELL06-1029,2025-04-23,Q2-2025,TP.HCM,Meta Conversion Ads,Laptop,102850,3988,3431,119,23890000,189500000,2842910000,2473330000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1030,2025-07-14,Q3-2025,Hà Nội,TikTok Shop Live,Laptop,50654,806,670,8,22080000,12280000,176640000,153680000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1031,2025-05-12,Q2-2025,Hải Phòng,TikTok Shop Live,Đồng hồ thông minh,67688,2530,2154,74,8410000,27070000,622340000,485430000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1032,2025-10-02,Q4-2025,TP.HCM,TikTok Shop Live,Đồng hồ thông minh,16928,725,644,10,7760000,3010000,77600000,60530000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1033,2025-08-09,Q3-2025,Hà Nội,Meta Conversion Ads,Smartphone,89055,1727,1549,34,16500000,29700000,561000000,482460000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1034,2025-10-14,Q4-2025,Đà Nẵng,TikTok Shop Live,Laptop,58078,976,907,18,23560000,25130000,424080000,368950000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1035,2025-04-12,Q2-2025,Cần Thơ,Google Search Ads,Laptop,52235,978,858,13,20740000,17720000,269620000,234570000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1036,2025-11-15,Q4-2025,Cần Thơ,YouTube Review Seeding,Đồng hồ thông minh,17023,359,335,6,6760000,3030000,40560000,31640000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1037,2025-02-26,Q1-2025,Đà Nẵng,YouTube Review Seeding,Đồng hồ thông minh,50986,835,692,9,6550000,2220000,58950000,45980000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1038,2025-05-22,Q2-2025,Đà Nẵng,Meta Conversion Ads,Laptop,27813,1247,1037,36,21550000,30440000,775800000,674950000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1039,2025-10-16,Q4-2025,Hải Phòng,Google Search Ads,Smartphone,55765,2472,2176,48,20910000,74930000,1003680000,863160000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1040,2025-06-14,Q2-2025,Hà Nội,Google Search Ads,Âm thanh & Phụ kiện,26741,711,586,8,3490000,1090000,27920000,17310000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1041,2025-01-11,Q1-2025,Đà Nẵng,TikTok Shop Live,Đồng hồ thông minh,81819,2639,2286,52,6010000,13670000,312520000,243770000,Đã hủy,Livestream công nghệ khung giờ vàng
+CELL06-1042,2025-01-04,Q1-2025,TP.HCM,YouTube Review Seeding,Smartphone,86944,1856,1637,33,17290000,20000000,570570000,490690000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1043,2025-07-18,Q3-2025,Đà Nẵng,YouTube Review Seeding,Đồng hồ thông minh,87644,2868,2493,36,8320000,23110000,299520000,233630000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1044,2025-05-05,Q2-2025,Hải Phòng,Google Search Ads,Smartphone,67136,2572,2149,73,21780000,106640000,1589940000,1367350000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1045,2025-03-13,Q1-2025,Hà Nội,Google Search Ads,Laptop,88453,3879,3354,42,24930000,48700000,1047060000,910940000,Đã hủy,Chiến dịch ra mắt flagship mới
+CELL06-1046,2025-07-09,Q3-2025,Hà Nội,TikTok Shop Live,Laptop,55604,1392,1147,23,26680000,30270000,613640000,533870000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1047,2025-10-27,Q4-2025,Cần Thơ,Meta Conversion Ads,Laptop,93299,2774,2275,36,22050000,52140000,793800000,690610000,Hoàn trả,Livestream công nghệ khung giờ vàng
+CELL06-1048,2025-07-01,Q3-2025,TP.HCM,YouTube Review Seeding,Âm thanh & Phụ kiện,70263,2442,2272,78,3180000,14140000,248040000,153780000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1049,2025-07-11,Q3-2025,Hải Phòng,Meta Conversion Ads,Smartphone,90304,2849,2560,88,18580000,68760000,1635040000,1406130000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1050,2025-12-10,Q4-2025,Hải Phòng,TikTok Shop Live,Đồng hồ thông minh,52260,2291,1962,44,8190000,13730000,360360000,281080000,Hoàn trả,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1051,2025-12-15,Q4-2025,Hà Nội,YouTube Review Seeding,Smartphone,56080,1591,1522,29,15750000,29110000,456750000,392800000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1052,2025-07-09,Q3-2025,Cần Thơ,TikTok Shop Live,Smartphone,101446,3669,3071,78,16690000,89970000,1301820000,1119570000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1053,2025-03-25,Q1-2025,Cần Thơ,Meta Conversion Ads,Đồng hồ thông minh,33696,891,798,19,8410000,6070000,159790000,124640000,Đã hủy,Livestream công nghệ khung giờ vàng
+CELL06-1054,2025-11-23,Q4-2025,Hải Phòng,TikTok Shop Live,Đồng hồ thông minh,91506,1920,1716,34,5890000,15590000,200260000,156200000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1055,2025-05-05,Q2-2025,Hải Phòng,TikTok Shop Live,Đồng hồ thông minh,101150,3413,2918,59,6360000,25210000,375240000,292690000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1056,2025-03-09,Q1-2025,TP.HCM,TikTok Shop Live,Âm thanh & Phụ kiện,118341,3558,3215,69,3920000,17680000,270480000,167700000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1057,2025-10-14,Q4-2025,Hà Nội,TikTok Shop Live,Âm thanh & Phụ kiện,68650,2229,2021,48,3120000,6790000,149760000,92850000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1058,2025-03-07,Q1-2025,Hà Nội,YouTube Review Seeding,Smartphone,40910,1457,1232,21,22290000,34150000,468090000,402560000,Đã hủy,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1059,2025-05-01,Q2-2025,TP.HCM,Meta Conversion Ads,Đồng hồ thông minh,79939,1915,1600,42,7930000,24280000,333060000,259790000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1060,2025-07-28,Q3-2025,Đà Nẵng,YouTube Review Seeding,Đồng hồ thông minh,16326,416,373,5,6700000,1400000,33500000,26130000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1061,2025-12-02,Q4-2025,Đà Nẵng,TikTok Shop Live,Smartphone,83211,2668,2534,40,18570000,38120000,742800000,638810000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1062,2025-09-26,Q3-2025,Đà Nẵng,TikTok Shop Live,Smartphone,64106,1894,1753,30,17360000,29100000,520800000,447890000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1063,2025-08-04,Q3-2025,Đà Nẵng,Google Search Ads,Laptop,109286,3240,2747,66,19010000,46160000,1254660000,1091550000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1064,2025-07-19,Q3-2025,Cần Thơ,TikTok Shop Live,Laptop,21551,802,719,23,20740000,19470000,477020000,415010000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1065,2025-03-25,Q1-2025,Cần Thơ,TikTok Shop Live,Âm thanh & Phụ kiện,85900,1549,1478,39,3140000,8170000,122460000,75930000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1066,2025-03-27,Q1-2025,Hải Phòng,Meta Conversion Ads,Smartphone,117786,4194,3576,125,17290000,142360000,2161250000,1858680000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1067,2025-03-01,Q1-2025,TP.HCM,Google Search Ads,Laptop,75378,2636,2227,57,19850000,75650000,1131450000,984360000,Hoàn trả,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1068,2025-12-25,Q4-2025,Hải Phòng,Google Search Ads,Đồng hồ thông minh,17097,672,557,13,5940000,6250000,77220000,60230000,Đã hủy,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1069,2025-05-21,Q2-2025,Đà Nẵng,TikTok Shop Live,Smartphone,26428,501,471,8,18420000,5980000,147360000,126730000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1070,2025-01-06,Q1-2025,TP.HCM,Meta Conversion Ads,Laptop,40210,675,636,9,23680000,15950000,213120000,185410000,Hoàn trả,Chiến dịch ra mắt flagship mới
+CELL06-1071,2025-11-13,Q4-2025,Hà Nội,TikTok Shop Live,Smartphone,119048,3485,2938,83,20370000,122360000,1690710000,1454010000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1072,2025-11-22,Q4-2025,Hải Phòng,TikTok Shop Live,Âm thanh & Phụ kiện,15037,360,306,9,2930000,2200000,26370000,16350000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1073,2025-11-06,Q4-2025,TP.HCM,Meta Conversion Ads,Đồng hồ thông minh,25983,589,485,14,7980000,3580000,111720000,87140000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1074,2025-05-02,Q2-2025,Cần Thơ,TikTok Shop Live,Âm thanh & Phụ kiện,91248,2344,2202,51,3700000,8030000,188700000,116990000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1075,2025-09-23,Q3-2025,Đà Nẵng,Google Search Ads,Âm thanh & Phụ kiện,74709,2092,1969,53,3060000,8740000,162180000,100550000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1076,2025-12-18,Q4-2025,Hà Nội,Google Search Ads,Âm thanh & Phụ kiện,115530,1757,1484,50,3670000,15160000,183500000,113770000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1077,2025-11-18,Q4-2025,Hải Phòng,Google Search Ads,Laptop,112753,4043,3767,96,18300000,62230000,1756800000,1528420000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1078,2025-03-21,Q1-2025,Hà Nội,TikTok Shop Live,Smartphone,57957,2592,2170,70,16440000,81620000,1150800000,989690000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1079,2025-05-26,Q2-2025,Hà Nội,YouTube Review Seeding,Laptop,62486,2150,1795,52,20490000,35540000,1065480000,926970000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1080,2025-01-08,Q1-2025,Hải Phòng,TikTok Shop Live,Smartphone,90833,1385,1142,15,16360000,16120000,245400000,211040000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1081,2025-11-14,Q4-2025,TP.HCM,TikTok Shop Live,Âm thanh & Phụ kiện,32057,508,479,6,3610000,930000,21660000,13430000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1082,2025-07-16,Q3-2025,Hải Phòng,YouTube Review Seeding,Smartphone,107568,2688,2555,74,15810000,83580000,1169940000,1006150000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1083,2025-07-09,Q3-2025,Hà Nội,Google Search Ads,Âm thanh & Phụ kiện,93890,2292,1912,46,3900000,13320000,179400000,111230000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1084,2025-09-14,Q3-2025,TP.HCM,YouTube Review Seeding,Âm thanh & Phụ kiện,75545,3337,2847,73,3080000,8350000,224840000,139400000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1085,2025-05-15,Q2-2025,Cần Thơ,TikTok Shop Live,Smartphone,116945,2053,1774,46,20670000,69420000,950820000,817710000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1086,2025-06-28,Q2-2025,Hải Phòng,Google Search Ads,Âm thanh & Phụ kiện,16672,486,416,9,3400000,940000,30600000,18970000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1087,2025-09-28,Q3-2025,TP.HCM,TikTok Shop Live,Smartphone,31651,857,741,26,17140000,21270000,445640000,383250000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1088,2025-08-13,Q3-2025,Cần Thơ,YouTube Review Seeding,Đồng hồ thông minh,71869,2550,2280,37,6290000,18910000,232730000,181530000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1089,2025-01-07,Q1-2025,Đà Nẵng,YouTube Review Seeding,Đồng hồ thông minh,18932,455,432,12,6660000,5290000,79920000,62340000,Hoàn trả,Chiến dịch ra mắt flagship mới
+CELL06-1090,2025-11-01,Q4-2025,Cần Thơ,Google Search Ads,Đồng hồ thông minh,100413,4244,3767,66,8410000,25550000,555060000,432950000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1091,2025-06-07,Q2-2025,Đà Nẵng,TikTok Shop Live,Đồng hồ thông minh,89369,1590,1490,32,6020000,7330000,192640000,150260000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1092,2025-07-19,Q3-2025,Hà Nội,Meta Conversion Ads,Smartphone,68762,2630,2249,52,20570000,67750000,1069640000,919890000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1093,2025-11-09,Q4-2025,Hà Nội,Google Search Ads,Laptop,27016,766,700,21,24510000,38330000,514710000,447800000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1094,2025-12-07,Q4-2025,TP.HCM,YouTube Review Seeding,Âm thanh & Phụ kiện,22313,606,570,17,3180000,3410000,54060000,33520000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1095,2025-10-18,Q4-2025,Hải Phòng,TikTok Shop Live,Smartphone,26077,1059,1003,27,21710000,24590000,586170000,504110000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1096,2025-12-26,Q4-2025,Hà Nội,Meta Conversion Ads,Âm thanh & Phụ kiện,77431,2300,2070,59,3470000,11210000,204730000,126930000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1097,2025-01-18,Q1-2025,Cần Thơ,YouTube Review Seeding,Âm thanh & Phụ kiện,46700,1466,1209,28,3610000,3350000,101080000,62670000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1098,2025-03-27,Q1-2025,TP.HCM,Meta Conversion Ads,Smartphone,88869,2774,2624,35,21900000,38600000,766500000,659190000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1099,2025-03-18,Q1-2025,TP.HCM,TikTok Shop Live,Laptop,60842,1491,1377,35,24450000,38080000,855750000,744500000,Hoàn trả,Ưu đãi thành viên Smember
+CELL06-1100,2025-04-04,Q2-2025,Hà Nội,Meta Conversion Ads,Smartphone,70249,2021,1881,53,18590000,39580000,985270000,847330000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1101,2025-12-11,Q4-2025,Đà Nẵng,Meta Conversion Ads,Đồng hồ thông minh,45027,1150,1088,38,7980000,21270000,303240000,236530000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1102,2025-08-08,Q3-2025,TP.HCM,TikTok Shop Live,Smartphone,24193,492,412,6,15810000,6850000,94860000,81580000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1103,2025-07-07,Q3-2025,Đà Nẵng,Meta Conversion Ads,Laptop,16661,513,440,9,21610000,15970000,194490000,169210000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1104,2025-06-19,Q2-2025,Hà Nội,Google Search Ads,Âm thanh & Phụ kiện,69589,2218,2055,48,2940000,9250000,141120000,87490000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1105,2025-10-11,Q4-2025,Hải Phòng,Meta Conversion Ads,Laptop,113287,4537,3860,73,22740000,134990000,1660020000,1444220000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1106,2025-07-12,Q3-2025,Đà Nẵng,Google Search Ads,Laptop,25527,429,358,11,18610000,16690000,204710000,178100000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1107,2025-06-22,Q2-2025,Hải Phòng,TikTok Shop Live,Smartphone,110556,2970,2552,52,22210000,84200000,1154920000,993230000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1108,2025-04-19,Q2-2025,Hải Phòng,Meta Conversion Ads,Laptop,82694,2080,1785,24,23200000,34780000,556800000,484420000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1109,2025-12-27,Q4-2025,Đà Nẵng,Google Search Ads,Laptop,24099,717,645,16,21280000,13420000,340480000,296220000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1110,2025-03-07,Q1-2025,Hà Nội,YouTube Review Seeding,Âm thanh & Phụ kiện,95014,2164,1977,67,3920000,17970000,262640000,162840000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1111,2025-11-05,Q4-2025,Đà Nẵng,YouTube Review Seeding,Đồng hồ thông minh,29525,923,839,29,6080000,10440000,176320000,137530000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1112,2025-06-24,Q2-2025,Hải Phòng,TikTok Shop Live,Laptop,19052,411,340,7,21570000,7800000,150990000,131360000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1113,2025-07-17,Q3-2025,Hải Phòng,YouTube Review Seeding,Âm thanh & Phụ kiện,36868,1292,1193,39,3700000,12170000,144300000,89470000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1114,2025-04-14,Q2-2025,TP.HCM,YouTube Review Seeding,Đồng hồ thông minh,111451,4418,3821,109,7010000,30760000,764090000,595990000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1115,2025-05-11,Q2-2025,Hải Phòng,Meta Conversion Ads,Smartphone,81128,2086,1843,38,22520000,68400000,855760000,735950000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1116,2025-09-10,Q3-2025,Đà Nẵng,TikTok Shop Live,Đồng hồ thông minh,78852,1638,1447,22,7870000,13410000,173140000,135050000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1117,2025-01-03,Q1-2025,Đà Nẵng,TikTok Shop Live,Smartphone,25832,876,764,10,21390000,16590000,213900000,183950000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1118,2025-07-23,Q3-2025,Đà Nẵng,Meta Conversion Ads,Đồng hồ thông minh,38960,1256,1185,23,6400000,11780000,147200000,114820000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1119,2025-01-28,Q1-2025,Cần Thơ,Meta Conversion Ads,Laptop,115849,1928,1696,58,26620000,63260000,1543960000,1343250000,Đã hủy,Ưu đãi thành viên Smember
+CELL06-1120,2025-09-26,Q3-2025,TP.HCM,Google Search Ads,Đồng hồ thông minh,15537,287,272,9,7590000,2930000,68310000,53280000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1121,2025-04-08,Q2-2025,Cần Thơ,YouTube Review Seeding,Laptop,33608,825,785,27,19710000,40090000,532170000,462990000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1122,2025-01-08,Q1-2025,Đà Nẵng,YouTube Review Seeding,Đồng hồ thông minh,72506,1735,1540,25,6100000,6350000,152500000,118950000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1123,2025-11-26,Q4-2025,Hà Nội,YouTube Review Seeding,Đồng hồ thông minh,72177,2355,2231,45,7830000,21630000,352350000,274830000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1124,2025-03-27,Q1-2025,Đà Nẵng,YouTube Review Seeding,Smartphone,28082,979,828,15,18530000,22680000,277950000,239040000,Đã hủy,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1125,2025-10-20,Q4-2025,Đà Nẵng,Google Search Ads,Đồng hồ thông minh,110943,4954,4124,78,7380000,25520000,575640000,449000000,Đã hủy,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1126,2025-01-07,Q1-2025,Đà Nẵng,YouTube Review Seeding,Âm thanh & Phụ kiện,82885,3038,2786,46,3170000,5210000,145820000,90410000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1127,2025-10-28,Q4-2025,Cần Thơ,YouTube Review Seeding,Âm thanh & Phụ kiện,43007,1387,1177,40,3070000,7820000,122800000,76140000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1128,2025-11-02,Q4-2025,TP.HCM,TikTok Shop Live,Laptop,62899,1360,1141,14,19430000,18570000,272020000,236660000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1129,2025-01-20,Q1-2025,Hà Nội,YouTube Review Seeding,Âm thanh & Phụ kiện,114630,2859,2669,48,3720000,13330000,178560000,110710000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1130,2025-05-19,Q2-2025,Hà Nội,Meta Conversion Ads,Laptop,96871,3626,2982,41,26150000,43720000,1072150000,932770000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1131,2025-11-03,Q4-2025,Đà Nẵng,TikTok Shop Live,Âm thanh & Phụ kiện,71265,2165,2006,61,3680000,8330000,224480000,139180000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1132,2025-03-12,Q1-2025,Cần Thơ,YouTube Review Seeding,Đồng hồ thông minh,86297,2580,2271,37,8140000,13080000,301180000,234920000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1133,2025-06-15,Q2-2025,Cần Thơ,TikTok Shop Live,Laptop,43003,757,717,17,25510000,17450000,433670000,377290000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1134,2025-05-02,Q2-2025,Hà Nội,TikTok Shop Live,Âm thanh & Phụ kiện,36507,1322,1162,28,3010000,5340000,84280000,52250000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1135,2025-03-12,Q1-2025,TP.HCM,TikTok Shop Live,Âm thanh & Phụ kiện,36326,687,565,12,2950000,1320000,35400000,21950000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1136,2025-08-28,Q3-2025,Hà Nội,TikTok Shop Live,Âm thanh & Phụ kiện,71483,2206,2070,55,3680000,12210000,202400000,125490000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1137,2025-12-08,Q4-2025,Đà Nẵng,Google Search Ads,Âm thanh & Phụ kiện,66373,1641,1365,43,3360000,6430000,144480000,89580000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1138,2025-09-17,Q3-2025,TP.HCM,Meta Conversion Ads,Đồng hồ thông minh,110183,2950,2774,75,6550000,40670000,491250000,383180000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1139,2025-01-07,Q1-2025,TP.HCM,Meta Conversion Ads,Âm thanh & Phụ kiện,29402,1294,1164,34,3960000,9140000,134640000,83480000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1140,2025-12-21,Q4-2025,Hà Nội,YouTube Review Seeding,Smartphone,117891,3403,3231,89,20220000,109720000,1799580000,1547640000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1141,2025-05-21,Q2-2025,Hà Nội,Google Search Ads,Smartphone,58090,1257,1067,35,15930000,22290000,557550000,479490000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1142,2025-08-07,Q3-2025,Hải Phòng,TikTok Shop Live,Smartphone,93555,1722,1639,44,16000000,57940000,704000000,605440000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1143,2025-03-17,Q1-2025,TP.HCM,Meta Conversion Ads,Âm thanh & Phụ kiện,22506,766,697,13,3310000,2330000,43030000,26680000,Đã hủy,Chiến dịch ra mắt flagship mới
+CELL06-1144,2025-09-24,Q3-2025,Đà Nẵng,TikTok Shop Live,Laptop,109116,1922,1607,32,18830000,27290000,602560000,524230000,Hoàn trả,Livestream công nghệ khung giờ vàng
+CELL06-1145,2025-02-14,Q1-2025,TP.HCM,YouTube Review Seeding,Smartphone,27081,906,771,12,16850000,13030000,202200000,173890000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1146,2025-05-19,Q2-2025,Hải Phòng,YouTube Review Seeding,Smartphone,39903,1658,1461,30,23120000,47540000,693600000,596500000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1147,2025-05-12,Q2-2025,Hải Phòng,TikTok Shop Live,Âm thanh & Phụ kiện,15091,403,350,8,3330000,1870000,26640000,16520000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1148,2025-05-04,Q2-2025,TP.HCM,TikTok Shop Live,Đồng hồ thông minh,74616,3289,2794,36,6140000,13950000,221040000,172410000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1149,2025-06-18,Q2-2025,Đà Nẵng,TikTok Shop Live,Laptop,56028,1623,1464,28,23440000,53600000,656320000,571000000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1150,2025-04-20,Q2-2025,TP.HCM,Google Search Ads,Đồng hồ thông minh,67857,1842,1669,28,7970000,12490000,223160000,174060000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1151,2025-06-26,Q2-2025,Cần Thơ,TikTok Shop Live,Âm thanh & Phụ kiện,119308,5056,4274,80,3390000,8950000,271200000,168140000,Đã hủy,Ưu đãi thành viên Smember
+CELL06-1152,2025-04-25,Q2-2025,Hà Nội,Meta Conversion Ads,Âm thanh & Phụ kiện,19926,614,550,14,3390000,2390000,47460000,29430000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1153,2025-02-03,Q1-2025,Đà Nẵng,YouTube Review Seeding,Smartphone,97289,1801,1564,36,19930000,33000000,717480000,617030000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1154,2025-06-28,Q2-2025,Đà Nẵng,Meta Conversion Ads,Smartphone,21404,864,739,25,22070000,21330000,551750000,474500000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1155,2025-02-24,Q1-2025,TP.HCM,Google Search Ads,Âm thanh & Phụ kiện,69771,1294,1232,16,2760000,1920000,44160000,27380000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1156,2025-12-15,Q4-2025,Đà Nẵng,Meta Conversion Ads,Âm thanh & Phụ kiện,30871,761,673,9,2950000,1560000,26550000,16460000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1157,2025-07-14,Q3-2025,Đà Nẵng,YouTube Review Seeding,Laptop,67685,1458,1311,28,22090000,28040000,618520000,538110000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1158,2025-04-10,Q2-2025,TP.HCM,Google Search Ads,Âm thanh & Phụ kiện,99381,3482,3287,99,3830000,15700000,379170000,235090000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1159,2025-06-28,Q2-2025,Đà Nẵng,TikTok Shop Live,Laptop,99663,2233,1972,56,24640000,59620000,1379840000,1200460000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1160,2025-02-28,Q1-2025,TP.HCM,Meta Conversion Ads,Smartphone,81307,2688,2568,67,18680000,90290000,1251560000,1076340000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1161,2025-07-23,Q3-2025,Hải Phòng,Meta Conversion Ads,Đồng hồ thông minh,21138,655,604,9,6940000,2890000,62460000,48720000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1162,2025-03-11,Q1-2025,TP.HCM,TikTok Shop Live,Laptop,83365,1593,1384,39,24510000,29540000,955890000,831620000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1163,2025-06-04,Q2-2025,Đà Nẵng,YouTube Review Seeding,Đồng hồ thông minh,21077,840,699,18,7700000,6800000,138600000,108110000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1164,2025-11-18,Q4-2025,Hà Nội,YouTube Review Seeding,Laptop,82082,1249,1113,25,22870000,25160000,571750000,497420000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1165,2025-07-10,Q3-2025,Đà Nẵng,Google Search Ads,Âm thanh & Phụ kiện,50459,1151,1044,33,2940000,6360000,97020000,60150000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1166,2025-08-19,Q3-2025,TP.HCM,TikTok Shop Live,Âm thanh & Phụ kiện,65018,2621,2478,61,3580000,14900000,218380000,135400000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1167,2025-06-18,Q2-2025,Đà Nẵng,Meta Conversion Ads,Âm thanh & Phụ kiện,85646,3741,3415,51,3060000,6480000,156060000,96760000,Hoàn trả,Livestream công nghệ khung giờ vàng
+CELL06-1168,2025-11-25,Q4-2025,Cần Thơ,YouTube Review Seeding,Đồng hồ thông minh,25765,713,595,13,8180000,4260000,106340000,82950000,Đã hủy,Ưu đãi thành viên Smember
+CELL06-1169,2025-01-27,Q1-2025,Đà Nẵng,TikTok Shop Live,Đồng hồ thông minh,24444,737,672,15,8160000,8940000,122400000,95470000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1170,2025-07-09,Q3-2025,Cần Thơ,TikTok Shop Live,Smartphone,18909,850,749,24,22400000,34560000,537600000,462340000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1171,2025-02-13,Q1-2025,TP.HCM,TikTok Shop Live,Đồng hồ thông minh,55594,1520,1388,25,6670000,9670000,166750000,130060000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1172,2025-04-09,Q2-2025,Cần Thơ,TikTok Shop Live,Smartphone,24317,1047,947,18,21100000,27120000,379800000,326630000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1173,2025-05-14,Q2-2025,Cần Thơ,TikTok Shop Live,Đồng hồ thông minh,33756,1080,930,27,6060000,5960000,163620000,127620000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1174,2025-02-12,Q1-2025,TP.HCM,YouTube Review Seeding,Âm thanh & Phụ kiện,105434,4229,3998,70,3780000,14450000,264600000,164050000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1175,2025-04-07,Q2-2025,Đà Nẵng,TikTok Shop Live,Âm thanh & Phụ kiện,92996,3147,2790,42,2790000,5110000,117180000,72650000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1176,2025-04-25,Q2-2025,TP.HCM,Google Search Ads,Smartphone,58942,2134,1857,46,23040000,59790000,1059840000,911460000,Đã hủy,Livestream công nghệ khung giờ vàng
+CELL06-1177,2025-05-28,Q2-2025,Cần Thơ,Google Search Ads,Âm thanh & Phụ kiện,35096,861,739,15,2750000,1920000,41250000,25580000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1178,2025-09-03,Q3-2025,Hải Phòng,YouTube Review Seeding,Âm thanh & Phụ kiện,81957,1847,1518,42,3730000,5130000,156660000,97130000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1179,2025-02-26,Q1-2025,Đà Nẵng,YouTube Review Seeding,Laptop,84524,3619,3094,40,24250000,43210000,970000000,843900000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1180,2025-05-07,Q2-2025,Hải Phòng,Google Search Ads,Đồng hồ thông minh,86604,2291,2175,40,6340000,11440000,253600000,197810000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1181,2025-07-03,Q3-2025,TP.HCM,YouTube Review Seeding,Smartphone,83558,2214,2067,68,16500000,70020000,1122000000,964920000,Đã hủy,Livestream công nghệ khung giờ vàng
+CELL06-1182,2025-04-18,Q2-2025,Hà Nội,TikTok Shop Live,Âm thanh & Phụ kiện,73606,1321,1251,17,3880000,2700000,65960000,40900000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1183,2025-12-09,Q4-2025,Hải Phòng,Meta Conversion Ads,Đồng hồ thông minh,105266,4494,3886,119,7450000,67570000,886550000,691510000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1184,2025-09-10,Q3-2025,Hải Phòng,TikTok Shop Live,Đồng hồ thông minh,119713,3197,2949,97,8310000,65030000,806070000,628730000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1185,2025-01-09,Q1-2025,TP.HCM,TikTok Shop Live,Đồng hồ thông minh,109089,2500,2265,31,7700000,13530000,238700000,186190000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1186,2025-04-12,Q2-2025,Cần Thơ,YouTube Review Seeding,Âm thanh & Phụ kiện,54783,2308,2062,53,3860000,14020000,204580000,126840000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1187,2025-06-19,Q2-2025,TP.HCM,Google Search Ads,Âm thanh & Phụ kiện,103171,4203,3623,68,3260000,7990000,221680000,137440000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1188,2025-04-23,Q2-2025,Cần Thơ,Google Search Ads,Laptop,25225,795,718,18,23900000,21660000,430200000,374270000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1189,2025-05-04,Q2-2025,Cần Thơ,Google Search Ads,Laptop,92112,1783,1526,25,25530000,36590000,638250000,555280000,Hoàn trả,Livestream công nghệ khung giờ vàng
+CELL06-1190,2025-06-17,Q2-2025,Hà Nội,TikTok Shop Live,Đồng hồ thông minh,71482,2151,2032,54,6150000,26890000,332100000,259040000,Hoàn trả,Chiến dịch ra mắt flagship mới
+CELL06-1191,2025-10-03,Q4-2025,Hải Phòng,Google Search Ads,Âm thanh & Phụ kiện,61695,1727,1462,26,3550000,3870000,92300000,57230000,Đã hủy,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1192,2025-01-25,Q1-2025,Hải Phòng,YouTube Review Seeding,Âm thanh & Phụ kiện,45172,1956,1770,57,3990000,18380000,227430000,141010000,Đã hủy,Ưu đãi thành viên Smember
+CELL06-1193,2025-11-24,Q4-2025,Cần Thơ,Meta Conversion Ads,Đồng hồ thông minh,101954,2308,2088,32,7570000,12680000,242240000,188950000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1194,2025-08-09,Q3-2025,TP.HCM,Google Search Ads,Âm thanh & Phụ kiện,50911,1702,1619,35,2820000,3700000,98700000,61190000,Hoàn trả,Chiến dịch ra mắt flagship mới
+CELL06-1195,2025-05-11,Q2-2025,Đà Nẵng,YouTube Review Seeding,Laptop,112275,2015,1695,32,23520000,49930000,752640000,654800000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1196,2025-12-02,Q4-2025,Hải Phòng,Meta Conversion Ads,Smartphone,87162,3340,2970,101,16740000,63580000,1690740000,1454040000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1197,2025-02-01,Q1-2025,Cần Thơ,TikTok Shop Live,Smartphone,86605,2233,1846,23,22260000,41590000,511980000,440300000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1198,2025-08-02,Q3-2025,Cần Thơ,Meta Conversion Ads,Smartphone,88314,3871,3530,47,16000000,49480000,752000000,646720000,Hoàn trả,Livestream công nghệ khung giờ vàng
+CELL06-1199,2025-05-20,Q2-2025,Đà Nẵng,TikTok Shop Live,Laptop,98905,2587,2321,37,20540000,28990000,759980000,661180000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1200,2025-12-20,Q4-2025,Đà Nẵng,YouTube Review Seeding,Laptop,42988,833,759,23,19910000,36060000,457930000,398400000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1201,2025-11-09,Q4-2025,Cần Thơ,YouTube Review Seeding,Âm thanh & Phụ kiện,116582,4515,4089,141,3980000,42970000,561180000,347930000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1202,2025-05-20,Q2-2025,Hải Phòng,TikTok Shop Live,Laptop,71311,3019,2507,35,24750000,27440000,866250000,753640000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1203,2025-06-04,Q2-2025,Hà Nội,Google Search Ads,Đồng hồ thông minh,103565,1807,1513,34,7570000,12740000,257380000,200760000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1204,2025-04-22,Q2-2025,Hải Phòng,Google Search Ads,Đồng hồ thông minh,86232,1743,1573,52,6760000,15580000,351520000,274190000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1205,2025-03-23,Q1-2025,Hải Phòng,YouTube Review Seeding,Âm thanh & Phụ kiện,31399,1142,981,17,3960000,5020000,67320000,41740000,Đã hủy,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1206,2025-07-15,Q3-2025,Đà Nẵng,Google Search Ads,Smartphone,41608,926,822,11,16610000,10360000,182710000,157130000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1207,2025-05-07,Q2-2025,Hải Phòng,TikTok Shop Live,Laptop,89992,3904,3640,108,19820000,152120000,2140560000,1862290000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1208,2025-10-20,Q4-2025,Hải Phòng,Google Search Ads,Đồng hồ thông minh,73041,2366,2162,38,6290000,14750000,239020000,186440000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1209,2025-12-15,Q4-2025,TP.HCM,Google Search Ads,Đồng hồ thông minh,109040,4444,3826,49,8460000,16330000,414540000,323340000,Đã hủy,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1210,2025-03-10,Q1-2025,Hà Nội,TikTok Shop Live,Laptop,79948,2984,2464,55,19050000,75360000,1047750000,911540000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1211,2025-11-02,Q4-2025,Đà Nẵng,Google Search Ads,Đồng hồ thông minh,47310,2011,1791,33,6190000,15400000,204270000,159330000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1212,2025-01-05,Q1-2025,Hà Nội,YouTube Review Seeding,Đồng hồ thông minh,100782,1563,1397,43,7300000,25210000,313900000,244840000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1213,2025-11-01,Q4-2025,Đà Nẵng,TikTok Shop Live,Smartphone,61664,1201,1061,24,22660000,43960000,543840000,467700000,Hoàn trả,Chiến dịch ra mắt flagship mới
+CELL06-1214,2025-10-12,Q4-2025,Đà Nẵng,Meta Conversion Ads,Laptop,119002,2605,2449,44,19170000,46800000,843480000,733830000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1215,2025-10-11,Q4-2025,Hà Nội,Google Search Ads,Laptop,23272,620,516,8,26070000,6950000,208560000,181450000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1216,2025-06-15,Q2-2025,Hà Nội,Meta Conversion Ads,Smartphone,65835,1166,1017,34,23120000,64630000,786080000,676030000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1217,2025-05-08,Q2-2025,Cần Thơ,YouTube Review Seeding,Smartphone,34403,530,449,15,16520000,10250000,247800000,213110000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1218,2025-04-21,Q2-2025,Cần Thơ,TikTok Shop Live,Smartphone,108928,3699,3095,90,18990000,140630000,1709100000,1469830000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1219,2025-07-04,Q3-2025,Hà Nội,Meta Conversion Ads,Laptop,46118,2072,1823,58,26630000,117080000,1544540000,1343750000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1220,2025-06-14,Q2-2025,TP.HCM,Meta Conversion Ads,Laptop,26667,953,788,18,21510000,20020000,387180000,336850000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1221,2025-11-11,Q4-2025,Hà Nội,TikTok Shop Live,Âm thanh & Phụ kiện,33279,849,806,24,2970000,2540000,71280000,44190000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1222,2025-11-09,Q4-2025,Hà Nội,Google Search Ads,Âm thanh & Phụ kiện,110888,2950,2715,76,3450000,8180000,262200000,162560000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1223,2025-08-21,Q3-2025,Đà Nẵng,Google Search Ads,Đồng hồ thông minh,72168,1551,1396,42,6700000,9130000,281400000,219490000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1224,2025-12-08,Q4-2025,TP.HCM,YouTube Review Seeding,Smartphone,27508,780,646,14,18250000,7730000,255500000,219730000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1225,2025-11-20,Q4-2025,Cần Thơ,Meta Conversion Ads,Âm thanh & Phụ kiện,57079,2414,2167,69,3790000,12740000,261510000,162140000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1226,2025-05-26,Q2-2025,Cần Thơ,Google Search Ads,Âm thanh & Phụ kiện,93768,3841,3167,89,3190000,14720000,283910000,176020000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1227,2025-02-23,Q1-2025,Hà Nội,Google Search Ads,Smartphone,94895,2237,2055,44,17530000,50030000,771320000,663340000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1228,2025-07-10,Q3-2025,Đà Nẵng,YouTube Review Seeding,Laptop,85939,1455,1372,40,18390000,62030000,735600000,639970000,Đã hủy,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1229,2025-06-09,Q2-2025,Cần Thơ,YouTube Review Seeding,Smartphone,118910,2604,2261,52,18630000,29870000,968760000,833130000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1230,2025-10-18,Q4-2025,Cần Thơ,Meta Conversion Ads,Đồng hồ thông minh,62014,1591,1366,41,6290000,19170000,257890000,201150000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1231,2025-10-18,Q4-2025,Cần Thơ,YouTube Review Seeding,Laptop,34066,1454,1251,43,25910000,43300000,1114130000,969290000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1232,2025-06-11,Q2-2025,Hải Phòng,TikTok Shop Live,Smartphone,54272,1878,1622,20,20130000,15620000,402600000,346240000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1233,2025-12-06,Q4-2025,Cần Thơ,TikTok Shop Live,Âm thanh & Phụ kiện,40498,1177,1030,24,3260000,2480000,78240000,48510000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1234,2025-01-21,Q1-2025,Cần Thơ,Google Search Ads,Âm thanh & Phụ kiện,62516,2802,2369,36,3930000,6340000,141480000,87720000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1235,2025-07-28,Q3-2025,Cần Thơ,Google Search Ads,Âm thanh & Phụ kiện,61821,2333,2008,51,3070000,7290000,156570000,97070000,Đã hủy,Chiến dịch ra mắt flagship mới
+CELL06-1236,2025-04-02,Q2-2025,TP.HCM,YouTube Review Seeding,Laptop,38877,1045,936,17,25840000,26530000,439280000,382170000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1237,2025-08-09,Q3-2025,Cần Thơ,TikTok Shop Live,Âm thanh & Phụ kiện,93280,2219,2051,60,2880000,10620000,172800000,107140000,Đã hủy,Livestream công nghệ khung giờ vàng
+CELL06-1238,2025-04-17,Q2-2025,TP.HCM,YouTube Review Seeding,Smartphone,44738,1971,1784,26,17640000,15430000,458640000,394430000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1239,2025-05-03,Q2-2025,Đà Nẵng,Google Search Ads,Âm thanh & Phụ kiện,96208,3999,3513,56,3960000,15300000,221760000,137490000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1240,2025-09-17,Q3-2025,TP.HCM,Meta Conversion Ads,Laptop,28871,1252,1057,22,22150000,16100000,487300000,423950000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1241,2025-11-02,Q4-2025,TP.HCM,Google Search Ads,Đồng hồ thông minh,119136,3385,3028,77,6840000,26730000,526680000,410810000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1242,2025-03-10,Q1-2025,TP.HCM,Meta Conversion Ads,Laptop,113397,3684,3231,88,25890000,126850000,2278320000,1982140000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1243,2025-05-01,Q2-2025,Cần Thơ,Meta Conversion Ads,Âm thanh & Phụ kiện,71524,2297,1955,32,3790000,4010000,121280000,75190000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1244,2025-06-20,Q2-2025,TP.HCM,Google Search Ads,Đồng hồ thông minh,60186,2162,2053,55,7220000,21620000,397100000,309740000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1245,2025-02-24,Q1-2025,Hà Nội,Meta Conversion Ads,Đồng hồ thông minh,29743,904,846,24,6530000,13270000,156720000,122240000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1246,2025-08-27,Q3-2025,Hà Nội,Meta Conversion Ads,Smartphone,113282,1906,1823,38,16260000,33650000,617880000,531380000,Đã hủy,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1247,2025-01-05,Q1-2025,Hải Phòng,Google Search Ads,Smartphone,82755,3543,3208,74,17250000,52580000,1276500000,1097790000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1248,2025-09-01,Q3-2025,Cần Thơ,YouTube Review Seeding,Đồng hồ thông minh,74134,2183,1818,23,6550000,12140000,150650000,117510000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1249,2025-01-05,Q1-2025,Hà Nội,Meta Conversion Ads,Smartphone,96597,4015,3601,49,17710000,59830000,867790000,746300000,Đã hủy,Livestream công nghệ khung giờ vàng
+CELL06-1250,2025-10-16,Q4-2025,Đà Nẵng,Meta Conversion Ads,Laptop,40885,1439,1215,18,19600000,17010000,352800000,306940000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1251,2025-02-11,Q1-2025,Cần Thơ,YouTube Review Seeding,Âm thanh & Phụ kiện,47280,962,803,24,3830000,4550000,91920000,56990000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1252,2025-06-10,Q2-2025,Cần Thơ,Meta Conversion Ads,Âm thanh & Phụ kiện,91603,2865,2730,67,3670000,20600000,245890000,152450000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1253,2025-08-13,Q3-2025,Hà Nội,Meta Conversion Ads,Đồng hồ thông minh,116450,2946,2824,92,5820000,21710000,535440000,417640000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1254,2025-07-23,Q3-2025,Cần Thơ,Meta Conversion Ads,Smartphone,99966,3130,2835,61,20130000,81180000,1227930000,1056020000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1255,2025-07-21,Q3-2025,Hà Nội,Google Search Ads,Đồng hồ thông minh,67598,1286,1191,15,6250000,4540000,93750000,73120000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1256,2025-07-20,Q3-2025,TP.HCM,TikTok Shop Live,Đồng hồ thông minh,46825,1330,1276,18,6310000,9450000,113580000,88590000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1257,2025-04-28,Q2-2025,Cần Thơ,TikTok Shop Live,Laptop,47462,1125,962,20,26350000,33470000,527000000,458490000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1258,2025-01-18,Q1-2025,TP.HCM,TikTok Shop Live,Laptop,64427,1051,875,12,23540000,17850000,282480000,245760000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1259,2025-09-14,Q3-2025,Hà Nội,Google Search Ads,Âm thanh & Phụ kiện,85555,2708,2554,58,3930000,16170000,227940000,141320000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1260,2025-07-08,Q3-2025,Hải Phòng,Google Search Ads,Đồng hồ thông minh,86759,3821,3281,56,7610000,22790000,426160000,332400000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1261,2025-12-12,Q4-2025,Cần Thơ,YouTube Review Seeding,Đồng hồ thông minh,54976,1242,1068,34,7660000,16620000,260440000,203140000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1262,2025-07-19,Q3-2025,Hà Nội,Google Search Ads,Smartphone,27917,658,589,12,17480000,7550000,209760000,180390000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1263,2025-04-23,Q2-2025,Cần Thơ,Google Search Ads,Âm thanh & Phụ kiện,84858,3452,3299,92,3390000,11460000,311880000,193370000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1264,2025-09-03,Q3-2025,Hải Phòng,Google Search Ads,Smartphone,102596,3945,3764,125,20450000,118560000,2556250000,2198380000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1265,2025-02-13,Q1-2025,Đà Nẵng,TikTok Shop Live,Âm thanh & Phụ kiện,99969,3521,3366,67,3010000,13320000,201670000,125040000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1266,2025-03-25,Q1-2025,Đà Nẵng,YouTube Review Seeding,Đồng hồ thông minh,88223,2995,2596,50,5910000,22440000,295500000,230490000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1267,2025-02-16,Q1-2025,TP.HCM,Meta Conversion Ads,Smartphone,53010,1192,1109,26,22200000,27490000,577200000,496390000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1268,2025-11-17,Q4-2025,Cần Thơ,Google Search Ads,Smartphone,96102,3219,2688,38,19850000,35950000,754300000,648700000,Hoàn trả,Ưu đãi thành viên Smember
+CELL06-1269,2025-05-20,Q2-2025,Hải Phòng,Meta Conversion Ads,Smartphone,100010,3328,3126,58,15760000,42590000,914080000,786110000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1270,2025-08-18,Q3-2025,Đà Nẵng,TikTok Shop Live,Âm thanh & Phụ kiện,78489,3314,2839,36,3280000,9930000,118080000,73210000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1271,2025-12-06,Q4-2025,Hà Nội,Google Search Ads,Đồng hồ thông minh,54186,1317,1091,16,5930000,6820000,94880000,74010000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1272,2025-08-04,Q3-2025,Đà Nẵng,YouTube Review Seeding,Âm thanh & Phụ kiện,83027,2932,2671,43,2730000,3870000,117390000,72780000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1273,2025-06-08,Q2-2025,Hải Phòng,Meta Conversion Ads,Smartphone,34522,1509,1293,45,21040000,69130000,946800000,814250000,Đã hủy,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1274,2025-11-01,Q4-2025,Đà Nẵng,Google Search Ads,Smartphone,71658,2138,1881,48,17460000,27360000,838080000,720750000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1275,2025-11-22,Q4-2025,Đà Nẵng,YouTube Review Seeding,Âm thanh & Phụ kiện,36853,1313,1088,29,2970000,4460000,86130000,53400000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1276,2025-11-15,Q4-2025,Cần Thơ,Meta Conversion Ads,Âm thanh & Phụ kiện,20227,355,310,11,3830000,3000000,42130000,26120000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1277,2025-01-19,Q1-2025,Cần Thơ,YouTube Review Seeding,Smartphone,41193,1716,1480,47,19510000,42500000,916970000,788590000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1278,2025-06-20,Q2-2025,Đà Nẵng,YouTube Review Seeding,Smartphone,72688,3053,2769,87,23010000,115830000,2001870000,1721610000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1279,2025-03-10,Q1-2025,Hải Phòng,Google Search Ads,Âm thanh & Phụ kiện,50450,1594,1429,38,3670000,7200000,139460000,86470000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1280,2025-10-10,Q4-2025,Hà Nội,TikTok Shop Live,Đồng hồ thông minh,51127,1613,1393,44,6220000,13740000,273680000,213470000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1281,2025-03-10,Q1-2025,Hải Phòng,TikTok Shop Live,Đồng hồ thông minh,64412,2896,2689,52,7270000,11850000,378040000,294870000,Đã hủy,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1282,2025-08-25,Q3-2025,Hải Phòng,Meta Conversion Ads,Laptop,45919,1495,1260,28,19510000,43410000,546280000,475260000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1283,2025-07-14,Q3-2025,Đà Nẵng,YouTube Review Seeding,Smartphone,87297,2830,2407,42,22780000,62890000,956760000,822810000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1284,2025-12-06,Q4-2025,Hải Phòng,Meta Conversion Ads,Smartphone,24976,963,831,23,18360000,16080000,422280000,363160000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1285,2025-01-20,Q1-2025,TP.HCM,TikTok Shop Live,Smartphone,38308,1498,1256,42,21330000,51410000,895860000,770440000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1286,2025-10-05,Q4-2025,TP.HCM,Meta Conversion Ads,Đồng hồ thông minh,118199,4458,3788,127,7660000,31280000,972820000,758800000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1287,2025-11-19,Q4-2025,Cần Thơ,Google Search Ads,Âm thanh & Phụ kiện,71226,1875,1686,50,3860000,9280000,193000000,119660000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1288,2025-12-18,Q4-2025,Hà Nội,Google Search Ads,Đồng hồ thông minh,37892,1532,1302,36,6730000,12720000,242280000,188980000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1289,2025-08-02,Q3-2025,Đà Nẵng,Google Search Ads,Laptop,48489,1608,1415,19,24740000,23500000,470060000,408950000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1290,2025-06-11,Q2-2025,Đà Nẵng,Google Search Ads,Smartphone,32986,1404,1332,19,22870000,28750000,434530000,373700000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1291,2025-01-13,Q1-2025,Hải Phòng,Meta Conversion Ads,Smartphone,21840,705,606,19,18130000,13180000,344470000,296240000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1292,2025-08-14,Q3-2025,TP.HCM,YouTube Review Seeding,Smartphone,70462,2809,2576,86,21290000,80270000,1830940000,1574610000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1293,2025-07-28,Q3-2025,Hà Nội,YouTube Review Seeding,Âm thanh & Phụ kiện,22845,613,541,7,3390000,1400000,23730000,14710000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1294,2025-06-13,Q2-2025,Hà Nội,Meta Conversion Ads,Laptop,27608,1185,1040,36,20670000,36470000,744120000,647380000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1295,2025-03-04,Q1-2025,TP.HCM,Meta Conversion Ads,Đồng hồ thông minh,80569,1222,1118,21,8400000,6070000,176400000,137590000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1296,2025-04-02,Q2-2025,TP.HCM,Google Search Ads,Smartphone,90947,2713,2509,47,18520000,46480000,870440000,748580000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1297,2025-08-26,Q3-2025,Đà Nẵng,Meta Conversion Ads,Âm thanh & Phụ kiện,119991,5110,4274,99,3330000,9940000,329670000,204400000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1298,2025-01-19,Q1-2025,Hải Phòng,Meta Conversion Ads,Smartphone,67095,1304,1221,25,19470000,25160000,486750000,418600000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1299,2025-01-11,Q1-2025,Hải Phòng,YouTube Review Seeding,Âm thanh & Phụ kiện,94467,4237,4036,63,3870000,17560000,243810000,151160000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1300,2025-12-20,Q4-2025,Hà Nội,TikTok Shop Live,Đồng hồ thông minh,54529,1805,1699,34,7060000,12440000,240040000,187230000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1301,2025-11-17,Q4-2025,Hải Phòng,YouTube Review Seeding,Laptop,18958,770,650,16,23950000,20950000,383200000,333380000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1302,2025-02-01,Q1-2025,Cần Thơ,Meta Conversion Ads,Đồng hồ thông minh,26454,725,597,15,5940000,5000000,89100000,69500000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1303,2025-12-06,Q4-2025,Cần Thơ,Google Search Ads,Đồng hồ thông minh,114949,1741,1509,43,7310000,11150000,314330000,245180000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1304,2025-02-08,Q1-2025,Cần Thơ,Meta Conversion Ads,Âm thanh & Phụ kiện,51638,1026,882,20,3910000,2520000,78200000,48480000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1305,2025-10-24,Q4-2025,Cần Thơ,TikTok Shop Live,Âm thanh & Phụ kiện,34871,1468,1284,30,3660000,4600000,109800000,68080000,Hoàn trả,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1306,2025-11-13,Q4-2025,Hải Phòng,Meta Conversion Ads,Laptop,62402,2708,2405,49,18650000,35270000,913850000,795050000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1307,2025-03-14,Q1-2025,TP.HCM,Google Search Ads,Smartphone,47459,1816,1685,39,16990000,35610000,662610000,569840000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1308,2025-08-02,Q3-2025,Đà Nẵng,TikTok Shop Live,Đồng hồ thông minh,74379,2309,1955,54,8340000,37510000,450360000,351280000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1309,2025-08-11,Q3-2025,Cần Thơ,Google Search Ads,Âm thanh & Phụ kiện,77493,1776,1704,44,2800000,4520000,123200000,76380000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1310,2025-11-16,Q4-2025,Đà Nẵng,Meta Conversion Ads,Âm thanh & Phụ kiện,90295,1890,1674,37,3800000,11440000,140600000,87170000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1311,2025-01-07,Q1-2025,Hải Phòng,Meta Conversion Ads,Laptop,43882,1353,1292,33,22380000,43150000,738540000,642530000,Hoàn trả,Chiến dịch ra mắt flagship mới
+CELL06-1312,2025-07-06,Q3-2025,Hà Nội,Google Search Ads,Đồng hồ thông minh,117247,1803,1582,31,6390000,10290000,198090000,154510000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1313,2025-05-12,Q2-2025,Hải Phòng,Google Search Ads,Smartphone,83299,1325,1253,31,19350000,30830000,599850000,515870000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1314,2025-01-24,Q1-2025,Cần Thơ,Meta Conversion Ads,Âm thanh & Phụ kiện,71428,1596,1490,31,3700000,7470000,114700000,71110000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1315,2025-01-08,Q1-2025,Hà Nội,TikTok Shop Live,Laptop,22558,403,361,6,26660000,13250000,159960000,139170000,Đã hủy,Chiến dịch ra mắt flagship mới
+CELL06-1316,2025-12-04,Q4-2025,Đà Nẵng,Meta Conversion Ads,Smartphone,85003,2942,2630,69,19560000,65630000,1349640000,1160690000,Đã hủy,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1317,2025-06-04,Q2-2025,Đà Nẵng,Google Search Ads,Laptop,50534,1342,1192,40,20810000,62850000,832400000,724190000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1318,2025-05-01,Q2-2025,TP.HCM,Meta Conversion Ads,Âm thanh & Phụ kiện,86998,3347,3047,47,3790000,14190000,178130000,110440000,Đã hủy,Ưu đãi thành viên Smember
+CELL06-1319,2025-12-11,Q4-2025,Hà Nội,TikTok Shop Live,Laptop,108972,4036,3508,112,24810000,176040000,2778720000,2417490000,Đã hủy,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1320,2025-05-14,Q2-2025,TP.HCM,Google Search Ads,Laptop,114390,4515,4148,56,23340000,101690000,1307040000,1137120000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1321,2025-02-25,Q1-2025,Hà Nội,TikTok Shop Live,Smartphone,38993,1691,1448,48,16960000,28050000,814080000,700110000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1322,2025-01-19,Q1-2025,Cần Thơ,YouTube Review Seeding,Smartphone,67993,1727,1550,20,16340000,18380000,326800000,281050000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1323,2025-06-14,Q2-2025,Hà Nội,TikTok Shop Live,Laptop,113295,2259,2003,25,23830000,45250000,595750000,518300000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1324,2025-07-14,Q3-2025,Cần Thơ,TikTok Shop Live,Laptop,88340,3469,3145,62,23930000,120250000,1483660000,1290780000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1325,2025-03-24,Q1-2025,Cần Thơ,Google Search Ads,Đồng hồ thông minh,64701,2584,2356,61,6040000,20930000,368440000,287380000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1326,2025-07-04,Q3-2025,Đà Nẵng,Meta Conversion Ads,Âm thanh & Phụ kiện,66508,1072,930,12,2970000,2100000,35640000,22100000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1327,2025-04-04,Q2-2025,TP.HCM,YouTube Review Seeding,Đồng hồ thông minh,45902,1784,1648,54,6060000,15430000,327240000,255250000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1328,2025-10-17,Q4-2025,TP.HCM,TikTok Shop Live,Đồng hồ thông minh,35831,772,667,19,6790000,10430000,129010000,100630000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1329,2025-09-07,Q3-2025,Hà Nội,YouTube Review Seeding,Âm thanh & Phụ kiện,49921,1760,1479,23,3730000,2710000,85790000,53190000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1330,2025-09-21,Q3-2025,Hà Nội,Google Search Ads,Âm thanh & Phụ kiện,22739,413,345,10,3450000,1780000,34500000,21390000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1331,2025-04-22,Q2-2025,Hà Nội,Meta Conversion Ads,Smartphone,42909,974,800,24,20680000,16360000,496320000,426840000,Đã hủy,Ưu đãi thành viên Smember
+CELL06-1332,2025-05-19,Q2-2025,Đà Nẵng,TikTok Shop Live,Smartphone,70327,2889,2726,66,16860000,69940000,1112760000,956970000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1333,2025-04-18,Q2-2025,Cần Thơ,Meta Conversion Ads,Đồng hồ thông minh,82681,1839,1715,48,6750000,21790000,324000000,252720000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1334,2025-04-03,Q2-2025,Hà Nội,Google Search Ads,Đồng hồ thông minh,106754,2587,2407,36,8180000,11570000,294480000,229690000,Đã hủy,Livestream công nghệ khung giờ vàng
+CELL06-1335,2025-06-19,Q2-2025,Hải Phòng,Meta Conversion Ads,Smartphone,15695,477,438,12,20500000,16250000,246000000,211560000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1336,2025-02-03,Q1-2025,Hải Phòng,YouTube Review Seeding,Laptop,59402,1941,1676,27,18440000,25530000,497880000,433160000,Đã hủy,Chiến dịch ra mắt flagship mới
+CELL06-1337,2025-06-11,Q2-2025,TP.HCM,Google Search Ads,Smartphone,83397,2789,2412,48,19070000,28060000,915360000,787210000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1338,2025-07-17,Q3-2025,Cần Thơ,Google Search Ads,Đồng hồ thông minh,87213,3110,2629,73,7230000,37310000,527790000,411680000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1339,2025-02-23,Q1-2025,TP.HCM,TikTok Shop Live,Smartphone,55456,1929,1658,33,19350000,20270000,638550000,549150000,Đã hủy,Chiến dịch ra mắt flagship mới
+CELL06-1340,2025-08-07,Q3-2025,TP.HCM,Meta Conversion Ads,Âm thanh & Phụ kiện,84783,2040,1800,51,3360000,11380000,171360000,106240000,Hoàn trả,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1341,2025-09-10,Q3-2025,Hải Phòng,Meta Conversion Ads,Âm thanh & Phụ kiện,92558,2585,2413,67,3140000,12190000,210380000,130440000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1342,2025-07-27,Q3-2025,Hà Nội,Google Search Ads,Âm thanh & Phụ kiện,82357,3055,2734,56,3810000,17550000,213360000,132280000,Đã hủy,Chiến dịch ra mắt flagship mới
+CELL06-1343,2025-02-12,Q1-2025,Hải Phòng,Google Search Ads,Smartphone,39652,630,520,11,22130000,14810000,243430000,209350000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1344,2025-01-14,Q1-2025,Đà Nẵng,Google Search Ads,Smartphone,45169,1087,944,20,17960000,29040000,359200000,308910000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1345,2025-08-25,Q3-2025,Cần Thơ,Google Search Ads,Đồng hồ thông minh,44598,1386,1206,24,7770000,12080000,186480000,145450000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1346,2025-05-17,Q2-2025,TP.HCM,TikTok Shop Live,Đồng hồ thông minh,105995,3190,2842,37,6840000,17330000,253080000,197400000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1347,2025-04-23,Q2-2025,Cần Thơ,Google Search Ads,Đồng hồ thông minh,116576,3987,3503,47,6850000,19690000,321950000,251120000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1348,2025-04-01,Q2-2025,Hải Phòng,Meta Conversion Ads,Smartphone,38707,1146,1085,33,22510000,62110000,742830000,638830000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1349,2025-07-24,Q3-2025,TP.HCM,Meta Conversion Ads,Smartphone,90313,3904,3338,41,21760000,29680000,892160000,767260000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1350,2025-05-18,Q2-2025,Cần Thơ,Meta Conversion Ads,Smartphone,72514,2145,1877,30,18440000,33590000,553200000,475750000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1351,2025-12-21,Q4-2025,TP.HCM,TikTok Shop Live,Smartphone,26836,822,750,18,19640000,25040000,353520000,304030000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1352,2025-01-07,Q1-2025,Cần Thơ,TikTok Shop Live,Smartphone,36248,1481,1382,26,16660000,22030000,433160000,372520000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1353,2025-04-23,Q2-2025,TP.HCM,Meta Conversion Ads,Đồng hồ thông minh,39666,841,758,23,8100000,14440000,186300000,145310000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1354,2025-02-14,Q1-2025,Cần Thơ,Meta Conversion Ads,Âm thanh & Phụ kiện,49489,1560,1355,18,3680000,3700000,66240000,41070000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1355,2025-02-23,Q1-2025,TP.HCM,Meta Conversion Ads,Đồng hồ thông minh,22933,736,664,9,6840000,1950000,61560000,48020000,Đã hủy,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1356,2025-03-04,Q1-2025,TP.HCM,Meta Conversion Ads,Laptop,23989,454,407,11,20400000,8500000,224400000,195230000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1357,2025-07-25,Q3-2025,Đà Nẵng,Meta Conversion Ads,Âm thanh & Phụ kiện,44288,1280,1069,26,3580000,7540000,93080000,57710000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1358,2025-11-06,Q4-2025,Đà Nẵng,Google Search Ads,Laptop,54659,2173,1989,59,24370000,61780000,1437830000,1250910000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1359,2025-06-13,Q2-2025,Đà Nẵng,TikTok Shop Live,Âm thanh & Phụ kiện,111194,3512,3004,67,2950000,7630000,197650000,122540000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1360,2025-09-06,Q3-2025,Cần Thơ,Google Search Ads,Âm thanh & Phụ kiện,34645,1542,1457,35,3090000,7600000,108150000,67050000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1361,2025-11-19,Q4-2025,Cần Thơ,Meta Conversion Ads,Laptop,32791,943,815,17,18720000,10410000,318240000,276870000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1362,2025-03-19,Q1-2025,TP.HCM,Meta Conversion Ads,Laptop,50946,1125,992,16,22160000,23150000,354560000,308470000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1363,2025-12-23,Q4-2025,Đà Nẵng,Google Search Ads,Smartphone,95675,2950,2593,83,20930000,105170000,1737190000,1493980000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1364,2025-10-03,Q4-2025,TP.HCM,Meta Conversion Ads,Smartphone,19730,659,582,16,22250000,13160000,356000000,306160000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1365,2025-08-23,Q3-2025,Hà Nội,TikTok Shop Live,Laptop,50172,1356,1224,23,18460000,21800000,424580000,369380000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1366,2025-02-05,Q1-2025,Hải Phòng,YouTube Review Seeding,Âm thanh & Phụ kiện,82519,3495,3331,77,3230000,9190000,248710000,154200000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1367,2025-06-20,Q2-2025,Cần Thơ,YouTube Review Seeding,Âm thanh & Phụ kiện,95017,3820,3316,114,3720000,28320000,424080000,262930000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1368,2025-10-25,Q4-2025,Hà Nội,TikTok Shop Live,Smartphone,57429,1210,1124,38,22810000,59840000,866780000,745430000,Hoàn thành,Chiến dịch ra mắt flagship mới
+CELL06-1369,2025-06-18,Q2-2025,Hà Nội,Google Search Ads,Smartphone,21620,610,531,11,23110000,16470000,254210000,218620000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1370,2025-09-02,Q3-2025,TP.HCM,YouTube Review Seeding,Laptop,114838,3754,3591,114,26450000,158490000,3015300000,2623310000,Đã hủy,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1371,2025-05-10,Q2-2025,Hà Nội,YouTube Review Seeding,Smartphone,105094,4368,3690,127,19240000,135480000,2443480000,2101390000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1372,2025-04-25,Q2-2025,Cần Thơ,TikTok Shop Live,Laptop,30722,1241,1039,15,24960000,15470000,374400000,325730000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1373,2025-07-21,Q3-2025,TP.HCM,Meta Conversion Ads,Smartphone,46530,1753,1643,50,21490000,52140000,1074500000,924070000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1374,2025-12-08,Q4-2025,Hải Phòng,TikTok Shop Live,Đồng hồ thông minh,73201,1964,1828,42,8200000,27740000,344400000,268630000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1375,2025-12-22,Q4-2025,Cần Thơ,Google Search Ads,Smartphone,49241,1277,1111,30,17280000,21070000,518400000,445820000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1376,2025-11-27,Q4-2025,TP.HCM,Meta Conversion Ads,Âm thanh & Phụ kiện,34863,1052,952,33,3870000,5090000,127710000,79180000,Hoàn thành,Livestream công nghệ khung giờ vàng
+CELL06-1377,2025-12-16,Q4-2025,Hà Nội,Meta Conversion Ads,Đồng hồ thông minh,50004,2201,1809,40,7880000,24100000,315200000,245860000,Hoàn thành,Ưu đãi thành viên Smember
+CELL06-1378,2025-02-24,Q1-2025,Hải Phòng,TikTok Shop Live,Đồng hồ thông minh,76618,2402,2107,54,6480000,13160000,349920000,272940000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày
+CELL06-1379,2025-01-18,Q1-2025,TP.HCM,Google Search Ads,Âm thanh & Phụ kiện,26624,1060,999,19,2840000,4070000,53960000,33460000,Hoàn thành,Tối ưu từ khóa tìm kiếm trả góp
+CELL06-1380,2025-05-05,Q2-2025,Hải Phòng,Google Search Ads,Laptop,95719,4285,4064,85,24560000,80500000,2087600000,1816210000,Hoàn thành,Remarketing giỏ hàng bỏ quên 7 ngày

@@ -1,0 +1,41 @@
+store_id,store_name,region,category,target_revenue_mil,actual_revenue_mil,units_sold,stockout_rate_pct
+ST_001,MWG Chi nhanh 1,Mien Trung,Laptop,535,476,95,3.7
+ST_002,MWG Chi nhanh 2,Mien Nam,Phu kien,570,530,106,4.9
+ST_003,MWG Chi nhanh 3,Tay Nguyen,Dien gia dung,605,586,117,6.1
+ST_004,MWG Chi nhanh 4,Mien Tay,Dong ho,640,646,129,7.3
+ST_005,MWG Chi nhanh 5,Mien Bac,Dien thoai,675,708,141,8.5
+ST_006,MWG Chi nhanh 6,Mien Trung,Laptop,710,773,154,9.7
+ST_007,MWG Chi nhanh 7,Mien Nam,Phu kien,745,633,126,10.9
+ST_008,MWG Chi nhanh 8,Tay Nguyen,Dien gia dung,780,694,138,12.1
+ST_009,MWG Chi nhanh 9,Mien Tay,Dong ho,815,757,151,2.5
+ST_010,MWG Chi nhanh 10,Mien Bac,Dien thoai,850,824,164,3.7
+ST_011,MWG Chi nhanh 11,Mien Trung,Laptop,885,893,178,4.9
+ST_012,MWG Chi nhanh 12,Mien Nam,Phu kien,920,966,193,6.1
+ST_013,MWG Chi nhanh 13,Tay Nguyen,Dien gia dung,955,1040,208,7.3
+ST_014,MWG Chi nhanh 14,Mien Tay,Dong ho,990,841,168,8.5
+ST_015,MWG Chi nhanh 15,Mien Bac,Dien thoai,1025,912,182,9.7
+ST_016,MWG Chi nhanh 16,Mien Trung,Laptop,1060,985,197,10.9
+ST_017,MWG Chi nhanh 17,Mien Nam,Phu kien,1095,1062,212,12.1
+ST_018,MWG Chi nhanh 18,Tay Nguyen,Dien gia dung,1130,1141,228,2.5
+ST_019,MWG Chi nhanh 19,Mien Tay,Dong ho,1165,1223,244,3.7
+ST_020,MWG Chi nhanh 20,Mien Bac,Dien thoai,1200,1307,261,4.9
+ST_021,MWG Chi nhanh 21,Mien Trung,Laptop,1235,1049,209,6.1
+ST_022,MWG Chi nhanh 22,Mien Nam,Phu kien,1270,1130,226,7.3
+ST_023,MWG Chi nhanh 23,Tay Nguyen,Dien gia dung,505,469,93,8.5
+ST_024,MWG Chi nhanh 24,Mien Tay,Dong ho,540,523,104,9.7
+ST_025,MWG Chi nhanh 25,Mien Bac,Dien thoai,575,580,116,10.9
+ST_026,MWG Chi nhanh 26,Mien Trung,Laptop,610,640,128,12.1
+ST_027,MWG Chi nhanh 27,Mien Nam,Phu kien,645,703,140,2.5
+ST_028,MWG Chi nhanh 28,Tay Nguyen,Dien gia dung,680,578,115,3.7
+ST_029,MWG Chi nhanh 29,Mien Tay,Dong ho,715,636,127,4.9
+ST_030,MWG Chi nhanh 30,Mien Bac,Dien thoai,750,697,139,6.1
+ST_031,MWG Chi nhanh 31,Mien Trung,Laptop,785,761,152,7.3
+ST_032,MWG Chi nhanh 32,Mien Nam,Phu kien,820,828,165,8.5
+ST_033,MWG Chi nhanh 33,Tay Nguyen,Dien gia dung,855,897,179,9.7
+ST_034,MWG Chi nhanh 34,Mien Tay,Dong ho,890,970,194,10.9
+ST_035,MWG Chi nhanh 35,Mien Bac,Dien thoai,925,786,157,12.1
+ST_036,MWG Chi nhanh 36,Mien Trung,Laptop,960,854,170,2.5
+ST_037,MWG Chi nhanh 37,Mien Nam,Phu kien,995,925,185,3.7
+ST_038,MWG Chi nhanh 38,Tay Nguyen,Dien gia dung,1030,999,199,4.9
+ST_039,MWG Chi nhanh 39,Mien Tay,Dong ho,1065,1075,215,6.1
+ST_040,MWG Chi nhanh 40,Mien Bac,Dien thoai,1100,1155,231,7.3

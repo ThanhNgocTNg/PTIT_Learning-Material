@@ -1,0 +1,8 @@
+﻿Policy_ID,Category_SKU_Combo,Category,Target_Gross_Margin_Pct,Target_Warranty_Attach_Pct,Avg_Warranty_Margin_VND,Max_Mkt_To_Rev_Pct,Policy_Note
+CPS-POL-01,Laptop-ASUSVIVO,Laptop,12.5,30.0,950000,4.0,Chính sách biên lợi nhuận & tỷ lệ mua kèm bảo hành VIP 2025
+CPS-POL-02,Laptop-MACM3,Laptop,12.5,30.0,950000,4.0,Chính sách biên lợi nhuận & tỷ lệ mua kèm bảo hành VIP 2025
+CPS-POL-03,PhuKien-SAC,PhuKien,38.0,15.0,150000,6.0,Chính sách biên lợi nhuận & tỷ lệ mua kèm bảo hành VIP 2025
+CPS-POL-04,PhuKien-TAINGHE,PhuKien,38.0,15.0,150000,6.0,Chính sách biên lợi nhuận & tỷ lệ mua kèm bảo hành VIP 2025
+CPS-POL-05,Smartphone-IP16,Smartphone,11.5,35.0,850000,4.5,Chính sách biên lợi nhuận & tỷ lệ mua kèm bảo hành VIP 2025
+CPS-POL-06,Smartphone-S25,Smartphone,11.5,35.0,850000,4.5,Chính sách biên lợi nhuận & tỷ lệ mua kèm bảo hành VIP 2025
+CPS-POL-07,Tablet-IPAD,Tablet,14.0,28.0,650000,4.5,Chính sách biên lợi nhuận & tỷ lệ mua kèm bảo hành VIP 2025

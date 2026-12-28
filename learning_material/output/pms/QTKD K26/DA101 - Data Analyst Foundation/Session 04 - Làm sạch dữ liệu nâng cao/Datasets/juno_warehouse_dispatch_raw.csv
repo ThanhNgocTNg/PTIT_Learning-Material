@@ -1,0 +1,401 @@
+﻿Dispatch_ID,Dispatch_Date_Raw,Quarter,Warehouse_Hub,Destination_Channel,SKU_Spec_Combo,Recipient_Name_Raw,Cartons_Count,Quantity,Unit_Price_VND,Discount_VND,Net_Revenue_VND,COGS_VND,Logistics_Cost_VND,Dispatch_SLA_Score,Order_Status,Dispatch_Note
+JUNO04-1273,02-21-2025,Q1-2025,Kho Miền Bắc - HN,TikTok Shop,JN02-GiayBupBe-Kem-36,  Võ   Thị  TRANG ,2,2,395000,30000,760000,371000,22000,4.4,Hoàn trả,Giao hàng liên tỉnh qua đối tác
+JUNO04-1128,04/08/2025,Q3-2025,Kho Tổng TP.HCM,Website Juno.vn,JN01-GiayCaoGot-Den-37,  LÝ HẢI   HUYỀN ,1,1,495000,50000,445000,238000,42000,4.2,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1169,11-14-2025,Q4-2025,Kho Cần Thơ,TikTok Shop,JN01-GiayCaoGot-Den-37,  NGUYỄN NGỌC   BÌNH ,4,4,495000,0,1980000,950000,22000,4.7,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1205,26/03/2025,Q1-2025,Kho Cần Thơ,Cửa hàng Juno,JN05-ViCamTay-Do-S,  DƯƠNG NGỌC   LAN ,2,2,295000,30000,560000,266000,42000,4.9,hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1114,27/04/2025,Q2-2025,Kho Miền Trung - DN,Shopee Mall,JN05-ViCamTay-Do-S,  Lê   Bảo  GIANG ,4,4,295000,30000,1150000,531000,22000,4.1,Hoàn trả,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1285,12-09-2025,Q4-2025,Kho Tổng TP.HCM,TikTok Shop,JN02-GiayBupBe-Kem-36,ĐỖ  bảo   sơn  ,1,1,395000,30000,365000,186000,28000,3.9,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1245,04/11/2025,Q4-2025,Kho Miền Trung - DN,Website Juno.vn,JN01-GiayCaoGot-Den-37, phan   THANH  Huyền ,2,2,495000,0,990000,475000,28000,4.9,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1384,20/01/2025,Q1-2025,Kho Miền Bắc - HN,TikTok Shop,JN04-SandalDeBanhMi-Trang-38,HUỲNH  khánh   sơn  ,3,3,445000,50000,1285000,654000,28000,4.5,hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1281,12-26-2025,Q4-2025,Kho Miền Bắc - HN,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38, vũ   MINH  Lan ,3,3,445000,0,1335000,654000,28000,4.5,Đã hủy,Đóng gói chống sốc túi xách
+JUNO04-1086,25/07/2025,Q3-2025,Kho Miền Bắc - HN,Shopee Mall,JN01-GiayCaoGot-Den-37,  ĐẶNG GIA   HÀ ,1,1,495000,0,495000,238000,42000,4.9,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1241,2025-10-11,Q4-2025,Kho Tổng TP.HCM,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38,  ĐẶNG KHÁNH   TÙNG ,3,3,445000,30000,1305000,654000,22000,4.5,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1111,2025-12-25,Q4-2025,Kho Miền Bắc - HN,TikTok Shop,JN02-GiayBupBe-Kem-36,  Trần   Thanh  HÙNG ,2,2,395000,50000,740000,371000,42000,4.9,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1178,02-03-2025,Q1-2025,Kho Cần Thơ,Shopee Mall,JN05-ViCamTay-Do-S,  Huỳnh   Quốc  LAN ,1,1,295000,30000,265000,133000,42000,4.0,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1112,2025-02-17,Q1-2025,Kho Miền Trung - DN,Shopee Mall,JN05-ViCamTay-Do-S,  Võ   Anh  PHÚC ,4,4,295000,50000,1130000,531000,42000,4.8,Đã hủy,Đóng gói chống sốc túi xách
+JUNO04-1010,19/03/2025,Q1-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN05-ViCamTay-Do-S,ĐẶNG  văn   hưng  ,4,4,295000,30000,1150000,531000,28000,4.6,Hoàn trả,Giao hàng liên tỉnh qua đối tác
+JUNO04-1160,2025-12-28,Q4-2025,Kho Miền Bắc - HN,Website Juno.vn,JN01-GiayCaoGot-Den-37, đỗ   THỊ  Hưng ,1,1,495000,50000,445000,238000,42000,4.9,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1130,13/07/2025,Q3-2025,Kho Miền Bắc - HN,TikTok Shop,JN02-GiayBupBe-Kem-36,  HUỲNH ĐỨC   LONG ,3,3,395000,0,1185000,557000,42000,4.6,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1202,07/08/2025,Q3-2025,Kho Miền Trung - DN,Website Juno.vn,JN02-GiayBupBe-Kem-36, đặng   QUỐC  Tùng ,1,1,395000,0,395000,186000,28000,4.8,hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1046,26/03/2025,Q1-2025,Kho Miền Trung - DN,Website Juno.vn,JN02-GiayBupBe-Kem-36, nguyễn   BẢO  Sơn ,2,2,395000,50000,740000,371000,28000,4.4,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1092,04-11-2025,Q2-2025,Kho Miền Bắc - HN,Shopee Mall,JN02-GiayBupBe-Kem-36,  Lý   Thanh  LINH ,2,-2,395000,0,0,0,0,3.8,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1359,2025-04-11,Q2-2025,Kho Tổng TP.HCM,Shopee Mall,JN04-SandalDeBanhMi-Trang-38, huỳnh   THỊ  Mai ,1,1,445000,30000,415000,218000,28000,4.3,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1208,09/11/2025,Q4-2025,Kho Cần Thơ,TikTok Shop,JN01-GiayCaoGot-Den-37, phan   ĐỨC  An ,3,3,495000,30000,1455000,713000,22000,3.8,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1036,06/12/2025,Q4-2025,Kho Miền Bắc - HN,TikTok Shop,JN02-GiayBupBe-Kem-36,  PHAN ĐỨC   GIANG ,2,2,395000,30000,760000,371000,42000,3.9,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1001,2025-12-11,Q4-2025,Kho Tổng TP.HCM,Shopee Mall,JN04-SandalDeBanhMi-Trang-38, nguyễn   GIA  Tùng ,1,1,445000,0,445000,218000,42000,3.9,Đã hủy,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1172,10-27-2025,Q4-2025,Kho Cần Thơ,Website Juno.vn,JN03-TuiXachCongSo-Nau-M,  Dương   Thanh  DŨNG ,3,3,695000,0,2085000,959000,22000,4.1,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1236,2025-04-03,Q2-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN02-GiayBupBe-Kem-36,  ĐẶNG PHƯƠNG   HÙNG ,2,2,395000,0,790000,371000,35000,4.1,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1262,2025-12-12,Q4-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN01-GiayCaoGot-Den-37,PHẠM  bảo   long  ,1,1,495000,0,495000,238000,35000,5.0,Đã hủy,Giao hàng liên tỉnh qua đối tác
+JUNO04-1224,2025-04-17,Q2-2025,Kho Tổng TP.HCM,TikTok Shop,JN04-SandalDeBanhMi-Trang-38,HUỲNH  bảo   bình  ,3,3,445000,0,1335000,654000,28000,4.2,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1211,16/03/2025,Q1-2025,Kho Miền Trung - DN,Shopee Mall,JN02-GiayBupBe-Kem-36, huỳnh   VĂN  Hà ,4,4,395000,0,1580000,743000,42000,4.5,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1181,02-05-2025,Q1-2025,Kho Cần Thơ,Shopee Mall,JN03-TuiXachCongSo-Nau-M,  Ngô   Bảo  HƯNG ,3,3,695000,30000,2055000,959000,22000,4.6,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1141,09/11/2025,Q4-2025,Kho Miền Bắc - HN,TikTok Shop,JN04-SandalDeBanhMi-Trang-38,  LÝ MINH   GIANG ,3,3,445000,0,1335000,654000,28000,4.7,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1253,09-22-2025,Q3-2025,Kho Tổng TP.HCM,TikTok Shop,JN03-TuiXachCongSo-Nau-M,  LÊ QUỐC   MAI ,1,1,695000,0,695000,320000,28000,4.9,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1176,2025-10-25,Q4-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN03-TuiXachCongSo-Nau-M,  Đặng   Khánh  HƯNG ,2,2,695000,0,1390000,639000,28000,4.8,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1371,11/11/2025,Q4-2025,Kho Cần Thơ,Shopee Mall,JN01-GiayCaoGot-Den-37,  Trần   Bảo  KHOA ,2,2,495000,0,990000,475000,22000,5.0,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1250,26/01/2025,Q1-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN03-TuiXachCongSo-Nau-M,LÝ  văn   tùng  ,4,4,695000,50000,2730000,1279000,42000,4.6,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1260,2025-04-19,Q2-2025,Kho Cần Thơ,Website Juno.vn,JN02-GiayBupBe-Kem-36, hoàng   MINH  Hưng ,4,4,395000,30000,1550000,743000,22000,4.6,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1263,07-20-2025,Q3-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,  Phan   Gia  LONG ,3,3,445000,50000,1285000,654000,35000,4.5,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1230,2025-02-03,Q1-2025,Kho Tổng TP.HCM,TikTok Shop,JN01-GiayCaoGot-Den-37,  LÝ HOÀNG   HUYỀN ,1,1,495000,50000,445000,238000,28000,4.9,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1081,14/07/2025,Q3-2025,Kho Tổng TP.HCM,TikTok Shop,JN05-ViCamTay-Do-S,ĐẶNG  phương   trang  ,3,3,295000,30000,855000,398000,28000,4.5,Hoàn trả,Đóng gói chống sốc túi xách
+JUNO04-1352,2025-01-20,Q1-2025,Kho Miền Bắc - HN,Shopee Mall,JN04-SandalDeBanhMi-Trang-38, vũ   HOÀNG  Nam ,3,3,445000,50000,1285000,654000,28000,3.8,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1173,2025-08-09,Q3-2025,Kho Cần Thơ,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38, ngô   ANH  Ngân ,3,3,445000,0,1335000,654000,22000,4.3,Đã hủy,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1247,03-03-2025,Q1-2025,Kho Cần Thơ,Shopee Mall,JN05-ViCamTay-Do-S,  TRẦN KHÁNH   SƠN ,4,4,295000,0,1180000,531000,42000,4.5,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1071,02-25-2025,Q1-2025,Kho Cần Thơ,TikTok Shop,JN03-TuiXachCongSo-Nau-M,  HUỲNH ĐỨC   LONG ,1,1,695000,0,695000,320000,28000,4.2,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1030,06-10-2025,Q2-2025,Kho Miền Trung - DN,TikTok Shop,JN03-TuiXachCongSo-Nau-M, huỳnh   GIA  Giang ,4,4,695000,30000,2750000,1279000,35000,4.9,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1152,12-08-2025,Q4-2025,Kho Miền Trung - DN,Shopee Mall,JN04-SandalDeBanhMi-Trang-38,  Nguyễn   Gia  LINH ,2,2,445000,50000,840000,436000,42000,4.3,Đã hủy,Đóng gói chống sốc túi xách
+JUNO04-1320,2025-07-06,Q3-2025,Kho Miền Bắc - HN,Shopee Mall,JN04-SandalDeBanhMi-Trang-38,  LÝ QUỐC   SƠN ,4,4,445000,0,1780000,872000,22000,4.9,Đã hủy,Giao hàng liên tỉnh qua đối tác
+JUNO04-1052,07-11-2025,Q3-2025,Kho Cần Thơ,Shopee Mall,JN01-GiayCaoGot-Den-37,LÊ  thu   tùng  ,1,1,495000,0,495000,238000,35000,4.7,hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1047,02-06-2025,Q1-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,  Dương   Ngọc  GIANG ,2,2,445000,30000,860000,436000,35000,5.0,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1238,12-25-2025,Q4-2025,Kho Miền Bắc - HN,Shopee Mall,JN01-GiayCaoGot-Den-37,  Lý   Quốc  BÌNH ,3,3,495000,0,1485000,713000,22000,4.6,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1244,2025-07-26,Q3-2025,Kho Miền Trung - DN,Shopee Mall,JN01-GiayCaoGot-Den-37,  Võ   Minh  VY ,2,2,495000,30000,960000,475000,22000,4.2,Hoàn trả,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1140,03-24-2025,Q1-2025,Kho Tổng TP.HCM,TikTok Shop,JN05-ViCamTay-Do-S,TRẦN  thanh   châu  ,1,1,295000,50000,245000,133000,22000,4.3,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1272,04-12-2025,Q2-2025,Kho Cần Thơ,Website Juno.vn,JN02-GiayBupBe-Kem-36,  NGÔ KHÁNH   LINH ,2,2,395000,0,790000,371000,35000,4.4,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1155,2025-12-14,Q4-2025,Kho Miền Trung - DN,TikTok Shop,JN01-GiayCaoGot-Den-37,ĐỖ  minh   trang  ,1,1,495000,0,495000,238000,35000,4.7,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1129,03-23-2025,Q1-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,  PHẠM THU   HƯNG ,2,2,445000,0,890000,436000,35000,4.5,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1068,2025-01-19,Q1-2025,Kho Miền Trung - DN,TikTok Shop,JN05-ViCamTay-Do-S,  Đặng   Đức  DŨNG ,3,3,295000,30000,855000,398000,35000,4.7,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1341,23/05/2025,Q2-2025,Kho Cần Thơ,TikTok Shop,JN05-ViCamTay-Do-S,  VÕ NGỌC   PHÚC ,2,2,295000,30000,560000,266000,28000,4.0,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1232,07-27-2025,Q3-2025,Kho Miền Bắc - HN,Website Juno.vn,JN02-GiayBupBe-Kem-36,VŨ  quốc   châu  ,2,2,395000,0,790000,371000,42000,4.5,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1225,02/03/2025,Q1-2025,Kho Miền Trung - DN,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38, ngô   THU  Hùng ,4,4,445000,0,1780000,872000,22000,4.4,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1246,08-11-2025,Q3-2025,Kho Cần Thơ,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38,BÙI  hải   thảo  ,1,1,445000,30000,415000,218000,22000,5.0,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1305,03-02-2025,Q1-2025,Kho Tổng TP.HCM,Website Juno.vn,JN03-TuiXachCongSo-Nau-M,HUỲNH  thu   nam  ,3,3,695000,50000,2035000,959000,28000,3.8,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1115,03-07-2025,Q1-2025,Kho Miền Trung - DN,Shopee Mall,JN02-GiayBupBe-Kem-36,  VÕ ĐỨC   THẢO ,4,4,395000,30000,1550000,743000,35000,4.2,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1302,2025-06-17,Q2-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN05-ViCamTay-Do-S, huỳnh   GIA  Khoa ,1,1,295000,0,295000,133000,35000,3.9,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1058,11-06-2025,Q4-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,  VÕ QUỐC   LONG ,4,4,445000,30000,1750000,872000,28000,4.3,hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1016,24/02/2025,Q1-2025,Kho Miền Bắc - HN,Shopee Mall,JN02-GiayBupBe-Kem-36,  HUỲNH KHÁNH   TUẤN ,4,4,395000,50000,1530000,743000,35000,4.2,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1325,2025-09-27,Q3-2025,Kho Miền Trung - DN,Shopee Mall,JN05-ViCamTay-Do-S,LÝ  thu   dũng  ,3,3,295000,0,885000,398000,35000,4.3,Đã hủy,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1204,27/12/2025,Q4-2025,Kho Tổng TP.HCM,Shopee Mall,JN01-GiayCaoGot-Den-37,TRẦN  ngọc   an  ,4,4,495000,50000,1930000,950000,35000,4.8,Hoàn trả,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1217,2025-10-08,Q4-2025,Kho Cần Thơ,TikTok Shop,JN03-TuiXachCongSo-Nau-M, hồ   ĐỨC  Phúc ,2,2,695000,50000,1340000,639000,35000,4.2,Hoàn trả,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1189,2025-09-16,Q3-2025,Kho Tổng TP.HCM,Shopee Mall,JN05-ViCamTay-Do-S,VŨ  đức   sơn  ,3,3,295000,0,885000,398000,22000,3.9,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1307,2025-02-27,Q1-2025,Kho Tổng TP.HCM,Shopee Mall,JN04-SandalDeBanhMi-Trang-38,  ĐẶNG VĂN   GIANG ,4,4,445000,50000,1730000,872000,42000,5.0,Hoàn trả,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1218,2025-05-14,Q2-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN02-GiayBupBe-Kem-36,  Phạm   Thanh  TÙNG ,1,1,395000,0,395000,186000,42000,4.0,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1191,03/03/2025,Q1-2025,Kho Miền Bắc - HN,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38,  Phạm   Thị  HƯNG ,4,4,445000,0,1780000,872000,22000,4.8,Hoàn trả,Kiểm kê định kỳ cuối ca
+JUNO04-1197,16/09/2025,Q3-2025,Kho Miền Trung - DN,Website Juno.vn,JN05-ViCamTay-Do-S, đặng   THỊ  Thảo ,4,4,295000,0,1180000,531000,28000,4.5,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1153,10/01/2025,Q1-2025,Kho Cần Thơ,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38, vũ   PHƯƠNG  Vy ,2,2,445000,50000,840000,436000,28000,4.6,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1158,10-26-2025,Q4-2025,Kho Cần Thơ,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,  NGUYỄN THỊ   TUẤN ,3,3,445000,50000,1285000,654000,35000,4.4,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1372,11/03/2025,Q1-2025,Kho Tổng TP.HCM,TikTok Shop,JN03-TuiXachCongSo-Nau-M,  PHAN THỊ   HUYỀN ,1,1,695000,30000,665000,320000,42000,4.6,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1145,09/07/2025,Q3-2025,Kho Miền Bắc - HN,Website Juno.vn,JN05-ViCamTay-Do-S,VŨ  quốc   hùng  ,3,3,295000,0,885000,398000,28000,4.5,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1052,07-11-2025,Q3-2025,Kho Cần Thơ,Shopee Mall,JN01-GiayCaoGot-Den-37,LÊ  thu   tùng  ,1,1,495000,0,495000,238000,35000,4.7,hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1032,01-02-2025,Q1-2025,Kho Cần Thơ,Cửa hàng Juno,JN01-GiayCaoGot-Den-37, lê   PHƯƠNG  Thảo ,1,1,495000,0,495000,238000,42000,4.3,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1354,08-11-2025,Q3-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN05-ViCamTay-Do-S,  Ngô   Ngọc  BÌNH ,2,2,295000,0,590000,266000,35000,3.8,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1261,2025-08-19,Q3-2025,Kho Cần Thơ,TikTok Shop,JN01-GiayCaoGot-Den-37, lý   HẢI  Hưng ,1,1,495000,0,495000,238000,28000,4.3,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1319,12-14-2025,Q4-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,  BÙI HẢI   HUYỀN ,3,3,445000,30000,1305000,654000,35000,4.0,Đã hủy,Kiểm kê định kỳ cuối ca
+JUNO04-1020,06-18-2025,Q2-2025,Kho Tổng TP.HCM,Website Juno.vn,JN01-GiayCaoGot-Den-37,  Hồ   Ngọc  CHÂU ,1,1,495000,0,495000,238000,42000,4.9,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1021,01-23-2025,Q1-2025,Kho Miền Trung - DN,Website Juno.vn,JN05-ViCamTay-Do-S,  ĐỖ KHÁNH   YẾN ,4,4,295000,30000,1150000,531000,22000,4.6,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1317,2025-08-07,Q3-2025,Kho Cần Thơ,TikTok Shop,JN03-TuiXachCongSo-Nau-M,  ĐỖ THU   PHÚC ,4,4,695000,0,2780000,1279000,28000,4.4,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1255,08-06-2025,Q3-2025,Kho Miền Trung - DN,Website Juno.vn,JN02-GiayBupBe-Kem-36,  Vũ   Thanh  MAI ,3,3,395000,0,1185000,557000,42000,4.9,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1057,2025-10-02,Q4-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN05-ViCamTay-Do-S,PHẠM  thanh   ngân  ,2,2,295000,30000,560000,266000,28000,4.4,Đã hủy,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1216,11/05/2025,Q2-2025,Kho Cần Thơ,Shopee Mall,JN01-GiayCaoGot-Den-37,  Lê   Gia  TÙNG ,3,3,495000,50000,1435000,713000,35000,4.4,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1120,2025-02-08,Q1-2025,Kho Cần Thơ,TikTok Shop,JN02-GiayBupBe-Kem-36,PHẠM  thanh   sơn  ,3,3,395000,30000,1155000,557000,42000,4.1,hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1184,27/01/2025,Q1-2025,Kho Cần Thơ,Shopee Mall,JN02-GiayBupBe-Kem-36,  HUỲNH GIA   THẢO ,3,3,395000,0,1185000,557000,35000,4.0,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1334,06-17-2025,Q2-2025,Kho Miền Trung - DN,Website Juno.vn,JN01-GiayCaoGot-Den-37, phan   BẢO  Hưng ,2,2,495000,0,990000,475000,22000,4.0,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1127,2025-06-22,Q2-2025,Kho Cần Thơ,TikTok Shop,JN03-TuiXachCongSo-Nau-M, võ   ANH  Linh ,3,3,695000,30000,2055000,959000,28000,4.3,Hoàn trả,Đóng gói chống sốc túi xách
+JUNO04-1061,09-16-2025,Q3-2025,Kho Miền Trung - DN,Shopee Mall,JN05-ViCamTay-Do-S,HỒ  minh   long  ,2,2,295000,30000,560000,266000,42000,4.7,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1345,06-17-2025,Q2-2025,Kho Miền Trung - DN,TikTok Shop,JN05-ViCamTay-Do-S,  HUỲNH NGỌC   HUYỀN ,1,1,295000,30000,265000,133000,22000,4.5,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1073,16/08/2025,Q3-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN01-GiayCaoGot-Den-37,BÙI  anh   vy  ,2,2,495000,0,990000,475000,28000,4.3,hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1379,2025-10-15,Q4-2025,Kho Cần Thơ,TikTok Shop,JN01-GiayCaoGot-Den-37,LÊ  minh   quân  ,3,3,495000,30000,1455000,713000,35000,3.9,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1349,09-20-2025,Q3-2025,Kho Miền Trung - DN,TikTok Shop,JN01-GiayCaoGot-Den-37,  ĐẶNG GIA   TRANG ,4,4,495000,0,1980000,950000,28000,4.1,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1104,2025-02-05,Q1-2025,Kho Tổng TP.HCM,Shopee Mall,JN01-GiayCaoGot-Den-37,  Lê   Khánh  AN ,1,1,495000,30000,465000,238000,42000,4.2,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1294,22/02/2025,Q1-2025,Kho Miền Bắc - HN,Website Juno.vn,JN02-GiayBupBe-Kem-36,  Vũ   Đức  PHÚC ,1,1,395000,50000,345000,186000,28000,3.9,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1367,08/09/2025,Q3-2025,Kho Cần Thơ,Shopee Mall,JN01-GiayCaoGot-Den-37,  BÙI VĂN   BÌNH ,2,2,495000,0,990000,475000,35000,4.2,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1293,10/03/2025,Q1-2025,Kho Miền Bắc - HN,Shopee Mall,JN03-TuiXachCongSo-Nau-M, huỳnh   PHƯƠNG  Dũng ,1,1,695000,50000,645000,320000,42000,4.4,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1048,22/08/2025,Q3-2025,Kho Tổng TP.HCM,TikTok Shop,JN03-TuiXachCongSo-Nau-M,  Bùi   Khánh  LONG ,4,4,695000,0,2780000,1279000,28000,4.4,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1107,2025-06-02,Q2-2025,Kho Miền Trung - DN,TikTok Shop,JN01-GiayCaoGot-Den-37,  Dương   Phương  NGÂN ,4,4,495000,30000,1950000,950000,42000,4.7,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1326,06-03-2025,Q2-2025,Kho Cần Thơ,Cửa hàng Juno,JN01-GiayCaoGot-Den-37,HOÀNG  minh   châu  ,4,4,495000,50000,1930000,950000,22000,4.7,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1243,2025-01-03,Q1-2025,Kho Tổng TP.HCM,Website Juno.vn,JN01-GiayCaoGot-Den-37,  Dương   Quốc  TÙNG ,3,3,495000,0,1485000,713000,28000,4.0,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1374,04/11/2025,Q4-2025,Kho Miền Bắc - HN,Shopee Mall,JN05-ViCamTay-Do-S, trần   KHÁNH  Quân ,1,1,295000,30000,265000,133000,35000,5.0,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1044,20/10/2025,Q4-2025,Kho Cần Thơ,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,  VÕ THANH   HÀ ,4,4,445000,50000,1730000,872000,35000,3.9,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1240,13/01/2025,Q1-2025,Kho Miền Bắc - HN,Shopee Mall,JN05-ViCamTay-Do-S,HOÀNG  văn   tuấn  ,4,4,295000,50000,1130000,531000,35000,4.4,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1311,2025-07-11,Q3-2025,Kho Tổng TP.HCM,Website Juno.vn,JN05-ViCamTay-Do-S, ngô   THANH  Long ,1,1,295000,0,295000,133000,28000,3.9,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1006,18/01/2025,Q1-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN05-ViCamTay-Do-S,VŨ  hoàng   linh  ,1,1,295000,0,295000,133000,35000,3.9,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1180,2025-02-22,Q1-2025,Kho Tổng TP.HCM,TikTok Shop,JN04-SandalDeBanhMi-Trang-38,NGUYỄN  khánh   hà  ,4,4,445000,30000,1750000,872000,22000,4.8,Hoàn trả,Giao hàng liên tỉnh qua đối tác
+JUNO04-1108,03/05/2025,Q2-2025,Kho Miền Bắc - HN,Website Juno.vn,JN03-TuiXachCongSo-Nau-M,  HỒ MINH   TUẤN ,3,3,695000,0,2085000,959000,42000,3.8,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1279,2025-01-20,Q1-2025,Kho Miền Bắc - HN,Website Juno.vn,JN02-GiayBupBe-Kem-36,  Đặng   Ngọc  SƠN ,1,1,395000,50000,345000,186000,28000,4.0,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1375,23/05/2025,Q2-2025,Kho Tổng TP.HCM,Shopee Mall,JN03-TuiXachCongSo-Nau-M,  Bùi   Quốc  GIANG ,4,4,695000,0,2780000,1279000,35000,4.1,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1134,2025-12-14,Q4-2025,Kho Miền Bắc - HN,TikTok Shop,JN03-TuiXachCongSo-Nau-M, lê   VĂN  Giang ,4,4,695000,30000,2750000,1279000,28000,4.9,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1315,2025-03-08,Q1-2025,Kho Tổng TP.HCM,Shopee Mall,JN03-TuiXachCongSo-Nau-M,ĐỖ  quốc   mai  ,4,4,695000,0,2780000,1279000,42000,4.9,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1329,2025-12-23,Q4-2025,Kho Cần Thơ,Cửa hàng Juno,JN05-ViCamTay-Do-S, vũ   VĂN  Lan ,4,4,295000,0,1180000,531000,35000,3.8,hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1380,2025-10-22,Q4-2025,Kho Tổng TP.HCM,TikTok Shop,JN03-TuiXachCongSo-Nau-M,  Hồ   Phương  MAI ,4,4,695000,0,2780000,1279000,22000,4.2,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1002,2025-11-23,Q4-2025,Kho Miền Trung - DN,Shopee Mall,JN01-GiayCaoGot-Den-37,  ĐẶNG BẢO   SƠN ,4,4,495000,50000,1930000,950000,22000,4.1,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1168,11-12-2025,Q4-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN05-ViCamTay-Do-S, bùi   PHƯƠNG  Lan ,2,2,295000,30000,560000,266000,22000,4.5,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1339,2025-05-03,Q2-2025,Kho Cần Thơ,TikTok Shop,JN05-ViCamTay-Do-S,  HUỲNH ANH   YẾN ,3,3,295000,50000,835000,398000,22000,4.8,Hoàn trả,Đóng gói chống sốc túi xách
+JUNO04-1237,10-20-2025,Q4-2025,Kho Miền Trung - DN,TikTok Shop,JN05-ViCamTay-Do-S,NGUYỄN  đức   mai  ,4,4,295000,0,1180000,531000,28000,4.3,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1303,2025-07-17,Q3-2025,Kho Cần Thơ,Website Juno.vn,JN01-GiayCaoGot-Den-37,VÕ  minh   giang  ,1,1,495000,50000,445000,238000,22000,4.8,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1132,04-26-2025,Q2-2025,Kho Miền Trung - DN,TikTok Shop,JN01-GiayCaoGot-Den-37,  ĐỖ THU   DŨNG ,2,2,495000,50000,940000,475000,28000,4.1,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1336,2025-09-08,Q3-2025,Kho Cần Thơ,TikTok Shop,JN01-GiayCaoGot-Den-37, đỗ   GIA  Phúc ,3,3,495000,50000,1435000,713000,35000,4.8,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1079,2025-03-28,Q1-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN03-TuiXachCongSo-Nau-M,  Đặng   Ngọc  BÌNH ,4,4,695000,0,2780000,1279000,22000,4.4,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1166,2025-10-17,Q4-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN01-GiayCaoGot-Den-37,  HOÀNG NGỌC   GIANG ,3,3,495000,30000,1455000,713000,28000,3.9,Hoàn trả,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1353,03/04/2025,Q2-2025,Kho Cần Thơ,Cửa hàng Juno,JN02-GiayBupBe-Kem-36,  Ngô   Đức  TÙNG ,4,4,395000,50000,1530000,743000,28000,4.2,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1070,2025-01-02,Q1-2025,Kho Tổng TP.HCM,TikTok Shop,JN03-TuiXachCongSo-Nau-M,  HOÀNG NGỌC   LINH ,4,4,695000,0,2780000,1279000,35000,4.0,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1185,2025-08-03,Q3-2025,Kho Miền Trung - DN,Shopee Mall,JN05-ViCamTay-Do-S,PHAN  phương   giang  ,2,2,295000,50000,540000,266000,42000,4.4,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1215,12/10/2025,Q4-2025,Kho Miền Trung - DN,TikTok Shop,JN02-GiayBupBe-Kem-36,VÕ  thị   bình  ,3,3,395000,30000,1155000,557000,22000,4.3,Hoàn trả,Kiểm kê định kỳ cuối ca
+JUNO04-1313,15/06/2025,Q2-2025,Kho Cần Thơ,TikTok Shop,JN04-SandalDeBanhMi-Trang-38,  Ngô   Phương  TÙNG ,1,1,445000,0,445000,218000,28000,4.7,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1214,21/11/2025,Q4-2025,Kho Cần Thơ,Shopee Mall,JN05-ViCamTay-Do-S, phạm   BẢO  Sơn ,4,4,295000,30000,1150000,531000,28000,4.4,hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1122,20/06/2025,Q2-2025,Kho Tổng TP.HCM,TikTok Shop,JN05-ViCamTay-Do-S,BÙI  đức   khoa  ,1,1,295000,0,295000,133000,35000,4.9,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1350,22/07/2025,Q3-2025,Kho Miền Bắc - HN,Website Juno.vn,JN02-GiayBupBe-Kem-36,  BÙI NGỌC   THẢO ,3,3,395000,50000,1135000,557000,42000,4.7,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1289,01-08-2025,Q1-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,PHAN  đức   long  ,2,2,445000,50000,840000,436000,35000,4.4,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1206,09/09/2025,Q3-2025,Kho Cần Thơ,Shopee Mall,JN04-SandalDeBanhMi-Trang-38,  BÙI GIA   GIANG ,4,4,445000,0,1780000,872000,42000,4.3,Đã hủy,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1151,06/02/2025,Q1-2025,Kho Cần Thơ,Cửa hàng Juno,JN01-GiayCaoGot-Den-37,  Bùi   Quốc  YẾN ,1,1,495000,50000,445000,238000,22000,4.4,Đã hủy,Giao hàng liên tỉnh qua đối tác
+JUNO04-1267,21/11/2025,Q4-2025,Kho Tổng TP.HCM,Website Juno.vn,JN05-ViCamTay-Do-S,  HỒ THANH   LAN ,1,1,295000,0,295000,133000,35000,3.9,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1158,10-26-2025,Q4-2025,Kho Cần Thơ,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,  NGUYỄN THỊ   TUẤN ,3,3,445000,50000,1285000,654000,35000,4.4,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1300,02/07/2025,Q3-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN01-GiayCaoGot-Den-37,VŨ  minh   sơn  ,4,4,495000,0,1980000,950000,22000,4.2,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1268,06/01/2025,Q1-2025,Kho Tổng TP.HCM,TikTok Shop,JN01-GiayCaoGot-Den-37,  Đặng   Ngọc  SƠN ,4,4,495000,30000,1950000,950000,42000,4.9,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1207,09-26-2025,Q3-2025,Kho Miền Bắc - HN,Website Juno.vn,JN01-GiayCaoGot-Den-37,  NGUYỄN THANH   NGÂN ,3,3,495000,50000,1435000,713000,35000,5.0,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1019,20/07/2025,Q3-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN02-GiayBupBe-Kem-36,  Hoàng   Thanh  LINH ,4,4,395000,0,1580000,743000,35000,4.2,Đã hủy,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1066,13/04/2025,Q2-2025,Kho Miền Bắc - HN,Shopee Mall,JN02-GiayBupBe-Kem-36,DƯƠNG  văn   phúc  ,2,2,395000,30000,760000,371000,42000,4.7,hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1043,22/05/2025,Q2-2025,Kho Miền Bắc - HN,Website Juno.vn,JN05-ViCamTay-Do-S, bùi   ĐỨC  Phúc ,4,4,295000,50000,1130000,531000,28000,4.6,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1355,14/10/2025,Q4-2025,Kho Cần Thơ,Cửa hàng Juno,JN01-GiayCaoGot-Den-37,  Phan   Thanh  SƠN ,4,4,495000,0,1980000,950000,42000,4.4,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1101,03-19-2025,Q1-2025,Kho Miền Bắc - HN,TikTok Shop,JN01-GiayCaoGot-Den-37,DƯƠNG  quốc   hưng  ,3,3,495000,0,1485000,713000,42000,4.3,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1275,2025-02-16,Q1-2025,Kho Tổng TP.HCM,Shopee Mall,JN01-GiayCaoGot-Den-37, lý   ANH  Tùng ,1,1,495000,50000,445000,238000,28000,3.8,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1330,01-11-2025,Q1-2025,Kho Miền Trung - DN,TikTok Shop,JN05-ViCamTay-Do-S,VÕ  hoàng   giang  ,3,3,295000,0,885000,398000,42000,4.3,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1055,09-20-2025,Q3-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN02-GiayBupBe-Kem-36,  VÕ ANH   SƠN ,4,4,395000,50000,1530000,743000,22000,4.5,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1296,04/01/2025,Q1-2025,Kho Cần Thơ,TikTok Shop,JN02-GiayBupBe-Kem-36, lê   HẢI  Phúc ,2,2,395000,50000,740000,371000,22000,4.8,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1314,2025-05-19,Q2-2025,Kho Tổng TP.HCM,Website Juno.vn,JN03-TuiXachCongSo-Nau-M,  HUỲNH QUỐC   LONG ,2,2,695000,0,1390000,639000,22000,4.5,Đã hủy,Kiểm kê định kỳ cuối ca
+JUNO04-1146,2025-06-19,Q2-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN01-GiayCaoGot-Den-37,  LÊ MINH   QUÂN ,2,2,495000,50000,940000,475000,42000,4.4,hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1163,11-08-2025,Q4-2025,Kho Miền Bắc - HN,TikTok Shop,JN05-ViCamTay-Do-S,  Phạm   Thị  THẢO ,2,2,295000,0,590000,266000,28000,3.8,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1098,06-12-2025,Q2-2025,Kho Miền Trung - DN,TikTok Shop,JN01-GiayCaoGot-Den-37,  NGÔ KHÁNH   HUYỀN ,3,3,495000,0,1485000,713000,35000,4.6,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1026,07/04/2025,Q2-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN05-ViCamTay-Do-S,  VŨ PHƯƠNG   TRANG ,4,4,295000,0,1180000,531000,28000,4.5,Đã hủy,Kiểm kê định kỳ cuối ca
+JUNO04-1050,09-24-2025,Q3-2025,Kho Miền Trung - DN,Website Juno.vn,JN01-GiayCaoGot-Den-37, phạm   VĂN  Ngân ,3,3,495000,30000,1455000,713000,35000,5.0,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1280,12/04/2025,Q2-2025,Kho Cần Thơ,TikTok Shop,JN01-GiayCaoGot-Den-37,  VŨ GIA   SƠN ,4,4,495000,30000,1950000,950000,35000,4.1,Hoàn trả,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1274,09-27-2025,Q3-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN05-ViCamTay-Do-S,  NGUYỄN THỊ   LAN ,1,1,295000,30000,265000,133000,28000,4.7,Hoàn trả,Kiểm kê định kỳ cuối ca
+JUNO04-1106,10-13-2025,Q4-2025,Kho Cần Thơ,Shopee Mall,JN05-ViCamTay-Do-S, huỳnh   ANH  Mai ,1,1,295000,30000,265000,133000,28000,4.0,Hoàn trả,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1231,2025-08-06,Q3-2025,Kho Cần Thơ,TikTok Shop,JN02-GiayBupBe-Kem-36,  Phan   Phương  THẢO ,3,3,395000,0,1185000,557000,22000,4.3,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1083,2025-04-12,Q2-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN01-GiayCaoGot-Den-37,PHẠM  khánh   thảo  ,2,2,495000,0,990000,475000,35000,4.1,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1116,05-05-2025,Q2-2025,Kho Cần Thơ,Cửa hàng Juno,JN03-TuiXachCongSo-Nau-M, bùi   THANH  Trang ,1,1,695000,30000,665000,320000,35000,4.7,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1248,2025-08-08,Q3-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN05-ViCamTay-Do-S, đỗ   VĂN  Bình ,2,2,295000,0,590000,266000,42000,4.1,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1368,2025-08-01,Q3-2025,Kho Miền Trung - DN,Shopee Mall,JN03-TuiXachCongSo-Nau-M, dương   NGỌC  Nam ,2,2,695000,0,1390000,639000,22000,3.9,Đã hủy,Đóng gói chống sốc túi xách
+JUNO04-1041,23/06/2025,Q2-2025,Kho Tổng TP.HCM,Shopee Mall,JN01-GiayCaoGot-Den-37, huỳnh   NGỌC  Dũng ,3,3,495000,50000,1435000,713000,35000,4.7,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1143,05/08/2025,Q3-2025,Kho Tổng TP.HCM,TikTok Shop,JN02-GiayBupBe-Kem-36, võ   ANH  Sơn ,2,2,395000,50000,740000,371000,28000,4.8,Hoàn trả,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1297,2025-07-12,Q3-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN03-TuiXachCongSo-Nau-M,  Nguyễn   Quốc  AN ,4,4,695000,0,2780000,1279000,28000,4.6,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1309,2025-10-25,Q4-2025,Kho Miền Trung - DN,TikTok Shop,JN04-SandalDeBanhMi-Trang-38,TRẦN  gia   trang  ,2,2,445000,30000,860000,436000,22000,4.3,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1183,2025-10-15,Q4-2025,Kho Tổng TP.HCM,Website Juno.vn,JN01-GiayCaoGot-Den-37,  PHẠM ANH   HÀ ,2,2,495000,0,990000,475000,42000,4.2,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1377,2025-11-21,Q4-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN01-GiayCaoGot-Den-37, vũ   THỊ  Tùng ,4,4,495000,30000,1950000,950000,35000,4.3,hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1360,2025-09-28,Q3-2025,Kho Miền Trung - DN,TikTok Shop,JN05-ViCamTay-Do-S,  Vũ   Phương  YẾN ,3,3,295000,0,885000,398000,28000,5.0,hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1203,2025-06-07,Q2-2025,Kho Miền Bắc - HN,Shopee Mall,JN01-GiayCaoGot-Den-37,  NGUYỄN THU   YẾN ,2,2,495000,30000,960000,475000,42000,4.1,Đã hủy,Kiểm kê định kỳ cuối ca
+JUNO04-1075,05-22-2025,Q2-2025,Kho Tổng TP.HCM,Website Juno.vn,JN05-ViCamTay-Do-S,NGUYỄN  anh   bình  ,4,4,295000,0,1180000,531000,22000,4.0,Đã hủy,Đóng gói chống sốc túi xách
+JUNO04-1306,2025-08-26,Q3-2025,Kho Miền Trung - DN,TikTok Shop,JN04-SandalDeBanhMi-Trang-38,  HOÀNG VĂN   AN ,2,2,445000,0,890000,436000,22000,3.9,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1017,2025-10-11,Q4-2025,Kho Cần Thơ,TikTok Shop,JN02-GiayBupBe-Kem-36,DƯƠNG  thanh   hưng  ,2,2,395000,0,790000,371000,22000,4.7,hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1374,04/11/2025,Q4-2025,Kho Miền Bắc - HN,Shopee Mall,JN05-ViCamTay-Do-S, trần   KHÁNH  Quân ,1,1,295000,30000,265000,133000,35000,5.0,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1331,10-19-2025,Q4-2025,Kho Miền Trung - DN,TikTok Shop,JN01-GiayCaoGot-Den-37,  HOÀNG QUỐC   TUẤN ,1,1,495000,0,495000,238000,22000,4.4,Hoàn trả,Giao hàng liên tỉnh qua đối tác
+JUNO04-1078,12-11-2025,Q4-2025,Kho Cần Thơ,Website Juno.vn,JN03-TuiXachCongSo-Nau-M,LÊ  đức   giang  ,3,3,695000,0,2085000,959000,35000,3.9,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1242,05/12/2025,Q4-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN05-ViCamTay-Do-S,PHAN  văn   an  ,3,3,295000,30000,855000,398000,28000,4.8,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1337,17/11/2025,Q4-2025,Kho Miền Trung - DN,Shopee Mall,JN03-TuiXachCongSo-Nau-M,  HỒ ANH   HÙNG ,2,2,695000,30000,1360000,639000,22000,4.1,hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1088,03-16-2025,Q1-2025,Kho Miền Trung - DN,Website Juno.vn,JN03-TuiXachCongSo-Nau-M,  Vũ   Phương  HÙNG ,4,4,695000,0,2780000,1279000,35000,4.0,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1177,2025-12-26,Q4-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN02-GiayBupBe-Kem-36,  DƯƠNG QUỐC   THẢO ,3,3,395000,0,1185000,557000,42000,3.8,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1094,24/07/2025,Q3-2025,Kho Miền Bắc - HN,Shopee Mall,JN04-SandalDeBanhMi-Trang-38,  ĐỖ BẢO   THẢO ,2,2,445000,50000,840000,436000,42000,3.9,hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1284,2025-06-25,Q2-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN05-ViCamTay-Do-S,VÕ  quốc   vy  ,1,1,295000,30000,265000,133000,28000,5.0,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1196,09/12/2025,Q4-2025,Kho Miền Bắc - HN,Shopee Mall,JN01-GiayCaoGot-Den-37,PHAN  hải   hưng  ,1,1,495000,30000,465000,238000,42000,4.8,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1358,06-13-2025,Q2-2025,Kho Cần Thơ,Shopee Mall,JN01-GiayCaoGot-Den-37,  NGÔ BẢO   TÙNG ,1,1,495000,0,495000,238000,22000,4.7,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1333,07-13-2025,Q3-2025,Kho Miền Bắc - HN,TikTok Shop,JN02-GiayBupBe-Kem-36,VÕ  thanh   hà  ,1,0,395000,0,0,0,0,4.6,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1271,04-09-2025,Q2-2025,Kho Miền Bắc - HN,TikTok Shop,JN01-GiayCaoGot-Den-37,  LÝ PHƯƠNG   TÙNG ,4,4,495000,30000,1950000,950000,42000,4.7,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1161,05-09-2025,Q2-2025,Kho Cần Thơ,Website Juno.vn,JN02-GiayBupBe-Kem-36,  Dương   Văn  NGÂN ,4,4,395000,0,1580000,743000,22000,4.0,Đã hủy,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1024,14/08/2025,Q3-2025,Kho Miền Trung - DN,TikTok Shop,JN04-SandalDeBanhMi-Trang-38, lê   BẢO  Ngân ,1,1,445000,30000,415000,218000,35000,4.2,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1040,2025-11-23,Q4-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN03-TuiXachCongSo-Nau-M,  Hoàng   Văn  NAM ,2,2,695000,30000,1360000,639000,35000,4.0,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1265,16/01/2025,Q1-2025,Kho Miền Trung - DN,Website Juno.vn,JN02-GiayBupBe-Kem-36,  HUỲNH HẢI   DŨNG ,1,1,395000,0,395000,186000,28000,4.8,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1119,04/01/2025,Q1-2025,Kho Cần Thơ,Cửa hàng Juno,JN02-GiayBupBe-Kem-36,TRẦN  phương   thảo  ,3,3,395000,30000,1155000,557000,42000,3.9,hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1009,09-14-2025,Q3-2025,Kho Cần Thơ,TikTok Shop,JN01-GiayCaoGot-Den-37,  VŨ MINH   CHÂU ,3,3,495000,50000,1435000,713000,35000,5.0,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1179,2025-08-03,Q3-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN05-ViCamTay-Do-S,NGÔ  đức   khoa  ,3,3,295000,30000,855000,398000,28000,4.3,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1117,10-20-2025,Q4-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN01-GiayCaoGot-Den-37, phạm   THANH  Thảo ,1,1,495000,30000,465000,238000,35000,4.8,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1110,08/11/2025,Q4-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN05-ViCamTay-Do-S,PHẠM  anh   an  ,2,2,295000,30000,560000,266000,22000,4.9,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1170,2025-05-27,Q2-2025,Kho Miền Bắc - HN,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38,  Nguyễn   Phương  GIANG ,1,-1,445000,0,0,0,0,4.2,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1299,02-25-2025,Q1-2025,Kho Miền Trung - DN,Shopee Mall,JN01-GiayCaoGot-Den-37, hoàng   QUỐC  Ngân ,3,3,495000,0,1485000,713000,22000,3.9,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1356,2025-07-08,Q3-2025,Kho Miền Trung - DN,Shopee Mall,JN05-ViCamTay-Do-S,  ĐẶNG THỊ   HÀ ,2,2,295000,0,590000,266000,22000,3.9,Đã hủy,Giao hàng liên tỉnh qua đối tác
+JUNO04-1062,18/09/2025,Q3-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38, dương   GIA  Ngân ,1,1,445000,50000,395000,218000,42000,4.0,Hoàn trả,Đóng gói chống sốc túi xách
+JUNO04-1090,2025-10-25,Q4-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN02-GiayBupBe-Kem-36,  DƯƠNG VĂN   LONG ,3,3,395000,50000,1135000,557000,28000,4.1,Hoàn trả,Đóng gói chống sốc túi xách
+JUNO04-1324,03/10/2025,Q4-2025,Kho Miền Bắc - HN,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38,  Lê   Hoàng  AN ,1,1,445000,30000,415000,218000,42000,3.8,hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1102,2025-12-27,Q4-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN03-TuiXachCongSo-Nau-M,TRẦN  thị   hùng  ,3,3,695000,50000,2035000,959000,42000,3.9,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1099,04-05-2025,Q2-2025,Kho Cần Thơ,Website Juno.vn,JN05-ViCamTay-Do-S,  PHAN ANH   NAM ,4,4,295000,30000,1150000,531000,35000,3.9,hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1064,06-03-2025,Q2-2025,Kho Miền Trung - DN,Website Juno.vn,JN05-ViCamTay-Do-S,NGUYỄN  hoàng   châu  ,3,3,295000,30000,855000,398000,22000,4.1,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1383,05-26-2025,Q2-2025,Kho Miền Bắc - HN,Website Juno.vn,JN05-ViCamTay-Do-S,  ĐẶNG THU   PHÚC ,1,1,295000,50000,245000,133000,42000,4.3,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1033,08/08/2025,Q3-2025,Kho Miền Trung - DN,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38,  Trần   Đức  YẾN ,2,2,445000,50000,840000,436000,35000,4.9,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1025,2025-07-16,Q3-2025,Kho Cần Thơ,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38, ngô   ĐỨC  Khoa ,1,0,445000,0,0,0,0,4.0,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1156,02/06/2025,Q2-2025,Kho Miền Trung - DN,TikTok Shop,JN01-GiayCaoGot-Den-37,  Huỳnh   Thu  HUYỀN ,2,2,495000,50000,940000,475000,28000,4.8,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1162,07/10/2025,Q4-2025,Kho Miền Bắc - HN,TikTok Shop,JN04-SandalDeBanhMi-Trang-38,  Phạm   Gia  SƠN ,1,1,445000,0,445000,218000,35000,4.6,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1154,08-14-2025,Q3-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,  VŨ HẢI   LINH ,1,1,445000,0,445000,218000,42000,4.9,hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1361,09-17-2025,Q3-2025,Kho Cần Thơ,Shopee Mall,JN03-TuiXachCongSo-Nau-M,ĐỖ  anh   long  ,4,4,695000,0,2780000,1279000,35000,4.7,Hoàn trả,Đóng gói chống sốc túi xách
+JUNO04-1051,02-14-2025,Q1-2025,Kho Cần Thơ,Cửa hàng Juno,JN02-GiayBupBe-Kem-36,  Đỗ   Thu  HÀ ,2,2,395000,50000,740000,371000,42000,3.9,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1034,2025-08-17,Q3-2025,Kho Miền Trung - DN,Website Juno.vn,JN01-GiayCaoGot-Den-37,  Hồ   Ngọc  THẢO ,3,3,495000,50000,1435000,713000,22000,4.3,Đã hủy,Đóng gói chống sốc túi xách
+JUNO04-1058,11-06-2025,Q4-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,  VÕ QUỐC   LONG ,4,4,445000,30000,1750000,872000,28000,4.3,hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1148,2025-12-04,Q4-2025,Kho Miền Bắc - HN,Shopee Mall,JN02-GiayBupBe-Kem-36,  Đỗ   Thanh  YẾN ,2,2,395000,0,790000,371000,35000,4.1,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1157,2025-05-21,Q2-2025,Kho Tổng TP.HCM,Shopee Mall,JN03-TuiXachCongSo-Nau-M,  PHẠM VĂN   MAI ,2,2,695000,0,1390000,639000,28000,4.5,hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1080,05-22-2025,Q2-2025,Kho Miền Trung - DN,Shopee Mall,JN03-TuiXachCongSo-Nau-M,  ĐẶNG PHƯƠNG   TUẤN ,2,2,695000,0,1390000,639000,35000,4.9,Đã hủy,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1082,07/06/2025,Q2-2025,Kho Cần Thơ,Website Juno.vn,JN05-ViCamTay-Do-S, đỗ   ĐỨC  Linh ,2,2,295000,30000,560000,266000,28000,5.0,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1222,23/05/2025,Q2-2025,Kho Miền Bắc - HN,TikTok Shop,JN05-ViCamTay-Do-S,  Lê   Minh  NGÂN ,3,3,295000,0,885000,398000,35000,4.2,hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1003,2025-11-13,Q4-2025,Kho Miền Trung - DN,Shopee Mall,JN05-ViCamTay-Do-S, phạm   THỊ  Vy ,3,3,295000,50000,835000,398000,28000,4.1,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1171,2025-08-11,Q3-2025,Kho Miền Bắc - HN,Shopee Mall,JN05-ViCamTay-Do-S, vũ   NGỌC  Linh ,3,3,295000,50000,835000,398000,42000,4.1,Hoàn trả,Kiểm kê định kỳ cuối ca
+JUNO04-1209,02/10/2025,Q4-2025,Kho Miền Trung - DN,Shopee Mall,JN02-GiayBupBe-Kem-36,ĐỖ  thanh   long  ,2,2,395000,30000,760000,371000,35000,4.7,Đã hủy,Giao hàng liên tỉnh qua đối tác
+JUNO04-1270,01-26-2025,Q1-2025,Kho Cần Thơ,Website Juno.vn,JN02-GiayBupBe-Kem-36,  Huỳnh   Bảo  CHÂU ,2,2,395000,50000,740000,371000,28000,4.2,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1219,02/11/2025,Q4-2025,Kho Miền Bắc - HN,Website Juno.vn,JN03-TuiXachCongSo-Nau-M,BÙI  phương   dũng  ,3,3,695000,30000,2055000,959000,22000,4.8,hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1322,01-07-2025,Q1-2025,Kho Tổng TP.HCM,TikTok Shop,JN02-GiayBupBe-Kem-36,HOÀNG  hải   tuấn  ,2,2,395000,30000,760000,371000,35000,4.7,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1213,2025-11-16,Q4-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN01-GiayCaoGot-Den-37,PHẠM  gia   sơn  ,4,4,495000,0,1980000,950000,22000,4.6,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1332,15/10/2025,Q4-2025,Kho Miền Bắc - HN,Website Juno.vn,JN02-GiayBupBe-Kem-36,TRẦN  phương   quân  ,1,1,395000,0,395000,186000,42000,4.3,Hoàn trả,Đóng gói chống sốc túi xách
+JUNO04-1139,2025-04-04,Q2-2025,Kho Miền Trung - DN,TikTok Shop,JN03-TuiXachCongSo-Nau-M,HỒ  quốc   sơn  ,4,4,695000,0,2780000,1279000,42000,4.9,hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1035,11-09-2025,Q4-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,  Trần   Minh  GIANG ,1,1,445000,0,445000,218000,22000,4.7,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1192,08-10-2025,Q3-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN05-ViCamTay-Do-S,  Phạm   Hoàng  NGÂN ,3,3,295000,0,885000,398000,42000,4.6,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1097,2025-12-25,Q4-2025,Kho Miền Bắc - HN,Shopee Mall,JN03-TuiXachCongSo-Nau-M,  VŨ GIA   NGÂN ,2,2,695000,30000,1360000,639000,35000,4.7,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1335,2025-11-06,Q4-2025,Kho Tổng TP.HCM,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38,HỒ  anh   vy  ,2,2,445000,50000,840000,436000,22000,4.7,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1221,24/01/2025,Q1-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN03-TuiXachCongSo-Nau-M,LÊ  bảo   mai  ,4,4,695000,30000,2750000,1279000,28000,4.6,hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1200,10-01-2025,Q4-2025,Kho Cần Thơ,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,  BÙI PHƯƠNG   LONG ,3,3,445000,30000,1305000,654000,42000,4.2,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1175,08-14-2025,Q3-2025,Kho Tổng TP.HCM,Shopee Mall,JN01-GiayCaoGot-Den-37,  Ngô   Thị  HÀ ,2,2,495000,30000,960000,475000,22000,4.7,hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1109,07-12-2025,Q3-2025,Kho Tổng TP.HCM,Shopee Mall,JN03-TuiXachCongSo-Nau-M,  Huỳnh   Bảo  CHÂU ,4,4,695000,30000,2750000,1279000,42000,4.7,hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1327,21/08/2025,Q3-2025,Kho Cần Thơ,Shopee Mall,JN01-GiayCaoGot-Den-37,BÙI  quốc   quân  ,2,2,495000,50000,940000,475000,35000,3.8,Hoàn trả,Đóng gói chống sốc túi xách
+JUNO04-1381,2025-03-08,Q1-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN05-ViCamTay-Do-S,  BÙI QUỐC   NAM ,2,2,295000,0,590000,266000,22000,4.7,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1077,2025-06-23,Q2-2025,Kho Cần Thơ,Cửa hàng Juno,JN01-GiayCaoGot-Den-37,  TRẦN HOÀNG   KHOA ,4,4,495000,0,1980000,950000,35000,4.9,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1096,16/05/2025,Q2-2025,Kho Miền Trung - DN,Shopee Mall,JN03-TuiXachCongSo-Nau-M,DƯƠNG  gia   ngân  ,3,3,695000,0,2085000,959000,28000,4.0,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1376,2025-11-08,Q4-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN03-TuiXachCongSo-Nau-M,  VÕ THU   LINH ,2,2,695000,0,1390000,639000,42000,4.8,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1182,08-24-2025,Q3-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN03-TuiXachCongSo-Nau-M, đỗ   ĐỨC  Vy ,3,3,695000,30000,2055000,959000,28000,4.9,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1014,01-02-2025,Q1-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN01-GiayCaoGot-Den-37, trần   PHƯƠNG  Trang ,1,1,495000,0,495000,238000,35000,4.2,hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1286,01/02/2025,Q1-2025,Kho Miền Bắc - HN,Shopee Mall,JN05-ViCamTay-Do-S,LÝ  đức   dũng  ,4,4,295000,0,1180000,531000,28000,4.5,hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1186,23/01/2025,Q1-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN05-ViCamTay-Do-S,NGÔ  đức   mai  ,4,4,295000,0,1180000,531000,35000,4.8,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1005,2025-02-13,Q1-2025,Kho Miền Bắc - HN,TikTok Shop,JN01-GiayCaoGot-Den-37,  Đặng   Khánh  HƯNG ,4,4,495000,50000,1930000,950000,22000,4.0,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1348,10/04/2025,Q2-2025,Kho Miền Bắc - HN,Website Juno.vn,JN01-GiayCaoGot-Den-37,  LÊ ĐỨC   TÙNG ,3,3,495000,0,1485000,713000,22000,4.7,Đã hủy,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1105,2025-07-08,Q3-2025,Kho Tổng TP.HCM,TikTok Shop,JN03-TuiXachCongSo-Nau-M,HỒ  phương   sơn  ,3,3,695000,30000,2055000,959000,22000,3.9,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1201,2025-01-13,Q1-2025,Kho Miền Bắc - HN,Website Juno.vn,JN02-GiayBupBe-Kem-36, phạm   GIA  Long ,4,4,395000,0,1580000,743000,28000,4.4,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1126,2025-03-27,Q1-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN01-GiayCaoGot-Den-37, hồ   THU  Bình ,2,2,495000,0,990000,475000,22000,4.2,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1345,06-17-2025,Q2-2025,Kho Miền Trung - DN,TikTok Shop,JN05-ViCamTay-Do-S,  HUỲNH NGỌC   HUYỀN ,1,1,295000,30000,265000,133000,22000,4.5,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1316,03/09/2025,Q3-2025,Kho Miền Trung - DN,Website Juno.vn,JN05-ViCamTay-Do-S,  VÕ GIA   QUÂN ,3,3,295000,0,885000,398000,35000,4.0,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1167,02/10/2025,Q4-2025,Kho Tổng TP.HCM,Website Juno.vn,JN03-TuiXachCongSo-Nau-M, ngô   QUỐC  Tuấn ,2,2,695000,0,1390000,639000,42000,4.3,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1056,07/07/2025,Q3-2025,Kho Miền Bắc - HN,Shopee Mall,JN05-ViCamTay-Do-S,  ĐỖ KHÁNH   CHÂU ,4,4,295000,50000,1130000,531000,22000,4.6,Đã hủy,Đóng gói chống sốc túi xách
+JUNO04-1301,06-28-2025,Q2-2025,Kho Tổng TP.HCM,Website Juno.vn,JN02-GiayBupBe-Kem-36,  Dương   Gia  HƯNG ,2,2,395000,30000,760000,371000,28000,4.1,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1067,04-28-2025,Q2-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN03-TuiXachCongSo-Nau-M, đỗ   KHÁNH  Linh ,2,2,695000,0,1390000,639000,22000,4.9,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1136,04-01-2025,Q2-2025,Kho Miền Trung - DN,TikTok Shop,JN05-ViCamTay-Do-S,  PHAN THANH   LINH ,4,4,295000,50000,1130000,531000,28000,3.8,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1004,13/01/2025,Q1-2025,Kho Cần Thơ,TikTok Shop,JN05-ViCamTay-Do-S, đặng   QUỐC  Lan ,1,1,295000,0,295000,133000,35000,4.1,hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1091,2025-03-16,Q1-2025,Kho Cần Thơ,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38, đặng   THANH  Long ,1,1,445000,0,445000,218000,42000,4.2,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1363,15/11/2025,Q4-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN05-ViCamTay-Do-S,  LÊ ANH   VY ,4,4,295000,50000,1130000,531000,35000,4.3,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1290,2025-02-03,Q1-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,  Bùi   Ngọc  BÌNH ,1,1,445000,30000,415000,218000,35000,4.3,Hoàn trả,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1165,17/08/2025,Q3-2025,Kho Miền Bắc - HN,Shopee Mall,JN03-TuiXachCongSo-Nau-M, huỳnh   THANH  Tùng ,4,4,695000,0,2780000,1279000,28000,4.7,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1210,10-05-2025,Q4-2025,Kho Cần Thơ,Shopee Mall,JN05-ViCamTay-Do-S,DƯƠNG  đức   giang  ,2,2,295000,0,590000,266000,35000,4.3,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1258,05-28-2025,Q2-2025,Kho Cần Thơ,Cửa hàng Juno,JN01-GiayCaoGot-Den-37, huỳnh   HOÀNG  Quân ,3,3,495000,0,1485000,713000,42000,4.6,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1164,26/08/2025,Q3-2025,Kho Miền Bắc - HN,Website Juno.vn,JN03-TuiXachCongSo-Nau-M,  HỒ GIA   PHÚC ,2,2,695000,0,1390000,639000,22000,4.0,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1291,23/06/2025,Q2-2025,Kho Cần Thơ,Shopee Mall,JN05-ViCamTay-Do-S, hồ   HẢI  Hùng ,1,1,295000,0,295000,133000,28000,3.8,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1015,18/10/2025,Q4-2025,Kho Tổng TP.HCM,Website Juno.vn,JN03-TuiXachCongSo-Nau-M,  TRẦN ANH   MAI ,3,3,695000,30000,2055000,959000,42000,4.4,Đã hủy,Kiểm kê định kỳ cuối ca
+JUNO04-1276,02-25-2025,Q1-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN03-TuiXachCongSo-Nau-M,LÊ  thanh   long  ,4,4,695000,0,2780000,1279000,28000,4.6,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1373,04/08/2025,Q3-2025,Kho Tổng TP.HCM,Website Juno.vn,JN05-ViCamTay-Do-S,  Huỳnh   Bảo  THẢO ,1,1,295000,30000,265000,133000,35000,4.2,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1252,04/11/2025,Q4-2025,Kho Cần Thơ,Cửa hàng Juno,JN05-ViCamTay-Do-S,  Đặng   Gia  YẾN ,3,3,295000,50000,835000,398000,35000,4.2,Hoàn trả,Giao hàng liên tỉnh qua đối tác
+JUNO04-1131,2025-02-18,Q1-2025,Kho Miền Bắc - HN,Shopee Mall,JN01-GiayCaoGot-Den-37,  LÝ HẢI   TUẤN ,1,1,495000,0,495000,238000,42000,3.9,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1124,12-24-2025,Q4-2025,Kho Miền Trung - DN,Website Juno.vn,JN05-ViCamTay-Do-S,  Đặng   Bảo  TRANG ,2,2,295000,0,590000,266000,28000,4.5,Đã hủy,Đóng gói chống sốc túi xách
+JUNO04-1343,03-21-2025,Q1-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,  PHẠM QUỐC   SƠN ,2,2,445000,50000,840000,436000,35000,4.0,hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1147,12-07-2025,Q4-2025,Kho Tổng TP.HCM,Website Juno.vn,JN03-TuiXachCongSo-Nau-M,  ĐẶNG ANH   DŨNG ,3,3,695000,0,2085000,959000,42000,4.7,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1091,2025-03-16,Q1-2025,Kho Cần Thơ,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38, đặng   THANH  Long ,1,1,445000,0,445000,218000,42000,4.2,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1178,02-03-2025,Q1-2025,Kho Cần Thơ,Shopee Mall,JN05-ViCamTay-Do-S,  Huỳnh   Quốc  LAN ,1,1,295000,30000,265000,133000,42000,4.0,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1008,2025-04-27,Q2-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,ĐẶNG  bảo   an  ,2,2,445000,30000,860000,436000,28000,4.3,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1347,2025-08-14,Q3-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,  Vũ   Đức  DŨNG ,4,4,445000,0,1780000,872000,35000,4.8,Đã hủy,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1193,2025-05-17,Q2-2025,Kho Miền Trung - DN,Website Juno.vn,JN02-GiayBupBe-Kem-36,  Võ   Ngọc  NAM ,1,1,395000,30000,365000,186000,35000,4.3,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1113,2025-01-10,Q1-2025,Kho Tổng TP.HCM,Website Juno.vn,JN03-TuiXachCongSo-Nau-M,  Võ   Gia  GIANG ,1,1,695000,30000,665000,320000,42000,4.9,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1346,13/06/2025,Q2-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN02-GiayBupBe-Kem-36,ĐỖ  minh   quân  ,3,3,395000,30000,1155000,557000,22000,4.8,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1229,20/07/2025,Q3-2025,Kho Miền Bắc - HN,Website Juno.vn,JN05-ViCamTay-Do-S,  Võ   Thu  SƠN ,2,2,295000,0,590000,266000,35000,3.9,Đã hủy,Kiểm kê định kỳ cuối ca
+JUNO04-1190,2025-01-22,Q1-2025,Kho Miền Bắc - HN,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38,  BÙI MINH   MAI ,4,4,445000,30000,1750000,872000,28000,4.4,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1382,05-08-2025,Q2-2025,Kho Miền Trung - DN,TikTok Shop,JN03-TuiXachCongSo-Nau-M,  Võ   Phương  MAI ,1,1,695000,0,695000,320000,35000,4.5,Hoàn trả,Kiểm kê định kỳ cuối ca
+JUNO04-1233,11-17-2025,Q4-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN02-GiayBupBe-Kem-36, phan   MINH  Châu ,4,4,395000,50000,1530000,743000,28000,4.9,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1125,2025-03-04,Q1-2025,Kho Miền Bắc - HN,Shopee Mall,JN03-TuiXachCongSo-Nau-M,HOÀNG  khánh   trang  ,3,3,695000,30000,2055000,959000,35000,4.2,Đã hủy,Giao hàng liên tỉnh qua đối tác
+JUNO04-1292,11/11/2025,Q4-2025,Kho Miền Bắc - HN,Shopee Mall,JN02-GiayBupBe-Kem-36,LÝ  hoàng   khoa  ,1,1,395000,0,395000,186000,22000,4.6,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1288,05-07-2025,Q2-2025,Kho Cần Thơ,Website Juno.vn,JN03-TuiXachCongSo-Nau-M,  LÝ THỊ   NAM ,2,2,695000,0,1390000,639000,28000,4.8,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1174,2025-06-03,Q2-2025,Kho Miền Bắc - HN,Shopee Mall,JN03-TuiXachCongSo-Nau-M, lý   THỊ  Tuấn ,2,2,695000,30000,1360000,639000,28000,4.5,hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1029,10-27-2025,Q4-2025,Kho Miền Trung - DN,Website Juno.vn,JN01-GiayCaoGot-Den-37,  ĐẶNG MINH   HÀ ,2,2,495000,0,990000,475000,42000,4.2,Hoàn trả,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1150,16/03/2025,Q1-2025,Kho Cần Thơ,Website Juno.vn,JN03-TuiXachCongSo-Nau-M,ĐỖ  văn   dũng  ,2,2,695000,0,1390000,639000,22000,4.0,Đã hủy,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1223,2025-03-10,Q1-2025,Kho Cần Thơ,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,  Huỳnh   Minh  TRANG ,2,2,445000,30000,860000,436000,35000,5.0,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1366,13/05/2025,Q2-2025,Kho Miền Bắc - HN,TikTok Shop,JN01-GiayCaoGot-Den-37,  NGUYỄN THỊ   DŨNG ,3,3,495000,0,1485000,713000,35000,3.8,Đã hủy,Giao hàng liên tỉnh qua đối tác
+JUNO04-1023,06-28-2025,Q2-2025,Kho Miền Trung - DN,Website Juno.vn,JN05-ViCamTay-Do-S,  Đặng   Khánh  LAN ,2,2,295000,50000,540000,266000,35000,3.8,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1370,12/09/2025,Q3-2025,Kho Tổng TP.HCM,Shopee Mall,JN04-SandalDeBanhMi-Trang-38,  Hồ   Hải  KHOA ,2,2,445000,30000,860000,436000,28000,3.9,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1365,05/06/2025,Q2-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN02-GiayBupBe-Kem-36, lê   ANH  Hà ,3,3,395000,0,1185000,557000,22000,3.9,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1298,01-13-2025,Q1-2025,Kho Miền Trung - DN,Shopee Mall,JN03-TuiXachCongSo-Nau-M, lý   QUỐC  Linh ,4,4,695000,30000,2750000,1279000,28000,4.1,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1227,2025-11-12,Q4-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN03-TuiXachCongSo-Nau-M, huỳnh   VĂN  An ,2,2,695000,30000,1360000,639000,42000,4.0,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1089,2025-08-27,Q3-2025,Kho Tổng TP.HCM,Website Juno.vn,JN01-GiayCaoGot-Den-37,ĐẶNG  thu   huyền  ,2,2,495000,0,990000,475000,28000,4.0,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1251,12-26-2025,Q4-2025,Kho Miền Trung - DN,TikTok Shop,JN01-GiayCaoGot-Den-37, võ   THANH  Bình ,1,-1,495000,0,0,0,0,4.3,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1037,2025-11-12,Q4-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN05-ViCamTay-Do-S,NGUYỄN  hải   mai  ,2,2,295000,50000,540000,266000,22000,4.0,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1135,19/11/2025,Q4-2025,Kho Tổng TP.HCM,Shopee Mall,JN03-TuiXachCongSo-Nau-M,  Đặng   Gia  TUẤN ,1,1,695000,30000,665000,320000,22000,4.2,hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1269,2025-02-21,Q1-2025,Kho Miền Trung - DN,Shopee Mall,JN02-GiayBupBe-Kem-36, đặng   GIA  Khoa ,4,4,395000,0,1580000,743000,28000,4.2,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1042,2025-05-17,Q2-2025,Kho Cần Thơ,Cửa hàng Juno,JN05-ViCamTay-Do-S,  Lý   Gia  QUÂN ,3,3,295000,0,885000,398000,35000,5.0,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1378,01-27-2025,Q1-2025,Kho Miền Trung - DN,Shopee Mall,JN05-ViCamTay-Do-S,  NGÔ GIA   CHÂU ,1,1,295000,30000,265000,133000,22000,4.3,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1012,24/03/2025,Q1-2025,Kho Miền Bắc - HN,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38,  DƯƠNG ANH   TRANG ,3,3,445000,50000,1285000,654000,42000,4.2,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1013,08-05-2025,Q3-2025,Kho Miền Bắc - HN,TikTok Shop,JN01-GiayCaoGot-Den-37,  Bùi   Đức  DŨNG ,1,1,495000,0,495000,238000,28000,4.8,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1133,01-08-2025,Q1-2025,Kho Cần Thơ,TikTok Shop,JN02-GiayBupBe-Kem-36, vũ   THANH  Nam ,1,1,395000,0,395000,186000,42000,4.5,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1011,09-26-2025,Q3-2025,Kho Miền Trung - DN,Shopee Mall,JN05-ViCamTay-Do-S,  Hồ   Bảo  HƯNG ,4,4,295000,50000,1130000,531000,35000,3.9,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1364,25/05/2025,Q2-2025,Kho Cần Thơ,TikTok Shop,JN01-GiayCaoGot-Den-37,PHAN  thu   quân  ,1,1,495000,0,495000,238000,28000,4.5,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1102,2025-12-27,Q4-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN03-TuiXachCongSo-Nau-M,TRẦN  thị   hùng  ,3,3,695000,50000,2035000,959000,42000,3.9,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1187,01-18-2025,Q1-2025,Kho Miền Bắc - HN,Website Juno.vn,JN02-GiayBupBe-Kem-36,  PHẠM HẢI   CHÂU ,1,1,395000,30000,365000,186000,28000,4.2,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1045,27/06/2025,Q2-2025,Kho Cần Thơ,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38,  DƯƠNG THU   THẢO ,4,4,445000,0,1780000,872000,22000,4.9,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1084,06-24-2025,Q2-2025,Kho Miền Bắc - HN,Website Juno.vn,JN02-GiayBupBe-Kem-36,  ĐẶNG HẢI   BÌNH ,4,4,395000,30000,1550000,743000,42000,4.8,hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1063,02-05-2025,Q1-2025,Kho Cần Thơ,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38,  VŨ THU   YẾN ,3,3,445000,0,1335000,654000,42000,4.0,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1212,21/11/2025,Q4-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN05-ViCamTay-Do-S,  Phạm   Khánh  THẢO ,3,3,295000,50000,835000,398000,22000,4.1,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1103,04/07/2025,Q3-2025,Kho Miền Trung - DN,Shopee Mall,JN02-GiayBupBe-Kem-36,VŨ  hoàng   châu  ,2,2,395000,0,790000,371000,22000,4.1,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1235,18/12/2025,Q4-2025,Kho Miền Trung - DN,Shopee Mall,JN05-ViCamTay-Do-S,NGUYỄN  đức   ngân  ,4,4,295000,0,1180000,531000,35000,3.9,hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1198,06/05/2025,Q2-2025,Kho Tổng TP.HCM,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38, ngô   QUỐC  Tuấn ,1,1,445000,0,445000,218000,28000,4.6,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1254,2025-09-12,Q3-2025,Kho Cần Thơ,Shopee Mall,JN01-GiayCaoGot-Den-37,  Hồ   Thanh  HÙNG ,4,4,495000,50000,1930000,950000,42000,3.9,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1123,2025-05-28,Q2-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,  HOÀNG QUỐC   SƠN ,1,1,445000,0,445000,218000,35000,3.9,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1018,08/08/2025,Q3-2025,Kho Miền Bắc - HN,Website Juno.vn,JN01-GiayCaoGot-Den-37,TRẦN  khánh   tuấn  ,4,4,495000,0,1980000,950000,22000,4.3,Hoàn trả,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1066,13/04/2025,Q2-2025,Kho Miền Bắc - HN,Shopee Mall,JN02-GiayBupBe-Kem-36,DƯƠNG  văn   phúc  ,2,2,395000,30000,760000,371000,42000,4.7,hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1238,12-25-2025,Q4-2025,Kho Miền Bắc - HN,Shopee Mall,JN01-GiayCaoGot-Den-37,  Lý   Quốc  BÌNH ,3,3,495000,0,1485000,713000,22000,4.6,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1159,05-21-2025,Q2-2025,Kho Tổng TP.HCM,TikTok Shop,JN03-TuiXachCongSo-Nau-M,  Lê   Hải  SƠN ,3,3,695000,0,2085000,959000,22000,4.0,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1249,27/12/2025,Q4-2025,Kho Cần Thơ,Shopee Mall,JN04-SandalDeBanhMi-Trang-38,  TRẦN HẢI   BÌNH ,3,3,445000,0,1335000,654000,28000,3.9,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1234,2025-01-27,Q1-2025,Kho Cần Thơ,Cửa hàng Juno,JN02-GiayBupBe-Kem-36, trần   PHƯƠNG  Long ,2,2,395000,0,790000,371000,35000,4.8,Đã hủy,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1310,20/12/2025,Q4-2025,Kho Miền Bắc - HN,Shopee Mall,JN03-TuiXachCongSo-Nau-M,  PHẠM ĐỨC   SƠN ,4,4,695000,30000,2750000,1279000,42000,4.5,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1121,2025-05-25,Q2-2025,Kho Miền Bắc - HN,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38,  NGÔ PHƯƠNG   QUÂN ,4,4,445000,50000,1730000,872000,35000,4.5,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1085,06-01-2025,Q2-2025,Kho Miền Bắc - HN,Website Juno.vn,JN02-GiayBupBe-Kem-36,PHẠM  phương   mai  ,1,1,395000,30000,365000,186000,22000,4.3,Hoàn trả,Giao hàng liên tỉnh qua đối tác
+JUNO04-1087,08/09/2025,Q3-2025,Kho Miền Trung - DN,Shopee Mall,JN05-ViCamTay-Do-S,  Đặng   Hoàng  HÀ ,4,4,295000,0,1180000,531000,42000,4.3,Hoàn trả,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1252,04/11/2025,Q4-2025,Kho Cần Thơ,Cửa hàng Juno,JN05-ViCamTay-Do-S,  Đặng   Gia  YẾN ,3,3,295000,50000,835000,398000,35000,4.2,Hoàn trả,Giao hàng liên tỉnh qua đối tác
+JUNO04-1278,09-23-2025,Q3-2025,Kho Miền Bắc - HN,Website Juno.vn,JN05-ViCamTay-Do-S,  Hồ   Văn  YẾN ,1,1,295000,0,295000,133000,28000,4.1,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1072,2025-08-25,Q3-2025,Kho Tổng TP.HCM,Website Juno.vn,JN02-GiayBupBe-Kem-36,  Hoàng   Thu  KHOA ,3,3,395000,0,1185000,557000,42000,4.0,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1163,11-08-2025,Q4-2025,Kho Miền Bắc - HN,TikTok Shop,JN05-ViCamTay-Do-S,  Phạm   Thị  THẢO ,2,2,295000,0,590000,266000,28000,3.8,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1144,2025-12-04,Q4-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN01-GiayCaoGot-Den-37, vũ   VĂN  Vy ,4,4,495000,50000,1930000,950000,42000,4.1,Hoàn trả,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1321,03/08/2025,Q3-2025,Kho Miền Trung - DN,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38,HUỲNH  quốc   hùng  ,1,1,445000,50000,395000,218000,28000,4.3,Hoàn trả,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1074,2025-05-10,Q2-2025,Kho Cần Thơ,TikTok Shop,JN05-ViCamTay-Do-S,TRẦN  văn   yến  ,2,2,295000,50000,540000,266000,35000,4.3,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1195,02-18-2025,Q1-2025,Kho Miền Trung - DN,TikTok Shop,JN05-ViCamTay-Do-S,LÊ  hải   phúc  ,2,2,295000,0,590000,266000,22000,4.7,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1065,2025-12-12,Q4-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,  ĐẶNG MINH   CHÂU ,3,3,445000,30000,1305000,654000,35000,4.9,hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1027,2025-04-11,Q2-2025,Kho Tổng TP.HCM,Website Juno.vn,JN01-GiayCaoGot-Den-37,  Bùi   Gia  LINH ,1,1,495000,0,495000,238000,42000,4.4,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1259,2025-05-26,Q2-2025,Kho Miền Trung - DN,Website Juno.vn,JN01-GiayCaoGot-Den-37,  Huỳnh   Minh  BÌNH ,1,1,495000,0,495000,238000,35000,4.0,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1340,09-15-2025,Q3-2025,Kho Miền Trung - DN,TikTok Shop,JN04-SandalDeBanhMi-Trang-38,PHẠM  hoàng   tùng  ,1,1,445000,50000,395000,218000,28000,4.3,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1369,05-04-2025,Q2-2025,Kho Tổng TP.HCM,Shopee Mall,JN02-GiayBupBe-Kem-36,  Nguyễn   Khánh  PHÚC ,1,1,395000,30000,365000,186000,35000,4.9,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1028,2025-09-04,Q3-2025,Kho Tổng TP.HCM,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38,  Hồ   Thanh  VY ,3,3,445000,30000,1305000,654000,42000,4.8,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1142,2025-01-10,Q1-2025,Kho Cần Thơ,Shopee Mall,JN04-SandalDeBanhMi-Trang-38,  HOÀNG VĂN   HƯNG ,1,1,445000,0,445000,218000,42000,4.1,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1304,27/03/2025,Q1-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,NGUYỄN  minh   mai  ,2,2,445000,50000,840000,436000,35000,4.0,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1256,28/11/2025,Q4-2025,Kho Cần Thơ,Website Juno.vn,JN01-GiayCaoGot-Den-37,  PHAN THANH   TUẤN ,4,4,495000,50000,1930000,950000,22000,4.2,hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1022,17/06/2025,Q2-2025,Kho Miền Trung - DN,TikTok Shop,JN03-TuiXachCongSo-Nau-M,  NGÔ THỊ   QUÂN ,2,2,695000,50000,1340000,639000,42000,4.0,hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1264,2025-05-08,Q2-2025,Kho Cần Thơ,Shopee Mall,JN02-GiayBupBe-Kem-36,  Trần   Thị  THẢO ,4,4,395000,50000,1530000,743000,28000,4.3,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1357,14/12/2025,Q4-2025,Kho Tổng TP.HCM,Shopee Mall,JN03-TuiXachCongSo-Nau-M,  DƯƠNG ANH   BÌNH ,1,1,695000,50000,645000,320000,22000,5.0,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1053,2025-04-21,Q2-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,HOÀNG  gia   châu  ,4,4,445000,0,1780000,872000,28000,4.7,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1369,05-04-2025,Q2-2025,Kho Tổng TP.HCM,Shopee Mall,JN02-GiayBupBe-Kem-36,  Nguyễn   Khánh  PHÚC ,1,1,395000,30000,365000,186000,35000,4.9,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1239,2025-04-15,Q2-2025,Kho Miền Bắc - HN,Website Juno.vn,JN03-TuiXachCongSo-Nau-M,  Võ   Phương  QUÂN ,1,1,695000,0,695000,320000,35000,4.9,Đã hủy,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1328,13/08/2025,Q3-2025,Kho Miền Trung - DN,Website Juno.vn,JN02-GiayBupBe-Kem-36,  Phạm   Bảo  KHOA ,1,1,395000,0,395000,186000,28000,4.6,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1095,2025-04-16,Q2-2025,Kho Cần Thơ,TikTok Shop,JN01-GiayCaoGot-Den-37, ngô   PHƯƠNG  Bình ,3,3,495000,30000,1455000,713000,35000,5.0,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1054,10-17-2025,Q4-2025,Kho Miền Bắc - HN,Shopee Mall,JN04-SandalDeBanhMi-Trang-38, đỗ   KHÁNH  Mai ,4,4,445000,0,1780000,872000,42000,4.8,Hoàn trả,Kiểm kê định kỳ cuối ca
+JUNO04-1342,2025-08-17,Q3-2025,Kho Miền Bắc - HN,Website Juno.vn,JN04-SandalDeBanhMi-Trang-38,  Phạm   Bảo  LINH ,4,4,445000,0,1780000,872000,35000,4.4,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1277,2025-11-09,Q4-2025,Kho Cần Thơ,TikTok Shop,JN02-GiayBupBe-Kem-36,ĐẶNG  thanh   dũng  ,1,1,395000,0,395000,186000,28000,4.4,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1282,09-23-2025,Q3-2025,Kho Miền Bắc - HN,TikTok Shop,JN03-TuiXachCongSo-Nau-M, võ   KHÁNH  Ngân ,1,1,695000,0,695000,320000,35000,4.6,Đã hủy,Giao hàng liên tỉnh qua đối tác
+JUNO04-1323,09-15-2025,Q3-2025,Kho Miền Trung - DN,Shopee Mall,JN03-TuiXachCongSo-Nau-M,LÝ  hải   an  ,2,2,695000,30000,1360000,639000,42000,5.0,Hoàn trả,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1194,2025-06-20,Q2-2025,Kho Miền Bắc - HN,Website Juno.vn,JN05-ViCamTay-Do-S,HUỲNH  hải   tuấn  ,2,2,295000,30000,560000,266000,28000,4.1,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1069,25/01/2025,Q1-2025,Kho Tổng TP.HCM,TikTok Shop,JN04-SandalDeBanhMi-Trang-38,  PHAN HOÀNG   THẢO ,3,3,445000,30000,1305000,654000,28000,4.1,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1137,2025-09-09,Q3-2025,Kho Miền Trung - DN,Shopee Mall,JN02-GiayBupBe-Kem-36, lê   KHÁNH  Quân ,1,1,395000,30000,365000,186000,28000,4.7,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1182,08-24-2025,Q3-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN03-TuiXachCongSo-Nau-M, đỗ   ĐỨC  Vy ,3,3,695000,30000,2055000,959000,28000,4.9,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1257,01/12/2025,Q4-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN05-ViCamTay-Do-S,  PHẠM HOÀNG   KHOA ,4,4,295000,0,1180000,531000,35000,4.8,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1266,08-19-2025,Q3-2025,Kho Cần Thơ,Website Juno.vn,JN05-ViCamTay-Do-S,  Huỳnh   Hải  LAN ,2,2,295000,30000,560000,266000,28000,3.9,hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1138,15/02/2025,Q1-2025,Kho Miền Bắc - HN,Shopee Mall,JN04-SandalDeBanhMi-Trang-38,  NGUYỄN ANH   KHOA ,3,3,445000,30000,1305000,654000,22000,4.8,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1338,26/07/2025,Q3-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,  LÊ ĐỨC   HƯNG ,4,4,445000,30000,1750000,872000,28000,4.9,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1007,13/09/2025,Q3-2025,Kho Miền Trung - DN,Cửa hàng Juno,JN05-ViCamTay-Do-S,  LÊ HOÀNG   HUYỀN ,1,1,295000,0,295000,133000,22000,4.7,Hoàn trả,Giao hàng liên tỉnh qua đối tác
+JUNO04-1076,16/07/2025,Q3-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN03-TuiXachCongSo-Nau-M,ĐỖ  đức   mai  ,1,1,695000,0,695000,320000,42000,4.2,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1287,2025-01-13,Q1-2025,Kho Tổng TP.HCM,Website Juno.vn,JN03-TuiXachCongSo-Nau-M, hồ   VĂN  Long ,4,4,695000,0,2780000,1279000,28000,4.4,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1039,2025-05-16,Q2-2025,Kho Miền Bắc - HN,TikTok Shop,JN01-GiayCaoGot-Den-37, dương   ĐỨC  Huyền ,1,1,495000,0,495000,238000,22000,4.0,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1230,2025-02-03,Q1-2025,Kho Tổng TP.HCM,TikTok Shop,JN01-GiayCaoGot-Den-37,  LÝ HOÀNG   HUYỀN ,1,1,495000,50000,445000,238000,28000,4.9,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1220,11/04/2025,Q2-2025,Kho Miền Bắc - HN,TikTok Shop,JN05-ViCamTay-Do-S,  NGÔ KHÁNH   KHOA ,4,4,295000,30000,1150000,531000,28000,4.8,Đã hủy,Kiểm kê định kỳ cuối ca
+JUNO04-1031,11-25-2025,Q4-2025,Kho Tổng TP.HCM,Shopee Mall,JN04-SandalDeBanhMi-Trang-38,  Đỗ   Quốc  HƯNG ,2,2,445000,0,890000,436000,22000,4.2,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1295,16/12/2025,Q4-2025,Kho Cần Thơ,TikTok Shop,JN05-ViCamTay-Do-S,  NGÔ KHÁNH   HÙNG ,1,1,295000,0,295000,133000,28000,4.2,Hoàn trả,Đóng gói chống sốc túi xách
+JUNO04-1310,20/12/2025,Q4-2025,Kho Miền Bắc - HN,Shopee Mall,JN03-TuiXachCongSo-Nau-M,  PHẠM ĐỨC   SƠN ,4,4,695000,30000,2750000,1279000,42000,4.5,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1188,28/10/2025,Q4-2025,Kho Cần Thơ,Website Juno.vn,JN05-ViCamTay-Do-S,  ĐẶNG GIA   LONG ,3,3,295000,0,885000,398000,35000,4.0,Đã hủy,Đóng gói chống sốc túi xách
+JUNO04-1149,15/01/2025,Q1-2025,Kho Tổng TP.HCM,TikTok Shop,JN01-GiayCaoGot-Den-37,  Võ   Ngọc  TUẤN ,3,3,495000,30000,1455000,713000,22000,3.8,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1362,2025-12-02,Q4-2025,Kho Miền Trung - DN,TikTok Shop,JN02-GiayBupBe-Kem-36,  ĐỖ KHÁNH   LAN ,4,4,395000,0,1580000,743000,42000,4.8,hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1226,2025-01-09,Q1-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN03-TuiXachCongSo-Nau-M,  Võ   Minh  HÙNG ,3,3,695000,50000,2035000,959000,35000,3.9,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1228,2025-09-27,Q3-2025,Kho Miền Bắc - HN,TikTok Shop,JN04-SandalDeBanhMi-Trang-38,NGÔ  văn   bình  ,1,1,445000,0,445000,218000,28000,4.8,Hoàn thành,Đóng gói chống sốc túi xách
+JUNO04-1351,2025-02-10,Q1-2025,Kho Cần Thơ,Shopee Mall,JN04-SandalDeBanhMi-Trang-38,TRẦN  quốc   hưng  ,2,2,445000,0,890000,436000,22000,4.9,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1283,18/10/2025,Q4-2025,Kho Tổng TP.HCM,Website Juno.vn,JN01-GiayCaoGot-Den-37,NGÔ  phương   dũng  ,3,3,495000,0,1485000,713000,42000,4.7,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1344,2025-10-12,Q4-2025,Kho Miền Bắc - HN,Website Juno.vn,JN03-TuiXachCongSo-Nau-M,  Ngô   Quốc  TUẤN ,2,2,695000,50000,1340000,639000,42000,4.9,Hoàn trả,Đóng gói chống sốc túi xách
+JUNO04-1199,12-17-2025,Q4-2025,Kho Miền Trung - DN,Shopee Mall,JN03-TuiXachCongSo-Nau-M,  Lê   Minh  TÙNG ,1,1,695000,30000,665000,320000,35000,4.2,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1318,20/07/2025,Q3-2025,Kho Miền Bắc - HN,Shopee Mall,JN03-TuiXachCongSo-Nau-M, nguyễn   HOÀNG  Bình ,4,4,695000,30000,2750000,1279000,35000,3.9,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1049,2025-08-21,Q3-2025,Kho Tổng TP.HCM,TikTok Shop,JN03-TuiXachCongSo-Nau-M, vũ   VĂN  Tùng ,4,4,695000,30000,2750000,1279000,42000,4.7,Hoàn trả,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1308,16/04/2025,Q2-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38, đỗ   MINH  Dũng ,1,1,445000,30000,415000,218000,35000,4.8,Đã hủy,Đóng gói chống sốc túi xách
+JUNO04-1059,12/01/2025,Q1-2025,Kho Cần Thơ,Cửa hàng Juno,JN04-SandalDeBanhMi-Trang-38,PHAN  hoàng   hưng  ,3,3,445000,50000,1285000,654000,22000,4.7,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1100,2025-10-12,Q4-2025,Kho Cần Thơ,Website Juno.vn,JN01-GiayCaoGot-Den-37,ĐỖ  hoàng   ngân  ,1,1,495000,0,495000,238000,22000,4.0,Hoàn thành,Giao hàng liên tỉnh qua đối tác
+JUNO04-1118,05-15-2025,Q2-2025,Kho Miền Trung - DN,TikTok Shop,JN02-GiayBupBe-Kem-36,  BÙI KHÁNH   NGÂN ,1,1,395000,50000,345000,186000,22000,4.3,Hoàn thành,Xuất kho đúng phiếu kiểm đếm
+JUNO04-1060,08-08-2025,Q3-2025,Kho Miền Trung - DN,TikTok Shop,JN04-SandalDeBanhMi-Trang-38, võ   HOÀNG  Phúc ,2,2,445000,50000,840000,436000,35000,4.9,Hoàn thành,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1038,07-21-2025,Q3-2025,Kho Tổng TP.HCM,Cửa hàng Juno,JN03-TuiXachCongSo-Nau-M,BÙI  văn   vy  ,2,2,695000,0,1390000,639000,35000,4.1,Hoàn thành,Kiểm kê định kỳ cuối ca
+JUNO04-1093,2025-01-13,Q1-2025,Kho Miền Bắc - HN,Shopee Mall,JN05-ViCamTay-Do-S,  Nguyễn   Thị  SƠN ,3,3,295000,30000,855000,398000,22000,4.6,Hoàn trả,Xuất bù đơn thiếu size cửa hàng
+JUNO04-1312,2025-12-02,Q4-2025,Kho Miền Bắc - HN,Cửa hàng Juno,JN02-GiayBupBe-Kem-36,TRẦN  minh   an  ,4,4,395000,30000,1550000,743000,42000,4.7,Hoàn thành,Xuất bù đơn thiếu size cửa hàng

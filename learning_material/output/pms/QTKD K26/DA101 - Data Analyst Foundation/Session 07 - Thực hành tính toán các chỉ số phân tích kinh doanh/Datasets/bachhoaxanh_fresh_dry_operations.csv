@@ -1,0 +1,401 @@
+﻿Record_ID,Report_Date,Quarter,Region,Store_Code,Store_Type,Department,Product_Group,Footfall_Customers,Transactions_Count,Avg_Basket_VND,Net_Revenue_VND,COGS_VND,Shrinkage_Spoilage_VND,Operating_Cost_VND,Store_Status,Operation_Note
+BHX07-1001,2025-08-25,Q3-2025,TP.HCM,BHX-261,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,1308,1026,149000,152874000,123828000,759000,18119000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1002,2025-03-16,Q1-2025,Bình Dương,BHX-196,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,782,588,154000,90552000,67008000,2943000,12222000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1003,2025-11-16,Q4-2025,Đồng Nai,BHX-240,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,1028,738,143000,105534000,82317000,5942000,14757000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1004,2025-11-13,Q4-2025,Đà Nẵng,BHX-259,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,1173,874,147000,128478000,104067000,954000,18527000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1005,2025-06-25,Q2-2025,Bình Dương,BHX-163,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,438,299,124000,37076000,27436000,1747000,5563000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1006,2025-03-20,Q1-2025,Cần Thơ,BHX-228,BHX Tiêu chuẩn,Hàng Khô & FMCG,Đồ uống & Sữa,1396,881,127000,111887000,90628000,732000,17888000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1007,2025-06-22,Q2-2025,Cần Thơ,BHX-299,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,1139,898,146000,131108000,97020000,6710000,16296000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1008,2025-07-19,Q3-2025,Bình Dương,BHX-285,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,1167,927,156000,144612000,112797000,8209000,20347000,Đang tối ưu mặt bằng,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1009,2025-04-03,Q2-2025,Cần Thơ,BHX-152,BHX Tiêu chuẩn,Hàng Tươi sống,Rau củ quả,686,446,118000,52628000,37892000,3265000,5853000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1010,2025-07-14,Q3-2025,TP.HCM,BHX-279,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1101,815,165000,134475000,100856000,736000,16373000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1011,2025-04-18,Q2-2025,TP.HCM,BHX-240,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1192,828,181000,149868000,112401000,587000,16536000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1012,2025-08-23,Q3-2025,Đồng Nai,BHX-111,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,602,393,115000,45195000,36608000,296000,5787000,Đang tối ưu mặt bằng,Kiểm soát tồn kho hàng khô tốt
+BHX07-1013,2025-04-26,Q2-2025,Bình Dương,BHX-168,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,705,447,156000,69732000,54391000,2296000,10507000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1014,2025-11-18,Q4-2025,Cần Thơ,BHX-197,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1302,911,132000,120252000,90189000,481000,16563000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1015,2025-08-03,Q3-2025,Đà Nẵng,BHX-177,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,958,614,182000,111748000,87163000,5973000,13942000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1016,2025-12-28,Q4-2025,Đồng Nai,BHX-183,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,1098,730,140000,102200000,81760000,670000,15668000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1017,2025-04-17,Q2-2025,Đồng Nai,BHX-133,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,1159,862,145000,124990000,99992000,744000,15242000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1018,2025-08-20,Q3-2025,Đồng Nai,BHX-140,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,1243,881,125000,110125000,89201000,674000,12235000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1019,2025-02-01,Q1-2025,Đà Nẵng,BHX-279,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1319,1051,190000,199690000,149768000,937000,25991000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1020,2025-11-04,Q4-2025,Cần Thơ,BHX-210,BHX Chợ truyền thống,Hàng Khô & FMCG,Gạo & Gia vị,1284,961,139000,133579000,106863000,584000,20025000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1021,2025-02-01,Q1-2025,Cần Thơ,BHX-199,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,1245,786,153000,120258000,88991000,5542000,14207000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1022,2025-04-02,Q2-2025,Đồng Nai,BHX-139,BHX Mini Khu dân cư,Hàng Tươi sống,Rau củ quả,1292,973,84000,81732000,58847000,4355000,9779000,Đang tối ưu mặt bằng,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1023,2025-07-18,Q3-2025,TP.HCM,BHX-269,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,1234,1003,163000,163489000,132426000,593000,25704000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1024,2025-04-05,Q2-2025,Đồng Nai,BHX-176,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,596,460,117000,53820000,39827000,2605000,8202000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1025,2025-04-17,Q2-2025,Cần Thơ,BHX-148,BHX Mini Khu dân cư,Hàng Tươi sống,Rau củ quả,684,433,94000,40702000,29305000,1385000,5218000,Cảnh báo hao hụt,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1026,2025-10-28,Q4-2025,Bình Dương,BHX-139,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,746,546,109000,59514000,44040000,2507000,8869000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1027,2025-09-09,Q3-2025,Cần Thơ,BHX-216,BHX Tiêu chuẩn,Hàng Khô & FMCG,Đồ uống & Sữa,1095,787,121000,95227000,77134000,396000,11665000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1028,2025-12-03,Q4-2025,Đà Nẵng,BHX-165,BHX Tiêu chuẩn,Hàng Khô & FMCG,Đồ uống & Sữa,1008,678,128000,86784000,70295000,498000,9707000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1029,2025-10-04,Q4-2025,Đà Nẵng,BHX-108,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,821,537,128000,68736000,54989000,477000,8574000,Cảnh báo hao hụt,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1030,2025-09-13,Q3-2025,Đồng Nai,BHX-105,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,906,588,189000,111132000,83349000,449000,15166000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1031,2025-01-20,Q1-2025,Cần Thơ,BHX-163,BHX Tiêu chuẩn,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1267,1012,156000,157872000,118404000,537000,23565000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1032,2025-06-17,Q2-2025,Đà Nẵng,BHX-109,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,731,594,141000,83754000,62816000,265000,9903000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1033,2025-11-03,Q4-2025,Cần Thơ,BHX-156,BHX Chợ truyền thống,Hàng Tươi sống,Thịt & Thủy sản,793,512,153000,78336000,61102000,3846000,10404000,Đang tối ưu mặt bằng,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1034,2025-03-13,Q1-2025,Cần Thơ,BHX-162,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,554,378,164000,61992000,50214000,395000,7807000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1035,2025-12-16,Q4-2025,Đà Nẵng,BHX-220,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,1097,805,142000,114310000,84589000,5743000,17885000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1036,2025-04-08,Q2-2025,Cần Thơ,BHX-104,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,552,448,148000,66304000,53043000,560000,7691000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1037,2025-06-05,Q2-2025,Đồng Nai,BHX-174,BHX Mini Khu dân cư,Hàng Tươi sống,Rau củ quả,875,635,88000,55880000,40234000,3306000,6302000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1038,2025-04-16,Q2-2025,Cần Thơ,BHX-171,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1262,845,178000,150410000,112808000,539000,22515000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1039,2025-09-22,Q3-2025,Bình Dương,BHX-108,BHX Tiêu chuẩn,Hàng Tươi sống,Rau củ quả,905,666,112000,74592000,53706000,2840000,10094000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1040,2025-04-28,Q2-2025,Cần Thơ,BHX-190,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1425,891,133000,118503000,88877000,385000,15499000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1041,2025-09-15,Q3-2025,Đồng Nai,BHX-103,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,1145,851,133000,113183000,83755000,3380000,17909000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1042,2025-06-12,Q2-2025,Bình Dương,BHX-224,BHX Tiêu chuẩn,Hàng Tươi sống,Rau củ quả,981,656,97000,63632000,45815000,3758000,9290000,Đang tối ưu mặt bằng,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1043,2025-07-11,Q3-2025,Bình Dương,BHX-289,BHX Chợ truyền thống,Hàng Tươi sống,Thịt & Thủy sản,1276,809,194000,156946000,122418000,6215000,23435000,Cảnh báo hao hụt,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1044,2025-04-16,Q2-2025,TP.HCM,BHX-224,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,547,374,146000,54604000,40953000,221000,6017000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1045,2025-11-08,Q4-2025,TP.HCM,BHX-277,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,1248,917,158000,144886000,117358000,558000,16705000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1046,2025-10-16,Q4-2025,Đồng Nai,BHX-247,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,898,703,175000,123025000,92269000,637000,13568000,Cảnh báo hao hụt,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1047,2025-05-27,Q2-2025,Bình Dương,BHX-291,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,510,405,147000,59535000,47628000,371000,6800000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1048,2025-04-20,Q2-2025,Đà Nẵng,BHX-190,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,683,484,99000,47916000,34500000,2051000,5763000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1049,2025-06-11,Q2-2025,Đà Nẵng,BHX-231,BHX Mini Khu dân cư,Hàng Tươi sống,Rau củ quả,1046,753,114000,85842000,61806000,5704000,13467000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1050,2025-12-02,Q4-2025,TP.HCM,BHX-265,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,853,558,123000,68634000,50789000,2358000,7889000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1051,2025-03-27,Q1-2025,Bình Dương,BHX-144,BHX Tiêu chuẩn,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1254,949,185000,175565000,131674000,779000,21699000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1052,2025-05-07,Q2-2025,Cần Thơ,BHX-255,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,672,429,147000,63063000,50450000,358000,9260000,Cảnh báo hao hụt,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1053,2025-05-13,Q2-2025,TP.HCM,BHX-243,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,949,655,128000,83840000,67910000,574000,11849000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1054,2025-09-04,Q3-2025,Đồng Nai,BHX-187,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,1386,981,154000,151074000,122370000,805000,22556000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1055,2025-11-09,Q4-2025,Cần Thơ,BHX-178,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,1150,846,159000,134514000,104921000,4897000,16920000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1056,2025-09-11,Q3-2025,TP.HCM,BHX-163,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,578,422,164000,69208000,53982000,3482000,9546000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1057,2025-03-06,Q1-2025,Bình Dương,BHX-284,BHX Chợ truyền thống,Hàng Tươi sống,Thịt & Thủy sản,880,617,170000,104890000,81814000,3572000,14116000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1058,2025-03-18,Q1-2025,Bình Dương,BHX-272,BHX Tiêu chuẩn,Hàng Tươi sống,Rau củ quả,487,314,98000,30772000,22156000,1510000,3795000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1059,2025-05-08,Q2-2025,Đà Nẵng,BHX-273,BHX Tiêu chuẩn,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,745,503,157000,78971000,59228000,248000,11549000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1060,2025-08-28,Q3-2025,Đồng Nai,BHX-151,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,607,492,180000,88560000,69077000,3986000,13510000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1061,2025-11-07,Q4-2025,Bình Dương,BHX-123,BHX Tiêu chuẩn,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,812,544,150000,81600000,61200000,239000,12554000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1062,2025-04-25,Q2-2025,Đồng Nai,BHX-143,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1380,1098,154000,169092000,126819000,858000,22351000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1063,2025-06-22,Q2-2025,Đồng Nai,BHX-294,BHX Tiêu chuẩn,Hàng Tươi sống,Thịt & Thủy sản,1006,709,180000,127620000,99544000,4235000,14079000,Cảnh báo hao hụt,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1064,2025-08-14,Q3-2025,TP.HCM,BHX-120,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,724,588,153000,89964000,66573000,4798000,10032000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1065,2025-04-23,Q2-2025,Đà Nẵng,BHX-201,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,887,691,128000,88448000,71643000,333000,11271000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1066,2025-12-11,Q4-2025,TP.HCM,BHX-166,BHX Tiêu chuẩn,Hàng Khô & FMCG,Đồ uống & Sữa,999,674,121000,81554000,66059000,585000,9160000,Cảnh báo hao hụt,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1067,2025-11-11,Q4-2025,Đồng Nai,BHX-226,BHX Chợ truyền thống,Hàng Tươi sống,Thịt & Thủy sản,807,609,183000,111447000,86929000,6119000,16744000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1068,2025-01-03,Q1-2025,Cần Thơ,BHX-208,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,1296,986,155000,152830000,122264000,1326000,17199000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1069,2025-06-21,Q2-2025,Cần Thơ,BHX-171,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,1355,842,130000,109460000,81000000,6726000,16794000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1070,2025-04-19,Q2-2025,Đà Nẵng,BHX-239,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,816,602,138000,83076000,66461000,712000,12846000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1071,2025-04-22,Q2-2025,Đồng Nai,BHX-173,BHX Mini Khu dân cư,Hàng Tươi sống,Rau củ quả,763,586,81000,47466000,34176000,2695000,7391000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1072,2025-12-22,Q4-2025,TP.HCM,BHX-208,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,1223,895,166000,148570000,118856000,994000,16943000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1073,2025-08-17,Q3-2025,Bình Dương,BHX-163,BHX Mini Khu dân cư,Hàng Tươi sống,Rau củ quả,1114,759,116000,88044000,63392000,4179000,9763000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1074,2025-07-12,Q3-2025,Đà Nẵng,BHX-134,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,1223,973,101000,98273000,70757000,6100000,13606000,Đang tối ưu mặt bằng,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1075,2025-04-15,Q2-2025,Cần Thơ,BHX-120,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,1026,667,115000,76705000,62131000,506000,12182000,Đang tối ưu mặt bằng,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1076,2025-08-03,Q3-2025,TP.HCM,BHX-221,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,1132,839,147000,123333000,91266000,4542000,17572000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1077,2025-11-26,Q4-2025,Đồng Nai,BHX-258,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,575,448,109000,48832000,35159000,1811000,6013000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1078,2025-06-03,Q2-2025,Đà Nẵng,BHX-218,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,450,284,150000,42600000,34080000,283000,6784000,Đang tối ưu mặt bằng,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1079,2025-03-07,Q1-2025,Cần Thơ,BHX-252,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,1438,1141,163000,185983000,148786000,1053000,25068000,Đang tối ưu mặt bằng,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1080,2025-01-04,Q1-2025,Bình Dương,BHX-137,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,1245,939,126000,118314000,95834000,768000,17046000,Đang tối ưu mặt bằng,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1081,2025-05-27,Q2-2025,TP.HCM,BHX-249,BHX Tiêu chuẩn,Hàng Khô & FMCG,Đồ uống & Sữa,586,440,165000,72600000,58806000,460000,8920000,Cảnh báo hao hụt,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1082,2025-09-14,Q3-2025,Cần Thơ,BHX-275,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,1332,972,162000,157464000,125971000,766000,23539000,Cảnh báo hao hụt,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1083,2025-12-06,Q4-2025,Đồng Nai,BHX-131,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,1218,798,154000,122892000,90940000,7374000,14892000,Đang tối ưu mặt bằng,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1084,2025-01-17,Q1-2025,Đồng Nai,BHX-177,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,471,364,133000,48412000,35825000,2872000,5648000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1085,2025-03-23,Q1-2025,Cần Thơ,BHX-246,BHX Tiêu chuẩn,Hàng Tươi sống,Thịt & Thủy sản,1200,775,151000,117025000,91280000,4181000,13579000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1086,2025-08-03,Q3-2025,TP.HCM,BHX-213,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,607,486,104000,50544000,36392000,2235000,6717000,Đang tối ưu mặt bằng,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1087,2025-11-14,Q4-2025,TP.HCM,BHX-282,BHX Chợ truyền thống,Hàng Khô & FMCG,Gạo & Gia vị,1398,975,150000,146250000,117000000,672000,22197000,Đang tối ưu mặt bằng,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1088,2025-08-19,Q3-2025,Cần Thơ,BHX-147,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,686,528,140000,73920000,59875000,360000,9305000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1089,2025-04-06,Q2-2025,Bình Dương,BHX-253,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,665,434,145000,62930000,46568000,2919000,8005000,Cảnh báo hao hụt,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1090,2025-06-24,Q2-2025,TP.HCM,BHX-127,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,1363,848,128000,108544000,80323000,6680000,15830000,Cảnh báo hao hụt,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1091,2025-07-27,Q3-2025,Cần Thơ,BHX-158,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,963,598,118000,70564000,57157000,512000,9076000,Đang tối ưu mặt bằng,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1092,2025-02-19,Q1-2025,Đồng Nai,BHX-251,BHX Mini Khu dân cư,Hàng Tươi sống,Rau củ quả,576,404,118000,47672000,34324000,2495000,6046000,Cảnh báo hao hụt,Kiểm soát tồn kho hàng khô tốt
+BHX07-1093,2025-06-16,Q2-2025,TP.HCM,BHX-164,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,1152,937,101000,94637000,68139000,3911000,12999000,Cảnh báo hao hụt,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1094,2025-08-10,Q3-2025,Cần Thơ,BHX-143,BHX Mini Khu dân cư,Hàng Tươi sống,Rau củ quả,1059,809,84000,67956000,48928000,4176000,9065000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1095,2025-06-06,Q2-2025,TP.HCM,BHX-250,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,878,640,152000,97280000,78797000,675000,11206000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1096,2025-12-26,Q4-2025,Bình Dương,BHX-267,BHX Tiêu chuẩn,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,967,786,135000,106110000,79582000,334000,14867000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1097,2025-11-10,Q4-2025,TP.HCM,BHX-276,BHX Tiêu chuẩn,Hàng Khô & FMCG,Đồ uống & Sữa,1312,908,152000,138016000,111793000,917000,17099000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1098,2025-05-10,Q2-2025,TP.HCM,BHX-206,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,1407,993,157000,155901000,126280000,780000,24829000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1099,2025-03-10,Q1-2025,Cần Thơ,BHX-292,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,424,276,113000,31188000,23079000,1809000,3483000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1100,2025-08-19,Q3-2025,TP.HCM,BHX-149,BHX Tiêu chuẩn,Hàng Khô & FMCG,Đồ uống & Sữa,1425,911,138000,125718000,101832000,732000,14072000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1101,2025-02-23,Q1-2025,TP.HCM,BHX-144,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,747,581,124000,72044000,53313000,4416000,10716000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1102,2025-06-27,Q2-2025,Đồng Nai,BHX-103,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,1235,975,177000,172575000,138060000,1018000,26381000,Đang tối ưu mặt bằng,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1103,2025-08-19,Q3-2025,Bình Dương,BHX-212,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,1355,887,84000,74508000,53646000,2866000,9661000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1104,2025-06-09,Q2-2025,TP.HCM,BHX-265,BHX Tiêu chuẩn,Hàng Tươi sống,Thịt & Thủy sản,1388,1036,147000,152292000,118788000,6344000,21751000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1105,2025-09-22,Q3-2025,Cần Thơ,BHX-199,BHX Tiêu chuẩn,Hàng Tươi sống,Rau củ quả,1022,827,101000,83527000,60139000,3196000,9819000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1106,2025-10-24,Q4-2025,TP.HCM,BHX-223,BHX Tiêu chuẩn,Hàng Tươi sống,Rau củ quả,1150,882,95000,83790000,60329000,3243000,11553000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1107,2025-10-05,Q4-2025,TP.HCM,BHX-193,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,831,644,118000,75992000,61554000,507000,11564000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1108,2025-02-12,Q1-2025,Cần Thơ,BHX-249,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,837,557,158000,88006000,70405000,685000,13905000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1109,2025-09-23,Q3-2025,Bình Dương,BHX-231,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,1285,925,108000,99900000,73926000,4163000,12639000,Cảnh báo hao hụt,Kiểm soát tồn kho hàng khô tốt
+BHX07-1110,2025-09-11,Q3-2025,Bình Dương,BHX-252,BHX Chợ truyền thống,Hàng Khô & FMCG,Gạo & Gia vị,1440,964,167000,160988000,128790000,1336000,17726000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1111,2025-02-17,Q1-2025,Bình Dương,BHX-136,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,1431,1087,151000,164137000,121461000,7935000,19589000,Cảnh báo hao hụt,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1112,2025-03-23,Q1-2025,Đồng Nai,BHX-166,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1129,752,133000,100016000,75012000,394000,14753000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1113,2025-12-19,Q4-2025,Đồng Nai,BHX-284,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,638,454,173000,78542000,58906000,258000,10839000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1114,2025-04-21,Q2-2025,Cần Thơ,BHX-139,BHX Tiêu chuẩn,Hàng Tươi sống,Rau củ quả,736,501,111000,55611000,40040000,3399000,8172000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1115,2025-06-19,Q2-2025,Cần Thơ,BHX-245,BHX Tiêu chuẩn,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,843,535,145000,77575000,58181000,428000,11681000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1116,2025-01-04,Q1-2025,TP.HCM,BHX-113,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1282,908,151000,137108000,102831000,733000,17459000,Cảnh báo hao hụt,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1117,2025-11-20,Q4-2025,Đồng Nai,BHX-173,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1101,772,134000,103448000,77586000,488000,15610000,Cảnh báo hao hụt,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1118,2025-12-24,Q4-2025,Cần Thơ,BHX-220,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,802,522,154000,80388000,65114000,328000,9979000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1119,2025-01-05,Q1-2025,Bình Dương,BHX-253,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,1408,969,104000,100776000,72559000,6283000,12510000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1120,2025-01-11,Q1-2025,TP.HCM,BHX-171,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1123,897,178000,159666000,119750000,941000,20033000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1121,2025-05-12,Q2-2025,TP.HCM,BHX-168,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,525,392,137000,53704000,43500000,363000,6237000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1122,2025-09-14,Q3-2025,Đà Nẵng,BHX-107,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,469,346,123000,42558000,34046000,205000,6362000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1123,2025-08-17,Q3-2025,Đồng Nai,BHX-272,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,1193,881,152000,133912000,99095000,6092000,15330000,Cảnh báo hao hụt,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1124,2025-05-09,Q2-2025,Đà Nẵng,BHX-228,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,1112,868,175000,151900000,121520000,1184000,18948000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1125,2025-09-09,Q3-2025,Đà Nẵng,BHX-108,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,980,708,83000,58764000,42310000,2176000,6803000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1126,2025-10-27,Q4-2025,Đà Nẵng,BHX-171,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,1023,773,135000,104355000,83484000,721000,14387000,Cảnh báo hao hụt,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1127,2025-12-24,Q4-2025,Đà Nẵng,BHX-281,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,816,630,139000,87570000,64802000,4698000,13294000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1128,2025-08-23,Q3-2025,Đồng Nai,BHX-213,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,974,728,189000,137592000,103194000,581000,17151000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1129,2025-04-24,Q2-2025,Đồng Nai,BHX-289,BHX Tiêu chuẩn,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1045,687,176000,120912000,90684000,595000,17181000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1130,2025-02-13,Q1-2025,TP.HCM,BHX-190,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,1064,764,136000,103904000,83123000,775000,12916000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1131,2025-10-08,Q4-2025,Đà Nẵng,BHX-227,BHX Tiêu chuẩn,Hàng Khô & FMCG,Đồ uống & Sữa,928,599,159000,95241000,77145000,623000,14411000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1132,2025-04-15,Q2-2025,Cần Thơ,BHX-262,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,455,288,146000,42048000,34059000,307000,5832000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1133,2025-08-27,Q3-2025,Cần Thơ,BHX-260,BHX Tiêu chuẩn,Hàng Tươi sống,Thịt & Thủy sản,1187,890,154000,137060000,106907000,3921000,15581000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1134,2025-12-01,Q4-2025,Cần Thơ,BHX-201,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,935,661,169000,111709000,87133000,5468000,14911000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1135,2025-06-18,Q2-2025,Bình Dương,BHX-207,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,722,521,161000,83881000,67944000,534000,12291000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1136,2025-01-08,Q1-2025,Cần Thơ,BHX-166,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,1420,1147,142000,162874000,120527000,8553000,24137000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1137,2025-10-02,Q4-2025,Đà Nẵng,BHX-299,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,1408,1081,129000,139449000,112954000,941000,15950000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1138,2025-08-06,Q3-2025,Cần Thơ,BHX-191,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,730,472,108000,50976000,37722000,3151000,5974000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1139,2025-05-26,Q2-2025,Bình Dương,BHX-126,BHX Tiêu chuẩn,Hàng Tươi sống,Thịt & Thủy sản,479,358,197000,70526000,55010000,3688000,9431000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1140,2025-12-01,Q4-2025,Đà Nẵng,BHX-174,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,839,610,137000,83570000,62678000,281000,10524000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1141,2025-06-23,Q2-2025,TP.HCM,BHX-216,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,1209,966,165000,159390000,127512000,819000,20091000,Đang tối ưu mặt bằng,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1142,2025-11-20,Q4-2025,Cần Thơ,BHX-253,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1213,880,161000,141680000,106260000,511000,17299000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1143,2025-05-01,Q2-2025,Cần Thơ,BHX-177,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,889,631,179000,112949000,84712000,403000,14899000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1144,2025-04-13,Q2-2025,Cần Thơ,BHX-184,BHX Chợ truyền thống,Hàng Khô & FMCG,Gạo & Gia vị,921,601,131000,78731000,62985000,601000,10860000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1145,2025-11-22,Q4-2025,Đồng Nai,BHX-261,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,803,560,168000,94080000,75264000,680000,12358000,Đang tối ưu mặt bằng,Kiểm soát tồn kho hàng khô tốt
+BHX07-1146,2025-08-16,Q3-2025,Đồng Nai,BHX-193,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,1359,849,113000,95937000,70993000,3034000,15138000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1147,2025-06-07,Q2-2025,Đồng Nai,BHX-255,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1269,1016,189000,192024000,144018000,1027000,28482000,Đang tối ưu mặt bằng,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1148,2025-08-10,Q3-2025,Bình Dương,BHX-105,BHX Tiêu chuẩn,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1442,1123,183000,205509000,154132000,1191000,26016000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1149,2025-05-03,Q2-2025,Đà Nẵng,BHX-161,BHX Mini Khu dân cư,Hàng Tươi sống,Rau củ quả,663,466,97000,45202000,32545000,1889000,5452000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1150,2025-12-02,Q4-2025,Cần Thơ,BHX-189,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,1231,786,110000,86460000,63980000,3203000,11427000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1151,2025-05-07,Q2-2025,Đồng Nai,BHX-286,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,1447,996,126000,125496000,92867000,3887000,15044000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1152,2025-12-17,Q4-2025,Bình Dương,BHX-200,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,497,378,116000,43848000,35517000,172000,5224000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1153,2025-08-11,Q3-2025,TP.HCM,BHX-130,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1143,764,165000,126060000,94545000,703000,14761000,Cảnh báo hao hụt,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1154,2025-05-12,Q2-2025,Cần Thơ,BHX-178,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,1025,709,123000,87207000,69766000,763000,10667000,Cảnh báo hao hụt,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1155,2025-02-07,Q1-2025,Cần Thơ,BHX-220,BHX Chợ truyền thống,Hàng Khô & FMCG,Gạo & Gia vị,783,619,139000,86041000,68833000,605000,12164000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1156,2025-10-16,Q4-2025,TP.HCM,BHX-150,BHX Tiêu chuẩn,Hàng Khô & FMCG,Đồ uống & Sữa,1310,860,149000,128140000,103793000,533000,19287000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1157,2025-07-23,Q3-2025,Cần Thơ,BHX-173,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,450,367,128000,46976000,34762000,2373000,5489000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1158,2025-05-13,Q2-2025,TP.HCM,BHX-160,BHX Tiêu chuẩn,Hàng Khô & FMCG,Đồ uống & Sữa,1361,853,137000,116861000,94657000,729000,14755000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1159,2025-10-11,Q4-2025,Bình Dương,BHX-244,BHX Tiêu chuẩn,Hàng Khô & FMCG,Đồ uống & Sữa,461,339,140000,47460000,38443000,225000,6636000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1160,2025-12-10,Q4-2025,Đà Nẵng,BHX-134,BHX Chợ truyền thống,Hàng Khô & FMCG,Gạo & Gia vị,1281,924,129000,119196000,95357000,624000,17685000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1161,2025-09-16,Q3-2025,Đà Nẵng,BHX-162,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,619,465,171000,79515000,59636000,252000,11735000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1162,2025-02-12,Q1-2025,Cần Thơ,BHX-171,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,645,490,165000,80850000,65489000,496000,12745000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1163,2025-09-22,Q3-2025,Đà Nẵng,BHX-164,BHX Chợ truyền thống,Hàng Khô & FMCG,Gạo & Gia vị,629,511,144000,73584000,58867000,403000,10410000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1164,2025-12-18,Q4-2025,TP.HCM,BHX-201,BHX Tiêu chuẩn,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,889,604,137000,82748000,62061000,438000,12473000,Cảnh báo hao hụt,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1165,2025-12-18,Q4-2025,Đồng Nai,BHX-296,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,614,392,165000,64680000,52391000,271000,8260000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1166,2025-08-28,Q3-2025,TP.HCM,BHX-141,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,616,393,132000,51876000,41501000,244000,6480000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1167,2025-04-17,Q2-2025,Đồng Nai,BHX-298,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,807,628,112000,70336000,50642000,4682000,9284000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1168,2025-04-18,Q2-2025,Cần Thơ,BHX-256,BHX Tiêu chuẩn,Hàng Khô & FMCG,Đồ uống & Sữa,1299,911,156000,142116000,115114000,850000,17357000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1169,2025-12-15,Q4-2025,Đà Nẵng,BHX-268,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,442,354,156000,55224000,44731000,333000,7004000,Cảnh báo hao hụt,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1170,2025-01-23,Q1-2025,Cần Thơ,BHX-154,BHX Chợ truyền thống,Hàng Khô & FMCG,Gạo & Gia vị,1266,1010,133000,134330000,107464000,1039000,15866000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1171,2025-09-22,Q3-2025,Đồng Nai,BHX-134,BHX Tiêu chuẩn,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1285,1026,179000,183654000,137740000,1021000,23202000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1172,2025-11-02,Q4-2025,TP.HCM,BHX-153,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,670,533,129000,68757000,50880000,2392000,9125000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1173,2025-03-23,Q1-2025,Đà Nẵng,BHX-282,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,555,450,108000,48600000,35964000,2662000,6522000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1174,2025-01-13,Q1-2025,Cần Thơ,BHX-213,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,1375,936,106000,99216000,71436000,5973000,15313000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1175,2025-01-16,Q1-2025,Cần Thơ,BHX-212,BHX Tiêu chuẩn,Hàng Tươi sống,Thịt & Thủy sản,840,618,176000,108768000,84839000,3450000,16224000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1176,2025-06-01,Q2-2025,Đồng Nai,BHX-136,BHX Tiêu chuẩn,Hàng Tươi sống,Thịt & Thủy sản,567,438,189000,82782000,64570000,2840000,11262000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1177,2025-05-03,Q2-2025,Đà Nẵng,BHX-187,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,1277,1037,119000,123403000,91318000,3942000,15097000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1178,2025-02-06,Q1-2025,TP.HCM,BHX-287,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,525,349,155000,54095000,43276000,247000,7451000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1179,2025-09-20,Q3-2025,TP.HCM,BHX-183,BHX Chợ truyền thống,Hàng Tươi sống,Thịt & Thủy sản,958,600,186000,111600000,87048000,5347000,14938000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1180,2025-12-22,Q4-2025,Đồng Nai,BHX-244,BHX Mini Khu dân cư,Hàng Tươi sống,Rau củ quả,593,463,112000,51856000,37336000,3081000,8148000,Cảnh báo hao hụt,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1181,2025-02-12,Q1-2025,Đồng Nai,BHX-265,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,1004,804,166000,133464000,106771000,776000,19259000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1182,2025-05-04,Q2-2025,TP.HCM,BHX-177,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1401,917,187000,171479000,128609000,766000,26775000,Cảnh báo hao hụt,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1183,2025-08-04,Q3-2025,Đà Nẵng,BHX-249,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,807,517,149000,77033000,60086000,3759000,9873000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1184,2025-12-06,Q4-2025,TP.HCM,BHX-243,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,1045,682,124000,84568000,67654000,467000,11857000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1185,2025-03-05,Q1-2025,Bình Dương,BHX-275,BHX Mini Khu dân cư,Hàng Tươi sống,Rau củ quả,901,724,96000,69504000,50043000,3624000,10882000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1186,2025-11-17,Q4-2025,TP.HCM,BHX-180,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,1376,1015,156000,158340000,126672000,1353000,17988000,Đang tối ưu mặt bằng,Kiểm soát tồn kho hàng khô tốt
+BHX07-1187,2025-05-18,Q2-2025,TP.HCM,BHX-284,BHX Tiêu chuẩn,Hàng Tươi sống,Thịt & Thủy sản,454,330,183000,60390000,47104000,3141000,8983000,Cảnh báo hao hụt,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1188,2025-11-21,Q4-2025,Cần Thơ,BHX-272,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,583,385,132000,50820000,40656000,314000,5785000,Cảnh báo hao hụt,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1189,2025-06-26,Q2-2025,Đà Nẵng,BHX-187,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,557,405,148000,59940000,44955000,350000,8801000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1190,2025-01-24,Q1-2025,Cần Thơ,BHX-141,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,569,457,139000,63523000,47642000,262000,8535000,Cảnh báo hao hụt,Kiểm soát tồn kho hàng khô tốt
+BHX07-1191,2025-12-20,Q4-2025,Đà Nẵng,BHX-192,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,920,597,143000,85371000,68297000,457000,11503000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1192,2025-09-03,Q3-2025,TP.HCM,BHX-221,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,1234,880,108000,95040000,70330000,3856000,11624000,Đang tối ưu mặt bằng,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1193,2025-07-01,Q3-2025,Cần Thơ,BHX-280,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,942,649,131000,85019000,68865000,561000,13590000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1194,2025-06-14,Q2-2025,Cần Thơ,BHX-292,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,424,338,139000,46982000,34767000,2726000,5765000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1195,2025-03-01,Q1-2025,Đồng Nai,BHX-117,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,1361,883,146000,128918000,103134000,666000,18873000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1196,2025-11-01,Q4-2025,Bình Dương,BHX-221,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1226,868,184000,159712000,119784000,565000,22170000,Cảnh báo hao hụt,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1197,2025-12-26,Q4-2025,Cần Thơ,BHX-184,BHX Chợ truyền thống,Hàng Khô & FMCG,Gạo & Gia vị,1351,1051,126000,132426000,105941000,993000,17186000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1198,2025-11-01,Q4-2025,Cần Thơ,BHX-119,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,1356,952,146000,138992000,102854000,5655000,18180000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1199,2025-03-18,Q1-2025,Cần Thơ,BHX-165,BHX Tiêu chuẩn,Hàng Tươi sống,Thịt & Thủy sản,876,705,160000,112800000,87984000,4116000,12625000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1200,2025-09-10,Q3-2025,TP.HCM,BHX-163,BHX Tiêu chuẩn,Hàng Khô & FMCG,Đồ uống & Sữa,954,674,155000,104470000,84621000,420000,14605000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1201,2025-02-15,Q1-2025,TP.HCM,BHX-122,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,636,403,120000,48360000,35786000,2330000,6424000,Đang tối ưu mặt bằng,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1202,2025-11-17,Q4-2025,Đà Nẵng,BHX-255,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,742,577,141000,81357000,65899000,438000,9071000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1203,2025-08-18,Q3-2025,Bình Dương,BHX-181,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,1400,966,177000,170982000,136786000,1201000,20546000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1204,2025-10-07,Q4-2025,Đà Nẵng,BHX-185,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1146,883,163000,143929000,107947000,428000,17518000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1205,2025-10-01,Q4-2025,TP.HCM,BHX-231,BHX Tiêu chuẩn,Hàng Khô & FMCG,Đồ uống & Sữa,796,585,164000,95940000,77711000,620000,14209000,Cảnh báo hao hụt,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1206,2025-09-19,Q3-2025,TP.HCM,BHX-202,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,1327,960,116000,111360000,80179000,3901000,17160000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1207,2025-06-05,Q2-2025,TP.HCM,BHX-133,BHX Tiêu chuẩn,Hàng Tươi sống,Thịt & Thủy sản,809,597,172000,102684000,80094000,3644000,11950000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1208,2025-10-07,Q4-2025,Đà Nẵng,BHX-274,BHX Tiêu chuẩn,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,457,306,182000,55692000,41769000,162000,6589000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1209,2025-07-11,Q3-2025,Bình Dương,BHX-291,BHX Tiêu chuẩn,Hàng Tươi sống,Rau củ quả,694,472,102000,48144000,34664000,2321000,7141000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1210,2025-11-20,Q4-2025,Cần Thơ,BHX-274,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,912,593,150000,88950000,72050000,569000,14105000,Cảnh báo hao hụt,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1211,2025-12-17,Q4-2025,Đồng Nai,BHX-102,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,819,539,175000,94325000,73574000,3251000,12682000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1212,2025-03-02,Q1-2025,Bình Dương,BHX-238,BHX Chợ truyền thống,Hàng Khô & FMCG,Gạo & Gia vị,1064,727,134000,97418000,77934000,585000,14010000,Cảnh báo hao hụt,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1213,2025-08-01,Q3-2025,TP.HCM,BHX-238,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,1288,1016,138000,140208000,113568000,834000,22107000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1214,2025-07-28,Q3-2025,Đồng Nai,BHX-278,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,1121,770,145000,111650000,87087000,5559000,12671000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1215,2025-04-24,Q2-2025,Đồng Nai,BHX-181,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,1234,766,150000,114900000,89622000,4431000,16854000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1216,2025-02-17,Q1-2025,TP.HCM,BHX-151,BHX Tiêu chuẩn,Hàng Khô & FMCG,Đồ uống & Sữa,587,463,120000,55560000,45004000,402000,6843000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1217,2025-02-10,Q1-2025,Đà Nẵng,BHX-190,BHX Chợ truyền thống,Hàng Tươi sống,Thịt & Thủy sản,629,470,195000,91650000,71487000,2926000,12500000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1218,2025-11-10,Q4-2025,TP.HCM,BHX-267,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,1258,856,168000,143808000,116484000,826000,20776000,Đang tối ưu mặt bằng,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1219,2025-04-27,Q2-2025,Cần Thơ,BHX-205,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,641,412,190000,78280000,61058000,2806000,10669000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1220,2025-03-13,Q1-2025,Cần Thơ,BHX-160,BHX Mini Khu dân cư,Hàng Tươi sống,Rau củ quả,1347,1016,110000,111760000,80467000,6586000,15650000,Cảnh báo hao hụt,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1221,2025-08-23,Q3-2025,Cần Thơ,BHX-112,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,508,401,107000,42907000,31751000,1761000,6098000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1222,2025-02-15,Q1-2025,Đồng Nai,BHX-163,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,1196,816,109000,88944000,64040000,4969000,10395000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1223,2025-05-03,Q2-2025,Bình Dương,BHX-292,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,1393,1016,157000,159512000,129205000,967000,18620000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1224,2025-03-09,Q1-2025,Đồng Nai,BHX-216,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,685,468,139000,65052000,48789000,361000,8111000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1225,2025-05-11,Q2-2025,Đồng Nai,BHX-120,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,714,578,171000,98838000,74128000,529000,14858000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1226,2025-11-11,Q4-2025,TP.HCM,BHX-115,BHX Chợ truyền thống,Hàng Tươi sống,Thịt & Thủy sản,965,726,175000,127050000,99099000,4976000,18398000,Cảnh báo hao hụt,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1227,2025-06-10,Q2-2025,TP.HCM,BHX-128,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,854,656,128000,83968000,67174000,650000,12806000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1228,2025-06-25,Q2-2025,TP.HCM,BHX-150,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,1404,969,128000,124032000,99226000,560000,17246000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1229,2025-04-19,Q2-2025,Đồng Nai,BHX-283,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,647,452,144000,65088000,48165000,3743000,9085000,Cảnh báo hao hụt,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1230,2025-10-05,Q4-2025,Bình Dương,BHX-117,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,1360,1072,99000,106128000,76412000,5546000,16469000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1231,2025-12-14,Q4-2025,TP.HCM,BHX-222,BHX Tiêu chuẩn,Hàng Tươi sống,Rau củ quả,662,476,82000,39032000,28103000,2207000,4377000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1232,2025-07-13,Q3-2025,TP.HCM,BHX-197,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,961,692,134000,92728000,68619000,4557000,12224000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1233,2025-06-12,Q2-2025,TP.HCM,BHX-184,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,551,384,145000,55680000,45101000,318000,8373000,Cảnh báo hao hụt,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1234,2025-03-15,Q1-2025,Bình Dương,BHX-175,BHX Chợ truyền thống,Hàng Tươi sống,Thịt & Thủy sản,604,471,198000,93258000,72741000,4873000,13831000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1235,2025-08-10,Q3-2025,Bình Dương,BHX-255,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,557,407,137000,55759000,41819000,261000,6651000,Cảnh báo hao hụt,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1236,2025-10-24,Q4-2025,Bình Dương,BHX-228,BHX Tiêu chuẩn,Hàng Khô & FMCG,Đồ uống & Sữa,734,479,115000,55085000,44619000,391000,6206000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1237,2025-08-03,Q3-2025,Đà Nẵng,BHX-244,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,958,691,113000,78083000,57781000,4725000,10684000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1238,2025-10-03,Q4-2025,TP.HCM,BHX-215,BHX Chợ truyền thống,Hàng Tươi sống,Thịt & Thủy sản,982,667,148000,98716000,76998000,4577000,11605000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1239,2025-10-15,Q4-2025,Cần Thơ,BHX-248,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1442,1019,185000,188515000,141386000,719000,23446000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1240,2025-03-05,Q1-2025,TP.HCM,BHX-151,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,1315,833,86000,71638000,51579000,4627000,8554000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1241,2025-09-27,Q3-2025,Cần Thơ,BHX-149,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,1274,917,180000,165060000,132048000,907000,21044000,Đang tối ưu mặt bằng,Kiểm soát tồn kho hàng khô tốt
+BHX07-1242,2025-06-14,Q2-2025,Đà Nẵng,BHX-170,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,771,548,161000,88228000,66171000,423000,9896000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1243,2025-06-11,Q2-2025,Bình Dương,BHX-104,BHX Tiêu chuẩn,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1160,790,181000,142990000,107242000,776000,17828000,Đang tối ưu mặt bằng,Kiểm soát tồn kho hàng khô tốt
+BHX07-1244,2025-10-01,Q4-2025,Bình Dương,BHX-255,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,778,609,93000,56637000,40779000,2064000,7262000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1245,2025-07-04,Q3-2025,Đồng Nai,BHX-260,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,1322,821,117000,96057000,71082000,3268000,12712000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1246,2025-09-19,Q3-2025,Bình Dương,BHX-272,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,895,573,144000,82512000,61884000,391000,9951000,Cảnh báo hao hụt,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1247,2025-03-20,Q1-2025,Bình Dương,BHX-183,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,1268,822,145000,119190000,88201000,7392000,17224000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1248,2025-04-23,Q2-2025,Đà Nẵng,BHX-240,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,1384,963,160000,154080000,123264000,1119000,19647000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1249,2025-02-06,Q1-2025,TP.HCM,BHX-133,BHX Tiêu chuẩn,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1150,907,147000,133329000,99997000,425000,17017000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1250,2025-09-22,Q3-2025,Bình Dương,BHX-156,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,877,710,146000,103660000,76708000,3604000,15708000,Cảnh báo hao hụt,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1251,2025-01-28,Q1-2025,Đà Nẵng,BHX-184,BHX Mini Khu dân cư,Hàng Tươi sống,Rau củ quả,774,539,112000,60368000,43465000,2807000,7156000,Đang tối ưu mặt bằng,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1252,2025-11-26,Q4-2025,Cần Thơ,BHX-112,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,1074,851,129000,109779000,87823000,760000,12328000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1253,2025-03-02,Q1-2025,Cần Thơ,BHX-244,BHX Chợ truyền thống,Hàng Khô & FMCG,Gạo & Gia vị,1070,750,173000,129750000,103800000,884000,19272000,Cảnh báo hao hụt,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1254,2025-10-08,Q4-2025,Cần Thơ,BHX-125,BHX Tiêu chuẩn,Hàng Khô & FMCG,Đồ uống & Sữa,687,508,161000,81788000,66248000,454000,9503000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1255,2025-11-04,Q4-2025,Đồng Nai,BHX-164,BHX Tiêu chuẩn,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,793,530,178000,94340000,70755000,467000,12967000,Đang tối ưu mặt bằng,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1256,2025-05-06,Q2-2025,Đà Nẵng,BHX-186,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,1023,812,147000,119364000,88329000,3969000,18369000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1257,2025-03-20,Q1-2025,Cần Thơ,BHX-106,BHX Tiêu chuẩn,Hàng Tươi sống,Thịt & Thủy sản,499,368,199000,73232000,57121000,2549000,9365000,Đang tối ưu mặt bằng,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1258,2025-03-07,Q1-2025,Đồng Nai,BHX-146,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,1359,961,126000,121086000,89604000,7596000,17432000,Cảnh báo hao hụt,Kiểm soát tồn kho hàng khô tốt
+BHX07-1259,2025-08-10,Q3-2025,TP.HCM,BHX-274,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,663,485,136000,65960000,53428000,358000,9374000,Đang tối ưu mặt bằng,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1260,2025-07-04,Q3-2025,TP.HCM,BHX-172,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,1441,966,142000,137172000,111109000,734000,15720000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1261,2025-10-13,Q4-2025,Bình Dương,BHX-277,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,857,615,150000,92250000,68265000,2811000,12026000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1262,2025-11-12,Q4-2025,Bình Dương,BHX-233,BHX Tiêu chuẩn,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,801,523,163000,85249000,63937000,485000,13330000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1263,2025-06-11,Q2-2025,Cần Thơ,BHX-174,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,441,280,193000,54040000,42151000,1589000,6008000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1264,2025-12-12,Q4-2025,TP.HCM,BHX-272,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,753,470,155000,72850000,54638000,250000,9011000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1265,2025-11-16,Q4-2025,Đà Nẵng,BHX-298,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,452,301,173000,52073000,40617000,1765000,7878000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1266,2025-10-15,Q4-2025,Cần Thơ,BHX-169,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,972,624,140000,87360000,65520000,312000,13112000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1267,2025-07-21,Q3-2025,Đà Nẵng,BHX-141,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,944,706,116000,81896000,60603000,4736000,9870000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1268,2025-12-09,Q4-2025,Bình Dương,BHX-156,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,1120,780,137000,106860000,79076000,4720000,16723000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1269,2025-11-19,Q4-2025,Bình Dương,BHX-211,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,442,296,166000,49136000,39309000,213000,5648000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1270,2025-09-22,Q3-2025,Cần Thơ,BHX-189,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,517,334,118000,39412000,31924000,219000,5359000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1271,2025-05-15,Q2-2025,Cần Thơ,BHX-220,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,1161,876,137000,120012000,96010000,673000,18760000,Đang tối ưu mặt bằng,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1272,2025-07-18,Q3-2025,Đồng Nai,BHX-252,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,981,688,175000,120400000,90300000,620000,17809000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1273,2025-04-25,Q2-2025,Bình Dương,BHX-267,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,723,524,124000,64976000,52631000,463000,8721000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1274,2025-06-22,Q2-2025,Đồng Nai,BHX-106,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,959,679,114000,77406000,57280000,3608000,9743000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1275,2025-01-06,Q1-2025,Đồng Nai,BHX-240,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,620,489,171000,83619000,66895000,461000,11881000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1276,2025-08-07,Q3-2025,Bình Dương,BHX-145,BHX Chợ truyền thống,Hàng Tươi sống,Thịt & Thủy sản,1086,870,189000,164430000,128255000,6884000,19022000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1277,2025-11-02,Q4-2025,TP.HCM,BHX-150,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,479,351,145000,50895000,40716000,297000,7791000,Cảnh báo hao hụt,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1278,2025-02-01,Q1-2025,Đồng Nai,BHX-242,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,1196,949,112000,106288000,76527000,6428000,13346000,Cảnh báo hao hụt,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1279,2025-03-25,Q1-2025,TP.HCM,BHX-148,BHX Mini Khu dân cư,Hàng Tươi sống,Rau củ quả,1429,1146,107000,122622000,88288000,4450000,15540000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1280,2025-08-01,Q3-2025,Đà Nẵng,BHX-272,BHX Tiêu chuẩn,Hàng Tươi sống,Thịt & Thủy sản,1012,631,202000,127462000,99420000,4637000,18243000,Đang tối ưu mặt bằng,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1281,2025-06-25,Q2-2025,Cần Thơ,BHX-289,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,838,617,149000,91933000,68950000,277000,12749000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1282,2025-06-26,Q2-2025,TP.HCM,BHX-106,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1405,1016,176000,178816000,134112000,667000,23994000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1283,2025-08-04,Q3-2025,Bình Dương,BHX-299,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,1407,997,185000,184445000,143867000,8586000,29075000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1284,2025-05-09,Q2-2025,TP.HCM,BHX-249,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,1431,1058,91000,96278000,69320000,4072000,13627000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1285,2025-12-17,Q4-2025,Cần Thơ,BHX-122,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1162,811,134000,108674000,81506000,370000,13095000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1286,2025-06-26,Q2-2025,Bình Dương,BHX-268,BHX Tiêu chuẩn,Hàng Tươi sống,Thịt & Thủy sản,752,532,202000,107464000,83822000,3581000,11925000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1287,2025-09-17,Q3-2025,Bình Dương,BHX-209,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,1373,922,154000,141988000,113590000,758000,18934000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1288,2025-03-02,Q1-2025,Đà Nẵng,BHX-199,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1306,944,163000,153872000,115404000,623000,17973000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1289,2025-08-07,Q3-2025,TP.HCM,BHX-292,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,889,635,137000,86995000,64376000,5477000,10008000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1290,2025-09-14,Q3-2025,Cần Thơ,BHX-226,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,673,427,119000,50813000,41159000,311000,6073000,Đang tối ưu mặt bằng,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1291,2025-07-06,Q3-2025,Bình Dương,BHX-298,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,707,466,140000,65240000,48278000,2418000,8405000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1292,2025-04-26,Q2-2025,Đà Nẵng,BHX-205,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,430,316,111000,35076000,25956000,1182000,5178000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1293,2025-07-03,Q3-2025,Đà Nẵng,BHX-246,BHX Tiêu chuẩn,Hàng Tươi sống,Rau củ quả,1353,925,90000,83250000,59940000,4653000,11922000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1294,2025-09-26,Q3-2025,Đồng Nai,BHX-248,BHX Tiêu chuẩn,Hàng Tươi sống,Thịt & Thủy sản,519,378,158000,59724000,46585000,2901000,7370000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1295,2025-06-25,Q2-2025,Đồng Nai,BHX-259,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,1060,765,108000,82620000,61139000,2567000,9910000,Đang tối ưu mặt bằng,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1296,2025-08-19,Q3-2025,TP.HCM,BHX-279,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,462,297,154000,45738000,37048000,223000,5072000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1297,2025-12-19,Q4-2025,Bình Dương,BHX-294,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,891,602,142000,85484000,69242000,636000,12782000,Cảnh báo hao hụt,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1298,2025-08-12,Q3-2025,Bình Dương,BHX-142,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,556,386,127000,49022000,36276000,2546000,6437000,Đang tối ưu mặt bằng,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1299,2025-03-07,Q1-2025,Đồng Nai,BHX-166,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1076,853,143000,121979000,91484000,496000,15917000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1300,2025-02-21,Q1-2025,TP.HCM,BHX-184,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,1262,1033,140000,144620000,115696000,1234000,16140000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1301,2025-12-18,Q4-2025,Đà Nẵng,BHX-136,BHX Mini Khu dân cư,Hàng Tươi sống,Rau củ quả,803,613,106000,64978000,46784000,3882000,7412000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1302,2025-01-23,Q1-2025,Cần Thơ,BHX-111,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,803,651,81000,52731000,37966000,2190000,8422000,Cảnh báo hao hụt,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1303,2025-04-12,Q2-2025,Đà Nẵng,BHX-238,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,983,794,193000,153242000,119529000,6846000,18640000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1304,2025-10-19,Q4-2025,Bình Dương,BHX-160,BHX Tiêu chuẩn,Hàng Khô & FMCG,Đồ uống & Sữa,1279,842,119000,100198000,81160000,523000,14338000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1305,2025-03-09,Q1-2025,Đồng Nai,BHX-174,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,1232,999,117000,116883000,86493000,6246000,14216000,Cảnh báo hao hụt,Kiểm soát tồn kho hàng khô tốt
+BHX07-1306,2025-01-18,Q1-2025,Bình Dương,BHX-169,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1044,754,151000,113854000,85390000,663000,17604000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1307,2025-12-14,Q4-2025,Đồng Nai,BHX-250,BHX Mini Khu dân cư,Hàng Tươi sống,Rau củ quả,918,677,88000,59576000,42895000,3959000,9428000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1308,2025-11-21,Q4-2025,TP.HCM,BHX-144,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,1056,733,125000,91625000,67802000,3497000,13446000,Cảnh báo hao hụt,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1309,2025-07-19,Q3-2025,Đà Nẵng,BHX-125,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,924,575,143000,82225000,60846000,4760000,9882000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1310,2025-09-25,Q3-2025,Đà Nẵng,BHX-221,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,788,600,83000,49800000,35856000,2284000,6329000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1311,2025-08-21,Q3-2025,Đồng Nai,BHX-164,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,896,646,163000,105298000,85291000,742000,12820000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1312,2025-02-06,Q1-2025,TP.HCM,BHX-217,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,1273,882,97000,85554000,61599000,4060000,12159000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1313,2025-01-16,Q1-2025,TP.HCM,BHX-206,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,455,361,116000,41876000,33920000,302000,5102000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1314,2025-06-25,Q2-2025,Cần Thơ,BHX-165,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1358,1024,184000,188416000,141312000,825000,26008000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1315,2025-05-14,Q2-2025,Đà Nẵng,BHX-241,BHX Tiêu chuẩn,Hàng Tươi sống,Rau củ quả,1345,938,97000,90986000,65510000,3412000,13003000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1316,2025-01-04,Q1-2025,Đà Nẵng,BHX-104,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,899,637,118000,75166000,60884000,304000,10494000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1317,2025-05-13,Q2-2025,Đà Nẵng,BHX-295,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,1331,1041,132000,137412000,111304000,586000,18554000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1318,2025-01-28,Q1-2025,Cần Thơ,BHX-185,BHX Chợ truyền thống,Hàng Khô & FMCG,Gạo & Gia vị,621,458,150000,68700000,54960000,403000,9165000,Cảnh báo hao hụt,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1319,2025-02-08,Q1-2025,TP.HCM,BHX-248,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,1397,1085,129000,139965000,103574000,4379000,17812000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1320,2025-11-13,Q4-2025,Đồng Nai,BHX-150,BHX Chợ truyền thống,Hàng Tươi sống,Thịt & Thủy sản,1306,998,161000,160678000,125329000,7614000,24531000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1321,2025-05-21,Q2-2025,Cần Thơ,BHX-280,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,863,624,165000,102960000,82368000,582000,13957000,Cảnh báo hao hụt,Kiểm soát tồn kho hàng khô tốt
+BHX07-1322,2025-06-25,Q2-2025,Đồng Nai,BHX-247,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,638,400,117000,46800000,33696000,2784000,5903000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1323,2025-09-07,Q3-2025,TP.HCM,BHX-180,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,1401,1006,130000,130780000,104624000,583000,19195000,Cảnh báo hao hụt,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1324,2025-10-23,Q4-2025,Cần Thơ,BHX-293,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,983,659,178000,117302000,91496000,5947000,17222000,Đang tối ưu mặt bằng,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1325,2025-09-08,Q3-2025,Bình Dương,BHX-264,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,1220,944,165000,155760000,124608000,1215000,22691000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1326,2025-07-06,Q3-2025,TP.HCM,BHX-164,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,1020,775,121000,93775000,75958000,640000,13383000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1327,2025-09-12,Q3-2025,Cần Thơ,BHX-222,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,721,541,157000,84937000,68799000,397000,12204000,Cảnh báo hao hụt,Kiểm soát tồn kho hàng khô tốt
+BHX07-1328,2025-09-17,Q3-2025,Cần Thơ,BHX-227,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,855,587,155000,90985000,67329000,4358000,12220000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1329,2025-01-23,Q1-2025,Bình Dương,BHX-239,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,1271,1008,167000,168336000,136352000,1182000,26316000,Cảnh báo hao hụt,Kiểm soát tồn kho hàng khô tốt
+BHX07-1330,2025-06-15,Q2-2025,Bình Dương,BHX-197,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1186,787,147000,115689000,86767000,656000,16753000,Cảnh báo hao hụt,Kiểm soát tồn kho hàng khô tốt
+BHX07-1331,2025-07-20,Q3-2025,Bình Dương,BHX-233,BHX Tiêu chuẩn,Hàng Tươi sống,Rau củ quả,1206,961,99000,95139000,68500000,3556000,12494000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1332,2025-10-13,Q4-2025,Đồng Nai,BHX-229,BHX Tiêu chuẩn,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1298,1050,174000,182700000,137025000,957000,24311000,Đang tối ưu mặt bằng,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1333,2025-06-21,Q2-2025,Đồng Nai,BHX-267,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,531,429,134000,57486000,42540000,2221000,7485000,Cảnh báo hao hụt,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1334,2025-03-18,Q1-2025,Đà Nẵng,BHX-161,BHX Chợ truyền thống,Hàng Khô & FMCG,Gạo & Gia vị,474,367,177000,64959000,51967000,478000,9130000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1335,2025-10-05,Q4-2025,Cần Thơ,BHX-152,BHX Chợ truyền thống,Hàng Khô & FMCG,Gạo & Gia vị,598,401,153000,61353000,49082000,298000,7037000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1336,2025-07-06,Q3-2025,TP.HCM,BHX-132,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,766,591,122000,72102000,53355000,3222000,9252000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1337,2025-08-02,Q3-2025,Đồng Nai,BHX-272,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,539,440,170000,74800000,59840000,334000,9831000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1338,2025-03-23,Q1-2025,TP.HCM,BHX-231,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,857,580,205000,118900000,92742000,6062000,15862000,Cảnh báo hao hụt,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1339,2025-10-22,Q4-2025,TP.HCM,BHX-287,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,421,301,167000,50267000,40716000,308000,6788000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1340,2025-03-17,Q1-2025,Đà Nẵng,BHX-159,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,1199,939,95000,89205000,64228000,3229000,10472000,Đang tối ưu mặt bằng,Kiểm soát tồn kho hàng khô tốt
+BHX07-1341,2025-11-23,Q4-2025,TP.HCM,BHX-107,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,1150,837,197000,164889000,128613000,5153000,22584000,Cảnh báo hao hụt,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1342,2025-06-15,Q2-2025,Đồng Nai,BHX-166,BHX Chợ truyền thống,Hàng Tươi sống,Thịt & Thủy sản,1179,905,142000,128510000,100238000,7216000,20381000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1343,2025-08-20,Q3-2025,Bình Dương,BHX-253,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,1268,1014,108000,109512000,81039000,6376000,12908000,Đang tối ưu mặt bằng,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1344,2025-07-18,Q3-2025,Đà Nẵng,BHX-206,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,933,699,115000,80385000,59485000,4283000,12674000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1345,2025-06-02,Q2-2025,Bình Dương,BHX-218,BHX Tiêu chuẩn,Hàng Tươi sống,Rau củ quả,1130,802,84000,67368000,48505000,2910000,8167000,Đang tối ưu mặt bằng,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1346,2025-10-19,Q4-2025,Bình Dương,BHX-284,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,890,635,131000,83185000,67380000,365000,12583000,Đang tối ưu mặt bằng,Kiểm soát tồn kho hàng khô tốt
+BHX07-1347,2025-07-23,Q3-2025,Đồng Nai,BHX-252,BHX Mini Khu dân cư,Hàng Tươi sống,Rau củ quả,586,374,109000,40766000,29352000,2318000,5251000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1348,2025-02-02,Q1-2025,Bình Dương,BHX-154,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,582,439,130000,57070000,42232000,2691000,7731000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1349,2025-02-26,Q1-2025,Bình Dương,BHX-266,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,760,493,154000,75922000,60738000,412000,8697000,Cảnh báo hao hụt,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1350,2025-06-15,Q2-2025,Đồng Nai,BHX-219,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,944,718,145000,104110000,84329000,601000,16447000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1351,2025-03-04,Q1-2025,Đồng Nai,BHX-245,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,883,707,139000,98273000,72722000,3209000,11805000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1352,2025-03-13,Q1-2025,Bình Dương,BHX-149,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,946,710,113000,80230000,59370000,3548000,9269000,Cảnh báo hao hụt,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1353,2025-09-26,Q3-2025,Đà Nẵng,BHX-239,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,879,649,111000,72039000,53309000,2249000,9355000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1354,2025-11-09,Q4-2025,TP.HCM,BHX-203,BHX Mini Khu dân cư,Hàng Tươi sống,Thịt & Thủy sản,947,678,190000,128820000,100480000,3639000,20321000,Cảnh báo hao hụt,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1355,2025-08-27,Q3-2025,Cần Thơ,BHX-178,BHX Tiêu chuẩn,Hàng Tươi sống,Rau củ quả,952,719,95000,68305000,49180000,4312000,8351000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1356,2025-06-01,Q2-2025,TP.HCM,BHX-199,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,1222,781,149000,116369000,86113000,3660000,13871000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1357,2025-11-10,Q4-2025,TP.HCM,BHX-147,BHX Tiêu chuẩn,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1227,916,133000,121828000,91371000,372000,17192000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1358,2025-02-01,Q1-2025,Bình Dương,BHX-165,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,1001,652,120000,78240000,57898000,3377000,10256000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1359,2025-06-16,Q2-2025,Bình Dương,BHX-210,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,432,311,155000,48205000,38564000,228000,6982000,Cảnh báo hao hụt,Kiểm soát tồn kho hàng khô tốt
+BHX07-1360,2025-01-21,Q1-2025,TP.HCM,BHX-163,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,744,496,157000,77872000,63076000,427000,10215000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1361,2025-08-26,Q3-2025,TP.HCM,BHX-226,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,1149,784,157000,123088000,99701000,676000,15128000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1362,2025-02-21,Q1-2025,Bình Dương,BHX-297,BHX Chợ truyền thống,Hàng Tươi sống,Thịt & Thủy sản,1109,728,187000,136136000,106186000,4721000,14992000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1363,2025-04-16,Q2-2025,TP.HCM,BHX-220,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,835,672,160000,107520000,86016000,871000,16659000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1364,2025-04-12,Q2-2025,Bình Dương,BHX-131,BHX Chợ truyền thống,Hàng Khô & FMCG,Đồ uống & Sữa,572,435,166000,72210000,58490000,292000,8231000,Đang tối ưu mặt bằng,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1365,2025-08-22,Q3-2025,TP.HCM,BHX-189,BHX Tiêu chuẩn,Hàng Tươi sống,Thịt & Thủy sản,632,489,147000,71883000,56069000,3454000,10101000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1366,2025-12-01,Q4-2025,TP.HCM,BHX-198,BHX Mini Khu dân cư,Hàng Khô & FMCG,Gạo & Gia vị,695,500,149000,74500000,59600000,433000,10382000,Đang tối ưu mặt bằng,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1367,2025-07-18,Q3-2025,Đồng Nai,BHX-134,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,1050,822,180000,147960000,118368000,891000,17936000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1368,2025-10-16,Q4-2025,Bình Dương,BHX-124,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,1057,862,121000,104302000,77183000,6397000,12196000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1369,2025-06-23,Q2-2025,Đà Nẵng,BHX-131,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1183,754,137000,103298000,77474000,594000,12976000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1370,2025-08-04,Q3-2025,Cần Thơ,BHX-274,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1265,910,143000,130130000,97598000,570000,17620000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1371,2025-05-01,Q2-2025,Đồng Nai,BHX-192,BHX Mini Khu dân cư,Hàng Tươi sống,Trái cây tươi,1333,993,133000,132069000,97731000,6231000,20859000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1372,2025-11-21,Q4-2025,Bình Dương,BHX-251,BHX Chợ truyền thống,Hàng Tươi sống,Thịt & Thủy sản,629,424,172000,72928000,56884000,3631000,8269000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1373,2025-07-22,Q3-2025,Bình Dương,BHX-296,BHX Chợ truyền thống,Hàng Khô & FMCG,Gạo & Gia vị,1257,874,181000,158194000,126555000,1127000,20308000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1374,2025-08-05,Q3-2025,Bình Dương,BHX-236,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,874,686,135000,92610000,74088000,732000,12023000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1375,2025-01-10,Q1-2025,Đồng Nai,BHX-131,BHX Mini Khu dân cư,Hàng Tươi sống,Rau củ quả,562,458,116000,53128000,38252000,1688000,6042000,Cảnh báo hao hụt,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1376,2025-12-10,Q4-2025,TP.HCM,BHX-134,BHX Chợ truyền thống,Hàng Tươi sống,Thịt & Thủy sản,879,687,167000,114729000,89489000,4249000,14954000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1377,2025-08-10,Q3-2025,Đồng Nai,BHX-111,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,1033,827,155000,128185000,102548000,1024000,18273000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1378,2025-08-27,Q3-2025,Cần Thơ,BHX-116,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,912,569,142000,80798000,59791000,5003000,10592000,Cảnh báo hao hụt,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1379,2025-09-03,Q3-2025,Đà Nẵng,BHX-181,BHX Tiêu chuẩn,Hàng Tươi sống,Thịt & Thủy sản,931,735,200000,147000000,114660000,7739000,23002000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1380,2025-06-09,Q2-2025,Bình Dương,BHX-171,BHX Tiêu chuẩn,Hàng Khô & FMCG,Gạo & Gia vị,557,388,128000,49664000,39731000,371000,6329000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1381,2025-09-05,Q3-2025,Cần Thơ,BHX-200,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1298,980,146000,143080000,107310000,683000,21241000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1382,2025-11-13,Q4-2025,Cần Thơ,BHX-222,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,1030,801,164000,131364000,106405000,778000,15051000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1383,2025-09-12,Q3-2025,Đồng Nai,BHX-177,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,521,413,152000,62776000,47082000,337000,9332000,Hoạt động ổn định,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1384,2025-07-03,Q3-2025,Bình Dương,BHX-289,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,455,354,87000,30798000,22175000,1260000,4093000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1385,2025-06-19,Q2-2025,Bình Dương,BHX-157,BHX Tiêu chuẩn,Hàng Khô & FMCG,Đồ uống & Sữa,722,515,158000,81370000,65910000,501000,10461000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1386,2025-02-02,Q1-2025,TP.HCM,BHX-180,BHX Mini Khu dân cư,Hàng Tươi sống,Rau củ quả,986,803,87000,69861000,50300000,4703000,7701000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1387,2025-06-27,Q2-2025,TP.HCM,BHX-230,BHX Mini Khu dân cư,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,1018,637,149000,94913000,71185000,361000,13294000,Hoạt động ổn định,Kiểm soát tồn kho hàng khô tốt
+BHX07-1388,2025-06-20,Q2-2025,Đồng Nai,BHX-255,BHX Tiêu chuẩn,Hàng Tươi sống,Rau củ quả,1398,891,105000,93555000,67360000,4249000,13591000,Cảnh báo hao hụt,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1389,2025-04-24,Q2-2025,Bình Dương,BHX-225,BHX Tiêu chuẩn,Hàng Tươi sống,Thịt & Thủy sản,558,380,157000,59660000,46535000,3178000,8931000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1390,2025-01-15,Q1-2025,Bình Dương,BHX-145,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,657,421,116000,48836000,39557000,229000,6502000,Cảnh báo hao hụt,Giảm giá 30% hàng tươi sau 19:30
+BHX07-1391,2025-10-06,Q4-2025,Đồng Nai,BHX-176,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,1153,890,121000,107690000,79691000,4002000,12317000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1392,2025-07-17,Q3-2025,Đà Nẵng,BHX-159,BHX Chợ truyền thống,Hàng Tươi sống,Rau củ quả,1005,672,106000,71232000,51287000,4751000,11169000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1393,2025-11-19,Q4-2025,Cần Thơ,BHX-255,BHX Mini Khu dân cư,Hàng Khô & FMCG,Đồ uống & Sữa,1133,723,142000,102666000,83159000,469000,15599000,Đang tối ưu mặt bằng,Kiểm soát tồn kho hàng khô tốt
+BHX07-1394,2025-07-16,Q3-2025,Bình Dương,BHX-180,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,1177,892,156000,139152000,102972000,5198000,17154000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1395,2025-07-01,Q3-2025,Cần Thơ,BHX-168,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,1411,1007,134000,134938000,99854000,6919000,15905000,Hoạt động ổn định,Tăng nhập hàng tươi khung 06:00 sáng
+BHX07-1396,2025-10-18,Q4-2025,TP.HCM,BHX-150,BHX Tiêu chuẩn,Hàng Tươi sống,Thịt & Thủy sản,1256,796,178000,141688000,110517000,7478000,20111000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1397,2025-09-11,Q3-2025,Bình Dương,BHX-105,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,428,342,143000,48906000,36190000,2030000,7167000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1398,2025-04-26,Q2-2025,Cần Thơ,BHX-272,BHX Chợ truyền thống,Hàng Khô & FMCG,Hóa mỹ phẩm gia đình,825,567,175000,99225000,74419000,315000,11393000,Hoạt động ổn định,Cần giảm hao hụt rau lá cuối ngày
+BHX07-1399,2025-06-25,Q2-2025,Cần Thơ,BHX-228,BHX Chợ truyền thống,Hàng Tươi sống,Trái cây tươi,1026,764,113000,86332000,63886000,4275000,11609000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày
+BHX07-1400,2025-05-25,Q2-2025,Cần Thơ,BHX-178,BHX Tiêu chuẩn,Hàng Tươi sống,Trái cây tươi,702,492,117000,57564000,42597000,2534000,6775000,Hoạt động ổn định,Vận hành ổn định đạt chuẩn trưng bày

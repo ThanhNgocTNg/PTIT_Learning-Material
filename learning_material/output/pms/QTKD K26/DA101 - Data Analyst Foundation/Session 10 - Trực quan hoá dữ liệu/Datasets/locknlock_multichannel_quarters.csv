@@ -1,0 +1,401 @@
+﻿Record_ID,Order_Date,Quarter,Region,Sales_Channel,Product_Combo,Customer_Name,Traffic_Visits,Quantity,Unit_Price_VND,Discount_VND,Net_Revenue_VND,COGS_VND,Marketing_Cost_VND,Customer_Rating_5,Order_Status,Customer_Note
+LOCK10-1001,2025-01-21,Q1-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Đặng Hải Hưng,84,2,680000,0,1360000,789000,116000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1002,2025-02-01,Q1-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Đỗ Thu Long,57,1,350000,0,350000,224000,26000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1003,2025-03-16,Q1-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Lý Hoàng Bình,83,2,520000,0,1040000,572000,97000,4.3,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1004,2025-04-03,Q2-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trịnh Hải Phúc,54,1,190000,0,190000,91000,24000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1005,2025-05-06,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Lê Khánh Lan,38,1,680000,0,680000,394000,62000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1006,2025-06-23,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Bùi Thị Trang,112,2,350000,20000,680000,448000,43000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1007,2025-07-23,Q3-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Lê Thu Linh,44,1,520000,20000,500000,286000,27000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1008,2025-08-09,Q3-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Võ Bảo Vy,217,4,190000,20000,740000,365000,53000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1009,2025-09-25,Q3-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Trịnh Hải An,176,3,680000,0,2040000,1183000,132000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1010,2025-10-20,Q4-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Lê Văn Thảo,94,3,350000,0,1050000,672000,69000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1011,2025-11-28,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Bùi Ngọc Bình,308,5,520000,20000,2580000,1430000,238000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1012,2025-12-10,Q4-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Dương Mai Chi,149,3,190000,0,570000,274000,27000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1013,2025-01-16,Q1-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Nguyễn Anh Phúc,125,2,680000,0,1360000,789000,103000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1014,2025-02-16,Q1-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Dương Hải Nam,63,1,350000,20000,330000,224000,14000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1015,2025-03-12,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hoàng Văn Khoa,42,1,520000,0,520000,286000,50000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1016,2025-04-09,Q2-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Trần Phương Yến,130,2,190000,0,380000,182000,47000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1017,2025-05-03,Q2-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Đỗ Văn Dũng,75,2,680000,0,1360000,789000,139000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1018,2025-06-24,Q2-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Dương Bảo Long,150,5,350000,0,1750000,1120000,180000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1019,2025-07-19,Q3-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Đinh Hoàng Tuấn,118,3,520000,20000,1540000,858000,65000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1020,2025-08-04,Q3-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Trịnh Thị Lan,216,3,190000,0,570000,274000,33000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1021,2025-09-06,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Dương Tuấn An,39,1,680000,20000,660000,394000,29000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1022,2025-10-24,Q4-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Hoàng Phương Đạt,126,2,350000,50000,650000,448000,61000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1023,2025-11-28,Q4-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Phan Hoàng Long,119,2,520000,20000,1020000,572000,141000,3.8,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1024,2025-12-21,Q4-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Đặng Tuấn Mai,72,2,190000,50000,330000,182000,35000,4.3,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1025,2025-01-03,Q1-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Đặng Tuấn Đạt,145,2,680000,50000,1310000,789000,59000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1026,2025-02-28,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đinh Quốc Tuấn,72,1,350000,20000,330000,224000,20000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1027,2025-03-17,Q1-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Phan Thị Đạt,322,5,520000,0,2600000,1430000,159000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1028,2025-04-16,Q2-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Trần Thanh Lan,95,2,190000,0,380000,182000,49000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1029,2025-05-09,Q2-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Dương Minh Hà,36,1,680000,20000,660000,394000,69000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1030,2025-06-03,Q2-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Võ Mai Hà,45,1,350000,0,350000,224000,33000,4.3,Đã hủy,Khách hài lòng tốc độ phục vụ
+LOCK10-1031,2025-07-16,Q3-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Phan Tuấn Chi,42,1,520000,0,520000,286000,49000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1032,2025-08-27,Q3-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Đỗ Hoàng Tùng,108,2,190000,0,380000,182000,42000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1033,2025-09-11,Q3-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Nguyễn Thị Giang,152,3,680000,0,2040000,1183000,251000,4.0,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1034,2025-10-04,Q4-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Trần Hoàng Trang,87,2,350000,0,700000,448000,33000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1035,2025-11-20,Q4-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Phan Anh Tùng,61,1,520000,0,520000,286000,39000,3.9,Hoàn trả,Khách hài lòng tốc độ phục vụ
+LOCK10-1036,2025-12-02,Q4-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Trần Thị Châu,98,2,190000,0,380000,182000,48000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1037,2025-01-15,Q1-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Phạm Thu Mai,97,3,680000,50000,1990000,1183000,105000,3.7,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1038,2025-02-16,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Trần Thanh Phúc,182,3,350000,0,1050000,672000,50000,4.0,Đã hủy,Phản hồi giao chậm giờ cao điểm
+LOCK10-1039,2025-03-03,Q1-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Nguyễn Tuấn Châu,89,3,520000,0,1560000,858000,158000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1040,2025-04-08,Q2-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Dương Thu Yến,277,4,190000,0,760000,365000,49000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1041,2025-05-24,Q2-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Vũ Hoàng Vy,211,3,680000,0,2040000,1183000,188000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1042,2025-06-01,Q2-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Đinh Minh Nam,158,3,350000,20000,1030000,672000,120000,3.8,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1043,2025-07-14,Q3-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Nguyễn Văn Đạt,49,1,520000,20000,500000,286000,22000,4.0,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1044,2025-08-04,Q3-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Dương Khánh Ngân,205,4,190000,0,760000,365000,52000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1045,2025-09-15,Q3-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Hồ Minh Ngân,59,2,680000,0,1360000,789000,80000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1046,2025-10-28,Q4-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Hồ Hoàng An,118,3,350000,0,1050000,672000,126000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1047,2025-11-11,Q4-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Bùi Ngọc Đạt,38,1,520000,0,520000,286000,34000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1048,2025-12-17,Q4-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Đặng Ngọc Thảo,38,1,190000,0,190000,91000,18000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1049,2025-01-03,Q1-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Đinh Thanh Bình,111,2,680000,0,1360000,789000,103000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1050,2025-02-28,Q1-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Đặng Quốc Vy,42,1,350000,0,350000,224000,36000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1051,2025-03-20,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Ngô Khánh Bình,57,2,520000,0,1040000,572000,72000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1052,2025-04-19,Q2-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Phan Khánh Tuấn,157,4,190000,0,760000,365000,47000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1053,2025-05-17,Q2-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Hồ Văn Hà,125,4,680000,0,2720000,1578000,178000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1054,2025-06-23,Q2-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Bùi Minh Châu,59,1,350000,20000,330000,224000,43000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1055,2025-07-24,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Vũ Anh An,93,2,520000,0,1040000,572000,51000,3.9,Đã hủy,Khách hài lòng tốc độ phục vụ
+LOCK10-1056,2025-08-18,Q3-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Phan Văn Nam,71,1,190000,0,190000,91000,14000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1057,2025-09-16,Q3-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Phạm Anh Nam,124,3,680000,20000,2020000,1183000,156000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1058,2025-10-18,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Dương Tuấn Tùng,61,2,350000,20000,680000,448000,54000,4.4,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1059,2025-11-22,Q4-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Hoàng Khánh Tuấn,74,2,520000,20000,1020000,572000,77000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1060,2025-12-26,Q4-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Hoàng Gia Yến,63,1,190000,0,190000,91000,15000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1061,2025-01-02,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hồ Gia Chi,39,1,680000,50000,630000,394000,33000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1062,2025-02-18,Q1-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Dương Thanh Tùng,146,4,350000,0,1400000,896000,179000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1063,2025-03-27,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Đỗ Thu Khoa,69,2,520000,0,1040000,572000,74000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1064,2025-04-27,Q2-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Lý Ngọc Nam,206,3,190000,0,570000,274000,79000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1065,2025-05-14,Q2-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Hoàng Ngọc Đạt,73,1,680000,20000,660000,394000,31000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1066,2025-06-24,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Trần Mai Đạt,146,2,350000,0,700000,448000,69000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1067,2025-07-18,Q3-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Võ Bảo Sơn,148,4,520000,0,2080000,1144000,276000,4.0,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1068,2025-08-19,Q3-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Vũ Minh Đạt,68,2,190000,0,380000,182000,44000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1069,2025-09-11,Q3-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Phan Phương An,67,2,680000,20000,1340000,789000,70000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1070,2025-10-13,Q4-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Bùi Ngọc Mai,45,1,350000,0,350000,224000,44000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1071,2025-11-01,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hoàng Hải Huyền,298,5,520000,0,2600000,1430000,114000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1072,2025-12-01,Q4-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Trịnh Minh Trang,68,1,190000,0,190000,91000,15000,4.2,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1073,2025-01-14,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Trần Anh Ngân,68,1,680000,0,680000,394000,36000,5.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1074,2025-02-08,Q1-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Đặng Đức Linh,130,2,350000,50000,650000,448000,83000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1075,2025-03-24,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Ngô Ngọc Hưng,68,1,520000,0,520000,286000,56000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1076,2025-04-03,Q2-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Đinh Phương Nam,110,2,190000,0,380000,182000,15000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1077,2025-05-13,Q2-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Đỗ Mai Tùng,56,1,680000,20000,660000,394000,42000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1078,2025-06-11,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Dương Đức Sơn,219,3,350000,0,1050000,672000,48000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1079,2025-07-27,Q3-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Vũ Mai Ngân,63,2,520000,0,1040000,572000,88000,4.9,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1080,2025-08-06,Q3-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Vũ Bảo Đạt,62,1,190000,0,190000,91000,13000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1081,2025-09-18,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Phan Ngọc An,218,3,680000,0,2040000,1183000,94000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1082,2025-10-21,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Ngô Thanh Linh,61,1,350000,50000,300000,224000,40000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1083,2025-11-19,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Nguyễn Hải Hưng,214,5,520000,0,2600000,1430000,146000,4.0,Đã hủy,Phản hồi giao chậm giờ cao điểm
+LOCK10-1084,2025-12-19,Q4-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Nguyễn Thị Bình,126,2,190000,0,380000,182000,28000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1085,2025-01-27,Q1-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Phạm Thu An,51,1,680000,0,680000,394000,59000,4.5,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1086,2025-02-16,Q1-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Hoàng Bảo Linh,197,5,350000,20000,1730000,1120000,137000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1087,2025-03-03,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Dương Thu Phúc,135,3,520000,0,1560000,858000,74000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1088,2025-04-23,Q2-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Lý Thu Châu,37,1,190000,0,190000,91000,10000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1089,2025-05-15,Q2-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Trịnh Mai Sơn,40,1,680000,0,680000,394000,57000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1090,2025-06-09,Q2-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Đặng Ngọc Nam,54,1,350000,0,350000,224000,46000,4.6,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1091,2025-07-11,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Võ Thu Hà,47,1,520000,0,520000,286000,23000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1092,2025-08-24,Q3-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Đặng Minh Phúc,111,3,190000,0,570000,274000,46000,3.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1093,2025-09-02,Q3-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Võ Khánh An,65,1,680000,50000,630000,394000,43000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1094,2025-10-19,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Nguyễn Hoàng Giang,192,4,350000,0,1400000,896000,123000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1095,2025-11-19,Q4-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Hoàng Quốc Linh,64,1,520000,0,520000,286000,69000,4.1,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1096,2025-12-08,Q4-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Bùi Quốc Thảo,203,3,190000,20000,550000,274000,43000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1097,2025-01-11,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Trịnh Quốc Mai,69,1,680000,0,680000,394000,28000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1098,2025-02-08,Q1-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Lê Hải Linh,75,2,350000,20000,680000,448000,86000,4.6,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1099,2025-03-17,Q1-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Vũ Quốc Mai,72,1,520000,0,520000,286000,63000,3.9,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1100,2025-04-06,Q2-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hồ Quốc Linh,53,1,190000,0,190000,91000,23000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1101,2025-05-06,Q2-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Vũ Văn Linh,40,1,680000,0,680000,394000,58000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1102,2025-06-20,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trịnh Minh Lan,180,3,350000,0,1050000,672000,86000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1103,2025-07-28,Q3-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Nguyễn Anh Linh,70,1,520000,0,520000,286000,38000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1104,2025-08-24,Q3-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Phan Mai Lan,125,2,190000,0,380000,182000,31000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1105,2025-09-01,Q3-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Bùi Anh Châu,263,5,680000,0,3400000,1972000,233000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1106,2025-10-06,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Phan Hoàng Trang,62,1,350000,0,350000,224000,26000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1107,2025-11-05,Q4-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Lê Đức Yến,101,2,520000,0,1040000,572000,69000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1108,2025-12-20,Q4-2025,Hải Phòng,Website Chính thức,Nhóm Phụ kiện & Combo,Dương Thị Trang,41,1,190000,0,190000,91000,21000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1109,2025-01-07,Q1-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Đặng Đức Dũng,117,2,680000,0,1360000,789000,147000,4.9,Đã hủy,Khách hài lòng tốc độ phục vụ
+LOCK10-1110,2025-02-05,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Võ Hải Khoa,150,2,350000,0,700000,448000,58000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1111,2025-03-19,Q1-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Hoàng Mai Ngân,79,2,520000,50000,990000,572000,40000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1112,2025-04-12,Q2-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Trịnh Ngọc Tuấn,168,3,190000,0,570000,274000,60000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1113,2025-05-14,Q2-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Hoàng Minh Dũng,116,2,680000,0,1360000,789000,75000,3.9,Hoàn trả,Khách hài lòng tốc độ phục vụ
+LOCK10-1114,2025-06-25,Q2-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Hoàng Mai Bình,30,1,350000,0,350000,224000,44000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1115,2025-07-15,Q3-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Đặng Hải Chi,73,1,520000,0,520000,286000,62000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1116,2025-08-27,Q3-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Hồ Quốc Lan,98,2,190000,20000,360000,182000,17000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1117,2025-09-18,Q3-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Trịnh Văn Hà,60,1,680000,0,680000,394000,95000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1118,2025-10-15,Q4-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Đinh Hoàng Hà,85,2,350000,0,700000,448000,46000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1119,2025-11-15,Q4-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Ngô Phương Tuấn,68,1,520000,0,520000,286000,47000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1120,2025-12-10,Q4-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Lê Tuấn Châu,46,1,190000,0,190000,91000,21000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1121,2025-01-14,Q1-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Lê Bảo Thảo,74,1,680000,20000,660000,394000,41000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1122,2025-02-26,Q1-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Vũ Minh An,100,2,350000,0,700000,448000,46000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1123,2025-03-13,Q1-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Lê Minh Linh,323,5,520000,50000,2550000,1430000,160000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1124,2025-04-13,Q2-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Lê Thị Nam,124,2,190000,0,380000,182000,48000,4.2,Đã hủy,Phản hồi giao chậm giờ cao điểm
+LOCK10-1125,2025-05-08,Q2-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Phan Mai Thảo,53,1,680000,0,680000,394000,67000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1126,2025-06-21,Q2-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Hồ Hải Sơn,41,1,350000,50000,300000,224000,19000,5.0,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1127,2025-07-09,Q3-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Dương Anh Bình,34,1,520000,0,520000,286000,32000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1128,2025-08-14,Q3-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Hoàng Hoàng Châu,65,1,190000,20000,170000,91000,9000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1129,2025-09-04,Q3-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Đinh Thị Vy,130,2,680000,0,1360000,789000,55000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1130,2025-10-09,Q4-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Đặng Thanh Tùng,49,1,350000,0,350000,224000,27000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1131,2025-11-27,Q4-2025,Đà Nẵng,Shopee Mall,Dòng Mới Ra mắt 2025,Phạm Anh Ngân,29,1,520000,0,520000,286000,73000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1132,2025-12-22,Q4-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Đỗ Mai Khoa,65,1,190000,20000,170000,91000,11000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1133,2025-01-18,Q1-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Dương Thị Quân,223,3,680000,0,2040000,1183000,148000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1134,2025-02-04,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Đặng Văn Vy,37,1,350000,20000,330000,224000,21000,4.2,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1135,2025-03-21,Q1-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Hoàng Hải Quân,65,2,520000,50000,990000,572000,77000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1136,2025-04-28,Q2-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Võ Hoàng Phúc,57,1,190000,0,190000,91000,11000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1137,2025-05-26,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Phạm Thanh Phúc,199,3,680000,50000,1990000,1183000,123000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1138,2025-06-12,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Phạm Anh Yến,49,1,350000,0,350000,224000,27000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1139,2025-07-04,Q3-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Đinh Hoàng Long,43,1,520000,20000,500000,286000,56000,3.7,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1140,2025-08-21,Q3-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Lý Phương Hưng,62,1,190000,20000,170000,91000,14000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1141,2025-09-05,Q3-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Võ Thanh Lan,143,3,680000,0,2040000,1183000,158000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1142,2025-10-21,Q4-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Trần Văn Quân,176,3,350000,0,1050000,672000,54000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1143,2025-11-27,Q4-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Trịnh Tuấn Ngân,286,5,520000,0,2600000,1430000,203000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1144,2025-12-03,Q4-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Hồ Bảo Nam,37,1,190000,0,190000,91000,22000,3.9,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1145,2025-01-27,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hoàng Khánh Mai,129,2,680000,0,1360000,789000,66000,4.3,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1146,2025-02-05,Q1-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Đinh Đức Hà,58,2,350000,0,700000,448000,41000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1147,2025-03-17,Q1-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Bùi Minh Trang,69,2,520000,0,1040000,572000,65000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1148,2025-04-04,Q2-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trần Hải Vy,227,4,190000,0,760000,365000,70000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1149,2025-05-08,Q2-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Vũ Thanh Quân,55,1,680000,20000,660000,394000,75000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1150,2025-06-21,Q2-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Hồ Thanh Khoa,145,3,350000,20000,1030000,672000,52000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1151,2025-07-19,Q3-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Vũ Hoàng Huyền,74,1,520000,0,520000,286000,65000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1152,2025-08-25,Q3-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Dương Thị Tùng,148,2,190000,0,380000,182000,32000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1153,2025-09-18,Q3-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Phan Anh Linh,209,3,680000,0,2040000,1183000,178000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1154,2025-10-26,Q4-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Hồ Bảo Hà,48,1,350000,0,350000,224000,39000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1155,2025-11-01,Q4-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Nguyễn Khánh Chi,50,1,520000,50000,470000,286000,62000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1156,2025-12-02,Q4-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Đặng Thanh Đạt,34,1,190000,0,190000,91000,13000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1157,2025-01-16,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Phạm Thu Hà,57,1,680000,0,680000,394000,67000,4.4,Đã hủy,Phản hồi giao chậm giờ cao điểm
+LOCK10-1158,2025-02-28,Q1-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Lê Mai Chi,74,1,350000,0,350000,224000,40000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1159,2025-03-04,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đặng Đức Sơn,73,2,520000,50000,990000,572000,132000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1160,2025-04-01,Q2-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trịnh Khánh Vy,110,2,190000,0,380000,182000,46000,4.1,Đã hủy,Khách hài lòng tốc độ phục vụ
+LOCK10-1161,2025-05-16,Q2-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Trịnh Ngọc Giang,56,2,680000,50000,1310000,789000,132000,4.9,Đã hủy,Phản hồi giao chậm giờ cao điểm
+LOCK10-1162,2025-06-27,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Dương Văn Vy,76,2,350000,20000,680000,448000,51000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1163,2025-07-19,Q3-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Trần Hoàng Giang,44,1,520000,0,520000,286000,30000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1164,2025-08-11,Q3-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Phan Quốc Lan,141,3,190000,0,570000,274000,58000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1165,2025-09-01,Q3-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Võ Bảo Hưng,31,1,680000,50000,630000,394000,36000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1166,2025-10-09,Q4-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Ngô Ngọc Đạt,79,2,350000,0,700000,448000,48000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1167,2025-11-23,Q4-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Lê Thu Chi,57,1,520000,0,520000,286000,43000,4.1,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1168,2025-12-02,Q4-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Dương Phương Dũng,224,3,190000,0,570000,274000,57000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1169,2025-01-04,Q1-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Dương Hoàng Hà,75,1,680000,50000,630000,394000,85000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1170,2025-02-10,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Hoàng Mai Quân,41,1,350000,0,350000,224000,43000,4.4,Đã hủy,Khách hài lòng tốc độ phục vụ
+LOCK10-1171,2025-03-05,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Bùi Minh Hưng,261,4,520000,20000,2060000,1144000,229000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1172,2025-04-11,Q2-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Nguyễn Thị Chi,94,2,190000,0,380000,182000,36000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1173,2025-05-26,Q2-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Bùi Minh Kiệt,125,3,680000,20000,2020000,1183000,83000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1174,2025-06-01,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Ngô Bảo An,122,3,350000,0,1050000,672000,47000,5.0,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1175,2025-07-21,Q3-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Dương Quốc An,40,1,520000,50000,470000,286000,22000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1176,2025-08-20,Q3-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Hoàng Quốc Chi,90,2,190000,0,380000,182000,20000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1177,2025-09-01,Q3-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Nguyễn Hải Thảo,88,2,680000,0,1360000,789000,132000,5.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1178,2025-10-07,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Nguyễn Thanh Vy,72,2,350000,50000,650000,448000,30000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1179,2025-11-18,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Phan Văn Dũng,95,3,520000,0,1560000,858000,189000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1180,2025-12-25,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đinh Đức Châu,127,2,190000,0,380000,182000,52000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1181,2025-01-08,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Bùi Đức Kiệt,56,1,680000,50000,630000,394000,76000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1182,2025-02-16,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Dương Ngọc Huyền,41,1,350000,0,350000,224000,20000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1183,2025-03-02,Q1-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Lê Thu Kiệt,121,2,520000,50000,990000,572000,124000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1184,2025-04-06,Q2-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Hoàng Phương Dũng,31,1,190000,0,190000,91000,20000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1185,2025-05-04,Q2-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Bùi Hoàng Chi,127,2,680000,0,1360000,789000,77000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1186,2025-06-10,Q2-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Dương Văn Lan,137,2,350000,0,700000,448000,86000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1187,2025-07-25,Q3-2025,Đà Nẵng,Shopee Mall,Dòng Mới Ra mắt 2025,Hồ Thị Ngân,72,2,520000,0,1040000,572000,50000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1188,2025-08-10,Q3-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Phan Bảo Hà,55,1,190000,0,190000,91000,15000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1189,2025-09-04,Q3-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Lê Khánh Kiệt,101,3,680000,0,2040000,1183000,123000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1190,2025-10-03,Q4-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Trần Minh Sơn,44,1,350000,0,350000,224000,27000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1191,2025-11-12,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Nguyễn Anh Linh,145,5,520000,0,2600000,1430000,197000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1192,2025-12-19,Q4-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Trần Ngọc Lan,73,2,190000,0,380000,182000,19000,3.9,Đã hủy,Phản hồi giao chậm giờ cao điểm
+LOCK10-1193,2025-01-15,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Phan Khánh Nam,47,1,680000,50000,630000,394000,55000,4.8,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1194,2025-02-23,Q1-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Trần Minh Tùng,74,1,350000,0,350000,224000,25000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1195,2025-03-02,Q1-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Võ Thanh Hưng,148,2,520000,0,1040000,572000,124000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1196,2025-04-12,Q2-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Võ Mai Chi,181,4,190000,50000,710000,365000,69000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1197,2025-05-03,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Ngô Đức Lan,169,4,680000,0,2720000,1578000,121000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1198,2025-06-15,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Trần Bảo Trang,205,3,350000,20000,1030000,672000,63000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1199,2025-07-01,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Phan Bảo Hà,71,1,520000,0,520000,286000,36000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1200,2025-08-14,Q3-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Dương Đức Mai,119,2,190000,20000,360000,182000,18000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1201,2025-09-20,Q3-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Trịnh Khánh Tùng,39,1,680000,50000,630000,394000,48000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1202,2025-10-14,Q4-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Hồ Tuấn Dũng,36,1,350000,50000,300000,224000,22000,4.6,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1203,2025-11-21,Q4-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Vũ Hải An,124,3,520000,0,1560000,858000,160000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1204,2025-12-07,Q4-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Hồ Văn Hà,43,1,190000,20000,170000,91000,18000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1205,2025-01-08,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Trịnh Hoàng Tùng,115,2,680000,0,1360000,789000,63000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1206,2025-02-21,Q1-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Phạm Bảo Mai,73,1,350000,0,350000,224000,30000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1207,2025-03-01,Q1-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Hồ Minh Quân,223,5,520000,20000,2580000,1430000,285000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1208,2025-04-24,Q2-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Vũ Khánh Hưng,41,1,190000,20000,170000,91000,11000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1209,2025-05-11,Q2-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Trịnh Bảo Thảo,192,3,680000,20000,2020000,1183000,262000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1210,2025-06-05,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đinh Hoàng Long,206,3,350000,0,1050000,672000,78000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1211,2025-07-03,Q3-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Vũ Mai Trang,59,1,520000,0,520000,286000,51000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1212,2025-08-12,Q3-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Dương Văn Huyền,265,5,190000,0,950000,456000,71000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1213,2025-09-26,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lê Gia Ngân,40,1,680000,0,680000,394000,54000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1214,2025-10-08,Q4-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Trịnh Hoàng Phúc,29,1,350000,0,350000,224000,30000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1215,2025-11-18,Q4-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Trịnh Thanh Mai,85,2,520000,0,1040000,572000,58000,4.9,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+LOCK10-1216,2025-12-03,Q4-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Lý Bảo Nam,36,1,190000,0,190000,91000,23000,4.6,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1217,2025-01-06,Q1-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Phan Đức Dũng,55,1,680000,50000,630000,394000,37000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1218,2025-02-08,Q1-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Đặng Quốc Linh,267,4,350000,0,1400000,896000,88000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1219,2025-03-26,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Nguyễn Đức Lan,62,1,520000,0,520000,286000,43000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1220,2025-04-01,Q2-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Lê Đức Dũng,71,1,190000,20000,170000,91000,11000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1221,2025-05-22,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lê Thanh Chi,57,1,680000,0,680000,394000,93000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1222,2025-06-21,Q2-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Vũ Quốc Sơn,135,2,350000,0,700000,448000,37000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1223,2025-07-12,Q3-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Phạm Gia Chi,129,2,520000,0,1040000,572000,101000,3.7,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1224,2025-08-22,Q3-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Nguyễn Hải Ngân,69,1,190000,50000,140000,91000,18000,4.1,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1225,2025-09-04,Q3-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Phan Thị Đạt,32,1,680000,0,680000,394000,80000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1226,2025-10-05,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đỗ Minh Sơn,69,2,350000,50000,650000,448000,64000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1227,2025-11-09,Q4-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Đặng Tuấn Sơn,71,1,520000,20000,500000,286000,22000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1228,2025-12-26,Q4-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trần Minh Bình,44,1,190000,0,190000,91000,11000,4.8,Đã hủy,Phản hồi giao chậm giờ cao điểm
+LOCK10-1229,2025-01-15,Q1-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Lý Văn Giang,30,1,680000,0,680000,394000,83000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1230,2025-02-08,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đinh Mai Chi,41,1,350000,0,350000,224000,15000,5.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1231,2025-03-16,Q1-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Vũ Phương Long,163,4,520000,0,2080000,1144000,230000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1232,2025-04-21,Q2-2025,Hải Phòng,Website Chính thức,Nhóm Phụ kiện & Combo,Võ Anh Hưng,136,2,190000,0,380000,182000,23000,3.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1233,2025-05-24,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Lý Thu Bình,91,2,680000,0,1360000,789000,169000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1234,2025-06-28,Q2-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Võ Minh Kiệt,68,2,350000,0,700000,448000,47000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1235,2025-07-09,Q3-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Đặng Đức Trang,82,2,520000,0,1040000,572000,97000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1236,2025-08-12,Q3-2025,Hải Phòng,Website Chính thức,Nhóm Phụ kiện & Combo,Đặng Khánh Huyền,202,3,190000,0,570000,274000,70000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1237,2025-09-27,Q3-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Trịnh Thanh Huyền,61,1,680000,0,680000,394000,81000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1238,2025-10-24,Q4-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Trịnh Văn Kiệt,146,4,350000,0,1400000,896000,68000,4.5,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1239,2025-11-21,Q4-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Dương Thu Hà,101,2,520000,20000,1020000,572000,106000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1240,2025-12-20,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hồ Phương Ngân,70,2,190000,0,380000,182000,45000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1241,2025-01-21,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hoàng Phương Quân,32,1,680000,0,680000,394000,66000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1242,2025-02-01,Q1-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Vũ Tuấn Kiệt,207,3,350000,50000,1000000,672000,51000,4.4,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1243,2025-03-09,Q1-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Ngô Văn Lan,36,1,520000,50000,470000,286000,62000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1244,2025-04-24,Q2-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Hoàng Bảo Khoa,267,4,190000,0,760000,365000,64000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1245,2025-05-03,Q2-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Ngô Gia Long,95,2,680000,0,1360000,789000,70000,3.8,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1246,2025-06-20,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đinh Minh Tùng,179,4,350000,0,1400000,896000,108000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1247,2025-07-24,Q3-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Nguyễn Văn Ngân,133,2,520000,0,1040000,572000,45000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1248,2025-08-25,Q3-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Phạm Phương Yến,67,1,190000,0,190000,91000,14000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1249,2025-09-28,Q3-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Lý Minh Linh,38,1,680000,20000,660000,394000,72000,4.5,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1250,2025-10-21,Q4-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Trần Thu Kiệt,59,2,350000,0,700000,448000,75000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1251,2025-11-10,Q4-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Trần Anh Linh,140,2,520000,50000,990000,572000,129000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1252,2025-12-02,Q4-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Võ Anh Giang,148,2,190000,0,380000,182000,51000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1253,2025-01-02,Q1-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Dương Quốc Thảo,32,1,680000,20000,660000,394000,71000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1254,2025-02-15,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Phan Quốc Châu,134,2,350000,20000,680000,448000,44000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1255,2025-03-21,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Dương Thanh Tuấn,55,1,520000,20000,500000,286000,26000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1256,2025-04-27,Q2-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Võ Tuấn An,155,3,190000,0,570000,274000,40000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1257,2025-05-17,Q2-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Lý Tuấn Thảo,43,1,680000,0,680000,394000,75000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1258,2025-06-23,Q2-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Lê Thị Sơn,170,3,350000,0,1050000,672000,113000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1259,2025-07-08,Q3-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Hoàng Quốc Phúc,51,1,520000,50000,470000,286000,59000,3.7,Đã hủy,Phản hồi giao chậm giờ cao điểm
+LOCK10-1260,2025-08-27,Q3-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Hồ Hải Phúc,49,1,190000,0,190000,91000,20000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1261,2025-09-02,Q3-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Bùi Tuấn Dũng,28,1,680000,20000,660000,394000,88000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1262,2025-10-14,Q4-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Lý Quốc Bình,130,2,350000,20000,680000,448000,33000,4.5,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1263,2025-11-03,Q4-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Trịnh Thanh Phúc,121,2,520000,20000,1020000,572000,72000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1264,2025-12-16,Q4-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hồ Hoàng Tuấn,56,1,190000,0,190000,91000,26000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1265,2025-01-05,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hoàng Ngọc Kiệt,63,1,680000,0,680000,394000,82000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1266,2025-02-09,Q1-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Trần Phương Dũng,67,1,350000,50000,300000,224000,37000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1267,2025-03-08,Q1-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Phan Quốc Chi,100,2,520000,0,1040000,572000,111000,3.7,Đã hủy,Phản hồi giao chậm giờ cao điểm
+LOCK10-1268,2025-04-18,Q2-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Phan Phương Vy,86,2,190000,0,380000,182000,36000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1269,2025-05-02,Q2-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Bùi Thị Huyền,74,1,680000,50000,630000,394000,59000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1270,2025-06-08,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Hồ Tuấn Long,58,1,350000,0,350000,224000,33000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1271,2025-07-20,Q3-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Hoàng Mai Huyền,202,4,520000,0,2080000,1144000,118000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1272,2025-08-25,Q3-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Đặng Anh Hà,121,4,190000,0,760000,365000,54000,4.1,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1273,2025-09-01,Q3-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Đặng Bảo Dũng,96,2,680000,0,1360000,789000,130000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1274,2025-10-13,Q4-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Hồ Đức Hà,38,1,350000,0,350000,224000,18000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1275,2025-11-11,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đinh Tuấn An,100,2,520000,50000,990000,572000,78000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1276,2025-12-15,Q4-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Phan Tuấn Sơn,145,2,190000,0,380000,182000,44000,4.6,Đã hủy,Phản hồi giao chậm giờ cao điểm
+LOCK10-1277,2025-01-16,Q1-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Lê Ngọc Yến,49,1,680000,0,680000,394000,89000,4.7,Hoàn trả,Khách hài lòng tốc độ phục vụ
+LOCK10-1278,2025-02-18,Q1-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Vũ Thị Chi,147,3,350000,0,1050000,672000,67000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1279,2025-03-20,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Lê Minh Hưng,127,2,520000,0,1040000,572000,142000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1280,2025-04-11,Q2-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Đinh Đức Lan,30,1,190000,0,190000,91000,13000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1281,2025-05-18,Q2-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Bùi Hoàng Tùng,72,1,680000,0,680000,394000,29000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1282,2025-06-01,Q2-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Nguyễn Quốc Trang,56,1,350000,50000,300000,224000,17000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1283,2025-07-01,Q3-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Vũ Bảo Long,32,1,520000,0,520000,286000,38000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1284,2025-08-08,Q3-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Ngô Mai Thảo,259,4,190000,50000,710000,365000,85000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1285,2025-09-24,Q3-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Đặng Anh Long,126,2,680000,0,1360000,789000,136000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1286,2025-10-22,Q4-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Dương Ngọc Vy,129,4,350000,0,1400000,896000,140000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1287,2025-11-16,Q4-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Trịnh Gia Quân,29,1,520000,50000,470000,286000,44000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1288,2025-12-24,Q4-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Hoàng Thu Bình,139,2,190000,0,380000,182000,36000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1289,2025-01-10,Q1-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Đinh Gia Hà,35,1,680000,0,680000,394000,61000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1290,2025-02-08,Q1-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Đinh Văn Khoa,88,2,350000,50000,650000,448000,89000,4.8,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1291,2025-03-03,Q1-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Ngô Thu Quân,68,2,520000,0,1040000,572000,53000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1292,2025-04-07,Q2-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Trần Đức Huyền,160,3,190000,20000,550000,274000,23000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1293,2025-05-06,Q2-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Võ Thị Hưng,69,1,680000,20000,660000,394000,68000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1294,2025-06-08,Q2-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Đỗ Minh Bình,99,2,350000,0,700000,448000,63000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1295,2025-07-09,Q3-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Đinh Tuấn Giang,226,4,520000,0,2080000,1144000,120000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1296,2025-08-26,Q3-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Nguyễn Phương Kiệt,135,3,190000,0,570000,274000,75000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1297,2025-09-28,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đinh Thanh Tùng,197,3,680000,0,2040000,1183000,262000,4.5,Đã hủy,Phản hồi giao chậm giờ cao điểm
+LOCK10-1298,2025-10-19,Q4-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Trần Thị Lan,70,2,350000,20000,680000,448000,43000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1299,2025-11-10,Q4-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Hồ Văn Chi,40,1,520000,0,520000,286000,52000,3.6,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1300,2025-12-24,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Phan Bảo Lan,37,1,190000,50000,140000,91000,17000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1301,2025-01-06,Q1-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Hoàng Phương Khoa,98,2,680000,50000,1310000,789000,139000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1302,2025-02-24,Q1-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Ngô Phương Khoa,373,5,350000,0,1750000,1120000,222000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1303,2025-03-18,Q1-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Trịnh Khánh Trang,84,3,520000,50000,1510000,858000,119000,4.9,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1304,2025-04-23,Q2-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Nguyễn Hải Châu,30,1,190000,0,190000,91000,18000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1305,2025-05-17,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lý Phương Ngân,157,3,680000,0,2040000,1183000,211000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1306,2025-06-16,Q2-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Dương Quốc Chi,92,2,350000,0,700000,448000,61000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1307,2025-07-06,Q3-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Vũ Phương Tùng,98,3,520000,0,1560000,858000,154000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1308,2025-08-20,Q3-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Lê Hoàng An,141,2,190000,50000,330000,182000,15000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1309,2025-09-12,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Nguyễn Hải Kiệt,73,1,680000,20000,660000,394000,80000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1310,2025-10-26,Q4-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Phạm Anh Linh,72,2,350000,0,700000,448000,85000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1311,2025-11-02,Q4-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Phạm Khánh Bình,72,1,520000,0,520000,286000,71000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1312,2025-12-21,Q4-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Bùi Gia Hưng,31,1,190000,0,190000,91000,10000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1313,2025-01-24,Q1-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Phạm Thu Sơn,80,2,680000,0,1360000,789000,123000,3.9,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1314,2025-02-24,Q1-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Hồ Quốc Mai,55,1,350000,0,350000,224000,29000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1315,2025-03-10,Q1-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Nguyễn Khánh Trang,51,1,520000,20000,500000,286000,37000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1316,2025-04-07,Q2-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Ngô Bảo Yến,71,2,190000,0,380000,182000,48000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1317,2025-05-20,Q2-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Dương Hoàng Thảo,75,1,680000,0,680000,394000,59000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1318,2025-06-27,Q2-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Phan Phương Trang,58,1,350000,0,350000,224000,18000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1319,2025-07-27,Q3-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Trịnh Hoàng Sơn,29,1,520000,0,520000,286000,61000,4.7,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1320,2025-08-18,Q3-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Trịnh Gia Quân,36,1,190000,20000,170000,91000,17000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1321,2025-09-10,Q3-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Hồ Gia Ngân,35,1,680000,20000,660000,394000,89000,4.3,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1322,2025-10-26,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Đinh Khánh Quân,35,1,350000,20000,330000,224000,13000,3.7,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1323,2025-11-25,Q4-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Hồ Thanh Ngân,188,4,520000,0,2080000,1144000,273000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1324,2025-12-09,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đặng Tuấn Hà,146,5,190000,0,950000,456000,100000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1325,2025-01-20,Q1-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Vũ Ngọc Kiệt,115,2,680000,0,1360000,789000,161000,3.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1326,2025-02-24,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Trần Thu Nam,65,1,350000,0,350000,224000,23000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1327,2025-03-28,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Bùi Tuấn Hà,126,2,520000,0,1040000,572000,104000,4.7,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1328,2025-04-09,Q2-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đặng Tuấn An,157,4,190000,20000,740000,365000,58000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1329,2025-05-19,Q2-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Đinh Thanh Hưng,73,1,680000,0,680000,394000,47000,4.5,Đã hủy,Khách hài lòng tốc độ phục vụ
+LOCK10-1330,2025-06-03,Q2-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Ngô Bảo An,56,1,350000,50000,300000,224000,22000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1331,2025-07-27,Q3-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Đặng Mai Lan,41,1,520000,20000,500000,286000,42000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1332,2025-08-17,Q3-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Đinh Anh Lan,203,3,190000,50000,520000,274000,42000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1333,2025-09-03,Q3-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Phạm Thị Giang,49,1,680000,0,680000,394000,49000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1334,2025-10-24,Q4-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Trịnh Văn Đạt,107,2,350000,0,700000,448000,88000,4.3,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1335,2025-11-20,Q4-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Trần Tuấn Linh,281,4,520000,20000,2060000,1144000,153000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1336,2025-12-11,Q4-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Đỗ Hoàng Khoa,149,2,190000,0,380000,182000,32000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1337,2025-01-19,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Phạm Thị Lan,48,1,680000,50000,630000,394000,79000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1338,2025-02-07,Q1-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Dương Mai Khoa,134,4,350000,0,1400000,896000,109000,3.6,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+LOCK10-1339,2025-03-23,Q1-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Vũ Ngọc Long,215,3,520000,0,1560000,858000,178000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1340,2025-04-12,Q2-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Đinh Khánh Thảo,199,3,190000,0,570000,274000,34000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1341,2025-05-25,Q2-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lý Thu Lan,69,2,680000,0,1360000,789000,140000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1342,2025-06-11,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Nguyễn Gia Chi,53,1,350000,0,350000,224000,15000,3.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1343,2025-07-26,Q3-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lý Thị Trang,133,4,520000,0,2080000,1144000,233000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1344,2025-08-25,Q3-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Võ Hải Thảo,103,2,190000,0,380000,182000,24000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1345,2025-09-19,Q3-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Phạm Thanh Vy,54,1,680000,0,680000,394000,41000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1346,2025-10-04,Q4-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trịnh Bảo Hà,71,1,350000,0,350000,224000,47000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1347,2025-11-24,Q4-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Lý Đức Sơn,62,2,520000,0,1040000,572000,144000,4.7,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1348,2025-12-19,Q4-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Phạm Đức Sơn,71,1,190000,0,190000,91000,26000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1349,2025-01-02,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Phan Quốc Mai,70,1,680000,20000,660000,394000,68000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1350,2025-02-16,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Trần Hải Bình,167,3,350000,0,1050000,672000,134000,4.7,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1351,2025-03-03,Q1-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Đinh Mai Mai,74,1,520000,50000,470000,286000,61000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1352,2025-04-14,Q2-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Phan Quốc Tuấn,169,3,190000,0,570000,274000,37000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1353,2025-05-05,Q2-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Hoàng Phương Phúc,46,1,680000,0,680000,394000,53000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1354,2025-06-12,Q2-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Lê Văn Hà,101,2,350000,0,700000,448000,92000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1355,2025-07-25,Q3-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Ngô Hoàng Chi,63,1,520000,0,520000,286000,68000,3.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1356,2025-08-17,Q3-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Hồ Văn Hà,108,3,190000,20000,550000,274000,24000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1357,2025-09-22,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Nguyễn Anh Sơn,115,2,680000,0,1360000,789000,188000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1358,2025-10-03,Q4-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Ngô Thu Quân,150,2,350000,0,700000,448000,65000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1359,2025-11-25,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Ngô Khánh Hà,40,1,520000,0,520000,286000,35000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1360,2025-12-09,Q4-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Phan Ngọc Hưng,74,1,190000,20000,170000,91000,20000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1361,2025-01-22,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hoàng Hoàng Linh,109,2,680000,0,1360000,789000,146000,4.9,Đã hủy,Phản hồi giao chậm giờ cao điểm
+LOCK10-1362,2025-02-05,Q1-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Võ Anh Lan,119,2,350000,0,700000,448000,79000,4.1,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1363,2025-03-16,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Phan Hải Hưng,149,2,520000,0,1040000,572000,92000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1364,2025-04-08,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Phạm Thu Huyền,62,1,190000,0,190000,91000,16000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1365,2025-05-06,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đặng Mai Hà,205,3,680000,0,2040000,1183000,135000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1366,2025-06-22,Q2-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Lê Thanh Hà,39,1,350000,0,350000,224000,28000,3.8,Đã hủy,Phản hồi giao chậm giờ cao điểm
+LOCK10-1367,2025-07-13,Q3-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Dương Anh Thảo,56,1,520000,0,520000,286000,44000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1368,2025-08-27,Q3-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Lê Quốc Trang,134,2,190000,20000,360000,182000,45000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1369,2025-09-24,Q3-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Phạm Khánh Quân,95,2,680000,50000,1310000,789000,168000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1370,2025-10-21,Q4-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Ngô Mai Sơn,106,2,350000,20000,680000,448000,75000,4.0,Đã hủy,Phản hồi giao chậm giờ cao điểm
+LOCK10-1371,2025-11-22,Q4-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Đỗ Quốc Khoa,55,1,520000,0,520000,286000,25000,3.9,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1372,2025-12-27,Q4-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Bùi Hoàng Trang,111,2,190000,0,380000,182000,21000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1373,2025-01-22,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Võ Anh Chi,97,3,680000,50000,1990000,1183000,113000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1374,2025-02-24,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Võ Đức Hà,73,1,350000,0,350000,224000,14000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1375,2025-03-11,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hoàng Thanh Giang,171,3,520000,0,1560000,858000,136000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1376,2025-04-23,Q2-2025,Hải Phòng,Website Chính thức,Nhóm Phụ kiện & Combo,Đinh Thu Hưng,84,2,190000,0,380000,182000,44000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1377,2025-05-15,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đinh Minh Châu,62,1,680000,0,680000,394000,73000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1378,2025-06-06,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Vũ Bảo Vy,68,1,350000,0,350000,224000,28000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1379,2025-07-15,Q3-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Nguyễn Ngọc Ngân,72,1,520000,0,520000,286000,51000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1380,2025-08-12,Q3-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Bùi Hải Đạt,44,1,190000,50000,140000,91000,7000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1381,2025-09-08,Q3-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Hồ Hoàng Đạt,204,3,680000,0,2040000,1183000,200000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1382,2025-10-02,Q4-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Phan Quốc Giang,69,1,350000,20000,330000,224000,45000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1383,2025-11-12,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Bùi Hải Khoa,153,3,520000,20000,1540000,858000,72000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1384,2025-12-10,Q4-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Lê Bảo Mai,113,2,190000,0,380000,182000,23000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1385,2025-01-13,Q1-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Đỗ Quốc Châu,36,1,680000,0,680000,394000,86000,4.1,Đã hủy,Phản hồi giao chậm giờ cao điểm
+LOCK10-1386,2025-02-24,Q1-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Phan Thu Khoa,111,2,350000,0,700000,448000,69000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1387,2025-03-26,Q1-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Võ Thu Phúc,73,1,520000,0,520000,286000,68000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1388,2025-04-08,Q2-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Bùi Thị Ngân,54,1,190000,20000,170000,91000,22000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1389,2025-05-16,Q2-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Võ Đức Đạt,163,3,680000,0,2040000,1183000,163000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+LOCK10-1390,2025-06-27,Q2-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trịnh Anh Thảo,130,2,350000,0,700000,448000,57000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1391,2025-07-27,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đỗ Bảo Hà,142,2,520000,0,1040000,572000,144000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1392,2025-08-12,Q3-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Bùi Mai Kiệt,316,5,190000,0,950000,456000,55000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+LOCK10-1393,2025-09-06,Q3-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Bùi Thanh Tùng,264,4,680000,0,2720000,1578000,305000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+LOCK10-1394,2025-10-21,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lý Tuấn Yến,180,3,350000,50000,1000000,672000,113000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1395,2025-11-01,Q4-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Dương Phương Dũng,59,1,520000,0,520000,286000,65000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1396,2025-12-15,Q4-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Trịnh Gia Châu,43,1,190000,50000,140000,91000,17000,3.8,Đã hủy,Phản hồi giao chậm giờ cao điểm
+LOCK10-1397,2025-01-21,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hồ Anh Khoa,111,2,680000,0,1360000,789000,145000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+LOCK10-1398,2025-02-12,Q1-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Phan Minh Kiệt,56,1,350000,50000,300000,224000,40000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1399,2025-03-01,Q1-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Đinh Thanh Lan,62,1,520000,20000,500000,286000,37000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+LOCK10-1400,2025-04-22,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Vũ Đức Linh,72,1,190000,0,190000,91000,13000,4.5,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi

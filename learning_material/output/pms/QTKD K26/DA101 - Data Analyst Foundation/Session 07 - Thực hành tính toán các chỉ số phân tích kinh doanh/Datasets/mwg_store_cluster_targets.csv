@@ -1,0 +1,16 @@
+﻿Target_ID,Region,Store_Cluster,Primary_Channel,Monthly_Target_Net_Rev_VND,Target_Net_Margin_Pct,Max_Cancel_Rate_Pct,Max_Mkt_To_Rev_Pct
+MWG-CL-01,Miền Bắc,Hà Nội - Cụm 1,Cửa hàng trực tiếp,12500000000,8.5,3.5,6.0
+MWG-CL-02,Miền Bắc,Hà Nội - Cụm 2,Cửa hàng trực tiếp,10800000000,8.0,3.5,6.0
+MWG-CL-03,Miền Bắc,Hà Nội - Online,Website MWG,9200000000,7.5,4.0,7.0
+MWG-CL-04,Miền Bắc,Hà Nội - Sàn TMĐT,Sàn TMĐT,11000000000,5.0,6.5,8.5
+MWG-CL-05,Miền Bắc,Hải Phòng - Cụm 1,Cửa hàng trực tiếp,7500000000,8.0,3.5,6.0
+MWG-CL-06,Miền Trung,Đà Nẵng - Cụm 1,Cửa hàng trực tiếp,8200000000,8.0,3.5,6.0
+MWG-CL-07,Miền Trung,Đà Nẵng - Cụm 2,Cửa hàng trực tiếp,7000000000,7.8,3.5,6.0
+MWG-CL-08,Miền Trung,Đà Nẵng - Online,Website MWG,6500000000,7.2,4.0,7.0
+MWG-CL-09,Miền Trung,Đà Nẵng - Sàn TMĐT,Sàn TMĐT,7800000000,5.0,6.5,8.5
+MWG-CL-10,Miền Trung,Khánh Hòa - Cụm 1,Cửa hàng trực tiếp,6200000000,7.5,3.5,6.0
+MWG-CL-11,Miền Nam,TP.HCM - Cụm 1,Cửa hàng trực tiếp,16000000000,9.0,3.5,5.5
+MWG-CL-12,Miền Nam,TP.HCM - Cụm 2,Cửa hàng trực tiếp,14500000000,8.8,3.5,5.5
+MWG-CL-13,Miền Nam,TP.HCM - Online,Website MWG,12500000000,7.8,4.0,6.8
+MWG-CL-14,Miền Nam,TP.HCM - Sàn TMĐT,Sàn TMĐT,15000000000,5.0,6.5,8.5
+MWG-CL-15,Miền Nam,Cần Thơ - Cụm 1,Cửa hàng trực tiếp,8000000000,8.0,3.5,6.0

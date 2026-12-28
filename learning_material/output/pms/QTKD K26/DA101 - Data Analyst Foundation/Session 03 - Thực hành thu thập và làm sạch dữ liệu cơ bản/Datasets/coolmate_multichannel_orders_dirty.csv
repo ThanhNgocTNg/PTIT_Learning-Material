@@ -1,0 +1,521 @@
+﻿Order_ID,Order_Date,Customer_ID,Customer_Name,Province,Sales_Channel,Product_Line,Quantity,Unit_Price_VND,Shipping_Fee_VND,Order_Status,Return_Reason
+CMQ1-2046,2025-03-15,KH3322,Vũ Quốc Tùng,HCM,Shopee Mall,Áo thun thể thao,3,199000,32000,Hoàn thành,
+CMQ1-2297,2025-03-18,KH3179,Trần Gia Mai,BD,Shopee Mall,Quần Short thể thao,2,249000,0,Hoàn thành,
+CMQ1-2425,2025-03-22,KH3315,Lý Quốc Bình,BD,TikTok Shop,Áo khoác gió,1,449000,32000,Hoàn thành,
+CMQ1-2195,2025-03-09,KH3225,Phan Ngọc Nam,TP.HCM,Shopee Mall,Áo khoác gió,1,449000,28000,Hoàn thành,
+CMQ1-2391,2025-03-19,KH3077,Dương Mai Vy,HCM,Shopee Mall,Áo thun thể thao,3,199000,28000,Đã hủy,Lỗi đường may
+CMQ1-2130,2025-03-06,KH3150,Bùi Hoàng Khoa,HN,Shopee,Áo khoác gió,2,449000,22000,Hoàn thành,
+CMQ1-2091,2025-03-29,KH3257,Nguyễn Minh Phúc,HN,Coolmate.me,Áo thun thể thao,1,199000,28000,Đã hủy,Lỗi đường may
+CMQ1-2275,2025-03-27,KH3025,Đỗ Phương Dũng,HCM,TikTok Shop,Áo khoác gió,3,449000,0,Hoàn thành,
+CMQ1-2420,2025-03-17,KH3280,Đặng Quốc Dũng,HCM,Shopee,Áo khoác gió,1,449000,18000,hoàn thành,
+CMQ1-2069,2025-03-07,KH3103,Bùi Hải Sơn,HCM,Shopee,Áo Polo Café,2,329000,22000,Hoàn thành,
+CMQ1-2295,2025-03-16,KH3165,Võ Quốc Hưng,BD,Coolmate.me,Áo khoác gió,1,449000,22000,Hoàn thành,
+CMQ1-2483,2025-03-18,KH3341,Vũ Thị Vy,HP,Shopee,Combo 3 Quần lót nam,1,299000,18000,Hoàn thành,
+CMQ1-2276,2025-03-28,KH3032,Lý Thanh Dũng,SG,TikTok,Áo thun thể thao,2,199000,32000,Hoàn thành,
+CMQ1-2113,2025-03-20,KH3031,Lý Thị Nam,HP,Shopee Mall,Combo 3 Quần lót nam,2,299000,18000,Hoàn thành,
+CMQ1-2485,2025-03-20,KH3355,Dương Mai Khoa,TP.HCM,Shopee Mall,Áo khoác gió,3,449000,28000,Hoàn thành,
+CMQ1-2058,2025-03-27,KH3026,Ngô Khánh Sơn,Hà Nội,Website,Combo 3 Quần lót nam,1,299000,28000,Hoàn thành,
+CMQ1-2411,2025-03-08,KH3217,Vũ Gia Đạt,Bình Dương,TikTok Shop,Áo thun thể thao,1,199000,22000,Hoàn thành,
+CMQ1-2026,2025-03-26,KH3182,Đỗ Văn Thảo,DN,Shopee,Áo thun thể thao,1,199000,18000,hoàn thành,
+CMQ1-2352,2025-03-11,KH3184,Trịnh Văn Tùng,SG,Coolmate.me,Quần Short thể thao,1,249000,22000,Hoàn thành,
+CMQ1-2438,2025-03-04,KH3026,Đỗ Anh Tùng,HCM,Shopee Mall,Combo 3 Quần lót nam,2,299000,0,Hoàn thành,
+CMQ1-2432,2025-03-29,KH3364,Bùi Ngọc Linh,Bình Dương,Website,Quần Short thể thao,2,249000,22000,hoàn thành,
+CMQ1-2218,2025-03-01,KH3006,Trịnh Thu Nam,Đà Nẵng,Coolmate.me,Combo 3 Quần lót nam,1,299000,28000,Hoàn trả,Giao hàng chậm
+CMQ1-2476,2025-03-11,KH3292,Bùi Thanh An,Bình Dương,TikTok,Áo thun thể thao,1,199000,18000,Đã hủy,Giao hàng chậm
+CMQ1-2293,2025-03-14,KH3151,Dương Minh Hà,Bình Dương,Shopee Mall,Combo 3 Quần lót nam,1,299000,22000,Hoàn thành,
+CMQ1-2300,2025-03-21,KH3200,Đinh Tuấn Huyền,HN,Shopee Mall,Áo khoác gió,2,449000,28000,Hoàn thành,
+CMQ1-2100,2025-03-07,KH3320,Đỗ Anh Hà,Đà Nẵng,Shopee Mall,Áo khoác gió,2,449000,22000,Hoàn thành,
+CMQ1-2138,2025-03-14,KH3206,Hoàng Thị Giang,HCM,TikTok,Combo 3 Quần lót nam,1,299000,0,hoàn thành,
+CMQ1-2397,2025-03-25,KH3119,Võ Văn Khoa,SG,Website,Quần Short thể thao,3,249000,22000,Hoàn thành,
+CMQ1-2474,2025-03-09,KH3278,Nguyễn Minh Nam,Hà Nội,Coolmate.me,Áo Polo Café,4,329000,18000,Hoàn thành,
+CMQ1-2241,2025-03-24,KH3167,Bùi Hoàng Yến,Bình Dương,TikTok Shop,Áo thun thể thao,1,199000,18000,Hoàn thành,
+CMQ1-2180,2025-03-25,KH3120,Nguyễn Khánh Tuấn,HCM,Website,Áo khoác gió,1,449000,28000,Hoàn thành,
+CMQ1-2377,2025-03-05,KH3359,Trịnh Văn Khoa,HP,Shopee Mall,Quần Short thể thao,2,249000,22000,Hoàn thành,
+CMQ1-2267,2025-03-19,KH3349,Lê Hải Đạt,Hà Nội,Coolmate.me,Quần Short thể thao,,249000,28000,Hoàn thành,
+CMQ1-2208,2025-03-22,KH3316,Phan Phương Vy,Đà Nẵng,TikTok Shop,Combo 3 Quần lót nam,1,299000,0,Hoàn thành,
+CMQ1-2047,2025-03-16,KH3329,Nguyễn Hải Long,Bình Dương,Shopee Mall,Quần Short thể thao,2,249000,0,Hoàn thành,
+CMQ1-2323,2025-03-13,KH3361,Đỗ Anh Linh,SG,TikTok Shop,Combo 3 Quần lót nam,1,299000,18000,Hoàn trả,Giao hàng chậm
+CMQ1-2462,2025-03-28,KH3194,Lý Phương Hà,TP.HCM,Website,Quần Short thể thao,1,249000,18000,hoàn thành,
+CMQ1-2172,2025-03-17,KH3064,Dương Đức Hưng,BD,Shopee Mall,Quần Short thể thao,2,249000,28000,Hoàn trả,Đổi ý không mua
+CMQ1-2108,2025-03-15,KH3376,Trần Ngọc Thảo,Bình Dương,Shopee Mall,Combo 3 Quần lót nam,1,299000,28000,Hoàn thành,
+CMQ1-2307,2025-03-28,KH3249,Hoàng Minh Dũng,Bình Dương,TikTok,Quần Short thể thao,1,249000,22000,Hoàn thành,
+CMQ1-2466,2025-03-01,KH3222,Hoàng Bảo Lan,HN,Coolmate.me,Áo thun thể thao,1,199000,22000,Đã hủy,Giao hàng chậm
+CMQ1-2422,2025-03-19,KH3294,Lý Bảo An,Đà Nẵng,Coolmate.me,Quần Short thể thao,3,249000,18000,Hoàn thành,Sai kích cỡ
+CMQ1-2497,2025-03-01,KH3059,Đinh Thị Linh,HN,TikTok,Quần Short thể thao,3,249000,32000,Hoàn thành,
+CMQ1-2062,2025-03-31,KH3054,Trần Hải Kiệt,TP.HCM,Shopee Mall,Quần Short thể thao,3,249000,22000,Hoàn thành,
+CMQ1-2002,2025-03-02,KH3014,Bùi Văn Quân,HN,TikTok,Quần Short thể thao,1,249000,22000,hoàn thành,
+CMQ1-2123,2025-03-30,KH3101,Trần Phương Trang,Hà Nội,TikTok Shop,Combo 3 Quần lót nam,1,299000,28000,Hoàn thành,
+CMQ1-2248,2025-03-31,KH3216,Lý Hoàng Đạt,HCM,Shopee Mall,Combo 3 Quần lót nam,2,299000,22000,Đã hủy,Lỗi đường may
+CMQ1-2016,2025-03-16,KH3112,Hồ Thanh Châu,Hà Nội,Shopee,Áo thun thể thao,4,199000,18000,Hoàn trả,Sai kích cỡ
+CMQ1-2247,2025-03-30,KH3209,Võ Minh Ngân,Bình Dương,Coolmate.me,Quần Short thể thao,1,249000,28000,Hoàn trả,Lỗi đường may
+CMQ1-2383,2025-03-11,KH3021,Lê Thanh Dũng,TP.HCM,Coolmate.me,Combo 3 Quần lót nam,3,299000,18000,hoàn thành,
+CMQ1-2132,2025-03-08,KH3164,Đặng Thanh Giang,Bình Dương,Coolmate.me,Quần Short thể thao,2,249000,22000,Hoàn thành,
+CMQ1-2385,2025-03-13,KH3035,Đỗ Khánh Phúc,BD,TikTok Shop,Áo khoác gió,1,449000,0,Hoàn thành,
+CMQ1-2201,2025-03-15,KH3267,Lê Đức Ngân,HN,Shopee Mall,Áo thun thể thao,4,199000,0,Hoàn thành,
+CMQ1-2013,2025-03-13,KH3091,Trịnh Gia Tùng,,Coolmate.me,Combo 3 Quần lót nam,2,299000,18000,Hoàn thành,
+CMQ1-2196,2025-03-10,KH3232,Hồ Thị Tùng,Hà Nội,TikTok,Áo thun thể thao,2,199000,22000,Hoàn thành,
+CMQ1-2499,2025-03-03,KH3073,Hoàng Anh Bình,HN,TikTok Shop,Áo Polo Café,3,329000,32000,Hoàn thành,
+CMQ1-2450,2025-03-16,KH3110,Lê Quốc Khoa,Hà Nội,TikTok Shop,Áo khoác gió,1,449000,22000,Hoàn thành,
+CMQ1-2226,2025-03-09,KH3062,Trịnh Minh Nam,HN,TikTok,Áo thun thể thao,2,199000,0,Hoàn thành,
+CMQ1-2070,2025-03-08,KH3110,Võ Thanh Dũng,BD,Shopee,Áo khoác gió,2,449000,22000,hoàn thành,
+CMQ1-2025,2025-03-25,KH3175,Vũ Tuấn Thảo,SG,Shopee Mall,Áo khoác gió,2,449000,0,Hoàn thành,
+CMQ1-2419,2025-03-16,KH3273,Ngô Gia Quân,Hà Nội,TikTok,Áo Polo Café,1,329000,28000,Hoàn thành,
+CMQ1-2022,2025-03-22,KH3154,Ngô Anh Phúc,Bình Dương,TikTok Shop,Quần Short thể thao,3,249000,28000,Hoàn thành,Sai kích cỡ
+CMQ1-2364,2025-03-23,KH3268,Đặng Minh Bình,Bình Dương,Website,Áo Polo Café,1,329000,22000,Hoàn thành,
+CMQ1-2318,2025-03-08,KH3326,Dương Quốc Châu,HCM,Shopee Mall,Combo 3 Quần lót nam,3,299000,32000,Hoàn trả,Giao hàng chậm
+CMQ1-2131,2025-03-07,KH3157,Hồ Anh Lan,HN,Coolmate.me,Áo thun thể thao,-1,199000,22000,Hoàn thành,
+CMQ1-2071,2025-03-09,KH3117,Hoàng Mai Châu,HCM,Website,Áo thun thể thao,3,199000,0,Hoàn thành,
+CMQ1-2001,2025-03-01,KH3007,Vũ Phương Châu,SG,Coolmate.me,Áo thun thể thao,3,199000,18000,Hoàn thành,
+CMQ1-2419,2025-03-16,KH3273,Ngô Gia Quân,Hà Nội,TikTok,Áo Polo Café,1,329000,28000,Hoàn thành,
+CMQ1-2392,2025-03-20,KH3084,Phan Thị Yến,Đà Nẵng,TikTok Shop,Quần Short thể thao,3,249000,32000,Hoàn thành,
+CMQ1-2139,2025-03-15,KH3213,Vũ Đức Nam,HN,TikTok,Áo Polo Café,1,329000,22000,Hoàn thành,
+CMQ1-2048,2025-03-17,KH3336,Võ Văn Giang,Đà Nẵng,TikTok Shop,Combo 3 Quần lót nam,3,299000,18000,Hoàn thành,
+CMQ1-2458,2025-03-24,KH3166,Đinh Ngọc Hà,BD,TikTok,Combo 3 Quần lót nam,2,299000,18000,Hoàn thành,
+CMQ1-2334,2025-03-24,KH3058,Hồ Thanh Huyền,HCM,TikTok Shop,Áo Polo Café,2,329000,22000,Hoàn thành,
+CMQ1-2399,2025-03-27,KH3133,Hồ Đức Yến,SG,TikTok Shop,Áo Polo Café,2,329000,32000,,
+CMQ1-2125,2025-03-01,KH3115,Đặng Anh An,HCM,Shopee,Áo khoác gió,1,449000,32000,Hoàn thành,
+CMQ1-2397,2025-03-25,KH3119,Võ Văn Khoa,SG,Website,Quần Short thể thao,3,249000,22000,Hoàn thành,
+CMQ1-2219,2025-03-02,KH3013,Đặng Minh Hưng,SG,Coolmate.me,Áo Polo Café,2,329000,18000,Hoàn trả,Đổi ý không mua
+CMQ1-2292,2025-03-13,KH3144,Hoàng Đức Châu,SG,Website,Quần Short thể thao,2,249000,18000,Hoàn thành,
+CMQ1-2084,2025-03-22,KH3208,Hoàng Hải Tùng,HN,Shopee Mall,Áo Polo Café,3,329000,22000,Hoàn thành,
+CMQ1-2330,2025-03-20,KH3030,Hoàng Hoàng Huyền,TP.HCM,Website,Áo khoác gió,1,449000,22000,Hoàn thành,
+CMQ1-2020,2025-03-20,KH3140,Phan Văn Linh,HP,Website,Áo khoác gió,1,449000,22000,Hoàn thành,
+CMQ1-2408,2025-03-05,KH3196,Bùi Đức Long,Đà Nẵng,Shopee,Combo 3 Quần lót nam,1,299000,32000,Hoàn thành,
+CMQ1-2381,2025-03-09,KH3007,Phan Hải Trang,HCM,TikTok,Áo thun thể thao,2,199000,28000,Hoàn thành,
+CMQ1-2316,2025-03-06,KH3312,Phạm Văn Thảo,Bình Dương,TikTok Shop,Áo thun thể thao,2,199000,22000,hoàn thành,
+CMQ1-2111,2025-03-18,KH3017,Đỗ Thanh Ngân,SG,Website,Áo thun thể thao,1,199000,22000,hoàn thành,
+CMQ1-2028,2025-03-28,KH3196,Phạm Thu Nam,Đà Nẵng,Coolmate.me,Combo 3 Quần lót nam,2,299000,32000,Hoàn thành,
+CMQ1-2049,2025-03-18,KH3343,Phạm Gia Linh,HCM,Shopee,Áo Polo Café,2,329000,28000,hoàn thành,
+CMQ1-2250,2025-03-02,KH3230,Phan Minh Trang,HN,Shopee,Áo khoác gió,1,449000,28000,Hoàn thành,
+CMQ1-2363,2025-03-22,KH3261,Dương Thanh Tùng,Hà Nội,TikTok,Combo 3 Quần lót nam,1,299000,22000,Hoàn thành,
+CMQ1-2287,2025-03-08,KH3109,Bùi Thu Khoa,HP,TikTok Shop,Quần Short thể thao,1,249000,0,Hoàn thành,
+CMQ1-2290,2025-03-11,KH3130,Đặng Phương Ngân,Bình Dương,Website,Áo khoác gió,1,449000,0,Hoàn thành,
+CMQ1-2312,2025-03-02,KH3284,Ngô Khánh Khoa,Hà Nội,Shopee,Quần Short thể thao,1,249000,18000,Hoàn thành,
+CMQ1-2268,2025-03-20,KH3356,Hoàng Văn Tùng,HP,TikTok,Combo 3 Quần lót nam,3,299000,28000,Hoàn thành,
+CMQ1-2168,2025-03-13,KH3036,Đinh Ngọc Huyền,TP.HCM,TikTok,Combo 3 Quần lót nam,1,299000,22000,Hoàn thành,
+CMQ1-2213,2025-03-27,KH3351,Lê Minh Tuấn,Đà Nẵng,Website,Combo 3 Quần lót nam,1,299000,18000,hoàn thành,
+CMQ1-2296,2025-03-17,KH3172,Lý Khánh Phúc,DN,TikTok Shop,Áo thun thể thao,3,199000,22000,Hoàn trả,Giao hàng chậm
+CMQ1-2388,2025-03-16,KH3056,Vũ Hải Châu,Hà Nội,Website,Combo 3 Quần lót nam,3,299000,18000,Hoàn thành,
+CMQ1-2135,2025-03-11,KH3185,Đinh Anh Trang,BD,Shopee,Áo khoác gió,3,449000,18000,Hoàn thành,
+CMQ1-2106,2025-03-13,KH3362,Vũ Văn Hưng,HCM,Shopee,Áo thun thể thao,2,199000,22000,Hoàn thành,
+CMQ1-2216,2025-03-30,KH3372,Phạm Thị Giang,TP.HCM,TikTok Shop,Áo thun thể thao,1,199000,18000,Hoàn thành,
+CMQ1-2098,2025-03-05,KH3306,Đặng Đức Phúc,DN,TikTok Shop,Combo 3 Quần lót nam,4,299000,28000,Đã hủy,Sai kích cỡ
+CMQ1-2164,2025-03-09,KH3008,Đinh Đức Tuấn,SG,Shopee,Áo Polo Café,2,329000,22000,Hoàn thành,
+CMQ1-2083,2025-03-21,KH3201,Trần Anh Mai,,Shopee,Combo 3 Quần lót nam,2,299000,22000,Hoàn thành,
+CMQ1-2064,2025-03-02,KH3068,Vũ Ngọc Giang,Đà Nẵng,TikTok Shop,Áo Polo Café,2,329000,18000,Đã hủy,Sai kích cỡ
+CMQ1-2284,2025-03-05,KH3088,Lê Bảo Trang,HN,Shopee Mall,Áo Polo Café,1,329000,22000,Hoàn thành,
+CMQ1-2186,2025-03-31,KH3162,Ngô Tuấn Tuấn,HN,Shopee,Áo thun thể thao,1,199000,22000,Hoàn thành,
+CMQ1-2133,2025-03-09,KH3171,Đỗ Phương Ngân,BD,Coolmate.me,Combo 3 Quần lót nam,3,299000,0,Đã hủy,Đổi ý không mua
+CMQ1-2043,2025-03-12,KH3301,Lý Thị Trang,Đà Nẵng,Shopee Mall,Combo 3 Quần lót nam,1,299000,28000,Đã hủy,Sai kích cỡ
+CMQ1-2234,2025-03-17,KH3118,Đặng Quốc Huyền,HP,Shopee Mall,Áo Polo Café,1,329000,32000,Hoàn thành,
+CMQ1-2015,2025-03-15,KH3105,Bùi Thu Khoa,Hà Nội,TikTok,Áo khoác gió,2,449000,0,Hoàn thành,
+CMQ1-2230,2025-03-13,KH3090,Võ Anh Linh,BD,TikTok Shop,Áo khoác gió,1,449000,18000,Hoàn thành,
+CMQ1-2373,2025-03-01,KH3331,Võ Quốc Tùng,Đà Nẵng,Shopee,Combo 3 Quần lót nam,2,299000,18000,Hoàn thành,
+CMQ1-2325,2025-03-15,KH3375,Đỗ Anh Châu,HCM,Coolmate.me,Áo khoác gió,3,449000,18000,Đã hủy,Sai kích cỡ
+CMQ1-2426,2025-03-23,KH3322,Bùi Thị Chi,BD,TikTok Shop,Áo thun thể thao,3,199000,22000,Hoàn thành,
+CMQ1-2161,2025-03-06,KH3367,Đặng Thanh Khoa,HN,TikTok Shop,Áo thun thể thao,4,199000,0,hoàn thành,
+CMQ1-2359,2025-03-18,KH3233,Hồ Minh Giang,Hà Nội,Shopee Mall,Áo Polo Café,1,329000,22000,Hoàn thành,
+CMQ1-2320,2025-03-10,KH3340,Ngô Gia Tuấn,BD,Website,Áo khoác gió,1,449000,18000,hoàn thành,
+CMQ1-2035,2025-03-04,KH3245,Hồ Khánh Vy,BD,TikTok,Áo khoác gió,3,449000,32000,Hoàn thành,
+CMQ1-2120,2025-03-27,KH3080,Bùi Phương Châu,Đà Nẵng,Coolmate.me,Áo khoác gió,1,449000,22000,hoàn thành,
+CMQ1-2199,2025-03-13,KH3253,Lê Phương Lan,SG,Shopee Mall,Áo Polo Café,2,329000,0,Hoàn thành,
+CMQ1-2380,2025-03-08,KH3000,Lý Tuấn Hưng,TP.HCM,Website,Áo khoác gió,4,449000,0,Hoàn thành,
+CMQ1-2255,2025-03-07,KH3265,Ngô Hoàng Tùng,HP,Website,Áo khoác gió,1,449000,0,Hoàn thành,
+CMQ1-2484,2025-03-19,KH3348,Phan Đức Yến,Đà Nẵng,TikTok Shop,Áo Polo Café,4,329000,32000,Hoàn trả,Lỗi đường may
+CMQ1-2253,2025-03-05,KH3251,Dương Bảo Mai,TP.HCM,Website,Combo 3 Quần lót nam,3,299000,32000,Hoàn thành,
+CMQ1-2358,2025-03-17,KH3226,Trịnh Khánh Huyền,BD,Website,Combo 3 Quần lót nam,1,299000,32000,Đã hủy,Sai kích cỡ
+CMQ1-2012,2025-03-12,KH3084,Ngô Thu Yến,BD,Website,Quần Short thể thao,3,249000,18000,Đã hủy,Giao hàng chậm
+CMQ1-2368,2025-03-27,KH3296,Đinh Tuấn Mai,DN,Website,Combo 3 Quần lót nam,2,299000,18000,Hoàn thành,
+CMQ1-2405,2025-03-02,KH3175,Đinh Mai Chi,Hà Nội,Coolmate.me,Áo khoác gió,1,449000,0,Hoàn thành,
+CMQ1-2224,2025-03-07,KH3048,Ngô Ngọc Huyền,HN,TikTok,Áo Polo Café,4,329000,22000,Hoàn thành,
+CMQ1-2018,2025-03-18,KH3126,Lý Thanh Kiệt,TP.HCM,Shopee,Combo 3 Quần lót nam,1,299000,22000,Hoàn thành,
+CMQ1-2491,2025-03-26,KH3017,Đinh Thanh Châu,DN,Website,Áo thun thể thao,2,199000,0,Hoàn thành,
+CMQ1-2465,2025-03-31,KH3215,Vũ Quốc Yến,BD,Coolmate.me,Áo khoác gió,1,449000,32000,Hoàn trả,Giao hàng chậm
+CMQ1-2427,2025-03-24,KH3329,Hoàng Gia Khoa,Hà Nội,TikTok,Quần Short thể thao,2,249000,0,Hoàn thành,
+CMQ1-2215,2025-03-29,KH3365,Nguyễn Anh Khoa,HN,Shopee,Áo khoác gió,2,449000,18000,Hoàn thành,
+CMQ1-2040,2025-03-09,KH3280,Đặng Khánh Lan,Hà Nội,TikTok Shop,Áo khoác gió,3,449000,28000,hoàn thành,
+CMQ1-2353,2025-03-12,KH3191,Trịnh Thị Long,Hà Nội,TikTok Shop,Combo 3 Quần lót nam,1,299000,0,Hoàn thành,
+CMQ1-2053,2025-03-22,KH3371,Đỗ Gia Sơn,HN,Coolmate.me,Combo 3 Quần lót nam,2,299000,18000,Hoàn thành,
+CMQ1-2198,2025-03-12,KH3246,Nguyễn Văn Chi,HCM,TikTok Shop,Combo 3 Quần lót nam,1,299000,28000,Hoàn trả,Giao hàng chậm
+CMQ1-2092,2025-03-30,KH3264,Nguyễn Phương Đạt,TP.HCM,TikTok,Quần Short thể thao,1,249000,0,Hoàn thành,
+CMQ1-2089,2025-03-27,KH3243,Hoàng Bảo Yến,BD,Website,Áo Polo Café,2,329000,28000,hoàn thành,
+CMQ1-2273,2025-03-25,KH3011,Bùi Khánh Đạt,HCM,TikTok,Combo 3 Quần lót nam,3,299000,28000,Hoàn thành,
+CMQ1-2134,2025-03-10,KH3178,Trịnh Phương Tuấn,TP.HCM,Coolmate.me,Áo Polo Café,3,329000,0,Hoàn thành,
+CMQ1-2127,2025-03-03,KH3129,Đinh Đức Khoa,BD,Shopee Mall,Quần Short thể thao,2,249000,32000,Hoàn thành,
+CMQ1-2404,2025-03-01,KH3168,Dương Bảo Kiệt,DN,TikTok,Áo Polo Café,2,329000,22000,hoàn thành,
+CMQ1-2495,2025-03-30,KH3045,Lý Văn Dũng,Đà Nẵng,Shopee,Áo khoác gió,1,449000,32000,hoàn thành,
+CMQ1-2269,2025-03-21,KH3363,Hoàng Mai Long,HCM,Website,Áo Polo Café,1,329000,22000,Đã hủy,Lỗi đường may
+CMQ1-2479,2025-03-14,KH3313,Nguyễn Thanh Tuấn,HN,Shopee,Áo Polo Café,1,329000,22000,Hoàn thành,
+CMQ1-2239,2025-03-22,KH3153,Hồ Tuấn Huyền,DN,Coolmate.me,Áo Polo Café,1,329000,22000,Hoàn thành,
+CMQ1-2271,2025-03-23,KH3377,Đỗ Thu Vy,DN,TikTok Shop,Áo thun thể thao,1,199000,0,Hoàn thành,
+CMQ1-2414,2025-03-11,KH3238,Lê Quốc Hưng,Bình Dương,TikTok Shop,Áo Polo Café,1,329000,0,Hoàn thành,
+CMQ1-2265,2025-03-17,KH3335,Hồ Thị Thảo,HN,Website,Áo khoác gió,1,449000,22000,Hoàn trả,Lỗi đường may
+CMQ1-2080,2025-03-18,KH3180,Phan Khánh Ngân,Đà Nẵng,TikTok,Áo khoác gió,2,449000,18000,hoàn thành,
+CMQ1-2490,2025-03-25,KH3010,Phan Khánh Khoa,BD,Website,Áo khoác gió,1,449000,28000,Đã hủy,Lỗi đường may
+CMQ1-2365,2025-03-24,KH3275,Ngô Thanh Đạt,HP,Shopee Mall,Áo khoác gió,2,449000,22000,Hoàn thành,
+CMQ1-2347,2025-03-06,KH3149,Hoàng Thu Dũng,Bình Dương,TikTok,Quần Short thể thao,3,249000,28000,Hoàn trả,Giao hàng chậm
+CMQ1-2061,2025-03-30,KH3047,Hồ Đức Đạt,HCM,TikTok Shop,Áo thun thể thao,2,199000,28000,Hoàn thành,
+CMQ1-2137,2025-03-13,KH3199,Lê Thị Hà,HN,Website,Quần Short thể thao,2,249000,18000,Hoàn thành,
+CMQ1-2039,2025-03-08,KH3273,Vũ Anh Tùng,Đà Nẵng,TikTok,Áo Polo Café,2,329000,22000,Hoàn thành,
+CMQ1-2078,2025-03-16,KH3166,Phan Bảo Ngân,Bình Dương,Coolmate.me,Combo 3 Quần lót nam,1,299000,22000,Hoàn thành,
+CMQ1-2467,2025-03-02,KH3229,Nguyễn Mai Hưng,SG,Coolmate.me,Quần Short thể thao,1,249000,18000,Hoàn thành,
+CMQ1-2242,2025-03-25,KH3174,Trần Hoàng Tùng,HN,Coolmate.me,Quần Short thể thao,2,249000,22000,Hoàn thành,
+CMQ1-2360,2025-03-19,KH3240,Võ Quốc Linh,BD,Coolmate.me,Áo khoác gió,1,449000,0,Hoàn trả,Đổi ý không mua
+CMQ1-2249,2025-03-01,KH3223,Trịnh Minh An,SG,Website,Áo Polo Café,2,329000,28000,Hoàn thành,
+CMQ1-2258,2025-03-10,KH3286,Đinh Thị Huyền,Bình Dương,Shopee,Combo 3 Quần lót nam,2,299000,32000,Hoàn thành,
+CMQ1-2160,2025-03-05,KH3360,Trần Quốc Yến,TP.HCM,Shopee,Áo khoác gió,2,449000,0,hoàn thành,
+CMQ1-2202,2025-03-16,KH3274,Dương Mai Hà,Đà Nẵng,TikTok,Quần Short thể thao,2,249000,0,Đã hủy,Lỗi đường may
+CMQ1-2286,2025-03-07,KH3102,Lý Hoàng Mai,Bình Dương,Shopee,Áo thun thể thao,2,199000,0,Hoàn thành,
+CMQ1-2374,2025-03-02,KH3338,Vũ Mai Phúc,Hà Nội,Website,Áo Polo Café,1,329000,28000,Hoàn trả,Lỗi đường may
+CMQ1-2183,2025-03-28,KH3141,Đinh Ngọc Sơn,BD,Shopee,Combo 3 Quần lót nam,1,299000,32000,Hoàn thành,
+CMQ1-2251,2025-03-03,KH3237,Đinh Mai Tùng,DN,TikTok,Áo thun thể thao,1,199000,-22000,Hoàn thành,
+CMQ1-2402,2025-03-30,KH3154,Võ Mai Long,Hà Nội,TikTok,Quần Short thể thao,2,249000,32000,Hoàn thành,
+CMQ1-2455,2025-03-21,KH3145,Hoàng Đức Nam,Bình Dương,TikTok Shop,Áo khoác gió,1,449000,22000,hoàn thành,
+CMQ1-2155,2025-03-31,KH3325,Hoàng Mai Châu,HP,Website,Áo khoác gió,2,449000,28000,Đã hủy,Đổi ý không mua
+CMQ1-2412,2025-03-09,KH3224,Đặng Minh Yến,Đà Nẵng,Shopee Mall,Quần Short thể thao,1,249000,18000,Đã hủy,Đổi ý không mua
+CMQ1-2444,2025-03-10,KH3068,Phan Thanh Thảo,TP.HCM,Shopee Mall,Áo Polo Café,1,329000,18000,Đã hủy,Đổi ý không mua
+CMQ1-2014,2025-03-14,KH3098,Phan Quốc Chi,Bình Dương,TikTok,Áo Polo Café,1,329000,18000,Đã hủy,Sai kích cỡ
+CMQ1-2260,2025-03-12,KH3300,Phan Gia Trang,DN,TikTok Shop,Áo khoác gió,4,449000,32000,Hoàn thành,
+CMQ1-2480,2025-03-15,KH3320,Đặng Minh Mai,Đà Nẵng,Coolmate.me,Áo khoác gió,2,449000,0,Hoàn thành,
+CMQ1-2398,2025-03-26,KH3126,Lý Hoàng Tùng,Bình Dương,Coolmate.me,Combo 3 Quần lót nam,3,299000,0,Hoàn thành,
+CMQ1-2354,2025-03-13,KH3198,Trịnh Hải Tùng,HCM,TikTok Shop,Áo Polo Café,1,329000,22000,Hoàn thành,
+CMQ1-2340,2025-03-30,KH3100,Nguyễn Phương Nam,TP.HCM,TikTok,Áo khoác gió,1,449000,18000,Hoàn thành,
+CMQ1-2473,2025-03-08,KH3271,Đặng Anh Khoa,DN,Coolmate.me,Combo 3 Quần lót nam,2,299000,18000,Đã hủy,Lỗi đường may
+CMQ1-2050,2025-03-19,KH3350,Nguyễn Thanh Đạt,Bình Dương,Coolmate.me,Áo khoác gió,2,449000,0,Hoàn thành,
+CMQ1-2081,2025-03-19,KH3187,Trịnh Bảo Nam,HP,TikTok Shop,Áo thun thể thao,1,199000,32000,Hoàn thành,
+CMQ1-2171,2025-03-16,KH3057,Hoàng Mai Khoa,Đà Nẵng,Shopee Mall,Áo thun thể thao,2,199000,28000,Hoàn trả,Giao hàng chậm
+CMQ1-2280,2025-03-01,KH3060,Vũ Gia Tuấn,Đà Nẵng,TikTok Shop,Áo khoác gió,4,449000,22000,hoàn thành,
+CMQ1-2077,2025-03-15,KH3159,Dương Mai Thảo,HP,TikTok,Quần Short thể thao,3,249000,28000,Hoàn thành,
+CMQ1-2154,2025-03-30,KH3318,Trần Khánh Yến,Hà Nội,Shopee Mall,Áo Polo Café,1,329000,0,Hoàn trả,Giao hàng chậm
+CMQ1-2329,2025-03-19,KH3023,Hồ Đức Hưng,Hà Nội,TikTok,Áo Polo Café,1,329000,28000,Hoàn thành,
+CMQ1-2390,2025-03-18,KH3070,Đặng Mai Thảo,DN,Coolmate.me,Áo khoác gió,1,449000,0,Đã hủy,Sai kích cỡ
+CMQ1-2333,2025-03-23,KH3051,Dương Hải Khoa,Bình Dương,Website,Combo 3 Quần lót nam,1,299000,32000,Hoàn thành,
+CMQ1-2274,2025-03-26,KH3018,Đỗ Bảo Quân,BD,Shopee,Áo Polo Café,1,329000,0,Hoàn thành,
+CMQ1-2184,2025-03-29,KH3148,Trần Ngọc Kiệt,BD,TikTok,Áo Polo Café,1,329000,22000,Hoàn trả,Giao hàng chậm
+CMQ1-2011,2025-03-11,KH3077,Đinh Hoàng Sơn,DN,Shopee Mall,Áo thun thể thao,1,199000,28000,Hoàn thành,
+CMQ1-2165,2025-03-10,KH3015,Trịnh Bảo Châu,Bình Dương,Coolmate.me,Áo khoác gió,2,449000,28000,Đã hủy,Giao hàng chậm
+CMQ1-2111,2025-03-18,KH3017,Đỗ Thanh Ngân,SG,Website,Áo thun thể thao,1,199000,22000,hoàn thành,
+CMQ1-2003,2025-03-03,KH3021,Võ Văn Trang,Bình Dương,TikTok,Combo 3 Quần lót nam,1,299000,32000,Hoàn thành,
+CMQ1-2366,2025-03-25,KH3282,Trần Hoàng Nam,TP.HCM,TikTok Shop,Áo thun thể thao,2,199000,28000,Hoàn thành,
+CMQ1-2055,2025-03-24,KH3005,Lê Thu Chi,BD,Coolmate.me,Áo khoác gió,1,449000,32000,Hoàn thành,
+CMQ1-2351,2025-03-10,KH3177,Ngô Ngọc Hưng,Bình Dương,Coolmate.me,Áo thun thể thao,3,199000,-22000,Hoàn thành,
+CMQ1-2212,2025-03-26,KH3344,Lê Đức Bình,TP.HCM,Shopee Mall,Quần Short thể thao,1,249000,0,Hoàn thành,
+CMQ1-2310,2025-03-31,KH3270,Phạm Thị Tuấn,HP,TikTok,Áo khoác gió,1,449000,0,Hoàn thành,
+CMQ1-2221,2025-03-04,KH3027,Trịnh Tuấn Trang,Đà Nẵng,TikTok,Áo thun thể thao,1,199000,18000,Hoàn thành,
+CMQ1-2038,2025-03-07,KH3266,Trần Tuấn Quân,Đà Nẵng,Website,Combo 3 Quần lót nam,3,299000,18000,Hoàn thành,
+CMQ1-2336,2025-03-26,KH3072,Dương Quốc Giang,HN,Shopee Mall,Áo thun thể thao,3,199000,18000,Hoàn trả,Lỗi đường may
+CMQ1-2442,2025-03-08,KH3054,Vũ Khánh Yến,HCM,TikTok Shop,Quần Short thể thao,1,249000,0,hoàn thành,
+CMQ1-2328,2025-03-18,KH3016,Phan Mai An,Bình Dương,TikTok Shop,Combo 3 Quần lót nam,1,299000,0,Hoàn thành,
+CMQ1-2133,2025-03-09,KH3171,Đỗ Phương Ngân,BD,Coolmate.me,Combo 3 Quần lót nam,3,299000,0,Đã hủy,Đổi ý không mua
+CMQ1-2345,2025-03-04,KH3135,Lý Gia Long,Bình Dương,Website,Áo khoác gió,1,449000,22000,Hoàn thành,
+CMQ1-2430,2025-03-27,KH3350,Đặng Anh Tùng,BD,Website,Áo khoác gió,1,449000,0,Hoàn trả,Đổi ý không mua
+CMQ1-2475,2025-03-10,KH3285,Dương Phương Nam,Đà Nẵng,Coolmate.me,Áo khoác gió,2,449000,0,Hoàn thành,
+CMQ1-2245,2025-03-28,KH3195,Trần Bảo Vy,BD,,Áo khoác gió,1,449000,28000,Hoàn thành,
+CMQ1-2327,2025-03-17,KH3009,Lê Bảo Long,BD,TikTok,Quần Short thể thao,1,249000,0,Đã hủy,Giao hàng chậm
+CMQ1-2004,2025-03-04,KH3028,Bùi Quốc Tuấn,HN,Shopee,Áo Polo Café,2,329000,28000,hoàn thành,
+CMQ1-2303,2025-03-24,KH3221,Lý Phương Tùng,DN,Shopee,Combo 3 Quần lót nam,1,299000,18000,Hoàn thành,
+CMQ1-2395,2025-03-23,KH3105,Lý Tuấn Châu,Bình Dương,Coolmate.me,Áo khoác gió,2,449000,32000,hoàn thành,
+CMQ1-2214,2025-03-28,KH3358,Hồ Thanh Huyền,TP.HCM,Coolmate.me,Áo Polo Café,1,329000,32000,Hoàn thành,
+CMQ1-2343,2025-03-02,KH3121,Đỗ Thị Huyền,TP.HCM,Shopee Mall,Combo 3 Quần lót nam,4,299000,28000,Hoàn thành,
+CMQ1-2088,2025-03-26,KH3236,Dương Thanh Phúc,Hà Nội,Shopee Mall,Combo 3 Quần lót nam,2,299000,0,Hoàn thành,
+CMQ1-2204,2025-03-18,KH3288,Trịnh Mai Quân,TP.HCM,Shopee,Áo Polo Café,1,329000,0,hoàn thành,
+CMQ1-2401,2025-03-29,KH3147,Ngô Khánh Huyền,BD,Shopee,Áo thun thể thao,1,199000,0,hoàn thành,
+CMQ1-2471,2025-03-06,KH3257,Hoàng Anh Thảo,Đà Nẵng,Shopee Mall,Áo thun thể thao,2,199000,22000,Hoàn trả,Lỗi đường may
+CMQ1-2433,2025-03-30,KH3371,Vũ Ngọc Trang,Hà Nội,Shopee Mall,Combo 3 Quần lót nam,2,299000,0,hoàn thành,
+CMQ1-2057,2025-03-26,KH3019,Lê Gia Khoa,Bình Dương,TikTok,Quần Short thể thao,1,249000,32000,Hoàn thành,
+CMQ1-2118,2025-03-25,KH3066,Hoàng Gia Phúc,Hà Nội,Shopee Mall,Combo 3 Quần lót nam,2,299000,28000,Hoàn thành,
+CMQ1-2463,2025-03-29,KH3201,Trần Phương Vy,Hà Nội,Shopee,Combo 3 Quần lót nam,3,299000,18000,Hoàn thành,
+CMQ1-2257,2025-03-09,KH3279,Lê Gia Ngân,Hà Nội,Shopee Mall,Quần Short thể thao,1,249000,18000,Đã hủy,Đổi ý không mua
+CMQ1-2126,2025-03-02,KH3122,Trịnh Thanh Hà,DN,Shopee Mall,Áo thun thể thao,3,199000,22000,Hoàn thành,
+CMQ1-2101,2025-03-08,KH3327,Phan Khánh Hà,HP,Coolmate.me,Áo thun thể thao,1,199000,32000,Hoàn trả,Đổi ý không mua
+CMQ1-2441,2025-03-07,KH3047,Vũ Hoàng Thảo,BD,TikTok,Áo thun thể thao,3,199000,32000,Đã hủy,Giao hàng chậm
+CMQ1-2356,2025-03-15,KH3212,Trịnh Hoàng Hưng,DN,TikTok Shop,Áo thun thể thao,220,199000,0,Hoàn thành,
+CMQ1-2082,2025-03-20,KH3194,Hồ Hoàng Sơn,SG,Shopee Mall,Quần Short thể thao,2,249000,0,hoàn thành,
+CMQ1-2335,2025-03-25,KH3065,Đỗ Bảo Long,SG,TikTok,Áo khoác gió,3,449000,0,Đã hủy,Giao hàng chậm
+CMQ1-2406,2025-03-03,KH3182,Hoàng Đức Kiệt,DN,Website,Áo thun thể thao,1,199000,22000,hoàn thành,
+CMQ1-2054,2025-03-23,KH3378,Nguyễn Bảo Ngân,SG,TikTok,Áo Polo Café,1,329000,18000,Hoàn thành,
+CMQ1-2341,2025-03-31,KH3107,Hồ Hoàng Tùng,Đà Nẵng,TikTok,Áo thun thể thao,3,199000,18000,Hoàn thành,
+CMQ1-2235,2025-03-18,KH3125,Nguyễn Ngọc Ngân,Hà Nội,Shopee,Áo khoác gió,4,449000,32000,Đã hủy,Lỗi đường may
+CMQ1-2409,2025-03-06,KH3203,Lý Anh Mai,HN,TikTok,Áo Polo Café,1,329000,28000,Đã hủy,Đổi ý không mua
+CMQ1-2152,2025-03-28,KH3304,Phạm Tuấn Giang,HP,Coolmate.me,Quần Short thể thao,3,249000,18000,Hoàn thành,
+CMQ1-2313,2025-03-03,KH3291,Lê Thanh An,,TikTok,Combo 3 Quần lót nam,1,299000,22000,Hoàn trả,Sai kích cỡ
+CMQ1-2272,2025-03-24,KH3004,Trần Hoàng Nam,HP,Website,Quần Short thể thao,2,249000,22000,Hoàn trả,Đổi ý không mua
+CMQ1-2044,2025-03-13,KH3308,Ngô Khánh An,Hà Nội,Shopee,Áo Polo Café,1,329000,18000,Hoàn trả,Lỗi đường may
+CMQ1-2096,2025-03-03,KH3292,Phan Đức Mai,Đà Nẵng,Website,Áo thun thể thao,1,199000,18000,hoàn thành,
+CMQ1-2299,2025-03-20,KH3193,Vũ Quốc Chi,HCM,TikTok,Áo Polo Café,4,329000,32000,Hoàn thành,
+CMQ1-2447,2025-03-13,KH3089,Trần Minh An,Hà Nội,Website,Quần Short thể thao,1,249000,22000,Hoàn thành,
+CMQ1-2407,2025-03-04,KH3189,Ngô Hải Dũng,SG,TikTok,Quần Short thể thao,2,249000,28000,hoàn thành,
+CMQ1-2492,2025-03-27,KH3024,Đặng Quốc Huyền,HCM,Coolmate.me,Quần Short thể thao,1,249000,0,Đã hủy,Giao hàng chậm
+CMQ1-2379,2025-03-07,KH3373,Trần Khánh An,SG,TikTok,Áo Polo Café,2,329000,0,Hoàn thành,
+CMQ1-2428,2025-03-25,KH3336,Lê Tuấn Ngân,HCM,TikTok Shop,Combo 3 Quần lót nam,1,299000,28000,Hoàn thành,
+CMQ1-2173,2025-03-18,KH3071,Bùi Đức Ngân,Bình Dương,Website,Combo 3 Quần lót nam,1,299000,18000,Hoàn thành,
+CMQ1-2051,2025-03-20,KH3357,Ngô Tuấn Tuấn,HCM,TikTok Shop,Áo thun thể thao,1,199000,-22000,Hoàn trả,Giao hàng chậm
+CMQ1-2073,2025-03-11,KH3131,Võ Bảo Ngân,SG,Website,Combo 3 Quần lót nam,2,299000,28000,Hoàn thành,
+CMQ1-2116,2025-03-23,KH3052,Phạm Hoàng Vy,SG,Shopee Mall,Áo thun thể thao,2,199000,28000,Hoàn thành,
+CMQ1-2060,2025-03-29,KH3040,Dương Mai Vy,TP.HCM,TikTok Shop,Áo khoác gió,1,449000,28000,hoàn thành,
+CMQ1-2177,2025-03-22,KH3099,Hoàng Gia Vy,HN,Shopee,Quần Short thể thao,4,249000,28000,Hoàn thành,
+CMQ1-2278,2025-03-30,KH3046,Đinh Ngọc Vy,SG,Shopee,Combo 3 Quần lót nam,2,299000,18000,hoàn thành,
+CMQ1-2203,2025-03-17,KH3281,Hồ Tuấn Thảo,DN,Website,Combo 3 Quần lót nam,1,299000,18000,Hoàn thành,
+CMQ1-2124,2025-03-31,KH3108,Lý Quốc Bình,TP.HCM,Website,Áo Polo Café,2,329000,32000,Hoàn thành,
+CMQ1-2086,2025-03-24,KH3222,Hồ Thu Yến,Hà Nội,Shopee,Áo thun thể thao,1,199000,18000,hoàn thành,
+CMQ1-2238,2025-03-21,KH3146,Lê Mai Dũng,HN,Shopee,Combo 3 Quần lót nam,2,299000,28000,hoàn thành,
+CMQ1-2317,2025-03-07,KH3319,Trịnh Thu Hà,TP.HCM,Shopee,Quần Short thể thao,1,249000,18000,Hoàn thành,
+CMQ1-2344,2025-03-03,KH3128,Võ Thị Sơn,Hà Nội,Shopee Mall,Áo Polo Café,2,329000,28000,Đã hủy,Giao hàng chậm
+CMQ1-2210,2025-03-24,KH3330,Lê Mai Long,HCM,Shopee Mall,Áo khoác gió,1,449000,18000,Hoàn thành,
+CMQ1-2389,2025-03-17,KH3063,Bùi Đức Linh,HCM,Shopee,Áo Polo Café,2,329000,0,Hoàn thành,
+CMQ1-2033,2025-03-02,KH3231,Lê Hải An,DN,TikTok,Combo 3 Quần lót nam,3,299000,18000,hoàn thành,
+CMQ1-2156,2025-03-01,KH3332,Hồ Minh Sơn,TP.HCM,Coolmate.me,Áo thun thể thao,150,199000,28000,Hoàn thành,
+CMQ1-2150,2025-03-26,KH3290,Vũ Phương Nam,Đà Nẵng,TikTok Shop,Áo khoác gió,2,449000,18000,Hoàn trả,Lỗi đường may
+CMQ1-2167,2025-03-12,KH3029,Vũ Tuấn Hà,BD,TikTok,Quần Short thể thao,2,249000,28000,Đã hủy,Đổi ý không mua
+CMQ1-2452,2025-03-18,KH3124,Ngô Văn Long,SG,Coolmate.me,Quần Short thể thao,2,249000,32000,Đã hủy,Sai kích cỡ
+CMQ1-2362,2025-03-21,KH3254,Đỗ Anh Trang,Đà Nẵng,Coolmate.me,Quần Short thể thao,2,249000,28000,Hoàn thành,
+CMQ1-2225,2025-03-08,KH3055,Võ Thanh Đạt,HP,Shopee Mall,Áo khoác gió,2,449000,28000,Hoàn thành,
+CMQ1-2093,2025-03-31,KH3271,Lê Phương Lan,HCM,Shopee,Combo 3 Quần lót nam,1,299000,32000,Hoàn thành,
+CMQ1-2263,2025-03-15,KH3321,Trịnh Văn Quân,Đà Nẵng,Shopee,Combo 3 Quần lót nam,2,299000,0,hoàn thành,
+CMQ1-2469,2025-03-04,KH3243,Đặng Hoàng Hà,Hà Nội,Shopee Mall,Áo Polo Café,1,329000,28000,Hoàn trả,Giao hàng chậm
+CMQ1-2494,2025-03-29,KH3038,Phan Hải Khoa,BD,Coolmate.me,Áo Polo Café,2,329000,18000,Hoàn thành,
+CMQ1-2283,2025-03-04,KH3081,Phạm Bảo Kiệt,DN,TikTok Shop,Combo 3 Quần lót nam,4,299000,18000,Hoàn thành,
+CMQ1-2159,2025-03-04,KH3353,Võ Ngọc Khoa,HP,Shopee Mall,Áo Polo Café,2,329000,0,Hoàn trả,Đổi ý không mua
+CMQ1-2209,2025-03-23,KH3323,Võ Quốc Đạt,Đà Nẵng,TikTok,Áo Polo Café,1,329000,32000,Hoàn thành,
+CMQ1-2355,2025-03-14,KH3205,Nguyễn Hải Tuấn,DN,Shopee,Áo khoác gió,3,449000,32000,Hoàn thành,
+CMQ1-2087,2025-03-25,KH3229,Bùi Ngọc Khoa,DN,TikTok Shop,Quần Short thể thao,3,249000,18000,Hoàn trả,Lỗi đường may
+CMQ1-2104,2025-03-11,KH3348,Lý Văn Đạt,HP,Shopee Mall,Áo Polo Café,1,329000,28000,Hoàn thành,
+CMQ1-2440,2025-03-06,KH3040,Hồ Bảo Chi,DN,Shopee Mall,Áo khoác gió,4,449000,22000,Đã hủy,Sai kích cỡ
+CMQ1-2169,2025-03-14,KH3043,Ngô Khánh Hà,Bình Dương,Shopee,Áo Polo Café,1,329000,0,hoàn thành,
+CMQ1-2063,2025-03-01,KH3061,Trịnh Bảo Hà,DN,Website,Combo 3 Quần lót nam,1,299000,28000,Hoàn thành,
+CMQ1-2158,2025-03-03,KH3346,Bùi Thanh Yến,HP,TikTok,Combo 3 Quần lót nam,1,299000,0,hoàn thành,
+CMQ1-2141,2025-03-17,KH3227,Đặng Minh Linh,TP.HCM,TikTok Shop,Áo thun thể thao,1,199000,18000,Hoàn thành,
+CMQ1-2291,2025-03-12,KH3137,Hồ Hoàng Lan,HN,Coolmate.me,Áo thun thể thao,1,199000,22000,Hoàn trả,Giao hàng chậm
+CMQ1-2151,2025-03-27,KH3297,Dương Văn Phúc,HCM,TikTok,Áo thun thể thao,1,199000,-22000,Hoàn thành,
+CMQ1-2315,2025-03-05,KH3305,Võ Khánh Tùng,BD,TikTok,Áo khoác gió,1,449000,28000,Hoàn thành,
+CMQ1-2189,2025-03-03,KH3183,Đặng Minh Long,SG,TikTok Shop,Áo Polo Café,2,329000,22000,Hoàn thành,
+CMQ1-2095,2025-03-02,KH3285,Đinh Hoàng Vy,Đà Nẵng,TikTok,Áo khoác gió,1,449000,22000,Đã hủy,Lỗi đường may
+CMQ1-2200,2025-03-14,KH3260,Nguyễn Anh Hưng,Bình Dương,Coolmate.me,Áo khoác gió,1,449000,0,Hoàn thành,
+CMQ1-2149,2025-03-25,KH3283,Vũ Thị An,HCM,Shopee Mall,Áo Polo Café,1,329000,28000,Hoàn thành,
+CMQ1-2143,2025-03-19,KH3241,Đặng Đức Linh,BD,Coolmate.me,Combo 3 Quần lót nam,2,299000,0,Đã hủy,Lỗi đường may
+CMQ1-2166,2025-03-11,KH3022,Đỗ Thị Thảo,HCM,Shopee,Áo thun thể thao,3,199000,22000,Đã hủy,Sai kích cỡ
+CMQ1-2109,2025-03-16,KH3003,Đỗ Minh Thảo,HN,TikTok Shop,Áo Polo Café,2,329000,18000,Hoàn thành,
+CMQ1-2006,2025-03-06,KH3042,Nguyễn Tuấn Châu,HCM,Website,Áo thun thể thao,1,199000,18000,hoàn thành,
+CMQ1-2322,2025-03-12,KH3354,Đặng Thanh Ngân,BD,Shopee Mall,Quần Short thể thao,3,249000,32000,Hoàn thành,
+CMQ1-2067,2025-03-05,KH3089,Bùi Mai Kiệt,TP.HCM,Coolmate.me,Quần Short thể thao,,249000,0,Hoàn trả,Lỗi đường may
+CMQ1-2394,2025-03-22,KH3098,Ngô Thị Bình,SG,Coolmate.me,Áo Polo Café,3,329000,32000,Hoàn trả,Lỗi đường may
+CMQ1-2042,2025-03-11,KH3294,Đinh Văn Sơn,Bình Dương,Coolmate.me,Quần Short thể thao,1,249000,18000,Hoàn thành,
+CMQ1-2157,2025-03-02,KH3339,Ngô Hoàng Vy,BD,Shopee Mall,Quần Short thể thao,1,249000,22000,hoàn thành,
+CMQ1-2032,2025-03-01,KH3224,Đỗ Hoàng Huyền,Hà Nội,Shopee,Quần Short thể thao,2,249000,32000,Hoàn thành,
+CMQ1-2136,2025-03-12,KH3192,Hồ Khánh Long,Đà Nẵng,TikTok Shop,Áo thun thể thao,2,199000,0,Hoàn thành,
+CMQ1-2122,2025-03-29,KH3094,Hoàng Tuấn Quân,BD,Shopee Mall,Quần Short thể thao,2,249000,28000,Đã hủy,Đổi ý không mua
+CMQ1-2115,2025-03-22,KH3045,Phạm Mai Sơn,HP,Website,Áo khoác gió,1,449000,32000,Hoàn thành,
+CMQ1-2068,2025-03-06,KH3096,Vũ Thanh Long,HP,TikTok,Combo 3 Quần lót nam,1,299000,0,Hoàn thành,
+CMQ1-2146,2025-03-22,KH3262,Ngô Minh Hà,TP.HCM,Website,Áo thun thể thao,1,199000,18000,Hoàn thành,
+CMQ1-2369,2025-03-28,KH3303,Lý Khánh Ngân,HCM,TikTok Shop,Áo Polo Café,4,329000,28000,Hoàn thành,
+CMQ1-2434,2025-03-31,KH3378,Bùi Khánh Long,Bình Dương,TikTok,Áo Polo Café,1,329000,22000,Hoàn thành,
+CMQ1-2223,2025-03-06,KH3041,Phan Minh Chi,HCM,Website,Combo 3 Quần lót nam,1,299000,18000,Hoàn thành,
+CMQ1-2017,2025-03-17,KH3119,Võ Minh Hưng,DN,Coolmate.me,Quần Short thể thao,2,249000,32000,Hoàn thành,
+CMQ1-2464,2025-03-30,KH3208,Nguyễn Bảo Hưng,Hà Nội,Website,Áo Polo Café,2,329000,28000,Đã hủy,Lỗi đường may
+CMQ1-2421,2025-03-18,KH3287,Dương Thu Linh,Đà Nẵng,TikTok,Áo thun thể thao,2,199000,28000,Hoàn thành,
+CMQ1-2265,2025-03-17,KH3335,Hồ Thị Thảo,HN,Website,Áo khoác gió,1,449000,22000,Hoàn trả,Lỗi đường may
+CMQ1-2287,2025-03-08,KH3109,Bùi Thu Khoa,HP,TikTok Shop,Quần Short thể thao,1,249000,0,Hoàn thành,
+CMQ1-2187,2025-03-01,KH3169,Phan Khánh Hà,DN,TikTok Shop,Quần Short thể thao,2,249000,0,Đã hủy,Giao hàng chậm
+CMQ1-2371,2025-03-30,KH3317,Lý Hoàng Ngân,DN,TikTok Shop,Áo thun thể thao,2,199000,22000,hoàn thành,
+CMQ1-2144,2025-03-20,KH3248,Đỗ Quốc Lan,BD,Shopee,Áo Polo Café,3,329000,32000,hoàn thành,
+CMQ1-2211,2025-03-25,KH3337,Lý Văn Kiệt,BD,Website,Áo thun thể thao,1,199000,18000,hoàn thành,
+CMQ1-2207,2025-03-21,KH3309,Hồ Gia Yến,Bình Dương,Shopee Mall,Quần Short thể thao,3,249000,28000,Đã hủy,Sai kích cỡ
+CMQ1-2459,2025-03-25,KH3173,Ngô Gia Nam,SG,Website,Áo Polo Café,1,329000,28000,Hoàn trả,Đổi ý không mua
+CMQ1-2378,2025-03-06,KH3366,Ngô Hải Châu,HN,Shopee,Combo 3 Quần lót nam,3,299000,0,Hoàn thành,
+CMQ1-2192,2025-03-06,KH3204,Đặng Hải Bình,Đà Nẵng,Shopee,Quần Short thể thao,1,249000,22000,Hoàn thành,
+CMQ1-2446,2025-03-12,KH3082,Lê Minh Sơn,Hà Nội,Coolmate.me,Áo thun thể thao,2,199000,32000,Hoàn trả,Đổi ý không mua
+CMQ1-2477,2025-03-12,KH3299,Vũ Thanh Hà,Hà Nội,Shopee,Quần Short thể thao,4,249000,32000,Hoàn trả,Lỗi đường may
+CMQ1-2059,2025-03-28,KH3033,Phạm Ngọc Long,TP.HCM,Shopee Mall,Áo Polo Café,2,329000,0,Hoàn thành,
+CMQ1-2321,2025-03-11,KH3347,Trần Bảo An,DN,Website,Áo thun thể thao,2,199000,32000,Hoàn thành,
+CMQ1-2451,2025-03-17,KH3117,Đinh Mai Yến,HP,TikTok,Áo thun thể thao,3,199000,-22000,Hoàn thành,
+CMQ1-2311,2025-03-01,KH3277,Nguyễn Tuấn Tùng,DN,Coolmate.me,Áo thun thể thao,1,199000,0,Hoàn thành,
+CMQ1-2498,2025-03-02,KH3066,Đặng Minh Huyền,TP.HCM,Shopee,Combo 3 Quần lót nam,1,299000,0,Hoàn thành,
+CMQ1-2270,2025-03-22,KH3370,Phạm Gia Nam,Hà Nội,Coolmate.me,Áo khoác gió,1,449000,18000,Hoàn thành,
+CMQ1-2277,2025-03-29,KH3039,Trần Ngọc Huyền,HP,Shopee,Quần Short thể thao,1,249000,32000,Hoàn thành,
+CMQ1-2396,2025-03-24,KH3112,Lý Anh Tuấn,SG,Website,Áo thun thể thao,4,199000,22000,Hoàn thành,
+CMQ1-2305,2025-03-26,KH3235,Đinh Quốc Long,Bình Dương,Shopee Mall,Áo khoác gió,2,449000,22000,Hoàn thành,
+CMQ1-2197,2025-03-11,KH3239,Hoàng Quốc Đạt,BD,TikTok,Quần Short thể thao,1,249000,32000,Hoàn thành,
+CMQ1-2206,2025-03-20,KH3302,Võ Minh Bình,HP,Website,Áo thun thể thao,1,199000,0,Hoàn trả,Lỗi đường may
+CMQ1-2279,2025-03-31,KH3053,Vũ Bảo Trang,BD,Shopee Mall,Áo Polo Café,1,329000,18000,Hoàn thành,
+CMQ1-2162,2025-03-07,KH3374,Hoàng Phương Giang,TP.HCM,TikTok,Quần Short thể thao,2,249000,22000,Hoàn thành,
+CMQ1-2153,2025-03-29,KH3311,Lý Thanh Chi,DN,Coolmate.me,Combo 3 Quần lót nam,4,299000,32000,Hoàn trả,Sai kích cỡ
+CMQ1-2075,2025-03-13,KH3145,Võ Tuấn Long,Đà Nẵng,Shopee Mall,Áo khoác gió,1,449000,22000,Đã hủy,Sai kích cỡ
+CMQ1-2261,2025-03-13,KH3307,Phan Thu Kiệt,Bình Dương,Coolmate.me,Áo thun thể thao,1,199000,0,Hoàn thành,
+CMQ1-2370,2025-03-29,KH3310,Bùi Anh Chi,DN,Shopee Mall,Áo khoác gió,2,449000,22000,Đã hủy,Đổi ý không mua
+CMQ1-2246,2025-03-29,KH3202,Đặng Quốc An,Hà Nội,Website,Áo thun thể thao,2,199000,18000,Hoàn thành,
+CMQ1-2030,2025-03-30,KH3210,Lê Quốc Vy,Đà Nẵng,Shopee,Áo khoác gió,1,449000,32000,hoàn thành,
+CMQ1-2191,2025-03-05,KH3197,Trần Đức Trang,Bình Dương,Shopee,Áo thun thể thao,1,199000,28000,Hoàn thành,
+CMQ1-2177,2025-03-22,KH3099,Hoàng Gia Vy,HN,Shopee,Quần Short thể thao,4,249000,28000,Hoàn thành,
+CMQ1-2007,2025-03-07,KH3049,Lý Thanh Yến,SG,Shopee Mall,Quần Short thể thao,3,249000,18000,Hoàn thành,
+CMQ1-2110,2025-03-17,KH3010,Vũ Minh Nam,SG,Shopee Mall,Áo khoác gió,1,449000,28000,Hoàn thành,
+CMQ1-2243,2025-03-26,KH3181,Đỗ Quốc Tuấn,DN,Shopee Mall,Combo 3 Quần lót nam,1,299000,18000,Hoàn thành,
+CMQ1-2252,2025-03-04,KH3244,Dương Thị Yến,Bình Dương,TikTok Shop,Quần Short thể thao,1,249000,32000,hoàn thành,
+CMQ1-2037,2025-03-06,KH3259,Bùi Đức Linh,TP.HCM,TikTok,Quần Short thể thao,1,249000,0,Đã hủy,Lỗi đường may
+CMQ1-2147,2025-03-23,KH3269,Lý Bảo Châu,Đà Nẵng,TikTok Shop,Quần Short thể thao,1,249000,18000,Đã hủy,Đổi ý không mua
+CMQ1-2045,2025-03-14,KH3315,Bùi Khánh Châu,Hà Nội,,Áo khoác gió,2,449000,28000,Hoàn thành,
+CMQ1-2500,2025-03-04,KH3080,Lê Thu Dũng,Đà Nẵng,Coolmate.me,Áo khoác gió,1,449000,28000,Hoàn thành,
+CMQ1-2361,2025-03-20,KH3247,Dương Gia Hà,DN,TikTok,Áo thun thể thao,1,199000,0,Hoàn thành,
+CMQ1-2302,2025-03-23,KH3214,Trịnh Quốc Nam,HP,TikTok,Quần Short thể thao,4,249000,28000,Hoàn thành,
+CMQ1-2281,2025-03-02,KH3067,Đỗ Bảo Giang,HP,Shopee,Áo thun thể thao,3,199000,22000,Hoàn thành,
+CMQ1-2488,2025-03-23,KH3376,Hoàng Thu Bình,SG,Shopee Mall,Combo 3 Quần lót nam,1,299000,0,hoàn thành,
+CMQ1-2181,2025-03-26,KH3127,Lê Đức Chi,Đà Nẵng,Website,Áo thun thể thao,1,199000,18000,Hoàn thành,
+CMQ1-2353,2025-03-12,KH3191,Trịnh Thị Long,Hà Nội,TikTok Shop,Combo 3 Quần lót nam,1,299000,0,Hoàn thành,
+CMQ1-2331,2025-03-21,KH3037,Đặng Phương An,Hà Nội,Website,Áo thun thể thao,0,199000,22000,Đã hủy,Sai kích cỡ
+CMQ1-2190,2025-03-04,KH3190,Ngô Mai Vy,TP.HCM,Shopee,Áo khoác gió,2,449000,22000,Hoàn trả,Sai kích cỡ
+CMQ1-2437,2025-03-03,KH3019,Bùi Hoàng Hưng,HP,TikTok,Quần Short thể thao,3,249000,28000,Hoàn thành,
+CMQ1-2227,2025-03-10,KH3069,Đặng Tuấn Châu,TP.HCM,Shopee,Quần Short thể thao,2,249000,32000,Hoàn thành,
+CMQ1-2285,2025-03-06,KH3095,Trịnh Hải Dũng,HP,Shopee,Áo khoác gió,3,449000,18000,Hoàn thành,
+CMQ1-2493,2025-03-28,KH3031,Dương Tuấn Tùng,Bình Dương,Website,Combo 3 Quần lót nam,1,299000,32000,Hoàn thành,
+CMQ1-2457,2025-03-23,KH3159,Lê Ngọc Sơn,DN,TikTok,Quần Short thể thao,2,249000,32000,Hoàn thành,
+CMQ1-2372,2025-03-31,KH3324,Ngô Thị Yến,HP,Website,Quần Short thể thao,4,249000,22000,Hoàn thành,
+CMQ1-2393,2025-03-21,KH3091,Hồ Thu Long,Bình Dương,Shopee,Combo 3 Quần lót nam,2,299000,22000,Hoàn thành,
+CMQ1-2339,2025-03-29,KH3093,Dương Mai Tuấn,HN,Shopee Mall,Áo Polo Café,1,329000,18000,Hoàn thành,
+CMQ1-2461,2025-03-27,KH3187,Vũ Quốc Dũng,DN,Coolmate.me,Áo thun thể thao,1,199000,0,Đã hủy,Đổi ý không mua
+CMQ1-2128,2025-03-04,KH3136,Hoàng Phương Thảo,HN,TikTok,Combo 3 Quần lót nam,2,299000,28000,hoàn thành,
+CMQ1-2301,2025-03-22,KH3207,Hồ Anh Kiệt,SG,TikTok Shop,Áo thun thể thao,2,199000,0,Hoàn thành,
+CMQ1-2221,2025-03-04,KH3027,Trịnh Tuấn Trang,Đà Nẵng,TikTok,Áo thun thể thao,1,199000,18000,Hoàn thành,
+CMQ1-2217,2025-03-31,KH3379,Phạm Thanh Bình,BD,Shopee Mall,Quần Short thể thao,1,249000,18000,Hoàn trả,Sai kích cỡ
+CMQ1-2112,2025-03-19,KH3024,Lê Thanh Trang,BD,Shopee Mall,Quần Short thể thao,2,249000,22000,hoàn thành,
+CMQ1-2102,2025-03-09,KH3334,Đinh Khánh Trang,BD,Website,Quần Short thể thao,2,249000,0,Hoàn thành,Sai kích cỡ
+CMQ1-2220,2025-03-03,KH3020,Dương Quốc Chi,Bình Dương,Coolmate.me,Áo khoác gió,1,449000,18000,Đã hủy,Giao hàng chậm
+CMQ1-2346,2025-03-05,KH3142,Đặng Đức Nam,BD,Shopee,Áo thun thể thao,1,199000,18000,Hoàn thành,
+CMQ1-2182,2025-03-27,KH3134,Dương Anh Dũng,Đà Nẵng,Coolmate.me,Quần Short thể thao,2,249000,22000,Hoàn thành,Sai kích cỡ
+CMQ1-2041,2025-03-10,KH3287,Bùi Đức Khoa,Bình Dương,TikTok Shop,Áo thun thể thao,1,199000,22000,Hoàn thành,
+CMQ1-2089,2025-03-27,KH3243,Hoàng Bảo Yến,BD,Website,Áo Polo Café,2,329000,28000,hoàn thành,
+CMQ1-2145,2025-03-21,KH3255,Ngô Gia Long,SG,Shopee Mall,Áo khoác gió,1,449000,28000,Hoàn thành,
+CMQ1-2099,2025-03-06,KH3313,Đỗ Gia Phúc,TP.HCM,Coolmate.me,Áo Polo Café,1,329000,28000,,
+CMQ1-2418,2025-03-15,KH3266,Trịnh Gia Giang,TP.HCM,TikTok,Combo 3 Quần lót nam,1,299000,32000,hoàn thành,
+CMQ1-2175,2025-03-20,KH3085,Dương Đức Dũng,HP,TikTok,Áo khoác gió,1,449000,28000,Hoàn thành,
+CMQ1-2456,2025-03-22,KH3152,Hồ Mai Ngân,HN,Coolmate.me,Áo thun thể thao,1,199000,28000,Hoàn thành,
+CMQ1-2233,2025-03-16,KH3111,Võ Thu Khoa,DN,Shopee,Combo 3 Quần lót nam,2,299000,28000,Hoàn thành,
+CMQ1-2454,2025-03-20,KH3138,Lê Bảo Bình,Đà Nẵng,Shopee Mall,Áo Polo Café,1,329000,22000,Đã hủy,Lỗi đường may
+CMQ1-2008,2025-03-08,KH3056,Hoàng Hải Tùng,Bình Dương,TikTok,Combo 3 Quần lót nam,2,299000,32000,Hoàn thành,
+CMQ1-2439,2025-03-05,KH3033,Lê Đức Thảo,SG,Coolmate.me,Áo Polo Café,1,329000,0,Hoàn trả,Lỗi đường may
+CMQ1-2403,2025-03-31,KH3161,Dương Phương Quân,Bình Dương,Website,Combo 3 Quần lót nam,4,299000,18000,Hoàn thành,
+CMQ1-2024,2025-03-24,KH3168,Trịnh Phương Bình,HN,Shopee,Áo Polo Café,1,329000,18000,Hoàn thành,
+CMQ1-2097,2025-03-04,KH3299,Vũ Hoàng Lan,Hà Nội,Website,Quần Short thể thao,1,249000,28000,Hoàn thành,
+CMQ1-2375,2025-03-03,KH3345,Đinh Đức Lan,DN,Shopee Mall,Áo khoác gió,1,449000,22000,Hoàn thành,
+CMQ1-2031,2025-03-31,KH3217,Phạm Phương Nam,SG,Shopee Mall,Áo thun thể thao,0,199000,22000,hoàn thành,
+CMQ1-2387,2025-03-15,KH3049,Võ Phương Hà,Đà Nẵng,TikTok Shop,Quần Short thể thao,1,249000,28000,Hoàn thành,
+CMQ1-2449,2025-03-15,KH3103,Võ Quốc Kiệt,HCM,TikTok,Áo Polo Café,3,329000,18000,hoàn thành,
+CMQ1-2367,2025-03-26,KH3289,Trần Mai Đạt,Hà Nội,TikTok,Quần Short thể thao,3,249000,32000,Hoàn thành,
+CMQ1-2282,2025-03-03,KH3074,Trịnh Phương Hưng,Đà Nẵng,Shopee,Quần Short thể thao,2,249000,28000,Hoàn thành,
+CMQ1-2306,2025-03-27,KH3242,Lê Phương Mai,Đà Nẵng,TikTok,Áo thun thể thao,2,199000,28000,Hoàn thành,
+CMQ1-2443,2025-03-09,KH3061,Đinh Hải Nam,Bình Dương,Shopee Mall,Combo 3 Quần lót nam,1,299000,22000,Hoàn thành,
+CMQ1-2314,2025-03-04,KH3298,Trần Khánh Quân,HCM,Shopee,Áo Polo Café,2,329000,18000,Hoàn thành,
+CMQ1-2431,2025-03-28,KH3357,Trịnh Hải Lan,HP,TikTok,Áo thun thể thao,1,199000,0,Hoàn thành,
+CMQ1-2376,2025-03-04,KH3352,Võ Anh Ngân,BD,Shopee Mall,Áo thun thể thao,3,199000,32000,Đã hủy,Đổi ý không mua
+CMQ1-2481,2025-03-16,KH3327,Ngô Gia Bình,BD,TikTok,Áo thun thể thao,1,199000,28000,Đã hủy,Giao hàng chậm
+CMQ1-2029,2025-03-29,KH3203,Lý Mai Trang,HCM,TikTok,Áo Polo Café,3,329000,32000,Hoàn thành,
+CMQ1-2288,2025-03-09,KH3116,Đỗ Hoàng Quân,TP.HCM,Website,Combo 3 Quần lót nam,4,299000,28000,Hoàn trả,Sai kích cỡ
+CMQ1-2423,2025-03-20,KH3301,Lý Mai Lan,Bình Dương,TikTok,Combo 3 Quần lót nam,2,299000,28000,Đã hủy,Sai kích cỡ
+CMQ1-2262,2025-03-14,KH3314,Trịnh Thu Long,HN,Shopee,Quần Short thể thao,2,249000,0,Hoàn thành,Sai kích cỡ
+CMQ1-2090,2025-03-28,KH3250,Hoàng Hoàng Phúc,Bình Dương,TikTok,Áo khoác gió,3,449000,18000,Hoàn thành,
+CMQ1-2179,2025-03-24,KH3113,Ngô Bảo Khoa,BD,TikTok Shop,Áo Polo Café,1,329000,0,hoàn thành,
+CMQ1-2244,2025-03-27,KH3188,Trần Tuấn Ngân,TP.HCM,Website,Áo Polo Café,2,329000,22000,Hoàn trả,Sai kích cỡ
+CMQ1-2304,2025-03-25,KH3228,Lý Anh Giang,Bình Dương,Website,Áo Polo Café,3,329000,18000,Hoàn thành,
+CMQ1-2228,2025-03-11,KH3076,Ngô Thị Kiệt,BD,Shopee Mall,Combo 3 Quần lót nam,2,299000,28000,Hoàn thành,
+CMQ1-2019,2025-03-19,KH3133,Lê Quốc Nam,SG,Shopee Mall,Áo Polo Café,3,329000,18000,Hoàn thành,
+CMQ1-2056,2025-03-25,KH3012,Nguyễn Quốc Đạt,HCM,Shopee,Áo thun thể thao,2,199000,0,Hoàn thành,
+CMQ1-2468,2025-03-03,KH3236,Phạm Tuấn Kiệt,TP.HCM,Coolmate.me,Combo 3 Quần lót nam,4,299000,22000,hoàn thành,
+CMQ1-2254,2025-03-06,KH3258,Ngô Văn Linh,SG,TikTok Shop,Áo Polo Café,2,329000,0,Hoàn thành,
+CMQ1-2382,2025-03-10,KH3014,Vũ Đức An,HN,Coolmate.me,Quần Short thể thao,2,249000,32000,Hoàn thành,
+CMQ1-2436,2025-03-02,KH3012,Dương Văn Yến,SG,Coolmate.me,Áo thun thể thao,2,199000,18000,Đã hủy,Lỗi đường may
+CMQ1-2424,2025-03-21,KH3308,Phạm Bảo Đạt,HN,Shopee,Áo Polo Café,1,329000,32000,Đã hủy,Sai kích cỡ
+CMQ1-2036,2025-03-05,KH3252,Bùi Thu Quân,Bình Dương,Shopee,Áo thun thể thao,1,199000,18000,Hoàn thành,
+CMQ1-2005,2025-03-05,KH3035,Phan Tuấn Đạt,SG,Coolmate.me,Áo khoác gió,3,449000,28000,hoàn thành,
+CMQ1-2094,2025-03-01,KH3278,Trịnh Gia Trang,HP,Coolmate.me,Áo Polo Café,2,329000,28000,Hoàn thành,
+CMQ1-2163,2025-03-08,KH3001,Đỗ Bảo Bình,SG,TikTok,Combo 3 Quần lót nam,1,299000,22000,Hoàn thành,
+CMQ1-2103,2025-03-10,KH3341,Hồ Phương Trang,TP.HCM,Website,Combo 3 Quần lót nam,1,299000,32000,Hoàn thành,
+CMQ1-2342,2025-03-01,KH3114,Trần Thị An,HP,Shopee Mall,Quần Short thể thao,1,249000,28000,Hoàn thành,Sai kích cỡ
+CMQ1-2410,2025-03-07,KH3210,Đỗ Quốc Trang,SG,Shopee,Áo khoác gió,1,449000,32000,Hoàn thành,
+CMQ1-2298,2025-03-19,KH3186,Nguyễn Ngọc Kiệt,HN,TikTok Shop,Combo 3 Quần lót nam,2,299000,22000,Hoàn trả,Giao hàng chậm
+CMQ1-2117,2025-03-24,KH3059,Vũ Đức Mai,HP,Coolmate.me,Quần Short thể thao,2,249000,28000,Hoàn thành,
+CMQ1-2178,2025-03-23,KH3106,Trần Tuấn Chi,Hà Nội,TikTok,Combo 3 Quần lót nam,2,299000,32000,Đã hủy,Lỗi đường may
+CMQ1-2148,2025-03-24,KH3276,Đặng Đức Linh,HCM,Shopee Mall,Combo 3 Quần lót nam,2,299000,22000,Hoàn thành,
+CMQ1-2243,2025-03-26,KH3181,Đỗ Quốc Tuấn,DN,Shopee Mall,Combo 3 Quần lót nam,1,299000,18000,Hoàn thành,
+CMQ1-2066,2025-03-04,KH3082,Đặng Hải Thảo,HP,Coolmate.me,Áo thun thể thao,2,199000,0,Hoàn thành,
+CMQ1-2386,2025-03-14,KH3042,Hồ Đức Trang,HP,TikTok,Áo thun thể thao,2,199000,22000,Hoàn thành,
+CMQ1-2357,2025-03-16,KH3219,Lý Thị Đạt,Đà Nẵng,Coolmate.me,Quần Short thể thao,2,249000,18000,Hoàn thành,
+CMQ1-2170,2025-03-15,KH3050,Trần Phương Kiệt,Bình Dương,TikTok Shop,Áo khoác gió,1,449000,18000,Hoàn thành,
+CMQ1-2338,2025-03-28,KH3086,Đinh Thanh Tùng,BD,Coolmate.me,Combo 3 Quần lót nam,1,299000,28000,Hoàn thành,
+CMQ1-2194,2025-03-08,KH3218,Võ Anh Linh,Đà Nẵng,Shopee,Áo Polo Café,2,329000,0,hoàn thành,
+CMQ1-2472,2025-03-07,KH3264,Đặng Hoàng Tùng,HN,Shopee,Quần Short thể thao,2,249000,0,hoàn thành,
+CMQ1-2348,2025-03-07,KH3156,Đặng Khánh Chi,SG,Shopee Mall,Combo 3 Quần lót nam,2,299000,28000,hoàn thành,
+CMQ1-2435,2025-03-01,KH3005,Trịnh Mai Đạt,HCM,Shopee,Áo khoác gió,2,449000,32000,Hoàn thành,
+CMQ1-2119,2025-03-26,KH3073,Trịnh Thu Thảo,Hà Nội,Shopee,Áo Polo Café,1,329000,22000,Hoàn trả,Lỗi đường may
+CMQ1-2324,2025-03-14,KH3368,Đỗ Thu Phúc,Bình Dương,Shopee,Áo Polo Café,1,329000,0,hoàn thành,
+CMQ1-2400,2025-03-28,KH3140,Lý Văn Giang,Hà Nội,Shopee,Áo khoác gió,3,449000,32000,Hoàn thành,
+CMQ1-2188,2025-03-02,KH3176,Trần Quốc Hưng,HN,TikTok,Combo 3 Quần lót nam,1,299000,32000,hoàn thành,
+CMQ1-2326,2025-03-16,KH3002,Lê Anh Châu,TP.HCM,TikTok Shop,Áo thun thể thao,2,199000,28000,Hoàn trả,Lỗi đường may
+CMQ1-2482,2025-03-17,KH3334,Dương Đức Kiệt,TP.HCM,TikTok Shop,Quần Short thể thao,1,249000,22000,hoàn thành,
+CMQ1-2350,2025-03-09,KH3170,Phạm Tuấn Tuấn,SG,Shopee Mall,Áo khoác gió,4,449000,28000,hoàn thành,
+CMQ1-2222,2025-03-05,KH3034,Bùi Quốc An,HP,TikTok,Quần Short thể thao,1,249000,0,Hoàn trả,Sai kích cỡ
+CMQ1-2331,2025-03-21,KH3037,Đặng Phương An,Hà Nội,Website,Áo thun thể thao,0,199000,22000,Đã hủy,Sai kích cỡ
+CMQ1-2114,2025-03-21,KH3038,Trần Anh Mai,Đà Nẵng,Website,Áo Polo Café,3,329000,28000,Hoàn thành,
+CMQ1-2460,2025-03-26,KH3180,Bùi Bảo Long,DN,Website,Áo khoác gió,2,449000,22000,Hoàn thành,
+CMQ1-2309,2025-03-30,KH3263,Ngô Văn Yến,Bình Dương,Shopee,Áo Polo Café,2,329000,18000,Hoàn trả,Đổi ý không mua
+CMQ1-2240,2025-03-23,KH3160,Đặng Thu Long,Đà Nẵng,Coolmate.me,Áo khoác gió,1,449000,22000,Hoàn trả,Đổi ý không mua
+CMQ1-2264,2025-03-16,KH3328,Đặng Tuấn Long,Đà Nẵng,TikTok,Áo Polo Café,3,329000,0,Hoàn thành,
+CMQ1-2072,2025-03-10,KH3124,Đỗ Phương Yến,HCM,Website,Quần Short thể thao,1,249000,28000,Hoàn thành,
+CMQ1-2308,2025-03-29,KH3256,Đặng Đức Yến,TP.HCM,TikTok,Combo 3 Quần lót nam,2,299000,32000,Hoàn thành,
+CMQ1-2107,2025-03-14,KH3369,Phạm Quốc Khoa,HN,TikTok Shop,Quần Short thể thao,1,249000,28000,Hoàn thành,
+CMQ1-2453,2025-03-19,KH3131,Đặng Quốc Huyền,HCM,TikTok,Combo 3 Quần lót nam,3,299000,22000,Hoàn trả,Lỗi đường may
+CMQ1-2199,2025-03-13,KH3253,Lê Phương Lan,SG,Shopee Mall,Áo Polo Café,2,329000,0,Hoàn thành,
+CMQ1-2074,2025-03-12,KH3138,Hồ Hải Kiệt,HN,Coolmate.me,Áo Polo Café,2,329000,18000,Hoàn thành,
+CMQ1-2079,2025-03-17,KH3173,Phạm Hoàng Vy,HCM,Shopee Mall,Áo Polo Café,2,329000,18000,Hoàn thành,
+CMQ1-2027,2025-03-27,KH3189,Vũ Quốc Khoa,SG,Coolmate.me,Quần Short thể thao,1,249000,18000,Hoàn thành,
+CMQ1-2413,2025-03-10,KH3231,Đỗ Tuấn Long,Bình Dương,Shopee Mall,Combo 3 Quần lót nam,1,299000,22000,Đã hủy,Sai kích cỡ
+CMQ1-2289,2025-03-10,KH3123,Đỗ Thanh Chi,HP,Website,Áo Polo Café,4,329000,32000,hoàn thành,
+CMQ1-2256,2025-03-08,KH3272,Hoàng Gia Chi,HN,Shopee,Áo thun thể thao,2,199000,22000,Đã hủy,Sai kích cỡ
+CMQ1-2010,2025-03-10,KH3070,Vũ Hải Tuấn,HCM,TikTok Shop,Áo khoác gió,3,449000,18000,Hoàn thành,
+CMQ1-2174,2025-03-19,KH3078,Vũ Thanh Huyền,Hà Nội,Shopee Mall,Áo Polo Café,3,329000,0,Hoàn thành,
+CMQ1-2237,2025-03-20,KH3139,Hoàng Thị Trang,HN,TikTok,Quần Short thể thao,1,249000,28000,Hoàn thành,
+CMQ1-2487,2025-03-22,KH3369,Đặng Hải Quân,BD,Coolmate.me,Quần Short thể thao,1,249000,28000,Hoàn trả,Sai kích cỡ
+CMQ1-2045,2025-03-14,KH3315,Bùi Khánh Châu,Hà Nội,,Áo khoác gió,2,449000,28000,Hoàn thành,
+CMQ1-2448,2025-03-14,KH3096,Trần Hải Phúc,Bình Dương,Website,Combo 3 Quần lót nam,1,299000,0,Hoàn thành,
+CMQ1-2085,2025-03-23,KH3215,Đinh Anh Hưng,SG,Website,Áo khoác gió,1,449000,18000,Hoàn thành,
+CMQ1-2417,2025-03-14,KH3259,Võ Hoàng An,BD,Shopee Mall,Quần Short thể thao,4,249000,18000,Hoàn thành,
+CMQ1-2142,2025-03-18,KH3234,Lê Thu Huyền,HN,TikTok,Quần Short thể thao,1,249000,22000,Hoàn thành,
+CMQ1-2231,2025-03-14,KH3097,Võ Hải Khoa,Đà Nẵng,TikTok,Áo thun thể thao,-2,199000,32000,Hoàn thành,
+CMQ1-2023,2025-03-23,KH3161,Lê Thu Chi,Đà Nẵng,Shopee,Combo 3 Quần lót nam,1,299000,0,hoàn thành,
+CMQ1-2266,2025-03-18,KH3342,Đinh Ngọc Quân,BD,Shopee,Áo thun thể thao,1,199000,18000,Hoàn thành,
+CMQ1-2294,2025-03-15,KH3158,Bùi Thanh Lan,HP,Shopee,Áo Polo Café,1,329000,0,Hoàn trả,Lỗi đường may
+CMQ1-2486,2025-03-21,KH3362,Đinh Văn Quân,Bình Dương,Shopee Mall,Áo thun thể thao,2,199000,22000,Hoàn thành,
+CMQ1-2205,2025-03-19,KH3295,Lý Ngọc Chi,HN,TikTok Shop,Áo khoác gió,2,449000,22000,Hoàn thành,
+CMQ1-2185,2025-03-30,KH3155,Ngô Quốc Sơn,TP.HCM,TikTok,Áo khoác gió,2,449000,28000,hoàn thành,
+CMQ1-2478,2025-03-13,KH3306,Vũ Ngọc Quân,TP.HCM,Website,Combo 3 Quần lót nam,2,299000,28000,Hoàn trả,Lỗi đường may
+CMQ1-2470,2025-03-05,KH3250,Đặng Thanh Khoa,BD,TikTok Shop,Áo khoác gió,1,449000,32000,hoàn thành,
+CMQ1-2140,2025-03-16,KH3220,Nguyễn Quốc Hưng,HN,Shopee Mall,Áo khoác gió,1,449000,28000,hoàn thành,
+CMQ1-2155,2025-03-31,KH3325,Hoàng Mai Châu,HP,Website,Áo khoác gió,2,449000,28000,Đã hủy,Đổi ý không mua
+CMQ1-2415,2025-03-12,KH3245,Đinh Anh Trang,HN,Shopee Mall,Áo khoác gió,1,449000,32000,Hoàn thành,
+CMQ1-2065,2025-03-03,KH3075,Võ Tuấn An,HCM,Shopee Mall,Áo khoác gió,1,449000,22000,Hoàn thành,
+CMQ1-2229,2025-03-12,KH3083,Trịnh Gia Hưng,HP,Shopee,Áo Polo Café,1,329000,32000,Hoàn trả,Giao hàng chậm
+CMQ1-2349,2025-03-08,KH3163,Võ Văn Hưng,BD,TikTok,Áo Polo Café,4,329000,32000,Hoàn thành,
+CMQ1-2001,2025-03-01,KH3007,Vũ Phương Châu,SG,Coolmate.me,Áo thun thể thao,3,199000,18000,Hoàn thành,
+CMQ1-2052,2025-03-21,KH3364,Trịnh Anh Tùng,Bình Dương,Shopee,Quần Short thể thao,2,249000,32000,hoàn thành,
+CMQ1-2236,2025-03-19,KH3132,Hồ Quốc Dũng,HN,Website,Áo thun thể thao,3,199000,18000,Hoàn thành,
+CMQ1-2319,2025-03-09,KH3333,Đỗ Đức Dũng,HCM,Coolmate.me,Áo Polo Café,2,329000,32000,Hoàn thành,
+CMQ1-2034,2025-03-03,KH3238,Vũ Phương Trang,Bình Dương,TikTok,Áo Polo Café,3,329000,0,Đã hủy,Đổi ý không mua
+CMQ1-2176,2025-03-21,KH3092,Bùi Đức Vy,HCM,Shopee,Áo thun thể thao,1,199000,18000,Hoàn thành,
+CMQ1-2193,2025-03-07,KH3211,Vũ Gia Quân,,Shopee,Combo 3 Quần lót nam,2,299000,32000,Đã hủy,Giao hàng chậm
+CMQ1-2129,2025-03-05,KH3143,Nguyễn Thị Hà,Đà Nẵng,Website,Áo Polo Café,1,329000,32000,Hoàn thành,
+CMQ1-2309,2025-03-30,KH3263,Ngô Văn Yến,Bình Dương,Shopee,Áo Polo Café,2,329000,18000,Hoàn trả,Đổi ý không mua
+CMQ1-2337,2025-03-27,KH3079,Trịnh Tuấn Tuấn,HN,Shopee Mall,Quần Short thể thao,2,249000,0,Hoàn thành,
+CMQ1-2105,2025-03-12,KH3355,Nguyễn Đức Thảo,Bình Dương,TikTok Shop,Áo khoác gió,1,449000,22000,hoàn thành,
+CMQ1-2445,2025-03-11,KH3075,Dương Khánh Phúc,BD,Coolmate.me,Áo khoác gió,1,449000,0,hoàn thành,
+CMQ1-2259,2025-03-11,KH3293,Vũ Tuấn Yến,Đà Nẵng,Shopee,Áo Polo Café,4,329000,0,Hoàn trả,Lỗi đường may
+CMQ1-2384,2025-03-12,KH3028,Nguyễn Mai An,DN,Website,Áo Polo Café,1,329000,28000,Đã hủy,Đổi ý không mua
+CMQ1-2021,2025-03-21,KH3147,Đỗ Văn Giang,Bình Dương,Website,Áo thun thể thao,2,199000,18000,Đã hủy,Giao hàng chậm
+CMQ1-2416,2025-03-13,KH3252,Phan Đức Thảo,HN,TikTok,Áo thun thể thao,1,199000,22000,Hoàn thành,
+CMQ1-2121,2025-03-28,KH3087,Hoàng Thị Tùng,Đà Nẵng,TikTok Shop,Áo thun thể thao,2,199000,0,Hoàn thành,
+CMQ1-2332,2025-03-22,KH3044,Bùi Ngọc Nam,SG,Shopee Mall,Quần Short thể thao,1,249000,18000,Hoàn thành,
+CMQ1-2067,2025-03-05,KH3089,Bùi Mai Kiệt,TP.HCM,Coolmate.me,Quần Short thể thao,,249000,0,Hoàn trả,Lỗi đường may
+CMQ1-2023,2025-03-23,KH3161,Lê Thu Chi,Đà Nẵng,Shopee,Combo 3 Quần lót nam,1,299000,0,hoàn thành,
+CMQ1-2009,2025-03-09,KH3063,Dương Mai Long,Bình Dương,Shopee,Áo Polo Café,2,329000,28000,Hoàn thành,
+CMQ1-2429,2025-03-26,KH3343,Trịnh Phương Kiệt,Đà Nẵng,TikTok,Áo Polo Café,2,329000,28000,Hoàn thành,
+CMQ1-2232,2025-03-15,KH3104,Hồ Anh Phúc,HP,Shopee,Quần Short thể thao,3,249000,32000,Hoàn thành,
+CMQ1-2076,2025-03-14,KH3152,Bùi Hoàng Khoa,BD,Website,Áo thun thể thao,1,199000,28000,Hoàn thành,
+CMQ1-2489,2025-03-24,KH3003,Hồ Thị Chi,BD,TikTok Shop,Áo Polo Café,1,329000,32000,Hoàn trả,Sai kích cỡ
+CMQ1-2375,2025-03-03,KH3345,Đinh Đức Lan,DN,Shopee Mall,Áo khoác gió,1,449000,22000,Hoàn thành,
+CMQ1-2496,2025-03-31,KH3052,Hoàng Gia An,HN,TikTok,Áo thun thể thao,3,199000,22000,Hoàn thành,

@@ -1,0 +1,8 @@
+﻿Channel_Code,Raw_Channel_Alias,Standard_Channel,Order_Confirm_SLA_Hours,Delivery_SLA_Days,Max_Cancel_Rate_Pct,Platform_Fee_Pct,SLA_Note
+CH-01,Website,Website Biti's,4,3,5.0,1.5,Kênh D2C chính thức
+CH-02,web,Website Biti's,4,3,5.0,1.5,Biến thể viết tắt cần chuẩn hóa
+CH-03,Shopee Mall,Shopee Mall,6,3,8.0,8.5,Gian hàng chính hãng Shopee Mall
+CH-04,Shopee,Shopee Mall,6,3,8.0,8.5,Biến thể thiếu Mall cần chuẩn hóa
+CH-05,Cửa hàng,Cửa hàng Biti's,1,0,2.0,0.0,Mua trực tiếp tại cửa hàng
+CH-06,cua hang,Cửa hàng Biti's,1,0,2.0,0.0,Biến thể không dấu cần chuẩn hóa
+CH-07,Store,Cửa hàng Biti's,1,0,2.0,0.0,Biến thể tiếng Anh cần chuẩn hóa

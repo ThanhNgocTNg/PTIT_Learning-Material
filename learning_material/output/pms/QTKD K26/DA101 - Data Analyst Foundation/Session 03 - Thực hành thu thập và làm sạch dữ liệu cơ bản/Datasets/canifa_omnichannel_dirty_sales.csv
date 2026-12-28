@@ -1,0 +1,401 @@
+﻿Record_ID,Order_Date,Quarter,Region,Sales_Channel,Product_Combo,Customer_Name,Traffic_Visits,Quantity,Unit_Price_VND,Discount_VND,Net_Revenue_VND,COGS_VND,Marketing_Cost_VND,Customer_Rating_5,Order_Status,Customer_Note
+CANI03-1246,2025-06-06,Q2-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Vũ Phương Huyền,176,3,350000,0,1050000,672000,50000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1038,2025-02-19,Q1-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Dương Ngọc Châu,29,1,350000,0,350000,224000,35000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1237,2025-09-26,Q3-2025,Đà Nẵng,Shopee,Dòng Chủ lực Cao cấp,Trần Quốc Hà,83,2,680000,0,1360000,789000,114000,4.4,Đã hủy,Phản hồi giao chậm giờ cao điểm
+CANI03-1047,2025-11-10,Q4-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Đỗ Mai Long,129,3,520000,20000,1540000,858000,181000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1107,2025-11-24,Q4-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Nguyễn Thu Quân,356,5,520000,20000,2580000,1430000,180000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1241,2025-01-17,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Trần Bảo Nam,83,2,680000,20000,1340000,789000,56000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1265,2025-01-03,Q1-2025,,cua hang,Dòng Chủ lực Cao cấp,Hoàng Gia Tùng,42,1,680000,0,680000,394000,69000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1169,2025-01-11,Q1-2025,HCM,cua hang,Dòng Chủ lực Cao cấp,Phan Minh Kiệt,88,2,680000,0,1360000,789000,79000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1382,2025-10-05,Q4-2025,HN,Shopee,Dòng Phổ thông Bán chạy,Ngô Minh Đạt,92,2,350000,0,700000,448000,64000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1217,2025-01-06,Q1-2025,HN,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hoàng Văn Kiệt,137,2,680000,0,1360000,789000,105000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1128,2025-08-18,Q3-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đinh Thu Trang,72,2,190000,50000,330000,182000,45000,4.9,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1234,2025-06-09,Q2-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Trần Bảo Lan,49,1,350000,0,350000,224000,18000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1163,2025-07-27,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lý Ngọc Hưng,172,4,520000,50000,2030000,1144000,108000,4.7,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1033,2025-09-01,Q3-2025,Hà Nội,Shopee,Dòng Chủ lực Cao cấp,Võ Bảo Khoa,202,4,680000,20000,2700000,1578000,170000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1015,2025-03-20,Q1-2025,HCM,web,Dòng Mới Ra mắt 2025,Phan Gia Nam,66,1,520000,0,520000,286000,37000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1140,2025-08-20,Q3-2025,Cần Thơ,web,Nhóm Phụ kiện & Combo,Phạm Thanh Hà,159,5,190000,0,950000,456000,94000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1062,2025-02-15,Q1-2025,HN,Shopee Mall,Dòng Phổ thông Bán chạy,Trần Gia Dũng,66,2,350000,0,700000,448000,75000,3.7,hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1239,2025-11-20,Q4-2025,TP.HCM,Shopee,Dòng Mới Ra mắt 2025,Trịnh Ngọc An,33,1,520000,0,520000,286000,39000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1355,2025-07-10,Q3-2025,HN,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Dương Tuấn Đạt,106,2,520000,0,1040000,572000,65000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1051,2025-03-18,Q1-2025,HCM,cua hang,Dòng Mới Ra mắt 2025,Hoàng Mai Linh,162,3,520000,0,1560000,858000,77000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1032,2025-08-10,Q3-2025,TP.HCM,Shopee,Nhóm Phụ kiện & Combo,Dương Bảo Mai,134,2,190000,0,380000,182000,22000,4.7,hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1332,2025-08-09,Q3-2025,DN,Website Chính thức,Nhóm Phụ kiện & Combo,Vũ Quốc Bình,194,4,190000,0,760000,365000,56000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1056,2025-08-02,Q3-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Ngô Quốc Trang,139,2,190000,0,380000,182000,22000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1225,2025-09-04,Q3-2025,HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Hồ Mai Quân,92,2,680000,50000,1310000,789000,59000,4.6,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1085,2025-01-22,Q1-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Nguyễn Bảo Tùng,138,2,680000,0,1360000,789000,100000,4.1,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1360,2025-12-07,Q4-2025,DN,TikTok Shop,Nhóm Phụ kiện & Combo,Đinh Bảo Trang,128,2,190000,50000,330000,182000,14000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1346,2025-10-20,Q4-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Lê Quốc Kiệt,58,1,350000,0,350000,224000,16000,4.7,Hoàn trả,Khách hài lòng tốc độ phục vụ
+CANI03-1061,2025-01-05,Q1-2025,HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Đỗ Văn Khoa,38,1,680000,0,680000,394000,45000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1105,2025-09-12,Q3-2025,,Shopee Mall,Dòng Chủ lực Cao cấp,Hồ Phương Ngân,128,2,680000,50000,1310000,789000,91000,4.7,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1001,2025-01-10,Q1-2025,HN,web,Dòng Chủ lực Cao cấp,Đặng Hải Yến,71,1,680000,0,680000,394000,75000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1343,2025-07-19,Q3-2025,TP.HCM,web,Dòng Mới Ra mắt 2025,Võ Thu Lan,163,3,520000,0,1560000,858000,63000,3.7,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1232,2025-04-02,Q2-2025,Hải Phòng,Shopee,Nhóm Phụ kiện & Combo,Võ Văn Linh,226,5,190000,0,950000,456000,114000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1207,2025-03-21,Q1-2025,HN,cua hang,Dòng Mới Ra mắt 2025,Vũ Hoàng Trang,323,5,520000,0,2600000,1430000,304000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1159,2025-03-11,Q1-2025,HCM,web,Dòng Mới Ra mắt 2025,Lý Khánh Bình,187,3,520000,0,1560000,858000,63000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1111,2025-03-10,Q1-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Ngô Đức Lan,131,2,520000,0,1040000,572000,52000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1172,2025-04-17,Q2-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đỗ Thanh Ngân,31,1,190000,0,190000,91000,15000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1369,2025-09-14,Q3-2025,DN,Shopee,Dòng Chủ lực Cao cấp,Lý Anh Yến,40,1,680000,0,680000,394000,65000,3.9,Đã hủy,Khách hài lòng tốc độ phục vụ
+CANI03-1059,2025-11-05,Q4-2025,HN,Shopee,Dòng Mới Ra mắt 2025,Đỗ Tuấn Bình,114,3,520000,0,1560000,858000,145000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1362,2025-02-25,Q1-2025,HN,Website Chính thức,Dòng Phổ thông Bán chạy,Dương Tuấn Hưng,108,2,350000,0,700000,448000,49000,4.9,Hoàn trả,Khách hài lòng tốc độ phục vụ
+CANI03-1129,2025-09-25,Q3-2025,DN,cua hang,Dòng Chủ lực Cao cấp,Trần Đức Nam,66,2,680000,0,1360000,789000,69000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1365,2025-05-11,Q2-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Vũ Thanh Chi,203,4,680000,0,2720000,1578000,145000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1363,2025-03-09,Q1-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Đặng Đức Linh,42,1,520000,0,520000,286000,25000,3.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1018,2025-06-21,Q2-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Dương Thị Khoa,294,5,350000,0,1750000,1120000,113000,3.9,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1002,2025-02-14,Q1-2025,Hải Phòng,Shopee,Dòng Phổ thông Bán chạy,Phan Văn Ngân,95,2,350000,50000,650000,448000,31000,4.7,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1161,2025-05-13,Q2-2025,DN,Shopee,Dòng Chủ lực Cao cấp,Bùi Mai Huyền,150,2,680000,50000,1310000,789000,174000,4.7,Đã hủy,Khách hài lòng tốc độ phục vụ
+CANI03-1117,2025-09-11,Q3-2025,HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Dương Bảo Chi,175,3,680000,0,2040000,1183000,105000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1242,2025-02-03,Q1-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Dương Ngọc Giang,74,1,350000,20000,330000,224000,20000,4.5,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1155,2025-11-13,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hồ Phương Châu,212,3,520000,20000,1540000,858000,174000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1146,2025-02-07,Q1-2025,HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Dương Thị Tuấn,111,2,350000,50000,650000,448000,77000,4.8,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1309,2025-09-25,Q3-2025,TP.HCM,cua hang,Dòng Chủ lực Cao cấp,Ngô Hoàng Chi,86,2,680000,20000,1340000,789000,160000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1139,2025-07-27,Q3-2025,Cần Thơ,web,Dòng Mới Ra mắt 2025,Hồ Anh Ngân,61,1,520000,20000,500000,286000,25000,3.8,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1341,2025-05-15,Q2-2025,Hải Phòng,web,Dòng Chủ lực Cao cấp,Lý Thu Lan,278,4,680000,0,2720000,1578000,216000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1055,2025-07-11,Q3-2025,TP.HCM,Shopee,Dòng Mới Ra mắt 2025,Hồ Thanh Sơn,36,1,520000,20000,500000,286000,23000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1149,2025-05-20,Q2-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lê Khánh Khoa,53,1,680000,0,680000,394000,43000,4.2,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1076,2025-04-26,Q2-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Vũ Thanh Tuấn,88,2,190000,50000,330000,182000,31000,3.9,hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1254,2025-02-05,Q1-2025,DN,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Ngô Quốc Long,125,3,350000,0,1050000,672000,73000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1226,2025-10-02,Q4-2025,HCM,web,Dòng Phổ thông Bán chạy,Vũ Minh Sơn,64,1,350000,0,350000,224000,14000,3.8,hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1083,2025-11-17,Q4-2025,HCM,web,Dòng Mới Ra mắt 2025,Phan Phương Trang,373,5,520000,50000,2550000,1430000,280000,4.5,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1045,2025-09-04,Q3-2025,DN,cua hang,Dòng Chủ lực Cao cấp,Phạm Thị Tuấn,61,1,680000,0,680000,394000,67000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1058,2025-10-25,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Dương Anh Khoa,125,2,350000,0,700000,448000,53000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1249,2025-09-17,Q3-2025,DN,TikTok Shop,Dòng Chủ lực Cao cấp,Ngô Anh Khoa,98,3,680000,20000,2020000,1183000,231000,4.2,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1101,2025-05-07,Q2-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Trịnh Mai Quân,28,1,680000,0,680000,394000,47000,3.9,Đã hủy,Phản hồi giao chậm giờ cao điểm
+CANI03-1182,2025-02-23,Q1-2025,HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Phạm Gia Huyền,126,2,350000,0,700000,448000,97000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1167,2025-11-03,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hồ Văn An,65,1,520000,0,520000,286000,54000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1148,2025-04-19,Q2-2025,Hà Nội,Shopee,Nhóm Phụ kiện & Combo,Trần Khánh Thảo,195,4,190000,20000,740000,365000,94000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1298,2025-10-01,Q4-2025,TP.HCM,cua hang,Dòng Phổ thông Bán chạy,Lê Gia An,91,3,350000,0,1050000,672000,143000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1013,2025-01-23,Q1-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Ngô Thị Huyền,71,,680000,0,680000,394000,31000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1305,2025-05-01,Q2-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Đinh Anh Huyền,66,1,680000,0,680000,394000,56000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1345,2025-09-04,Q3-2025,DN,Shopee,Dòng Chủ lực Cao cấp,Đặng Đức Trang,57,1,680000,20000,660000,394000,76000,4.9,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1261,2025-09-11,Q3-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Lý Hải Giang,141,2,680000,50000,1310000,789000,110000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1165,2025-09-08,Q3-2025,Cần Thơ,cua hang,Dòng Chủ lực Cao cấp,Hồ Khánh Hưng,109,2,680000,0,1360000,789000,58000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1256,2025-04-01,Q2-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Nguyễn Đức Tuấn,50,1,190000,20000,170000,91000,16000,5.0,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1334,2025-10-24,Q4-2025,DN,Website Chính thức,Dòng Phổ thông Bán chạy,Lê Gia Linh,36,1,350000,50000,300000,224000,25000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1170,2025-02-19,Q1-2025,HN,cua hang,Dòng Phổ thông Bán chạy,Phan Thị Dũng,35,1,350000,0,350000,224000,39000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1154,2025-10-01,Q4-2025,DN,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đỗ Phương Dũng,32,1,350000,0,350000,224000,23000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1086,2025-02-22,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Trần Phương Ngân,53,1,350000,0,350000,224000,36000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1060,2025-12-28,Q4-2025,HN,cua hang,Nhóm Phụ kiện & Combo,Ngô Hải Đạt,105,3,190000,20000,550000,274000,36000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1183,2025-03-26,Q1-2025,HN,Shopee,Dòng Mới Ra mắt 2025,Hoàng Thu Chi,64,2,520000,0,1040000,572000,125000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1278,2025-02-22,Q1-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Lý Thu Vy,36,1,350000,0,350000,224000,48000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1283,2025-07-12,Q3-2025,TP.HCM,Shopee,Dòng Mới Ra mắt 2025,Phạm Thanh Giang,185,5,520000,50000,2550000,1430000,279000,4.1,hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1331,2025-07-01,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Bùi Thu Hưng,44,1,520000,0,520000,286000,26000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1094,2025-10-03,Q4-2025,DN,TikTok Shop,Dòng Phổ thông Bán chạy,Đặng Minh Lan,105,2,350000,20000,680000,448000,79000,3.6,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1133,2025-01-03,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đinh Thu Tuấn,165,0,680000,0,0,0,205000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1160,2025-04-09,Q2-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Lý Phương Mai,70,1,190000,0,190000,91000,11000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1255,2025-03-08,Q1-2025,DN,Shopee Mall,Dòng Mới Ra mắt 2025,Dương Ngọc Quân,61,1,520000,0,520000,286000,69000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1142,2025-10-05,Q4-2025,HN,Website Chính thức,Dòng Phổ thông Bán chạy,Nguyễn Khánh Linh,91,2,350000,0,700000,448000,65000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1327,2025-03-06,Q1-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Vũ Phương An,230,5,520000,0,2600000,1430000,204000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1276,2025-12-12,Q4-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Hồ Đức Đạt,60,1,190000,0,190000,91000,9000,4.1,hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1224,2025-08-01,Q3-2025,Hà Nội,web,Nhóm Phụ kiện & Combo,Đỗ Hoàng Dũng,77,2,190000,0,380000,182000,28000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1347,2025-11-26,Q4-2025,HN,Shopee Mall,Dòng Mới Ra mắt 2025,Võ Bảo Kiệt,44,1,520000,0,520000,286000,43000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1316,2025-04-14,Q2-2025,TP.HCM,web,Nhóm Phụ kiện & Combo,Lý Đức Lan,101,2,190000,50000,330000,182000,33000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1322,2025-10-15,Q4-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Dương Mai Linh,202,4,350000,0,1400000,896000,89000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1102,2025-06-15,Q2-2025,DN,cua hang,Dòng Phổ thông Bán chạy,Đinh Phương Hà,59,2,350000,0,700000,448000,39000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1176,2025-08-14,Q3-2025,HN,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Dương Mai Hà,81,2,190000,0,380000,182000,16000,4.0,Hoàn trả,Khách hài lòng tốc độ phục vụ
+CANI03-1245,2025-05-25,Q2-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Ngô Hoàng Huyền,36,1,680000,0,680000,394000,79000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1312,2025-12-15,Q4-2025,Hà Nội,cua hang,Nhóm Phụ kiện & Combo,Bùi Văn Phúc,159,5,190000,20000,930000,456000,110000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1268,2025-04-01,Q2-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Đặng Mai Vy,28,1,190000,0,190000,91000,23000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1194,2025-02-12,Q1-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Phan Khánh Bình,29,1,350000,0,350000,224000,21000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1374,2025-02-04,Q1-2025,HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Ngô Gia Hưng,144,2,350000,20000,680000,448000,51000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1292,2025-04-12,Q2-2025,Đà Nẵng,cua hang,Nhóm Phụ kiện & Combo,Hoàng Văn Hưng,58,1,190000,0,190000,91000,17000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1233,2025-05-10,Q2-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Phạm Văn Trang,47,1,680000,0,680000,394000,63000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1223,2025-07-21,Q3-2025,DN,Website Chính thức,Dòng Mới Ra mắt 2025,Đinh Phương Khoa,30,1,520000,0,520000,286000,45000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1281,2025-05-01,Q2-2025,HN,Website Chính thức,Dòng Chủ lực Cao cấp,Trịnh Thị Nam,100,3,680000,50000,1990000,1183000,210000,4.9,Đã hủy,Khách hài lòng tốc độ phục vụ
+CANI03-1177,2025-09-21,Q3-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Vũ Bảo Bình,71,1,680000,0,680000,394000,82000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1329,2025-05-07,Q2-2025,HN,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Phạm Khánh Sơn,44,1,680000,0,680000,394000,48000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1368,2025-08-26,Q3-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Lý Văn Dũng,117,4,190000,0,760000,365000,32000,3.8,hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1163,2025-07-27,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lý Ngọc Hưng,172,4,520000,50000,2030000,1144000,108000,4.7,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1260,2025-08-25,Q3-2025,Hải Phòng,web,Nhóm Phụ kiện & Combo,Dương Thị Ngân,48,1,190000,0,190000,91000,25000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1277,2025-01-11,Q1-2025,HN,cua hang,Dòng Chủ lực Cao cấp,Phan Ngọc Châu,50,1,680000,0,680000,394000,33000,4.1,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1125,2025-05-13,Q2-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lý Đức Yến,222,3,680000,0,2040000,1183000,237000,4.8,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1215,2025-11-10,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Võ Quốc Yến,56,1,520000,20000,500000,286000,38000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1180,2025-12-20,Q4-2025,Hà Nội,Shopee,Nhóm Phụ kiện & Combo,Hồ Khánh Mai,251,4,190000,0,760000,365000,102000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1063,2025-03-01,Q1-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Đặng Đức Hà,74,2,520000,0,1040000,572000,143000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1073,2025-01-18,Q1-2025,HN,Shopee Mall,Dòng Chủ lực Cao cấp,Nguyễn Mai Phúc,29,,680000,0,680000,394000,79000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1213,2025-09-06,Q3-2025,DN,Shopee Mall,Dòng Chủ lực Cao cấp,Đặng Hoàng Mai,123,4,680000,0,2720000,1578000,250000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1202,2025-10-11,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Dương Mai Vy,232,4,350000,20000,1380000,896000,57000,3.8,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1324,2025-12-26,Q4-2025,Cần Thơ,web,Nhóm Phụ kiện & Combo,Bùi Mai Huyền,148,2,190000,0,380000,182000,29000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1080,2025-08-25,Q3-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Nguyễn Văn Vy,69,1,190000,0,190000,91000,22000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1072,2025-12-26,Q4-2025,Hà Nội,Shopee,Nhóm Phụ kiện & Combo,Trần Anh Tùng,116,4,190000,0,760000,365000,31000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1113,2025-05-19,Q2-2025,HN,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lê Tuấn Tuấn,39,1,680000,0,680000,394000,65000,4.5,hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1204,2025-12-24,Q4-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Phạm Tuấn Lan,97,3,190000,0,570000,274000,45000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1122,2025-02-05,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Hồ Tuấn An,198,3,350000,0,1050000,672000,75000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1007,2025-07-18,Q3-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Lê Thị Quân,61,2,520000,0,1040000,572000,85000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1302,2025-02-21,Q1-2025,HN,cua hang,Dòng Phổ thông Bán chạy,Lê Gia Sơn,34,1,350000,0,350000,224000,26000,4.2,hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1269,2025-05-12,Q2-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Võ Hải Châu,39,1,680000,0,680000,394000,44000,4.8,hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1082,2025-10-10,Q4-2025,Hà Nội,Shopee,Dòng Phổ thông Bán chạy,Lý Bảo Thảo,43,1,350000,50000,300000,224000,19000,4.7,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1037,2025-01-12,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hoàng Văn Khoa,47,1,680000,0,680000,394000,62000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1178,2025-10-09,Q4-2025,Hải Phòng,Shopee,Dòng Phổ thông Bán chạy,Đặng Thị Bình,137,2,350000,0,700000,448000,29000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1106,2025-10-10,Q4-2025,HCM,web,Dòng Phổ thông Bán chạy,Phan Quốc Nam,117,2,350000,0,700000,448000,72000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1339,2025-03-04,Q1-2025,TP.HCM,Shopee,Dòng Mới Ra mắt 2025,Trần Văn Huyền,38,1,520000,0,520000,286000,68000,4.5,Đã hủy,Khách hài lòng tốc độ phục vụ
+CANI03-1211,2025-07-19,Q3-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Lê Gia Khoa,52,1,520000,0,520000,286000,62000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1029,2025-05-01,Q2-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Phan Quốc Khoa,291,4,680000,0,2720000,1578000,179000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1065,2025-05-15,Q2-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Đặng Tuấn An,260,4,680000,50000,2670000,1578000,222000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1236,2025-08-14,Q3-2025,HN,TikTok Shop,Nhóm Phụ kiện & Combo,Trần Bảo Huyền,61,1,190000,0,190000,91000,13000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1181,2025-01-24,Q1-2025,HN,cua hang,Dòng Chủ lực Cao cấp,Hồ Phương Linh,47,1,680000,0,680000,394000,50000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1328,2025-04-20,Q2-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Hồ Văn Long,54,1,190000,0,190000,91000,14000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1084,2025-12-10,Q4-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Ngô Phương Trang,205,3,190000,0,570000,274000,24000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1214,2025-10-09,Q4-2025,HN,web,Dòng Phổ thông Bán chạy,Đặng Quốc Châu,194,3,350000,0,1050000,672000,60000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1349,2025-01-17,Q1-2025,HN,web,Dòng Chủ lực Cao cấp,Trần Phương Kiệt,284,5,680000,0,3400000,1972000,392000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1088,2025-04-06,Q2-2025,Hà Nội,Shopee,Nhóm Phụ kiện & Combo,Đặng Hải Kiệt,202,3,190000,50000,520000,274000,49000,4.5,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1222,2025-06-13,Q2-2025,DN,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Vũ Tuấn Long,75,2,350000,50000,650000,448000,90000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1026,2025-02-09,Q1-2025,HN,Shopee Mall,Dòng Phổ thông Bán chạy,Trịnh Mai Ngân,95,2,350000,0,700000,448000,58000,3.7,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1351,2025-03-20,Q1-2025,HCM,Shopee,Dòng Mới Ra mắt 2025,Lê Văn Mai,63,1,520000,0,520000,286000,35000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1335,2025-11-20,Q4-2025,Đà Nẵng,web,Dòng Mới Ra mắt 2025,Đặng Anh Hà,48,1,520000,0,520000,286000,72000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1136,2025-04-04,Q2-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Hoàng Mai Vy,201,4,190000,0,760000,365000,41000,3.8,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1282,2025-06-05,Q2-2025,DN,Shopee Mall,Dòng Phổ thông Bán chạy,Nguyễn Quốc Long,284,4,350000,0,1400000,896000,167000,3.9,hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1077,2025-05-24,Q2-2025,HCM,web,Dòng Chủ lực Cao cấp,Bùi Thị Ngân,32,1,680000,0,680000,394000,78000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1321,2025-09-26,Q3-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Dương Thanh Chi,31,1,680000,0,680000,394000,90000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1019,2025-07-16,Q3-2025,Cần Thơ,web,Dòng Mới Ra mắt 2025,Đinh Ngọc Quân,97,2,520000,20000,1020000,572000,54000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1251,2025-11-01,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hồ Bảo Khoa,69,2,520000,0,1040000,572000,84000,4.1,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1375,2025-03-17,Q1-2025,TP.HCM,Shopee,Dòng Mới Ra mắt 2025,Hoàng Quốc Thảo,122,2,520000,0,1040000,572000,80000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1231,2025-03-26,Q1-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Lý Thanh Châu,145,5,520000,0,2600000,1430000,205000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1310,2025-10-28,Q4-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Bùi Gia Tuấn,248,5,350000,20000,1730000,1120000,90000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1027,2025-03-10,Q1-2025,HN,web,Dòng Mới Ra mắt 2025,Phạm Văn Thảo,66,1,520000,0,520000,286000,45000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1313,2025-01-12,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Võ Ngọc Hưng,56,0,680000,0,0,0,90000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1384,2025-12-09,Q4-2025,DN,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Lý Quốc Đạt,36,1,190000,0,190000,91000,8000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1273,2025-09-08,Q3-2025,DN,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đặng Hải Lan,167,5,680000,20000,3380000,1972000,259000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1286,2025-10-25,Q4-2025,HN,web,Dòng Phổ thông Bán chạy,Trần Minh Lan,54,1,350000,50000,300000,224000,24000,4.2,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1264,2025-12-24,Q4-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Đinh Phương Quân,157,5,190000,0,950000,456000,84000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1357,2025-09-27,Q3-2025,Hải Phòng,cua hang,Dòng Chủ lực Cao cấp,Lê Ngọc Đạt,54,1,680000,20000,660000,394000,35000,4.7,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1054,2025-06-24,Q2-2025,Hải Phòng,cua hang,Dòng Phổ thông Bán chạy,Phạm Thanh An,245,4,350000,0,1400000,896000,114000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1217,2025-01-06,Q1-2025,HN,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hoàng Văn Kiệt,137,2,680000,0,1360000,789000,105000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1040,2025-04-22,Q2-2025,HN,Website Chính thức,Nhóm Phụ kiện & Combo,Phạm Bảo Phúc,199,4,190000,0,760000,365000,51000,3.8,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1048,2025-12-21,Q4-2025,HN,Shopee Mall,Nhóm Phụ kiện & Combo,Lê Mai Ngân,77,2,190000,20000,360000,182000,26000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1024,2025-12-28,Q4-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Võ Hoàng Giang,39,1,190000,0,190000,91000,8000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1132,2025-12-28,Q4-2025,HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Lý Thị Khoa,227,4,190000,0,760000,365000,99000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1262,2025-10-18,Q4-2025,Hải Phòng,Shopee,Dòng Phổ thông Bán chạy,Vũ Hải Nam,134,3,350000,0,1050000,672000,54000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1206,2025-02-21,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Lê Quốc An,42,1,350000,0,350000,224000,26000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1162,2025-06-10,Q2-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Lý Gia Yến,121,2,350000,50000,650000,448000,75000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1326,2025-02-04,Q1-2025,HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Dương Minh Chi,52,1,350000,20000,330000,224000,46000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1354,2025-06-18,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Phạm Bảo Ngân,343,5,350000,0,1750000,1120000,200000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1008,2025-08-17,Q3-2025,Cần Thơ,cua hang,Nhóm Phụ kiện & Combo,Đặng Khánh Linh,30,1,190000,50000,140000,91000,13000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1069,2025-09-01,Q3-2025,HN,TikTok Shop,Dòng Chủ lực Cao cấp,Đinh Khánh Phúc,148,2,680000,0,1360000,789000,107000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1301,2025-01-11,Q1-2025,TP.HCM,Shopee,Dòng Chủ lực Cao cấp,Bùi Hải An,170,4,680000,0,2720000,1578000,326000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1284,2025-08-27,Q3-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Đặng Văn Huyền,209,3,190000,0,570000,274000,53000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1153,2025-09-08,Q3-2025,HN,Website Chính thức,Dòng Chủ lực Cao cấp,Đỗ Tuấn Trang,58,1,680000,0,680000,394000,47000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1291,2025-03-07,Q1-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Lý Bảo Đạt,61,1,520000,20000,500000,286000,68000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1318,2025-06-13,Q2-2025,Hà Nội,cua hang,Dòng Phổ thông Bán chạy,Lê Mai Trang,123,3,350000,0,1050000,672000,136000,4.5,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1248,2025-08-02,Q3-2025,HN,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Phan Minh Hưng,36,1,190000,0,190000,91000,23000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1100,2025-04-17,Q2-2025,Hà Nội,cua hang,Nhóm Phụ kiện & Combo,Phan Thị Yến,175,3,190000,0,570000,274000,42000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1093,2025-09-18,Q3-2025,TP.HCM,Shopee,Dòng Chủ lực Cao cấp,Trần Quốc Kiệt,62,1,680000,0,680000,394000,82000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1003,2025-03-17,Q1-2025,HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Đỗ Minh Tuấn,32,1,520000,0,520000,286000,57000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1145,2025-01-19,Q1-2025,HN,TikTok Shop,Dòng Chủ lực Cao cấp,Võ Gia Huyền,58,2,680000,0,1360000,789000,165000,4.3,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1198,2025-06-24,Q2-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Trần Tuấn Dũng,95,2,350000,0,700000,448000,62000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1121,2025-01-14,Q1-2025,HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Ngô Đức Sơn,89,2,680000,20000,1340000,789000,145000,5.0,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1050,2025-02-04,Q1-2025,HCM,cua hang,Dòng Phổ thông Bán chạy,Đỗ Văn Trang,133,2,350000,20000,680000,448000,54000,3.9,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1216,2025-12-22,Q4-2025,Đà Nẵng,Shopee,Nhóm Phụ kiện & Combo,Lê Khánh Bình,66,1,190000,0,190000,91000,9000,4.6,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+CANI03-1272,2025-08-10,Q3-2025,Đà Nẵng,Shopee,Nhóm Phụ kiện & Combo,Đinh Mai Long,106,2,190000,50000,330000,182000,23000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1306,2025-06-23,Q2-2025,DN,Website Chính thức,Dòng Phổ thông Bán chạy,Võ Mai Mai,166,3,350000,50000,1000000,672000,67000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1095,2025-11-18,Q4-2025,Hà Nội,web,Dòng Mới Ra mắt 2025,Đặng Thu Đạt,49,1,520000,0,520000,286000,31000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1370,2025-10-03,Q4-2025,HCM,web,Dòng Phổ thông Bán chạy,Hoàng Mai Linh,70,1,350000,20000,330000,224000,40000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1114,2025-06-10,Q2-2025,HCM,cua hang,Dòng Phổ thông Bán chạy,Vũ Thu Sơn,122,2,350000,0,700000,448000,82000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1196,2025-04-24,Q2-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Trần Hoàng Thảo,91,2,190000,50000,330000,182000,33000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1364,2025-04-09,Q2-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Lê Mai Mai,121,2,190000,0,380000,182000,18000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1266,2025-02-21,Q1-2025,TP.HCM,web,Dòng Phổ thông Bán chạy,Đỗ Đức Hà,100,2,350000,0,700000,448000,83000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1053,2025-05-24,Q2-2025,DN,web,Dòng Chủ lực Cao cấp,Trần Văn Hưng,120,2,680000,0,1360000,789000,174000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1023,2025-11-08,Q4-2025,Hà Nội,cua hang,Dòng Mới Ra mắt 2025,Hồ Ngọc Yến,128,4,520000,0,2080000,1144000,191000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1021,2025-09-11,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đặng Hải Phúc,134,2,680000,50000,1310000,789000,168000,4.4,Đã hủy,Phản hồi giao chậm giờ cao điểm
+CANI03-1035,2025-11-13,Q4-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Dương Văn Sơn,134,4,520000,20000,2060000,1144000,261000,3.6,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+CANI03-1221,2025-05-05,Q2-2025,Hải Phòng,Shopee,Dòng Chủ lực Cao cấp,Dương Minh Khoa,57,2,680000,0,1360000,789000,80000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1319,2025-07-02,Q3-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Bùi Ngọc Bình,142,2,520000,0,1040000,572000,114000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1235,2025-07-09,Q3-2025,HN,Shopee,Dòng Mới Ra mắt 2025,Trần Bảo Lan,41,1,520000,50000,470000,286000,23000,3.7,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+CANI03-1279,2025-03-03,Q1-2025,HN,web,Dòng Mới Ra mắt 2025,Bùi Thanh Hà,83,2,520000,50000,990000,572000,110000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1044,2025-08-04,Q3-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Bùi Mai Bình,79,2,190000,0,380000,182000,31000,4.5,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1243,2025-03-20,Q1-2025,Cần Thơ,web,Dòng Mới Ra mắt 2025,Phan Mai Giang,51,1,520000,20000,500000,286000,52000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1087,2025-03-25,Q1-2025,DN,TikTok Shop,Dòng Mới Ra mắt 2025,Hồ Khánh Vy,167,5,520000,0,2600000,1430000,168000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1381,2025-09-20,Q3-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Nguyễn Đức Dũng,185,3,680000,50000,1990000,1183000,163000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1325,2025-01-27,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đặng Anh Vy,98,2,680000,0,1360000,789000,73000,5.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1299,2025-11-05,Q4-2025,TP.HCM,cua hang,Dòng Mới Ra mắt 2025,Đặng Tuấn Dũng,57,1,520000,50000,470000,286000,23000,4.3,Đã hủy,Khách hài lòng tốc độ phục vụ
+CANI03-1353,2025-05-08,Q2-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Võ Hoàng Tùng,62,2,680000,20000,1340000,789000,56000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1057,2025-09-03,Q3-2025,HN,Website Chính thức,Dòng Chủ lực Cao cấp,Trần Thu Mai,79,2,680000,0,1360000,789000,181000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1187,2025-07-13,Q3-2025,Đà Nẵng,Shopee,Dòng Mới Ra mắt 2025,Vũ Mai Chi,95,2,520000,0,1040000,572000,107000,4.7,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1192,2025-12-18,Q4-2025,DN,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Phạm Văn Dũng,48,1,190000,50000,140000,91000,14000,3.7,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1127,2025-07-01,Q3-2025,DN,Shopee,Dòng Mới Ra mắt 2025,Võ Khánh Bình,104,2,520000,0,1040000,572000,65000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1068,2025-08-16,Q3-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Hoàng Quốc Quân,99,2,190000,0,380000,182000,44000,4.4,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1297,2025-09-05,Q3-2025,DN,web,Dòng Chủ lực Cao cấp,Đặng Gia Nam,100,2,680000,0,1360000,789000,59000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1124,2025-04-11,Q2-2025,DN,Shopee,Nhóm Phụ kiện & Combo,Võ Mai Hưng,33,1,190000,0,190000,91000,18000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1078,2025-06-07,Q2-2025,HCM,Shopee,Dòng Phổ thông Bán chạy,Hoàng Anh Mai,231,4,350000,0,1400000,896000,80000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1036,2025-12-21,Q4-2025,HN,TikTok Shop,Nhóm Phụ kiện & Combo,Bùi Đức Ngân,209,3,190000,0,570000,274000,40000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1109,2025-01-08,Q1-2025,DN,Website Chính thức,Dòng Chủ lực Cao cấp,Phạm Hải Hưng,228,4,680000,0,2720000,1578000,304000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1205,2025-01-13,Q1-2025,HN,web,Dòng Chủ lực Cao cấp,Trịnh Thu Khoa,89,3,680000,20000,2020000,1183000,240000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1042,2025-06-19,Q2-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Hồ Thị An,62,2,350000,50000,650000,448000,76000,5.0,Đã hủy,Phản hồi giao chậm giờ cao điểm
+CANI03-1118,2025-10-21,Q4-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Đinh Bảo Tuấn,46,1,350000,0,350000,224000,38000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1017,2025-05-28,Q2-2025,TP.HCM,Shopee,Dòng Chủ lực Cao cấp,Trịnh Mai Khoa,205,4,680000,0,2720000,1578000,216000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1240,2025-12-08,Q4-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Nguyễn Minh Phúc,162,3,190000,0,570000,274000,44000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1158,2025-02-28,Q1-2025,Cần Thơ,web,Dòng Phổ thông Bán chạy,Đỗ Thanh Ngân,107,3,350000,0,1050000,672000,53000,3.9,hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1016,2025-04-15,Q2-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Vũ Thị Lan,35,1,190000,0,190000,91000,12000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1112,2025-04-22,Q2-2025,HN,Shopee Mall,Nhóm Phụ kiện & Combo,Trịnh Tuấn Kiệt,66,1,190000,0,190000,91000,17000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1197,2025-05-21,Q2-2025,DN,Shopee,Dòng Chủ lực Cao cấp,Hồ Ngọc Mai,154,3,680000,0,2040000,1183000,111000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1358,2025-10-09,Q4-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Ngô Khánh Bình,200,3,350000,0,1050000,672000,129000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1303,2025-03-22,Q1-2025,HN,Shopee Mall,Dòng Mới Ra mắt 2025,Vũ Minh Hà,64,2,520000,0,1040000,572000,131000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1320,2025-08-12,Q3-2025,Hải Phòng,Shopee,Nhóm Phụ kiện & Combo,Bùi Bảo Thảo,50,1,190000,0,190000,91000,22000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1259,2025-07-17,Q3-2025,TP.HCM,cua hang,Dòng Mới Ra mắt 2025,Hồ Mai Vy,165,5,520000,50000,2550000,1430000,175000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1307,2025-07-01,Q3-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Bùi Thị Ngân,111,3,520000,50000,1510000,858000,71000,4.8,Hoàn trả,Khách hài lòng tốc độ phục vụ
+CANI03-1184,2025-04-10,Q2-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Dương Thu Hà,65,1,190000,20000,170000,91000,16000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1171,2025-03-26,Q1-2025,HN,cua hang,Dòng Mới Ra mắt 2025,Hồ Phương Lan,188,3,520000,20000,1540000,858000,143000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1090,2025-06-28,Q2-2025,Hải Phòng,cua hang,Dòng Phổ thông Bán chạy,Phan Anh Long,72,1,350000,0,350000,224000,20000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1010,2025-10-01,Q4-2025,DN,Shopee Mall,Dòng Phổ thông Bán chạy,Trần Đức Quân,31,1,350000,0,350000,224000,21000,4.7,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1157,2025-01-04,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Võ Bảo Bình,61,1,680000,0,680000,394000,32000,3.7,Hoàn trả,Khách hài lòng tốc độ phục vụ
+CANI03-1208,2025-04-03,Q2-2025,Đà Nẵng,cua hang,Nhóm Phụ kiện & Combo,Phạm Bảo Chi,60,1,190000,0,190000,91000,20000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1103,2025-07-22,Q3-2025,HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lý Minh Long,155,4,520000,50000,2030000,1144000,102000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1181,2025-01-24,Q1-2025,HN,cua hang,Dòng Chủ lực Cao cấp,Hồ Phương Linh,47,1,680000,0,680000,394000,50000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1191,2025-11-03,Q4-2025,Hà Nội,cua hang,Dòng Mới Ra mắt 2025,Phan Thanh Giang,137,2,520000,50000,990000,572000,43000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1253,2025-01-26,Q1-2025,HCM,Shopee,Dòng Chủ lực Cao cấp,Bùi Hoàng Khoa,67,-2,680000,0,0,0,87000,5.0,Đã hủy,Phản hồi giao chậm giờ cao điểm
+CANI03-1230,2025-02-24,Q1-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Lê Hoàng Phúc,45,1,350000,0,350000,224000,41000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1212,2025-08-16,Q3-2025,DN,web,Nhóm Phụ kiện & Combo,Hồ Mai Sơn,37,1,190000,0,190000,91000,19000,4.5,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1055,2025-07-11,Q3-2025,TP.HCM,Shopee,Dòng Mới Ra mắt 2025,Hồ Thanh Sơn,36,1,520000,20000,500000,286000,23000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1350,2025-02-21,Q1-2025,TP.HCM,web,Dòng Phổ thông Bán chạy,Ngô Mai Long,119,2,350000,0,700000,448000,94000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1253,2025-01-26,Q1-2025,HCM,Shopee,Dòng Chủ lực Cao cấp,Bùi Hoàng Khoa,67,-2,680000,0,0,0,87000,5.0,Đã hủy,Phản hồi giao chậm giờ cao điểm
+CANI03-1089,2025-05-23,Q2-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Võ Phương Linh,130,3,680000,0,2040000,1183000,137000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1081,2025-09-08,Q3-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Phan Đức Lan,34,1,680000,20000,660000,394000,63000,5.0,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1373,2025-01-12,Q1-2025,TP.HCM,Shopee,Dòng Chủ lực Cao cấp,Lý Hoàng Hà,42,1,680000,0,680000,394000,49000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1108,2025-12-25,Q4-2025,Hà Nội,web,Nhóm Phụ kiện & Combo,Hồ Minh Vy,131,2,190000,0,380000,182000,17000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1020,2025-08-04,Q3-2025,DN,Shopee Mall,Nhóm Phụ kiện & Combo,Đinh Hải Khoa,52,1,190000,0,190000,91000,26000,4.6,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1037,2025-01-12,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hoàng Văn Khoa,47,1,680000,0,680000,394000,62000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1005,2025-05-17,Q2-2025,Cần Thơ,cua hang,Dòng Chủ lực Cao cấp,Trịnh Bảo Long,68,1,680000,20000,660000,394000,73000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1034,2025-10-25,Q4-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Phan Khánh Linh,128,3,350000,50000,1000000,672000,104000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1138,2025-06-03,Q2-2025,Hà Nội,web,Dòng Phổ thông Bán chạy,Lê Minh Bình,223,3,350000,0,1050000,672000,68000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1006,2025-06-12,Q2-2025,Hải Phòng,web,Dòng Phổ thông Bán chạy,Lê Thu Hưng,53,1,350000,0,350000,224000,26000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1304,2025-04-22,Q2-2025,DN,Website Chính thức,Nhóm Phụ kiện & Combo,Trần Bảo Vy,38,1,190000,0,190000,91000,10000,3.8,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1267,2025-03-20,Q1-2025,Hải Phòng,web,Dòng Mới Ra mắt 2025,Dương Đức Bình,124,3,520000,0,1560000,858000,164000,3.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1127,2025-07-01,Q3-2025,DN,Shopee,Dòng Mới Ra mắt 2025,Võ Khánh Bình,104,2,520000,0,1040000,572000,65000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1344,2025-08-17,Q3-2025,Hải Phòng,Shopee,Nhóm Phụ kiện & Combo,Hoàng Gia Đạt,204,3,190000,0,570000,274000,26000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1039,2025-03-12,Q1-2025,HN,web,Dòng Mới Ra mắt 2025,Đặng Ngọc Ngân,210,3,520000,0,1560000,858000,136000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1308,2025-08-05,Q3-2025,Hà Nội,web,Nhóm Phụ kiện & Combo,Bùi Đức Huyền,55,1,190000,50000,140000,91000,7000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1052,2025-04-20,Q2-2025,HCM,cua hang,Nhóm Phụ kiện & Combo,Dương Thị An,37,1,190000,0,190000,91000,14000,5.0,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1049,2025-01-18,Q1-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Phan Khánh Thảo,290,5,680000,0,3400000,1972000,338000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1137,2025-05-01,Q2-2025,DN,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lý Đức Hà,28,1,680000,0,680000,394000,49000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1152,2025-08-10,Q3-2025,Hà Nội,Shopee,Nhóm Phụ kiện & Combo,Đặng Gia Trang,130,3,190000,0,570000,274000,55000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1372,2025-12-20,Q4-2025,DN,web,Nhóm Phụ kiện & Combo,Đỗ Đức Quân,105,2,190000,0,380000,182000,31000,4.0,hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1131,2025-11-10,Q4-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lý Mai Nam,103,2,520000,0,1040000,572000,71000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1280,2025-04-24,Q2-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Đỗ Thu Hưng,109,2,190000,0,380000,182000,41000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1185,2025-05-06,Q2-2025,,web,Dòng Chủ lực Cao cấp,Trần Tuấn Mai,55,1,680000,0,680000,394000,70000,3.8,Hoàn trả,Khách hài lòng tốc độ phục vụ
+CANI03-1110,2025-02-22,Q1-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Dương Bảo Phúc,152,3,350000,0,1050000,672000,70000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1091,2025-07-23,Q3-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Nguyễn Đức Thảo,79,2,520000,20000,1020000,572000,74000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1041,2025-05-11,Q2-2025,Đà Nẵng,Shopee,Dòng Chủ lực Cao cấp,Hoàng Văn Bình,88,3,680000,50000,1990000,1183000,118000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1252,2025-12-23,Q4-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Nguyễn Bảo Dũng,111,2,190000,0,380000,182000,49000,4.4,Hoàn trả,Khách hài lòng tốc độ phục vụ
+CANI03-1156,2025-12-01,Q4-2025,HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Dương Hoàng Đạt,71,2,190000,0,380000,182000,49000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1356,2025-08-04,Q3-2025,Cần Thơ,cua hang,Nhóm Phụ kiện & Combo,Bùi Minh Lan,148,3,190000,0,570000,274000,51000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1201,2025-09-24,Q3-2025,DN,web,Dòng Chủ lực Cao cấp,Trần Thanh Nam,182,4,680000,0,2720000,1578000,248000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1361,2025-01-18,Q1-2025,HN,web,Dòng Chủ lực Cao cấp,Nguyễn Minh Tuấn,123,2,680000,0,1360000,789000,137000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1091,2025-07-23,Q3-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Nguyễn Đức Thảo,79,2,520000,20000,1020000,572000,74000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1311,2025-11-06,Q4-2025,Cần Thơ,web,Dòng Mới Ra mắt 2025,Hoàng Thanh Linh,53,1,520000,20000,500000,286000,67000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1116,2025-08-05,Q3-2025,Đà Nẵng,web,Nhóm Phụ kiện & Combo,Lê Ngọc Hưng,113,2,190000,0,380000,182000,50000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1285,2025-09-22,Q3-2025,Hải Phòng,Shopee,Dòng Chủ lực Cao cấp,Võ Anh Châu,73,2,680000,50000,1310000,789000,149000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1144,2025-12-08,Q4-2025,HCM,cua hang,Nhóm Phụ kiện & Combo,Phan Đức Lan,176,3,190000,0,570000,274000,76000,4.7,hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1174,2025-06-21,Q2-2025,DN,Shopee Mall,Dòng Phổ thông Bán chạy,Vũ Thanh Vy,57,1,350000,0,350000,224000,38000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1134,2025-02-02,Q1-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Vũ Ngọc Yến,38,1,350000,0,350000,224000,38000,3.9,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1366,2025-06-04,Q2-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Nguyễn Thu Bình,169,3,350000,20000,1030000,672000,47000,4.0,hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1229,2025-01-16,Q1-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Vũ Ngọc Vy,120,2,680000,0,1360000,789000,104000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1330,2025-06-11,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Lê Thanh Đạt,82,2,350000,50000,650000,448000,60000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1189,2025-09-11,Q3-2025,Cần Thơ,Shopee,Dòng Chủ lực Cao cấp,Bùi Hải Lan,128,2,680000,20000,1340000,789000,159000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1096,2025-12-12,Q4-2025,Đà Nẵng,Shopee,Nhóm Phụ kiện & Combo,Đỗ Hải Long,256,5,190000,0,950000,456000,50000,4.3,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1098,2025-02-24,Q1-2025,TP.HCM,cua hang,Dòng Phổ thông Bán chạy,Đỗ Tuấn Tùng,121,2,350000,0,700000,448000,35000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1271,2025-07-23,Q3-2025,DN,Website Chính thức,Dòng Mới Ra mắt 2025,Lý Bảo Tùng,315,5,520000,0,2600000,1430000,329000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1257,2025-05-21,Q2-2025,HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Bùi Thị Tùng,40,1,680000,50000,630000,394000,84000,4.3,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1001,2025-01-10,Q1-2025,HN,web,Dòng Chủ lực Cao cấp,Đặng Hải Yến,71,1,680000,0,680000,394000,75000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1073,2025-01-18,Q1-2025,HN,Shopee Mall,Dòng Chủ lực Cao cấp,Nguyễn Mai Phúc,29,,680000,0,680000,394000,79000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1120,2025-12-25,Q4-2025,HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Lê Thị Hưng,196,4,190000,0,760000,365000,47000,3.8,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1200,2025-08-17,Q3-2025,HN,Shopee Mall,Nhóm Phụ kiện & Combo,Hoàng Minh Quân,144,3,190000,0,570000,274000,80000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1275,2025-11-12,Q4-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Đặng Phương Linh,185,4,520000,50000,2030000,1144000,175000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1315,2025-03-27,Q1-2025,HN,Website Chính thức,Dòng Mới Ra mắt 2025,Đặng Gia Long,294,4,520000,0,2080000,1144000,139000,4.5,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1270,2025-06-28,Q2-2025,TP.HCM,cua hang,Dòng Phổ thông Bán chạy,Đinh Đức Trang,100,2,350000,50000,650000,448000,28000,3.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1348,2025-12-02,Q4-2025,DN,Shopee,Nhóm Phụ kiện & Combo,Nguyễn Anh Nam,228,4,190000,0,760000,365000,52000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1228,2025-12-24,Q4-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Trịnh Tuấn Hưng,65,2,190000,50000,330000,182000,33000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1115,2025-07-18,Q3-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Vũ Tuấn Vy,84,2,520000,0,1040000,572000,141000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1199,2025-07-09,Q3-2025,DN,Website Chính thức,Dòng Mới Ra mắt 2025,Đặng Phương Bình,48,1,520000,0,520000,286000,60000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1151,2025-07-09,Q3-2025,Hà Nội,web,Dòng Mới Ra mắt 2025,Trần Thị Châu,75,1,520000,0,520000,286000,63000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1097,2025-01-25,Q1-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Đặng Phương Đạt,209,3,680000,50000,1990000,1183000,172000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1075,2025-03-22,Q1-2025,HCM,Shopee,Dòng Mới Ra mắt 2025,Hồ Bảo Lan,68,2,520000,20000,1020000,572000,88000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1247,2025-07-10,Q3-2025,Đà Nẵng,cua hang,Dòng Mới Ra mắt 2025,Đinh Đức Phúc,255,4,520000,0,2080000,1144000,140000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1126,2025-06-22,Q2-2025,HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Ngô Mai Hà,175,3,350000,50000,1000000,672000,122000,4.2,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1219,2025-03-27,Q1-2025,HN,web,Dòng Mới Ra mắt 2025,Lý Hải Chi,140,3,520000,20000,1540000,858000,87000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1030,2025-06-13,Q2-2025,HCM,cua hang,Dòng Phổ thông Bán chạy,Dương Anh Chi,54,1,350000,0,350000,224000,35000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1295,2025-07-07,Q3-2025,HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lý Đức Tùng,50,1,520000,0,520000,286000,54000,4.1,Đã hủy,Phản hồi giao chậm giờ cao điểm
+CANI03-1352,2025-04-15,Q2-2025,HCM,cua hang,Nhóm Phụ kiện & Combo,Hoàng Mai Long,64,1,190000,0,190000,91000,16000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1179,2025-11-23,Q4-2025,HCM,web,Dòng Mới Ra mắt 2025,Đặng Thanh Kiệt,148,2,520000,0,1040000,572000,102000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1376,2025-04-08,Q2-2025,HN,web,Nhóm Phụ kiện & Combo,Đỗ Đức Huyền,40,1,190000,0,190000,91000,12000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1135,2025-03-07,Q1-2025,HCM,web,Dòng Mới Ra mắt 2025,Hoàng Ngọc Chi,80,2,520000,0,1040000,572000,132000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1342,2025-06-07,Q2-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Lê Hoàng Huyền,38,1,350000,0,350000,224000,18000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1293,2025-05-07,Q2-2025,HN,TikTok Shop,Dòng Chủ lực Cao cấp,Đỗ Mai Châu,64,1,680000,0,680000,394000,49000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1235,2025-07-09,Q3-2025,HN,Shopee,Dòng Mới Ra mắt 2025,Trần Bảo Lan,41,1,520000,50000,470000,286000,23000,3.7,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+CANI03-1071,2025-11-15,Q4-2025,DN,TikTok Shop,Dòng Mới Ra mắt 2025,Đặng Thanh Phúc,67,1,520000,20000,500000,286000,44000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1336,2025-12-16,Q4-2025,HN,Shopee Mall,Nhóm Phụ kiện & Combo,Hoàng Anh Mai,34,1,190000,20000,170000,91000,8000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1109,2025-01-08,Q1-2025,DN,Website Chính thức,Dòng Chủ lực Cao cấp,Phạm Hải Hưng,228,4,680000,0,2720000,1578000,304000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1022,2025-10-27,Q4-2025,HN,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Phan Thị Bình,114,2,350000,20000,680000,448000,87000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1190,2025-10-24,Q4-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Hồ Đức Bình,87,3,350000,0,1050000,672000,112000,4.0,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1300,2025-12-19,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hồ Ngọc Quân,32,1,190000,0,190000,91000,19000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1359,2025-11-02,Q4-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Trịnh Thu Tuấn,287,4,520000,0,2080000,1144000,203000,4.0,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1258,2025-06-04,Q2-2025,TP.HCM,Shopee,Dòng Phổ thông Bán chạy,Phan Hoàng Tùng,66,1,350000,50000,300000,224000,23000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1195,2025-03-18,Q1-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Đặng Thanh Quân,58,1,520000,0,520000,286000,66000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1323,2025-11-01,Q4-2025,TP.HCM,cua hang,Dòng Mới Ra mắt 2025,Võ Thị Lan,93,3,520000,50000,1510000,858000,142000,4.8,hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1166,2025-10-03,Q4-2025,HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Phạm Ngọc Ngân,103,2,350000,0,700000,448000,96000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1130,2025-10-22,Q4-2025,Đà Nẵng,cua hang,Dòng Phổ thông Bán chạy,Đinh Anh Lan,58,1,350000,20000,330000,224000,21000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1009,2025-09-02,Q3-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Trần Bảo Tuấn,238,5,680000,0,3400000,1972000,265000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1070,2025-10-11,Q4-2025,HCM,web,Dòng Phổ thông Bán chạy,Đinh Khánh An,157,3,350000,0,1050000,672000,134000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1338,2025-02-02,Q1-2025,HCM,Shopee,Dòng Phổ thông Bán chạy,Ngô Thu Quân,175,3,350000,20000,1030000,672000,62000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1099,2025-03-24,Q1-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Dương Văn Nam,42,1,520000,50000,470000,286000,31000,3.9,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1209,2025-05-03,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Hoàng Gia Quân,68,1,680000,0,680000,394000,49000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1043,2025-07-04,Q3-2025,DN,TikTok Shop,Dòng Mới Ra mắt 2025,Hoàng Anh Châu,67,2,520000,0,1040000,572000,53000,3.6,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+CANI03-1079,2025-07-27,Q3-2025,Hải Phòng,web,Dòng Mới Ra mắt 2025,Trần Tuấn Thảo,144,2,520000,50000,990000,572000,42000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1141,2025-09-04,Q3-2025,HCM,Shopee,Dòng Chủ lực Cao cấp,Vũ Phương Ngân,171,4,680000,0,2720000,1578000,272000,4.4,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1143,2025-11-07,Q4-2025,DN,Website Chính thức,Dòng Mới Ra mắt 2025,Đinh Khánh Sơn,121,3,520000,50000,1510000,858000,84000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1238,2025-10-21,Q4-2025,HN,web,Dòng Phổ thông Bán chạy,Đặng Ngọc Yến,105,3,350000,0,1050000,672000,52000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1367,2025-07-23,Q3-2025,Đà Nẵng,web,Dòng Mới Ra mắt 2025,Hồ Gia Trang,282,4,520000,20000,2060000,1144000,250000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1092,2025-08-02,Q3-2025,DN,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trịnh Hoàng Ngân,122,2,190000,0,380000,182000,26000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1380,2025-08-22,Q3-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Lý Mai Huyền,65,2,190000,50000,330000,182000,45000,4.7,hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1274,2025-10-02,Q4-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Võ Ngọc Vy,96,2,350000,20000,680000,448000,39000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1263,2025-11-08,Q4-2025,HN,Website Chính thức,Dòng Mới Ra mắt 2025,Đinh Gia Yến,155,3,520000,0,1560000,858000,197000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1012,2025-12-28,Q4-2025,Hải Phòng,cua hang,Nhóm Phụ kiện & Combo,Đinh Quốc Ngân,123,3,190000,0,570000,274000,30000,4.9,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1340,2025-04-19,Q2-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Dương Văn Quân,123,2,190000,50000,330000,182000,43000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1287,2025-11-05,Q4-2025,Đà Nẵng,cua hang,Dòng Mới Ra mắt 2025,Ngô Văn Châu,43,1,520000,0,520000,286000,72000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1333,2025-09-04,Q3-2025,Đà Nẵng,Shopee,Dòng Chủ lực Cao cấp,Võ Đức Vy,44,1,680000,50000,630000,394000,58000,4.2,Đã hủy,Phản hồi giao chậm giờ cao điểm
+CANI03-1337,2025-01-14,Q1-2025,HN,Shopee Mall,Dòng Chủ lực Cao cấp,Trần Khánh Yến,106,2,680000,0,1360000,789000,86000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1028,2025-04-14,Q2-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đỗ Ngọc Nam,322,5,190000,0,950000,456000,98000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1383,2025-11-24,Q4-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Hoàng Phương Hưng,60,1,520000,0,520000,286000,40000,4.6,hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1220,2025-04-19,Q2-2025,HCM,Shopee,Nhóm Phụ kiện & Combo,Trần Phương Kiệt,29,1,190000,0,190000,91000,25000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1218,2025-02-20,Q1-2025,HN,Shopee Mall,Dòng Phổ thông Bán chạy,Lê Thu Kiệt,71,1,350000,0,350000,224000,33000,4.3,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1186,2025-06-10,Q2-2025,HN,Shopee,Dòng Phổ thông Bán chạy,Nguyễn Tuấn Tùng,52,1,350000,50000,300000,224000,32000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1173,2025-05-11,Q2-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Đặng Gia Trang,265,5,680000,20000,3380000,1972000,364000,3.7,hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1119,2025-11-19,Q4-2025,Hà Nội,web,Dòng Mới Ra mắt 2025,Hoàng Đức Huyền,167,4,520000,50000,2030000,1144000,165000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1123,2025-03-21,Q1-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Phan Bảo Huyền,140,4,520000,0,2080000,1144000,284000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1014,2025-02-27,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Vũ Thanh Bình,88,2,350000,50000,650000,448000,73000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1294,2025-06-21,Q2-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Ngô Phương Chi,145,3,350000,0,1050000,672000,75000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1046,2025-10-05,Q4-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Hoàng Văn Hưng,288,5,350000,0,1750000,1120000,108000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1317,2025-05-28,Q2-2025,HN,cua hang,Dòng Chủ lực Cao cấp,Trịnh Gia Nam,52,1,680000,0,680000,394000,52000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1004,2025-04-21,Q2-2025,HCM,web,Nhóm Phụ kiện & Combo,Vũ Đức Lan,143,2,190000,0,380000,182000,25000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1193,2025-01-16,Q1-2025,HN,Shopee,Dòng Chủ lực Cao cấp,Đinh Thị Thảo,69,-1,680000,0,0,0,61000,4.0,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1175,2025-07-18,Q3-2025,HN,Website Chính thức,Dòng Mới Ra mắt 2025,Đặng Hoàng Ngân,122,2,520000,0,1040000,572000,102000,3.9,Đã hủy,Phản hồi giao chậm giờ cao điểm
+CANI03-1296,2025-08-28,Q3-2025,HN,cua hang,Nhóm Phụ kiện & Combo,Đỗ Tuấn Kiệt,46,1,190000,0,190000,91000,24000,3.8,hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1199,2025-07-09,Q3-2025,DN,Website Chính thức,Dòng Mới Ra mắt 2025,Đặng Phương Bình,48,1,520000,0,520000,286000,60000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1227,2025-11-07,Q4-2025,TP.HCM,Shopee,Dòng Mới Ra mắt 2025,Đinh Minh Tùng,61,1,520000,50000,470000,286000,55000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1188,2025-08-15,Q3-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Dương Bảo Kiệt,112,3,190000,0,570000,274000,77000,4.6,Hoàn trả,Khách hài lòng tốc độ phục vụ
+CANI03-1104,2025-08-07,Q3-2025,DN,Shopee Mall,Nhóm Phụ kiện & Combo,Trần Mai Khoa,40,1,190000,50000,140000,91000,8000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1019,2025-07-16,Q3-2025,Cần Thơ,web,Dòng Mới Ra mắt 2025,Đinh Ngọc Quân,97,2,520000,20000,1020000,572000,54000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1314,2025-02-23,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trần Tuấn Chi,61,1,350000,0,350000,224000,40000,5.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1377,2025-05-19,Q2-2025,HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Hoàng Bảo Châu,80,2,680000,0,1360000,789000,115000,4.7,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1064,2025-04-18,Q2-2025,Hải Phòng,web,Nhóm Phụ kiện & Combo,Vũ Thanh Dũng,95,2,190000,20000,360000,182000,32000,4.1,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1168,2025-12-27,Q4-2025,Hải Phòng,Shopee,Nhóm Phụ kiện & Combo,Trịnh Minh Hà,56,1,190000,0,190000,91000,25000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1011,2025-11-12,Q4-2025,HN,Shopee Mall,Dòng Mới Ra mắt 2025,Đinh Quốc Hà,96,2,520000,0,1040000,572000,145000,3.9,hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1067,2025-07-09,Q3-2025,DN,Shopee,Dòng Mới Ra mắt 2025,Phạm Thị Quân,189,5,520000,0,2600000,1430000,265000,3.9,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1250,2025-10-27,Q4-2025,TP.HCM,Shopee,Dòng Phổ thông Bán chạy,Phạm Khánh Châu,130,2,350000,20000,680000,448000,28000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1164,2025-08-12,Q3-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Trịnh Thị Phúc,167,3,190000,0,570000,274000,56000,4.6,Hoàn trả,Khách hài lòng tốc độ phục vụ
+CANI03-1288,2025-12-09,Q4-2025,HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Dương Văn Châu,31,1,190000,0,190000,91000,22000,3.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1025,2025-01-21,Q1-2025,,web,Dòng Chủ lực Cao cấp,Lê Hoàng Yến,155,3,680000,0,2040000,1183000,236000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1210,2025-06-07,Q2-2025,HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Ngô Gia Phúc,66,2,350000,50000,650000,448000,64000,4.9,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1074,2025-02-05,Q1-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Dương Thanh Thảo,71,1,350000,0,350000,224000,18000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1290,2025-02-18,Q1-2025,Hà Nội,web,Dòng Phổ thông Bán chạy,Trần Thị Lan,81,2,350000,0,700000,448000,45000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1371,2025-11-01,Q4-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Ngô Phương Hà,49,1,520000,0,520000,286000,50000,4.7,hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1145,2025-01-19,Q1-2025,HN,TikTok Shop,Dòng Chủ lực Cao cấp,Võ Gia Huyền,58,2,680000,0,1360000,789000,165000,4.3,hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1066,2025-06-01,Q2-2025,DN,Website Chính thức,Dòng Phổ thông Bán chạy,Đặng Minh Ngân,176,3,350000,0,1050000,672000,139000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1031,2025-07-06,Q3-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Dương Anh Linh,96,3,520000,0,1560000,858000,99000,4.1,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+CANI03-1379,2025-07-11,Q3-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Trịnh Thu Vy,44,1,520000,0,520000,286000,46000,3.9,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+CANI03-1378,2025-06-27,Q2-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Hoàng Thanh Khoa,136,2,350000,0,700000,448000,40000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1203,2025-11-06,Q4-2025,DN,cua hang,Dòng Mới Ra mắt 2025,Lê Hải Thảo,217,3,520000,0,1560000,858000,89000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1289,2025-01-05,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Nguyễn Đức Huyền,49,1,680000,0,680000,394000,85000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+CANI03-1244,2025-04-10,Q2-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Lý Quốc Bình,155,3,190000,50000,520000,274000,35000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+CANI03-1147,2025-03-01,Q1-2025,Hải Phòng,cua hang,Dòng Mới Ra mắt 2025,Phạm Hoàng Sơn,52,1,520000,0,520000,286000,55000,4.6,hoàn thành,Khách hài lòng tốc độ phục vụ
+CANI03-1150,2025-06-04,Q2-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Đặng Mai Kiệt,67,2,350000,0,700000,448000,44000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+CANI03-1271,2025-07-23,Q3-2025,DN,Website Chính thức,Dòng Mới Ra mắt 2025,Lý Bảo Tùng,315,5,520000,0,2600000,1430000,329000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm

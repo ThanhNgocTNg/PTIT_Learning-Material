@@ -1,0 +1,526 @@
+﻿Order_ID,Order_Date_Raw,Region_Raw,Pharmacy_Code,Channel_Raw,SKU_Group_Combo,Customer_Name_Raw,Quantity,Unit_Price_Raw,COGS_Per_Unit_VND,Marketing_Cost_VND,Order_Status_Raw
+LCQ1-5380,21/03/2025,HN,NT-HN-08,App Long Châu,LC04-ThietBiYTe-Cai,  lê   quốc  GIANG ,2,"620,000 VND",445000,40000,Hoàn thành
+LCQ1-5229, 2025-03-28 ,Đà Nẵng,NT-DN-04,App Long Châu,LC03-DuocMyPham-Tuyp,HOÀNG  hải   hà  ,0,390.000 đ,230000,12000,Hoàn thành
+LCQ1-5048,03-09-2025,TP.HCM,NT-HCM-03,app long chau,LC04-ThietBiYTe-Cai,  vũ   hải  GIANG ,3,620.000 đ,445000,40000,hoàn thành
+LCQ1-5422,01-08-2025,Hà Nội,NT-HN-04,App Long Châu,LC02-ThucPhamChucNang-Lo,  TRỊNH THỊ   AN ,3,"480,000 VND",290000,12000,Hoàn thành
+LCQ1-5359,2025-01-20,Hà Nội,NT-HN-04,App Long Châu,LC01-ThuocKeDon-Hop, Dương   THANH  Quân ,1,240.000đ,196000,40000,Hoàn thành
+LCQ1-5395,2025-02-07,TP.HCM,NT-HCM-05,nha thuoc,LC01-ThuocKeDon-Hop,  NGÔ BẢO   LAN ,2,240000,196000,5000,Hoàn thành
+LCQ1-5236,2025-02-20,Đà Nẵng,NT-DN-05,Nhà thuốc,LC04-ThietBiYTe-Cai,  TRỊNH MAI   BÌNH ,1,"620,000 VND",445000,5000,Hoàn thành
+LCQ1-5012,2025-03-01,Đà Nẵng,NT-DN-04,App Long Châu,LC04-ThietBiYTe-Cai, Đinh   ANH  Huyền ,2,620.000đ,445000,40000,Hoàn thành
+LCQ1-5067, 11/01/2025 ,HCM,NT-HCM-01,App Long Châu,LC01-ThuocKeDon-Hop,HỒ  văn   long  ,2,"240,000 VND",196000,18000,Hoàn thành
+LCQ1-5098,2025-03-22,HN,NT-HN-09,app long chau,LC02-ThucPhamChucNang-Lo,  NGUYỄN NGỌC   LINH ,2,480.000đ,290000,12000,Đã hủy
+LCQ1-5186,2025-02-04,DN,NT-DN-04,nha thuoc,LC02-ThucPhamChucNang-Lo,  BÙI THANH   HUYỀN ,3,480000,290000,5000,Hoàn thành
+LCQ1-5001, 2025-01-10 ,HN,NT-HN-08,nha thuoc,LC03-DuocMyPham-Tuyp, Bùi   ANH  Hà ,2,390.000 đ,230000,5000,Hoàn thành
+LCQ1-5369,03-07-2025,TP.HCM,NT-HCM-05,app long chau,LC03-DuocMyPham-Tuyp,  vũ   hải  GIANG ,1,390.000đ,230000,18000,Hoàn thành
+LCQ1-5373, 08/01/2025 ,Hà Nội,NT-HN-08,nha thuoc,LC03-DuocMyPham-Tuyp,  phan   anh  CHI ,1,"390,000 VND",230000,15000,Hoàn thành
+LCQ1-5228,01-24-2025,Hà Nội,NT-HN-12,nha thuoc,LC04-ThietBiYTe-Cai,  PHẠM THU   HƯNG ,2,"620,000 VND",445000,10000,Hoàn thành
+LCQ1-5039,05/01/2025,TP.HCM,NT-HCM-03,nha thuoc,LC01-ThuocKeDon-Hop,  HOÀNG THU   KHOA ,2,240.000đ,196000,15000,Hoàn thành
+LCQ1-5350,2025-03-12,Hà Nội,NT-HN-02,App Long Châu,LC02-ThucPhamChucNang-Lo,  DƯƠNG PHƯƠNG   BÌNH ,2, 480.000 VNĐ ,290000,18000,Hoàn thành
+LCQ1-5455, 2025-02-21 ,Đà Nẵng,NT-DN-10,LongChau.com,LC01-ThuocKeDon-Hop,  bùi   đức  LINH ,1,"240,000 VND",196000,25000,Hoàn thành
+LCQ1-5301, 17/01/2025 ,HCM,NT-HCM-12,Nhà thuốc,LC03-DuocMyPham-Tuyp, Lý   GIA  Long ,1,"390,000 VND",230000,10000,Hoàn thành
+LCQ1-5034,17/03/2025,DN,NT-DN-03,App Long Châu,LC02-ThucPhamChucNang-Lo,  HOÀNG THANH   CHI ,1,"480,000 VND",290000,40000,Hoàn thành
+LCQ1-5497,01-22-2025,TP.HCM,NT-HCM-03,Nhà thuốc,LC03-DuocMyPham-Tuyp,  VÕ ĐỨC   HUYỀN ,1, 390.000 VNĐ ,230000,10000,Đã hủy
+LCQ1-5499,2025-02-10,Đà Nẵng,NT-DN-11,nha thuoc,LC01-ThuocKeDon-Hop,BÙI  tuấn   sơn  ,1,240.000 đ,196000,15000,Hoàn thành
+LCQ1-5294,2025-02-10,Đà Nẵng,NT-DN-06,App Long Châu,LC02-ThucPhamChucNang-Lo, Hoàng   ĐỨC  Quân ,2,"480,000 VND",290000,25000,Hoàn thành
+LCQ1-5381,2025-01-19,DN,NT-DN-07,Website LongChau,LC03-DuocMyPham-Tuyp,  ĐINH ANH   TÙNG ,2,390.000đ,230000,18000,hoàn thành
+LCQ1-5441,02-20-2025,HCM,NT-HCM-02,App Long Châu,LC03-DuocMyPham-Tuyp,ĐINH  ngọc   sơn  ,1,"390,000 VND",230000,12000,Hoàn thành
+LCQ1-5389, 2025-01-01 ,DN,NT-DN-06,app long chau,LC03-DuocMyPham-Tuyp, Lý   THU  Tuấn ,1,390.000đ,230000,25000,hoàn thành
+LCQ1-5347,01-01-2025,DN,NT-DN-11,app long chau,LC01-ThuocKeDon-Hop,LÝ  mai   lan  ,1,240.000 đ,196000,25000,Hoàn thành
+LCQ1-5492,2025-02-21,HCM,NT-HCM-09,LongChau.com,LC04-ThietBiYTe-Cai, Đỗ   QUỐC  Trang ,4,620.000 đ,445000,12000,da huy
+LCQ1-5113, 2025-02-21 ,DN,NT-DN-08,Nhà thuốc,LC03-DuocMyPham-Tuyp,ĐỖ  hoàng   yến  ,3,390000,230000,15000,Hoàn thành
+LCQ1-5156,2025-01-11,Đà Nẵng,NT-DN-03,LongChau.com,LC04-ThietBiYTe-Cai,  VŨ ANH   HÀ ,2, 620.000 VNĐ ,445000,18000,Hoàn thành
+LCQ1-5238,02-19-2025,HN,NT-HN-12,Website LongChau,LC02-ThucPhamChucNang-Lo,  HỒ QUỐC   DŨNG ,2,480000,290000,40000,Hoàn thành
+LCQ1-5457,01-19-2025,DN,NT-DN-02,Nhà thuốc,LC03-DuocMyPham-Tuyp,ĐINH  văn   sơn  ,2,390.000đ,230000,15000,Hoàn thành
+LCQ1-5024,03-23-2025,HCM,NT-HCM-04,app long chau,LC04-ThietBiYTe-Cai, Dương   BẢO  Ngân ,1,620.000 đ,445000,18000,Hoàn thành
+LCQ1-5457,01-19-2025,DN,NT-DN-02,Nhà thuốc,LC03-DuocMyPham-Tuyp,ĐINH  văn   sơn  ,2,390.000đ,230000,15000,Hoàn thành
+LCQ1-5164, 2025-01-15 ,Đà Nẵng,NT-DN-01,nha thuoc,LC04-ThietBiYTe-Cai, Lý   VĂN  Phúc ,3,620.000 đ,445000,10000,Hoàn thành
+LCQ1-5286,15/01/2025,DN,NT-DN-07,app long chau,LC02-ThucPhamChucNang-Lo, Nguyễn   NGỌC  Sơn ,1,"480,000 VND",290000,40000,Hoàn thành
+LCQ1-5429,2025-02-26,DN,NT-DN-03,LongChau.com,LC03-DuocMyPham-Tuyp,  hoàng   bảo  HUYỀN ,0,390.000đ,230000,18000,Hoàn thành
+LCQ1-5243,03-25-2025,HN,NT-HN-12,App Long Châu,LC01-ThuocKeDon-Hop,ĐẶNG  thanh   chi  ,-1,"240,000 VND",196000,25000,Hoàn thành
+LCQ1-5150, 05/01/2025 ,HN,NT-HN-07,Website LongChau,LC02-ThucPhamChucNang-Lo,  BÙI MAI   CHÂU ,1,480000,290000,40000,Hoàn thành
+LCQ1-5231, 01-20-2025 ,TP.HCM,NT-HCM-11,Website LongChau,LC01-ThuocKeDon-Hop,  võ   minh  PHÚC ,2,240.000đ,196000,12000,Hoàn thành
+LCQ1-5141,2025-02-21,Hà Nội,NT-HN-06,nha thuoc,LC03-DuocMyPham-Tuyp,  lê   anh  DŨNG ,1,390000,230000,15000,hoàn thành
+LCQ1-5094,2025-01-24,HCM,NT-HCM-04,app long chau,LC02-ThucPhamChucNang-Lo,ĐINH  mai   phúc  ,2,480000,290000,12000,Hoàn thành
+LCQ1-5343,16/02/2025,HCM,NT-HCM-07,LongChau.com,LC01-ThuocKeDon-Hop,  PHẠM THU   TUẤN ,-1,240.000 đ,196000,12000,Hoàn thành
+LCQ1-5383,14/03/2025,TP.HCM,NT-HCM-01,app long chau,LC01-ThuocKeDon-Hop,  hoàng   phương  KIỆT ,1, 240.000 VNĐ ,196000,40000,Đã hủy
+LCQ1-5232,01-15-2025,HCM,NT-HCM-10,LongChau.com,LC04-ThietBiYTe-Cai,  phạm   thu  DŨNG ,3,"620,000 VND",445000,40000,hoàn thành
+LCQ1-5071,2025-01-11,DN,NT-DN-10,nha thuoc,LC01-ThuocKeDon-Hop,  phạm   thu  KIỆT ,1,240000,196000,10000,Đã hủy
+LCQ1-5372,02-20-2025,Đà Nẵng,NT-DN-03,Website LongChau,LC04-ThietBiYTe-Cai,  bùi   minh  AN ,3, 620.000 VNĐ ,445000,18000,Hoàn thành
+LCQ1-5277,02/01/2025,HCM,NT-HCM-01,LongChau.com,LC03-DuocMyPham-Tuyp,  đặng   thị  NAM ,1,390000,230000,40000,Hoàn thành
+LCQ1-5080,02-22-2025,HN,NT-HN-04,Website LongChau,LC04-ThietBiYTe-Cai,  đỗ   bảo  ĐẠT ,1,620.000 đ,445000,18000,Hoàn thành
+LCQ1-5439,03/03/2025,DN,NT-DN-03,LongChau.com,LC01-ThuocKeDon-Hop,  HỒ HOÀNG   MAI ,3, 240.000 VNĐ ,196000,18000,Hoàn thành
+LCQ1-5356,2025-01-12,TP.HCM,NT-HCM-03,Website LongChau,LC04-ThietBiYTe-Cai, Bùi   ANH  Vy ,2,620.000 đ,445000,18000,da huy
+LCQ1-5335,15/02/2025,Đà Nẵng,NT-DN-03,app long chau,LC01-ThuocKeDon-Hop,  TRỊNH THỊ   CHÂU ,1, 240.000 VNĐ ,196000,40000,Hoàn thành
+LCQ1-5464,2025-02-19,HN,NT-HN-03,Website LongChau,LC04-ThietBiYTe-Cai,  HOÀNG BẢO   YẾN ,2,620.000 đ,445000,18000,Hoàn thành
+LCQ1-5384, 02-16-2025 ,DN,NT-DN-04,Nhà thuốc,LC04-ThietBiYTe-Cai,  NGUYỄN ANH   SƠN ,2,"620,000 VND",445000,15000,Hoàn thành
+LCQ1-5121,03-01-2025,DN,NT-DN-12,app long chau,LC03-DuocMyPham-Tuyp,  TRỊNH PHƯƠNG   THẢO ,2,390000,230000,25000,da huy
+LCQ1-5480, 2025-01-27 ,Hà Nội,NT-HN-01,Website LongChau,LC04-ThietBiYTe-Cai,  NGÔ BẢO   SƠN ,4,620.000đ,445000,40000,Hoàn thành
+LCQ1-5432, 01-21-2025 ,Đà Nẵng,NT-DN-11,Nhà thuốc,LC04-ThietBiYTe-Cai,HOÀNG  minh   chi  ,1,620000,445000,15000,Hoàn thành
+LCQ1-5221,15/03/2025,TP.HCM,NT-HCM-03,app long chau,LC03-DuocMyPham-Tuyp,  ĐỖ TUẤN   TRANG ,2,"390,000 VND",230000,12000,Hoàn thành
+LCQ1-5413,2025-02-16,DN,NT-DN-02,app long chau,LC03-DuocMyPham-Tuyp,TRỊNH  thanh   đạt  ,3,390.000đ,230000,40000,hoàn thành
+LCQ1-5410, 01-08-2025 ,HN,NT-HN-11,app long chau,LC02-ThucPhamChucNang-Lo,ĐINH  quốc   dũng  ,3, 480.000 VNĐ ,290000,18000,Hoàn thành
+LCQ1-5177, 2025-01-02 ,Hà Nội,NT-HN-04,Nhà thuốc,LC03-DuocMyPham-Tuyp,ĐINH  minh   dũng  ,2, 390.000 VNĐ ,230000,15000,hoàn thành
+LCQ1-5002, 15/03/2025 ,Đà Nẵng,NT-DN-08,app long chau,LC02-ThucPhamChucNang-Lo,  võ   khánh  KIỆT ,1, 480.000 VNĐ ,290000,12000,hoàn thành
+LCQ1-5149,27/02/2025,DN,NT-DN-01,app long chau,LC03-DuocMyPham-Tuyp,  bùi   bảo  NGÂN ,1,390.000đ,230000,40000,Hoàn thành
+LCQ1-5381,2025-01-19,DN,NT-DN-07,Website LongChau,LC03-DuocMyPham-Tuyp,  ĐINH ANH   TÙNG ,2,390.000đ,230000,18000,hoàn thành
+LCQ1-5074, 02-24-2025 ,HN,NT-HN-11,Website LongChau,LC02-ThucPhamChucNang-Lo,  đỗ   mai  QUÂN ,1,480.000đ,290000,12000,Hoàn thành
+LCQ1-5472,27/02/2025,Đà Nẵng,NT-DN-08,LongChau.com,LC04-ThietBiYTe-Cai, Phan   PHƯƠNG  Mai ,1, 620.000 VNĐ ,445000,12000,Hoàn thành
+LCQ1-5118,04/03/2025,HN,NT-HN-08,Nhà thuốc,LC02-ThucPhamChucNang-Lo, Đinh   HOÀNG  Bình ,3,480.000đ,290000,15000,Hoàn thành
+LCQ1-5134,11/02/2025,Đà Nẵng,NT-DN-08,LongChau.com,LC02-ThucPhamChucNang-Lo,ĐINH  thị   dũng  ,3,480000,290000,18000,Hoàn thành
+LCQ1-5458,02-01-2025,HN,NT-HN-08,App Long Châu,LC02-ThucPhamChucNang-Lo,  hồ   mai  HUYỀN ,2,480.000 đ,290000,12000,Đã hủy
+LCQ1-5349,03-25-2025,HN,NT-HN-06,app long chau,LC03-DuocMyPham-Tuyp,  đặng   khánh  PHÚC ,1,"390,000 VND",230000,25000,Hoàn thành
+LCQ1-5483,2025-02-07,HN,NT-HN-09,App Long Châu,LC01-ThuocKeDon-Hop,  VŨ HẢI   TÙNG ,1,240.000 đ,196000,12000,Hoàn thành
+LCQ1-5377,03-22-2025,HCM,NT-HCM-11,app long chau,LC03-DuocMyPham-Tuyp,VÕ  hoàng   quân  ,1,390000,230000,18000,hoàn thành
+LCQ1-5079,06/03/2025,Hà Nội,NT-HN-12,App Long Châu,LC01-ThuocKeDon-Hop,  hoàng   hoàng  KIỆT ,3, 240.000 VNĐ ,196000,18000,da huy
+LCQ1-5119,2025-03-16,HCM,NT-HCM-10,nha thuoc,LC01-ThuocKeDon-Hop, Dương   HOÀNG  Sơn ,1,"240,000 VND",196000,10000,hoàn thành
+LCQ1-5284,2025-02-02,Đà Nẵng,NT-DN-09,Nhà thuốc,LC04-ThietBiYTe-Cai,ĐẶNG  phương   sơn  ,3,620000,445000,15000,Hoàn thành
+LCQ1-5390,19/03/2025,HN,NT-HN-04,app long chau,LC02-ThucPhamChucNang-Lo,  ĐINH THANH   THẢO ,2,"480,000 VND",290000,18000,Hoàn thành
+LCQ1-5262, 2025-01-26 ,TP.HCM,NT-HCM-04,App Long Châu,LC02-ThucPhamChucNang-Lo,TRẦN  anh   long  ,1,480.000 đ,290000,40000,Hoàn thành
+LCQ1-5170,2025-02-07,Đà Nẵng,NT-DN-01,Website LongChau,LC02-ThucPhamChucNang-Lo,LÊ  tuấn   hà  ,1, 480.000 VNĐ ,290000,18000,Hoàn thành
+LCQ1-5452,2025-01-17,DN,NT-DN-12,App Long Châu,LC04-ThietBiYTe-Cai,TRỊNH  thanh   châu  ,2,"620,000 VND",445000,25000,Đã hủy
+LCQ1-5431,03-28-2025,DN,NT-DN-07,App Long Châu,LC01-ThuocKeDon-Hop,  ĐẶNG HẢI   TRANG ,1,"240,000 VND",196000,40000,Đã hủy
+LCQ1-5188,04/02/2025,Hà Nội,NT-HN-11,App Long Châu,LC04-ThietBiYTe-Cai,  TRỊNH KHÁNH   NAM ,3,"620,000 VND",445000,18000,Hoàn thành
+LCQ1-5319, 2025-02-07 ,DN,NT-DN-04,Website LongChau,LC01-ThuocKeDon-Hop,  NGUYỄN THU   TÙNG ,2,"240,000 VND",196000,18000,Đã hủy
+LCQ1-5246, 03-22-2025 ,Đà Nẵng,NT-DN-03,Website LongChau,LC02-ThucPhamChucNang-Lo,  NGUYỄN GIA   KHOA ,1,"480,000 VND",290000,12000,hoàn thành
+LCQ1-5155,01-11-2025,Hà Nội,NT-HN-10,nha thuoc,LC01-ThuocKeDon-Hop, Lý   BẢO  Linh ,1,"240,000 VND",196000,5000,Đã hủy
+LCQ1-5332,03-09-2025,HN,NT-HN-10,App Long Châu,LC04-ThietBiYTe-Cai, Trịnh   HOÀNG  Bình ,1,620.000đ,445000,18000,Hoàn thành
+LCQ1-5421, 2025-03-26 ,Hà Nội,NT-HN-03,App Long Châu,LC03-DuocMyPham-Tuyp,  TRỊNH HOÀNG   TRANG ,2, 390.000 VNĐ ,230000,12000,Đã hủy
+LCQ1-5476,2025-02-09,DN,NT-DN-03,app long chau,LC04-ThietBiYTe-Cai,  nguyễn   khánh  LINH ,4,620000,445000,25000,Hoàn thành
+LCQ1-5417,2025-03-15,DN,NT-DN-04,app long chau,LC03-DuocMyPham-Tuyp,  VŨ VĂN   HUYỀN ,1,390.000đ,230000,25000,hoàn thành
+LCQ1-5064, 2025-03-13 ,TP.HCM,NT-HCM-09,Website LongChau,LC04-ThietBiYTe-Cai,  vũ   thị  LONG ,2, 620.000 VNĐ ,445000,12000,Hoàn thành
+LCQ1-5022,26/02/2025,HN,NT-HN-03,app long chau,LC02-ThucPhamChucNang-Lo,  phạm   anh  KIỆT ,1,"480,000 VND",290000,25000,Hoàn thành
+LCQ1-5272,2025-03-03,TP.HCM,NT-HCM-06,Website LongChau,LC04-ThietBiYTe-Cai,  TRẦN THANH   VY ,2,620.000 đ,445000,25000,Hoàn thành
+LCQ1-5386,01/01/2025,HCM,NT-HCM-12,App Long Châu,LC02-ThucPhamChucNang-Lo,  NGÔ HOÀNG   LAN ,1, 480.000 VNĐ ,290000,18000,hoàn thành
+LCQ1-5290,01-25-2025,Đà Nẵng,NT-DN-02,app long chau,LC02-ThucPhamChucNang-Lo, Ngô   TUẤN  Lan ,1, 480.000 VNĐ ,290000,25000,Đã hủy
+LCQ1-5229, 2025-03-28 ,Đà Nẵng,NT-DN-04,App Long Châu,LC03-DuocMyPham-Tuyp,HOÀNG  hải   hà  ,0,390.000 đ,230000,12000,Hoàn thành
+LCQ1-5462, 2025-01-23 ,Hà Nội,NT-HN-01,App Long Châu,LC02-ThucPhamChucNang-Lo,PHẠM  khánh   lan  ,1,"480,000 VND",290000,40000,Hoàn thành
+LCQ1-5401,02-15-2025,Đà Nẵng,NT-DN-08,App Long Châu,LC03-DuocMyPham-Tuyp,PHẠM  bảo   an  ,1,390000,230000,18000,Hoàn thành
+LCQ1-5292,02-26-2025,Đà Nẵng,NT-DN-12,Website LongChau,LC04-ThietBiYTe-Cai,PHẠM  khánh   sơn  ,1,620.000đ,445000,18000,Hoàn thành
+LCQ1-5042,03-25-2025,Hà Nội,NT-HN-09,Nhà thuốc,LC02-ThucPhamChucNang-Lo,  trịnh   gia  HUYỀN ,2,"480,000 VND",290000,5000,Hoàn thành
+LCQ1-5014,03-16-2025,DN,NT-DN-05,App Long Châu,LC02-ThucPhamChucNang-Lo,  bùi   đức  KIỆT ,1, 480.000 VNĐ ,290000,12000,Hoàn thành
+LCQ1-5496, 28/03/2025 ,HN,NT-HN-06,app long chau,LC04-ThietBiYTe-Cai,VÕ  mai   tùng  ,1,620.000đ,445000,18000,Đã hủy
+LCQ1-5338,08/01/2025,Hà Nội,NT-HN-10,nha thuoc,LC02-ThucPhamChucNang-Lo,  PHAN NGỌC   CHÂU ,2,"480,000 VND",290000,15000,Hoàn thành
+LCQ1-5428,2025-03-14,HN,NT-HN-03,App Long Châu,LC04-ThietBiYTe-Cai, Trần   ANH  Lan ,3, 620.000 VNĐ ,445000,12000,Hoàn thành
+LCQ1-5077,27/01/2025,TP.HCM,NT-HCM-09,App Long Châu,LC03-DuocMyPham-Tuyp,  bùi   khánh  MAI ,2, 390.000 VNĐ ,230000,12000,Hoàn thành
+LCQ1-5032,02-02-2025,Hà Nội,NT-HN-11,App Long Châu,LC04-ThietBiYTe-Cai,TRẦN  thị   long  ,1,620000,445000,18000,Hoàn thành
+LCQ1-5057, 15/03/2025 ,Đà Nẵng,NT-DN-11,Nhà thuốc,LC03-DuocMyPham-Tuyp,  võ   khánh  TRANG ,2,390.000 đ,230000,10000,Hoàn thành
+LCQ1-5366,12/03/2025,TP.HCM,NT-HCM-12,App Long Châu,LC02-ThucPhamChucNang-Lo, Trịnh   MAI  Tùng ,2,480.000 đ,290000,12000,hoàn thành
+LCQ1-5264,28/01/2025,TP.HCM,NT-HCM-12,Nhà thuốc,LC04-ThietBiYTe-Cai,ĐẶNG  ngọc   hà  ,2, 620.000 VNĐ ,445000,15000,Đã hủy
+LCQ1-5128,2025-03-12,DN,NT-DN-10,app long chau,LC04-ThietBiYTe-Cai,  LÝ TUẤN   HÀ ,2,620.000đ,445000,12000,hoàn thành
+LCQ1-5073,05/01/2025,HN,NT-HN-09,nha thuoc,LC03-DuocMyPham-Tuyp,  ĐỖ ĐỨC   KIỆT ,2, 390.000 VNĐ ,230000,10000,Hoàn thành
+LCQ1-5040,10/03/2025,HCM,NT-HCM-05,App Long Châu,LC04-ThietBiYTe-Cai,  dương   mai  HƯNG ,2,"620,000 VND",445000,40000,Hoàn thành
+LCQ1-5190, 2025-02-17 ,Hà Nội,NT-HN-06,App Long Châu,LC02-ThucPhamChucNang-Lo,  NGÔ KHÁNH   HƯNG ,3, 480.000 VNĐ ,290000,18000,hoàn thành
+LCQ1-5293, 03-20-2025 ,HN,NT-HN-03,LongChau.com,LC03-DuocMyPham-Tuyp,HỒ  khánh   dũng  ,1, 390.000 VNĐ ,230000,18000,Hoàn thành
+LCQ1-5204,02-17-2025,HCM,NT-HCM-08,LongChau.com,LC04-ThietBiYTe-Cai,  đỗ   văn  BÌNH ,1,620.000đ,445000,25000,hoàn thành
+LCQ1-5444,20/02/2025,TP.HCM,NT-HCM-12,LongChau.com,LC04-ThietBiYTe-Cai, Lý   KHÁNH  Quân ,1,620.000 đ,445000,25000,Đã hủy
+LCQ1-5281,2025-03-08,TP.HCM,NT-HCM-06,Website LongChau,LC03-DuocMyPham-Tuyp, Võ   VĂN  Mai ,1,390000,230000,12000,Hoàn thành
+LCQ1-5234,02-22-2025,TP.HCM,NT-HCM-05,App Long Châu,LC02-ThucPhamChucNang-Lo,TRẦN  anh   quân  ,2,480.000 đ,290000,40000,Hoàn thành
+LCQ1-5470,2025-03-08,HCM,NT-HCM-10,Nhà thuốc,LC02-ThucPhamChucNang-Lo,ĐỖ  anh   mai  ,2,480.000đ,290000,10000,Đã hủy
+LCQ1-5309, 02/02/2025 ,Đà Nẵng,NT-DN-06,Nhà thuốc,LC03-DuocMyPham-Tuyp,  phạm   thanh  CHÂU ,4,390000,230000,10000,Hoàn thành
+LCQ1-5124,03-19-2025,HCM,NT-HCM-11,LongChau.com,LC04-ThietBiYTe-Cai,  PHAN BẢO   HÀ ,4,620000,445000,25000,hoàn thành
+LCQ1-5453,20/02/2025,HCM,NT-HCM-09,LongChau.com,LC03-DuocMyPham-Tuyp,  võ   phương  BÌNH ,3,390.000 đ,230000,40000,Hoàn thành
+LCQ1-5305,02-26-2025,DN,NT-DN-02,Website LongChau,LC03-DuocMyPham-Tuyp, Ngô   THU  Đạt ,2,"390,000 VND",230000,12000,Hoàn thành
+LCQ1-5348,12/02/2025,DN,NT-DN-12,Nhà thuốc,LC04-ThietBiYTe-Cai,  nguyễn   minh  LONG ,1,"620,000 VND",445000,5000,Hoàn thành
+LCQ1-5343,16/02/2025,HCM,NT-HCM-07,LongChau.com,LC01-ThuocKeDon-Hop,  PHẠM THU   TUẤN ,-1,240.000 đ,196000,12000,Hoàn thành
+LCQ1-5307,2025-02-03,HN,NT-HN-02,Nhà thuốc,LC01-ThuocKeDon-Hop, Hoàng   PHƯƠNG  Châu ,1,240000,196000,5000,Hoàn thành
+LCQ1-5437,03-10-2025,TP.HCM,NT-HCM-11,App Long Châu,LC03-DuocMyPham-Tuyp,  PHAN BẢO   KIỆT ,1,390000,230000,18000,Hoàn thành
+LCQ1-5478,2025-01-11,DN,NT-DN-03,LongChau.com,LC02-ThucPhamChucNang-Lo, Trịnh   HOÀNG  Linh ,2, 480.000 VNĐ ,290000,12000,Hoàn thành
+LCQ1-5176,25/01/2025,HCM,NT-HCM-03,Website LongChau,LC04-ThietBiYTe-Cai, Nguyễn   ĐỨC  Yến ,1,"620,000 VND",445000,25000,hoàn thành
+LCQ1-5311, 02-03-2025 ,HCM,NT-HCM-05,nha thuoc,LC01-ThuocKeDon-Hop,PHAN  đức   mai  ,1,240.000đ,196000,5000,Hoàn thành
+LCQ1-5473,28/02/2025,TP.HCM,NT-HCM-01,app long chau,LC03-DuocMyPham-Tuyp,ĐỖ  thu   bình  ,1, 390.000 VNĐ ,230000,25000,Hoàn thành
+LCQ1-5345, 02-07-2025 ,DN,NT-DN-11,App Long Châu,LC03-DuocMyPham-Tuyp,  nguyễn   thị  VY ,1,390000,230000,40000,Hoàn thành
+LCQ1-5407,2025-03-16,HCM,NT-HCM-07,LongChau.com,LC01-ThuocKeDon-Hop,  đặng   tuấn  AN ,1,240.000 đ,196000,40000,Hoàn thành
+LCQ1-5269, 2025-02-13 ,DN,NT-DN-07,Website LongChau,LC03-DuocMyPham-Tuyp,ĐINH  hải   mai  ,2, 390.000 VNĐ ,230000,12000,hoàn thành
+LCQ1-5019, 2025-03-28 ,HN,NT-HN-03,Nhà thuốc,LC01-ThuocKeDon-Hop,  trịnh   đức  LONG ,1,240.000đ,196000,10000,hoàn thành
+LCQ1-5159,01-27-2025,DN,NT-DN-01,app long chau,LC01-ThuocKeDon-Hop,  đinh   hải  TÙNG ,2, 240.000 VNĐ ,196000,25000,Hoàn thành
+LCQ1-5145,11/02/2025,Hà Nội,NT-HN-08,Website LongChau,LC03-DuocMyPham-Tuyp,  LÝ ANH   YẾN ,3,390.000đ,230000,40000,Đã hủy
+LCQ1-5362, 03-25-2025 ,DN,NT-DN-01,App Long Châu,LC02-ThucPhamChucNang-Lo,  TRẦN TUẤN   YẾN ,2, 480.000 VNĐ ,290000,12000,Hoàn thành
+LCQ1-5360, 01-05-2025 ,TP.HCM,NT-HCM-08,app long chau,LC04-ThietBiYTe-Cai, Dương   QUỐC  Quân ,3,"620,000 VND",445000,25000,da huy
+LCQ1-5062, 03-07-2025 ,DN,NT-DN-07,app long chau,LC02-ThucPhamChucNang-Lo,  TRỊNH BẢO   NAM ,1,480.000 đ,290000,18000,Hoàn thành
+LCQ1-5283, 11/03/2025 ,Đà Nẵng,NT-DN-08,app long chau,LC01-ThuocKeDon-Hop,  dương   tuấn  LONG ,2,240.000đ,196000,12000,hoàn thành
+LCQ1-5461,03-03-2025,DN,NT-DN-02,App Long Châu,LC03-DuocMyPham-Tuyp,  ĐINH MINH   LINH ,2,390.000 đ,230000,12000,hoàn thành
+LCQ1-5060,02-09-2025,TP.HCM,NT-HCM-10,LongChau.com,LC04-ThietBiYTe-Cai, Dương   QUỐC  Châu ,2,620000,445000,40000,Hoàn thành
+LCQ1-5011,25/02/2025,Đà Nẵng,NT-DN-11,Website LongChau,LC01-ThuocKeDon-Hop, Phan   THỊ  Ngân ,1,"240,000 VND",196000,12000,Hoàn thành
+LCQ1-5140, 2025-01-24 ,HN,NT-HN-12,Nhà thuốc,LC04-ThietBiYTe-Cai,  đỗ   hoàng  LINH ,2,"620,000 VND",445000,5000,Hoàn thành
+LCQ1-5257, 12/02/2025 ,HN,NT-HN-03,Website LongChau,LC03-DuocMyPham-Tuyp,  TRỊNH THU   LINH ,1,390.000đ,230000,25000,Hoàn thành
+LCQ1-5341,01-03-2025,Đà Nẵng,NT-DN-01,Nhà thuốc,LC03-DuocMyPham-Tuyp,ĐẶNG  thị   chi  ,1,390.000 đ,230000,5000,hoàn thành
+LCQ1-5008, 2025-02-25 ,Đà Nẵng,NT-DN-02,Website LongChau,LC04-ThietBiYTe-Cai,  lê   anh  TUẤN ,3,620.000đ,445000,25000,Đã hủy
+LCQ1-5320,03-14-2025,HCM,NT-HCM-08,App Long Châu,LC04-ThietBiYTe-Cai,  DƯƠNG GIA   PHÚC ,1,"620,000 VND",445000,12000,Hoàn thành
+LCQ1-5018,27/02/2025,TP.HCM,NT-HCM-11,nha thuoc,LC02-ThucPhamChucNang-Lo,  BÙI TUẤN   THẢO ,1,480.000 đ,290000,15000,Hoàn thành
+LCQ1-5306,07/03/2025,TP.HCM,NT-HCM-03,app long chau,LC02-ThucPhamChucNang-Lo,  đinh   đức  AN ,2,480.000 đ,290000,18000,Hoàn thành
+LCQ1-5404,01-19-2025,HN,NT-HN-08,Nhà thuốc,LC04-ThietBiYTe-Cai,  PHẠM ANH   AN ,2,620.000đ,445000,15000,Hoàn thành
+LCQ1-5485,03-04-2025,DN,NT-DN-06,App Long Châu,LC03-DuocMyPham-Tuyp,  vũ   thanh  LONG ,1,390.000đ,230000,40000,Hoàn thành
+LCQ1-5310,2025-02-26,HCM,NT-HCM-10,App Long Châu,LC02-ThucPhamChucNang-Lo,  PHẠM MINH   HƯNG ,1,"480,000 VND",290000,25000,Hoàn thành
+LCQ1-5030,2025-03-20,HN,NT-HN-03,App Long Châu,LC02-ThucPhamChucNang-Lo,PHẠM  bảo   thảo  ,2,480.000đ,290000,12000,Hoàn thành
+LCQ1-5169,03-14-2025,DN,NT-DN-07,Nhà thuốc,LC03-DuocMyPham-Tuyp,  BÙI ANH   LONG ,1,"390,000 VND",230000,5000,hoàn thành
+LCQ1-5125,13/02/2025,TP.HCM,NT-HCM-07,Website LongChau,LC03-DuocMyPham-Tuyp, Phạm   KHÁNH  Hà ,2,390.000đ,230000,18000,hoàn thành
+LCQ1-5416, 2025-01-28 ,TP.HCM,NT-HCM-01,Nhà thuốc,LC04-ThietBiYTe-Cai,  vũ   phương  HÀ ,2, 620.000 VNĐ ,445000,15000,da huy
+LCQ1-5271,02-17-2025,HN,NT-HN-06,Nhà thuốc,LC01-ThuocKeDon-Hop,  phan   khánh  YẾN ,2,240.000 đ,196000,5000,Hoàn thành
+LCQ1-5100,02-20-2025,DN,NT-DN-03,LongChau.com,LC04-ThietBiYTe-Cai,  vũ   gia  TRANG ,1,620000,445000,18000,da huy
+LCQ1-5037,03-08-2025,HCM,NT-HCM-08,app long chau,LC03-DuocMyPham-Tuyp,BÙI  khánh   khoa  ,1, 390.000 VNĐ ,230000,12000,hoàn thành
+LCQ1-5179,28/02/2025,DN,NT-DN-08,nha thuoc,LC01-ThuocKeDon-Hop,  phan   mai  THẢO ,2,240.000 đ,196000,15000,Hoàn thành
+LCQ1-5051,2025-03-02,TP.HCM,NT-HCM-07,app long chau,LC01-ThuocKeDon-Hop, Trần   THU  Hưng ,1,240000,196000,12000,Hoàn thành
+LCQ1-5282,02-09-2025,HCM,NT-HCM-07,Nhà thuốc,LC02-ThucPhamChucNang-Lo,HỒ  mai   ngân  ,2,480.000 đ,290000,15000,Hoàn thành
+LCQ1-5129, 2025-01-15 ,Hà Nội,NT-HN-03,LongChau.com,LC03-DuocMyPham-Tuyp,TRỊNH  anh   sơn  ,0,390.000 đ,230000,18000,hoàn thành
+LCQ1-5202,2025-03-02,TP.HCM,NT-HCM-09,Website LongChau,LC02-ThucPhamChucNang-Lo,LÊ  ngọc   đạt  ,1, 480.000 VNĐ ,290000,25000,Hoàn thành
+LCQ1-5460,2025-02-08,Hà Nội,NT-HN-09,Nhà thuốc,LC04-ThietBiYTe-Cai,  nguyễn   văn  LINH ,1,"620,000 VND",445000,15000,Hoàn thành
+LCQ1-5463,07/03/2025,Đà Nẵng,NT-DN-11,Nhà thuốc,LC01-ThuocKeDon-Hop, Võ   TUẤN  Linh ,1,"240,000 VND",196000,10000,Hoàn thành
+LCQ1-5329, 14/01/2025 ,HCM,NT-HCM-06,Nhà thuốc,LC03-DuocMyPham-Tuyp, Hồ   THU  Khoa ,0,390000,230000,10000,hoàn thành
+LCQ1-5007, 2025-03-04 ,HN,NT-HN-12,app long chau,LC01-ThuocKeDon-Hop, Vũ   VĂN  An ,2,240.000 đ,196000,12000,Hoàn thành
+LCQ1-5120,2025-01-28,Hà Nội,NT-HN-08,Website LongChau,LC04-ThietBiYTe-Cai,  đinh   ngọc  DŨNG ,4, 620.000 VNĐ ,445000,18000,Hoàn thành
+LCQ1-5096, 03-07-2025 ,HCM,NT-HCM-02,app long chau,LC04-ThietBiYTe-Cai, Đỗ   THU  Linh ,1,620.000đ,445000,12000,Hoàn thành
+LCQ1-5090,2025-02-27,Đà Nẵng,NT-DN-09,nha thuoc,LC02-ThucPhamChucNang-Lo, Đỗ   HOÀNG  Kiệt ,1,480.000 đ,290000,5000,Đã hủy
+LCQ1-5085,2025-03-26,DN,NT-DN-05,App Long Châu,LC03-DuocMyPham-Tuyp,  HỒ THỊ   QUÂN ,1,"390,000 VND",230000,12000,da huy
+LCQ1-5433,03-07-2025,HCM,NT-HCM-09,Website LongChau,LC03-DuocMyPham-Tuyp,  ngô   văn  MAI ,2, 390.000 VNĐ ,230000,25000,hoàn thành
+LCQ1-5367, 2025-03-01 ,HN,NT-HN-12,App Long Châu,LC01-ThuocKeDon-Hop,  trịnh   gia  HƯNG ,1,"240,000 VND",196000,40000,Hoàn thành
+LCQ1-5070, 01-03-2025 ,DN,NT-DN-04,App Long Châu,LC02-ThucPhamChucNang-Lo,  PHAN THU   GIANG ,1,480.000 đ,290000,25000,Hoàn thành
+LCQ1-5267, 2025-02-04 ,HCM,NT-HCM-10,Nhà thuốc,LC01-ThuocKeDon-Hop,PHẠM  minh   yến  ,1,240.000đ,196000,5000,hoàn thành
+LCQ1-5442,2025-01-02,Đà Nẵng,NT-DN-04,LongChau.com,LC02-ThucPhamChucNang-Lo, Hoàng   HOÀNG  Hưng ,1, 480.000 VNĐ ,290000,25000,hoàn thành
+LCQ1-5209,11/03/2025,Đà Nẵng,NT-DN-10,app long chau,LC03-DuocMyPham-Tuyp, Dương   KHÁNH  Hưng ,1,390.000 đ,230000,18000,hoàn thành
+LCQ1-5052,28/01/2025,TP.HCM,NT-HCM-08,LongChau.com,LC04-ThietBiYTe-Cai,  trần   mai  DŨNG ,2, 620.000 VNĐ ,445000,18000,Hoàn thành
+LCQ1-5495,2025-02-21,Hà Nội,NT-HN-10,app long chau,LC01-ThuocKeDon-Hop,ĐẶNG  anh   lan  ,2,240.000 đ,196000,40000,hoàn thành
+LCQ1-5053,14/03/2025,Hà Nội,NT-HN-01,Nhà thuốc,LC03-DuocMyPham-Tuyp,NGÔ  thanh   thảo  ,1, 390.000 VNĐ ,230000,10000,Hoàn thành
+LCQ1-5020,03-12-2025,DN,NT-DN-04,App Long Châu,LC04-ThietBiYTe-Cai, Nguyễn   ĐỨC  Kiệt ,3,620.000đ,445000,18000,Hoàn thành
+LCQ1-5267, 2025-02-04 ,HCM,NT-HCM-10,Nhà thuốc,LC01-ThuocKeDon-Hop,PHẠM  minh   yến  ,1,240.000đ,196000,5000,hoàn thành
+LCQ1-5261,2025-03-24,TP.HCM,NT-HCM-03,nha thuoc,LC03-DuocMyPham-Tuyp, Đặng   HẢI  Trang ,3,"390,000 VND",230000,5000,Hoàn thành
+LCQ1-5446,2025-03-10,DN,NT-DN-02,Website LongChau,LC02-ThucPhamChucNang-Lo,  VŨ THANH   HÀ ,2,"480,000 VND",290000,12000,da huy
+LCQ1-5130, 27/01/2025 ,DN,NT-DN-04,nha thuoc,LC02-ThucPhamChucNang-Lo, Bùi   NGỌC  Vy ,2,480000,290000,10000,Hoàn thành
+LCQ1-5244,08/03/2025,Hà Nội,NT-HN-08,App Long Châu,LC04-ThietBiYTe-Cai,  bùi   ngọc  SƠN ,1, 620.000 VNĐ ,445000,12000,Đã hủy
+LCQ1-5001, 2025-01-10 ,HN,NT-HN-08,nha thuoc,LC03-DuocMyPham-Tuyp, Bùi   ANH  Hà ,2,390.000 đ,230000,5000,Hoàn thành
+LCQ1-5500,03-26-2025,HCM,NT-HCM-06,Website LongChau,LC04-ThietBiYTe-Cai, Phan   NGỌC  Trang ,1, 620.000 VNĐ ,445000,18000,hoàn thành
+LCQ1-5321, 2025-03-10 ,HCM,NT-HCM-03,app long chau,LC03-DuocMyPham-Tuyp, Trịnh   MAI  Kiệt ,1,390000,230000,25000,hoàn thành
+LCQ1-5393,03-06-2025,DN,NT-DN-01,app long chau,LC03-DuocMyPham-Tuyp,  ĐỖ THU   CHÂU ,1,390.000 đ,230000,12000,Hoàn thành
+LCQ1-5382,01/01/2025,TP.HCM,NT-HCM-07,Nhà thuốc,LC02-ThucPhamChucNang-Lo, Dương   THU  Khoa ,2,480000,290000,5000,Đã hủy
+LCQ1-5205,2025-02-23,Đà Nẵng,NT-DN-06,nha thuoc,LC03-DuocMyPham-Tuyp, Lê   THỊ  Khoa ,1, 390.000 VNĐ ,230000,10000,Hoàn thành
+LCQ1-5059,03/01/2025,DN,NT-DN-10,Nhà thuốc,LC01-ThuocKeDon-Hop,  ĐINH MINH   PHÚC ,2, 240.000 VNĐ ,196000,5000,Hoàn thành
+LCQ1-5250, 01-15-2025 ,TP.HCM,NT-HCM-11,App Long Châu,LC02-ThucPhamChucNang-Lo,  VÕ ĐỨC   YẾN ,2,480.000 đ,290000,25000,hoàn thành
+LCQ1-5144,2025-02-25,Đà Nẵng,NT-DN-11,Nhà thuốc,LC04-ThietBiYTe-Cai, Hoàng   THỊ  Bình ,1,620.000đ,445000,10000,da huy
+LCQ1-5327, 2025-03-20 ,HN,NT-HN-10,app long chau,LC01-ThuocKeDon-Hop, Ngô   GIA  Chi ,1,240.000 đ,196000,40000,Hoàn thành
+LCQ1-5288,2025-03-03,DN,NT-DN-12,app long chau,LC04-ThietBiYTe-Cai,  đặng   minh  DŨNG ,2, 620.000 VNĐ ,445000,12000,Hoàn thành
+LCQ1-5481, 2025-03-28 ,HCM,NT-HCM-05,nha thuoc,LC03-DuocMyPham-Tuyp,  nguyễn   ngọc  LONG ,1,390000,230000,15000,Hoàn thành
+LCQ1-5312,2025-03-05,Hà Nội,NT-HN-11,App Long Châu,LC04-ThietBiYTe-Cai,  vũ   bảo  HÀ ,3,620.000 đ,445000,12000,Hoàn thành
+LCQ1-5115,02/03/2025,TP.HCM,NT-HCM-07,App Long Châu,LC01-ThuocKeDon-Hop,NGÔ  ngọc   hưng  ,,"240,000 VND",196000,40000,Đã hủy
+LCQ1-5489, 02-14-2025 ,Hà Nội,NT-HN-01,LongChau.com,LC03-DuocMyPham-Tuyp,LÊ  hải   thảo  ,1,390.000đ,230000,12000,Hoàn thành
+LCQ1-5217,08/03/2025,HN,NT-HN-01,app long chau,LC03-DuocMyPham-Tuyp,  DƯƠNG QUỐC   AN ,1,390000,230000,25000,Hoàn thành
+LCQ1-5259,05/02/2025,HCM,NT-HCM-05,Website LongChau,LC01-ThuocKeDon-Hop,  phan   thị  LAN ,4,240000,196000,25000,hoàn thành
+LCQ1-5153,03-19-2025,TP.HCM,NT-HCM-05,nha thuoc,LC03-DuocMyPham-Tuyp,LÝ  phương   lan  ,3,390.000 đ,230000,15000,Đã hủy
+LCQ1-5162, 2025-03-05 ,HCM,NT-HCM-07,App Long Châu,LC02-ThucPhamChucNang-Lo,  VŨ HẢI   HƯNG ,2,480.000đ,290000,40000,Hoàn thành
+LCQ1-5408,2025-02-03,HCM,NT-HCM-08,LongChau.com,LC04-ThietBiYTe-Cai,HỒ  phương   tuấn  ,1,620.000 đ,445000,25000,Hoàn thành
+LCQ1-5192,03-05-2025,DN,NT-DN-01,LongChau.com,LC04-ThietBiYTe-Cai,TRỊNH  hải   dũng  ,2,"620,000 VND",445000,12000,hoàn thành
+LCQ1-5226,2025-01-28,HN,NT-HN-02,App Long Châu,LC02-ThucPhamChucNang-Lo, Nguyễn   PHƯƠNG  Khoa ,3,480.000đ,290000,12000,hoàn thành
+LCQ1-5197, 05/01/2025 ,HN,NT-HN-02,App Long Châu,LC03-DuocMyPham-Tuyp,  NGÔ THỊ   PHÚC ,1,390.000 đ,230000,40000,Đã hủy
+LCQ1-5403,2025-03-28,DN,NT-DN-12,Nhà thuốc,LC01-ThuocKeDon-Hop, Trịnh   ĐỨC  Kiệt ,1,240.000đ,196000,5000,Hoàn thành
+LCQ1-5353,2025-03-23,HN,NT-HN-01,App Long Châu,LC03-DuocMyPham-Tuyp,  phan   khánh  YẾN ,1,390000,230000,40000,Hoàn thành
+LCQ1-5255,15/02/2025,Hà Nội,NT-HN-12,App Long Châu,LC01-ThuocKeDon-Hop,DƯƠNG  đức   phúc  ,1, 240.000 VNĐ ,196000,25000,hoàn thành
+LCQ1-5424,17/03/2025,Hà Nội,NT-HN-01,Website LongChau,LC04-ThietBiYTe-Cai,LÊ  thu   an  ,1,"620,000 VND",445000,25000,da huy
+LCQ1-5454,2025-03-23,Hà Nội,NT-HN-01,App Long Châu,LC02-ThucPhamChucNang-Lo, Phạm   MAI  Tuấn ,2,480.000đ,290000,18000,Đã hủy
+LCQ1-5031, 13/03/2025 ,Đà Nẵng,NT-DN-11,app long chau,LC01-ThuocKeDon-Hop,  đỗ   mai  LINH ,1,240000,196000,18000,Đã hủy
+LCQ1-5152,24/03/2025,Đà Nẵng,NT-DN-04,nha thuoc,LC04-ThietBiYTe-Cai,  NGUYỄN VĂN   MAI ,2,"620,000 VND",445000,10000,Hoàn thành
+LCQ1-5328,03-25-2025,Đà Nẵng,NT-DN-09,nha thuoc,LC04-ThietBiYTe-Cai,  ngô   đức  LINH ,2,620000,445000,10000,Hoàn thành
+LCQ1-5106, 01-11-2025 ,Đà Nẵng,NT-DN-12,Nhà thuốc,LC02-ThucPhamChucNang-Lo,  phạm   hải  QUÂN ,2, 480.000 VNĐ ,290000,10000,Hoàn thành
+LCQ1-5191,03-09-2025,HN,NT-HN-10,App Long Châu,LC01-ThuocKeDon-Hop,  HỒ HẢI   LONG ,4,240.000 đ,196000,40000,Hoàn thành
+LCQ1-5330,02-03-2025,Hà Nội,NT-HN-12,LongChau.com,LC02-ThucPhamChucNang-Lo,  VŨ THU   KHOA ,3,480.000 đ,290000,25000,Hoàn thành
+LCQ1-5233,2025-01-25,Hà Nội,NT-HN-06,App Long Châu,LC03-DuocMyPham-Tuyp,  LÝ MAI   DŨNG ,2,390.000đ,230000,18000,Hoàn thành
+LCQ1-5425,27/03/2025,HCM,NT-HCM-08,app long chau,LC03-DuocMyPham-Tuyp,ĐẶNG  thu   chi  ,1,"390,000 VND",230000,18000,hoàn thành
+LCQ1-5337,02-18-2025,Đà Nẵng,NT-DN-07,Website LongChau,LC03-DuocMyPham-Tuyp,  lý   tuấn  QUÂN ,1,"390,000 VND",230000,18000,hoàn thành
+LCQ1-5021, 07/03/2025 ,TP.HCM,NT-HCM-08,App Long Châu,LC03-DuocMyPham-Tuyp,  ngô   thị  TUẤN ,1,390000,230000,18000,hoàn thành
+LCQ1-5449,2025-03-18,DN,NT-DN-04,LongChau.com,LC03-DuocMyPham-Tuyp,LÝ  phương   long  ,1,390.000đ,230000,18000,hoàn thành
+LCQ1-5099,2025-03-24,Hà Nội,NT-HN-04,App Long Châu,LC01-ThuocKeDon-Hop, Phạm   VĂN  Tuấn ,2,"240,000 VND",196000,25000,Hoàn thành
+LCQ1-5081,07/01/2025,DN,NT-DN-10,App Long Châu,LC03-DuocMyPham-Tuyp,ĐẶNG  thu   yến  ,4,390000,230000,12000,Hoàn thành
+LCQ1-5391,2025-01-11,Hà Nội,NT-HN-07,App Long Châu,LC01-ThuocKeDon-Hop, Ngô   HOÀNG  Nam ,1,"240,000 VND",196000,25000,hoàn thành
+LCQ1-5371, 19/03/2025 ,HCM,NT-HCM-02,App Long Châu,LC01-ThuocKeDon-Hop,ĐẶNG  gia   giang  ,1,240.000đ,196000,40000,hoàn thành
+LCQ1-5448,08/02/2025,HCM,NT-HCM-05,App Long Châu,LC04-ThietBiYTe-Cai, Lý   TUẤN  Long ,2,"620,000 VND",445000,40000,Hoàn thành
+LCQ1-5482,12/03/2025,TP.HCM,NT-HCM-02,App Long Châu,LC02-ThucPhamChucNang-Lo,  hồ   thị  DŨNG ,3,"480,000 VND",290000,25000,Hoàn thành
+LCQ1-5303,2025-03-17,HCM,NT-HCM-03,nha thuoc,LC01-ThuocKeDon-Hop,  võ   minh  MAI ,3,"240,000 VND",196000,5000,Hoàn thành
+LCQ1-5357,2025-03-21,HCM,NT-HCM-07,App Long Châu,LC03-DuocMyPham-Tuyp,HOÀNG  tuấn   trang  ,1,390.000đ,230000,18000,Hoàn thành
+LCQ1-5010,02-05-2025,TP.HCM,NT-HCM-07,LongChau.com,LC02-ThucPhamChucNang-Lo,  NGÔ BẢO   THẢO ,2,"480,000 VND",290000,25000,Hoàn thành
+LCQ1-5376, 08/03/2025 ,TP.HCM,NT-HCM-05,App Long Châu,LC04-ThietBiYTe-Cai,  PHẠM ANH   TRANG ,4, 620.000 VNĐ ,445000,12000,hoàn thành
+LCQ1-5027,03-20-2025,DN,NT-DN-09,Nhà thuốc,LC01-ThuocKeDon-Hop,  trần   văn  DŨNG ,2,"240,000 VND",196000,10000,Hoàn thành
+LCQ1-5058,10/03/2025,HN,NT-HN-07,App Long Châu,LC02-ThucPhamChucNang-Lo,ĐỖ  minh   trang  ,2,"480,000 VND",290000,40000,Hoàn thành
+LCQ1-5143,2025-03-06,Đà Nẵng,NT-DN-01,app long chau,LC01-ThuocKeDon-Hop,  hoàng   thu  CHI ,-2, 240.000 VNĐ ,196000,25000,Hoàn thành
+LCQ1-5440,2025-01-09,Hà Nội,NT-HN-01,nha thuoc,LC04-ThietBiYTe-Cai,  ĐINH THANH   KHOA ,1,620.000 đ,445000,5000,Đã hủy
+LCQ1-5265,11/02/2025,Đà Nẵng,NT-DN-04,nha thuoc,LC03-DuocMyPham-Tuyp,DƯƠNG  phương   trang  ,1,390000,230000,5000,hoàn thành
+LCQ1-5227,25/03/2025,TP.HCM,NT-HCM-08,App Long Châu,LC01-ThuocKeDon-Hop, Dương   VĂN  Mai ,1, 240.000 VNĐ ,196000,25000,Hoàn thành
+LCQ1-5260,04/02/2025,HN,NT-HN-06,Nhà thuốc,LC04-ThietBiYTe-Cai,  NGÔ QUỐC   YẾN ,1,"620,000 VND",445000,5000,Hoàn thành
+LCQ1-5138,02-18-2025,Đà Nẵng,NT-DN-01,app long chau,LC02-ThucPhamChucNang-Lo,  hồ   minh  YẾN ,2,480000,290000,12000,hoàn thành
+LCQ1-5405,25/03/2025,HN,NT-HN-02,App Long Châu,LC03-DuocMyPham-Tuyp,NGUYỄN  đức   long  ,4,390.000 đ,230000,12000,Hoàn thành
+LCQ1-5494, 23/01/2025 ,Hà Nội,NT-HN-01,Nhà thuốc,LC02-ThucPhamChucNang-Lo, Phan   HOÀNG  Yến ,2,480000,290000,15000,Hoàn thành
+LCQ1-5055, 01-21-2025 ,TP.HCM,NT-HCM-01,App Long Châu,LC01-ThuocKeDon-Hop, Trịnh   KHÁNH  Sơn ,1,240000,196000,12000,Hoàn thành
+LCQ1-5302, 2025-03-10 ,TP.HCM,NT-HCM-02,LongChau.com,LC02-ThucPhamChucNang-Lo, Nguyễn   MINH  Yến ,1,"480,000 VND",290000,12000,Hoàn thành
+LCQ1-5178,27/01/2025,HN,NT-HN-02,Nhà thuốc,LC02-ThucPhamChucNang-Lo,  đinh   mai  NAM ,1, 480.000 VNĐ ,290000,5000,Hoàn thành
+LCQ1-5153,03-19-2025,TP.HCM,NT-HCM-05,nha thuoc,LC03-DuocMyPham-Tuyp,LÝ  phương   lan  ,3,390.000 đ,230000,15000,Đã hủy
+LCQ1-5397, 2025-03-12 ,HCM,NT-HCM-05,App Long Châu,LC03-DuocMyPham-Tuyp, Võ   GIA  An ,1,"390,000 VND",230000,40000,Hoàn thành
+LCQ1-5230,2025-01-17,Đà Nẵng,NT-DN-10,App Long Châu,LC02-ThucPhamChucNang-Lo,  đặng   ngọc  SƠN ,1,480000,290000,40000,Hoàn thành
+LCQ1-5103,2025-01-17,DN,NT-DN-03,LongChau.com,LC01-ThuocKeDon-Hop,  đinh   đức  CHÂU ,1, 240.000 VNĐ ,196000,40000,Hoàn thành
+LCQ1-5479,02-23-2025,DN,NT-DN-04,Nhà thuốc,LC01-ThuocKeDon-Hop,PHẠM  khánh   hưng  ,1,240.000đ,196000,15000,Hoàn thành
+LCQ1-5127, 01-22-2025 ,DN,NT-DN-11,app long chau,LC01-ThuocKeDon-Hop,  vũ   gia  LONG ,1,240.000đ,196000,40000,Hoàn thành
+LCQ1-5043,11/03/2025,DN,NT-DN-10,Nhà thuốc,LC01-ThuocKeDon-Hop,  ĐẶNG ANH   BÌNH ,-1,240.000đ,196000,15000,Hoàn thành
+LCQ1-5137,2025-02-18,HCM,NT-HCM-01,Nhà thuốc,LC03-DuocMyPham-Tuyp,  hồ   gia  YẾN ,2,"390,000 VND",230000,5000,Hoàn thành
+LCQ1-5438,08/01/2025,DN,NT-DN-08,Website LongChau,LC02-ThucPhamChucNang-Lo, Trần   ĐỨC  Thảo ,4,"480,000 VND",290000,25000,Hoàn thành
+LCQ1-5050,2025-02-12,DN,NT-DN-07,Website LongChau,LC02-ThucPhamChucNang-Lo, Trần   BẢO  Bình ,1,"480,000 VND",290000,18000,Hoàn thành
+LCQ1-5396,03-23-2025,HCM,NT-HCM-06,App Long Châu,LC04-ThietBiYTe-Cai,  LÝ VĂN   KIỆT ,2,620.000 đ,445000,40000,Hoàn thành
+LCQ1-5447,07/03/2025,HCM,NT-HCM-06,LongChau.com,LC01-ThuocKeDon-Hop,  DƯƠNG GIA   PHÚC ,1,240.000 đ,196000,18000,Đã hủy
+LCQ1-5268,01-23-2025,DN,NT-DN-02,Website LongChau,LC04-ThietBiYTe-Cai,  VŨ BẢO   HÀ ,2,620.000đ,445000,18000,Hoàn thành
+LCQ1-5183,12/03/2025,HN,NT-HN-02,App Long Châu,LC01-ThuocKeDon-Hop,  HOÀNG HẢI   KIỆT ,3,240000,196000,40000,Hoàn thành
+LCQ1-5291,01-20-2025,Đà Nẵng,NT-DN-08,app long chau,LC01-ThuocKeDon-Hop, Nguyễn   GIA  Hưng ,1,"240,000 VND",196000,40000,Hoàn thành
+LCQ1-5087,01-26-2025,DN,NT-DN-08,Website LongChau,LC01-ThuocKeDon-Hop,TRỊNH  đức   bình  ,2, 240.000 VNĐ ,196000,12000,hoàn thành
+LCQ1-5339, 2025-01-11 ,TP.HCM,NT-HCM-09,Website LongChau,LC01-ThuocKeDon-Hop, Trần   HẢI  Đạt ,1,240000,196000,18000,Hoàn thành
+LCQ1-5017,01-16-2025,Đà Nẵng,NT-DN-05,Nhà thuốc,LC03-DuocMyPham-Tuyp, Đỗ   THU  Huyền ,2, 390.000 VNĐ ,230000,10000,Hoàn thành
+LCQ1-5092, 2025-01-11 ,TP.HCM,NT-HCM-07,App Long Châu,LC04-ThietBiYTe-Cai,ĐỖ  gia   huyền  ,1, 620.000 VNĐ ,445000,40000,da huy
+LCQ1-5419, 21/02/2025 ,HCM,NT-HCM-03,app long chau,LC01-ThuocKeDon-Hop, Nguyễn   VĂN  Tùng ,2,240.000 đ,196000,25000,da huy
+LCQ1-5237,02-15-2025,Đà Nẵng,NT-DN-06,nha thuoc,LC03-DuocMyPham-Tuyp, Trịnh   HẢI  Ngân ,2,390000,230000,5000,da huy
+LCQ1-5471,14/03/2025,Hà Nội,NT-HN-05,app long chau,LC01-ThuocKeDon-Hop,  VŨ NGỌC   AN ,1,"240,000 VND",196000,40000,Hoàn thành
+LCQ1-5368, 03-26-2025 ,Hà Nội,NT-HN-10,App Long Châu,LC04-ThietBiYTe-Cai,  lý   quốc  MAI ,2,620000,445000,25000,Hoàn thành
+LCQ1-5104, 07/01/2025 ,DN,NT-DN-11,Website LongChau,LC04-ThietBiYTe-Cai, Ngô   MAI  Trang ,2,"620,000 VND",445000,18000,Hoàn thành
+LCQ1-5096, 03-07-2025 ,HCM,NT-HCM-02,app long chau,LC04-ThietBiYTe-Cai, Đỗ   THU  Linh ,1,620.000đ,445000,12000,Hoàn thành
+LCQ1-5166,02-25-2025,HN,NT-HN-05,app long chau,LC02-ThucPhamChucNang-Lo,  phạm   minh  LAN ,2,480.000đ,290000,25000,Hoàn thành
+LCQ1-5111,2025-02-21,Hà Nội,NT-HN-08,App Long Châu,LC01-ThuocKeDon-Hop,  phan   đức  HƯNG ,4,"240,000 VND",196000,40000,Đã hủy
+LCQ1-5279,04/01/2025,TP.HCM,NT-HCM-06,app long chau,LC01-ThuocKeDon-Hop,VŨ  quốc   mai  ,1,240.000đ,196000,40000,Đã hủy
+LCQ1-5126, 09/02/2025 ,HN,NT-HN-08,App Long Châu,LC02-ThucPhamChucNang-Lo,  HỒ MAI   SƠN ,1,480.000 đ,290000,12000,Hoàn thành
+LCQ1-5203, 2025-02-17 ,Đà Nẵng,NT-DN-09,app long chau,LC01-ThuocKeDon-Hop,PHẠM  mai   nam  ,1,240.000đ,196000,25000,Hoàn thành
+LCQ1-5222,03-05-2025,HCM,NT-HCM-09,app long chau,LC02-ThucPhamChucNang-Lo,  PHẠM QUỐC   TÙNG ,2,480.000đ,290000,18000,Hoàn thành
+LCQ1-5456,2025-01-25,HN,NT-HN-07,App Long Châu,LC04-ThietBiYTe-Cai,  lý   văn  NGÂN ,2,"620,000 VND",445000,12000,Hoàn thành
+LCQ1-5443, 21/03/2025 ,Hà Nội,NT-HN-07,App Long Châu,LC01-ThuocKeDon-Hop, Lê   KHÁNH  Tùng ,-2,240.000 đ,196000,12000,Đã hủy
+LCQ1-5235,2025-01-13,DN,NT-DN-04,nha thuoc,LC01-ThuocKeDon-Hop, Trần   THANH  Mai ,2, 240.000 VNĐ ,196000,10000,Hoàn thành
+LCQ1-5072,2025-03-05,HN,NT-HN-02,app long chau,LC04-ThietBiYTe-Cai, Trịnh   TUẤN  Kiệt ,4,"620,000 VND",445000,12000,Hoàn thành
+LCQ1-5245,01-24-2025,HN,NT-HN-06,Website LongChau,LC03-DuocMyPham-Tuyp,  VÕ MINH   HUYỀN ,1,390.000 đ,230000,25000,Hoàn thành
+LCQ1-5068, 2025-02-14 ,HN,NT-HN-08,app long chau,LC04-ThietBiYTe-Cai, Nguyễn   MINH  Hưng ,1,620000,445000,40000,Hoàn thành
+LCQ1-5315,2025-01-24,HN,NT-HN-12,App Long Châu,LC01-ThuocKeDon-Hop, Bùi   MINH  Bình ,,240.000 đ,196000,12000,Hoàn thành
+LCQ1-5069, 12/02/2025 ,Đà Nẵng,NT-DN-04,App Long Châu,LC03-DuocMyPham-Tuyp,  VŨ KHÁNH   BÌNH ,3,"390,000 VND",230000,40000,Hoàn thành
+LCQ1-5201, 02-02-2025 ,HCM,NT-HCM-07,Nhà thuốc,LC03-DuocMyPham-Tuyp,  PHẠM THỊ   LINH ,1,390.000đ,230000,5000,Hoàn thành
+LCQ1-5158,12/03/2025,HCM,NT-HCM-09,Nhà thuốc,LC02-ThucPhamChucNang-Lo,  PHAN ĐỨC   SƠN ,1, 480.000 VNĐ ,290000,15000,da huy
+LCQ1-5045,03-07-2025,Đà Nẵng,NT-DN-11,Website LongChau,LC03-DuocMyPham-Tuyp,VŨ  tuấn   long  ,2,390.000đ,230000,12000,Hoàn thành
+LCQ1-5049, 01-12-2025 ,Đà Nẵng,NT-DN-11,App Long Châu,LC03-DuocMyPham-Tuyp,  HOÀNG PHƯƠNG   HÀ ,2,390.000 đ,230000,18000,Hoàn thành
+LCQ1-5498,2025-01-20,HCM,NT-HCM-05,App Long Châu,LC02-ThucPhamChucNang-Lo,ĐINH  thanh   phúc  ,2,480.000đ,290000,25000,Hoàn thành
+LCQ1-5122,03-11-2025,Đà Nẵng,NT-DN-09,App Long Châu,LC02-ThucPhamChucNang-Lo,  NGUYỄN HOÀNG   DŨNG ,1,480.000đ,290000,40000,Hoàn thành
+LCQ1-5308,22/02/2025,Đà Nẵng,NT-DN-10,app long chau,LC04-ThietBiYTe-Cai, Dương   PHƯƠNG  Châu ,3,620.000 đ,445000,25000,Đã hủy
+LCQ1-5039,05/01/2025,TP.HCM,NT-HCM-03,nha thuoc,LC01-ThuocKeDon-Hop,  HOÀNG THU   KHOA ,2,240.000đ,196000,15000,Hoàn thành
+LCQ1-5477,08/02/2025,Đà Nẵng,NT-DN-07,Nhà thuốc,LC03-DuocMyPham-Tuyp, Phan   ANH  Sơn ,3,390000,230000,10000,Hoàn thành
+LCQ1-5249,2025-02-22,Đà Nẵng,NT-DN-10,Website LongChau,LC03-DuocMyPham-Tuyp, Đặng   PHƯƠNG  Phúc ,2,"390,000 VND",230000,18000,Hoàn thành
+LCQ1-5358, 2025-03-19 ,DN,NT-DN-08,app long chau,LC02-ThucPhamChucNang-Lo,  VŨ THỊ   PHÚC ,3,"480,000 VND",290000,40000,Đã hủy
+LCQ1-5475,04/03/2025,HCM,NT-HCM-08,app long chau,LC01-ThuocKeDon-Hop, Đinh   KHÁNH  Sơn ,1,240.000 đ,196000,25000,Đã hủy
+LCQ1-5225,04/03/2025,Đà Nẵng,NT-DN-08,Website LongChau,LC03-DuocMyPham-Tuyp,TRỊNH  quốc   bình  ,1,390.000 đ,230000,18000,hoàn thành
+LCQ1-5097, 25/02/2025 ,HN,NT-HN-11,Nhà thuốc,LC03-DuocMyPham-Tuyp, Phạm   VĂN  Quân ,2,"390,000 VND",230000,5000,hoàn thành
+LCQ1-5247,2025-03-16,HN,NT-HN-03,App Long Châu,LC01-ThuocKeDon-Hop,  ĐINH ĐỨC   LINH ,2,"240,000 VND",196000,18000,Hoàn thành
+LCQ1-5181,2025-03-12,DN,NT-DN-09,app long chau,LC03-DuocMyPham-Tuyp, Phan   THỊ  Kiệt ,2,390.000 đ,230000,12000,Hoàn thành
+LCQ1-5289, 2025-01-23 ,HN,NT-HN-04,App Long Châu,LC03-DuocMyPham-Tuyp,  TRẦN THANH   SƠN ,2,"390,000 VND",230000,25000,Hoàn thành
+LCQ1-5459,03-15-2025,TP.HCM,NT-HCM-01,app long chau,LC01-ThuocKeDon-Hop,  LÊ THỊ   VY ,1, 240.000 VNĐ ,196000,12000,Hoàn thành
+LCQ1-5115,02/03/2025,TP.HCM,NT-HCM-07,App Long Châu,LC01-ThuocKeDon-Hop,NGÔ  ngọc   hưng  ,,"240,000 VND",196000,40000,Đã hủy
+LCQ1-5216,04/01/2025,HN,NT-HN-05,Website LongChau,LC04-ThietBiYTe-Cai, Ngô   KHÁNH  Kiệt ,2,620.000 đ,445000,12000,Hoàn thành
+LCQ1-5316,01-28-2025,Đà Nẵng,NT-DN-08,App Long Châu,LC04-ThietBiYTe-Cai,HỒ  anh   tùng  ,3,620.000 đ,445000,40000,Hoàn thành
+LCQ1-5304, 14/03/2025 ,TP.HCM,NT-HCM-05,app long chau,LC04-ThietBiYTe-Cai,  trần   hoàng  GIANG ,1,620.000 đ,445000,12000,Hoàn thành
+LCQ1-5256,2025-01-18,DN,NT-DN-09,Nhà thuốc,LC04-ThietBiYTe-Cai,TRẦN  quốc   chi  ,1,620.000 đ,445000,10000,hoàn thành
+LCQ1-5370,13/02/2025,Hà Nội,NT-HN-08,App Long Châu,LC02-ThucPhamChucNang-Lo,  hồ   hải  LINH ,2,480.000đ,290000,40000,Hoàn thành
+LCQ1-5299,03-03-2025,TP.HCM,NT-HCM-05,App Long Châu,LC01-ThuocKeDon-Hop,  phạm   tuấn  CHI ,2, 240.000 VNĐ ,196000,40000,Hoàn thành
+LCQ1-5287,03-05-2025,Đà Nẵng,NT-DN-07,App Long Châu,LC01-ThuocKeDon-Hop,  ĐẶNG KHÁNH   VY ,1, 240.000 VNĐ ,196000,25000,Đã hủy
+LCQ1-5333,02-22-2025,Đà Nẵng,NT-DN-09,app long chau,LC03-DuocMyPham-Tuyp,  nguyễn   minh  DŨNG ,1,390.000đ,230000,25000,Hoàn thành
+LCQ1-5180, 2025-01-25 ,HCM,NT-HCM-03,LongChau.com,LC04-ThietBiYTe-Cai,  đặng   quốc  ĐẠT ,3,"620,000 VND",445000,18000,Hoàn thành
+LCQ1-5187,10/03/2025,HN,NT-HN-08,Nhà thuốc,LC01-ThuocKeDon-Hop,  NGUYỄN THỊ   SƠN ,1,"240,000 VND",196000,10000,Hoàn thành
+LCQ1-5086,18/02/2025,Đà Nẵng,NT-DN-03,LongChau.com,LC02-ThucPhamChucNang-Lo, Hoàng   THỊ  Phúc ,3,480.000 đ,290000,12000,hoàn thành
+LCQ1-5451, 2025-01-26 ,Hà Nội,NT-HN-05,Nhà thuốc,LC01-ThuocKeDon-Hop, Võ   VĂN  An ,2,240.000 đ,196000,5000,Đã hủy
+LCQ1-5163, 2025-03-24 ,Đà Nẵng,NT-DN-07,app long chau,LC01-ThuocKeDon-Hop,ĐINH  mai   vy  ,2,240000,196000,12000,hoàn thành
+LCQ1-5184,03-15-2025,HCM,NT-HCM-02,app long chau,LC04-ThietBiYTe-Cai,  VÕ THU   TRANG ,1,620.000đ,445000,18000,Hoàn thành
+LCQ1-5450,2025-03-11,HN,NT-HN-12,App Long Châu,LC02-ThucPhamChucNang-Lo, Phạm   HOÀNG  Ngân ,1, 480.000 VNĐ ,290000,40000,Hoàn thành
+LCQ1-5300, 17/03/2025 ,TP.HCM,NT-HCM-09,app long chau,LC04-ThietBiYTe-Cai,  ĐẶNG MAI   DŨNG ,2,620000,445000,12000,Đã hủy
+LCQ1-5363,2025-01-19,TP.HCM,NT-HCM-07,Website LongChau,LC01-ThuocKeDon-Hop, Võ   BẢO  Trang ,2,240000,196000,40000,Hoàn thành
+LCQ1-5056,2025-02-13,HN,NT-HN-03,Nhà thuốc,LC04-ThietBiYTe-Cai,  trịnh   văn  GIANG ,1,620.000đ,445000,15000,Hoàn thành
+LCQ1-5173, 17/02/2025 ,DN,NT-DN-05,Nhà thuốc,LC03-DuocMyPham-Tuyp, Phan   PHƯƠNG  Phúc ,1, 390.000 VNĐ ,230000,10000,hoàn thành
+LCQ1-5258,2025-03-16,HCM,NT-HCM-11,App Long Châu,LC02-ThucPhamChucNang-Lo,NGUYỄN  hải   kiệt  ,1,480.000 đ,290000,40000,Hoàn thành
+LCQ1-5101,2025-02-25,DN,NT-DN-10,nha thuoc,LC03-DuocMyPham-Tuyp,  LÝ KHÁNH   KIỆT ,2,390.000 đ,230000,5000,Hoàn thành
+LCQ1-5400,03-03-2025,TP.HCM,NT-HCM-12,App Long Châu,LC04-ThietBiYTe-Cai,  VŨ THỊ   KIỆT ,2,620.000 đ,445000,40000,hoàn thành
+LCQ1-5091,2025-01-19,TP.HCM,NT-HCM-08,Website LongChau,LC01-ThuocKeDon-Hop,  BÙI HẢI   TRANG ,2,240.000 đ,196000,12000,hoàn thành
+LCQ1-5491,27/02/2025,HN,NT-HN-04,nha thuoc,LC01-ThuocKeDon-Hop,  VŨ THANH   KHOA ,3,240.000 đ,196000,15000,hoàn thành
+LCQ1-5054, 09/01/2025 ,HCM,NT-HCM-01,App Long Châu,LC02-ThucPhamChucNang-Lo,TRẦN  bảo   linh  ,4,"480,000 VND",290000,12000,Đã hủy
+LCQ1-5295,01-05-2025,Hà Nội,NT-HN-01,Website LongChau,LC01-ThuocKeDon-Hop,  lý   hải  HÀ ,2,240.000 đ,196000,25000,Hoàn thành
+LCQ1-5324, 01/01/2025 ,Đà Nẵng,NT-DN-11,LongChau.com,LC04-ThietBiYTe-Cai,  phạm   đức  MAI ,3,620.000đ,445000,25000,hoàn thành
+LCQ1-5174,22/03/2025,Hà Nội,NT-HN-08,LongChau.com,LC02-ThucPhamChucNang-Lo, Trần   GIA  Long ,1,"480,000 VND",290000,18000,Hoàn thành
+LCQ1-5117, 23/02/2025 ,Hà Nội,NT-HN-10,App Long Châu,LC03-DuocMyPham-Tuyp,  đỗ   hoàng  THẢO ,1, 390.000 VNĐ ,230000,40000,Hoàn thành
+LCQ1-5036,07/01/2025,Hà Nội,NT-HN-05,nha thuoc,LC04-ThietBiYTe-Cai,  phạm   quốc  HƯNG ,1,620000,445000,5000,Hoàn thành
+LCQ1-5318,10/03/2025,DN,NT-DN-02,App Long Châu,LC02-ThucPhamChucNang-Lo,  NGUYỄN THỊ   QUÂN ,1,480.000đ,290000,18000,hoàn thành
+LCQ1-5314, 08/03/2025 ,HCM,NT-HCM-09,app long chau,LC02-ThucPhamChucNang-Lo,  phạm   thị  HƯNG ,1,480.000đ,290000,40000,da huy
+LCQ1-5465, 25/01/2025 ,Đà Nẵng,NT-DN-04,App Long Châu,LC03-DuocMyPham-Tuyp,NGÔ  hải   chi  ,1,390000,230000,12000,Đã hủy
+LCQ1-5013,06/01/2025,HCM,NT-HCM-11,LongChau.com,LC03-DuocMyPham-Tuyp,  đinh   văn  HUYỀN ,1, 390.000 VNĐ ,230000,18000,Hoàn thành
+LCQ1-5419, 21/02/2025 ,HCM,NT-HCM-03,app long chau,LC01-ThuocKeDon-Hop, Nguyễn   VĂN  Tùng ,2,240.000 đ,196000,25000,da huy
+LCQ1-5009,06/01/2025,Hà Nội,NT-HN-01,App Long Châu,LC03-DuocMyPham-Tuyp,  dương   phương  YẾN ,2,390.000 đ,230000,18000,Hoàn thành
+LCQ1-5406,01-01-2025,HCM,NT-HCM-09,app long chau,LC02-ThucPhamChucNang-Lo,  DƯƠNG GIA   LAN ,1, 480.000 VNĐ ,290000,18000,Hoàn thành
+LCQ1-5210, 24/03/2025 ,HN,NT-HN-07,App Long Châu,LC02-ThucPhamChucNang-Lo, Bùi   ĐỨC  Ngân ,1, 480.000 VNĐ ,290000,25000,hoàn thành
+LCQ1-5402,12/01/2025,Hà Nội,NT-HN-11,LongChau.com,LC02-ThucPhamChucNang-Lo,  LÝ PHƯƠNG   GIANG ,1,480.000đ,290000,18000,Hoàn thành
+LCQ1-5427, 2025-01-03 ,Hà Nội,NT-HN-10,Nhà thuốc,LC01-ThuocKeDon-Hop, Nguyễn   HOÀNG  Chi ,1,"240,000 VND",196000,5000,Đã hủy
+LCQ1-5047,2025-02-14,TP.HCM,NT-HCM-09,app long chau,LC01-ThuocKeDon-Hop, Trịnh   THU  Trang ,1, 240.000 VNĐ ,196000,12000,Đã hủy
+LCQ1-5139, 19/03/2025 ,DN,NT-DN-01,Nhà thuốc,LC01-ThuocKeDon-Hop,  phạm   hoàng  LONG ,4,240000,196000,5000,Hoàn thành
+LCQ1-5026,2025-01-07,HCM,NT-HCM-06,LongChau.com,LC02-ThucPhamChucNang-Lo,  BÙI THU   YẾN ,4,480.000đ,290000,18000,Đã hủy
+LCQ1-5123,2025-02-14,HN,NT-HN-09,app long chau,LC01-ThuocKeDon-Hop, Đinh   THANH  Bình ,3, 240.000 VNĐ ,196000,25000,hoàn thành
+LCQ1-5194, 2025-03-09 ,HCM,NT-HCM-02,LongChau.com,LC02-ThucPhamChucNang-Lo,  NGÔ PHƯƠNG   NGÂN ,1, 480.000 VNĐ ,290000,18000,Hoàn thành
+LCQ1-5484,2025-02-09,Đà Nẵng,NT-DN-09,App Long Châu,LC04-ThietBiYTe-Cai,HỒ  khánh   quân  ,2,"620,000 VND",445000,25000,Hoàn thành
+LCQ1-5251,12/03/2025,Đà Nẵng,NT-DN-03,app long chau,LC01-ThuocKeDon-Hop,  HỒ GIA   BÌNH ,1,240.000 đ,196000,40000,Hoàn thành
+LCQ1-5038,22/02/2025,Hà Nội,NT-HN-05,Website LongChau,LC02-ThucPhamChucNang-Lo,  NGÔ VĂN   TRANG ,1,480000,290000,18000,Hoàn thành
+LCQ1-5351, 03-02-2025 ,HCM,NT-HCM-06,App Long Châu,LC01-ThuocKeDon-Hop,  phạm   anh  VY ,1,"240,000 VND",196000,18000,Đã hủy
+LCQ1-5107, 2025-02-19 ,HN,NT-HN-02,App Long Châu,LC01-ThuocKeDon-Hop,  bùi   đức  KHOA ,1, 240.000 VNĐ ,196000,18000,Hoàn thành
+LCQ1-5109,2025-02-17,HCM,NT-HCM-04,Website LongChau,LC03-DuocMyPham-Tuyp,TRẦN  hải   khoa  ,1,390.000 đ,230000,12000,Hoàn thành
+LCQ1-5423, 2025-03-21 ,TP.HCM,NT-HCM-08,Website LongChau,LC01-ThuocKeDon-Hop,  DƯƠNG THANH   HƯNG ,1,"240,000 VND",196000,40000,hoàn thành
+LCQ1-5418,2025-02-04,HCM,NT-HCM-11,app long chau,LC02-ThucPhamChucNang-Lo,  hồ   tuấn  HUYỀN ,1, 480.000 VNĐ ,290000,18000,Hoàn thành
+LCQ1-5266,2025-01-19,HN,NT-HN-09,Website LongChau,LC02-ThucPhamChucNang-Lo,LÝ  hoàng   tùng  ,2,480.000 đ,290000,12000,Hoàn thành
+LCQ1-5486,2025-02-07,DN,NT-DN-08,LongChau.com,LC02-ThucPhamChucNang-Lo,  võ   thu  NGÂN ,1,480000,290000,40000,hoàn thành
+LCQ1-5488, 03-12-2025 ,Hà Nội,NT-HN-02,app long chau,LC04-ThietBiYTe-Cai,NGÔ  hải   dũng  ,2,620000,445000,12000,Hoàn thành
+LCQ1-5280,07/02/2025,Đà Nẵng,NT-DN-11,Website LongChau,LC04-ThietBiYTe-Cai,NGUYỄN  thu   huyền  ,2,620.000đ,445000,40000,Đã hủy
+LCQ1-5198,24/01/2025,Đà Nẵng,NT-DN-08,nha thuoc,LC02-ThucPhamChucNang-Lo,  bùi   văn  THẢO ,1, 480.000 VNĐ ,290000,10000,Hoàn thành
+LCQ1-5430,02-06-2025,DN,NT-DN-05,Website LongChau,LC02-ThucPhamChucNang-Lo,  hoàng   đức  TÙNG ,1, 480.000 VNĐ ,290000,18000,Đã hủy
+LCQ1-5219,2025-02-05,Hà Nội,NT-HN-11,nha thuoc,LC01-ThuocKeDon-Hop, Hồ   TUẤN  Hưng ,1,240000,196000,10000,hoàn thành
+LCQ1-5412,20/01/2025,Hà Nội,NT-HN-05,Website LongChau,LC04-ThietBiYTe-Cai,LÊ  mai   linh  ,2,620000,445000,12000,Đã hủy
+LCQ1-5342, 01-08-2025 ,HN,NT-HN-12,nha thuoc,LC02-ThucPhamChucNang-Lo, Trần   THỊ  Đạt ,2,"480,000 VND",290000,15000,Hoàn thành
+LCQ1-5033,01-19-2025,Đà Nẵng,NT-DN-05,app long chau,LC03-DuocMyPham-Tuyp,  HỒ BẢO   CHÂU ,1,390.000 đ,230000,18000,da huy
+LCQ1-5025,2025-02-06,Đà Nẵng,NT-DN-06,LongChau.com,LC03-DuocMyPham-Tuyp,  trần   hoàng  HÀ ,3,"390,000 VND",230000,25000,hoàn thành
+LCQ1-5116, 03-17-2025 ,HN,NT-HN-01,app long chau,LC04-ThietBiYTe-Cai,  BÙI BẢO   NAM ,1,620.000 đ,445000,40000,Hoàn thành
+LCQ1-5108, 09/02/2025 ,Hà Nội,NT-HN-05,Nhà thuốc,LC04-ThietBiYTe-Cai,NGUYỄN  đức   kiệt  ,2,620.000 đ,445000,10000,Hoàn thành
+LCQ1-5136,21/01/2025,Hà Nội,NT-HN-08,app long chau,LC04-ThietBiYTe-Cai,  VŨ BẢO   TÙNG ,3,620.000 đ,445000,25000,Hoàn thành
+LCQ1-5254,2025-02-27,TP.HCM,NT-HCM-05,Nhà thuốc,LC02-ThucPhamChucNang-Lo, Lý   KHÁNH  Yến ,2,480.000 đ,290000,5000,Hoàn thành
+LCQ1-5172,2025-01-26,TP.HCM,NT-HCM-08,Website LongChau,LC04-ThietBiYTe-Cai,  nguyễn   tuấn  HUYỀN ,2,620000,445000,40000,Hoàn thành
+LCQ1-5411,24/01/2025,Đà Nẵng,NT-DN-01,app long chau,LC01-ThuocKeDon-Hop,LÝ  ngọc   phúc  ,1, 240.000 VNĐ ,196000,12000,Hoàn thành
+LCQ1-5354,2025-02-05,Hà Nội,NT-HN-06,LongChau.com,LC02-ThucPhamChucNang-Lo,PHAN  thanh   bình  ,1,480000,290000,25000,hoàn thành
+LCQ1-5467, 24/02/2025 ,HCM,NT-HCM-04,App Long Châu,LC01-ThuocKeDon-Hop,  PHAN HOÀNG   KIỆT ,1,"240,000 VND",196000,40000,Hoàn thành
+LCQ1-5414,02-27-2025,HN,NT-HN-07,nha thuoc,LC02-ThucPhamChucNang-Lo,  đỗ   mai  HÀ ,2,480.000 đ,290000,15000,Hoàn thành
+LCQ1-5167,10/02/2025,HCM,NT-HCM-07,nha thuoc,LC01-ThuocKeDon-Hop, Trần   ANH  Mai ,2,240.000đ,196000,10000,Hoàn thành
+LCQ1-5175,03-17-2025,Đà Nẵng,NT-DN-06,app long chau,LC01-ThuocKeDon-Hop,PHẠM  gia   ngân  ,2,"240,000 VND",196000,25000,hoàn thành
+LCQ1-5252,02-03-2025,Đà Nẵng,NT-DN-11,Website LongChau,LC04-ThietBiYTe-Cai,  NGUYỄN KHÁNH   TUẤN ,1,620.000đ,445000,40000,Hoàn thành
+LCQ1-5392, 2025-01-19 ,HN,NT-HN-06,Website LongChau,LC04-ThietBiYTe-Cai, Lý   MAI  Mai ,3,620.000đ,445000,18000,Hoàn thành
+LCQ1-5132, 03-17-2025 ,TP.HCM,NT-HCM-02,App Long Châu,LC04-ThietBiYTe-Cai, Vũ   ANH  Hưng ,2, 620.000 VNĐ ,445000,12000,Hoàn thành
+LCQ1-5066, 2025-03-27 ,HCM,NT-HCM-01,app long chau,LC02-ThucPhamChucNang-Lo,  DƯƠNG THỊ   YẾN ,1,480.000đ,290000,12000,Hoàn thành
+LCQ1-5210, 24/03/2025 ,HN,NT-HN-07,App Long Châu,LC02-ThucPhamChucNang-Lo, Bùi   ĐỨC  Ngân ,1, 480.000 VNĐ ,290000,25000,hoàn thành
+LCQ1-5374, 2025-02-09 ,DN,NT-DN-11,LongChau.com,LC02-ThucPhamChucNang-Lo,TRẦN  bảo   ngân  ,2,480.000đ,290000,40000,Hoàn thành
+LCQ1-5114,03-25-2025,HN,NT-HN-11,Website LongChau,LC02-ThucPhamChucNang-Lo,VÕ  anh   huyền  ,2,480.000đ,290000,12000,hoàn thành
+LCQ1-5325,01-23-2025,HCM,NT-HCM-07,LongChau.com,LC03-DuocMyPham-Tuyp,LÊ  mai   an  ,1,390.000 đ,230000,12000,Hoàn thành
+LCQ1-5336,2025-01-05,TP.HCM,NT-HCM-10,app long chau,LC04-ThietBiYTe-Cai,  hoàng   phương  LAN ,1, 620.000 VNĐ ,445000,18000,Hoàn thành
+LCQ1-5213,2025-01-08,HN,NT-HN-02,LongChau.com,LC03-DuocMyPham-Tuyp,VŨ  văn   chi  ,1,390000,230000,18000,Hoàn thành
+LCQ1-5324, 01/01/2025 ,Đà Nẵng,NT-DN-11,LongChau.com,LC04-ThietBiYTe-Cai,  phạm   đức  MAI ,3,620.000đ,445000,25000,hoàn thành
+LCQ1-5362, 03-25-2025 ,DN,NT-DN-01,App Long Châu,LC02-ThucPhamChucNang-Lo,  TRẦN TUẤN   YẾN ,2, 480.000 VNĐ ,290000,12000,Hoàn thành
+LCQ1-5061,03-19-2025,DN,NT-DN-09,App Long Châu,LC03-DuocMyPham-Tuyp,  hoàng   đức  TUẤN ,1,390.000đ,230000,40000,Hoàn thành
+LCQ1-5195, 11/02/2025 ,HN,NT-HN-12,nha thuoc,LC01-ThuocKeDon-Hop,NGÔ  tuấn   lan  ,1,240000,196000,15000,Hoàn thành
+LCQ1-5409,03-05-2025,DN,NT-DN-07,nha thuoc,LC03-DuocMyPham-Tuyp,  trịnh   quốc  KIỆT ,1,390.000đ,230000,10000,hoàn thành
+LCQ1-5076,03-24-2025,HN,NT-HN-11,Website LongChau,LC04-ThietBiYTe-Cai,  PHAN NGỌC   QUÂN ,1,"620,000 VND",445000,18000,Hoàn thành
+LCQ1-5490,2025-02-28,Hà Nội,NT-HN-10,LongChau.com,LC02-ThucPhamChucNang-Lo,ĐINH  văn   đạt  ,1, 480.000 VNĐ ,290000,40000,Hoàn thành
+LCQ1-5185,01-14-2025,Đà Nẵng,NT-DN-04,app long chau,LC03-DuocMyPham-Tuyp,  LÝ MAI   DŨNG ,1,390.000đ,230000,12000,Hoàn thành
+LCQ1-5078,03-08-2025,Đà Nẵng,NT-DN-06,App Long Châu,LC02-ThucPhamChucNang-Lo, Lý   QUỐC  Phúc ,3,480.000đ,290000,18000,Đã hủy
+LCQ1-5006,23/03/2025,TP.HCM,NT-HCM-11,App Long Châu,LC02-ThucPhamChucNang-Lo, Phạm   PHƯƠNG  Bình ,1,480000,290000,18000,hoàn thành
+LCQ1-5063,02-18-2025,HN,NT-HN-02,App Long Châu,LC01-ThuocKeDon-Hop,  TRẦN NGỌC   GIANG ,2,"240,000 VND",196000,18000,hoàn thành
+LCQ1-5093,02-08-2025,TP.HCM,NT-HCM-12,nha thuoc,LC03-DuocMyPham-Tuyp,  võ   hải  QUÂN ,1,390000,230000,15000,Hoàn thành
+LCQ1-5322,03-21-2025,Hà Nội,NT-HN-04,Nhà thuốc,LC02-ThucPhamChucNang-Lo,  phạm   hoàng  KIỆT ,1, 480.000 VNĐ ,290000,5000,Hoàn thành
+LCQ1-5215, 03-02-2025 ,Hà Nội,NT-HN-05,App Long Châu,LC01-ThuocKeDon-Hop,  phạm   tuấn  AN ,,240.000 đ,196000,18000,hoàn thành
+LCQ1-5346,2025-01-07,Hà Nội,NT-HN-06,Website LongChau,LC02-ThucPhamChucNang-Lo,  NGÔ THU   MAI ,1,480.000đ,290000,12000,Hoàn thành
+LCQ1-5263, 01-20-2025 ,HCM,NT-HCM-08,Website LongChau,LC01-ThuocKeDon-Hop,HỒ  hải   dũng  ,2,"240,000 VND",196000,12000,Đã hủy
+LCQ1-5075,03-28-2025,HCM,NT-HCM-04,nha thuoc,LC01-ThuocKeDon-Hop,LÊ  tuấn   hà  ,1,240.000 đ,196000,10000,hoàn thành
+LCQ1-5276,2025-03-28,HN,NT-HN-03,App Long Châu,LC04-ThietBiYTe-Cai,  PHẠM ĐỨC   CHI ,2, 620.000 VNĐ ,445000,40000,Hoàn thành
+LCQ1-5317, 2025-01-12 ,HCM,NT-HCM-01,LongChau.com,LC03-DuocMyPham-Tuyp,  phạm   tuấn  HƯNG ,1, 390.000 VNĐ ,230000,25000,Hoàn thành
+LCQ1-5434, 2025-02-11 ,Đà Nẵng,NT-DN-09,LongChau.com,LC02-ThucPhamChucNang-Lo, Lê   ĐỨC  Ngân ,4,480.000đ,290000,25000,Hoàn thành
+LCQ1-5041,03-28-2025,TP.HCM,NT-HCM-09,app long chau,LC03-DuocMyPham-Tuyp, Võ   HẢI  An ,3,390.000 đ,230000,40000,da huy
+LCQ1-5082,2025-02-12,Hà Nội,NT-HN-10,LongChau.com,LC02-ThucPhamChucNang-Lo,  DƯƠNG THU   TRANG ,2,"480,000 VND",290000,12000,Hoàn thành
+LCQ1-5084,16/03/2025,Đà Nẵng,NT-DN-10,App Long Châu,LC04-ThietBiYTe-Cai,  ĐẶNG ANH   HƯNG ,1,"620,000 VND",445000,12000,Hoàn thành
+LCQ1-5058,10/03/2025,HN,NT-HN-07,App Long Châu,LC02-ThucPhamChucNang-Lo,ĐỖ  minh   trang  ,2,"480,000 VND",290000,40000,Hoàn thành
+LCQ1-5016,18/01/2025,Đà Nẵng,NT-DN-09,Nhà thuốc,LC04-ThietBiYTe-Cai, Phạm   THU  Giang ,2,"620,000 VND",445000,15000,Hoàn thành
+LCQ1-5273, 01-01-2025 ,HCM,NT-HCM-01,Nhà thuốc,LC03-DuocMyPham-Tuyp,  DƯƠNG THU   MAI ,1,390.000 đ,230000,15000,Hoàn thành
+LCQ1-5270,2025-02-06,HCM,NT-HCM-10,LongChau.com,LC02-ThucPhamChucNang-Lo, Lê   NGỌC  Nam ,1,480.000 đ,290000,25000,Hoàn thành
+LCQ1-5296,10/01/2025,HN,NT-HN-01,Nhà thuốc,LC04-ThietBiYTe-Cai,LÊ  mai   hưng  ,1,"620,000 VND",445000,10000,Hoàn thành
+LCQ1-5161,03/03/2025,DN,NT-DN-03,Website LongChau,LC03-DuocMyPham-Tuyp,HỒ  thị   tùng  ,1,390.000 đ,230000,25000,Hoàn thành
+LCQ1-5189, 2025-02-20 ,HCM,NT-HCM-08,App Long Châu,LC03-DuocMyPham-Tuyp,  ĐINH QUỐC   DŨNG ,2,390000,230000,18000,hoàn thành
+LCQ1-5088, 2025-03-01 ,Hà Nội,NT-HN-07,nha thuoc,LC04-ThietBiYTe-Cai, Vũ   KHÁNH  Long ,2, 620.000 VNĐ ,445000,15000,Hoàn thành
+LCQ1-5365,10/03/2025,Đà Nẵng,NT-DN-07,App Long Châu,LC03-DuocMyPham-Tuyp,  DƯƠNG TUẤN   TUẤN ,1, 390.000 VNĐ ,230000,12000,Hoàn thành
+LCQ1-5474,01/01/2025,DN,NT-DN-05,LongChau.com,LC02-ThucPhamChucNang-Lo,TRỊNH  quốc   vy  ,2,480.000đ,290000,25000,Hoàn thành
+LCQ1-5286,15/01/2025,DN,NT-DN-07,app long chau,LC02-ThucPhamChucNang-Lo, Nguyễn   NGỌC  Sơn ,1,"480,000 VND",290000,40000,Hoàn thành
+LCQ1-5214,2025-02-27,HN,NT-HN-06,nha thuoc,LC02-ThucPhamChucNang-Lo,  ĐỖ VĂN   SƠN ,2,"480,000 VND",290000,5000,Hoàn thành
+LCQ1-5438,08/01/2025,DN,NT-DN-08,Website LongChau,LC02-ThucPhamChucNang-Lo, Trần   ĐỨC  Thảo ,4,"480,000 VND",290000,25000,Hoàn thành
+LCQ1-5148,11/01/2025,TP.HCM,NT-HCM-08,app long chau,LC04-ThietBiYTe-Cai,  HOÀNG MAI   LINH ,1,"620,000 VND",445000,18000,Hoàn thành
+LCQ1-5105,2025-01-09,TP.HCM,NT-HCM-06,Website LongChau,LC03-DuocMyPham-Tuyp,  PHẠM ĐỨC   BÌNH ,1,390000,230000,12000,Đã hủy
+LCQ1-5323,02-09-2025,Đà Nẵng,NT-DN-09,nha thuoc,LC01-ThuocKeDon-Hop,  hồ   khánh  KHOA ,2, 240.000 VNĐ ,196000,5000,Hoàn thành
+LCQ1-5487,01-17-2025,TP.HCM,NT-HCM-09,LongChau.com,LC01-ThuocKeDon-Hop,  trần   khánh  CHÂU ,4, 240.000 VNĐ ,196000,40000,Hoàn thành
+LCQ1-5466, 02-08-2025 ,TP.HCM,NT-HCM-12,nha thuoc,LC02-ThucPhamChucNang-Lo,HỒ  thị   vy  ,3, 480.000 VNĐ ,290000,15000,Hoàn thành
+LCQ1-5239, 2025-01-23 ,HCM,NT-HCM-03,App Long Châu,LC01-ThuocKeDon-Hop, Đặng   HẢI  Ngân ,1,240000,196000,18000,hoàn thành
+LCQ1-5083, 07/03/2025 ,DN,NT-DN-05,app long chau,LC01-ThuocKeDon-Hop,  phạm   phương  BÌNH ,1,240.000 đ,196000,12000,Hoàn thành
+LCQ1-5298,2025-01-01,Đà Nẵng,NT-DN-03,LongChau.com,LC02-ThucPhamChucNang-Lo,  đặng   minh  THẢO ,2, 480.000 VNĐ ,290000,40000,Hoàn thành
+LCQ1-5206, 14/01/2025 ,Hà Nội,NT-HN-11,nha thuoc,LC02-ThucPhamChucNang-Lo,  LÊ BẢO   KIỆT ,1,480.000đ,290000,15000,Hoàn thành
+LCQ1-5394,03/03/2025,TP.HCM,NT-HCM-07,Nhà thuốc,LC02-ThucPhamChucNang-Lo,VŨ  đức   dũng  ,2, 480.000 VNĐ ,290000,15000,hoàn thành
+LCQ1-5361,2025-02-14,HCM,NT-HCM-09,nha thuoc,LC03-DuocMyPham-Tuyp, Lê   MAI  Khoa ,1, 390.000 VNĐ ,230000,5000,Hoàn thành
+LCQ1-5191,03-09-2025,HN,NT-HN-10,App Long Châu,LC01-ThuocKeDon-Hop,  HỒ HẢI   LONG ,4,240.000 đ,196000,40000,Hoàn thành
+LCQ1-5399,2025-01-15,HN,NT-HN-06,App Long Châu,LC01-ThuocKeDon-Hop,  phan   minh  DŨNG ,3,240.000đ,196000,18000,Hoàn thành
+LCQ1-5168,18/03/2025,Hà Nội,NT-HN-01,app long chau,LC04-ThietBiYTe-Cai,  trịnh   hải  HUYỀN ,1,620.000 đ,445000,18000,Đã hủy
+LCQ1-5102,14/03/2025,Đà Nẵng,NT-DN-03,nha thuoc,LC02-ThucPhamChucNang-Lo,ĐỖ  phương   châu  ,1,480.000đ,290000,10000,Đã hủy
+LCQ1-5112,2025-03-10,HCM,NT-HCM-10,Nhà thuốc,LC04-ThietBiYTe-Cai,  đặng   minh  YẾN ,2,"620,000 VND",445000,5000,Hoàn thành
+LCQ1-5468,2025-03-11,HCM,NT-HCM-12,App Long Châu,LC04-ThietBiYTe-Cai,  TRỊNH THANH   AN ,1,620000,445000,12000,Hoàn thành
+LCQ1-5110,26/02/2025,TP.HCM,NT-HCM-09,App Long Châu,LC02-ThucPhamChucNang-Lo,  đinh   mai  TRANG ,1,480.000đ,290000,25000,Hoàn thành
+LCQ1-5278,09/02/2025,DN,NT-DN-06,Website LongChau,LC02-ThucPhamChucNang-Lo,  LÊ NGỌC   NAM ,3, 480.000 VNĐ ,290000,25000,Hoàn thành
+LCQ1-5297,2025-02-03,HCM,NT-HCM-10,nha thuoc,LC03-DuocMyPham-Tuyp,TRỊNH  khánh   vy  ,2,390.000 đ,230000,10000,Hoàn thành
+LCQ1-5023, 04/01/2025 ,Hà Nội,NT-HN-09,App Long Châu,LC01-ThuocKeDon-Hop,  lê   thị  VY ,1,240000,196000,18000,da huy
+LCQ1-5199,17/03/2025,DN,NT-DN-09,app long chau,LC01-ThuocKeDon-Hop,  TRỊNH BẢO   HƯNG ,1, 240.000 VNĐ ,196000,12000,Hoàn thành
+LCQ1-5398,2025-02-09,HCM,NT-HCM-04,nha thuoc,LC02-ThucPhamChucNang-Lo, Hoàng   VĂN  Lan ,4, 480.000 VNĐ ,290000,5000,Hoàn thành
+LCQ1-5420,2025-01-22,HCM,NT-HCM-06,app long chau,LC04-ThietBiYTe-Cai,  TRẦN PHƯƠNG   SƠN ,1,620000,445000,25000,Hoàn thành
+LCQ1-5211,2025-01-07,HN,NT-HN-01,app long chau,LC01-ThuocKeDon-Hop,  hoàng   thị  QUÂN ,2,240.000đ,196000,12000,Hoàn thành
+LCQ1-5326,2025-03-26,HCM,NT-HCM-07,App Long Châu,LC02-ThucPhamChucNang-Lo,  đỗ   hoàng  QUÂN ,2,480.000đ,290000,18000,Hoàn thành
+LCQ1-5200,03-28-2025,TP.HCM,NT-HCM-02,App Long Châu,LC04-ThietBiYTe-Cai, Lê   ĐỨC  Giang ,2,620.000đ,445000,40000,da huy
+LCQ1-5344,2025-02-01,TP.HCM,NT-HCM-12,Nhà thuốc,LC04-ThietBiYTe-Cai,  trần   phương  VY ,2,"620,000 VND",445000,15000,Hoàn thành
+LCQ1-5131,01-22-2025,HN,NT-HN-08,app long chau,LC01-ThuocKeDon-Hop,  đinh   gia  CHÂU ,1,240000,196000,18000,Hoàn thành
+LCQ1-5171, 2025-01-03 ,TP.HCM,NT-HCM-02,Nhà thuốc,LC01-ThuocKeDon-Hop, Hồ   THANH  Bình ,1,240000,196000,15000,hoàn thành
+LCQ1-5212,2025-02-01,Hà Nội,NT-HN-12,Website LongChau,LC04-ThietBiYTe-Cai,  TRỊNH HẢI   ĐẠT ,3, 620.000 VNĐ ,445000,25000,Hoàn thành
+LCQ1-5334,2025-03-03,HN,NT-HN-11,app long chau,LC02-ThucPhamChucNang-Lo,  lý   văn  AN ,2,480000,290000,40000,Hoàn thành
+LCQ1-5020,03-12-2025,DN,NT-DN-04,App Long Châu,LC04-ThietBiYTe-Cai, Nguyễn   ĐỨC  Kiệt ,3,620.000đ,445000,18000,Hoàn thành
+LCQ1-5313,2025-02-04,HN,NT-HN-02,Nhà thuốc,LC03-DuocMyPham-Tuyp,TRỊNH  hải   vy  ,1,"390,000 VND",230000,15000,da huy
+LCQ1-5493, 19/03/2025 ,Đà Nẵng,NT-DN-08,app long chau,LC03-DuocMyPham-Tuyp, Trịnh   BẢO  Vy ,1,"390,000 VND",230000,25000,Hoàn thành
+LCQ1-5415,2025-03-03,Hà Nội,NT-HN-01,App Long Châu,LC01-ThuocKeDon-Hop,BÙI  văn   huyền  ,,"240,000 VND",196000,25000,hoàn thành
+LCQ1-5172,2025-01-26,TP.HCM,NT-HCM-08,Website LongChau,LC04-ThietBiYTe-Cai,  nguyễn   tuấn  HUYỀN ,2,620000,445000,40000,Hoàn thành
+LCQ1-5242,28/02/2025,DN,NT-DN-03,LongChau.com,LC02-ThucPhamChucNang-Lo, Lê   THU  Quân ,2,480.000đ,290000,18000,da huy
+LCQ1-5134,11/02/2025,Đà Nẵng,NT-DN-08,LongChau.com,LC02-ThucPhamChucNang-Lo,ĐINH  thị   dũng  ,3,480000,290000,18000,Hoàn thành
+LCQ1-5355,03-18-2025,Hà Nội,NT-HN-12,nha thuoc,LC01-ThuocKeDon-Hop,  đỗ   đức  LAN ,1, 240.000 VNĐ ,196000,15000,hoàn thành
+LCQ1-5400,03-03-2025,TP.HCM,NT-HCM-12,App Long Châu,LC04-ThietBiYTe-Cai,  VŨ THỊ   KIỆT ,2,620.000 đ,445000,40000,hoàn thành
+LCQ1-5436,03-08-2025,HCM,NT-HCM-12,app long chau,LC04-ThietBiYTe-Cai,  vũ   thị  TUẤN ,1,620.000 đ,445000,18000,Hoàn thành
+LCQ1-5378,03-14-2025,TP.HCM,NT-HCM-10,nha thuoc,LC02-ThucPhamChucNang-Lo,  BÙI TUẤN   TRANG ,1,480.000 đ,290000,10000,Hoàn thành
+LCQ1-5077,27/01/2025,TP.HCM,NT-HCM-09,App Long Châu,LC03-DuocMyPham-Tuyp,  bùi   khánh  MAI ,2, 390.000 VNĐ ,230000,12000,Hoàn thành
+LCQ1-5135,02-26-2025,HCM,NT-HCM-12,Nhà thuốc,LC01-ThuocKeDon-Hop,  hồ   hoàng  TRANG ,1,240000,196000,15000,Đã hủy
+LCQ1-5154,01-27-2025,HN,NT-HN-02,App Long Châu,LC02-ThucPhamChucNang-Lo,LÊ  mai   đạt  ,1,"480,000 VND",290000,25000,Hoàn thành
+LCQ1-5220,03-08-2025,DN,NT-DN-03,App Long Châu,LC04-ThietBiYTe-Cai,  hồ   mai  HUYỀN ,1,620.000 đ,445000,18000,Hoàn thành
+LCQ1-5224,12/01/2025,HCM,NT-HCM-09,app long chau,LC04-ThietBiYTe-Cai,ĐINH  hải   bình  ,1, 620.000 VNĐ ,445000,40000,hoàn thành
+LCQ1-5305,02-26-2025,DN,NT-DN-02,Website LongChau,LC03-DuocMyPham-Tuyp, Ngô   THU  Đạt ,2,"390,000 VND",230000,12000,Hoàn thành
+LCQ1-5241,2025-01-26,Đà Nẵng,NT-DN-09,nha thuoc,LC03-DuocMyPham-Tuyp,  ngô   anh  GIANG ,1,"390,000 VND",230000,10000,Hoàn thành
+LCQ1-5388, 07/01/2025 ,HN,NT-HN-01,Nhà thuốc,LC04-ThietBiYTe-Cai,  trần   tuấn  BÌNH ,2,620.000đ,445000,10000,Hoàn thành
+LCQ1-5146, 2025-03-06 ,HN,NT-HN-04,App Long Châu,LC02-ThucPhamChucNang-Lo, Trần   HẢI  Nam ,1, 480.000 VNĐ ,290000,12000,Hoàn thành
+LCQ1-5035, 01-27-2025 ,HCM,NT-HCM-03,nha thuoc,LC01-ThuocKeDon-Hop, Đặng   THỊ  Phúc ,3,240.000 đ,196000,5000,Hoàn thành
+LCQ1-5223,2025-01-21,HCM,NT-HCM-01,nha thuoc,LC01-ThuocKeDon-Hop,  vũ   thanh  HƯNG ,1,240000,196000,15000,Hoàn thành
+LCQ1-5004,02-13-2025,Hà Nội,NT-HN-12,App Long Châu,LC04-ThietBiYTe-Cai,  hoàng   hoàng  HƯNG ,1,620.000 đ,445000,40000,hoàn thành
+LCQ1-5331,2025-03-16,Hà Nội,NT-HN-09,App Long Châu,LC01-ThuocKeDon-Hop,  lê   thanh  GIANG ,1,240.000 đ,196000,40000,Hoàn thành
+LCQ1-5469,03-02-2025,TP.HCM,NT-HCM-11,nha thuoc,LC03-DuocMyPham-Tuyp,  trịnh   tuấn  HÀ ,1, 390.000 VNĐ ,230000,15000,Hoàn thành
+LCQ1-5248,18/03/2025,Đà Nẵng,NT-DN-03,App Long Châu,LC04-ThietBiYTe-Cai,ĐINH  minh   nam  ,2, 620.000 VNĐ ,445000,25000,Đã hủy
+LCQ1-5379,2025-03-18,Đà Nẵng,NT-DN-01,app long chau,LC01-ThuocKeDon-Hop,  BÙI QUỐC   AN ,2, 240.000 VNĐ ,196000,12000,Hoàn thành
+LCQ1-5274,2025-03-08,HN,NT-HN-01,LongChau.com,LC02-ThucPhamChucNang-Lo, Hồ   MAI  Giang ,1,"480,000 VND",290000,12000,Đã hủy
+LCQ1-5157,02-02-2025,Hà Nội,NT-HN-02,App Long Châu,LC03-DuocMyPham-Tuyp,  phạm   gia  TUẤN ,1,390.000 đ,230000,40000,hoàn thành
+LCQ1-5207,2025-02-28,Hà Nội,NT-HN-10,app long chau,LC01-ThuocKeDon-Hop,  ngô   thanh  SƠN ,3,"240,000 VND",196000,12000,Hoàn thành
+LCQ1-5015,12/03/2025,Hà Nội,NT-HN-07,nha thuoc,LC01-ThuocKeDon-Hop,  võ   anh  NGÂN ,, 240.000 VNĐ ,196000,10000,Hoàn thành
+LCQ1-5375,02-03-2025,HCM,NT-HCM-12,app long chau,LC01-ThuocKeDon-Hop,  NGUYỄN TUẤN   KHOA ,3,"240,000 VND",196000,18000,Hoàn thành
+LCQ1-5029,01-11-2025,Hà Nội,NT-HN-04,App Long Châu,LC03-DuocMyPham-Tuyp, Đỗ   ANH  Dũng ,0, 390.000 VNĐ ,230000,18000,Hoàn thành
+LCQ1-5218,2025-03-20,HCM,NT-HCM-07,LongChau.com,LC02-ThucPhamChucNang-Lo,BÙI  văn   giang  ,1,480.000đ,290000,25000,Hoàn thành
+LCQ1-5240,23/03/2025,TP.HCM,NT-HCM-04,App Long Châu,LC04-ThietBiYTe-Cai,  TRỊNH BẢO   CHI ,2, 620.000 VNĐ ,445000,18000,Hoàn thành
+LCQ1-5182,01-09-2025,Hà Nội,NT-HN-05,app long chau,LC02-ThucPhamChucNang-Lo,  đinh   anh  THẢO ,1,480.000 đ,290000,18000,da huy
+LCQ1-5005,08/01/2025,Đà Nẵng,NT-DN-04,Nhà thuốc,LC03-DuocMyPham-Tuyp,  NGUYỄN THANH   NAM ,4,390000,230000,15000,Hoàn thành
+LCQ1-5208,02/02/2025,DN,NT-DN-08,LongChau.com,LC04-ThietBiYTe-Cai, Phan   VĂN  An ,1,620.000 đ,445000,18000,Hoàn thành
+LCQ1-5364,2025-02-22,Hà Nội,NT-HN-04,Website LongChau,LC04-ThietBiYTe-Cai, Vũ   THỊ  Dũng ,1,620000,445000,40000,hoàn thành
+LCQ1-5193,03/01/2025,HCM,NT-HCM-12,App Long Châu,LC03-DuocMyPham-Tuyp,  BÙI THỊ   YẾN ,2,390.000 đ,230000,40000,hoàn thành
+LCQ1-5133,02-07-2025,HCM,NT-HCM-12,App Long Châu,LC03-DuocMyPham-Tuyp,  DƯƠNG QUỐC   HƯNG ,2,390000,230000,40000,da huy
+LCQ1-5151,03-22-2025,DN,NT-DN-06,App Long Châu,LC01-ThuocKeDon-Hop,LÝ  gia   ngân  ,1,240.000đ,196000,18000,Hoàn thành
+LCQ1-5095,22/03/2025,TP.HCM,NT-HCM-09,App Long Châu,LC01-ThuocKeDon-Hop, Phạm   ANH  Bình ,1,240.000 đ,196000,18000,Hoàn thành
+LCQ1-5147,2025-01-10,TP.HCM,NT-HCM-11,nha thuoc,LC01-ThuocKeDon-Hop,ĐINH  hải   quân  ,1,240.000đ,196000,10000,Hoàn thành
+LCQ1-5285,02-23-2025,HN,NT-HN-08,app long chau,LC03-DuocMyPham-Tuyp,VŨ  ngọc   ngân  ,3, 390.000 VNĐ ,230000,18000,Hoàn thành
+LCQ1-5352,2025-03-16,Đà Nẵng,NT-DN-07,Website LongChau,LC04-ThietBiYTe-Cai,  phạm   hải  HƯNG ,1,620000,445000,18000,Đã hủy
+LCQ1-5445,01-05-2025,DN,NT-DN-06,Website LongChau,LC03-DuocMyPham-Tuyp, Nguyễn   NGỌC  Nam ,1,390.000đ,230000,40000,Hoàn thành
+LCQ1-5160,09/02/2025,Hà Nội,NT-HN-05,nha thuoc,LC04-ThietBiYTe-Cai,PHẠM  anh   hưng  ,1,620.000đ,445000,5000,hoàn thành
+LCQ1-5142,02/03/2025,HCM,NT-HCM-07,LongChau.com,LC02-ThucPhamChucNang-Lo,  dương   hải  MAI ,2,"480,000 VND",290000,25000,Hoàn thành
+LCQ1-5248,18/03/2025,Đà Nẵng,NT-DN-03,App Long Châu,LC04-ThietBiYTe-Cai,ĐINH  minh   nam  ,2, 620.000 VNĐ ,445000,25000,Đã hủy
+LCQ1-5253, 2025-02-05 ,Hà Nội,NT-HN-07,Website LongChau,LC03-DuocMyPham-Tuyp,  ĐỖ PHƯƠNG   NGÂN ,1,390.000đ,230000,40000,hoàn thành
+LCQ1-5385, 21/03/2025 ,TP.HCM,NT-HCM-05,App Long Châu,LC03-DuocMyPham-Tuyp,  VÕ ANH   TUẤN ,1,390.000 đ,230000,25000,hoàn thành
+LCQ1-5387, 02-10-2025 ,TP.HCM,NT-HCM-05,LongChau.com,LC01-ThuocKeDon-Hop,  ngô   văn  SƠN ,3, 240.000 VNĐ ,196000,40000,Hoàn thành
+LCQ1-5426, 2025-01-27 ,Hà Nội,NT-HN-04,App Long Châu,LC02-ThucPhamChucNang-Lo, Trần   THU  Quân ,1,480.000 đ,290000,18000,da huy
+LCQ1-5065,2025-03-26,Đà Nẵng,NT-DN-01,app long chau,LC03-DuocMyPham-Tuyp,  hồ   ngọc  HƯNG ,4,390.000 đ,230000,12000,Hoàn thành
+LCQ1-5044,2025-03-10,DN,NT-DN-10,Website LongChau,LC04-ThietBiYTe-Cai, Lê   QUỐC  Thảo ,2,620.000đ,445000,12000,Hoàn thành
+LCQ1-5196,2025-02-19,HCM,NT-HCM-09,app long chau,LC04-ThietBiYTe-Cai,  lý   anh  THẢO ,2,"620,000 VND",445000,25000,Hoàn thành
+LCQ1-5340, 07/03/2025 ,TP.HCM,NT-HCM-08,nha thuoc,LC04-ThietBiYTe-Cai,PHẠM  thanh   long  ,1, 620.000 VNĐ ,445000,10000,Đã hủy
+LCQ1-5003,2025-01-25,HN,NT-HN-12,Website LongChau,LC01-ThuocKeDon-Hop,VŨ  thu   lan  ,2,240000,196000,12000,hoàn thành
+LCQ1-5089,2025-03-17,TP.HCM,NT-HCM-03,App Long Châu,LC03-DuocMyPham-Tuyp,  NGUYỄN GIA   HƯNG ,2,390.000 đ,230000,18000,Hoàn thành
+LCQ1-5028, 2025-02-23 ,HN,NT-HN-08,app long chau,LC04-ThietBiYTe-Cai,TRẦN  hoàng   lan  ,4,620.000đ,445000,18000,hoàn thành
+LCQ1-5046,03-04-2025,Đà Nẵng,NT-DN-04,nha thuoc,LC02-ThucPhamChucNang-Lo,  NGÔ ĐỨC   LONG ,2, 480.000 VNĐ ,290000,10000,hoàn thành
+LCQ1-5435,02-20-2025,Hà Nội,NT-HN-07,app long chau,LC01-ThuocKeDon-Hop,TRẦN  phương   hưng  ,2,240.000đ,196000,12000,Hoàn thành
+LCQ1-5275,2025-01-13,HN,NT-HN-05,LongChau.com,LC01-ThuocKeDon-Hop, Nguyễn   HOÀNG  Mai ,3,"240,000 VND",196000,40000,Hoàn thành
+LCQ1-5165,19/01/2025,HN,NT-HN-07,LongChau.com,LC03-DuocMyPham-Tuyp,ĐỖ  minh   kiệt  ,1, 390.000 VNĐ ,230000,12000,Hoàn thành

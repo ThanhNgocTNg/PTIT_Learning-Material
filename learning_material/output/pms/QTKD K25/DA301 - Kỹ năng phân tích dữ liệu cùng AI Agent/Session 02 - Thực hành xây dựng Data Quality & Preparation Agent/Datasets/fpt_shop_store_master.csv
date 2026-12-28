@@ -1,0 +1,31 @@
+Store_ID,Store_Name,Region,Province,Manager,Store_Tier,Open_Date,Status
+FPT_001,FPT Shop Ha Noi 1,Mien Bac,Ha Noi,Nguyen Van B,Flagship,2018-03-07,Active
+FPT_002,FPT Shop Nghe An 2,Mien Trung,Nghe An,Nguyen Van C,Flagship,2018-05-11,Active
+FPT_003,FPT Shop Binh Duong 3,Mien Nam,Binh Duong,Nguyen Van D,Flagship,2018-07-15,Active
+FPT_004,FPT Shop Dak Lak 4,Tay Nguyen,Dak Lak,Nguyen Van E,Mini,2018-09-18,Active
+FPT_005,FPT Shop Ca Mau 5,Mien Tay,Ca Mau,Nguyen Van F,Flagship,2018-11-22,Active
+FPT_006,FPT Shop Thai Nguyen 6,Mien Bac,Thai Nguyen,Nguyen Van G,Standard,2019-01-26,Active
+FPT_007,FPT Shop Da Nang 7,Mien Trung,Da Nang,Nguyen Van H,Flagship,2019-04-01,Active
+FPT_008,FPT Shop TP Ho Chi Minh 8,Mien Nam,TP Ho Chi Minh,Nguyen Van I,Flagship,2019-06-05,Active
+FPT_009,FPT Shop Lam Dong 9,Tay Nguyen,Lam Dong,Nguyen Van J,Mini,2019-08-09,Active
+FPT_010,FPT Shop Ca Mau 10,Mien Tay,Ca Mau,Nguyen Van K,Flagship,2019-10-13,Active
+FPT_011,FPT Shop Thai Nguyen 11,Mien Bac,Thai Nguyen,Nguyen Van L,Flagship,2019-12-17,Active
+FPT_012,FPT Shop Binh Dinh 12,Mien Trung,Binh Dinh,Nguyen Van M,Standard,2020-02-20,Active
+FPT_013,FPT Shop Binh Duong 13,Mien Nam,Binh Duong,Nguyen Van N,Standard,2020-04-25,Active
+FPT_014,FPT Shop Gia Lai 14,Tay Nguyen,Gia Lai,Nguyen Van O,Flagship,2020-06-29,Active
+FPT_015,FPT Shop An Giang 15,Mien Tay,An Giang,Nguyen Van P,Mini,2020-09-02,Active
+FPT_016,FPT Shop Quang Ninh 16,Mien Bac,Quang Ninh,Nguyen Van Q,Standard,2020-11-06,Active
+FPT_017,FPT Shop Nghe An 17,Mien Trung,Nghe An,Nguyen Van R,Flagship,2021-01-10,Active
+FPT_018,FPT Shop Binh Duong 18,Mien Nam,Binh Duong,Nguyen Van S,Standard,2021-03-16,Active
+FPT_019,FPT Shop Dak Lak 19,Tay Nguyen,Dak Lak,Nguyen Van T,Flagship,2021-05-20,Active
+FPT_020,FPT Shop Kien Giang 20,Mien Tay,Kien Giang,Nguyen Van U,Flagship,2021-07-24,Active
+FPT_021,FPT Shop Bac Ninh 21,Mien Bac,Bac Ninh,Nguyen Van V,Standard,2021-09-27,Active
+FPT_022,FPT Shop Binh Dinh 22,Mien Trung,Binh Dinh,Nguyen Van W,Standard,2021-12-01,Active
+FPT_023,FPT Shop TP Ho Chi Minh 23,Mien Nam,TP Ho Chi Minh,Nguyen Van X,Mini,2022-02-04,Active
+FPT_024,FPT Shop Kon Tum 24,Tay Nguyen,Kon Tum,Nguyen Van Y,Mini,2022-04-10,Active
+FPT_025,FPT Shop Can Tho 25,Mien Tay,Can Tho,Nguyen Van Z,Standard,2022-06-14,Active
+FPT_026,FPT Shop Ha Noi 26,Mien Bac,Ha Noi,Nguyen Van A,Mini,2022-08-18,Active
+FPT_027,FPT Shop Nghe An 27,Mien Trung,Nghe An,Nguyen Van B,Mini,2022-10-22,Active
+FPT_028,FPT Shop Dong Nai 28,Mien Nam,Dong Nai,Nguyen Van C,Mini,2022-12-26,Active
+FPT_029,FPT Shop Lam Dong 29,Tay Nguyen,Lam Dong,Nguyen Van D,Mini,2023-03-01,Active
+FPT_030,FPT Shop Can Tho 30,Mien Tay,Can Tho,Nguyen Van E,Flagship,2023-05-05,Active

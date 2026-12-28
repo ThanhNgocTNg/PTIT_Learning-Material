@@ -1,0 +1,381 @@
+﻿Member_Order_ID,Member_ID,Order_Date,Quarter,Province,Member_Tier,Sales_Channel,Product_Line,Customer_Name,Points_Earned,Quantity,Unit_Price_VND,Discount_VND,Net_Revenue_VND,COGS_VND,Order_Status,Loyalty_Note
+YODY03-1268,MEM-15229,2025-07-24,Q3-2025,Đà Nẵng,Hạng Bạc,Website Yody.vn,Áo Khoác Gió 3C Plus,Phan Anh Tuấn,149,3,499000,0,1497000,748000,Đã hủy,Tích điểm thành viên thành công
+YODY03-1039,MEM-14503,2025-10-04,Q4-2025,Đà Nẵng,Hạng Kim Cương,Shopee Mall,Bộ Đồ Gia Đình Yody,Huỳnh Văn Thảo,234,4,599000,50000,2346000,1126000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1262,MEM-12023,2025-07-10,Q3-2025,Hải Dương,Hạng Bạc,Cửa hàng Yody,Áo Thun Cotton Compact,Huỳnh Phương Yến,59,3,199000,0,597000,275000,hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1018,MEM-19318,2025-10-18,Q4-2025,Hải Dương,Hạng Kim Cương,Website Yody.vn,Áo Polo Pique Mắt chim,Nguyễn Minh Dũng,29,1,299000,0,299000,144000,hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1357,MEM-10728,2025-06-27,Q2-2025,TP.HCM,Hạng Vàng,TikTok Shop,Áo Thun Cotton Compact,Huỳnh Gia Bình,19,1,199000,0,199000,92000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1159,MEM-18184,2025-04-16,Q2-2025,TP.HCM,Hạng Bạc,TikTok Shop,Áo Thun Cotton Compact,Lê Thị Mai,19,1,199000,0,199000,92000,Đã hủy,Tích điểm thành viên thành công
+YODY03-1265,MEM-13195,2025-11-12,Q4-2025,Đà Nẵng,Hạng Kim Cương,Website Yody.vn,Quần Jeans Co giãn,Ngô Minh Ngân,84,2,449000,50000,848000,440000,Hoàn trả,Mua lặp lại trong 60 ngày
+YODY03-1126,MEM-14857,2025-07-14,Q3-2025,Cần Thơ,Hạng Bạc,TikTok Shop,Áo Thun Cotton Compact,Đặng Hải Bình,34,2,199000,50000,348000,183000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1329,MEM-15945,2025-11-02,Q4-2025,Hải Phòng,Hạng Kim Cương,Shopee Mall,Quần Jeans Co giãn,Vũ Phương Trang,134,3,449000,0,1347000,660000,Hoàn trả,Mua lặp lại trong 60 ngày
+YODY03-1208,MEM-15695,2025-02-12,Q1-2025,Hà Nội,Hạng Vàng,Cửa hàng Yody,Bộ Đồ Gia Đình Yody,Bùi Anh Dũng,54,1,599000,50000,549000,282000,Hoàn trả,Mua lặp lại trong 60 ngày
+YODY03-1257,MEM-19152,2025-01-05,Q1-2025,Cần Thơ,Hạng Vàng,Cửa hàng Yody,Bộ Đồ Gia Đình Yody,Đỗ Văn Yến,239,4,599000,0,2396000,1126000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1305,MEM-10398,2025-01-21,Q1-2025,TP.HCM,Hạng Vàng,Cửa hàng Yody,Quần Jeans Co giãn,Đỗ Đức Linh,179,4,449000,0,1796000,880000,Hoàn trả,Tích điểm thành viên thành công
+YODY03-1358,MEM-15522,2025-12-19,Q4-2025,Đà Nẵng,Hạng Bạch Kim,Website Yody.vn,Áo Thun Cotton Compact,Vũ Thị Yến,19,1,199000,0,199000,92000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1052,MEM-12121,2025-05-21,Q2-2025,TP.HCM,Hạng Vàng,TikTok Shop,Áo Polo Pique Mắt chim,Phan Thanh Hùng,59,2,299000,0,598000,287000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1240,MEM-12344,2025-10-27,Q4-2025,Hà Nội,Hạng Vàng,TikTok Shop,Áo Thun Cotton Compact,Vũ Quốc Tuấn,74,4,199000,50000,746000,366000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1328,MEM-15244,2025-08-17,Q3-2025,Đà Nẵng,Hạng Bạch Kim,Cửa hàng Yody,Áo Thun Cotton Compact,Lý Ngọc Trang,59,3,199000,0,597000,275000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1028,MEM-10350,2025-01-16,Q1-2025,Hải Dương,Hạng Bạc,TikTok Shop,Bộ Đồ Gia Đình Yody,Nguyễn Đức Quân,239,4,599000,0,2396000,1126000,Hoàn trả,Mua lặp lại trong 60 ngày
+YODY03-1238,MEM-18978,2025-02-07,Q1-2025,Hà Nội,Hạng Bạc,TikTok Shop,Áo Khoác Gió 3C Plus,Lý Thị Quân,94,2,499000,50000,948000,499000,Hoàn trả,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1344,MEM-17905,2025-06-16,Q2-2025,Đà Nẵng,Hạng Bạc,Shopee Mall,Áo Thun Cotton Compact,Trần Anh Thảo,79,4,199000,0,796000,366000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1248,MEM-12890,2025-12-11,Q4-2025,Hải Phòng,Hạng Bạch Kim,Shopee Mall,Quần Jeans Co giãn,Nguyễn Văn Hà,41,1,449000,30000,419000,220000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1324,MEM-16915,2025-11-20,Q4-2025,Cần Thơ,Hạng Bạch Kim,TikTok Shop,Quần Jeans Co giãn,Lê Quốc Hà,89,2,449000,0,898000,440000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1198,MEM-18497,2025-08-19,Q3-2025,Đà Nẵng,Hạng Bạch Kim,Cửa hàng Yody,Áo Khoác Gió 3C Plus,Phạm Hoàng Tùng,94,2,499000,50000,948000,499000,Hoàn trả,Khách đăng ký nâng hạng Vàng
+YODY03-1077,MEM-15830,2025-04-09,Q2-2025,Hải Phòng,Hạng Bạc,TikTok Shop,Áo Polo Pique Mắt chim,Hoàng Bảo Lan,0,-2,299000,0,0,0,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1123,MEM-12054,2025-06-20,Q2-2025,TP.HCM,Hạng Kim Cương,Cửa hàng Yody,Quần Jeans Co giãn,Lý Hải Châu,86,2,449000,30000,868000,440000,Hoàn trả,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1313,MEM-10959,2025-04-17,Q2-2025,TP.HCM,Hạng Bạch Kim,Website Yody.vn,Bộ Đồ Gia Đình Yody,Lê Thanh Trang,179,3,599000,0,1797000,845000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1227,MEM-14400,2025-03-12,Q1-2025,TP.HCM,Hạng Bạch Kim,TikTok Shop,Quần Jeans Co giãn,Bùi Ngọc Vy,179,4,449000,0,1796000,880000,hoàn thành,Tích điểm thành viên thành công
+YODY03-1249,MEM-12566,2025-04-08,Q2-2025,Đà Nẵng,Hạng Kim Cương,Shopee Mall,Quần Jeans Co giãn,Hồ Văn Sơn,89,2,449000,0,898000,440000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1023,MEM-18942,2025-08-22,Q3-2025,Đà Nẵng,Hạng Vàng,Cửa hàng Yody,Quần Jeans Co giãn,Bùi Hoàng Lan,131,3,449000,30000,1317000,660000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1233,MEM-18343,2025-04-25,Q2-2025,Hải Dương,Hạng Vàng,Shopee Mall,Áo Polo Pique Mắt chim,Huỳnh Thị Sơn,59,2,299000,0,598000,287000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1045,MEM-11913,2025-05-14,Q2-2025,Đà Nẵng,Hạng Vàng,Cửa hàng Yody,Áo Thun Cotton Compact,Hoàng Thanh Tuấn,59,3,199000,0,597000,275000,Đã hủy,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1074,MEM-11700,2025-12-12,Q4-2025,Hải Dương,Hạng Vàng,Cửa hàng Yody,Quần Jeans Co giãn,Đỗ Đức Tuấn,41,1,449000,30000,419000,220000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1303,MEM-16793,2025-12-08,Q4-2025,Cần Thơ,Hạng Bạch Kim,Cửa hàng Yody,Bộ Đồ Gia Đình Yody,Phạm Thị Mai,179,3,599000,0,1797000,845000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1009,MEM-15439,2025-04-04,Q2-2025,Đà Nẵng,Hạng Kim Cương,Shopee Mall,Bộ Đồ Gia Đình Yody,Đặng Thu Châu,59,1,599000,0,599000,282000,hoàn thành,Tích điểm thành viên thành công
+YODY03-1301,MEM-10776,2025-11-07,Q4-2025,TP.HCM,Hạng Bạch Kim,Cửa hàng Yody,Áo Polo Pique Mắt chim,Đặng Ngọc Vy,86,3,299000,30000,867000,431000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1116,MEM-12333,2025-01-16,Q1-2025,Đà Nẵng,Hạng Vàng,TikTok Shop,Quần Jeans Co giãn,Phan Khánh Phúc,44,1,449000,0,449000,220000,Hoàn trả,Mua lặp lại trong 60 ngày
+YODY03-1138,MEM-11931,2025-01-21,Q1-2025,Hải Dương,Hạng Kim Cương,Website Yody.vn,Áo Polo Pique Mắt chim,Ngô Thu Phúc,24,1,299000,50000,249000,144000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1099,MEM-19026,2025-06-05,Q2-2025,Đà Nẵng,Hạng Kim Cương,Shopee Mall,Bộ Đồ Gia Đình Yody,Nguyễn Ngọc Giang,179,3,599000,0,1797000,845000,Đã hủy,Đổi voucher sinh nhật hội viên
+YODY03-1130,MEM-13336,2025-05-08,Q2-2025,Hải Phòng,Hạng Bạch Kim,Website Yody.vn,Áo Khoác Gió 3C Plus,Bùi Quốc Sơn,199,4,499000,0,1996000,998000,Đã hủy,Mua lặp lại trong 60 ngày
+YODY03-1006,MEM-12824,2025-07-10,Q3-2025,Hải Phòng,Hạng Vàng,Cửa hàng Yody,Áo Polo Pique Mắt chim,Phan Hoàng Dũng,59,2,299000,0,598000,287000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1310,MEM-10099,2025-04-21,Q2-2025,Hải Dương,Hạng Bạch Kim,Website Yody.vn,Bộ Đồ Gia Đình Yody,Bùi Hải Trang,0,-1,599000,0,0,0,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1070,MEM-12306,2025-03-23,Q1-2025,TP.HCM,Hạng Kim Cương,TikTok Shop,Bộ Đồ Gia Đình Yody,Lê Bảo Huyền,234,4,599000,50000,2346000,1126000,Đã hủy,Khách đăng ký nâng hạng Vàng
+YODY03-1199,MEM-16499,2025-02-11,Q1-2025,Đà Nẵng,Hạng Bạch Kim,TikTok Shop,Áo Polo Pique Mắt chim,Huỳnh Khánh Nam,59,2,299000,0,598000,287000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1110,MEM-11425,2025-10-13,Q4-2025,Hải Dương,Hạng Bạc,Website Yody.vn,Bộ Đồ Gia Đình Yody,Huỳnh Thanh An,176,3,599000,30000,1767000,845000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1201,MEM-15078,2025-03-25,Q1-2025,TP.HCM,Hạng Vàng,Website Yody.vn,Quần Jeans Co giãn,Đỗ Minh Vy,44,1,449000,0,449000,220000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1178,MEM-12233,2025-12-21,Q4-2025,Cần Thơ,Hạng Vàng,Cửa hàng Yody,Áo Thun Cotton Compact,Lý Phương Thảo,59,3,199000,0,597000,275000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1014,MEM-12121,2025-06-24,Q2-2025,TP.HCM,Hạng Bạch Kim,Website Yody.vn,Áo Khoác Gió 3C Plus,Đặng Hải Khoa,196,4,499000,30000,1966000,998000,Đã hủy,Mua lặp lại trong 60 ngày
+YODY03-1293,MEM-16748,2025-06-15,Q2-2025,TP.HCM,Hạng Kim Cương,Shopee Mall,Áo Khoác Gió 3C Plus,Phan Gia Phúc,199,4,499000,0,1996000,998000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1295,MEM-15657,2025-04-15,Q2-2025,Cần Thơ,Hạng Vàng,Shopee Mall,Bộ Đồ Gia Đình Yody,Hoàng Bảo Quân,234,4,599000,50000,2346000,1126000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1102,MEM-10248,2025-11-20,Q4-2025,Hải Phòng,Hạng Bạch Kim,Shopee Mall,Áo Polo Pique Mắt chim,Đỗ Ngọc Bình,86,3,299000,30000,867000,431000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1114,MEM-10119,2025-12-22,Q4-2025,Hải Phòng,Hạng Bạc,Website Yody.vn,Quần Jeans Co giãn,Phạm Ngọc Yến,44,1,449000,0,449000,220000,Đã hủy,Đổi voucher sinh nhật hội viên
+YODY03-1136,MEM-17508,2025-05-02,Q2-2025,Cần Thơ,Hạng Kim Cương,TikTok Shop,Quần Jeans Co giãn,Bùi Thanh Yến,179,4,449000,0,1796000,880000,Đã hủy,Đổi voucher sinh nhật hội viên
+YODY03-1134,MEM-12258,2025-04-24,Q2-2025,Đà Nẵng,Hạng Vàng,Website Yody.vn,Quần Jeans Co giãn,Phạm Thu Linh,179,4,449000,0,1796000,880000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1195,MEM-16835,2025-04-25,Q2-2025,Hải Phòng,Hạng Bạc,TikTok Shop,Quần Jeans Co giãn,Bùi Khánh Sơn,39,1,449000,50000,399000,220000,hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1063,MEM-10048,2025-06-25,Q2-2025,Hải Phòng,Hạng Bạch Kim,Website Yody.vn,Áo Thun Cotton Compact,Đỗ Khánh Khoa,59,3,199000,0,597000,275000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1300,MEM-19120,2025-01-28,Q1-2025,Hà Nội,Hạng Vàng,TikTok Shop,Bộ Đồ Gia Đình Yody,Dương Anh Hùng,239,4,599000,0,2396000,1126000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1220,MEM-11274,2025-12-18,Q4-2025,Hải Phòng,Hạng Vàng,Website Yody.vn,Áo Thun Cotton Compact,Trần Thị Phúc,79,4,199000,0,796000,366000,Đã hủy,Mua lặp lại trong 60 ngày
+YODY03-1268,MEM-15229,2025-07-24,Q3-2025,Đà Nẵng,Hạng Bạc,Website Yody.vn,Áo Khoác Gió 3C Plus,Phan Anh Tuấn,149,3,499000,0,1497000,748000,Đã hủy,Tích điểm thành viên thành công
+YODY03-1264,MEM-15739,2025-05-26,Q2-2025,Hải Dương,Hạng Bạc,Shopee Mall,Quần Jeans Co giãn,Trần Thị Hà,179,4,449000,0,1796000,880000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1004,MEM-17290,2025-12-21,Q4-2025,Hải Phòng,Hạng Bạc,Shopee Mall,Quần Jeans Co giãn,Ngô Quốc Long,179,4,449000,0,1796000,880000,hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1013,MEM-13967,2025-07-26,Q3-2025,TP.HCM,Hạng Bạch Kim,Cửa hàng Yody,Quần Jeans Co giãn,Phạm Khánh Hùng,131,3,449000,30000,1317000,660000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1346,MEM-10096,2025-02-01,Q1-2025,Đà Nẵng,Hạng Bạc,Shopee Mall,Bộ Đồ Gia Đình Yody,Hoàng Thị Huyền,179,3,599000,0,1797000,845000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1187,MEM-12705,2025-11-10,Q4-2025,Hải Phòng,Hạng Bạch Kim,Website Yody.vn,Áo Khoác Gió 3C Plus,Đặng Minh Phúc,199,4,499000,0,1996000,998000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1359,MEM-14287,2025-10-19,Q4-2025,Đà Nẵng,Hạng Bạch Kim,TikTok Shop,Áo Thun Cotton Compact,Đỗ Khánh Sơn,34,2,199000,50000,348000,183000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1094,MEM-16963,2025-11-20,Q4-2025,Cần Thơ,Hạng Bạch Kim,Website Yody.vn,Áo Khoác Gió 3C Plus,Phan Gia Giang,99,2,499000,0,998000,499000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1002,MEM-13089,2025-10-27,Q4-2025,Đà Nẵng,Hạng Bạc,Website Yody.vn,Áo Thun Cotton Compact,Đỗ Thanh Tùng,16,1,199000,30000,169000,92000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1024,MEM-14935,2025-04-11,Q2-2025,Cần Thơ,Hạng Vàng,Cửa hàng Yody,Áo Thun Cotton Compact,Hồ Thị Linh,36,2,199000,30000,368000,183000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1036,MEM-10158,2025-12-11,Q4-2025,Cần Thơ,Hạng Kim Cương,Website Yody.vn,Áo Polo Pique Mắt chim,Hồ Bảo Hưng,56,2,299000,30000,568000,287000,Đã hủy,Tích điểm thành viên thành công
+YODY03-1332,MEM-14330,2025-02-24,Q1-2025,TP.HCM,Hạng Bạc,Website Yody.vn,Áo Polo Pique Mắt chim,Lý Anh Long,59,2,299000,0,598000,287000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1149,MEM-14822,2025-06-05,Q2-2025,Đà Nẵng,Hạng Vàng,TikTok Shop,Áo Polo Pique Mắt chim,Võ Anh Sơn,24,1,299000,50000,249000,144000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1291,MEM-16553,2025-01-11,Q1-2025,TP.HCM,Hạng Vàng,TikTok Shop,Áo Khoác Gió 3C Plus,Hoàng Thanh An,194,4,499000,50000,1946000,998000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1192,MEM-15562,2025-01-25,Q1-2025,Cần Thơ,Hạng Kim Cương,Website Yody.vn,Áo Polo Pique Mắt chim,Trần Minh Lan,114,4,299000,50000,1146000,574000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1140,MEM-13836,2025-04-09,Q2-2025,Hải Phòng,Hạng Bạch Kim,TikTok Shop,Bộ Đồ Gia Đình Yody,Phan Ngọc Nam,119,2,599000,0,1198000,563000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1030,MEM-14008,2025-06-17,Q2-2025,Hải Dương,Hạng Bạc,Cửa hàng Yody,Áo Khoác Gió 3C Plus,Đặng Minh Ngân,149,3,499000,0,1497000,748000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1203,MEM-16201,2025-01-18,Q1-2025,Hà Nội,Hạng Bạc,TikTok Shop,Áo Thun Cotton Compact,Ngô Hoàng Yến,16,1,199000,30000,169000,92000,Hoàn trả,Mua lặp lại trong 60 ngày
+YODY03-1095,MEM-13717,2025-11-13,Q4-2025,Hải Dương,Hạng Bạc,Website Yody.vn,Áo Polo Pique Mắt chim,Đỗ Đức Sơn,114,4,299000,50000,1146000,574000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1180,MEM-15444,2025-01-11,Q1-2025,Hà Nội,Hạng Bạch Kim,Shopee Mall,Quần Jeans Co giãn,Lê Đức Quân,44,1,449000,0,449000,220000,Hoàn trả,Đổi voucher sinh nhật hội viên
+YODY03-1335,MEM-16612,2025-03-14,Q1-2025,Đà Nẵng,Hạng Bạch Kim,TikTok Shop,Áo Thun Cotton Compact,Lý Ngọc Mai,74,4,199000,50000,746000,366000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1266,MEM-18002,2025-02-19,Q1-2025,Hải Phòng,Hạng Bạch Kim,Shopee Mall,Áo Khoác Gió 3C Plus,Lý Minh Ngân,199,4,499000,0,1996000,998000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1163,MEM-13414,2025-11-05,Q4-2025,Hải Phòng,Hạng Bạc,Cửa hàng Yody,Áo Thun Cotton Compact,Võ Văn Tuấn,79,4,199000,0,796000,366000,Hoàn trả,Đổi voucher sinh nhật hội viên
+YODY03-1119,MEM-18954,2025-06-13,Q2-2025,Hải Phòng,Hạng Vàng,Shopee Mall,Áo Polo Pique Mắt chim,Hoàng Anh Vy,56,2,299000,30000,568000,287000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1164,MEM-14923,2025-10-17,Q4-2025,Cần Thơ,Hạng Vàng,TikTok Shop,Áo Khoác Gió 3C Plus,Đặng Quốc Phúc,94,2,499000,50000,948000,499000,Đã hủy,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1115,MEM-13901,2025-03-06,Q1-2025,Hà Nội,Hạng Kim Cương,Website Yody.vn,Bộ Đồ Gia Đình Yody,Phạm Gia Dũng,239,4,599000,0,2396000,1126000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1183,MEM-15502,2025-11-20,Q4-2025,Hải Dương,Hạng Bạc,Website Yody.vn,Bộ Đồ Gia Đình Yody,Ngô Hoàng Bình,119,2,599000,0,1198000,563000,Đã hủy,Khách đăng ký nâng hạng Vàng
+YODY03-1343,MEM-11605,2025-03-26,Q1-2025,Hải Dương,Hạng Vàng,Shopee Mall,Quần Jeans Co giãn,Hồ Khánh Giang,44,1,449000,0,449000,220000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1355,MEM-10940,2025-10-25,Q4-2025,Đà Nẵng,Hạng Bạch Kim,Website Yody.vn,Áo Thun Cotton Compact,Dương Đức Sơn,59,3,199000,0,597000,275000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1222,MEM-11869,2025-12-15,Q4-2025,Cần Thơ,Hạng Kim Cương,Shopee Mall,Áo Thun Cotton Compact,Nguyễn Thu Linh,54,3,199000,50000,547000,275000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1236,MEM-10581,2025-06-22,Q2-2025,TP.HCM,Hạng Kim Cương,Cửa hàng Yody,Áo Thun Cotton Compact,Trần Quốc An,76,4,199000,30000,766000,366000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1214,MEM-12974,2025-03-08,Q1-2025,Hải Dương,Hạng Vàng,Shopee Mall,Áo Khoác Gió 3C Plus,Hoàng Đức Giang,199,4,499000,0,1996000,998000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1083,MEM-19212,2025-09-20,Q3-2025,Hải Phòng,Hạng Kim Cương,Website Yody.vn,Áo Khoác Gió 3C Plus,Dương Thị An,146,3,499000,30000,1467000,748000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1081,MEM-16743,2025-08-28,Q3-2025,TP.HCM,Hạng Kim Cương,TikTok Shop,Áo Khoác Gió 3C Plus,Hồ Đức Nam,194,4,499000,50000,1946000,998000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1003,MEM-11541,2025-09-08,Q3-2025,Hà Nội,Hạng Vàng,Website Yody.vn,Áo Polo Pique Mắt chim,Hoàng Thu Sơn,54,2,299000,50000,548000,287000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1056,MEM-18121,2025-02-16,Q1-2025,Hà Nội,Hạng Bạch Kim,Website Yody.vn,Áo Polo Pique Mắt chim,Hồ Đức Sơn,89,3,299000,0,897000,431000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1173,MEM-15482,2025-05-13,Q2-2025,Hải Phòng,Hạng Bạch Kim,Website Yody.vn,Quần Jeans Co giãn,Ngô Anh Quân,39,1,449000,50000,399000,220000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1352,MEM-18353,2025-05-09,Q2-2025,Hà Nội,Hạng Bạch Kim,TikTok Shop,Áo Khoác Gió 3C Plus,Hồ Quốc Sơn,96,2,499000,30000,968000,499000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1089,MEM-15206,2025-02-08,Q1-2025,Hải Dương,Hạng Bạch Kim,TikTok Shop,Áo Polo Pique Mắt chim,Hồ Thu Thảo,84,3,299000,50000,847000,431000,hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1172,MEM-15661,2025-02-12,Q1-2025,Hà Nội,Hạng Vàng,Website Yody.vn,Áo Khoác Gió 3C Plus,Đỗ Văn Châu,146,3,499000,30000,1467000,748000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1284,MEM-17108,2025-04-04,Q2-2025,Hải Phòng,Hạng Bạch Kim,Website Yody.vn,Bộ Đồ Gia Đình Yody,Đặng Hải Trang,176,3,599000,30000,1767000,845000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1117,MEM-11640,2025-09-03,Q3-2025,Hải Dương,Hạng Bạc,Website Yody.vn,Áo Thun Cotton Compact,Dương Minh Phúc,76,4,199000,30000,766000,366000,Đã hủy,Khách đăng ký nâng hạng Vàng
+YODY03-1034,MEM-14689,2025-09-02,Q3-2025,Cần Thơ,Hạng Vàng,Website Yody.vn,Áo Thun Cotton Compact,Bùi Anh Linh,16,1,199000,30000,169000,92000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1151,MEM-14571,2025-10-01,Q4-2025,Hải Dương,Hạng Vàng,Cửa hàng Yody,Áo Khoác Gió 3C Plus,Vũ Đức Huyền,99,2,499000,0,998000,499000,hoàn thành,Tích điểm thành viên thành công
+YODY03-1161,MEM-18173,2025-06-27,Q2-2025,Hải Phòng,Hạng Bạch Kim,Cửa hàng Yody,Quần Jeans Co giãn,Dương Thanh Ngân,44,1,449000,0,449000,220000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1193,MEM-11994,2025-01-13,Q1-2025,Cần Thơ,Hạng Kim Cương,Cửa hàng Yody,Quần Jeans Co giãn,Hồ Minh Huyền,41,1,449000,30000,419000,220000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1011,MEM-16031,2025-04-10,Q2-2025,Đà Nẵng,Hạng Bạch Kim,Cửa hàng Yody,Áo Thun Cotton Compact,Vũ Gia Hùng,39,2,199000,0,398000,183000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1150,MEM-17773,2025-07-25,Q3-2025,Hải Dương,Hạng Bạc,Website Yody.vn,Quần Jeans Co giãn,Bùi Thu Long,179,4,449000,0,1796000,880000,Đã hủy,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1207,MEM-17194,2025-02-16,Q1-2025,Cần Thơ,Hạng Kim Cương,Website Yody.vn,Áo Khoác Gió 3C Plus,Dương Hoàng Lan,194,4,499000,50000,1946000,998000,Đã hủy,Đổi voucher sinh nhật hội viên
+YODY03-1274,MEM-14962,2025-07-10,Q3-2025,Cần Thơ,Hạng Vàng,Website Yody.vn,Áo Polo Pique Mắt chim,Phạm Văn An,116,4,299000,30000,1166000,574000,Đã hủy,Mua lặp lại trong 60 ngày
+YODY03-1072,MEM-16153,2025-01-18,Q1-2025,Hải Dương,Hạng Kim Cương,Shopee Mall,Áo Polo Pique Mắt chim,Ngô Ngọc Tuấn,26,1,299000,30000,269000,144000,Đã hủy,Khách đăng ký nâng hạng Vàng
+YODY03-1349,MEM-18377,2025-06-23,Q2-2025,Cần Thơ,Hạng Vàng,Shopee Mall,Bộ Đồ Gia Đình Yody,Lê Bảo Dũng,239,4,599000,0,2396000,1126000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1217,MEM-10636,2025-12-15,Q4-2025,TP.HCM,Hạng Kim Cương,Cửa hàng Yody,Áo Polo Pique Mắt chim,Lý Hải An,54,2,299000,50000,548000,287000,Đã hủy,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1354,MEM-15155,2025-12-09,Q4-2025,Cần Thơ,Hạng Bạch Kim,TikTok Shop,Quần Jeans Co giãn,Hồ Anh Khoa,89,2,449000,0,898000,440000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1363,MEM-16253,2025-03-11,Q1-2025,Hà Nội,Hạng Kim Cương,Shopee Mall,Bộ Đồ Gia Đình Yody,Bùi Ngọc Châu,234,4,599000,50000,2346000,1126000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1337,MEM-16798,2025-01-02,Q1-2025,Đà Nẵng,Hạng Bạc,Shopee Mall,Áo Thun Cotton Compact,Lý Văn Huyền,54,3,199000,50000,547000,275000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1139,MEM-19458,2025-11-28,Q4-2025,Cần Thơ,Hạng Vàng,Website Yody.vn,Áo Khoác Gió 3C Plus,Võ Minh Vy,146,3,499000,30000,1467000,748000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1053,MEM-16770,2025-07-03,Q3-2025,Đà Nẵng,Hạng Bạch Kim,Website Yody.vn,Áo Thun Cotton Compact,Bùi Bảo Quân,36,2,199000,30000,368000,183000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1147,MEM-19470,2025-06-10,Q2-2025,TP.HCM,Hạng Kim Cương,TikTok Shop,Quần Jeans Co giãn,Hoàng Phương Trang,174,4,449000,50000,1746000,880000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1362,MEM-11449,2025-09-20,Q3-2025,Hải Dương,Hạng Bạc,Cửa hàng Yody,Áo Thun Cotton Compact,Nguyễn Thị Ngân,39,2,199000,0,398000,183000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1143,MEM-16339,2025-03-09,Q1-2025,Hải Phòng,Hạng Kim Cương,Website Yody.vn,Quần Jeans Co giãn,Vũ Khánh Huyền,39,1,449000,50000,399000,220000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1079,MEM-10989,2025-10-12,Q4-2025,Hà Nội,Hạng Kim Cương,Cửa hàng Yody,Áo Thun Cotton Compact,Hoàng Khánh Giang,76,4,199000,30000,766000,366000,Hoàn trả,Đổi voucher sinh nhật hội viên
+YODY03-1287,MEM-14018,2025-07-27,Q3-2025,Hải Phòng,Hạng Vàng,Cửa hàng Yody,Áo Khoác Gió 3C Plus,Ngô Văn Hùng,144,3,499000,50000,1447000,748000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1136,MEM-17508,2025-05-02,Q2-2025,Cần Thơ,Hạng Kim Cương,TikTok Shop,Quần Jeans Co giãn,Bùi Thanh Yến,179,4,449000,0,1796000,880000,Đã hủy,Đổi voucher sinh nhật hội viên
+YODY03-1091,MEM-17459,2025-04-24,Q2-2025,Hải Phòng,Hạng Vàng,TikTok Shop,Bộ Đồ Gia Đình Yody,Võ Hải Tùng,179,3,599000,0,1797000,845000,Đã hủy,Mua lặp lại trong 60 ngày
+YODY03-1230,MEM-15214,2025-01-09,Q1-2025,Đà Nẵng,Hạng Kim Cương,TikTok Shop,Áo Polo Pique Mắt chim,Phạm Phương Khoa,84,3,299000,50000,847000,431000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1322,MEM-18921,2025-04-10,Q2-2025,TP.HCM,Hạng Vàng,Website Yody.vn,Áo Khoác Gió 3C Plus,Phan Thị Linh,199,4,499000,0,1996000,998000,Đã hủy,Mua lặp lại trong 60 ngày
+YODY03-1235,MEM-10252,2025-06-18,Q2-2025,Hà Nội,Hạng Bạch Kim,Cửa hàng Yody,Quần Jeans Co giãn,Dương Thị Trang,44,1,449000,0,449000,220000,hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1286,MEM-18918,2025-10-17,Q4-2025,Cần Thơ,Hạng Vàng,Shopee Mall,Áo Polo Pique Mắt chim,Bùi Bảo Khoa,26,1,299000,30000,269000,144000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1190,MEM-13576,2025-11-02,Q4-2025,Hải Phòng,Hạng Bạch Kim,TikTok Shop,Quần Jeans Co giãn,Lê Thanh Thảo,44,1,449000,0,449000,220000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1296,MEM-15683,2025-05-17,Q2-2025,Hải Phòng,Hạng Kim Cương,Shopee Mall,Áo Thun Cotton Compact,Phan Ngọc Lan,79,4,199000,0,796000,366000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1339,MEM-19230,2025-09-10,Q3-2025,TP.HCM,Hạng Bạch Kim,TikTok Shop,Quần Jeans Co giãn,Đặng Ngọc Hà,176,4,449000,30000,1766000,880000,hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1259,MEM-15634,2025-12-16,Q4-2025,Hà Nội,Hạng Bạch Kim,Shopee Mall,Áo Polo Pique Mắt chim,Phạm Thu An,24,1,299000,50000,249000,144000,Hoàn trả,Mua lặp lại trong 60 ngày
+YODY03-1026,MEM-12953,2025-09-21,Q3-2025,Hải Dương,Hạng Kim Cương,TikTok Shop,Áo Khoác Gió 3C Plus,Dương Thanh Ngân,194,4,499000,50000,1946000,998000,hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1312,MEM-14723,2025-01-20,Q1-2025,Đà Nẵng,Hạng Kim Cương,Website Yody.vn,Áo Polo Pique Mắt chim,Phạm Bảo Khoa,84,3,299000,50000,847000,431000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1334,MEM-14247,2025-05-02,Q2-2025,Hải Dương,Hạng Bạc,Shopee Mall,Bộ Đồ Gia Đình Yody,Lý Gia Giang,234,4,599000,50000,2346000,1126000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1271,MEM-16229,2025-02-05,Q1-2025,Đà Nẵng,Hạng Bạch Kim,TikTok Shop,Áo Thun Cotton Compact,Đỗ Quốc Yến,79,4,199000,0,796000,366000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1326,MEM-13885,2025-09-20,Q3-2025,Đà Nẵng,Hạng Bạch Kim,TikTok Shop,Áo Thun Cotton Compact,Trần Hoàng Yến,79,4,199000,0,796000,366000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1298,MEM-12890,2025-08-17,Q3-2025,Hà Nội,Hạng Kim Cương,TikTok Shop,Áo Thun Cotton Compact,Phạm Hoàng Tuấn,59,3,199000,0,597000,275000,Đã hủy,Đổi voucher sinh nhật hội viên
+YODY03-1042,MEM-16053,2025-03-04,Q1-2025,TP.HCM,Hạng Bạch Kim,Shopee Mall,Quần Jeans Co giãn,Nguyễn Minh An,84,2,449000,50000,848000,440000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1012,MEM-19001,2025-07-16,Q3-2025,Đà Nẵng,Hạng Vàng,TikTok Shop,Áo Khoác Gió 3C Plus,Võ Minh Ngân,144,3,499000,50000,1447000,748000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1144,MEM-12787,2025-01-21,Q1-2025,Đà Nẵng,Hạng Vàng,TikTok Shop,Áo Polo Pique Mắt chim,Trần Văn Linh,29,1,299000,0,299000,144000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1350,MEM-15410,2025-10-25,Q4-2025,Hải Dương,Hạng Bạc,Website Yody.vn,Áo Khoác Gió 3C Plus,Ngô Minh Vy,149,3,499000,0,1497000,748000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1341,MEM-11991,2025-07-11,Q3-2025,Hải Dương,Hạng Bạc,Cửa hàng Yody,Quần Jeans Co giãn,Hồ Phương Hùng,131,3,449000,30000,1317000,660000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1204,MEM-11224,2025-04-20,Q2-2025,Đà Nẵng,Hạng Bạch Kim,Cửa hàng Yody,Áo Thun Cotton Compact,Huỳnh Thị Dũng,59,3,199000,0,597000,275000,Đã hủy,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1049,MEM-11567,2025-11-01,Q4-2025,Đà Nẵng,Hạng Vàng,Website Yody.vn,Quần Jeans Co giãn,Ngô Đức Dũng,176,4,449000,30000,1766000,880000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1135,MEM-15286,2025-12-16,Q4-2025,Cần Thơ,Hạng Bạch Kim,Website Yody.vn,Áo Polo Pique Mắt chim,Vũ Hoàng An,119,4,299000,0,1196000,574000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1087,MEM-12455,2025-05-26,Q2-2025,Hải Dương,Hạng Kim Cương,Website Yody.vn,Áo Khoác Gió 3C Plus,Dương Quốc Ngân,94,2,499000,50000,948000,499000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1342,MEM-17488,2025-08-07,Q3-2025,Hải Phòng,Hạng Vàng,TikTok Shop,Áo Polo Pique Mắt chim,Phạm Hải Dũng,119,4,299000,0,1196000,574000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1082,MEM-11023,2025-05-14,Q2-2025,Cần Thơ,Hạng Kim Cương,Website Yody.vn,Áo Thun Cotton Compact,Lê Anh Dũng,79,4,199000,0,796000,366000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1304,MEM-12618,2025-09-16,Q3-2025,Hải Phòng,Hạng Vàng,Shopee Mall,Bộ Đồ Gia Đình Yody,Ngô Bảo Vy,119,2,599000,0,1198000,563000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1122,MEM-17186,2025-05-07,Q2-2025,TP.HCM,Hạng Bạch Kim,Website Yody.vn,Quần Jeans Co giãn,Phan Hải Dũng,176,4,449000,30000,1766000,880000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1258,MEM-18047,2025-04-14,Q2-2025,Hà Nội,Hạng Bạch Kim,Cửa hàng Yody,Áo Khoác Gió 3C Plus,Trần Thị An,94,2,499000,50000,948000,499000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1101,MEM-10409,2025-07-14,Q3-2025,Đà Nẵng,Hạng Bạc,Website Yody.vn,Áo Thun Cotton Compact,Lý Gia Phúc,59,3,199000,0,597000,275000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1125,MEM-13970,2025-08-03,Q3-2025,Hải Dương,Hạng Bạch Kim,Cửa hàng Yody,Áo Thun Cotton Compact,Lý Gia Ngân,39,2,199000,0,398000,183000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1323,MEM-16542,2025-05-18,Q2-2025,Hải Phòng,Hạng Kim Cương,Website Yody.vn,Bộ Đồ Gia Đình Yody,Huỳnh Thanh Dũng,119,2,599000,0,1198000,563000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1345,MEM-18217,2025-02-18,Q1-2025,TP.HCM,Hạng Kim Cương,Cửa hàng Yody,Áo Polo Pique Mắt chim,Vũ Hoàng Châu,56,2,299000,30000,568000,287000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1189,MEM-13908,2025-07-06,Q3-2025,TP.HCM,Hạng Kim Cương,Cửa hàng Yody,Áo Khoác Gió 3C Plus,Trần Hải Yến,94,2,499000,50000,948000,499000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1073,MEM-13004,2025-01-09,Q1-2025,Hà Nội,Hạng Kim Cương,Cửa hàng Yody,Áo Thun Cotton Compact,Đặng Đức Huyền,19,1,199000,0,199000,92000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1132,MEM-19764,2025-11-04,Q4-2025,Hà Nội,Hạng Bạch Kim,Shopee Mall,Bộ Đồ Gia Đình Yody,Huỳnh Anh Khoa,234,4,599000,50000,2346000,1126000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1043,MEM-18218,2025-01-02,Q1-2025,Hải Phòng,Hạng Kim Cương,Website Yody.vn,Bộ Đồ Gia Đình Yody,Đặng Thanh Quân,59,1,599000,0,599000,282000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1008,MEM-18065,2025-04-05,Q2-2025,Hà Nội,Hạng Vàng,TikTok Shop,Áo Thun Cotton Compact,Ngô Ngọc Hưng,59,3,199000,0,597000,275000,Hoàn trả,Khách đăng ký nâng hạng Vàng
+YODY03-1282,MEM-15809,2025-03-10,Q1-2025,Hải Phòng,Hạng Bạch Kim,Website Yody.vn,Áo Thun Cotton Compact,Nguyễn Minh Giang,39,2,199000,0,398000,183000,hoàn thành,Tích điểm thành viên thành công
+YODY03-1015,MEM-13805,2025-10-28,Q4-2025,TP.HCM,Hạng Bạc,Shopee Mall,Áo Khoác Gió 3C Plus,Lý Đức Huyền,194,4,499000,50000,1946000,998000,hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1108,MEM-12847,2025-12-21,Q4-2025,Hải Phòng,Hạng Bạc,Shopee Mall,Áo Thun Cotton Compact,Nguyễn Khánh Yến,16,1,199000,30000,169000,92000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1096,MEM-14050,2025-07-23,Q3-2025,Cần Thơ,Hạng Bạch Kim,Shopee Mall,Quần Jeans Co giãn,Đỗ Ngọc Long,131,3,449000,30000,1317000,660000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1067,MEM-18212,2025-09-17,Q3-2025,Hà Nội,Hạng Bạc,TikTok Shop,Quần Jeans Co giãn,Lý Hoàng Linh,84,2,449000,50000,848000,440000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1038,MEM-18211,2025-04-18,Q2-2025,Hải Dương,Hạng Kim Cương,Website Yody.vn,Quần Jeans Co giãn,Trần Đức Khoa,134,3,449000,0,1347000,660000,Đã hủy,Mua lặp lại trong 60 ngày
+YODY03-1142,MEM-19055,2025-01-02,Q1-2025,Hải Dương,Hạng Kim Cương,Website Yody.vn,Quần Jeans Co giãn,Hồ Gia Quân,176,4,449000,30000,1766000,880000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1188,MEM-13740,2025-12-08,Q4-2025,Đà Nẵng,Hạng Bạch Kim,Website Yody.vn,Áo Khoác Gió 3C Plus,Hồ Anh Dũng,146,3,499000,30000,1467000,748000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1260,MEM-11081,2025-05-18,Q2-2025,Hà Nội,Hạng Bạc,Cửa hàng Yody,Áo Thun Cotton Compact,Ngô Hải Linh,34,2,199000,50000,348000,183000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1064,MEM-13231,2025-11-18,Q4-2025,Đà Nẵng,Hạng Vàng,Cửa hàng Yody,Áo Thun Cotton Compact,Nguyễn Văn Khoa,16,1,199000,30000,169000,92000,Đã hủy,Đổi voucher sinh nhật hội viên
+YODY03-1267,MEM-18404,2025-12-20,Q4-2025,Hải Dương,Hạng Kim Cương,TikTok Shop,Quần Jeans Co giãn,Bùi Văn Châu,176,4,449000,30000,1766000,880000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1155,MEM-17119,2025-01-23,Q1-2025,Cần Thơ,Hạng Kim Cương,TikTok Shop,Áo Khoác Gió 3C Plus,Trần Ngọc Phúc,149,3,499000,0,1497000,748000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1037,MEM-14856,2025-08-16,Q3-2025,Hà Nội,Hạng Bạch Kim,TikTok Shop,Áo Thun Cotton Compact,Nguyễn Phương Lan,79,4,199000,0,796000,366000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1019,MEM-13794,2025-12-01,Q4-2025,Hà Nội,Hạng Kim Cương,TikTok Shop,Quần Jeans Co giãn,Đặng Ngọc Hà,44,1,449000,0,449000,220000,Đã hủy,Tích điểm thành viên thành công
+YODY03-1356,MEM-13139,2025-11-11,Q4-2025,Cần Thơ,Hạng Bạc,Website Yody.vn,Áo Khoác Gió 3C Plus,Đặng Khánh Yến,196,4,499000,30000,1966000,998000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1025,MEM-10406,2025-09-07,Q3-2025,Hà Nội,Hạng Kim Cương,Cửa hàng Yody,Áo Thun Cotton Compact,Đặng Bảo Lan,56,3,199000,30000,567000,275000,Đã hủy,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1244,MEM-19475,2025-02-28,Q1-2025,TP.HCM,Hạng Bạch Kim,Website Yody.vn,Áo Thun Cotton Compact,Đặng Quốc Vy,59,3,199000,0,597000,275000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1184,MEM-17930,2025-07-23,Q3-2025,Đà Nẵng,Hạng Bạch Kim,Shopee Mall,Bộ Đồ Gia Đình Yody,Lý Thị Lan,119,2,599000,0,1198000,563000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1141,MEM-16827,2025-03-19,Q1-2025,Cần Thơ,Hạng Vàng,Cửa hàng Yody,Quần Jeans Co giãn,Đặng Minh Tuấn,86,2,449000,30000,868000,440000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1050,MEM-18554,2025-07-06,Q3-2025,TP.HCM,Hạng Bạc,TikTok Shop,Quần Jeans Co giãn,Đỗ Ngọc An,179,4,449000,0,1796000,880000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1294,MEM-17552,2025-07-25,Q3-2025,TP.HCM,Hạng Bạc,Shopee Mall,Quần Jeans Co giãn,Đỗ Anh Phúc,44,1,449000,0,449000,220000,Đã hủy,Khách đăng ký nâng hạng Vàng
+YODY03-1071,MEM-11234,2025-03-08,Q1-2025,Hải Phòng,Hạng Bạch Kim,Shopee Mall,Áo Khoác Gió 3C Plus,Dương Thu Sơn,46,1,499000,30000,469000,250000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1169,MEM-12745,2025-02-11,Q1-2025,Đà Nẵng,Hạng Kim Cương,Cửa hàng Yody,Quần Jeans Co giãn,Bùi Hoàng Huyền,44,1,449000,0,449000,220000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1351,MEM-15911,2025-03-22,Q1-2025,Hà Nội,Hạng Vàng,Cửa hàng Yody,Áo Khoác Gió 3C Plus,Ngô Gia Khoa,149,3,499000,0,1497000,748000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1196,MEM-14340,2025-06-20,Q2-2025,Hải Phòng,Hạng Kim Cương,Cửa hàng Yody,Áo Polo Pique Mắt chim,Hồ Thu Hùng,89,3,299000,0,897000,431000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1269,MEM-17560,2025-08-25,Q3-2025,TP.HCM,Hạng Bạch Kim,Shopee Mall,Quần Jeans Co giãn,Đặng Đức Khoa,44,1,449000,0,449000,220000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1205,MEM-13994,2025-12-18,Q4-2025,TP.HCM,Hạng Bạc,TikTok Shop,Áo Thun Cotton Compact,Bùi Ngọc Linh,36,2,199000,30000,368000,183000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1104,MEM-10123,2025-01-03,Q1-2025,Hải Phòng,Hạng Vàng,Shopee Mall,Áo Thun Cotton Compact,Bùi Anh Quân,59,3,199000,0,597000,275000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1298,MEM-12890,2025-08-17,Q3-2025,Hà Nội,Hạng Kim Cương,TikTok Shop,Áo Thun Cotton Compact,Phạm Hoàng Tuấn,59,3,199000,0,597000,275000,Đã hủy,Đổi voucher sinh nhật hội viên
+YODY03-1302,MEM-15735,2025-01-04,Q1-2025,TP.HCM,Hạng Vàng,Cửa hàng Yody,Áo Polo Pique Mắt chim,Võ Minh Phúc,29,1,299000,0,299000,144000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1065,MEM-13104,2025-02-24,Q1-2025,TP.HCM,Hạng Bạc,Website Yody.vn,Bộ Đồ Gia Đình Yody,Lý Đức Thảo,179,3,599000,0,1797000,845000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1271,MEM-16229,2025-02-05,Q1-2025,Đà Nẵng,Hạng Bạch Kim,TikTok Shop,Áo Thun Cotton Compact,Đỗ Quốc Yến,79,4,199000,0,796000,366000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1270,MEM-15878,2025-12-12,Q4-2025,Đà Nẵng,Hạng Bạc,Website Yody.vn,Áo Khoác Gió 3C Plus,Đặng Gia Trang,49,1,499000,0,499000,250000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1289,MEM-18115,2025-11-04,Q4-2025,Đà Nẵng,Hạng Bạc,TikTok Shop,Áo Thun Cotton Compact,Đặng Anh Ngân,56,3,199000,30000,567000,275000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1098,MEM-18932,2025-07-17,Q3-2025,TP.HCM,Hạng Bạc,Shopee Mall,Quần Jeans Co giãn,Phạm Thanh Bình,134,3,449000,0,1347000,660000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1347,MEM-11768,2025-09-27,Q3-2025,Hải Dương,Hạng Bạc,TikTok Shop,Áo Polo Pique Mắt chim,Nguyễn Quốc Châu,89,3,299000,0,897000,431000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1086,MEM-19682,2025-06-23,Q2-2025,Hà Nội,Hạng Bạch Kim,Cửa hàng Yody,Áo Polo Pique Mắt chim,Đặng Khánh Hưng,89,3,299000,0,897000,431000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1085,MEM-14496,2025-02-13,Q1-2025,Hà Nội,Hạng Bạc,TikTok Shop,Áo Thun Cotton Compact,Hồ Ngọc Tùng,54,3,199000,50000,547000,275000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1239,MEM-16841,2025-12-27,Q4-2025,Hải Phòng,Hạng Bạch Kim,TikTok Shop,Bộ Đồ Gia Đình Yody,Nguyễn Minh Lan,179,3,599000,0,1797000,845000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1307,MEM-15920,2025-03-10,Q1-2025,Đà Nẵng,Hạng Bạc,TikTok Shop,Áo Khoác Gió 3C Plus,Phạm Thu Hưng,146,3,499000,30000,1467000,748000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1032,MEM-12797,2025-02-20,Q1-2025,TP.HCM,Hạng Bạc,Cửa hàng Yody,Bộ Đồ Gia Đình Yody,Phan Đức Lan,239,4,599000,0,2396000,1126000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1090,MEM-18237,2025-01-16,Q1-2025,Hải Dương,Hạng Vàng,TikTok Shop,Quần Jeans Co giãn,Ngô Quốc Vy,44,1,449000,0,449000,220000,hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1249,MEM-12566,2025-04-08,Q2-2025,Đà Nẵng,Hạng Kim Cương,Shopee Mall,Quần Jeans Co giãn,Hồ Văn Sơn,89,2,449000,0,898000,440000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1033,MEM-17923,2025-12-15,Q4-2025,TP.HCM,Hạng Bạch Kim,Shopee Mall,Áo Thun Cotton Compact,Lê Quốc Tùng,79,4,199000,0,796000,366000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1153,MEM-18442,2025-11-03,Q4-2025,Hải Phòng,Hạng Vàng,TikTok Shop,Áo Khoác Gió 3C Plus,Dương Văn Mai,46,1,499000,30000,469000,250000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1109,MEM-11994,2025-08-09,Q3-2025,Hải Dương,Hạng Bạch Kim,Cửa hàng Yody,Áo Khoác Gió 3C Plus,Đỗ Thu Ngân,99,2,499000,0,998000,499000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1133,MEM-11416,2025-12-09,Q4-2025,Đà Nẵng,Hạng Bạc,Cửa hàng Yody,Áo Thun Cotton Compact,Đặng Đức Quân,39,2,199000,0,398000,183000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1331,MEM-12130,2025-04-01,Q2-2025,Hải Dương,Hạng Kim Cương,Cửa hàng Yody,Bộ Đồ Gia Đình Yody,Phan Thanh Nam,59,1,599000,0,599000,282000,Hoàn trả,Mua lặp lại trong 60 ngày
+YODY03-1060,MEM-10314,2025-02-20,Q1-2025,TP.HCM,Hạng Vàng,Cửa hàng Yody,Bộ Đồ Gia Đình Yody,Phan Đức Nam,56,1,599000,30000,569000,282000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1177,MEM-19486,2025-01-21,Q1-2025,Hải Dương,Hạng Kim Cương,Cửa hàng Yody,Bộ Đồ Gia Đình Yody,Hồ Thanh Nam,119,2,599000,0,1198000,563000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1100,MEM-14013,2025-06-27,Q2-2025,TP.HCM,Hạng Bạch Kim,Cửa hàng Yody,Áo Khoác Gió 3C Plus,Đỗ Gia Linh,46,1,499000,30000,469000,250000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1044,MEM-10331,2025-10-06,Q4-2025,Hải Dương,Hạng Kim Cương,Cửa hàng Yody,Áo Thun Cotton Compact,Trần Minh Trang,34,2,199000,50000,348000,183000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1157,MEM-10490,2025-01-26,Q1-2025,Cần Thơ,Hạng Bạc,Cửa hàng Yody,Áo Polo Pique Mắt chim,Đỗ Gia Vy,89,3,299000,0,897000,431000,Đã hủy,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1348,MEM-14825,2025-11-10,Q4-2025,Cần Thơ,Hạng Kim Cương,Website Yody.vn,Áo Khoác Gió 3C Plus,Phạm Thu Sơn,94,2,499000,50000,948000,499000,hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1057,MEM-12554,2025-09-05,Q3-2025,Cần Thơ,Hạng Vàng,TikTok Shop,Áo Khoác Gió 3C Plus,Hồ Đức Giang,94,2,499000,50000,948000,499000,hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1306,MEM-15131,2025-10-23,Q4-2025,Đà Nẵng,Hạng Bạc,Shopee Mall,Áo Polo Pique Mắt chim,Nguyễn Quốc Giang,29,1,299000,0,299000,144000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1310,MEM-10099,2025-04-21,Q2-2025,Hải Dương,Hạng Bạch Kim,Website Yody.vn,Bộ Đồ Gia Đình Yody,Bùi Hải Trang,0,-1,599000,0,0,0,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1191,MEM-11518,2025-11-05,Q4-2025,Đà Nẵng,Hạng Bạch Kim,Shopee Mall,Áo Polo Pique Mắt chim,Huỳnh Thu Linh,29,1,299000,0,299000,144000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1016,MEM-16396,2025-08-28,Q3-2025,TP.HCM,Hạng Bạc,TikTok Shop,Áo Thun Cotton Compact,Lý Văn Long,76,4,199000,30000,766000,366000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1242,MEM-13403,2025-12-22,Q4-2025,Hà Nội,Hạng Kim Cương,Website Yody.vn,Quần Jeans Co giãn,Lê Khánh Hùng,41,1,449000,30000,419000,220000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1221,MEM-14202,2025-09-03,Q3-2025,Hà Nội,Hạng Bạch Kim,Website Yody.vn,Quần Jeans Co giãn,Đặng Thị Trang,89,2,449000,0,898000,440000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1167,MEM-10064,2025-04-23,Q2-2025,Cần Thơ,Hạng Kim Cương,Website Yody.vn,Quần Jeans Co giãn,Dương Hoàng Long,41,1,449000,30000,419000,220000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1209,MEM-10115,2025-06-27,Q2-2025,Hà Nội,Hạng Kim Cương,TikTok Shop,Áo Polo Pique Mắt chim,Trần Thị Nam,116,4,299000,30000,1166000,574000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1158,MEM-15939,2025-07-23,Q3-2025,TP.HCM,Hạng Bạch Kim,TikTok Shop,Áo Khoác Gió 3C Plus,Trần Phương Giang,149,3,499000,0,1497000,748000,Đã hủy,Tích điểm thành viên thành công
+YODY03-1118,MEM-13422,2025-03-20,Q1-2025,Hà Nội,Hạng Bạch Kim,Website Yody.vn,Áo Khoác Gió 3C Plus,Trần Bảo Trang,94,2,499000,50000,948000,499000,hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1281,MEM-16445,2025-10-10,Q4-2025,Hà Nội,Hạng Bạc,Cửa hàng Yody,Áo Thun Cotton Compact,Đặng Văn Huyền,59,3,199000,0,597000,275000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1129,MEM-12930,2025-06-26,Q2-2025,Hà Nội,Hạng Kim Cương,Shopee Mall,Quần Jeans Co giãn,Lý Hải Mai,44,1,449000,0,449000,220000,hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1210,MEM-14253,2025-10-04,Q4-2025,Cần Thơ,Hạng Bạc,TikTok Shop,Quần Jeans Co giãn,Võ Hoàng Bình,174,4,449000,50000,1746000,880000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1263,MEM-17032,2025-07-10,Q3-2025,Hà Nội,Hạng Vàng,Shopee Mall,Áo Thun Cotton Compact,Đặng Hoàng Hưng,19,1,199000,0,199000,92000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1225,MEM-18712,2025-08-08,Q3-2025,Cần Thơ,Hạng Kim Cương,Shopee Mall,Áo Polo Pique Mắt chim,Phan Anh Tùng,59,2,299000,0,598000,287000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1124,MEM-16055,2025-04-20,Q2-2025,Hà Nội,Hạng Vàng,Website Yody.vn,Áo Thun Cotton Compact,Vũ Thanh Tuấn,79,4,199000,0,796000,366000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1292,MEM-17985,2025-10-28,Q4-2025,Hải Dương,Hạng Bạch Kim,TikTok Shop,Bộ Đồ Gia Đình Yody,Vũ Đức Giang,234,4,599000,50000,2346000,1126000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1251,MEM-10197,2025-07-14,Q3-2025,Hải Dương,Hạng Vàng,TikTok Shop,Áo Thun Cotton Compact,Nguyễn Quốc An,59,3,199000,0,597000,275000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1166,MEM-12509,2025-07-16,Q3-2025,TP.HCM,Hạng Bạch Kim,Website Yody.vn,Áo Khoác Gió 3C Plus,Lý Phương Hà,99,2,499000,0,998000,499000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1061,MEM-13618,2025-04-03,Q2-2025,Cần Thơ,Hạng Bạc,Cửa hàng Yody,Áo Thun Cotton Compact,Hoàng Quốc Yến,56,3,199000,30000,567000,275000,hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1319,MEM-12151,2025-03-06,Q1-2025,Hải Phòng,Hạng Kim Cương,Cửa hàng Yody,Áo Khoác Gió 3C Plus,Lê Quốc Tuấn,96,2,499000,30000,968000,499000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1001,MEM-11916,2025-08-19,Q3-2025,Hải Phòng,Hạng Vàng,TikTok Shop,Quần Jeans Co giãn,Hồ Quốc Dũng,39,1,449000,50000,399000,220000,Hoàn trả,Tích điểm thành viên thành công
+YODY03-1107,MEM-10057,2025-10-06,Q4-2025,Đà Nẵng,Hạng Vàng,TikTok Shop,Áo Khoác Gió 3C Plus,Trần Thanh Nam,149,3,499000,0,1497000,748000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1165,MEM-11674,2025-05-12,Q2-2025,Đà Nẵng,Hạng Bạc,Website Yody.vn,Áo Polo Pique Mắt chim,Huỳnh Đức Bình,89,3,299000,0,897000,431000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1112,MEM-18121,2025-06-08,Q2-2025,Đà Nẵng,Hạng Vàng,Website Yody.vn,Bộ Đồ Gia Đình Yody,Đỗ Văn Sơn,56,1,599000,30000,569000,282000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1276,MEM-16358,2025-03-04,Q1-2025,Đà Nẵng,Hạng Bạc,Shopee Mall,Áo Thun Cotton Compact,Nguyễn Hoàng Quân,16,1,199000,30000,169000,92000,hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1297,MEM-16561,2025-10-20,Q4-2025,Hải Phòng,Hạng Kim Cương,TikTok Shop,Áo Khoác Gió 3C Plus,Hoàng Bảo Bình,146,3,499000,30000,1467000,748000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1010,MEM-10692,2025-12-11,Q4-2025,Cần Thơ,Hạng Bạc,TikTok Shop,Quần Jeans Co giãn,Hoàng Thị Tùng,134,3,449000,0,1347000,660000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1275,MEM-17626,2025-02-02,Q1-2025,TP.HCM,Hạng Bạc,Cửa hàng Yody,Bộ Đồ Gia Đình Yody,Đặng Gia Quân,119,2,599000,0,1198000,563000,Hoàn trả,Tích điểm thành viên thành công
+YODY03-1173,MEM-15482,2025-05-13,Q2-2025,Hải Phòng,Hạng Bạch Kim,Website Yody.vn,Quần Jeans Co giãn,Ngô Anh Quân,39,1,449000,50000,399000,220000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1321,MEM-13931,2025-11-01,Q4-2025,Hải Dương,Hạng Vàng,Cửa hàng Yody,Áo Polo Pique Mắt chim,Trần Đức Lan,86,3,299000,30000,867000,431000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1280,MEM-19178,2025-09-27,Q3-2025,TP.HCM,Hạng Kim Cương,Cửa hàng Yody,Quần Jeans Co giãn,Lê Ngọc Sơn,89,2,449000,0,898000,440000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1005,MEM-18574,2025-05-14,Q2-2025,TP.HCM,Hạng Vàng,Shopee Mall,Áo Polo Pique Mắt chim,Vũ Hải Dũng,89,3,299000,0,897000,431000,hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1069,MEM-19286,2025-03-10,Q1-2025,Đà Nẵng,Hạng Bạc,Website Yody.vn,Quần Jeans Co giãn,Vũ Gia Yến,89,2,449000,0,898000,440000,Hoàn trả,Khách đăng ký nâng hạng Vàng
+YODY03-1176,MEM-10981,2025-11-13,Q4-2025,TP.HCM,Hạng Kim Cương,TikTok Shop,Áo Khoác Gió 3C Plus,Hoàng Quốc Trang,94,2,499000,50000,948000,499000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1245,MEM-16365,2025-05-06,Q2-2025,Hải Phòng,Hạng Vàng,Shopee Mall,Áo Thun Cotton Compact,Huỳnh Khánh Phúc,59,3,199000,0,597000,275000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1137,MEM-14544,2025-11-06,Q4-2025,Hải Phòng,Hạng Bạc,TikTok Shop,Áo Thun Cotton Compact,Phan Phương Hà,19,1,199000,0,199000,92000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1084,MEM-16355,2025-11-28,Q4-2025,Hải Dương,Hạng Vàng,Shopee Mall,Áo Thun Cotton Compact,Đỗ Thanh Quân,76,4,199000,30000,766000,366000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1206,MEM-14459,2025-08-11,Q3-2025,Hải Dương,Hạng Kim Cương,Cửa hàng Yody,Quần Jeans Co giãn,Bùi Thanh Lan,84,2,449000,50000,848000,440000,hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1218,MEM-15677,2025-11-09,Q4-2025,Hà Nội,Hạng Bạch Kim,TikTok Shop,Áo Thun Cotton Compact,Đặng Phương Phúc,56,3,199000,30000,567000,275000,Hoàn trả,Mua lặp lại trong 60 ngày
+YODY03-1320,MEM-18938,2025-10-15,Q4-2025,Hải Phòng,Hạng Vàng,Shopee Mall,Áo Thun Cotton Compact,Đặng Thị Giang,16,1,199000,30000,169000,92000,Đã hủy,Mua lặp lại trong 60 ngày
+YODY03-1175,MEM-18674,2025-01-08,Q1-2025,Hải Phòng,Hạng Bạch Kim,Shopee Mall,Áo Khoác Gió 3C Plus,Ngô Ngọc Tuấn,149,3,499000,0,1497000,748000,hoàn thành,Tích điểm thành viên thành công
+YODY03-1273,MEM-17492,2025-09-24,Q3-2025,Đà Nẵng,Hạng Bạc,Cửa hàng Yody,Bộ Đồ Gia Đình Yody,Nguyễn Anh Hà,114,2,599000,50000,1148000,563000,Đã hủy,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1311,MEM-13023,2025-05-04,Q2-2025,Cần Thơ,Hạng Bạch Kim,Cửa hàng Yody,Áo Thun Cotton Compact,Vũ Thu Mai,16,1,199000,30000,169000,92000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1277,MEM-11754,2025-12-23,Q4-2025,Cần Thơ,Hạng Kim Cương,Website Yody.vn,Quần Jeans Co giãn,Hoàng Ngọc Quân,179,4,449000,0,1796000,880000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1253,MEM-16633,2025-03-12,Q1-2025,TP.HCM,Hạng Kim Cương,Website Yody.vn,Quần Jeans Co giãn,Đặng Hoàng Hùng,89,2,449000,0,898000,440000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1127,MEM-12307,2025-08-11,Q3-2025,Hà Nội,Hạng Bạc,TikTok Shop,Bộ Đồ Gia Đình Yody,Phạm Văn Thảo,119,2,599000,0,1198000,563000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1148,MEM-17698,2025-06-28,Q2-2025,Hải Dương,Hạng Bạch Kim,TikTok Shop,Quần Jeans Co giãn,Lê Thị Bình,0,0,449000,0,0,0,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1075,MEM-10014,2025-01-05,Q1-2025,Đà Nẵng,Hạng Bạch Kim,Cửa hàng Yody,Áo Polo Pique Mắt chim,Phan Hoàng Phúc,29,1,299000,0,299000,144000,Hoàn trả,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1272,MEM-12911,2025-11-01,Q4-2025,Hải Dương,Hạng Vàng,Cửa hàng Yody,Áo Thun Cotton Compact,Hoàng Minh Sơn,54,3,199000,50000,547000,275000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1360,MEM-13013,2025-01-25,Q1-2025,Cần Thơ,Hạng Vàng,Shopee Mall,Áo Thun Cotton Compact,Đỗ Bảo Linh,54,3,199000,50000,547000,275000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1283,MEM-18066,2025-01-16,Q1-2025,Hải Dương,Hạng Bạc,Cửa hàng Yody,Áo Thun Cotton Compact,Trần Minh Phúc,36,2,199000,30000,368000,183000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1308,MEM-12226,2025-01-11,Q1-2025,Hải Dương,Hạng Bạc,Shopee Mall,Quần Jeans Co giãn,Võ Ngọc An,89,2,449000,0,898000,440000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1255,MEM-18171,2025-12-15,Q4-2025,Cần Thơ,Hạng Vàng,TikTok Shop,Áo Polo Pique Mắt chim,Lý Minh Hưng,56,2,299000,30000,568000,287000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1206,MEM-14459,2025-08-11,Q3-2025,Hải Dương,Hạng Kim Cương,Cửa hàng Yody,Quần Jeans Co giãn,Bùi Thanh Lan,84,2,449000,50000,848000,440000,hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1226,MEM-14981,2025-08-21,Q3-2025,Đà Nẵng,Hạng Bạc,Cửa hàng Yody,Quần Jeans Co giãn,Bùi Đức Khoa,134,3,449000,0,1347000,660000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1146,MEM-18173,2025-10-08,Q4-2025,TP.HCM,Hạng Bạc,Cửa hàng Yody,Áo Khoác Gió 3C Plus,Đặng Minh Mai,49,1,499000,0,499000,250000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1154,MEM-11300,2025-05-20,Q2-2025,Hà Nội,Hạng Vàng,TikTok Shop,Quần Jeans Co giãn,Phan Hoàng Giang,179,4,449000,0,1796000,880000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1325,MEM-18974,2025-11-11,Q4-2025,Cần Thơ,Hạng Kim Cương,Shopee Mall,Bộ Đồ Gia Đình Yody,Đặng Gia Lan,59,1,599000,0,599000,282000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1174,MEM-16445,2025-05-28,Q2-2025,TP.HCM,Hạng Vàng,Website Yody.vn,Áo Thun Cotton Compact,Hồ Gia Phúc,34,2,199000,50000,348000,183000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1186,MEM-12785,2025-09-21,Q3-2025,TP.HCM,Hạng Bạch Kim,TikTok Shop,Bộ Đồ Gia Đình Yody,Lê Khánh Quân,54,1,599000,50000,549000,282000,hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1051,MEM-17807,2025-02-24,Q1-2025,Hải Phòng,Hạng Kim Cương,Cửa hàng Yody,Áo Thun Cotton Compact,Võ Phương Giang,74,4,199000,50000,746000,366000,Đã hủy,Tích điểm thành viên thành công
+YODY03-1309,MEM-18669,2025-08-22,Q3-2025,Hải Phòng,Hạng Bạc,Website Yody.vn,Áo Polo Pique Mắt chim,Đỗ Ngọc An,29,1,299000,0,299000,144000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1315,MEM-14064,2025-10-11,Q4-2025,Đà Nẵng,Hạng Bạc,Cửa hàng Yody,Quần Jeans Co giãn,Huỳnh Văn An,84,2,449000,50000,848000,440000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1312,MEM-14723,2025-01-20,Q1-2025,Đà Nẵng,Hạng Kim Cương,Website Yody.vn,Áo Polo Pique Mắt chim,Phạm Bảo Khoa,84,3,299000,50000,847000,431000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1007,MEM-12274,2025-08-04,Q3-2025,Hải Dương,Hạng Kim Cương,Shopee Mall,Bộ Đồ Gia Đình Yody,Phạm Thị Trang,179,3,599000,0,1797000,845000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1200,MEM-17585,2025-09-28,Q3-2025,Hà Nội,Hạng Kim Cương,Shopee Mall,Áo Thun Cotton Compact,Phan Ngọc Hưng,79,4,199000,0,796000,366000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1145,MEM-17343,2025-03-22,Q1-2025,Đà Nẵng,Hạng Vàng,Cửa hàng Yody,Áo Khoác Gió 3C Plus,Lê Phương Trang,99,2,499000,0,998000,499000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1113,MEM-18731,2025-04-07,Q2-2025,Hải Dương,Hạng Bạc,TikTok Shop,Áo Thun Cotton Compact,Lê Thanh Thảo,39,2,199000,0,398000,183000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1314,MEM-10527,2025-11-02,Q4-2025,Đà Nẵng,Hạng Kim Cương,TikTok Shop,Áo Thun Cotton Compact,Phan Hoàng Trang,74,4,199000,50000,746000,366000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1097,MEM-17399,2025-05-02,Q2-2025,Hải Dương,Hạng Kim Cương,Shopee Mall,Áo Polo Pique Mắt chim,Lê Khánh Tuấn,54,2,299000,50000,548000,287000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1103,MEM-10613,2025-01-26,Q1-2025,Hải Phòng,Hạng Vàng,Shopee Mall,Áo Khoác Gió 3C Plus,Bùi Ngọc Hưng,46,1,499000,30000,469000,250000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1285,MEM-15803,2025-10-05,Q4-2025,Hà Nội,Hạng Bạch Kim,Shopee Mall,Bộ Đồ Gia Đình Yody,Bùi Hoàng Tùng,59,1,599000,0,599000,282000,Hoàn trả,Khách đăng ký nâng hạng Vàng
+YODY03-1020,MEM-17846,2025-06-17,Q2-2025,Hải Phòng,Hạng Kim Cương,Cửa hàng Yody,Áo Thun Cotton Compact,Đỗ Thanh Châu,0,-2,199000,0,0,0,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1216,MEM-15392,2025-05-16,Q2-2025,Hà Nội,Hạng Kim Cương,Cửa hàng Yody,Quần Jeans Co giãn,Võ Hoàng Nam,89,2,449000,0,898000,440000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1279,MEM-19832,2025-04-12,Q2-2025,Hà Nội,Hạng Bạch Kim,TikTok Shop,Bộ Đồ Gia Đình Yody,Phạm Ngọc Trang,179,3,599000,0,1797000,845000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1059,MEM-15020,2025-03-06,Q1-2025,Hà Nội,Hạng Bạch Kim,Cửa hàng Yody,Bộ Đồ Gia Đình Yody,Bùi Minh Long,174,3,599000,50000,1747000,845000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1048,MEM-16486,2025-07-14,Q3-2025,Hải Dương,Hạng Vàng,Shopee Mall,Quần Jeans Co giãn,Trần Ngọc Nam,44,1,449000,0,449000,220000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1194,MEM-11363,2025-01-14,Q1-2025,Cần Thơ,Hạng Kim Cương,Website Yody.vn,Bộ Đồ Gia Đình Yody,Trần Quốc Ngân,179,3,599000,0,1797000,845000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1128,MEM-16262,2025-10-10,Q4-2025,Hải Phòng,Hạng Vàng,TikTok Shop,Bộ Đồ Gia Đình Yody,Đỗ Thanh Giang,114,2,599000,50000,1148000,563000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1202,MEM-12574,2025-01-20,Q1-2025,TP.HCM,Hạng Bạch Kim,TikTok Shop,Bộ Đồ Gia Đình Yody,Hoàng Ngọc Quân,116,2,599000,30000,1168000,563000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1364,MEM-10138,2025-02-04,Q1-2025,TP.HCM,Hạng Vàng,Shopee Mall,Áo Khoác Gió 3C Plus,Bùi Thanh Châu,149,3,499000,0,1497000,748000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1223,MEM-18883,2025-02-27,Q1-2025,Hải Dương,Hạng Bạch Kim,TikTok Shop,Quần Jeans Co giãn,Trần Văn Tùng,89,2,449000,0,898000,440000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1278,MEM-10613,2025-06-16,Q2-2025,TP.HCM,Hạng Vàng,Shopee Mall,Áo Polo Pique Mắt chim,Hồ Hoàng Tùng,29,1,299000,0,299000,144000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1234,MEM-12372,2025-07-01,Q3-2025,Hải Phòng,Hạng Kim Cương,TikTok Shop,Áo Khoác Gió 3C Plus,Lý Thanh Giang,96,2,499000,30000,968000,499000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1092,MEM-17905,2025-01-21,Q1-2025,Cần Thơ,Hạng Bạc,TikTok Shop,Áo Khoác Gió 3C Plus,Hoàng Bảo Sơn,49,1,499000,0,499000,250000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1338,MEM-10686,2025-01-25,Q1-2025,Đà Nẵng,Hạng Bạch Kim,Cửa hàng Yody,Áo Polo Pique Mắt chim,Vũ Gia Tuấn,59,2,299000,0,598000,287000,Đã hủy,Tích điểm thành viên thành công
+YODY03-1106,MEM-19433,2025-02-02,Q1-2025,Đà Nẵng,Hạng Bạch Kim,Shopee Mall,Quần Jeans Co giãn,Hồ Hoàng Tùng,129,3,449000,50000,1297000,660000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1211,MEM-11598,2025-09-17,Q3-2025,Cần Thơ,Hạng Bạch Kim,Cửa hàng Yody,Quần Jeans Co giãn,Vũ Minh Long,41,1,449000,30000,419000,220000,Đã hủy,Mua lặp lại trong 60 ngày
+YODY03-1243,MEM-14619,2025-11-22,Q4-2025,TP.HCM,Hạng Bạc,Website Yody.vn,Quần Jeans Co giãn,Lê Phương Khoa,39,1,449000,50000,399000,220000,hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1058,MEM-12148,2025-11-21,Q4-2025,TP.HCM,Hạng Bạc,TikTok Shop,Áo Thun Cotton Compact,Huỳnh Phương Thảo,59,3,199000,0,597000,275000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1330,MEM-18947,2025-03-15,Q1-2025,TP.HCM,Hạng Kim Cương,Shopee Mall,Áo Thun Cotton Compact,Hoàng Thu Long,19,1,199000,0,199000,92000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1247,MEM-16178,2025-08-01,Q3-2025,TP.HCM,Hạng Vàng,Website Yody.vn,Áo Khoác Gió 3C Plus,Phan Đức Hà,99,2,499000,0,998000,499000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1088,MEM-19988,2025-05-28,Q2-2025,Cần Thơ,Hạng Vàng,Shopee Mall,Quần Jeans Co giãn,Vũ Bảo Phúc,176,4,449000,30000,1766000,880000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1179,MEM-11746,2025-11-13,Q4-2025,Cần Thơ,Hạng Vàng,Cửa hàng Yody,Bộ Đồ Gia Đình Yody,Võ Văn Yến,119,2,599000,0,1198000,563000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1261,MEM-17623,2025-10-02,Q4-2025,Cần Thơ,Hạng Bạc,TikTok Shop,Quần Jeans Co giãn,Bùi Gia Giang,134,3,449000,0,1347000,660000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1231,MEM-16825,2025-12-22,Q4-2025,Hải Phòng,Hạng Vàng,Cửa hàng Yody,Quần Jeans Co giãn,Vũ Đức Lan,131,3,449000,30000,1317000,660000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1252,MEM-10332,2025-09-05,Q3-2025,Cần Thơ,Hạng Bạc,Shopee Mall,Bộ Đồ Gia Đình Yody,Bùi Quốc Linh,239,4,599000,0,2396000,1126000,Đã hủy,Mua lặp lại trong 60 ngày
+YODY03-1066,MEM-10637,2025-03-24,Q1-2025,TP.HCM,Hạng Bạc,TikTok Shop,Áo Polo Pique Mắt chim,Phạm Minh Bình,116,4,299000,30000,1166000,574000,Hoàn trả,Mua lặp lại trong 60 ngày
+YODY03-1162,MEM-18326,2025-11-28,Q4-2025,Hải Phòng,Hạng Bạc,Cửa hàng Yody,Áo Polo Pique Mắt chim,Vũ Quốc Huyền,59,2,299000,0,598000,287000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1228,MEM-12049,2025-02-22,Q1-2025,Cần Thơ,Hạng Vàng,Cửa hàng Yody,Áo Thun Cotton Compact,Bùi Thanh Sơn,16,1,199000,30000,169000,92000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1185,MEM-12860,2025-11-03,Q4-2025,Đà Nẵng,Hạng Vàng,Cửa hàng Yody,Áo Khoác Gió 3C Plus,Lý Ngọc Quân,196,4,499000,30000,1966000,998000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1306,MEM-15131,2025-10-23,Q4-2025,Đà Nẵng,Hạng Bạc,Shopee Mall,Áo Polo Pique Mắt chim,Nguyễn Quốc Giang,29,1,299000,0,299000,144000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1047,MEM-10629,2025-05-25,Q2-2025,Đà Nẵng,Hạng Vàng,Website Yody.vn,Áo Polo Pique Mắt chim,Vũ Thu An,29,1,299000,0,299000,144000,Đã hủy,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1212,MEM-14865,2025-06-16,Q2-2025,Hải Dương,Hạng Vàng,Cửa hàng Yody,Áo Thun Cotton Compact,Vũ Thu Hà,39,2,199000,0,398000,183000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1215,MEM-12593,2025-10-01,Q4-2025,Hải Dương,Hạng Bạc,Shopee Mall,Áo Polo Pique Mắt chim,Ngô Khánh Châu,54,2,299000,50000,548000,287000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1156,MEM-15150,2025-06-27,Q2-2025,Hải Phòng,Hạng Vàng,Shopee Mall,Quần Jeans Co giãn,Phạm Anh Lan,129,3,449000,50000,1297000,660000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1031,MEM-14142,2025-10-01,Q4-2025,TP.HCM,Hạng Vàng,TikTok Shop,Áo Khoác Gió 3C Plus,Trần Bảo Yến,149,3,499000,0,1497000,748000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1250,MEM-17671,2025-05-14,Q2-2025,Hải Phòng,Hạng Bạc,Shopee Mall,Áo Khoác Gió 3C Plus,Phan Thị Bình,149,3,499000,0,1497000,748000,Đã hủy,Mua lặp lại trong 60 ngày
+YODY03-1327,MEM-13264,2025-04-10,Q2-2025,Hà Nội,Hạng Bạch Kim,Cửa hàng Yody,Quần Jeans Co giãn,Đặng Bảo Nam,129,3,449000,50000,1297000,660000,Đã hủy,Mua lặp lại trong 60 ngày
+YODY03-1055,MEM-15581,2025-06-08,Q2-2025,Cần Thơ,Hạng Kim Cương,TikTok Shop,Áo Polo Pique Mắt chim,Lý Quốc Long,59,2,299000,0,598000,287000,hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1316,MEM-15499,2025-03-06,Q1-2025,Hải Dương,Hạng Bạch Kim,Shopee Mall,Áo Thun Cotton Compact,Hoàng Gia Hà,19,1,199000,0,199000,92000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1361,MEM-16336,2025-06-04,Q2-2025,Hải Phòng,Hạng Vàng,Shopee Mall,Quần Jeans Co giãn,Võ Thị Lan,89,2,449000,0,898000,440000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1353,MEM-17455,2025-05-14,Q2-2025,Hải Dương,Hạng Vàng,Cửa hàng Yody,Bộ Đồ Gia Đình Yody,Ngô Hải Nam,179,3,599000,0,1797000,845000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1299,MEM-13222,2025-01-04,Q1-2025,Hải Dương,Hạng Bạch Kim,TikTok Shop,Quần Jeans Co giãn,Ngô Gia Hưng,86,2,449000,30000,868000,440000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1068,MEM-16553,2025-02-07,Q1-2025,Hải Dương,Hạng Vàng,Cửa hàng Yody,Quần Jeans Co giãn,Đỗ Ngọc Tùng,129,3,449000,50000,1297000,660000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1168,MEM-13131,2025-04-21,Q2-2025,Cần Thơ,Hạng Bạch Kim,Cửa hàng Yody,Áo Thun Cotton Compact,Vũ Văn Khoa,36,2,199000,30000,368000,183000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1111,MEM-11654,2025-04-09,Q2-2025,Hải Phòng,Hạng Kim Cương,Website Yody.vn,Áo Polo Pique Mắt chim,Nguyễn Anh Tùng,116,4,299000,30000,1166000,574000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1229,MEM-13977,2025-02-22,Q1-2025,Hà Nội,Hạng Kim Cương,Website Yody.vn,Quần Jeans Co giãn,Phan Văn Hưng,84,2,449000,50000,848000,440000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1318,MEM-15492,2025-02-26,Q1-2025,Hải Dương,Hạng Vàng,TikTok Shop,Áo Thun Cotton Compact,Huỳnh Thanh Quân,56,3,199000,30000,567000,275000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1120,MEM-16778,2025-08-02,Q3-2025,Hải Dương,Hạng Bạc,Website Yody.vn,Áo Thun Cotton Compact,Ngô Gia Huyền,15,1,199000,39800,159200,92000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1182,MEM-11131,2025-03-17,Q1-2025,Đà Nẵng,Hạng Bạch Kim,Shopee Mall,Áo Khoác Gió 3C Plus,Lê Văn Khoa,199,4,499000,0,1996000,998000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1054,MEM-17997,2025-07-10,Q3-2025,Hải Phòng,Hạng Bạch Kim,TikTok Shop,Bộ Đồ Gia Đình Yody,Dương Quốc Mai,239,4,599000,0,2396000,1126000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1246,MEM-17811,2025-08-15,Q3-2025,Hà Nội,Hạng Bạch Kim,Cửa hàng Yody,Áo Thun Cotton Compact,Bùi Thị Giang,79,4,199000,0,796000,366000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1254,MEM-15035,2025-02-10,Q1-2025,Hải Dương,Hạng Bạch Kim,TikTok Shop,Áo Khoác Gió 3C Plus,Bùi Văn Long,49,1,499000,0,499000,250000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1022,MEM-12933,2025-08-24,Q3-2025,TP.HCM,Hạng Kim Cương,Shopee Mall,Áo Khoác Gió 3C Plus,Lý Hoàng Vy,49,1,499000,0,499000,250000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1065,MEM-13104,2025-02-24,Q1-2025,TP.HCM,Hạng Bạc,Website Yody.vn,Bộ Đồ Gia Đình Yody,Lý Đức Thảo,179,3,599000,0,1797000,845000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1017,MEM-11385,2025-01-10,Q1-2025,Đà Nẵng,Hạng Vàng,Cửa hàng Yody,Áo Polo Pique Mắt chim,Đặng Ngọc Hưng,119,4,299000,0,1196000,574000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1241,MEM-13787,2025-09-10,Q3-2025,Hải Phòng,Hạng Vàng,Website Yody.vn,Quần Jeans Co giãn,Phan Minh Châu,39,1,449000,50000,399000,220000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1147,MEM-19470,2025-06-10,Q2-2025,TP.HCM,Hạng Kim Cương,TikTok Shop,Quần Jeans Co giãn,Hoàng Phương Trang,174,4,449000,50000,1746000,880000,hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1027,MEM-10666,2025-03-10,Q1-2025,Hà Nội,Hạng Kim Cương,Website Yody.vn,Áo Thun Cotton Compact,Vũ Quốc Trang,16,1,199000,30000,169000,92000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1078,MEM-10597,2025-02-22,Q1-2025,Cần Thơ,Hạng Bạch Kim,Shopee Mall,Quần Jeans Co giãn,Dương Thanh Mai,134,3,449000,0,1347000,660000,Hoàn trả,Tích điểm thành viên thành công
+YODY03-1219,MEM-12872,2025-07-14,Q3-2025,Cần Thơ,Hạng Vàng,Website Yody.vn,Áo Polo Pique Mắt chim,Đỗ Quốc Long,0,-2,299000,0,0,0,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1333,MEM-14114,2025-01-03,Q1-2025,Cần Thơ,Hạng Kim Cương,TikTok Shop,Áo Polo Pique Mắt chim,Lý Thu Hùng,119,4,299000,0,1196000,574000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1093,MEM-13196,2025-08-05,Q3-2025,Hải Dương,Hạng Bạch Kim,TikTok Shop,Áo Polo Pique Mắt chim,Nguyễn Gia Huyền,84,3,299000,50000,847000,431000,Hoàn trả,Mua lặp lại trong 60 ngày
+YODY03-1197,MEM-19182,2025-01-21,Q1-2025,Đà Nẵng,Hạng Bạc,TikTok Shop,Áo Polo Pique Mắt chim,Ngô Bảo An,84,3,299000,50000,847000,431000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1288,MEM-11557,2025-05-11,Q2-2025,Hải Phòng,Hạng Kim Cương,Cửa hàng Yody,Áo Khoác Gió 3C Plus,Bùi Hoàng Ngân,99,2,499000,0,998000,499000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1040,MEM-10366,2025-01-01,Q1-2025,Đà Nẵng,Hạng Vàng,Shopee Mall,Bộ Đồ Gia Đình Yody,Nguyễn Anh Sơn,174,3,599000,50000,1747000,845000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1237,MEM-14443,2025-03-06,Q1-2025,Cần Thơ,Hạng Vàng,TikTok Shop,Áo Khoác Gió 3C Plus,Vũ Phương Huyền,194,4,499000,50000,1946000,998000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1152,MEM-10123,2025-08-16,Q3-2025,Hải Dương,Hạng Bạc,TikTok Shop,Bộ Đồ Gia Đình Yody,Ngô Bảo Lan,119,2,599000,0,1198000,563000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1080,MEM-12387,2025-12-23,Q4-2025,Hà Nội,Hạng Kim Cương,Website Yody.vn,Áo Polo Pique Mắt chim,Lý Quốc Nam,29,1,299000,0,299000,144000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1340,MEM-12214,2025-12-15,Q4-2025,TP.HCM,Hạng Vàng,Website Yody.vn,Áo Polo Pique Mắt chim,Hồ Ngọc Lan,84,3,299000,50000,847000,431000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1213,MEM-10825,2025-06-24,Q2-2025,Hải Dương,Hạng Vàng,Website Yody.vn,Áo Thun Cotton Compact,Bùi Văn Giang,16,1,199000,30000,169000,92000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1170,MEM-15527,2025-08-15,Q3-2025,Hải Dương,Hạng Bạch Kim,TikTok Shop,Áo Thun Cotton Compact,Lê Văn Hưng,56,3,199000,30000,567000,275000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1224,MEM-13638,2025-04-04,Q2-2025,Hải Dương,Hạng Bạc,Cửa hàng Yody,Áo Polo Pique Mắt chim,Hồ Minh Ngân,89,3,299000,0,897000,431000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1021,MEM-11585,2025-01-01,Q1-2025,TP.HCM,Hạng Kim Cương,Shopee Mall,Quần Jeans Co giãn,Dương Minh Phúc,89,2,449000,0,898000,440000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1076,MEM-13246,2025-01-11,Q1-2025,Đà Nẵng,Hạng Vàng,TikTok Shop,Áo Polo Pique Mắt chim,Hoàng Hoàng An,84,3,299000,50000,847000,431000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1290,MEM-17257,2025-04-10,Q2-2025,Cần Thơ,Hạng Bạc,Shopee Mall,Áo Polo Pique Mắt chim,Vũ Bảo Hưng,24,1,299000,50000,249000,144000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1232,MEM-11115,2025-06-09,Q2-2025,TP.HCM,Hạng Kim Cương,Website Yody.vn,Áo Polo Pique Mắt chim,Trần Hải Hùng,24,1,299000,50000,249000,144000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1121,MEM-14033,2025-05-19,Q2-2025,Cần Thơ,Hạng Kim Cương,Shopee Mall,Áo Thun Cotton Compact,Dương Đức Hùng,74,4,199000,50000,746000,366000,Đã hủy,Tích điểm thành viên thành công
+YODY03-1033,MEM-17923,2025-12-15,Q4-2025,TP.HCM,Hạng Bạch Kim,Shopee Mall,Áo Thun Cotton Compact,Lê Quốc Tùng,79,4,199000,0,796000,366000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1336,MEM-16542,2025-12-03,Q4-2025,Cần Thơ,Hạng Bạc,Cửa hàng Yody,Áo Polo Pique Mắt chim,Huỳnh Thanh Linh,24,1,299000,50000,249000,144000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1228,MEM-12049,2025-02-22,Q1-2025,Cần Thơ,Hạng Vàng,Cửa hàng Yody,Áo Thun Cotton Compact,Bùi Thanh Sơn,16,1,199000,30000,169000,92000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1029,MEM-10173,2025-09-14,Q3-2025,Cần Thơ,Hạng Bạc,TikTok Shop,Áo Thun Cotton Compact,Đặng Quốc Châu,56,3,199000,30000,567000,275000,hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1181,MEM-11095,2025-06-18,Q2-2025,Cần Thơ,Hạng Kim Cương,TikTok Shop,Quần Jeans Co giãn,Lê Minh Giang,179,4,449000,0,1796000,880000,Hoàn thành,Đổi voucher sinh nhật hội viên
+YODY03-1035,MEM-13432,2025-09-04,Q3-2025,Cần Thơ,Hạng Bạch Kim,Cửa hàng Yody,Áo Polo Pique Mắt chim,Phan Bảo Giang,89,3,299000,0,897000,431000,Hoàn thành,Mua lặp lại trong 60 ngày
+YODY03-1245,MEM-16365,2025-05-06,Q2-2025,Hải Phòng,Hạng Vàng,Shopee Mall,Áo Thun Cotton Compact,Huỳnh Khánh Phúc,59,3,199000,0,597000,275000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1131,MEM-10661,2025-01-19,Q1-2025,Cần Thơ,Hạng Kim Cương,Cửa hàng Yody,Áo Thun Cotton Compact,Vũ Quốc Nam,39,2,199000,0,398000,183000,Hoàn thành,Yêu cầu kiểm tra điểm tích lũy
+YODY03-1105,MEM-16399,2025-07-14,Q3-2025,Hải Phòng,Hạng Kim Cương,Cửa hàng Yody,Bộ Đồ Gia Đình Yody,Võ Ngọc Huyền,119,2,599000,0,1198000,563000,Đã hủy,Tích điểm thành viên thành công
+YODY03-1160,MEM-18554,2025-03-18,Q1-2025,Hải Phòng,Hạng Vàng,TikTok Shop,Áo Thun Cotton Compact,Hoàng Đức Hưng,15,1,199000,39800,159200,92000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1079,MEM-10989,2025-10-12,Q4-2025,Hà Nội,Hạng Kim Cương,Cửa hàng Yody,Áo Thun Cotton Compact,Hoàng Khánh Giang,76,4,199000,30000,766000,366000,Hoàn trả,Đổi voucher sinh nhật hội viên
+YODY03-1046,MEM-19257,2025-03-22,Q1-2025,Hải Dương,Hạng Bạch Kim,Cửa hàng Yody,Áo Khoác Gió 3C Plus,Nguyễn Gia Yến,196,4,499000,30000,1966000,998000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1062,MEM-17109,2025-02-23,Q1-2025,Hà Nội,Hạng Bạc,Shopee Mall,Áo Polo Pique Mắt chim,Ngô Anh An,29,1,299000,0,299000,144000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1256,MEM-12431,2025-06-06,Q2-2025,Đà Nẵng,Hạng Vàng,TikTok Shop,Áo Thun Cotton Compact,Vũ Bảo Linh,16,1,199000,30000,169000,92000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1317,MEM-16870,2025-12-21,Q4-2025,Cần Thơ,Hạng Kim Cương,TikTok Shop,Áo Thun Cotton Compact,Nguyễn Văn Phúc,39,2,199000,0,398000,183000,Hoàn thành,Khách đăng ký nâng hạng Vàng
+YODY03-1171,MEM-17311,2025-03-07,Q1-2025,Đà Nẵng,Hạng Vàng,Website Yody.vn,Áo Thun Cotton Compact,Võ Anh Khoa,39,2,199000,0,398000,183000,Hoàn thành,Tích điểm thành viên thành công
+YODY03-1041,MEM-10844,2025-02-15,Q1-2025,TP.HCM,Hạng Bạch Kim,Shopee Mall,Áo Polo Pique Mắt chim,Phan Thanh Thảo,116,4,299000,30000,1166000,574000,Hoàn thành,Khách đăng ký nâng hạng Vàng

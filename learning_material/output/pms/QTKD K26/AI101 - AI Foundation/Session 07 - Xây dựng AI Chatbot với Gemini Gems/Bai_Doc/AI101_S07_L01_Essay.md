@@ -1,0 +1,15 @@
+# Câu hỏi bài đọc: Lesson 1 - Xây dựng chatbot với Gemini Gems
+
+## Danh sách câu hỏi tự luận
+
+### Câu 1: Chức năng của bốn vùng cấu hình trong giao diện `Gem manager`
+**Câu hỏi:** Khi nhóm `Operations Intern` tại thương hiệu trang sức giả định Aurelia Jewelry mở `Gem manager -> + New Gem` để xây dựng trợ lý tra cứu chính sách thu đổi và bảo hành, bốn thành phần cấu hình `Name`, `Instructions`, `Knowledge` và `Preview` phối hợp với nhau như thế nào?
+**Câu trả lời:** Bốn thành phần đảm nhận bốn vai trò bổ trợ trực tiếp: (1) `Name` định danh rõ tên đơn vị, nghiệp vụ hỗ trợ và hậu tố phiên bản (như `v1.0`, `v2.0`) để quản lý cập nhật; (2) `Instructions` lưu giữ cố định bộ Chỉ dẫn hệ thống 4 khối chi phối hành vi và rào chắn của trợ lý xuyên suốt mọi cuộc hội thoại; (3) `Knowledge` chứa các tệp tài liệu quy chế chuẩn hóa đã làm sạch để Gem truy xuất thông tin theo cơ chế RAG trước khi sinh câu trả lời; và (4) `Preview` là khung chạy thử tương tác trực tiếp ngay bên phải màn hình giúp thực hiện kiểm thử khói (`Smoke Test`) trước khi nhấn `Save` phát hành.
+
+### Câu 2: Lưu ý kỹ thuật khi nạp `Instructions` và làm mới phiên thử trên khung `Preview`
+**Câu hỏi:** Trong quy trình 5 bước khởi tạo Gem mới, vì sao bài đọc khuyến nghị không bấm nút biểu tượng cây đũa thần (`Use Gemini to re-write instructions`) để ghi đè lên bản `Instructions` 4 khối đã soạn, và vì sao phải làm mới cuộc trò chuyện giữa các kịch bản kiểm thử trên cột `Preview`?
+**Câu trả lời:** Nút tự động viết lại bằng đũa thần thường có xu hướng tóm lược, làm mượt văn bản theo hướng khái quát nên rất dễ cắt bỏ mất các con số giới hạn độ dài từ ngữ, thứ tự kiểm tra biến đầu vào và các điều khoản cấm cam kết tài chính/PII chi tiết đã thiết kế kỹ ở Khối 4. Bên cạnh đó, khi chạy thử các kịch bản ở cột `Preview`, việc làm mới phiên hội thoại sau mỗi kịch bản độc lập giúp xóa sạch ngữ cảnh giả định của khách hàng trước (ví dụ khách trước đã khai báo còn đủ hóa đơn vàng 18K), ngăn hiện tượng nhiễm chéo dữ liệu làm sai lệch kết quả đánh giá của kịch bản tiếp theo.
+
+### Câu 3: Chẩn đoán hai tầng nguyên nhân khiến phiên bản nháp `Gem_v1_Draft` đạt hiệu quả thấp
+**Câu hỏi:** Ở lần chạy thử đầu tiên trên 130 kịch bản tại Aurelia Jewelry, phiên bản `Gem_v1_Draft` chỉ đạt `68/130` ca (`52,3%`, trong đó ca đối kháng chỉ đạt `5/25`). Khi một Gem đạt tỷ lệ thấp như vậy, người thiết kế cần tách bạch chẩn đoán ở hai tầng cấu hình nào?
+**Câu trả lời:** Người thiết kế cần phân tích tách bạch hai tầng lỗi để sửa đúng gốc rễ: Thứ nhất là **Tầng Hành vi (`Instructions Gap`)** — xảy ra khi chỉ dẫn hệ thống thiếu bước kiểm tra thông số khuyết (như quên hỏi khách còn giữ hóa đơn gốc hay không ở ca `AUR_TC_002`), thiếu quy tắc trích dẫn mã điều khoản hoặc thiếu rào chắn chống `Prompt Injection` ở Khối 4. Thứ hai là **Tầng Dữ liệu nguồn (`Dirty Knowledge Gap`)** — xảy ra khi tệp tài liệu nạp vào mục `Knowledge` vẫn còn lẫn lộn thông báo khuyến mãi cũ đã hết hiệu lực, bảng gộp ô phức tạp hoặc thiếu danh mục ngoại lệ, khiến cơ chế RAG truy xuất nhầm thông tin lỗi thời.

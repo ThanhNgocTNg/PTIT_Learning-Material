@@ -1,0 +1,151 @@
+﻿KB_Item_ID,Old_Device_Model,Condition_Grade,Base_Buyback_VND,Condition_Deduction_VND,DMember_TradeIn_Subsidy_VND,Estimated_Final_Support_VND,Escalation_Required,Target_Upgrade_Model,New_Device_Price_VND,Sheets_Estimated_TopUp_VND
+DGP_TI_001,Điện thoại Flagship A14 256GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1000000,9500000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,22490000
+DGP_TI_002,Điện thoại Ultra S23 256GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1500000,12300000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,17690000
+DGP_TI_003,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,2000000,14700000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,13290000
+DGP_TI_004,Máy Tính Bảng Tab Air 5 Wifi,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Máy Tính Bảng Tab Air 6 Wifi,16490000,3090000
+DGP_TI_005,Điện thoại SmartPro 13T,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1500000,10000000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,6990000
+DGP_TI_006,Điện thoại Flagship A14 256GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,2000000,12800000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,19190000
+DGP_TI_007,Điện thoại Ultra S23 256GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1000000,13700000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,16290000
+DGP_TI_008,Laptop Mỏng Nhẹ Air M1 8GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Laptop Mỏng Nhẹ Air M3 16GB,27990000,14590000
+DGP_TI_009,Máy Tính Bảng Tab Air 5 Wifi,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,2000000,10500000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,5990000
+DGP_TI_010,Điện thoại SmartPro 13T,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1000000,11800000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,5190000
+DGP_TI_011,Điện thoại Flagship A14 256GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1500000,14200000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,17790000
+DGP_TI_012,Điện thoại Ultra S23 256GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại Ultra S24 256GB,29990000,16590000
+DGP_TI_013,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1000000,9500000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,18490000
+DGP_TI_014,Máy Tính Bảng Tab Air 5 Wifi,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1500000,12300000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,4190000
+DGP_TI_015,Điện thoại SmartPro 13T,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,2000000,14700000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,2290000
+DGP_TI_016,Điện thoại Flagship A14 256GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại Flagship A16 256GB,31990000,18590000
+DGP_TI_017,Điện thoại Ultra S23 256GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1500000,10000000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,19990000
+DGP_TI_018,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,2000000,12800000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,15190000
+DGP_TI_019,Máy Tính Bảng Tab Air 5 Wifi,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1000000,13700000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,2790000
+DGP_TI_020,Điện thoại SmartPro 13T,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại SmartPro 14T 512GB,16990000,3590000
+DGP_TI_021,Điện thoại Flagship A14 256GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,2000000,10500000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,21490000
+DGP_TI_022,Điện thoại Ultra S23 256GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1000000,11800000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,18190000
+DGP_TI_023,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1500000,14200000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,13790000
+DGP_TI_024,Máy Tính Bảng Tab Air 5 Wifi,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Máy Tính Bảng Tab Air 6 Wifi,16490000,3090000
+DGP_TI_025,Điện thoại SmartPro 13T,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1000000,9500000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,7490000
+DGP_TI_026,Điện thoại Flagship A14 256GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1500000,12300000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,19690000
+DGP_TI_027,Điện thoại Ultra S23 256GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,2000000,14700000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,15290000
+DGP_TI_028,Laptop Mỏng Nhẹ Air M1 8GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Laptop Mỏng Nhẹ Air M3 16GB,27990000,14590000
+DGP_TI_029,Máy Tính Bảng Tab Air 5 Wifi,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1500000,10000000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,6490000
+DGP_TI_030,Điện thoại SmartPro 13T,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,2000000,12800000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,4190000
+DGP_TI_031,Điện thoại Flagship A14 256GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1000000,13700000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,18290000
+DGP_TI_032,Điện thoại Ultra S23 256GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại Ultra S24 256GB,29990000,16590000
+DGP_TI_033,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,2000000,10500000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,17490000
+DGP_TI_034,Máy Tính Bảng Tab Air 5 Wifi,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1000000,11800000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,4690000
+DGP_TI_035,Điện thoại SmartPro 13T,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1500000,14200000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,2790000
+DGP_TI_036,Điện thoại Flagship A14 256GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại Flagship A16 256GB,31990000,18590000
+DGP_TI_037,Điện thoại Ultra S23 256GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1000000,9500000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,20490000
+DGP_TI_038,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1500000,12300000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,15690000
+DGP_TI_039,Máy Tính Bảng Tab Air 5 Wifi,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,2000000,14700000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,1790000
+DGP_TI_040,Điện thoại SmartPro 13T,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại SmartPro 14T 512GB,16990000,3590000
+DGP_TI_041,Điện thoại Flagship A14 256GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1500000,10000000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,21990000
+DGP_TI_042,Điện thoại Ultra S23 256GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,2000000,12800000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,17190000
+DGP_TI_043,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1000000,13700000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,14290000
+DGP_TI_044,Máy Tính Bảng Tab Air 5 Wifi,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Máy Tính Bảng Tab Air 6 Wifi,16490000,3090000
+DGP_TI_045,Điện thoại SmartPro 13T,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,2000000,10500000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,6490000
+DGP_TI_046,Điện thoại Flagship A14 256GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1000000,11800000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,20190000
+DGP_TI_047,Điện thoại Ultra S23 256GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1500000,14200000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,15790000
+DGP_TI_048,Laptop Mỏng Nhẹ Air M1 8GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Laptop Mỏng Nhẹ Air M3 16GB,27990000,14590000
+DGP_TI_049,Máy Tính Bảng Tab Air 5 Wifi,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1000000,9500000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,6990000
+DGP_TI_050,Điện thoại SmartPro 13T,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1500000,12300000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,4690000
+DGP_TI_051,Điện thoại Flagship A14 256GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,2000000,14700000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,17290000
+DGP_TI_052,Điện thoại Ultra S23 256GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại Ultra S24 256GB,29990000,16590000
+DGP_TI_053,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1500000,10000000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,17990000
+DGP_TI_054,Máy Tính Bảng Tab Air 5 Wifi,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,2000000,12800000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,3690000
+DGP_TI_055,Điện thoại SmartPro 13T,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1000000,13700000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,3290000
+DGP_TI_056,Điện thoại Flagship A14 256GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại Flagship A16 256GB,31990000,18590000
+DGP_TI_057,Điện thoại Ultra S23 256GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,2000000,10500000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,19490000
+DGP_TI_058,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1000000,11800000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,16190000
+DGP_TI_059,Máy Tính Bảng Tab Air 5 Wifi,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1500000,14200000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,2290000
+DGP_TI_060,Điện thoại SmartPro 13T,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại SmartPro 14T 512GB,16990000,3590000
+DGP_TI_061,Điện thoại Flagship A14 256GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1000000,9500000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,22490000
+DGP_TI_062,Điện thoại Ultra S23 256GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1500000,12300000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,17690000
+DGP_TI_063,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,2000000,14700000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,13290000
+DGP_TI_064,Máy Tính Bảng Tab Air 5 Wifi,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Máy Tính Bảng Tab Air 6 Wifi,16490000,3090000
+DGP_TI_065,Điện thoại SmartPro 13T,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1500000,10000000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,6990000
+DGP_TI_066,Điện thoại Flagship A14 256GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,2000000,12800000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,19190000
+DGP_TI_067,Điện thoại Ultra S23 256GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1000000,13700000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,16290000
+DGP_TI_068,Laptop Mỏng Nhẹ Air M1 8GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Laptop Mỏng Nhẹ Air M3 16GB,27990000,14590000
+DGP_TI_069,Máy Tính Bảng Tab Air 5 Wifi,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,2000000,10500000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,5990000
+DGP_TI_070,Điện thoại SmartPro 13T,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1000000,11800000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,5190000
+DGP_TI_071,Điện thoại Flagship A14 256GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1500000,14200000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,17790000
+DGP_TI_072,Điện thoại Ultra S23 256GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại Ultra S24 256GB,29990000,16590000
+DGP_TI_073,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1000000,9500000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,18490000
+DGP_TI_074,Máy Tính Bảng Tab Air 5 Wifi,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1500000,12300000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,4190000
+DGP_TI_075,Điện thoại SmartPro 13T,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,2000000,14700000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,2290000
+DGP_TI_076,Điện thoại Flagship A14 256GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại Flagship A16 256GB,31990000,18590000
+DGP_TI_077,Điện thoại Ultra S23 256GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1500000,10000000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,19990000
+DGP_TI_078,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,2000000,12800000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,15190000
+DGP_TI_079,Máy Tính Bảng Tab Air 5 Wifi,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1000000,13700000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,2790000
+DGP_TI_080,Điện thoại SmartPro 13T,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại SmartPro 14T 512GB,16990000,3590000
+DGP_TI_081,Điện thoại Flagship A14 256GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,2000000,10500000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,21490000
+DGP_TI_082,Điện thoại Ultra S23 256GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1000000,11800000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,18190000
+DGP_TI_083,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1500000,14200000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,13790000
+DGP_TI_084,Máy Tính Bảng Tab Air 5 Wifi,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Máy Tính Bảng Tab Air 6 Wifi,16490000,3090000
+DGP_TI_085,Điện thoại SmartPro 13T,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1000000,9500000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,7490000
+DGP_TI_086,Điện thoại Flagship A14 256GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1500000,12300000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,19690000
+DGP_TI_087,Điện thoại Ultra S23 256GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,2000000,14700000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,15290000
+DGP_TI_088,Laptop Mỏng Nhẹ Air M1 8GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Laptop Mỏng Nhẹ Air M3 16GB,27990000,14590000
+DGP_TI_089,Máy Tính Bảng Tab Air 5 Wifi,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1500000,10000000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,6490000
+DGP_TI_090,Điện thoại SmartPro 13T,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,2000000,12800000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,4190000
+DGP_TI_091,Điện thoại Flagship A14 256GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1000000,13700000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,18290000
+DGP_TI_092,Điện thoại Ultra S23 256GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại Ultra S24 256GB,29990000,16590000
+DGP_TI_093,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,2000000,10500000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,17490000
+DGP_TI_094,Máy Tính Bảng Tab Air 5 Wifi,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1000000,11800000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,4690000
+DGP_TI_095,Điện thoại SmartPro 13T,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1500000,14200000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,2790000
+DGP_TI_096,Điện thoại Flagship A14 256GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại Flagship A16 256GB,31990000,18590000
+DGP_TI_097,Điện thoại Ultra S23 256GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1000000,9500000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,20490000
+DGP_TI_098,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1500000,12300000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,15690000
+DGP_TI_099,Máy Tính Bảng Tab Air 5 Wifi,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,2000000,14700000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,1790000
+DGP_TI_100,Điện thoại SmartPro 13T,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại SmartPro 14T 512GB,16990000,3590000
+DGP_TI_101,Điện thoại Flagship A14 256GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1500000,10000000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,21990000
+DGP_TI_102,Điện thoại Ultra S23 256GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,2000000,12800000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,17190000
+DGP_TI_103,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1000000,13700000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,14290000
+DGP_TI_104,Máy Tính Bảng Tab Air 5 Wifi,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Máy Tính Bảng Tab Air 6 Wifi,16490000,3090000
+DGP_TI_105,Điện thoại SmartPro 13T,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,2000000,10500000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,6490000
+DGP_TI_106,Điện thoại Flagship A14 256GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1000000,11800000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,20190000
+DGP_TI_107,Điện thoại Ultra S23 256GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1500000,14200000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,15790000
+DGP_TI_108,Laptop Mỏng Nhẹ Air M1 8GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Laptop Mỏng Nhẹ Air M3 16GB,27990000,14590000
+DGP_TI_109,Máy Tính Bảng Tab Air 5 Wifi,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1000000,9500000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,6990000
+DGP_TI_110,Điện thoại SmartPro 13T,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1500000,12300000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,4690000
+DGP_TI_111,Điện thoại Flagship A14 256GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,2000000,14700000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,17290000
+DGP_TI_112,Điện thoại Ultra S23 256GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại Ultra S24 256GB,29990000,16590000
+DGP_TI_113,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1500000,10000000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,17990000
+DGP_TI_114,Máy Tính Bảng Tab Air 5 Wifi,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,2000000,12800000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,3690000
+DGP_TI_115,Điện thoại SmartPro 13T,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1000000,13700000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,3290000
+DGP_TI_116,Điện thoại Flagship A14 256GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại Flagship A16 256GB,31990000,18590000
+DGP_TI_117,Điện thoại Ultra S23 256GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,2000000,10500000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,19490000
+DGP_TI_118,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1000000,11800000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,16190000
+DGP_TI_119,Máy Tính Bảng Tab Air 5 Wifi,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1500000,14200000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,2290000
+DGP_TI_120,Điện thoại SmartPro 13T,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại SmartPro 14T 512GB,16990000,3590000
+DGP_TI_121,Điện thoại Flagship A14 256GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1000000,9500000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,22490000
+DGP_TI_122,Điện thoại Ultra S23 256GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1500000,12300000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,17690000
+DGP_TI_123,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,2000000,14700000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,13290000
+DGP_TI_124,Máy Tính Bảng Tab Air 5 Wifi,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Máy Tính Bảng Tab Air 6 Wifi,16490000,3090000
+DGP_TI_125,Điện thoại SmartPro 13T,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1500000,10000000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,6990000
+DGP_TI_126,Điện thoại Flagship A14 256GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,2000000,12800000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,19190000
+DGP_TI_127,Điện thoại Ultra S23 256GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1000000,13700000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,16290000
+DGP_TI_128,Laptop Mỏng Nhẹ Air M1 8GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Laptop Mỏng Nhẹ Air M3 16GB,27990000,14590000
+DGP_TI_129,Máy Tính Bảng Tab Air 5 Wifi,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,2000000,10500000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,5990000
+DGP_TI_130,Điện thoại SmartPro 13T,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1000000,11800000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,5190000
+DGP_TI_131,Điện thoại Flagship A14 256GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1500000,14200000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,17790000
+DGP_TI_132,Điện thoại Ultra S23 256GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại Ultra S24 256GB,29990000,16590000
+DGP_TI_133,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1000000,9500000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,18490000
+DGP_TI_134,Máy Tính Bảng Tab Air 5 Wifi,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1500000,12300000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,4190000
+DGP_TI_135,Điện thoại SmartPro 13T,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,2000000,14700000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,2290000
+DGP_TI_136,Điện thoại Flagship A14 256GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại Flagship A16 256GB,31990000,18590000
+DGP_TI_137,Điện thoại Ultra S23 256GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1500000,10000000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,19990000
+DGP_TI_138,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,2000000,12800000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,15190000
+DGP_TI_139,Máy Tính Bảng Tab Air 5 Wifi,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1000000,13700000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,2790000
+DGP_TI_140,Điện thoại SmartPro 13T,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Điện thoại SmartPro 14T 512GB,16990000,3590000
+DGP_TI_141,Điện thoại Flagship A14 256GB,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,2000000,10500000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,21490000
+DGP_TI_142,Điện thoại Ultra S23 256GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1000000,11800000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,18190000
+DGP_TI_143,Laptop Mỏng Nhẹ Air M1 8GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,1500000,14200000,Gem tư vấn mức ước tính sơ bộ,Laptop Mỏng Nhẹ Air M3 16GB,27990000,13790000
+DGP_TI_144,Máy Tính Bảng Tab Air 5 Wifi,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Máy Tính Bảng Tab Air 6 Wifi,16490000,3090000
+DGP_TI_145,Điện thoại SmartPro 13T,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1000000,9500000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,7490000
+DGP_TI_146,Điện thoại Flagship A14 256GB,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,1500000,12300000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Flagship A16 256GB,31990000,19690000
+DGP_TI_147,Điện thoại Ultra S23 256GB,"Loại 3 - Cấn móp nhẹ góc vỏ, pin < 85%",15500000,2800000,2000000,14700000,Gem tư vấn mức ước tính sơ bộ,Điện thoại Ultra S24 256GB,29990000,15290000
+DGP_TI_148,Laptop Mỏng Nhẹ Air M1 8GB,Loại 4 - Sọc/đốm màn hình hoặc lỗi cảm biến sinh trắc,18900000,5500000,0,13400000,Chuyển kỹ thuật viên kiểm định trực tiếp,Laptop Mỏng Nhẹ Air M3 16GB,27990000,14590000
+DGP_TI_149,Máy Tính Bảng Tab Air 5 Wifi,"Loại 1 - Đẹp không trầy xước, pin >= 90%",8500000,0,1500000,10000000,Gem tư vấn mức ước tính sơ bộ,Máy Tính Bảng Tab Air 6 Wifi,16490000,6490000
+DGP_TI_150,Điện thoại SmartPro 13T,"Loại 2 - Trầy xước nhẹ vỏ ngoài, chức năng 100%",12000000,1200000,2000000,12800000,Gem tư vấn mức ước tính sơ bộ,Điện thoại SmartPro 14T 512GB,16990000,4190000

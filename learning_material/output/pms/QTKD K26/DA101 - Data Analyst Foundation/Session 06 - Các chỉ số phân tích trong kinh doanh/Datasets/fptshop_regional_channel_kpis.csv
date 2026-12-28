@@ -1,0 +1,401 @@
+﻿Record_ID,Order_Date,Quarter,Region,Sales_Channel,Product_Category,Product_Model,Customer_Name,Traffic_Visits,Clicks,Quantity,Unit_Price_VND,Discount_VND,Net_Revenue_VND,COGS_VND,Marketing_Spend_VND,Order_Status,Customer_Note
+FPTS06-1001,2025-06-15,Q2-2025,Cần Thơ,Hotline Doanh nghiệp,Laptop,ASUS Vivobook 15 OLED,Bùi Hải Mai,156,88,1,17490000,1050000,16440000,15040000,610000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1002,2025-09-01,Q3-2025,TP.HCM,Sàn TMĐT Mall,Laptop,Dell Inspiron 15 i5,Đỗ Đức Giang,403,61,1,15990000,0,15990000,13590000,620000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1003,2025-02-13,Q1-2025,TP.HCM,Cửa hàng FPT Shop,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Đặng Văn Yến,372,84,2,3490000,0,6980000,4470000,280000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1004,2025-07-12,Q3-2025,Đà Nẵng,Sàn TMĐT Mall,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Đỗ Ngọc Tuấn,195,40,3,3490000,210000,10260000,6700000,420000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1005,2025-01-18,Q1-2025,TP.HCM,Cửa hàng FPT Shop,Smartphone,Xiaomi 14T Pro 512GB,Lý Ngọc Thảo,326,41,3,14990000,0,44970000,37770000,1430000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1006,2025-12-07,Q4-2025,TP.HCM,Sàn TMĐT Mall,Laptop,ASUS Vivobook 15 OLED,Lê Khánh Hà,423,116,1,17490000,700000,16790000,15040000,550000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1007,2025-09-25,Q3-2025,Đà Nẵng,Cửa hàng FPT Shop,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Nguyễn Phương Sơn,311,16,1,3490000,0,3490000,2230000,220000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1008,2025-12-04,Q4-2025,Hà Nội,Hotline Doanh nghiệp,Laptop,ASUS Vivobook 15 OLED,Đỗ Hải Tùng,383,59,1,17490000,700000,16790000,15040000,980000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1009,2025-02-17,Q1-2025,Hải Phòng,Website FPTShop.com.vn,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Võ Văn Châu,392,79,2,3490000,280000,6700000,4470000,380000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1010,2025-10-24,Q4-2025,Đà Nẵng,Hotline Doanh nghiệp,Smartphone,iPhone 16 Pro 256GB,Lý Đức Lan,240,30,1,28990000,1740000,27250000,25220000,1280000,Đã hủy,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1011,2025-07-23,Q3-2025,Đà Nẵng,Cửa hàng FPT Shop,Smartphone,Xiaomi 14T Pro 512GB,Đỗ Minh Quân,212,40,1,14990000,900000,14090000,12590000,380000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1012,2025-02-26,Q1-2025,Cần Thơ,Cửa hàng FPT Shop,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Bùi Anh Bình,256,28,2,3490000,140000,6840000,4470000,330000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1013,2025-01-13,Q1-2025,Hải Phòng,Sàn TMĐT Mall,Smartphone,Samsung Galaxy S25 256GB,Hoàng Minh An,262,32,2,21990000,2640000,41340000,37820000,1070000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1014,2025-08-12,Q3-2025,Hà Nội,Hotline Doanh nghiệp,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Nguyễn Anh Vy,106,26,1,3490000,70000,3420000,2230000,90000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1015,2025-01-21,Q1-2025,Cần Thơ,Sàn TMĐT Mall,Smartphone,Samsung Galaxy S25 256GB,Đỗ Gia Giang,94,85,1,21990000,1320000,20670000,18910000,820000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1016,2025-01-25,Q1-2025,Hải Phòng,Sàn TMĐT Mall,Laptop,MacBook Air M3 13 inch,Huỳnh Hoàng Huyền,98,55,1,26490000,0,26490000,23310000,1160000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1017,2025-04-08,Q2-2025,Đà Nẵng,Website FPTShop.com.vn,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Nguyễn Minh Hưng,82,20,1,3490000,70000,3420000,2230000,200000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1018,2025-06-24,Q2-2025,Cần Thơ,Website FPTShop.com.vn,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Nguyễn Văn Huyền,374,45,1,3490000,140000,3350000,2230000,150000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1019,2025-03-26,Q1-2025,Hà Nội,Cửa hàng FPT Shop,Máy tính bảng,iPad Air M2 128GB,Ngô Bảo Giang,271,66,2,16490000,0,32980000,28360000,970000,Đã hủy,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1020,2025-08-13,Q3-2025,TP.HCM,Sàn TMĐT Mall,Máy tính bảng,iPad Air M2 128GB,Hồ Khánh Châu,187,106,1,16490000,330000,16160000,14180000,790000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1021,2025-07-14,Q3-2025,Hà Nội,Website FPTShop.com.vn,Smartphone,Xiaomi 14T Pro 512GB,Hoàng Thu Tuấn,230,24,1,14990000,300000,14690000,12590000,810000,Đã hủy,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1022,2025-06-04,Q2-2025,Đà Nẵng,Sàn TMĐT Mall,Laptop,ASUS Vivobook 15 OLED,Ngô Khánh Hà,273,92,1,17490000,0,17490000,15040000,450000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1023,2025-11-19,Q4-2025,Hà Nội,Website FPTShop.com.vn,Laptop,MacBook Air M3 13 inch,Phan Khánh Lan,300,17,1,26490000,530000,25960000,23310000,1600000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1024,2025-06-18,Q2-2025,Hà Nội,Website FPTShop.com.vn,Máy tính bảng,iPad Air M2 128GB,Trần Gia Nam,431,47,1,16490000,990000,15500000,14180000,760000,Đã hủy,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1025,2025-02-23,Q1-2025,Hải Phòng,Sàn TMĐT Mall,Smartphone,Samsung Galaxy S25 256GB,Võ Thị Huyền,425,59,1,21990000,1320000,20670000,18910000,1010000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1026,2025-04-12,Q2-2025,Cần Thơ,Hotline Doanh nghiệp,Smartphone,iPhone 16 Pro 256GB,Võ Thị Hưng,92,29,1,28990000,1740000,27250000,25220000,1160000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1027,2025-01-28,Q1-2025,Cần Thơ,Sàn TMĐT Mall,Laptop,Dell Inspiron 15 i5,Đặng Thu Huyền,151,27,2,15990000,1920000,30060000,27180000,1830000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1028,2025-05-27,Q2-2025,Đà Nẵng,Website FPTShop.com.vn,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Đặng Thu Yến,105,18,2,3490000,0,6980000,4470000,310000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1029,2025-08-03,Q3-2025,Cần Thơ,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Hồ Hoàng Linh,161,74,1,28990000,1160000,27830000,25220000,1720000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1030,2025-08-02,Q3-2025,TP.HCM,Hotline Doanh nghiệp,Máy tính bảng,iPad Air M2 128GB,Phạm Phương Vy,321,52,1,16490000,0,16490000,14180000,750000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1031,2025-07-17,Q3-2025,Hà Nội,Sàn TMĐT Mall,Máy tính bảng,iPad Air M2 128GB,Hoàng Anh Huyền,99,69,1,16490000,990000,15500000,14180000,600000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1032,2025-12-27,Q4-2025,Cần Thơ,Cửa hàng FPT Shop,Smartphone,Xiaomi 14T Pro 512GB,Võ Ngọc Tuấn,338,81,1,14990000,900000,14090000,12590000,620000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1033,2025-03-10,Q1-2025,TP.HCM,Sàn TMĐT Mall,Laptop,ASUS Vivobook 15 OLED,Lý Gia Quân,334,91,1,17490000,700000,16790000,15040000,970000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1034,2025-07-07,Q3-2025,Hải Phòng,Cửa hàng FPT Shop,Laptop,MacBook Air M3 13 inch,Ngô Thanh Mai,155,112,1,26490000,1590000,24900000,23310000,1070000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1035,2025-08-07,Q3-2025,Cần Thơ,Website FPTShop.com.vn,Smartphone,Xiaomi 14T Pro 512GB,Lê Thu Sơn,312,27,1,14990000,0,14990000,12590000,900000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1036,2025-12-21,Q4-2025,Hà Nội,Website FPTShop.com.vn,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Lê Văn Khoa,419,95,3,3490000,630000,9840000,6700000,260000,Đã hủy,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1037,2025-11-14,Q4-2025,Đà Nẵng,Hotline Doanh nghiệp,Smartphone,Xiaomi 14T Pro 512GB,Dương Khánh Trang,292,34,1,14990000,0,14990000,12590000,850000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1038,2025-05-16,Q2-2025,Đà Nẵng,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Lý Khánh Vy,378,51,1,28990000,1740000,27250000,25220000,1560000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1039,2025-09-04,Q3-2025,TP.HCM,Hotline Doanh nghiệp,Smartphone,Xiaomi 14T Pro 512GB,Hoàng Hoàng Nam,220,99,1,14990000,0,14990000,12590000,560000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1040,2025-01-10,Q1-2025,Hà Nội,Sàn TMĐT Mall,Smartphone,iPhone 16 Pro 256GB,Phan Phương An,445,36,1,28990000,1160000,27830000,25220000,1040000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1041,2025-06-13,Q2-2025,TP.HCM,Sàn TMĐT Mall,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Đỗ Đức Trang,171,118,2,3490000,280000,6700000,4470000,350000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1042,2025-01-23,Q1-2025,Đà Nẵng,Cửa hàng FPT Shop,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Ngô Quốc Yến,189,75,1,3490000,0,3490000,2230000,160000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1043,2025-12-23,Q4-2025,Hà Nội,Cửa hàng FPT Shop,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Dương Đức Phúc,308,97,1,3490000,210000,3280000,2230000,90000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1044,2025-04-04,Q2-2025,Cần Thơ,Sàn TMĐT Mall,Máy tính bảng,iPad Air M2 128GB,Hoàng Thu Dũng,271,72,1,16490000,660000,15830000,14180000,720000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1045,2025-07-05,Q3-2025,Hải Phòng,Hotline Doanh nghiệp,Máy tính bảng,iPad Air M2 128GB,Huỳnh Hoàng Quân,199,61,2,16490000,660000,32320000,28360000,2090000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1046,2025-07-22,Q3-2025,Hải Phòng,Website FPTShop.com.vn,Laptop,Dell Inspiron 15 i5,Nguyễn Ngọc Hưng,299,37,1,15990000,0,15990000,13590000,690000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1047,2025-06-28,Q2-2025,Hải Phòng,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Phạm Bảo Vy,142,21,1,28990000,580000,28410000,25220000,1370000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1048,2025-03-06,Q1-2025,Hải Phòng,Cửa hàng FPT Shop,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Hoàng Văn Châu,181,82,1,3490000,140000,3350000,2230000,190000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1049,2025-11-27,Q4-2025,Đà Nẵng,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Dương Thanh Khoa,315,120,1,28990000,1740000,27250000,25220000,810000,Đã hủy,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1050,2025-01-18,Q1-2025,Hà Nội,Sàn TMĐT Mall,Laptop,ASUS Vivobook 15 OLED,Dương Anh Linh,244,71,1,17490000,1050000,16440000,15040000,830000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1051,2025-12-27,Q4-2025,Đà Nẵng,Hotline Doanh nghiệp,Laptop,ASUS Vivobook 15 OLED,Hồ Đức An,133,90,1,17490000,1050000,16440000,15040000,410000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1052,2025-10-12,Q4-2025,Hà Nội,Sàn TMĐT Mall,Máy tính bảng,iPad Air M2 128GB,Đặng Hoàng Trang,166,64,1,16490000,990000,15500000,14180000,860000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1053,2025-06-09,Q2-2025,Hà Nội,Sàn TMĐT Mall,Laptop,Dell Inspiron 15 i5,Hoàng Khánh Châu,450,103,1,15990000,0,15990000,13590000,540000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1054,2025-02-24,Q1-2025,TP.HCM,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Dương Phương Sơn,439,98,1,28990000,0,28990000,25220000,1560000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1055,2025-09-28,Q3-2025,Hà Nội,Website FPTShop.com.vn,Smartphone,Samsung Galaxy S25 256GB,Lý Anh Hưng,210,64,3,21990000,3960000,62010000,56730000,2790000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1056,2025-08-08,Q3-2025,Đà Nẵng,Website FPTShop.com.vn,Laptop,ASUS Vivobook 15 OLED,Phan Quốc Giang,113,54,1,17490000,350000,17140000,15040000,600000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1057,2025-12-24,Q4-2025,Hải Phòng,Sàn TMĐT Mall,Máy tính bảng,iPad Air M2 128GB,Huỳnh Gia Phúc,406,71,1,16490000,0,16490000,14180000,440000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1058,2025-05-07,Q2-2025,Cần Thơ,Website FPTShop.com.vn,Smartphone,Xiaomi 14T Pro 512GB,Hồ Anh Khoa,119,53,1,14990000,300000,14690000,12590000,710000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1059,2025-09-27,Q3-2025,Hà Nội,Hotline Doanh nghiệp,Smartphone,Xiaomi 14T Pro 512GB,Nguyễn Hoàng Huyền,307,25,2,14990000,600000,29380000,25180000,990000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1060,2025-07-24,Q3-2025,Cần Thơ,Website FPTShop.com.vn,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Phạm Đức Bình,340,18,1,3490000,0,3490000,2230000,150000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1061,2025-05-21,Q2-2025,Hải Phòng,Website FPTShop.com.vn,Laptop,MacBook Air M3 13 inch,Huỳnh Gia Huyền,163,90,3,26490000,3180000,76290000,69930000,3890000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1062,2025-05-12,Q2-2025,TP.HCM,Sàn TMĐT Mall,Smartphone,iPhone 16 Pro 256GB,Trần Anh Trang,425,16,1,28990000,0,28990000,25220000,920000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1063,2025-01-16,Q1-2025,Hải Phòng,Cửa hàng FPT Shop,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Nguyễn Đức Hà,448,77,1,3490000,210000,3280000,2230000,110000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1064,2025-12-12,Q4-2025,Hải Phòng,Website FPTShop.com.vn,Smartphone,Samsung Galaxy S25 256GB,Trần Phương Khoa,116,100,1,21990000,1320000,20670000,18910000,1220000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1065,2025-11-23,Q4-2025,Cần Thơ,Website FPTShop.com.vn,Laptop,Dell Inspiron 15 i5,Nguyễn Thanh Thảo,279,85,1,15990000,320000,15670000,13590000,750000,Hoàn trả,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1066,2025-12-22,Q4-2025,Hải Phòng,Website FPTShop.com.vn,Laptop,ASUS Vivobook 15 OLED,Huỳnh Quốc Sơn,151,52,1,17490000,350000,17140000,15040000,1100000,Đã hủy,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1067,2025-09-22,Q3-2025,Hải Phòng,Hotline Doanh nghiệp,Laptop,Dell Inspiron 15 i5,Hồ Thanh Nam,192,96,2,15990000,1280000,30700000,27180000,1920000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1068,2025-09-02,Q3-2025,Đà Nẵng,Cửa hàng FPT Shop,Laptop,Dell Inspiron 15 i5,Đặng Thu Ngân,407,61,1,15990000,960000,15030000,13590000,500000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1069,2025-11-03,Q4-2025,Đà Nẵng,Sàn TMĐT Mall,Laptop,Dell Inspiron 15 i5,Vũ Đức Linh,174,112,1,15990000,320000,15670000,13590000,800000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1070,2025-01-24,Q1-2025,Cần Thơ,Cửa hàng FPT Shop,Smartphone,iPhone 16 Pro 256GB,Phan Thu Lan,154,70,1,28990000,1740000,27250000,25220000,900000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1071,2025-04-19,Q2-2025,Đà Nẵng,Cửa hàng FPT Shop,Máy tính bảng,iPad Air M2 128GB,Phạm Gia Hà,261,82,1,16490000,990000,15500000,14180000,860000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1072,2025-05-09,Q2-2025,Hà Nội,Cửa hàng FPT Shop,Smartphone,iPhone 16 Pro 256GB,Huỳnh Hải Quân,234,65,3,28990000,3480000,83490000,75660000,4070000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1073,2025-03-05,Q1-2025,TP.HCM,Website FPTShop.com.vn,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Nguyễn Minh Yến,330,26,1,3490000,140000,3350000,2230000,80000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1074,2025-12-22,Q4-2025,Hà Nội,Website FPTShop.com.vn,Laptop,ASUS Vivobook 15 OLED,Đỗ Khánh Linh,248,19,1,17490000,0,17490000,15040000,470000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1075,2025-05-07,Q2-2025,TP.HCM,Sàn TMĐT Mall,Laptop,Dell Inspiron 15 i5,Phan Bảo Hùng,408,60,1,15990000,640000,15350000,13590000,910000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1076,2025-11-19,Q4-2025,Hải Phòng,Cửa hàng FPT Shop,Laptop,MacBook Air M3 13 inch,Hồ Thu Yến,311,31,1,26490000,0,26490000,23310000,1110000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1077,2025-09-28,Q3-2025,TP.HCM,Cửa hàng FPT Shop,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Hồ Gia Sơn,81,29,1,3490000,70000,3420000,2230000,210000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1078,2025-01-04,Q1-2025,TP.HCM,Sàn TMĐT Mall,Smartphone,iPhone 16 Pro 256GB,Ngô Thị Tuấn,294,107,1,28990000,1740000,27250000,25220000,1680000,Đã hủy,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1079,2025-11-09,Q4-2025,TP.HCM,Cửa hàng FPT Shop,Smartphone,iPhone 16 Pro 256GB,Vũ Đức Trang,428,20,1,28990000,1160000,27830000,25220000,1740000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1080,2025-12-14,Q4-2025,Hải Phòng,Hotline Doanh nghiệp,Smartphone,Samsung Galaxy S25 256GB,Đỗ Ngọc Vy,115,69,1,21990000,1320000,20670000,18910000,680000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1081,2025-07-08,Q3-2025,Cần Thơ,Cửa hàng FPT Shop,Laptop,MacBook Air M3 13 inch,Lê Gia Hùng,172,107,1,26490000,0,26490000,23310000,670000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1082,2025-10-15,Q4-2025,Hải Phòng,Sàn TMĐT Mall,Laptop,ASUS Vivobook 15 OLED,Bùi Thanh Sơn,172,85,1,17490000,350000,17140000,15040000,950000,Đã hủy,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1083,2025-01-05,Q1-2025,Hà Nội,Sàn TMĐT Mall,Smartphone,Xiaomi 14T Pro 512GB,Trần Phương Lan,381,99,1,14990000,900000,14090000,12590000,840000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1084,2025-10-13,Q4-2025,Cần Thơ,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Hoàng Phương Hùng,195,64,1,28990000,0,28990000,25220000,790000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1085,2025-10-24,Q4-2025,TP.HCM,Website FPTShop.com.vn,Laptop,MacBook Air M3 13 inch,Lý Minh Sơn,309,111,1,26490000,0,26490000,23310000,780000,Đã hủy,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1086,2025-01-13,Q1-2025,Hải Phòng,Hotline Doanh nghiệp,Laptop,ASUS Vivobook 15 OLED,Trần Bảo Linh,439,89,2,17490000,700000,34280000,30080000,1830000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1087,2025-08-14,Q3-2025,TP.HCM,Cửa hàng FPT Shop,Laptop,ASUS Vivobook 15 OLED,Phan Đức Long,259,80,1,17490000,350000,17140000,15040000,730000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1088,2025-11-18,Q4-2025,Hà Nội,Cửa hàng FPT Shop,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Nguyễn Anh Dũng,225,49,1,3490000,210000,3280000,2230000,130000,Hoàn trả,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1089,2025-02-14,Q1-2025,Cần Thơ,Hotline Doanh nghiệp,Smartphone,iPhone 16 Pro 256GB,Dương Minh Linh,181,93,1,28990000,0,28990000,25220000,1200000,Đã hủy,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1090,2025-12-14,Q4-2025,Cần Thơ,Website FPTShop.com.vn,Smartphone,Samsung Galaxy S25 256GB,Huỳnh Anh Khoa,174,46,2,21990000,2640000,41340000,37820000,2360000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1091,2025-07-27,Q3-2025,Hà Nội,Cửa hàng FPT Shop,Smartphone,Samsung Galaxy S25 256GB,Phan Minh Hà,186,105,1,21990000,440000,21550000,18910000,1110000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1092,2025-04-22,Q2-2025,Cần Thơ,Website FPTShop.com.vn,Smartphone,Samsung Galaxy S25 256GB,Võ Văn Yến,143,52,1,21990000,1320000,20670000,18910000,1050000,Hoàn trả,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1093,2025-10-02,Q4-2025,Hà Nội,Cửa hàng FPT Shop,Máy tính bảng,iPad Air M2 128GB,Phạm Quốc Phúc,133,22,1,16490000,990000,15500000,14180000,930000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1094,2025-12-10,Q4-2025,Đà Nẵng,Cửa hàng FPT Shop,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Dương Minh Tuấn,216,20,1,3490000,140000,3350000,2230000,90000,Đã hủy,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1095,2025-12-01,Q4-2025,Hà Nội,Cửa hàng FPT Shop,Laptop,Dell Inspiron 15 i5,Trần Khánh Nam,343,118,1,15990000,0,15990000,13590000,810000,Đã hủy,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1096,2025-02-22,Q1-2025,Đà Nẵng,Website FPTShop.com.vn,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Phạm Thanh Ngân,128,108,1,3490000,70000,3420000,2230000,200000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1097,2025-07-06,Q3-2025,Hải Phòng,Website FPTShop.com.vn,Smartphone,Xiaomi 14T Pro 512GB,Huỳnh Thu Bình,256,103,2,14990000,1800000,28180000,25180000,1210000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1098,2025-04-22,Q2-2025,Hải Phòng,Sàn TMĐT Mall,Smartphone,Xiaomi 14T Pro 512GB,Hồ Đức Quân,450,52,1,14990000,600000,14390000,12590000,600000,Đã hủy,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1099,2025-09-10,Q3-2025,TP.HCM,Hotline Doanh nghiệp,Smartphone,Samsung Galaxy S25 256GB,Võ Bảo Mai,364,49,1,21990000,0,21990000,18910000,1000000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1100,2025-11-01,Q4-2025,Cần Thơ,Sàn TMĐT Mall,Smartphone,iPhone 16 Pro 256GB,Đặng Đức Linh,405,97,2,28990000,0,57980000,50440000,1950000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1101,2025-12-11,Q4-2025,Hà Nội,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Ngô Anh Huyền,294,83,1,28990000,1160000,27830000,25220000,1680000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1102,2025-02-03,Q1-2025,Đà Nẵng,Cửa hàng FPT Shop,Laptop,ASUS Vivobook 15 OLED,Đặng Gia Hưng,396,35,2,17490000,700000,34280000,30080000,1460000,Đã hủy,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1103,2025-01-17,Q1-2025,Cần Thơ,Sàn TMĐT Mall,Máy tính bảng,iPad Air M2 128GB,Ngô Thanh Thảo,247,91,3,16490000,0,49470000,42540000,1360000,Đã hủy,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1104,2025-08-23,Q3-2025,Đà Nẵng,Website FPTShop.com.vn,Laptop,MacBook Air M3 13 inch,Hoàng Hải Tùng,380,45,1,26490000,1060000,25430000,23310000,1270000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1105,2025-03-26,Q1-2025,TP.HCM,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Nguyễn Thanh Châu,98,53,1,28990000,1740000,27250000,25220000,1130000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1106,2025-11-25,Q4-2025,Đà Nẵng,Sàn TMĐT Mall,Máy tính bảng,iPad Air M2 128GB,Ngô Bảo Hà,287,33,1,16490000,990000,15500000,14180000,820000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1107,2025-09-08,Q3-2025,Hải Phòng,Website FPTShop.com.vn,Laptop,MacBook Air M3 13 inch,Phan Thị Giang,254,29,1,26490000,530000,25960000,23310000,690000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1108,2025-01-21,Q1-2025,TP.HCM,Cửa hàng FPT Shop,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Lý Khánh Ngân,139,49,1,3490000,0,3490000,2230000,140000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1109,2025-11-13,Q4-2025,Hải Phòng,Hotline Doanh nghiệp,Laptop,MacBook Air M3 13 inch,Nguyễn Văn An,148,94,1,26490000,1590000,24900000,23310000,850000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1110,2025-01-24,Q1-2025,TP.HCM,Sàn TMĐT Mall,Smartphone,Xiaomi 14T Pro 512GB,Phạm Bảo Ngân,405,83,2,14990000,1200000,28780000,25180000,1590000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1111,2025-08-19,Q3-2025,Hà Nội,Website FPTShop.com.vn,Smartphone,Samsung Galaxy S25 256GB,Lý Gia Hùng,281,30,1,21990000,1320000,20670000,18910000,1170000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1112,2025-08-14,Q3-2025,TP.HCM,Sàn TMĐT Mall,Laptop,ASUS Vivobook 15 OLED,Đỗ Đức Tuấn,349,24,1,17490000,0,17490000,15040000,480000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1113,2025-08-14,Q3-2025,Đà Nẵng,Website FPTShop.com.vn,Laptop,Dell Inspiron 15 i5,Lý Văn Tùng,357,116,1,15990000,640000,15350000,13590000,830000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1114,2025-05-04,Q2-2025,Hải Phòng,Sàn TMĐT Mall,Laptop,MacBook Air M3 13 inch,Lý Bảo Nam,416,76,1,26490000,0,26490000,23310000,1610000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1115,2025-06-28,Q2-2025,Hải Phòng,Cửa hàng FPT Shop,Smartphone,iPhone 16 Pro 256GB,Ngô Đức Giang,266,87,1,28990000,1160000,27830000,25220000,720000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1116,2025-10-05,Q4-2025,Hải Phòng,Cửa hàng FPT Shop,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Phan Gia Dũng,259,20,1,3490000,0,3490000,2230000,170000,Đã hủy,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1117,2025-07-18,Q3-2025,Đà Nẵng,Sàn TMĐT Mall,Laptop,MacBook Air M3 13 inch,Lý Phương An,387,37,2,26490000,3180000,49800000,46620000,2100000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1118,2025-08-01,Q3-2025,Cần Thơ,Website FPTShop.com.vn,Laptop,ASUS Vivobook 15 OLED,Ngô Văn Hà,234,113,1,17490000,350000,17140000,15040000,1040000,Đã hủy,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1119,2025-10-06,Q4-2025,Đà Nẵng,Cửa hàng FPT Shop,Smartphone,Xiaomi 14T Pro 512GB,Dương Ngọc Lan,172,29,2,14990000,1200000,28780000,25180000,940000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1120,2025-06-06,Q2-2025,TP.HCM,Cửa hàng FPT Shop,Laptop,Dell Inspiron 15 i5,Bùi Hải An,428,79,1,15990000,960000,15030000,13590000,780000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1121,2025-04-25,Q2-2025,Cần Thơ,Sàn TMĐT Mall,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Vũ Thu Hùng,190,112,1,3490000,210000,3280000,2230000,200000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1122,2025-01-20,Q1-2025,Hải Phòng,Sàn TMĐT Mall,Máy tính bảng,iPad Air M2 128GB,Đặng Hải Khoa,258,74,1,16490000,0,16490000,14180000,540000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1123,2025-06-09,Q2-2025,Cần Thơ,Hotline Doanh nghiệp,Smartphone,Samsung Galaxy S25 256GB,Bùi Anh Trang,346,66,2,21990000,1760000,42220000,37820000,2530000,Đã hủy,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1124,2025-10-01,Q4-2025,Hà Nội,Hotline Doanh nghiệp,Laptop,ASUS Vivobook 15 OLED,Huỳnh Minh Linh,272,28,1,17490000,350000,17140000,15040000,1000000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1125,2025-11-23,Q4-2025,Hải Phòng,Website FPTShop.com.vn,Laptop,Dell Inspiron 15 i5,Nguyễn Thanh Giang,324,95,1,15990000,960000,15030000,13590000,540000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1126,2025-04-10,Q2-2025,Hải Phòng,Sàn TMĐT Mall,Smartphone,iPhone 16 Pro 256GB,Ngô Ngọc Huyền,398,23,1,28990000,1160000,27830000,25220000,1180000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1127,2025-01-08,Q1-2025,Hải Phòng,Hotline Doanh nghiệp,Smartphone,Xiaomi 14T Pro 512GB,Lê Phương Thảo,337,66,2,14990000,1200000,28780000,25180000,1630000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1128,2025-03-12,Q1-2025,TP.HCM,Cửa hàng FPT Shop,Laptop,Dell Inspiron 15 i5,Huỳnh Gia Tùng,416,118,1,15990000,960000,15030000,13590000,450000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1129,2025-02-14,Q1-2025,Hà Nội,Hotline Doanh nghiệp,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Hồ Thanh Thảo,163,34,1,3490000,70000,3420000,2230000,90000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1130,2025-02-27,Q1-2025,Hải Phòng,Sàn TMĐT Mall,Smartphone,Samsung Galaxy S25 256GB,Hoàng Hoàng Ngân,84,64,1,21990000,440000,21550000,18910000,630000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1131,2025-03-04,Q1-2025,Hà Nội,Website FPTShop.com.vn,Smartphone,Samsung Galaxy S25 256GB,Võ Minh An,377,93,1,21990000,440000,21550000,18910000,1280000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1132,2025-12-09,Q4-2025,Đà Nẵng,Sàn TMĐT Mall,Smartphone,Samsung Galaxy S25 256GB,Hoàng Hải Long,170,27,1,21990000,0,21990000,18910000,650000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1133,2025-11-14,Q4-2025,Đà Nẵng,Hotline Doanh nghiệp,Smartphone,Samsung Galaxy S25 256GB,Phạm Thu Giang,436,120,1,21990000,0,21990000,18910000,680000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1134,2025-07-17,Q3-2025,Hải Phòng,Hotline Doanh nghiệp,Smartphone,iPhone 16 Pro 256GB,Lê Quốc Hùng,97,19,2,28990000,0,57980000,50440000,2290000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1135,2025-11-10,Q4-2025,Đà Nẵng,Hotline Doanh nghiệp,Smartphone,iPhone 16 Pro 256GB,Trần Thị Dũng,197,98,1,28990000,0,28990000,25220000,790000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1136,2025-05-14,Q2-2025,Đà Nẵng,Website FPTShop.com.vn,Laptop,ASUS Vivobook 15 OLED,Lê Gia Linh,417,54,3,17490000,0,52470000,45120000,2740000,Đã hủy,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1137,2025-10-17,Q4-2025,Hà Nội,Hotline Doanh nghiệp,Laptop,ASUS Vivobook 15 OLED,Đỗ Văn Khoa,205,113,1,17490000,350000,17140000,15040000,1100000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1138,2025-08-15,Q3-2025,Cần Thơ,Website FPTShop.com.vn,Smartphone,Xiaomi 14T Pro 512GB,Trần Thanh Huyền,286,109,2,14990000,1200000,28780000,25180000,890000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1139,2025-12-22,Q4-2025,Hải Phòng,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Đặng Anh Giang,415,29,2,28990000,0,57980000,50440000,1480000,Đã hủy,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1140,2025-12-07,Q4-2025,Đà Nẵng,Cửa hàng FPT Shop,Smartphone,iPhone 16 Pro 256GB,Huỳnh Khánh Yến,289,32,3,28990000,0,86970000,75660000,2350000,Hoàn trả,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1141,2025-09-12,Q3-2025,Đà Nẵng,Cửa hàng FPT Shop,Smartphone,Xiaomi 14T Pro 512GB,Phạm Minh Châu,136,119,1,14990000,300000,14690000,12590000,800000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1142,2025-09-06,Q3-2025,Hà Nội,Hotline Doanh nghiệp,Smartphone,Samsung Galaxy S25 256GB,Lê Khánh Nam,400,37,1,21990000,880000,21110000,18910000,1290000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1143,2025-03-24,Q1-2025,Hải Phòng,Sàn TMĐT Mall,Laptop,Dell Inspiron 15 i5,Lê Anh Khoa,163,91,1,15990000,640000,15350000,13590000,990000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1144,2025-04-02,Q2-2025,Đà Nẵng,Cửa hàng FPT Shop,Smartphone,Xiaomi 14T Pro 512GB,Bùi Thu Yến,424,98,1,14990000,0,14990000,12590000,670000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1145,2025-05-13,Q2-2025,Cần Thơ,Sàn TMĐT Mall,Smartphone,Samsung Galaxy S25 256GB,Hoàng Khánh Sơn,328,104,1,21990000,440000,21550000,18910000,1280000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1146,2025-01-01,Q1-2025,Cần Thơ,Sàn TMĐT Mall,Laptop,MacBook Air M3 13 inch,Phan Văn Bình,225,59,1,26490000,530000,25960000,23310000,1510000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1147,2025-02-11,Q1-2025,Cần Thơ,Sàn TMĐT Mall,Smartphone,iPhone 16 Pro 256GB,Đặng Văn Quân,120,44,1,28990000,580000,28410000,25220000,890000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1148,2025-07-14,Q3-2025,Hải Phòng,Hotline Doanh nghiệp,Smartphone,Samsung Galaxy S25 256GB,Phạm Thị Hùng,84,67,1,21990000,1320000,20670000,18910000,890000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1149,2025-09-23,Q3-2025,TP.HCM,Hotline Doanh nghiệp,Laptop,ASUS Vivobook 15 OLED,Võ Thu Yến,184,61,2,17490000,2100000,32880000,30080000,1850000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1150,2025-07-14,Q3-2025,TP.HCM,Sàn TMĐT Mall,Laptop,MacBook Air M3 13 inch,Lý Thị Yến,287,102,1,26490000,530000,25960000,23310000,1540000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1151,2025-02-24,Q1-2025,Đà Nẵng,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Dương Hoàng Mai,113,24,1,28990000,0,28990000,25220000,1420000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1152,2025-02-05,Q1-2025,Hải Phòng,Sàn TMĐT Mall,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Phạm Phương Bình,412,49,3,3490000,630000,9840000,6700000,550000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1153,2025-04-05,Q2-2025,Hải Phòng,Website FPTShop.com.vn,Smartphone,Xiaomi 14T Pro 512GB,Ngô Thị Thảo,352,106,1,14990000,300000,14690000,12590000,840000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1154,2025-01-07,Q1-2025,Cần Thơ,Cửa hàng FPT Shop,Laptop,ASUS Vivobook 15 OLED,Hồ Văn Thảo,182,71,3,17490000,0,52470000,45120000,2380000,Đã hủy,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1155,2025-02-23,Q1-2025,Hải Phòng,Hotline Doanh nghiệp,Laptop,MacBook Air M3 13 inch,Hoàng Thị Mai,317,41,1,26490000,1060000,25430000,23310000,1160000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1156,2025-08-03,Q3-2025,Hải Phòng,Sàn TMĐT Mall,Laptop,MacBook Air M3 13 inch,Vũ Quốc Dũng,421,69,1,26490000,1590000,24900000,23310000,1050000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1157,2025-09-02,Q3-2025,Hải Phòng,Hotline Doanh nghiệp,Laptop,Dell Inspiron 15 i5,Trần Khánh Hà,358,30,2,15990000,0,31980000,27180000,1500000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1158,2025-09-14,Q3-2025,Cần Thơ,Cửa hàng FPT Shop,Smartphone,iPhone 16 Pro 256GB,Huỳnh Hải Bình,409,81,1,28990000,0,28990000,25220000,1810000,Đã hủy,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1159,2025-12-19,Q4-2025,TP.HCM,Website FPTShop.com.vn,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Dương Quốc Châu,154,105,2,3490000,140000,6840000,4470000,390000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1160,2025-11-15,Q4-2025,Hải Phòng,Cửa hàng FPT Shop,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Phan Phương Phúc,157,28,1,3490000,0,3490000,2230000,90000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1161,2025-05-24,Q2-2025,Đà Nẵng,Hotline Doanh nghiệp,Smartphone,Samsung Galaxy S25 256GB,Nguyễn Văn Hùng,230,87,2,21990000,2640000,41340000,37820000,1340000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1162,2025-06-22,Q2-2025,TP.HCM,Hotline Doanh nghiệp,Smartphone,Samsung Galaxy S25 256GB,Huỳnh Hoàng Hà,360,56,1,21990000,440000,21550000,18910000,1120000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1163,2025-01-19,Q1-2025,Hải Phòng,Hotline Doanh nghiệp,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Phạm Minh Hà,141,61,1,3490000,210000,3280000,2230000,180000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1164,2025-05-28,Q2-2025,Đà Nẵng,Website FPTShop.com.vn,Smartphone,Xiaomi 14T Pro 512GB,Trần Anh Vy,216,20,1,14990000,900000,14090000,12590000,760000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1165,2025-07-26,Q3-2025,Đà Nẵng,Cửa hàng FPT Shop,Smartphone,Xiaomi 14T Pro 512GB,Lê Khánh Dũng,227,66,1,14990000,300000,14690000,12590000,750000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1166,2025-02-01,Q1-2025,Hà Nội,Cửa hàng FPT Shop,Laptop,ASUS Vivobook 15 OLED,Nguyễn Văn Thảo,284,94,1,17490000,350000,17140000,15040000,740000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1167,2025-09-25,Q3-2025,TP.HCM,Website FPTShop.com.vn,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Lý Quốc Nam,109,23,1,3490000,210000,3280000,2230000,110000,Hoàn trả,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1168,2025-09-04,Q3-2025,TP.HCM,Hotline Doanh nghiệp,Smartphone,Xiaomi 14T Pro 512GB,Nguyễn Gia Khoa,340,53,1,14990000,900000,14090000,12590000,440000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1169,2025-11-13,Q4-2025,TP.HCM,Website FPTShop.com.vn,Laptop,MacBook Air M3 13 inch,Đặng Minh Quân,168,24,1,26490000,1060000,25430000,23310000,840000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1170,2025-07-04,Q3-2025,TP.HCM,Hotline Doanh nghiệp,Smartphone,Samsung Galaxy S25 256GB,Lê Thanh Giang,124,39,3,21990000,3960000,62010000,56730000,3950000,Đã hủy,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1171,2025-06-23,Q2-2025,Hải Phòng,Cửa hàng FPT Shop,Smartphone,iPhone 16 Pro 256GB,Lý Đức Phúc,357,56,1,28990000,1740000,27250000,25220000,720000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1172,2025-01-07,Q1-2025,Đà Nẵng,Website FPTShop.com.vn,Máy tính bảng,iPad Air M2 128GB,Phạm Minh Bình,240,28,1,16490000,990000,15500000,14180000,440000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1173,2025-04-01,Q2-2025,Hà Nội,Hotline Doanh nghiệp,Smartphone,Samsung Galaxy S25 256GB,Võ Bảo Quân,281,29,1,21990000,440000,21550000,18910000,1120000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1174,2025-03-08,Q1-2025,Cần Thơ,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Phạm Phương Vy,356,51,1,28990000,1740000,27250000,25220000,730000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1175,2025-11-06,Q4-2025,Đà Nẵng,Website FPTShop.com.vn,Máy tính bảng,iPad Air M2 128GB,Hoàng Thanh Huyền,235,17,3,16490000,990000,48480000,42540000,2270000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1176,2025-08-22,Q3-2025,Đà Nẵng,Website FPTShop.com.vn,Laptop,Dell Inspiron 15 i5,Đặng Ngọc Sơn,394,90,1,15990000,960000,15030000,13590000,430000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1177,2025-12-11,Q4-2025,Cần Thơ,Sàn TMĐT Mall,Smartphone,iPhone 16 Pro 256GB,Hồ Đức Thảo,119,99,3,28990000,1740000,85230000,75660000,2530000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1178,2025-11-12,Q4-2025,Hà Nội,Sàn TMĐT Mall,Laptop,Dell Inspiron 15 i5,Lê Thị Long,100,16,1,15990000,320000,15670000,13590000,910000,Đã hủy,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1179,2025-10-07,Q4-2025,TP.HCM,Cửa hàng FPT Shop,Laptop,ASUS Vivobook 15 OLED,Lý Khánh Huyền,417,44,3,17490000,2100000,50370000,45120000,1960000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1180,2025-05-13,Q2-2025,Đà Nẵng,Cửa hàng FPT Shop,Laptop,Dell Inspiron 15 i5,Huỳnh Ngọc Linh,160,87,1,15990000,0,15990000,13590000,440000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1181,2025-01-17,Q1-2025,Cần Thơ,Cửa hàng FPT Shop,Smartphone,Samsung Galaxy S25 256GB,Nguyễn Hải Hưng,86,48,1,21990000,880000,21110000,18910000,1020000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1182,2025-05-06,Q2-2025,Đà Nẵng,Cửa hàng FPT Shop,Smartphone,Xiaomi 14T Pro 512GB,Đặng Thanh Mai,206,37,1,14990000,900000,14090000,12590000,760000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1183,2025-07-03,Q3-2025,Hà Nội,Sàn TMĐT Mall,Laptop,ASUS Vivobook 15 OLED,Bùi Khánh Mai,181,92,2,17490000,2100000,32880000,30080000,1920000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1184,2025-01-08,Q1-2025,Cần Thơ,Cửa hàng FPT Shop,Smartphone,iPhone 16 Pro 256GB,Phạm Quốc Thảo,258,84,2,28990000,1160000,56820000,50440000,2340000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1185,2025-10-02,Q4-2025,Hà Nội,Website FPTShop.com.vn,Smartphone,Xiaomi 14T Pro 512GB,Phạm Hoàng Hưng,312,30,1,14990000,0,14990000,12590000,500000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1186,2025-06-05,Q2-2025,Cần Thơ,Sàn TMĐT Mall,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Phan Bảo Hưng,396,63,2,3490000,420000,6560000,4470000,360000,Đã hủy,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1187,2025-04-03,Q2-2025,Đà Nẵng,Hotline Doanh nghiệp,Smartphone,Samsung Galaxy S25 256GB,Đặng Đức Thảo,376,82,3,21990000,0,65970000,56730000,2030000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1188,2025-04-22,Q2-2025,Cần Thơ,Hotline Doanh nghiệp,Laptop,MacBook Air M3 13 inch,Huỳnh Khánh Mai,214,18,1,26490000,1590000,24900000,23310000,740000,Hoàn trả,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1189,2025-07-08,Q3-2025,Cần Thơ,Website FPTShop.com.vn,Smartphone,Samsung Galaxy S25 256GB,Vũ Quốc Hùng,231,79,1,21990000,0,21990000,18910000,620000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1190,2025-08-07,Q3-2025,Đà Nẵng,Sàn TMĐT Mall,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Vũ Bảo Lan,333,101,1,3490000,70000,3420000,2230000,150000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1191,2025-06-11,Q2-2025,Hải Phòng,Website FPTShop.com.vn,Máy tính bảng,iPad Air M2 128GB,Lý Hải Hùng,361,115,1,16490000,660000,15830000,14180000,970000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1192,2025-09-01,Q3-2025,TP.HCM,Cửa hàng FPT Shop,Laptop,Dell Inspiron 15 i5,Ngô Thu Tùng,239,41,1,15990000,960000,15030000,13590000,800000,Hoàn trả,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1193,2025-09-05,Q3-2025,Đà Nẵng,Hotline Doanh nghiệp,Laptop,Dell Inspiron 15 i5,Hồ Khánh Nam,351,60,1,15990000,640000,15350000,13590000,720000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1194,2025-06-05,Q2-2025,Hải Phòng,Sàn TMĐT Mall,Laptop,Dell Inspiron 15 i5,Trần Gia Thảo,371,109,2,15990000,1920000,30060000,27180000,890000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1195,2025-04-19,Q2-2025,Đà Nẵng,Hotline Doanh nghiệp,Smartphone,Xiaomi 14T Pro 512GB,Nguyễn Hoàng Long,85,41,1,14990000,0,14990000,12590000,460000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1196,2025-09-08,Q3-2025,Hải Phòng,Cửa hàng FPT Shop,Laptop,MacBook Air M3 13 inch,Huỳnh Gia Khoa,211,108,1,26490000,530000,25960000,23310000,1160000,Hoàn trả,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1197,2025-09-19,Q3-2025,Hải Phòng,Sàn TMĐT Mall,Laptop,MacBook Air M3 13 inch,Nguyễn Đức Yến,266,106,2,26490000,0,52980000,46620000,2540000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1198,2025-03-19,Q1-2025,Đà Nẵng,Hotline Doanh nghiệp,Laptop,ASUS Vivobook 15 OLED,Đặng Gia Quân,264,77,1,17490000,1050000,16440000,15040000,480000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1199,2025-06-12,Q2-2025,TP.HCM,Hotline Doanh nghiệp,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Phạm Phương Mai,235,67,3,3490000,0,10470000,6700000,670000,Đã hủy,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1200,2025-12-09,Q4-2025,Hà Nội,Cửa hàng FPT Shop,Laptop,Dell Inspiron 15 i5,Hồ Anh Ngân,245,76,1,15990000,320000,15670000,13590000,870000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1201,2025-09-14,Q3-2025,Cần Thơ,Website FPTShop.com.vn,Smartphone,Samsung Galaxy S25 256GB,Dương Hải Khoa,105,78,1,21990000,1320000,20670000,18910000,880000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1202,2025-08-03,Q3-2025,Đà Nẵng,Hotline Doanh nghiệp,Laptop,ASUS Vivobook 15 OLED,Đỗ Quốc Ngân,346,29,1,17490000,350000,17140000,15040000,570000,Hoàn trả,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1203,2025-09-23,Q3-2025,Đà Nẵng,Sàn TMĐT Mall,Máy tính bảng,iPad Air M2 128GB,Đỗ Bảo Giang,291,45,1,16490000,0,16490000,14180000,530000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1204,2025-12-22,Q4-2025,Cần Thơ,Hotline Doanh nghiệp,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Lê Ngọc Dũng,411,67,1,3490000,210000,3280000,2230000,180000,Đã hủy,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1205,2025-10-13,Q4-2025,Đà Nẵng,Website FPTShop.com.vn,Laptop,MacBook Air M3 13 inch,Phạm Bảo Lan,360,109,1,26490000,1590000,24900000,23310000,1160000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1206,2025-01-27,Q1-2025,TP.HCM,Hotline Doanh nghiệp,Laptop,MacBook Air M3 13 inch,Nguyễn Đức Hùng,270,82,2,26490000,3180000,49800000,46620000,2500000,Hoàn trả,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1207,2025-06-15,Q2-2025,Hà Nội,Hotline Doanh nghiệp,Máy tính bảng,iPad Air M2 128GB,Phan Hoàng Trang,248,96,1,16490000,330000,16160000,14180000,630000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1208,2025-03-12,Q1-2025,TP.HCM,Sàn TMĐT Mall,Laptop,ASUS Vivobook 15 OLED,Phan Bảo Thảo,167,81,1,17490000,1050000,16440000,15040000,770000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1209,2025-06-20,Q2-2025,TP.HCM,Website FPTShop.com.vn,Laptop,ASUS Vivobook 15 OLED,Phạm Hoàng Ngân,141,21,1,17490000,0,17490000,15040000,470000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1210,2025-09-22,Q3-2025,TP.HCM,Website FPTShop.com.vn,Máy tính bảng,iPad Air M2 128GB,Dương Anh Bình,195,33,2,16490000,1980000,31000000,28360000,880000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1211,2025-08-13,Q3-2025,Đà Nẵng,Cửa hàng FPT Shop,Smartphone,Xiaomi 14T Pro 512GB,Võ Văn Tuấn,411,66,1,14990000,300000,14690000,12590000,730000,Hoàn trả,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1212,2025-12-19,Q4-2025,Hải Phòng,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Nguyễn Minh Huyền,130,47,1,28990000,580000,28410000,25220000,1440000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1213,2025-05-27,Q2-2025,Cần Thơ,Website FPTShop.com.vn,Laptop,Dell Inspiron 15 i5,Lê Gia Giang,295,53,1,15990000,0,15990000,13590000,960000,Đã hủy,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1214,2025-12-22,Q4-2025,Cần Thơ,Website FPTShop.com.vn,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Đỗ Bảo Huyền,261,27,1,3490000,0,3490000,2230000,220000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1215,2025-07-15,Q3-2025,TP.HCM,Sàn TMĐT Mall,Smartphone,Samsung Galaxy S25 256GB,Nguyễn Phương Giang,246,101,1,21990000,0,21990000,18910000,720000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1216,2025-05-17,Q2-2025,Hải Phòng,Sàn TMĐT Mall,Smartphone,iPhone 16 Pro 256GB,Dương Bảo Tuấn,449,22,2,28990000,2320000,55660000,50440000,1930000,Đã hủy,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1217,2025-04-03,Q2-2025,Hà Nội,Hotline Doanh nghiệp,Smartphone,iPhone 16 Pro 256GB,Phan Khánh Dũng,117,49,1,28990000,1740000,27250000,25220000,780000,Đã hủy,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1218,2025-03-05,Q1-2025,Hà Nội,Sàn TMĐT Mall,Laptop,Dell Inspiron 15 i5,Vũ Phương Bình,142,78,2,15990000,1920000,30060000,27180000,1550000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1219,2025-04-13,Q2-2025,Hải Phòng,Cửa hàng FPT Shop,Laptop,Dell Inspiron 15 i5,Đặng Gia Vy,255,118,1,15990000,960000,15030000,13590000,860000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1220,2025-07-22,Q3-2025,TP.HCM,Website FPTShop.com.vn,Smartphone,Samsung Galaxy S25 256GB,Trần Văn Lan,107,85,1,21990000,1320000,20670000,18910000,1250000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1221,2025-08-20,Q3-2025,TP.HCM,Hotline Doanh nghiệp,Laptop,ASUS Vivobook 15 OLED,Lê Ngọc Dũng,188,56,1,17490000,700000,16790000,15040000,620000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1222,2025-02-18,Q1-2025,TP.HCM,Hotline Doanh nghiệp,Laptop,MacBook Air M3 13 inch,Lý Quốc Trang,422,17,1,26490000,1060000,25430000,23310000,1430000,Hoàn trả,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1223,2025-11-10,Q4-2025,Cần Thơ,Sàn TMĐT Mall,Smartphone,Xiaomi 14T Pro 512GB,Vũ Hoàng Khoa,427,35,1,14990000,300000,14690000,12590000,800000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1224,2025-03-25,Q1-2025,TP.HCM,Hotline Doanh nghiệp,Smartphone,Samsung Galaxy S25 256GB,Hồ Bảo Hưng,276,118,1,21990000,0,21990000,18910000,1040000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1225,2025-12-03,Q4-2025,Hải Phòng,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Lý Bảo Ngân,303,34,1,28990000,0,28990000,25220000,820000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1226,2025-04-22,Q2-2025,TP.HCM,Sàn TMĐT Mall,Laptop,Dell Inspiron 15 i5,Lê Thị Tùng,281,95,1,15990000,640000,15350000,13590000,530000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1227,2025-10-08,Q4-2025,TP.HCM,Sàn TMĐT Mall,Laptop,ASUS Vivobook 15 OLED,Đặng Phương Bình,268,22,2,17490000,0,34980000,30080000,1730000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1228,2025-10-14,Q4-2025,Đà Nẵng,Hotline Doanh nghiệp,Máy tính bảng,iPad Air M2 128GB,Trần Bảo Khoa,202,71,1,16490000,990000,15500000,14180000,690000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1229,2025-06-08,Q2-2025,TP.HCM,Website FPTShop.com.vn,Smartphone,Xiaomi 14T Pro 512GB,Huỳnh Thanh Hùng,232,40,2,14990000,600000,29380000,25180000,1560000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1230,2025-10-04,Q4-2025,Cần Thơ,Cửa hàng FPT Shop,Smartphone,Xiaomi 14T Pro 512GB,Hoàng Khánh Châu,135,61,1,14990000,600000,14390000,12590000,680000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1231,2025-08-09,Q3-2025,TP.HCM,Sàn TMĐT Mall,Smartphone,Xiaomi 14T Pro 512GB,Phạm Minh Nam,448,50,1,14990000,600000,14390000,12590000,600000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1232,2025-06-11,Q2-2025,Hà Nội,Sàn TMĐT Mall,Laptop,Dell Inspiron 15 i5,Đặng Thanh Huyền,315,50,2,15990000,0,31980000,27180000,910000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1233,2025-05-23,Q2-2025,Cần Thơ,Hotline Doanh nghiệp,Smartphone,iPhone 16 Pro 256GB,Phan Hoàng Khoa,154,82,1,28990000,0,28990000,25220000,910000,Hoàn trả,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1234,2025-12-14,Q4-2025,Hà Nội,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Nguyễn Bảo Trang,330,81,2,28990000,0,57980000,50440000,2000000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1235,2025-02-08,Q1-2025,TP.HCM,Cửa hàng FPT Shop,Smartphone,Xiaomi 14T Pro 512GB,Lý Hải Dũng,110,40,2,14990000,0,29980000,25180000,1280000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1236,2025-09-12,Q3-2025,Hà Nội,Cửa hàng FPT Shop,Smartphone,Xiaomi 14T Pro 512GB,Lê Phương Nam,234,85,1,14990000,0,14990000,12590000,530000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1237,2025-12-13,Q4-2025,TP.HCM,Website FPTShop.com.vn,Smartphone,Xiaomi 14T Pro 512GB,Lê Minh Thảo,261,74,1,14990000,300000,14690000,12590000,590000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1238,2025-09-27,Q3-2025,Cần Thơ,Hotline Doanh nghiệp,Smartphone,Samsung Galaxy S25 256GB,Phan Ngọc Sơn,321,37,1,21990000,880000,21110000,18910000,890000,Đã hủy,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1239,2025-01-20,Q1-2025,Đà Nẵng,Cửa hàng FPT Shop,Laptop,ASUS Vivobook 15 OLED,Ngô Thị Tuấn,275,21,1,17490000,1050000,16440000,15040000,820000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1240,2025-06-21,Q2-2025,Cần Thơ,Sàn TMĐT Mall,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Trần Minh Khoa,392,75,1,3490000,140000,3350000,2230000,190000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1241,2025-11-25,Q4-2025,Cần Thơ,Website FPTShop.com.vn,Smartphone,Xiaomi 14T Pro 512GB,Đặng Hải Lan,440,72,1,14990000,300000,14690000,12590000,740000,Hoàn trả,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1242,2025-07-03,Q3-2025,Hải Phòng,Sàn TMĐT Mall,Laptop,Dell Inspiron 15 i5,Đặng Quốc Tùng,276,116,1,15990000,960000,15030000,13590000,410000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1243,2025-03-19,Q1-2025,Hà Nội,Cửa hàng FPT Shop,Máy tính bảng,iPad Air M2 128GB,Hoàng Phương Mai,445,43,1,16490000,660000,15830000,14180000,1000000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1244,2025-11-22,Q4-2025,Đà Nẵng,Hotline Doanh nghiệp,Laptop,MacBook Air M3 13 inch,Hồ Hải Trang,298,44,1,26490000,1060000,25430000,23310000,730000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1245,2025-02-02,Q1-2025,Hải Phòng,Cửa hàng FPT Shop,Smartphone,Xiaomi 14T Pro 512GB,Lý Gia Yến,91,46,1,14990000,900000,14090000,12590000,760000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1246,2025-03-24,Q1-2025,Hà Nội,Hotline Doanh nghiệp,Smartphone,Xiaomi 14T Pro 512GB,Ngô Minh Quân,312,116,1,14990000,600000,14390000,12590000,890000,Đã hủy,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1247,2025-06-12,Q2-2025,TP.HCM,Hotline Doanh nghiệp,Smartphone,iPhone 16 Pro 256GB,Hoàng Thị Trang,182,49,1,28990000,0,28990000,25220000,1840000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1248,2025-12-13,Q4-2025,Đà Nẵng,Website FPTShop.com.vn,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Ngô Khánh Long,444,80,1,3490000,210000,3280000,2230000,190000,Đã hủy,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1249,2025-11-21,Q4-2025,Hà Nội,Website FPTShop.com.vn,Laptop,ASUS Vivobook 15 OLED,Hồ Bảo Tuấn,317,96,1,17490000,700000,16790000,15040000,780000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1250,2025-09-24,Q3-2025,Cần Thơ,Sàn TMĐT Mall,Smartphone,iPhone 16 Pro 256GB,Lê Hải Yến,420,54,1,28990000,1160000,27830000,25220000,820000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1251,2025-07-15,Q3-2025,Hải Phòng,Sàn TMĐT Mall,Smartphone,iPhone 16 Pro 256GB,Vũ Thị Khoa,238,47,1,28990000,0,28990000,25220000,1810000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1252,2025-01-11,Q1-2025,TP.HCM,Hotline Doanh nghiệp,Máy tính bảng,iPad Air M2 128GB,Dương Quốc Long,193,52,1,16490000,660000,15830000,14180000,740000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1253,2025-04-20,Q2-2025,Hải Phòng,Hotline Doanh nghiệp,Laptop,MacBook Air M3 13 inch,Hoàng Quốc Dũng,249,82,1,26490000,530000,25960000,23310000,710000,Đã hủy,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1254,2025-01-19,Q1-2025,TP.HCM,Hotline Doanh nghiệp,Smartphone,iPhone 16 Pro 256GB,Hoàng Anh Ngân,381,16,1,28990000,1740000,27250000,25220000,1600000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1255,2025-02-03,Q1-2025,TP.HCM,Hotline Doanh nghiệp,Laptop,MacBook Air M3 13 inch,Lê Thị Tùng,279,21,2,26490000,0,52980000,46620000,2920000,Đã hủy,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1256,2025-06-21,Q2-2025,Cần Thơ,Cửa hàng FPT Shop,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Nguyễn Minh Tùng,84,19,2,3490000,280000,6700000,4470000,320000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1257,2025-12-04,Q4-2025,Cần Thơ,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Đặng Bảo Hưng,119,26,2,28990000,2320000,55660000,50440000,2380000,Đã hủy,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1258,2025-06-24,Q2-2025,Cần Thơ,Cửa hàng FPT Shop,Laptop,ASUS Vivobook 15 OLED,Nguyễn Văn Quân,278,24,1,17490000,350000,17140000,15040000,880000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1259,2025-02-23,Q1-2025,Đà Nẵng,Sàn TMĐT Mall,Laptop,Dell Inspiron 15 i5,Võ Hoàng Sơn,448,54,2,15990000,640000,31340000,27180000,1650000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1260,2025-02-26,Q1-2025,TP.HCM,Website FPTShop.com.vn,Smartphone,Xiaomi 14T Pro 512GB,Trần Ngọc Vy,386,20,1,14990000,0,14990000,12590000,500000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1261,2025-06-27,Q2-2025,Cần Thơ,Hotline Doanh nghiệp,Smartphone,iPhone 16 Pro 256GB,Đặng Thu Yến,353,61,2,28990000,3480000,54500000,50440000,2420000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1262,2025-10-27,Q4-2025,TP.HCM,Cửa hàng FPT Shop,Laptop,ASUS Vivobook 15 OLED,Hoàng Bảo Hùng,118,91,1,17490000,350000,17140000,15040000,920000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1263,2025-02-16,Q1-2025,Hải Phòng,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Hồ Minh Thảo,313,44,1,28990000,1160000,27830000,25220000,1320000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1264,2025-11-27,Q4-2025,Cần Thơ,Cửa hàng FPT Shop,Laptop,ASUS Vivobook 15 OLED,Phan Minh Ngân,390,86,1,17490000,700000,16790000,15040000,940000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1265,2025-05-23,Q2-2025,Hải Phòng,Website FPTShop.com.vn,Laptop,ASUS Vivobook 15 OLED,Huỳnh Minh Dũng,411,80,1,17490000,700000,16790000,15040000,690000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1266,2025-09-28,Q3-2025,Hà Nội,Sàn TMĐT Mall,Smartphone,iPhone 16 Pro 256GB,Phan Phương Trang,397,54,1,28990000,1160000,27830000,25220000,1310000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1267,2025-03-12,Q1-2025,Hải Phòng,Hotline Doanh nghiệp,Smartphone,iPhone 16 Pro 256GB,Võ Minh Hà,251,78,1,28990000,1160000,27830000,25220000,1110000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1268,2025-04-27,Q2-2025,TP.HCM,Website FPTShop.com.vn,Laptop,ASUS Vivobook 15 OLED,Phạm Ngọc Nam,228,48,1,17490000,1050000,16440000,15040000,1000000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1269,2025-12-08,Q4-2025,Cần Thơ,Website FPTShop.com.vn,Smartphone,Xiaomi 14T Pro 512GB,Dương Thanh Dũng,91,40,1,14990000,900000,14090000,12590000,450000,Đã hủy,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1270,2025-07-26,Q3-2025,Cần Thơ,Cửa hàng FPT Shop,Laptop,Dell Inspiron 15 i5,Võ Anh Tuấn,180,38,1,15990000,320000,15670000,13590000,510000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1271,2025-11-03,Q4-2025,TP.HCM,Sàn TMĐT Mall,Smartphone,Xiaomi 14T Pro 512GB,Võ Bảo Bình,340,104,2,14990000,0,29980000,25180000,1900000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1272,2025-10-02,Q4-2025,TP.HCM,Sàn TMĐT Mall,Smartphone,Xiaomi 14T Pro 512GB,Phạm Thanh Hùng,427,75,1,14990000,300000,14690000,12590000,660000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1273,2025-08-08,Q3-2025,Hải Phòng,Hotline Doanh nghiệp,Máy tính bảng,iPad Air M2 128GB,Đặng Khánh Sơn,87,52,1,16490000,660000,15830000,14180000,860000,Đã hủy,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1274,2025-01-15,Q1-2025,Hà Nội,Cửa hàng FPT Shop,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Dương Anh Châu,417,20,1,3490000,140000,3350000,2230000,180000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1275,2025-08-05,Q3-2025,Hải Phòng,Sàn TMĐT Mall,Smartphone,Xiaomi 14T Pro 512GB,Bùi Quốc An,434,35,1,14990000,900000,14090000,12590000,390000,Hoàn trả,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1276,2025-03-13,Q1-2025,Đà Nẵng,Website FPTShop.com.vn,Laptop,ASUS Vivobook 15 OLED,Phan Gia Bình,198,107,1,17490000,0,17490000,15040000,460000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1277,2025-05-11,Q2-2025,TP.HCM,Cửa hàng FPT Shop,Smartphone,iPhone 16 Pro 256GB,Hồ Hải Huyền,107,61,1,28990000,0,28990000,25220000,1870000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1278,2025-10-13,Q4-2025,Hải Phòng,Sàn TMĐT Mall,Máy tính bảng,iPad Air M2 128GB,Hồ Văn Thảo,213,113,1,16490000,0,16490000,14180000,770000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1279,2025-03-24,Q1-2025,Hà Nội,Hotline Doanh nghiệp,Smartphone,Samsung Galaxy S25 256GB,Võ Thanh Hưng,365,56,1,21990000,440000,21550000,18910000,870000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1280,2025-04-26,Q2-2025,Hải Phòng,Cửa hàng FPT Shop,Smartphone,iPhone 16 Pro 256GB,Trần Bảo Phúc,311,72,1,28990000,580000,28410000,25220000,1030000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1281,2025-02-03,Q1-2025,TP.HCM,Cửa hàng FPT Shop,Laptop,ASUS Vivobook 15 OLED,Hồ Hải An,357,37,3,17490000,0,52470000,45120000,2200000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1282,2025-01-15,Q1-2025,Hà Nội,Sàn TMĐT Mall,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Hồ Phương Quân,299,35,1,3490000,70000,3420000,2230000,120000,Đã hủy,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1283,2025-01-28,Q1-2025,Cần Thơ,Hotline Doanh nghiệp,Smartphone,iPhone 16 Pro 256GB,Đỗ Hoàng Tuấn,337,91,1,28990000,580000,28410000,25220000,1800000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1284,2025-05-07,Q2-2025,Cần Thơ,Website FPTShop.com.vn,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Trần Anh Long,145,58,1,3490000,70000,3420000,2230000,190000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1285,2025-03-22,Q1-2025,Hải Phòng,Website FPTShop.com.vn,Laptop,MacBook Air M3 13 inch,Phan Quốc Mai,371,33,2,26490000,0,52980000,46620000,2180000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1286,2025-02-23,Q1-2025,Cần Thơ,Sàn TMĐT Mall,Laptop,MacBook Air M3 13 inch,Dương Bảo Thảo,199,111,1,26490000,1590000,24900000,23310000,820000,Hoàn trả,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1287,2025-03-03,Q1-2025,Cần Thơ,Cửa hàng FPT Shop,Laptop,ASUS Vivobook 15 OLED,Trần Thanh Long,180,115,3,17490000,0,52470000,45120000,2010000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1288,2025-02-26,Q1-2025,Đà Nẵng,Sàn TMĐT Mall,Smartphone,Xiaomi 14T Pro 512GB,Dương Hải Hà,125,59,1,14990000,600000,14390000,12590000,740000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1289,2025-09-16,Q3-2025,Đà Nẵng,Sàn TMĐT Mall,Smartphone,Xiaomi 14T Pro 512GB,Hoàng Ngọc Dũng,329,108,2,14990000,600000,29380000,25180000,1040000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1290,2025-12-22,Q4-2025,TP.HCM,Sàn TMĐT Mall,Laptop,ASUS Vivobook 15 OLED,Vũ Thanh Bình,157,19,1,17490000,0,17490000,15040000,680000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1291,2025-12-17,Q4-2025,TP.HCM,Hotline Doanh nghiệp,Smartphone,Xiaomi 14T Pro 512GB,Võ Ngọc Bình,216,31,1,14990000,0,14990000,12590000,770000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1292,2025-10-19,Q4-2025,Hà Nội,Cửa hàng FPT Shop,Smartphone,iPhone 16 Pro 256GB,Vũ Hải Hưng,300,39,1,28990000,580000,28410000,25220000,1080000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1293,2025-02-27,Q1-2025,Hà Nội,Sàn TMĐT Mall,Smartphone,Samsung Galaxy S25 256GB,Phạm Văn Tuấn,184,91,2,21990000,0,43980000,37820000,2070000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1294,2025-08-11,Q3-2025,Hà Nội,Cửa hàng FPT Shop,Laptop,ASUS Vivobook 15 OLED,Đỗ Minh Ngân,335,116,1,17490000,0,17490000,15040000,870000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1295,2025-01-06,Q1-2025,Cần Thơ,Sàn TMĐT Mall,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Võ Bảo Thảo,136,27,1,3490000,140000,3350000,2230000,190000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1296,2025-08-23,Q3-2025,Hải Phòng,Cửa hàng FPT Shop,Laptop,MacBook Air M3 13 inch,Võ Quốc Thảo,147,28,3,26490000,0,79470000,69930000,2990000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1297,2025-04-01,Q2-2025,Đà Nẵng,Cửa hàng FPT Shop,Laptop,Dell Inspiron 15 i5,Võ Ngọc Hà,324,23,1,15990000,960000,15030000,13590000,400000,Đã hủy,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1298,2025-09-04,Q3-2025,TP.HCM,Hotline Doanh nghiệp,Smartphone,Samsung Galaxy S25 256GB,Vũ Thị Mai,101,19,2,21990000,880000,43100000,37820000,2660000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1299,2025-04-21,Q2-2025,Đà Nẵng,Cửa hàng FPT Shop,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Trần Bảo Khoa,386,59,2,3490000,140000,6840000,4470000,290000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1300,2025-09-25,Q3-2025,TP.HCM,Hotline Doanh nghiệp,Laptop,ASUS Vivobook 15 OLED,Huỳnh Bảo Yến,413,97,1,17490000,0,17490000,15040000,660000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1301,2025-02-16,Q1-2025,TP.HCM,Website FPTShop.com.vn,Laptop,ASUS Vivobook 15 OLED,Trần Quốc Lan,139,27,1,17490000,0,17490000,15040000,670000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1302,2025-04-05,Q2-2025,TP.HCM,Sàn TMĐT Mall,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Đặng Đức Mai,254,34,1,3490000,210000,3280000,2230000,190000,Đã hủy,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1303,2025-12-24,Q4-2025,Đà Nẵng,Sàn TMĐT Mall,Laptop,Dell Inspiron 15 i5,Ngô Bảo Hà,162,31,1,15990000,960000,15030000,13590000,950000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1304,2025-05-07,Q2-2025,Cần Thơ,Hotline Doanh nghiệp,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Đặng Khánh Huyền,428,75,1,3490000,0,3490000,2230000,120000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1305,2025-10-26,Q4-2025,TP.HCM,Sàn TMĐT Mall,Laptop,Dell Inspiron 15 i5,Đỗ Bảo Sơn,226,120,2,15990000,0,31980000,27180000,1850000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1306,2025-03-17,Q1-2025,Hải Phòng,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Lý Anh Trang,135,105,1,28990000,0,28990000,25220000,1710000,Hoàn trả,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1307,2025-11-16,Q4-2025,Cần Thơ,Cửa hàng FPT Shop,Smartphone,Samsung Galaxy S25 256GB,Hồ Minh Bình,371,66,1,21990000,880000,21110000,18910000,1300000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1308,2025-03-07,Q1-2025,Hải Phòng,Sàn TMĐT Mall,Laptop,MacBook Air M3 13 inch,Nguyễn Ngọc Long,88,24,1,26490000,530000,25960000,23310000,1390000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1309,2025-03-02,Q1-2025,Hải Phòng,Hotline Doanh nghiệp,Laptop,MacBook Air M3 13 inch,Huỳnh Văn Lan,415,104,2,26490000,3180000,49800000,46620000,3180000,Hoàn trả,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1310,2025-01-05,Q1-2025,Hải Phòng,Sàn TMĐT Mall,Smartphone,iPhone 16 Pro 256GB,Hồ Quốc Yến,351,110,1,28990000,0,28990000,25220000,1130000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1311,2025-12-01,Q4-2025,TP.HCM,Website FPTShop.com.vn,Laptop,ASUS Vivobook 15 OLED,Đặng Thanh Dũng,313,41,2,17490000,0,34980000,30080000,1060000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1312,2025-05-19,Q2-2025,Cần Thơ,Sàn TMĐT Mall,Smartphone,iPhone 16 Pro 256GB,Phan Thanh Tuấn,286,40,2,28990000,3480000,54500000,50440000,3050000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1313,2025-05-17,Q2-2025,Đà Nẵng,Website FPTShop.com.vn,Laptop,Dell Inspiron 15 i5,Ngô Quốc Sơn,329,41,1,15990000,640000,15350000,13590000,850000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1314,2025-07-26,Q3-2025,Đà Nẵng,Website FPTShop.com.vn,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Vũ Thanh Vy,83,76,1,3490000,210000,3280000,2230000,180000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1315,2025-04-15,Q2-2025,Hải Phòng,Sàn TMĐT Mall,Máy tính bảng,iPad Air M2 128GB,Lý Gia Vy,360,22,1,16490000,990000,15500000,14180000,950000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1316,2025-12-26,Q4-2025,TP.HCM,Cửa hàng FPT Shop,Máy tính bảng,iPad Air M2 128GB,Lý Phương Huyền,314,111,1,16490000,0,16490000,14180000,800000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1317,2025-10-21,Q4-2025,Đà Nẵng,Hotline Doanh nghiệp,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Huỳnh Thị Sơn,447,43,1,3490000,70000,3420000,2230000,90000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1318,2025-09-06,Q3-2025,Cần Thơ,Sàn TMĐT Mall,Smartphone,Samsung Galaxy S25 256GB,Vũ Thị Hà,245,27,1,21990000,440000,21550000,18910000,850000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1319,2025-04-11,Q2-2025,Cần Thơ,Sàn TMĐT Mall,Smartphone,iPhone 16 Pro 256GB,Đặng Văn Dũng,294,119,1,28990000,0,28990000,25220000,1370000,Đã hủy,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1320,2025-08-07,Q3-2025,TP.HCM,Website FPTShop.com.vn,Laptop,ASUS Vivobook 15 OLED,Trần Văn Thảo,358,92,1,17490000,700000,16790000,15040000,490000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1321,2025-08-18,Q3-2025,Cần Thơ,Hotline Doanh nghiệp,Smartphone,Xiaomi 14T Pro 512GB,Hoàng Thu Trang,98,74,1,14990000,300000,14690000,12590000,720000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1322,2025-07-05,Q3-2025,Hà Nội,Cửa hàng FPT Shop,Laptop,MacBook Air M3 13 inch,Lý Bảo Hùng,302,57,2,26490000,3180000,49800000,46620000,1790000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1323,2025-10-25,Q4-2025,Hải Phòng,Cửa hàng FPT Shop,Máy tính bảng,iPad Air M2 128GB,Hoàng Thị Quân,275,54,1,16490000,0,16490000,14180000,1000000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1324,2025-05-01,Q2-2025,Đà Nẵng,Hotline Doanh nghiệp,Smartphone,Xiaomi 14T Pro 512GB,Lê Anh Phúc,358,54,1,14990000,300000,14690000,12590000,950000,Hoàn trả,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1325,2025-04-16,Q2-2025,Đà Nẵng,Sàn TMĐT Mall,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Dương Thanh Trang,341,57,2,3490000,0,6980000,4470000,320000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1326,2025-03-06,Q1-2025,Đà Nẵng,Sàn TMĐT Mall,Smartphone,Xiaomi 14T Pro 512GB,Vũ Minh Khoa,401,101,1,14990000,600000,14390000,12590000,520000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1327,2025-04-21,Q2-2025,Cần Thơ,Website FPTShop.com.vn,Smartphone,Xiaomi 14T Pro 512GB,Hồ Ngọc Sơn,132,66,1,14990000,300000,14690000,12590000,720000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1328,2025-03-08,Q1-2025,Cần Thơ,Sàn TMĐT Mall,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Lê Anh Bình,298,80,2,3490000,140000,6840000,4470000,240000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1329,2025-08-03,Q3-2025,TP.HCM,Hotline Doanh nghiệp,Laptop,ASUS Vivobook 15 OLED,Nguyễn Đức Huyền,322,38,1,17490000,700000,16790000,15040000,510000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1330,2025-05-09,Q2-2025,Hà Nội,Website FPTShop.com.vn,Smartphone,Xiaomi 14T Pro 512GB,Phan Hoàng Trang,375,104,1,14990000,0,14990000,12590000,860000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1331,2025-08-13,Q3-2025,TP.HCM,Sàn TMĐT Mall,Smartphone,Samsung Galaxy S25 256GB,Phan Quốc Phúc,348,120,1,21990000,440000,21550000,18910000,840000,Đã hủy,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1332,2025-01-24,Q1-2025,Đà Nẵng,Sàn TMĐT Mall,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Bùi Đức Hưng,371,46,1,3490000,70000,3420000,2230000,140000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1333,2025-05-08,Q2-2025,Đà Nẵng,Cửa hàng FPT Shop,Laptop,ASUS Vivobook 15 OLED,Lê Thu Tùng,140,33,2,17490000,1400000,33580000,30080000,2110000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1334,2025-03-04,Q1-2025,Hải Phòng,Hotline Doanh nghiệp,Laptop,MacBook Air M3 13 inch,Hồ Ngọc Châu,315,85,1,26490000,1060000,25430000,23310000,1340000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1335,2025-04-14,Q2-2025,Hà Nội,Sàn TMĐT Mall,Smartphone,Xiaomi 14T Pro 512GB,Huỳnh Phương Vy,193,74,1,14990000,0,14990000,12590000,440000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1336,2025-03-25,Q1-2025,Hà Nội,Website FPTShop.com.vn,Smartphone,Xiaomi 14T Pro 512GB,Lý Hoàng Hưng,385,54,1,14990000,300000,14690000,12590000,370000,Đã hủy,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1337,2025-03-26,Q1-2025,Cần Thơ,Hotline Doanh nghiệp,Máy tính bảng,iPad Air M2 128GB,Lê Gia Thảo,267,56,1,16490000,0,16490000,14180000,760000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1338,2025-07-13,Q3-2025,Cần Thơ,Cửa hàng FPT Shop,Smartphone,Xiaomi 14T Pro 512GB,Vũ Hoàng Hùng,354,16,1,14990000,900000,14090000,12590000,400000,Hoàn trả,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1339,2025-01-13,Q1-2025,Hải Phòng,Hotline Doanh nghiệp,Laptop,MacBook Air M3 13 inch,Trần Khánh Bình,389,71,1,26490000,1060000,25430000,23310000,1250000,Hoàn trả,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1340,2025-04-14,Q2-2025,Cần Thơ,Cửa hàng FPT Shop,Laptop,ASUS Vivobook 15 OLED,Huỳnh Thanh Châu,156,101,2,17490000,1400000,33580000,30080000,1720000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1341,2025-06-18,Q2-2025,Hải Phòng,Cửa hàng FPT Shop,Smartphone,Samsung Galaxy S25 256GB,Dương Hải Hà,146,90,2,21990000,1760000,42220000,37820000,2510000,Đã hủy,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1342,2025-12-07,Q4-2025,Cần Thơ,Cửa hàng FPT Shop,Laptop,MacBook Air M3 13 inch,Lê Thị Khoa,92,49,2,26490000,3180000,49800000,46620000,2810000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1343,2025-10-22,Q4-2025,Cần Thơ,Sàn TMĐT Mall,Laptop,Dell Inspiron 15 i5,Ngô Thanh Tuấn,328,89,3,15990000,0,47970000,40770000,1290000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1344,2025-12-25,Q4-2025,Đà Nẵng,Cửa hàng FPT Shop,Laptop,MacBook Air M3 13 inch,Đỗ Thanh Huyền,386,100,1,26490000,530000,25960000,23310000,690000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1345,2025-09-25,Q3-2025,TP.HCM,Cửa hàng FPT Shop,Smartphone,Xiaomi 14T Pro 512GB,Huỳnh Đức Linh,290,86,1,14990000,300000,14690000,12590000,760000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1346,2025-01-03,Q1-2025,Hà Nội,Cửa hàng FPT Shop,Máy tính bảng,iPad Air M2 128GB,Vũ Ngọc Trang,348,24,1,16490000,330000,16160000,14180000,660000,Đã hủy,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1347,2025-10-10,Q4-2025,Cần Thơ,Sàn TMĐT Mall,Smartphone,Xiaomi 14T Pro 512GB,Võ Quốc Hưng,112,23,2,14990000,600000,29380000,25180000,870000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1348,2025-04-15,Q2-2025,Hải Phòng,Sàn TMĐT Mall,Laptop,MacBook Air M3 13 inch,Trần Thu Hà,245,83,1,26490000,0,26490000,23310000,1350000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1349,2025-01-28,Q1-2025,TP.HCM,Hotline Doanh nghiệp,Smartphone,iPhone 16 Pro 256GB,Trần Gia Quân,342,26,1,28990000,0,28990000,25220000,730000,Hoàn trả,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1350,2025-09-24,Q3-2025,TP.HCM,Cửa hàng FPT Shop,Laptop,MacBook Air M3 13 inch,Lý Hoàng Dũng,129,56,2,26490000,0,52980000,46620000,2510000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1351,2025-09-18,Q3-2025,Hải Phòng,Website FPTShop.com.vn,Máy tính bảng,iPad Air M2 128GB,Đỗ Anh Yến,229,29,2,16490000,1980000,31000000,28360000,1250000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1352,2025-09-09,Q3-2025,Hà Nội,Cửa hàng FPT Shop,Laptop,Dell Inspiron 15 i5,Lê Thanh Mai,254,85,1,15990000,320000,15670000,13590000,950000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1353,2025-10-26,Q4-2025,Hải Phòng,Cửa hàng FPT Shop,Smartphone,iPhone 16 Pro 256GB,Hoàng Bảo An,394,27,1,28990000,1160000,27830000,25220000,730000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1354,2025-04-02,Q2-2025,Đà Nẵng,Sàn TMĐT Mall,Laptop,ASUS Vivobook 15 OLED,Vũ Ngọc Sơn,176,76,1,17490000,0,17490000,15040000,560000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1355,2025-07-07,Q3-2025,Đà Nẵng,Website FPTShop.com.vn,Laptop,Dell Inspiron 15 i5,Hồ Ngọc Thảo,90,72,1,15990000,320000,15670000,13590000,730000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1356,2025-01-22,Q1-2025,TP.HCM,Sàn TMĐT Mall,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Hoàng Đức Vy,123,120,2,3490000,140000,6840000,4470000,330000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1357,2025-02-11,Q1-2025,Đà Nẵng,Hotline Doanh nghiệp,Smartphone,Xiaomi 14T Pro 512GB,Phan Phương Sơn,175,100,1,14990000,0,14990000,12590000,690000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1358,2025-12-15,Q4-2025,Đà Nẵng,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Bùi Anh Huyền,347,97,1,28990000,1160000,27830000,25220000,1070000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1359,2025-05-20,Q2-2025,Hà Nội,Hotline Doanh nghiệp,Smartphone,Xiaomi 14T Pro 512GB,Phan Quốc Mai,354,86,2,14990000,1200000,28780000,25180000,1440000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1360,2025-01-12,Q1-2025,Hải Phòng,Cửa hàng FPT Shop,Smartphone,Samsung Galaxy S25 256GB,Trần Thanh Hùng,401,64,1,21990000,880000,21110000,18910000,1090000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1361,2025-09-21,Q3-2025,Hải Phòng,Sàn TMĐT Mall,Laptop,Dell Inspiron 15 i5,Hồ Thị Tuấn,369,20,1,15990000,640000,15350000,13590000,630000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1362,2025-09-06,Q3-2025,Đà Nẵng,Hotline Doanh nghiệp,Máy tính bảng,iPad Air M2 128GB,Dương Minh Trang,86,65,2,16490000,660000,32320000,28360000,1360000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1363,2025-04-16,Q2-2025,Cần Thơ,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Đặng Thị Nam,169,21,1,28990000,580000,28410000,25220000,1560000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1364,2025-03-02,Q1-2025,Hà Nội,Website FPTShop.com.vn,Laptop,ASUS Vivobook 15 OLED,Ngô Thanh Lan,198,39,1,17490000,700000,16790000,15040000,650000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1365,2025-11-13,Q4-2025,Cần Thơ,Sàn TMĐT Mall,Laptop,MacBook Air M3 13 inch,Phan Thị Sơn,409,38,1,26490000,1060000,25430000,23310000,1070000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1366,2025-01-13,Q1-2025,Đà Nẵng,Hotline Doanh nghiệp,Laptop,Dell Inspiron 15 i5,Vũ Hoàng Hưng,320,79,1,15990000,640000,15350000,13590000,690000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1367,2025-08-25,Q3-2025,Cần Thơ,Sàn TMĐT Mall,Laptop,MacBook Air M3 13 inch,Lý Hải Sơn,263,51,1,26490000,530000,25960000,23310000,940000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1368,2025-11-27,Q4-2025,Đà Nẵng,Cửa hàng FPT Shop,Smartphone,Xiaomi 14T Pro 512GB,Trần Bảo Tùng,335,32,1,14990000,900000,14090000,12590000,570000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1369,2025-10-08,Q4-2025,Hải Phòng,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Võ Văn Ngân,361,53,1,28990000,0,28990000,25220000,1410000,Đã hủy,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1370,2025-11-07,Q4-2025,Hải Phòng,Website FPTShop.com.vn,Laptop,Dell Inspiron 15 i5,Bùi Quốc Ngân,164,33,1,15990000,0,15990000,13590000,500000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1371,2025-11-26,Q4-2025,Hải Phòng,Cửa hàng FPT Shop,Smartphone,Xiaomi 14T Pro 512GB,Hoàng Hải Bình,132,24,1,14990000,900000,14090000,12590000,740000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1372,2025-02-12,Q1-2025,Cần Thơ,Cửa hàng FPT Shop,Laptop,ASUS Vivobook 15 OLED,Hồ Ngọc Hùng,369,40,1,17490000,1050000,16440000,15040000,500000,Hoàn trả,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1373,2025-08-23,Q3-2025,Đà Nẵng,Website FPTShop.com.vn,Smartphone,Xiaomi 14T Pro 512GB,Võ Anh An,278,116,1,14990000,0,14990000,12590000,700000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1374,2025-07-15,Q3-2025,Hải Phòng,Sàn TMĐT Mall,Máy tính bảng,iPad Air M2 128GB,Dương Ngọc Linh,369,76,1,16490000,990000,15500000,14180000,620000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1375,2025-05-04,Q2-2025,Hà Nội,Cửa hàng FPT Shop,Smartphone,Samsung Galaxy S25 256GB,Vũ Ngọc Châu,186,60,1,21990000,0,21990000,18910000,990000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1376,2025-11-01,Q4-2025,Đà Nẵng,Website FPTShop.com.vn,Smartphone,Xiaomi 14T Pro 512GB,Lê Hoàng Hà,421,56,1,14990000,300000,14690000,12590000,600000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1377,2025-07-15,Q3-2025,Cần Thơ,Sàn TMĐT Mall,Máy tính bảng,iPad Air M2 128GB,Trần Văn Lan,291,93,3,16490000,1980000,47490000,42540000,2940000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1378,2025-09-23,Q3-2025,Hải Phòng,Sàn TMĐT Mall,Smartphone,Xiaomi 14T Pro 512GB,Vũ Thanh Linh,153,103,1,14990000,900000,14090000,12590000,590000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1379,2025-08-19,Q3-2025,Cần Thơ,Hotline Doanh nghiệp,Smartphone,Xiaomi 14T Pro 512GB,Võ Phương Hưng,89,30,1,14990000,600000,14390000,12590000,780000,Đã hủy,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1380,2025-01-07,Q1-2025,Hà Nội,Website FPTShop.com.vn,Smartphone,Xiaomi 14T Pro 512GB,Lý Đức Trang,281,52,1,14990000,600000,14390000,12590000,720000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1381,2025-08-05,Q3-2025,Cần Thơ,Hotline Doanh nghiệp,Smartphone,iPhone 16 Pro 256GB,Phan Thu Ngân,297,20,2,28990000,0,57980000,50440000,3260000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1382,2025-09-22,Q3-2025,TP.HCM,Hotline Doanh nghiệp,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Đặng Quốc Lan,384,88,1,3490000,70000,3420000,2230000,140000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1383,2025-11-22,Q4-2025,Cần Thơ,Cửa hàng FPT Shop,Smartphone,iPhone 16 Pro 256GB,Nguyễn Minh Ngân,434,75,1,28990000,1740000,27250000,25220000,1020000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1384,2025-01-26,Q1-2025,TP.HCM,Hotline Doanh nghiệp,Laptop,Dell Inspiron 15 i5,Đặng Hải Hưng,199,91,1,15990000,640000,15350000,13590000,860000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1385,2025-04-02,Q2-2025,Cần Thơ,Cửa hàng FPT Shop,Phụ kiện công nghệ,Tai nghe AirPods 4 & Sạc nhanh,Vũ Thu Huyền,306,84,1,3490000,0,3490000,2230000,110000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1386,2025-03-15,Q1-2025,Hải Phòng,Hotline Doanh nghiệp,Máy tính bảng,iPad Air M2 128GB,Đặng Văn Quân,344,45,2,16490000,660000,32320000,28360000,1070000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1387,2025-07-13,Q3-2025,Hà Nội,Hotline Doanh nghiệp,Laptop,ASUS Vivobook 15 OLED,Hoàng Minh Huyền,106,45,2,17490000,0,34980000,30080000,2080000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1388,2025-06-04,Q2-2025,Hà Nội,Cửa hàng FPT Shop,Máy tính bảng,iPad Air M2 128GB,Bùi Hải Lan,99,92,1,16490000,990000,15500000,14180000,880000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1389,2025-06-13,Q2-2025,Hải Phòng,Hotline Doanh nghiệp,Smartphone,Xiaomi 14T Pro 512GB,Huỳnh Bảo An,199,62,1,14990000,900000,14090000,12590000,880000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1390,2025-01-03,Q1-2025,Đà Nẵng,Hotline Doanh nghiệp,Smartphone,Samsung Galaxy S25 256GB,Lê Đức Huyền,210,76,1,21990000,880000,21110000,18910000,770000,Hoàn thành,Nhận máy trực tiếp tại cửa hàng
+FPTS06-1391,2025-06-14,Q2-2025,Hà Nội,Website FPTShop.com.vn,Máy tính bảng,iPad Air M2 128GB,Đỗ Văn Yến,260,55,2,16490000,1980000,31000000,28360000,1200000,Hoàn trả,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1392,2025-07-06,Q3-2025,Đà Nẵng,Website FPTShop.com.vn,Máy tính bảng,iPad Air M2 128GB,Phan Quốc Thảo,218,27,1,16490000,990000,15500000,14180000,840000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1393,2025-07-07,Q3-2025,Hải Phòng,Website FPTShop.com.vn,Smartphone,iPhone 16 Pro 256GB,Lê Quốc Vy,172,42,1,28990000,0,28990000,25220000,1570000,Hoàn thành,Mua kèm gói bảo hành mở rộng 2 năm
+FPTS06-1394,2025-04-22,Q2-2025,Đà Nẵng,Cửa hàng FPT Shop,Smartphone,Samsung Galaxy S25 256GB,Bùi Quốc Vy,208,97,1,21990000,1320000,20670000,18910000,610000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1395,2025-11-13,Q4-2025,Đà Nẵng,Cửa hàng FPT Shop,Laptop,ASUS Vivobook 15 OLED,Dương Hải Dũng,178,69,2,17490000,2100000,32880000,30080000,850000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1396,2025-01-19,Q1-2025,Đà Nẵng,Cửa hàng FPT Shop,Laptop,Dell Inspiron 15 i5,Hồ Phương Tuấn,212,33,1,15990000,320000,15670000,13590000,610000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H
+FPTS06-1397,2025-04-10,Q2-2025,Đà Nẵng,Cửa hàng FPT Shop,Máy tính bảng,iPad Air M2 128GB,Võ Hải Khoa,353,28,1,16490000,330000,16160000,14180000,780000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1398,2025-03-06,Q1-2025,Hà Nội,Sàn TMĐT Mall,Laptop,MacBook Air M3 13 inch,Đặng Khánh Huyền,388,95,1,26490000,0,26490000,23310000,1310000,Hoàn thành,Đăng ký trả góp 0% qua thẻ tín dụng
+FPTS06-1399,2025-12-21,Q4-2025,Hà Nội,Sàn TMĐT Mall,Laptop,MacBook Air M3 13 inch,Đặng Ngọc Sơn,125,64,2,26490000,3180000,49800000,46620000,1900000,Hoàn thành,Khách doanh nghiệp xuất hóa đơn VAT
+FPTS06-1400,2025-06-08,Q2-2025,Hà Nội,Sàn TMĐT Mall,Smartphone,Samsung Galaxy S25 256GB,Võ Thu Yến,235,84,1,21990000,1320000,20670000,18910000,530000,Hoàn thành,Giao hàng hỏa tốc nội thành 2H

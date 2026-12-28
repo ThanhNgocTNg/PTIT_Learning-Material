@@ -1,0 +1,76 @@
+﻿Ops_Log_ID,Store_Code,Shift_Date,Log_Category,Raw_Staff_Note,Related_Amount_VND,Audit_Action_Status
+ARB_OPS_001,ARB_CauGiay_01,2026-11-02,Giải trình hủy hóa đơn POS,"[Ca #01] Thu ngân bấm nhầm cỡ S sang L cho đơn Trà Ô Long Hạt Sen, khách đổi sang quét QR",65000,Thiếu mã hóa đơn xuất lại
+ARB_OPS_002,ARB_HoanKiem_02,2026-11-03,Kiểm tra vệ sinh định kỳ,[Ca #02] Vòi đánh sữa máy pha số 2 chưa xả hơi nóng ngay sau mẻ pha Cà Phê Hạnh Nhân,0,Cần ảnh nghiệm thu trong 24 giờ
+ARB_OPS_003,ARB_SongHan_03,2026-11-04,Chênh lệch tồn kho cuối ca,[Ca #03] Lệch thiếu 04 hộp đào ngâm và 02 túi hạt sen đóng gói so với báo cáo POS ca trưa,210000,Cần đối soát định mức pha chế
+ARB_OPS_004,ARB_Quan1_04,2026-11-05,Sự kiện tòa nhà văn phòng,[Ca #04] Hội thảo tầng 8 quy mô 250 khách nghỉ giải lao khung 09h45-10h15 thứ Năm tuần tới,11500000,Đề xuất tăng cường 1 pha chế ca sáng
+ARB_OPS_005,ARB_BinhThanh_05,2026-11-06,Khiếu nại đơn App nhầm món,[Ca #05] Đơn giao đồ ăn gửi nhầm Đá Xay Sô-cô-la thay vì Đá Xay Matcha ít kem,69000,Đã phát hành mã ưu đãi bù 30.000đ
+ARB_OPS_006,ARB_CauGiay_01,2026-11-07,Giải trình hủy hóa đơn POS,"[Ca #06] Thu ngân bấm nhầm cỡ S sang L cho đơn Trà Ô Long Hạt Sen, khách đổi sang quét QR",65000,Thiếu mã hóa đơn xuất lại
+ARB_OPS_007,ARB_HoanKiem_02,2026-11-08,Kiểm tra vệ sinh định kỳ,[Ca #07] Vòi đánh sữa máy pha số 2 chưa xả hơi nóng ngay sau mẻ pha Cà Phê Hạnh Nhân,0,Cần ảnh nghiệm thu trong 24 giờ
+ARB_OPS_008,ARB_SongHan_03,2026-11-09,Chênh lệch tồn kho cuối ca,[Ca #08] Lệch thiếu 04 hộp đào ngâm và 02 túi hạt sen đóng gói so với báo cáo POS ca trưa,210000,Cần đối soát định mức pha chế
+ARB_OPS_009,ARB_Quan1_04,2026-11-10,Sự kiện tòa nhà văn phòng,[Ca #09] Hội thảo tầng 8 quy mô 250 khách nghỉ giải lao khung 09h45-10h15 thứ Năm tuần tới,11500000,Đề xuất tăng cường 1 pha chế ca sáng
+ARB_OPS_010,ARB_BinhThanh_05,2026-11-11,Khiếu nại đơn App nhầm món,[Ca #10] Đơn giao đồ ăn gửi nhầm Đá Xay Sô-cô-la thay vì Đá Xay Matcha ít kem,69000,Đã phát hành mã ưu đãi bù 30.000đ
+ARB_OPS_011,ARB_CauGiay_01,2026-11-12,Giải trình hủy hóa đơn POS,"[Ca #11] Thu ngân bấm nhầm cỡ S sang L cho đơn Trà Ô Long Hạt Sen, khách đổi sang quét QR",65000,Thiếu mã hóa đơn xuất lại
+ARB_OPS_012,ARB_HoanKiem_02,2026-11-13,Kiểm tra vệ sinh định kỳ,[Ca #12] Vòi đánh sữa máy pha số 2 chưa xả hơi nóng ngay sau mẻ pha Cà Phê Hạnh Nhân,0,Cần ảnh nghiệm thu trong 24 giờ
+ARB_OPS_013,ARB_SongHan_03,2026-11-14,Chênh lệch tồn kho cuối ca,[Ca #13] Lệch thiếu 04 hộp đào ngâm và 02 túi hạt sen đóng gói so với báo cáo POS ca trưa,210000,Cần đối soát định mức pha chế
+ARB_OPS_014,ARB_Quan1_04,2026-11-15,Sự kiện tòa nhà văn phòng,[Ca #14] Hội thảo tầng 8 quy mô 250 khách nghỉ giải lao khung 09h45-10h15 thứ Năm tuần tới,11500000,Đề xuất tăng cường 1 pha chế ca sáng
+ARB_OPS_015,ARB_BinhThanh_05,2026-11-16,Khiếu nại đơn App nhầm món,[Ca #15] Đơn giao đồ ăn gửi nhầm Đá Xay Sô-cô-la thay vì Đá Xay Matcha ít kem,69000,Đã phát hành mã ưu đãi bù 30.000đ
+ARB_OPS_016,ARB_CauGiay_01,2026-11-17,Giải trình hủy hóa đơn POS,"[Ca #16] Thu ngân bấm nhầm cỡ S sang L cho đơn Trà Ô Long Hạt Sen, khách đổi sang quét QR",65000,Thiếu mã hóa đơn xuất lại
+ARB_OPS_017,ARB_HoanKiem_02,2026-11-18,Kiểm tra vệ sinh định kỳ,[Ca #17] Vòi đánh sữa máy pha số 2 chưa xả hơi nóng ngay sau mẻ pha Cà Phê Hạnh Nhân,0,Cần ảnh nghiệm thu trong 24 giờ
+ARB_OPS_018,ARB_SongHan_03,2026-11-19,Chênh lệch tồn kho cuối ca,[Ca #18] Lệch thiếu 04 hộp đào ngâm và 02 túi hạt sen đóng gói so với báo cáo POS ca trưa,210000,Cần đối soát định mức pha chế
+ARB_OPS_019,ARB_Quan1_04,2026-11-20,Sự kiện tòa nhà văn phòng,[Ca #19] Hội thảo tầng 8 quy mô 250 khách nghỉ giải lao khung 09h45-10h15 thứ Năm tuần tới,11500000,Đề xuất tăng cường 1 pha chế ca sáng
+ARB_OPS_020,ARB_BinhThanh_05,2026-11-21,Khiếu nại đơn App nhầm món,[Ca #20] Đơn giao đồ ăn gửi nhầm Đá Xay Sô-cô-la thay vì Đá Xay Matcha ít kem,69000,Đã phát hành mã ưu đãi bù 30.000đ
+ARB_OPS_021,ARB_CauGiay_01,2026-11-22,Giải trình hủy hóa đơn POS,"[Ca #21] Thu ngân bấm nhầm cỡ S sang L cho đơn Trà Ô Long Hạt Sen, khách đổi sang quét QR",65000,Thiếu mã hóa đơn xuất lại
+ARB_OPS_022,ARB_HoanKiem_02,2026-11-23,Kiểm tra vệ sinh định kỳ,[Ca #22] Vòi đánh sữa máy pha số 2 chưa xả hơi nóng ngay sau mẻ pha Cà Phê Hạnh Nhân,0,Cần ảnh nghiệm thu trong 24 giờ
+ARB_OPS_023,ARB_SongHan_03,2026-11-24,Chênh lệch tồn kho cuối ca,[Ca #23] Lệch thiếu 04 hộp đào ngâm và 02 túi hạt sen đóng gói so với báo cáo POS ca trưa,210000,Cần đối soát định mức pha chế
+ARB_OPS_024,ARB_Quan1_04,2026-11-25,Sự kiện tòa nhà văn phòng,[Ca #24] Hội thảo tầng 8 quy mô 250 khách nghỉ giải lao khung 09h45-10h15 thứ Năm tuần tới,11500000,Đề xuất tăng cường 1 pha chế ca sáng
+ARB_OPS_025,ARB_BinhThanh_05,2026-11-26,Khiếu nại đơn App nhầm món,[Ca #25] Đơn giao đồ ăn gửi nhầm Đá Xay Sô-cô-la thay vì Đá Xay Matcha ít kem,69000,Đã phát hành mã ưu đãi bù 30.000đ
+ARB_OPS_026,ARB_CauGiay_01,2026-11-27,Giải trình hủy hóa đơn POS,"[Ca #26] Thu ngân bấm nhầm cỡ S sang L cho đơn Trà Ô Long Hạt Sen, khách đổi sang quét QR",65000,Thiếu mã hóa đơn xuất lại
+ARB_OPS_027,ARB_HoanKiem_02,2026-11-28,Kiểm tra vệ sinh định kỳ,[Ca #27] Vòi đánh sữa máy pha số 2 chưa xả hơi nóng ngay sau mẻ pha Cà Phê Hạnh Nhân,0,Cần ảnh nghiệm thu trong 24 giờ
+ARB_OPS_028,ARB_SongHan_03,2026-11-01,Chênh lệch tồn kho cuối ca,[Ca #28] Lệch thiếu 04 hộp đào ngâm và 02 túi hạt sen đóng gói so với báo cáo POS ca trưa,210000,Cần đối soát định mức pha chế
+ARB_OPS_029,ARB_Quan1_04,2026-11-02,Sự kiện tòa nhà văn phòng,[Ca #29] Hội thảo tầng 8 quy mô 250 khách nghỉ giải lao khung 09h45-10h15 thứ Năm tuần tới,11500000,Đề xuất tăng cường 1 pha chế ca sáng
+ARB_OPS_030,ARB_BinhThanh_05,2026-11-03,Khiếu nại đơn App nhầm món,[Ca #30] Đơn giao đồ ăn gửi nhầm Đá Xay Sô-cô-la thay vì Đá Xay Matcha ít kem,69000,Đã phát hành mã ưu đãi bù 30.000đ
+ARB_OPS_031,ARB_CauGiay_01,2026-11-04,Giải trình hủy hóa đơn POS,"[Ca #31] Thu ngân bấm nhầm cỡ S sang L cho đơn Trà Ô Long Hạt Sen, khách đổi sang quét QR",65000,Thiếu mã hóa đơn xuất lại
+ARB_OPS_032,ARB_HoanKiem_02,2026-11-05,Kiểm tra vệ sinh định kỳ,[Ca #32] Vòi đánh sữa máy pha số 2 chưa xả hơi nóng ngay sau mẻ pha Cà Phê Hạnh Nhân,0,Cần ảnh nghiệm thu trong 24 giờ
+ARB_OPS_033,ARB_SongHan_03,2026-11-06,Chênh lệch tồn kho cuối ca,[Ca #33] Lệch thiếu 04 hộp đào ngâm và 02 túi hạt sen đóng gói so với báo cáo POS ca trưa,210000,Cần đối soát định mức pha chế
+ARB_OPS_034,ARB_Quan1_04,2026-11-07,Sự kiện tòa nhà văn phòng,[Ca #34] Hội thảo tầng 8 quy mô 250 khách nghỉ giải lao khung 09h45-10h15 thứ Năm tuần tới,11500000,Đề xuất tăng cường 1 pha chế ca sáng
+ARB_OPS_035,ARB_BinhThanh_05,2026-11-08,Khiếu nại đơn App nhầm món,[Ca #35] Đơn giao đồ ăn gửi nhầm Đá Xay Sô-cô-la thay vì Đá Xay Matcha ít kem,69000,Đã phát hành mã ưu đãi bù 30.000đ
+ARB_OPS_036,ARB_CauGiay_01,2026-11-09,Giải trình hủy hóa đơn POS,"[Ca #36] Thu ngân bấm nhầm cỡ S sang L cho đơn Trà Ô Long Hạt Sen, khách đổi sang quét QR",65000,Thiếu mã hóa đơn xuất lại
+ARB_OPS_037,ARB_HoanKiem_02,2026-11-10,Kiểm tra vệ sinh định kỳ,[Ca #37] Vòi đánh sữa máy pha số 2 chưa xả hơi nóng ngay sau mẻ pha Cà Phê Hạnh Nhân,0,Cần ảnh nghiệm thu trong 24 giờ
+ARB_OPS_038,ARB_SongHan_03,2026-11-11,Chênh lệch tồn kho cuối ca,[Ca #38] Lệch thiếu 04 hộp đào ngâm và 02 túi hạt sen đóng gói so với báo cáo POS ca trưa,210000,Cần đối soát định mức pha chế
+ARB_OPS_039,ARB_Quan1_04,2026-11-12,Sự kiện tòa nhà văn phòng,[Ca #39] Hội thảo tầng 8 quy mô 250 khách nghỉ giải lao khung 09h45-10h15 thứ Năm tuần tới,11500000,Đề xuất tăng cường 1 pha chế ca sáng
+ARB_OPS_040,ARB_BinhThanh_05,2026-11-13,Khiếu nại đơn App nhầm món,[Ca #40] Đơn giao đồ ăn gửi nhầm Đá Xay Sô-cô-la thay vì Đá Xay Matcha ít kem,69000,Đã phát hành mã ưu đãi bù 30.000đ
+ARB_OPS_041,ARB_CauGiay_01,2026-11-14,Giải trình hủy hóa đơn POS,"[Ca #41] Thu ngân bấm nhầm cỡ S sang L cho đơn Trà Ô Long Hạt Sen, khách đổi sang quét QR",65000,Thiếu mã hóa đơn xuất lại
+ARB_OPS_042,ARB_HoanKiem_02,2026-11-15,Kiểm tra vệ sinh định kỳ,[Ca #42] Vòi đánh sữa máy pha số 2 chưa xả hơi nóng ngay sau mẻ pha Cà Phê Hạnh Nhân,0,Cần ảnh nghiệm thu trong 24 giờ
+ARB_OPS_043,ARB_SongHan_03,2026-11-16,Chênh lệch tồn kho cuối ca,[Ca #43] Lệch thiếu 04 hộp đào ngâm và 02 túi hạt sen đóng gói so với báo cáo POS ca trưa,210000,Cần đối soát định mức pha chế
+ARB_OPS_044,ARB_Quan1_04,2026-11-17,Sự kiện tòa nhà văn phòng,[Ca #44] Hội thảo tầng 8 quy mô 250 khách nghỉ giải lao khung 09h45-10h15 thứ Năm tuần tới,11500000,Đề xuất tăng cường 1 pha chế ca sáng
+ARB_OPS_045,ARB_BinhThanh_05,2026-11-18,Khiếu nại đơn App nhầm món,[Ca #45] Đơn giao đồ ăn gửi nhầm Đá Xay Sô-cô-la thay vì Đá Xay Matcha ít kem,69000,Đã phát hành mã ưu đãi bù 30.000đ
+ARB_OPS_046,ARB_CauGiay_01,2026-11-19,Giải trình hủy hóa đơn POS,"[Ca #46] Thu ngân bấm nhầm cỡ S sang L cho đơn Trà Ô Long Hạt Sen, khách đổi sang quét QR",65000,Thiếu mã hóa đơn xuất lại
+ARB_OPS_047,ARB_HoanKiem_02,2026-11-20,Kiểm tra vệ sinh định kỳ,[Ca #47] Vòi đánh sữa máy pha số 2 chưa xả hơi nóng ngay sau mẻ pha Cà Phê Hạnh Nhân,0,Cần ảnh nghiệm thu trong 24 giờ
+ARB_OPS_048,ARB_SongHan_03,2026-11-21,Chênh lệch tồn kho cuối ca,[Ca #48] Lệch thiếu 04 hộp đào ngâm và 02 túi hạt sen đóng gói so với báo cáo POS ca trưa,210000,Cần đối soát định mức pha chế
+ARB_OPS_049,ARB_Quan1_04,2026-11-22,Sự kiện tòa nhà văn phòng,[Ca #49] Hội thảo tầng 8 quy mô 250 khách nghỉ giải lao khung 09h45-10h15 thứ Năm tuần tới,11500000,Đề xuất tăng cường 1 pha chế ca sáng
+ARB_OPS_050,ARB_BinhThanh_05,2026-11-23,Khiếu nại đơn App nhầm món,[Ca #50] Đơn giao đồ ăn gửi nhầm Đá Xay Sô-cô-la thay vì Đá Xay Matcha ít kem,69000,Đã phát hành mã ưu đãi bù 30.000đ
+ARB_OPS_051,ARB_CauGiay_01,2026-11-24,Giải trình hủy hóa đơn POS,"[Ca #51] Thu ngân bấm nhầm cỡ S sang L cho đơn Trà Ô Long Hạt Sen, khách đổi sang quét QR",65000,Thiếu mã hóa đơn xuất lại
+ARB_OPS_052,ARB_HoanKiem_02,2026-11-25,Kiểm tra vệ sinh định kỳ,[Ca #52] Vòi đánh sữa máy pha số 2 chưa xả hơi nóng ngay sau mẻ pha Cà Phê Hạnh Nhân,0,Cần ảnh nghiệm thu trong 24 giờ
+ARB_OPS_053,ARB_SongHan_03,2026-11-26,Chênh lệch tồn kho cuối ca,[Ca #53] Lệch thiếu 04 hộp đào ngâm và 02 túi hạt sen đóng gói so với báo cáo POS ca trưa,210000,Cần đối soát định mức pha chế
+ARB_OPS_054,ARB_Quan1_04,2026-11-27,Sự kiện tòa nhà văn phòng,[Ca #54] Hội thảo tầng 8 quy mô 250 khách nghỉ giải lao khung 09h45-10h15 thứ Năm tuần tới,11500000,Đề xuất tăng cường 1 pha chế ca sáng
+ARB_OPS_055,ARB_BinhThanh_05,2026-11-28,Khiếu nại đơn App nhầm món,[Ca #55] Đơn giao đồ ăn gửi nhầm Đá Xay Sô-cô-la thay vì Đá Xay Matcha ít kem,69000,Đã phát hành mã ưu đãi bù 30.000đ
+ARB_OPS_056,ARB_CauGiay_01,2026-11-01,Giải trình hủy hóa đơn POS,"[Ca #56] Thu ngân bấm nhầm cỡ S sang L cho đơn Trà Ô Long Hạt Sen, khách đổi sang quét QR",65000,Thiếu mã hóa đơn xuất lại
+ARB_OPS_057,ARB_HoanKiem_02,2026-11-02,Kiểm tra vệ sinh định kỳ,[Ca #57] Vòi đánh sữa máy pha số 2 chưa xả hơi nóng ngay sau mẻ pha Cà Phê Hạnh Nhân,0,Cần ảnh nghiệm thu trong 24 giờ
+ARB_OPS_058,ARB_SongHan_03,2026-11-03,Chênh lệch tồn kho cuối ca,[Ca #58] Lệch thiếu 04 hộp đào ngâm và 02 túi hạt sen đóng gói so với báo cáo POS ca trưa,210000,Cần đối soát định mức pha chế
+ARB_OPS_059,ARB_Quan1_04,2026-11-04,Sự kiện tòa nhà văn phòng,[Ca #59] Hội thảo tầng 8 quy mô 250 khách nghỉ giải lao khung 09h45-10h15 thứ Năm tuần tới,11500000,Đề xuất tăng cường 1 pha chế ca sáng
+ARB_OPS_060,ARB_BinhThanh_05,2026-11-05,Khiếu nại đơn App nhầm món,[Ca #60] Đơn giao đồ ăn gửi nhầm Đá Xay Sô-cô-la thay vì Đá Xay Matcha ít kem,69000,Đã phát hành mã ưu đãi bù 30.000đ
+ARB_OPS_061,ARB_CauGiay_01,2026-11-06,Giải trình hủy hóa đơn POS,"[Ca #61] Thu ngân bấm nhầm cỡ S sang L cho đơn Trà Ô Long Hạt Sen, khách đổi sang quét QR",65000,Thiếu mã hóa đơn xuất lại
+ARB_OPS_062,ARB_HoanKiem_02,2026-11-07,Kiểm tra vệ sinh định kỳ,[Ca #62] Vòi đánh sữa máy pha số 2 chưa xả hơi nóng ngay sau mẻ pha Cà Phê Hạnh Nhân,0,Cần ảnh nghiệm thu trong 24 giờ
+ARB_OPS_063,ARB_SongHan_03,2026-11-08,Chênh lệch tồn kho cuối ca,[Ca #63] Lệch thiếu 04 hộp đào ngâm và 02 túi hạt sen đóng gói so với báo cáo POS ca trưa,210000,Cần đối soát định mức pha chế
+ARB_OPS_064,ARB_Quan1_04,2026-11-09,Sự kiện tòa nhà văn phòng,[Ca #64] Hội thảo tầng 8 quy mô 250 khách nghỉ giải lao khung 09h45-10h15 thứ Năm tuần tới,11500000,Đề xuất tăng cường 1 pha chế ca sáng
+ARB_OPS_065,ARB_BinhThanh_05,2026-11-10,Khiếu nại đơn App nhầm món,[Ca #65] Đơn giao đồ ăn gửi nhầm Đá Xay Sô-cô-la thay vì Đá Xay Matcha ít kem,69000,Đã phát hành mã ưu đãi bù 30.000đ
+ARB_OPS_066,ARB_CauGiay_01,2026-11-11,Giải trình hủy hóa đơn POS,"[Ca #66] Thu ngân bấm nhầm cỡ S sang L cho đơn Trà Ô Long Hạt Sen, khách đổi sang quét QR",65000,Thiếu mã hóa đơn xuất lại
+ARB_OPS_067,ARB_HoanKiem_02,2026-11-12,Kiểm tra vệ sinh định kỳ,[Ca #67] Vòi đánh sữa máy pha số 2 chưa xả hơi nóng ngay sau mẻ pha Cà Phê Hạnh Nhân,0,Cần ảnh nghiệm thu trong 24 giờ
+ARB_OPS_068,ARB_SongHan_03,2026-11-13,Chênh lệch tồn kho cuối ca,[Ca #68] Lệch thiếu 04 hộp đào ngâm và 02 túi hạt sen đóng gói so với báo cáo POS ca trưa,210000,Cần đối soát định mức pha chế
+ARB_OPS_069,ARB_Quan1_04,2026-11-14,Sự kiện tòa nhà văn phòng,[Ca #69] Hội thảo tầng 8 quy mô 250 khách nghỉ giải lao khung 09h45-10h15 thứ Năm tuần tới,11500000,Đề xuất tăng cường 1 pha chế ca sáng
+ARB_OPS_070,ARB_BinhThanh_05,2026-11-15,Khiếu nại đơn App nhầm món,[Ca #70] Đơn giao đồ ăn gửi nhầm Đá Xay Sô-cô-la thay vì Đá Xay Matcha ít kem,69000,Đã phát hành mã ưu đãi bù 30.000đ
+ARB_OPS_071,ARB_CauGiay_01,2026-11-16,Giải trình hủy hóa đơn POS,"[Ca #71] Thu ngân bấm nhầm cỡ S sang L cho đơn Trà Ô Long Hạt Sen, khách đổi sang quét QR",65000,Thiếu mã hóa đơn xuất lại
+ARB_OPS_072,ARB_HoanKiem_02,2026-11-17,Kiểm tra vệ sinh định kỳ,[Ca #72] Vòi đánh sữa máy pha số 2 chưa xả hơi nóng ngay sau mẻ pha Cà Phê Hạnh Nhân,0,Cần ảnh nghiệm thu trong 24 giờ
+ARB_OPS_073,ARB_SongHan_03,2026-11-18,Chênh lệch tồn kho cuối ca,[Ca #73] Lệch thiếu 04 hộp đào ngâm và 02 túi hạt sen đóng gói so với báo cáo POS ca trưa,210000,Cần đối soát định mức pha chế
+ARB_OPS_074,ARB_Quan1_04,2026-11-19,Sự kiện tòa nhà văn phòng,[Ca #74] Hội thảo tầng 8 quy mô 250 khách nghỉ giải lao khung 09h45-10h15 thứ Năm tuần tới,11500000,Đề xuất tăng cường 1 pha chế ca sáng
+ARB_OPS_075,ARB_BinhThanh_05,2026-11-20,Khiếu nại đơn App nhầm món,[Ca #75] Đơn giao đồ ăn gửi nhầm Đá Xay Sô-cô-la thay vì Đá Xay Matcha ít kem,69000,Đã phát hành mã ưu đãi bù 30.000đ

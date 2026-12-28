@@ -1,0 +1,36 @@
+Store_ID,Store_Name,Store_Address,Province,Pharmacy_Tier,Pharmacist_In_Charge,GPP_Certificate_No,Open_Year,Tier,Operating_Months,Monthly_Target_VND
+LC_STR_001,Nha thuoc FPT Long Chau Ha Noi 1,"So 12 Duong Tran Phu, Ha Noi",Ha Noi,Tier_1_Hospital_Gate,Duoc si CK1 B,GPP_2024_101,2020,Tier_1_Hospital_Gate,4,420000000
+LC_STR_002,Nha thuoc FPT Long Chau TP Ho Chi Minh 2,"So 24 Duong Tran Phu, TP Ho Chi Minh",TP Ho Chi Minh,Tier_1_Hospital_Gate,Duoc si CK1 C,GPP_2024_102,2021,Tier_1_Hospital_Gate,26,420000000
+LC_STR_003,Nha thuoc FPT Long Chau Da Nang 3,"So 36 Duong Tran Phu, Da Nang",Da Nang,Tier_1_Hospital_Gate,Duoc si CK1 D,GPP_2024_103,2022,Tier_1_Hospital_Gate,34,420000000
+LC_STR_004,Nha thuoc FPT Long Chau Hai Phong 4,"So 48 Duong Tran Phu, Hai Phong",Hai Phong,Tier_1_Hospital_Gate,Duoc si CK1 E,GPP_2024_104,2023,Tier_1_Hospital_Gate,38,420000000
+LC_STR_005,Nha thuoc FPT Long Chau Can Tho 5,"So 60 Duong Tran Phu, Can Tho",Can Tho,Tier_1_Hospital_Gate,Duoc si CK1 F,GPP_2024_105,2019,Tier_1_Hospital_Gate,5,420000000
+LC_STR_006,Nha thuoc FPT Long Chau Binh Duong 6,"So 72 Duong Tran Phu, Binh Duong",Binh Duong,Tier_1_Hospital_Gate,Duoc si CK1 G,GPP_2024_106,2020,Tier_1_Hospital_Gate,27,420000000
+LC_STR_007,Nha thuoc FPT Long Chau Dong Nai 7,"So 84 Duong Tran Phu, Dong Nai",Dong Nai,Tier_1_Hospital_Gate,Duoc si CK1 H,GPP_2024_107,2021,Tier_1_Hospital_Gate,31,420000000
+LC_STR_008,Nha thuoc FPT Long Chau Thua Thien Hue 8,"So 96 Duong Tran Phu, Thua Thien Hue",Thua Thien Hue,Tier_1_Hospital_Gate,Duoc si CK1 I,GPP_2024_108,2022,Tier_1_Hospital_Gate,26,420000000
+LC_STR_009,Nha thuoc FPT Long Chau Ha Noi 9,"So 108 Duong Tran Phu, Ha Noi",Ha Noi,Tier_1_Hospital_Gate,Duoc si CK1 J,GPP_2024_109,2023,Tier_1_Hospital_Gate,3,420000000
+LC_STR_010,Nha thuoc FPT Long Chau TP Ho Chi Minh 10,"So 120 Duong Tran Phu, TP Ho Chi Minh",TP Ho Chi Minh,Tier_1_Hospital_Gate,Duoc si CK1 K,GPP_2024_110,2019,Tier_1_Hospital_Gate,30,420000000
+LC_STR_011,Nha thuoc FPT Long Chau Da Nang 11,"So 132 Duong Tran Phu, Da Nang",Da Nang,Tier_2_Urban_High_Density,Duoc si CK1 L,GPP_2024_111,2020,Tier_2_Urban_High_Density,26,420000000
+LC_STR_012,Nha thuoc FPT Long Chau Hai Phong 12,"So 144 Duong Tran Phu, Hai Phong",Hai Phong,Tier_2_Urban_High_Density,Duoc si CK1 M,GPP_2024_112,2021,Tier_2_Urban_High_Density,16,420000000
+LC_STR_013,Nha thuoc FPT Long Chau Can Tho 13,"So 156 Duong Tran Phu, Can Tho",Can Tho,Tier_2_Urban_High_Density,Duoc si CK1 N,GPP_2024_113,2022,Tier_2_Urban_High_Density,3,420000000
+LC_STR_014,Nha thuoc FPT Long Chau Binh Duong 14,"So 168 Duong Tran Phu, Binh Duong",Binh Duong,Tier_2_Urban_High_Density,Duoc si CK1 O,GPP_2024_114,2023,Tier_2_Urban_High_Density,30,420000000
+LC_STR_015,Nha thuoc FPT Long Chau Dong Nai 15,"So 180 Duong Tran Phu, Dong Nai",Dong Nai,Tier_2_Urban_High_Density,Duoc si CK1 P,GPP_2024_115,2019,Tier_2_Urban_High_Density,42,420000000
+LC_STR_016,Nha thuoc FPT Long Chau Thua Thien Hue 16,"So 192 Duong Tran Phu, Thua Thien Hue",Thua Thien Hue,Tier_2_Urban_High_Density,Duoc si CK1 Q,GPP_2024_116,2020,Tier_2_Urban_High_Density,24,420000000
+LC_STR_017,Nha thuoc FPT Long Chau Ha Noi 17,"So 204 Duong Tran Phu, Ha Noi",Ha Noi,Tier_2_Urban_High_Density,Duoc si CK1 R,GPP_2024_117,2021,Tier_2_Urban_High_Density,2,420000000
+LC_STR_018,Nha thuoc FPT Long Chau TP Ho Chi Minh 18,"So 216 Duong Tran Phu, TP Ho Chi Minh",TP Ho Chi Minh,Tier_2_Urban_High_Density,Duoc si CK1 S,GPP_2024_118,2022,Tier_2_Urban_High_Density,31,420000000
+LC_STR_019,Nha thuoc FPT Long Chau Da Nang 19,"So 228 Duong Tran Phu, Da Nang",Da Nang,Tier_2_Urban_High_Density,Duoc si CK1 T,GPP_2024_119,2023,Tier_2_Urban_High_Density,16,420000000
+LC_STR_020,Nha thuoc FPT Long Chau Hai Phong 20,"So 240 Duong Tran Phu, Hai Phong",Hai Phong,Tier_2_Urban_High_Density,Duoc si CK1 U,GPP_2024_120,2019,Tier_2_Urban_High_Density,8,420000000
+LC_STR_021,Nha thuoc FPT Long Chau Can Tho 21,"So 252 Duong Tran Phu, Can Tho",Can Tho,Tier_2_Urban_High_Density,Duoc si CK1 V,GPP_2024_121,2020,Tier_2_Urban_High_Density,4,420000000
+LC_STR_022,Nha thuoc FPT Long Chau Binh Duong 22,"So 264 Duong Tran Phu, Binh Duong",Binh Duong,Tier_2_Urban_High_Density,Duoc si CK1 W,GPP_2024_122,2021,Tier_2_Urban_High_Density,15,420000000
+LC_STR_023,Nha thuoc FPT Long Chau Dong Nai 23,"So 276 Duong Tran Phu, Dong Nai",Dong Nai,Tier_2_Urban_High_Density,Duoc si CK1 X,GPP_2024_123,2022,Tier_2_Urban_High_Density,9,420000000
+LC_STR_024,Nha thuoc FPT Long Chau Thua Thien Hue 24,"So 288 Duong Tran Phu, Thua Thien Hue",Thua Thien Hue,Tier_2_Urban_High_Density,Duoc si CK1 Y,GPP_2024_124,2023,Tier_2_Urban_High_Density,21,420000000
+LC_STR_025,Nha thuoc FPT Long Chau Ha Noi 25,"So 300 Duong Tran Phu, Ha Noi",Ha Noi,Tier_2_Urban_High_Density,Duoc si CK1 Z,GPP_2024_125,2019,Tier_2_Urban_High_Density,5,420000000
+LC_STR_026,Nha thuoc FPT Long Chau TP Ho Chi Minh 26,"So 312 Duong Tran Phu, TP Ho Chi Minh",TP Ho Chi Minh,Tier_3_Suburban,Duoc si CK1 A,GPP_2024_126,2020,Tier_3_Suburban,14,420000000
+LC_STR_027,Nha thuoc FPT Long Chau Da Nang 27,"So 324 Duong Tran Phu, Da Nang",Da Nang,Tier_3_Suburban,Duoc si CK1 B,GPP_2024_127,2021,Tier_3_Suburban,25,420000000
+LC_STR_028,Nha thuoc FPT Long Chau Hai Phong 28,"So 336 Duong Tran Phu, Hai Phong",Hai Phong,Tier_3_Suburban,Duoc si CK1 C,GPP_2024_128,2022,Tier_3_Suburban,23,420000000
+LC_STR_029,Nha thuoc FPT Long Chau Can Tho 29,"So 348 Duong Tran Phu, Can Tho",Can Tho,Tier_3_Suburban,Duoc si CK1 D,GPP_2024_129,2023,Tier_3_Suburban,3,420000000
+LC_STR_030,Nha thuoc FPT Long Chau Binh Duong 30,"So 360 Duong Tran Phu, Binh Duong",Binh Duong,Tier_3_Suburban,Duoc si CK1 E,GPP_2024_130,2019,Tier_3_Suburban,22,420000000
+LC_STR_031,Nha thuoc FPT Long Chau Dong Nai 31,"So 372 Duong Tran Phu, Dong Nai",Dong Nai,Tier_3_Suburban,Duoc si CK1 F,GPP_2024_131,2020,Tier_3_Suburban,14,420000000
+LC_STR_032,Nha thuoc FPT Long Chau Thua Thien Hue 32,"So 384 Duong Tran Phu, Thua Thien Hue",Thua Thien Hue,Tier_3_Suburban,Duoc si CK1 G,GPP_2024_132,2021,Tier_3_Suburban,37,420000000
+LC_STR_033,Nha thuoc FPT Long Chau Ha Noi 33,"So 396 Duong Tran Phu, Ha Noi",Ha Noi,Tier_3_Suburban,Duoc si CK1 H,GPP_2024_133,2022,Tier_3_Suburban,2,420000000
+LC_STR_034,Nha thuoc FPT Long Chau TP Ho Chi Minh 34,"So 408 Duong Tran Phu, TP Ho Chi Minh",TP Ho Chi Minh,Tier_3_Suburban,Duoc si CK1 I,GPP_2024_134,2023,Tier_3_Suburban,45,420000000
+LC_STR_035,Nha thuoc FPT Long Chau Da Nang 35,"So 420 Duong Tran Phu, Da Nang",Da Nang,Tier_3_Suburban,Duoc si CK1 J,GPP_2024_135,2019,Tier_3_Suburban,33,420000000

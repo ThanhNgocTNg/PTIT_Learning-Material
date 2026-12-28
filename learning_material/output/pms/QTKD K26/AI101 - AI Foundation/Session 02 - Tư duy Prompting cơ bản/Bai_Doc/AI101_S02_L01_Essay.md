@@ -1,0 +1,15 @@
+# Câu hỏi bài đọc: Lesson 1 - Tư duy giao tiếp với AI
+
+## Danh sách câu hỏi tự luận
+
+### Câu 1: Sự khác biệt giữa ngữ cảnh ngầm định của con người và ngữ cảnh tường minh cho AI
+**Câu hỏi:** Tại thương hiệu thời trang trực tuyến giả định UrbanMate, khi một bạn `CSKH Intern` chỉ gõ câu lệnh 4 chữ *"Xử lý áo bung chỉ"* (`UBM_REQ_004`), Google Gemini đã soạn thư bảo khách tự mang áo ra cửa hàng vật lý để đổi, trái hẳn mô hình bán hàng thuần trực tuyến đổi trả tận nơi 60 ngày của công ty. Dựa trên cơ chế giải mã ngữ cảnh trong bài đọc, bạn hãy giải thích nguyên nhân của hiện tượng này.
+**Câu trả lời:** Giữa các nhân sự trong cùng công ty luôn tồn tại lớp ngữ cảnh ngầm định (Implicit Context) mà mọi người mặc nhiên hiểu chung như mô hình bán lẻ thuần trực tuyến không có cửa hàng vật lý và hạn đổi trả 60 ngày. Tuy nhiên, khi mở một phiên trò chuyện mới, LLM chỉ có thể dựa vào ngữ cảnh tường minh (Explicit Context) được viết trực tiếp bằng chữ trong câu lệnh để thu hẹp phân phối xác suất đầu ra. Khi câu lệnh bỏ trống thông tin mô hình kinh doanh và quy chế đổi trả, mô hình tự động lấp đầy khoảng trống đó bằng thông lệ phổ biến trên dữ liệu Internet là hướng dẫn khách mang hàng ra cửa hàng.
+
+### Câu 2: Nguồn gốc và ý nghĩa của nguyên lý GIGO trong thiết kế câu lệnh
+**Câu hỏi:** Bài đọc đề cập đến nguyên lý cổ điển GIGO (*Garbage In, Garbage Out*) và hình ảnh ẩn dụ của Mollick (2024) khi làm việc với AI tạo sinh. Bạn hãy giải thích nội dung nguyên lý GIGO và vì sao nguyên lý này đặc biệt quan trọng khi giao việc cho LLM.
+**Câu trả lời:** GIGO (*Garbage In, Garbage Out*) là nguyên lý kinh điển trong lịch sử khoa học máy tính (gắn với kỹ sư George Fuechsel tại IBM cuối thập niên 1950 và tư tưởng về độ chính xác dữ liệu đầu vào của Charles Babbage), khẳng định rằng khi dữ liệu hoặc chỉ dẫn đầu vào mơ hồ, thiếu sót hay sai lệch thì kết quả đầu ra tất yếu cũng sai lệch theo. Trong kỷ nguyên AI tạo sinh, nguyên lý này càng quan trọng vì giống như một người trợ lý mới nhận việc buổi đầu tiên viết rất trôi chảy nhưng chưa biết nội quy đơn vị, LLM vẫn sinh ra đoạn văn rất mượt mà ngay cả khi đầu vào thiếu thông số, dễ làm người dùng chủ quan nếu không cung cấp đề bài rõ ràng ngay từ đầu.
+
+### Câu 3: Nhận diện năm nhóm lỗi giao tiếp phổ biến khi viết câu lệnh
+**Câu hỏi:** Qua đợt chấm điểm 120 bản nháp phản hồi khách hàng tại UrbanMate (điểm trung bình câu lệnh tự phát chỉ đạt `4,20/10`), nhóm `QA Junior` đã tổng kết năm nhóm lỗi giao tiếp thường gặp khi nhân sự mới viết câu lệnh cho AI. Bạn hãy nêu đầy đủ năm nhóm lỗi này.
+**Câu trả lời:** Năm nhóm lỗi giao tiếp phổ biến làm giảm chất lượng đầu ra của AI gồm: (1) Viết câu lệnh quá sơ lược theo kiểu gõ vài từ khóa tìm kiếm; (2) Thiếu dữ kiện bối cảnh cụ thể của ca việc như kênh liên hệ, tên sản phẩm, tình trạng nguyên tem và số ngày khách đã nhận hàng; (3) Bỏ sót các ràng buộc chính sách áp dụng và các điều cấm cam kết vượt thẩm quyền; (4) Không quy định rõ định dạng bố cục và trần độ dài từ ngữ phù hợp với kênh đích (như tối đa `90 từ` cho kênh chat); và (5) Đưa nhiều yêu cầu tự mâu thuẫn nhau trong cùng một câu lệnh gây xung đột chỉ dẫn.

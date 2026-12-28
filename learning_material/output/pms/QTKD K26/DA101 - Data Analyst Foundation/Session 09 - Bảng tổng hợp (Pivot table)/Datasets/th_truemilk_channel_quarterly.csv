@@ -1,0 +1,401 @@
+﻿Record_ID,Order_Date,Quarter,Region,Sales_Channel,Product_Combo,Customer_Name,Traffic_Visits,Quantity,Unit_Price_VND,Discount_VND,Net_Revenue_VND,COGS_VND,Marketing_Cost_VND,Customer_Rating_5,Order_Status,Customer_Note
+THTR09-1001,2025-01-11,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Bùi Khánh Long,79,2,680000,0,1360000,789000,106000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1002,2025-02-12,Q1-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Trịnh Đức Kiệt,44,1,350000,0,350000,224000,26000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1003,2025-03-17,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Ngô Gia Chi,56,1,520000,0,520000,286000,38000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1004,2025-04-20,Q2-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Trần Hoàng Ngân,45,1,190000,0,190000,91000,21000,4.4,Đã hủy,Khách hài lòng tốc độ phục vụ
+THTR09-1005,2025-05-13,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Võ Đức Giang,146,2,680000,0,1360000,789000,177000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1006,2025-06-16,Q2-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Đỗ Gia Vy,147,3,350000,0,1050000,672000,44000,4.5,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1007,2025-07-25,Q3-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Trịnh Ngọc Lan,86,3,520000,50000,1510000,858000,190000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1008,2025-08-01,Q3-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đỗ Bảo Kiệt,96,2,190000,0,380000,182000,22000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1009,2025-09-15,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đinh Minh Giang,60,1,680000,0,680000,394000,78000,3.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1010,2025-10-13,Q4-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Hồ Mai Trang,37,1,350000,0,350000,224000,18000,4.1,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1011,2025-11-07,Q4-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Trịnh Gia Nam,265,4,520000,0,2080000,1144000,279000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1012,2025-12-26,Q4-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Lý Đức Linh,37,1,190000,0,190000,91000,13000,3.9,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1013,2025-01-10,Q1-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Nguyễn Khánh Long,130,3,680000,20000,2020000,1183000,178000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1014,2025-02-26,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đặng Mai Nam,60,1,350000,0,350000,224000,35000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1015,2025-03-13,Q1-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Vũ Hải Sơn,77,2,520000,0,1040000,572000,57000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1016,2025-04-27,Q2-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Đinh Mai Tùng,189,4,190000,0,760000,365000,46000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1017,2025-05-25,Q2-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Đỗ Đức Ngân,80,2,680000,0,1360000,789000,62000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1018,2025-06-09,Q2-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Dương Hải Lan,147,2,350000,0,700000,448000,82000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1019,2025-07-11,Q3-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Võ Minh Yến,102,2,520000,0,1040000,572000,132000,4.8,Hoàn trả,Khách hài lòng tốc độ phục vụ
+THTR09-1020,2025-08-21,Q3-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Trần Minh Hưng,124,3,190000,0,570000,274000,65000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1021,2025-09-16,Q3-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Hồ Tuấn Lan,175,3,680000,20000,2020000,1183000,174000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1022,2025-10-26,Q4-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Bùi Anh Yến,47,1,350000,0,350000,224000,33000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1023,2025-11-07,Q4-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Đỗ Tuấn Phúc,84,2,520000,0,1040000,572000,81000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1024,2025-12-12,Q4-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Dương Phương Vy,126,2,190000,0,380000,182000,33000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1025,2025-01-19,Q1-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Đinh Phương Phúc,67,1,680000,20000,660000,394000,75000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1026,2025-02-02,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Hoàng Hoàng Nam,130,2,350000,0,700000,448000,53000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1027,2025-03-12,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Nguyễn Bảo Quân,67,1,520000,0,520000,286000,63000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1028,2025-04-26,Q2-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Nguyễn Anh Giang,361,5,190000,0,950000,456000,83000,4.5,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1029,2025-05-09,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Phan Khánh Khoa,50,1,680000,20000,660000,394000,29000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1030,2025-06-24,Q2-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Trần Tuấn Lan,108,2,350000,20000,680000,448000,57000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1031,2025-07-17,Q3-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Phạm Ngọc Sơn,91,2,520000,0,1040000,572000,136000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1032,2025-08-01,Q3-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hồ Gia Giang,45,1,190000,0,190000,91000,10000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1033,2025-09-06,Q3-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Ngô Thu Thảo,66,1,680000,20000,660000,394000,44000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1034,2025-10-27,Q4-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Đinh Minh Giang,48,1,350000,50000,300000,224000,28000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1035,2025-11-01,Q4-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Phan Văn Long,64,2,520000,0,1040000,572000,129000,3.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1036,2025-12-25,Q4-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Lê Bảo Phúc,87,2,190000,0,380000,182000,28000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1037,2025-01-18,Q1-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Phạm Hải Quân,35,1,680000,20000,660000,394000,82000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1038,2025-02-14,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Dương Bảo Long,58,2,350000,0,700000,448000,30000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1039,2025-03-16,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Trịnh Phương Thảo,41,1,520000,0,520000,286000,29000,3.9,Đã hủy,Phản hồi giao chậm giờ cao điểm
+THTR09-1040,2025-04-14,Q2-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Ngô Khánh Tuấn,68,1,190000,0,190000,91000,12000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1041,2025-05-25,Q2-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Lê Quốc Giang,57,2,680000,0,1360000,789000,101000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1042,2025-06-09,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đinh Văn Mai,173,3,350000,0,1050000,672000,63000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1043,2025-07-20,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đặng Gia Yến,159,4,520000,0,2080000,1144000,242000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1044,2025-08-02,Q3-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Đặng Văn Dũng,89,2,190000,0,380000,182000,43000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1045,2025-09-01,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Bùi Minh Ngân,182,4,680000,0,2720000,1578000,111000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1046,2025-10-04,Q4-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Trịnh Quốc Vy,58,1,350000,0,350000,224000,47000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1047,2025-11-22,Q4-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Dương Hoàng Lan,71,1,520000,0,520000,286000,46000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1048,2025-12-20,Q4-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Vũ Hải Huyền,36,1,190000,0,190000,91000,22000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1049,2025-01-11,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Nguyễn Phương Mai,131,4,680000,0,2720000,1578000,243000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1050,2025-02-06,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Nguyễn Bảo Vy,53,1,350000,0,350000,224000,43000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1051,2025-03-26,Q1-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Đặng Thanh Hà,270,4,520000,0,2080000,1144000,213000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1052,2025-04-04,Q2-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Phạm Anh Tuấn,84,2,190000,0,380000,182000,28000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1053,2025-05-09,Q2-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Trịnh Khánh Trang,76,2,680000,0,1360000,789000,86000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1054,2025-06-05,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Phạm Bảo Tuấn,87,3,350000,0,1050000,672000,75000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1055,2025-07-11,Q3-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Hoàng Minh Nam,114,2,520000,0,1040000,572000,96000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1056,2025-08-04,Q3-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Phạm Anh Vy,292,4,190000,0,760000,365000,92000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1057,2025-09-12,Q3-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Đặng Minh Nam,171,4,680000,0,2720000,1578000,227000,5.0,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1058,2025-10-10,Q4-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Võ Gia Trang,66,2,350000,0,700000,448000,84000,3.6,Đã hủy,Khách hài lòng tốc độ phục vụ
+THTR09-1059,2025-11-02,Q4-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Trịnh Hải Yến,208,3,520000,0,1560000,858000,138000,4.1,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1060,2025-12-17,Q4-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Vũ Quốc Huyền,37,1,190000,20000,170000,91000,19000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1061,2025-01-10,Q1-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Đinh Khánh Long,207,3,680000,0,2040000,1183000,96000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1062,2025-02-09,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Bùi Thị Châu,94,2,350000,0,700000,448000,64000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1063,2025-03-28,Q1-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Ngô Khánh Huyền,126,2,520000,0,1040000,572000,146000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1064,2025-04-18,Q2-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Trịnh Thanh Sơn,265,5,190000,0,950000,456000,56000,4.3,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1065,2025-05-28,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Bùi Quốc Tùng,107,2,680000,0,1360000,789000,123000,4.3,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1066,2025-06-08,Q2-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Hồ Đức Quân,63,1,350000,0,350000,224000,24000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1067,2025-07-21,Q3-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Bùi Khánh Hà,63,2,520000,50000,990000,572000,90000,4.5,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1068,2025-08-19,Q3-2025,Hải Phòng,Website Chính thức,Nhóm Phụ kiện & Combo,Đặng Minh Ngân,145,2,190000,20000,360000,182000,27000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1069,2025-09-17,Q3-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Vũ Hoàng Yến,143,2,680000,0,1360000,789000,111000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1070,2025-10-20,Q4-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Bùi Đức Thảo,29,1,350000,0,350000,224000,28000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1071,2025-11-02,Q4-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Võ Thanh Kiệt,197,3,520000,0,1560000,858000,135000,4.6,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+THTR09-1072,2025-12-07,Q4-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Hồ Văn Đạt,46,1,190000,20000,170000,91000,14000,3.6,Đã hủy,Khách hài lòng tốc độ phục vụ
+THTR09-1073,2025-01-25,Q1-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Nguyễn Mai Lan,49,1,680000,0,680000,394000,44000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1074,2025-02-09,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lý Khánh Đạt,72,1,350000,50000,300000,224000,31000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1075,2025-03-09,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đỗ Hoàng Sơn,43,1,520000,0,520000,286000,48000,4.5,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1076,2025-04-21,Q2-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Lý Minh Yến,73,1,190000,0,190000,91000,13000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1077,2025-05-23,Q2-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Võ Quốc Sơn,62,1,680000,0,680000,394000,46000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1078,2025-06-18,Q2-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Đặng Gia Dũng,80,2,350000,0,700000,448000,67000,3.9,Đã hủy,Khách hài lòng tốc độ phục vụ
+THTR09-1079,2025-07-19,Q3-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Đặng Gia Khoa,120,3,520000,20000,1540000,858000,140000,3.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1080,2025-08-28,Q3-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Nguyễn Bảo Linh,35,1,190000,0,190000,91000,19000,4.1,Đã hủy,Khách hài lòng tốc độ phục vụ
+THTR09-1081,2025-09-28,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Trịnh Hải Linh,203,3,680000,0,2040000,1183000,174000,3.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1082,2025-10-03,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Hoàng Anh Kiệt,73,1,350000,0,350000,224000,42000,4.5,Đã hủy,Phản hồi giao chậm giờ cao điểm
+THTR09-1083,2025-11-10,Q4-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Ngô Phương Sơn,51,1,520000,0,520000,286000,40000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1084,2025-12-26,Q4-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trịnh Tuấn Linh,226,5,190000,20000,930000,456000,91000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1085,2025-01-14,Q1-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Lê Bảo Hưng,61,2,680000,0,1360000,789000,56000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1086,2025-02-11,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đặng Khánh Trang,113,3,350000,0,1050000,672000,137000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1087,2025-03-09,Q1-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Võ Thanh Sơn,218,3,520000,0,1560000,858000,66000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1088,2025-04-23,Q2-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Trịnh Thu Yến,66,1,190000,0,190000,91000,11000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1089,2025-05-15,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Bùi Đức Giang,64,1,680000,50000,630000,394000,76000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1090,2025-06-03,Q2-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Đinh Quốc Dũng,130,2,350000,50000,650000,448000,58000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1091,2025-07-11,Q3-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Vũ Đức An,42,1,520000,50000,470000,286000,27000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1092,2025-08-18,Q3-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Võ Mai Hà,197,5,190000,0,950000,456000,71000,4.6,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1093,2025-09-14,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Ngô Thanh Huyền,271,4,680000,0,2720000,1578000,225000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1094,2025-10-19,Q4-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Đỗ Phương Chi,131,2,350000,0,700000,448000,30000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1095,2025-11-23,Q4-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Võ Thanh Quân,168,3,520000,0,1560000,858000,145000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1096,2025-12-21,Q4-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Vũ Ngọc Ngân,75,2,190000,0,380000,182000,39000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1097,2025-01-06,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Hồ Gia Yến,112,3,680000,0,2040000,1183000,170000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1098,2025-02-07,Q1-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Đinh Hải Ngân,44,1,350000,0,350000,224000,23000,4.1,Đã hủy,Phản hồi giao chậm giờ cao điểm
+THTR09-1099,2025-03-11,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Hoàng Đức Giang,283,4,520000,20000,2060000,1144000,154000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1100,2025-04-09,Q2-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Phạm Gia Lan,108,2,190000,0,380000,182000,41000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1101,2025-05-08,Q2-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Nguyễn Phương Yến,152,4,680000,0,2720000,1578000,283000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1102,2025-06-26,Q2-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Đặng Hải Kiệt,220,4,350000,0,1400000,896000,145000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1103,2025-07-23,Q3-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Trịnh Hoàng Tùng,79,2,520000,0,1040000,572000,141000,4.2,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+THTR09-1104,2025-08-01,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hoàng Hoàng Giang,121,2,190000,0,380000,182000,24000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1105,2025-09-20,Q3-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đỗ Thu Lan,135,2,680000,0,1360000,789000,81000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1106,2025-10-20,Q4-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Phạm Đức Trang,123,2,350000,50000,650000,448000,90000,3.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1107,2025-11-28,Q4-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Đinh Ngọc Mai,75,1,520000,0,520000,286000,33000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1108,2025-12-19,Q4-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Hồ Thanh Hưng,148,2,190000,0,380000,182000,47000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1109,2025-01-11,Q1-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Phan Thu Tuấn,63,1,680000,20000,660000,394000,52000,4.0,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1110,2025-02-01,Q1-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Phạm Hải Tuấn,91,2,350000,20000,680000,448000,90000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1111,2025-03-21,Q1-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Võ Ngọc Phúc,28,1,520000,0,520000,286000,71000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1112,2025-04-25,Q2-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Đinh Ngọc Giang,127,4,190000,0,760000,365000,94000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1113,2025-05-20,Q2-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Đinh Gia Huyền,78,2,680000,20000,1340000,789000,85000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1114,2025-06-03,Q2-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Đinh Khánh Hưng,53,1,350000,50000,300000,224000,27000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1115,2025-07-13,Q3-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Bùi Phương Quân,114,2,520000,0,1040000,572000,86000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1116,2025-08-01,Q3-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Dương Tuấn An,67,1,190000,0,190000,91000,23000,4.1,Đã hủy,Phản hồi giao chậm giờ cao điểm
+THTR09-1117,2025-09-05,Q3-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Hồ Phương Kiệt,119,2,680000,0,1360000,789000,162000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1118,2025-10-28,Q4-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Phạm Gia Mai,54,1,350000,50000,300000,224000,34000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1119,2025-11-10,Q4-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Hồ Anh Bình,120,3,520000,0,1560000,858000,77000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1120,2025-12-09,Q4-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Đặng Minh Hưng,109,2,190000,0,380000,182000,23000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1121,2025-01-26,Q1-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Võ Thị Bình,274,5,680000,0,3400000,1972000,309000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1122,2025-02-06,Q1-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Lê Tuấn Yến,71,2,350000,0,700000,448000,72000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1123,2025-03-13,Q1-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Vũ Ngọc Châu,176,4,520000,0,2080000,1144000,285000,4.9,Hoàn trả,Khách hài lòng tốc độ phục vụ
+THTR09-1124,2025-04-23,Q2-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Dương Gia Huyền,212,3,190000,20000,550000,274000,51000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1125,2025-05-12,Q2-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Đặng Hoàng Thảo,83,2,680000,0,1360000,789000,82000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1126,2025-06-24,Q2-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Hồ Văn Hà,76,2,350000,50000,650000,448000,38000,3.7,Hoàn trả,Khách hài lòng tốc độ phục vụ
+THTR09-1127,2025-07-24,Q3-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Đỗ Gia Quân,178,3,520000,50000,1510000,858000,71000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1128,2025-08-06,Q3-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trịnh Bảo Giang,78,2,190000,0,380000,182000,31000,4.4,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1129,2025-09-26,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Trần Phương Sơn,44,1,680000,50000,630000,394000,56000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1130,2025-10-09,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Trịnh Gia Dũng,71,1,350000,0,350000,224000,35000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1131,2025-11-07,Q4-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Dương Thu Khoa,46,1,520000,50000,470000,286000,52000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1132,2025-12-19,Q4-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Phạm Gia Long,42,1,190000,0,190000,91000,11000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1133,2025-01-03,Q1-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Đặng Mai Kiệt,150,2,680000,0,1360000,789000,107000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1134,2025-02-19,Q1-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Hoàng Tuấn Lan,57,1,350000,0,350000,224000,21000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1135,2025-03-26,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Lê Ngọc Quân,129,2,520000,0,1040000,572000,119000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1136,2025-04-23,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trịnh Mai Phúc,99,2,190000,50000,330000,182000,32000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1137,2025-05-18,Q2-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Dương Phương Sơn,140,3,680000,0,2040000,1183000,216000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1138,2025-06-04,Q2-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Lê Bảo Trang,48,1,350000,0,350000,224000,21000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1139,2025-07-09,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đinh Khánh Thảo,196,4,520000,0,2080000,1144000,199000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1140,2025-08-14,Q3-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Trịnh Đức Ngân,133,2,190000,0,380000,182000,28000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1141,2025-09-15,Q3-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Phan Thanh Giang,68,2,680000,50000,1310000,789000,99000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1142,2025-10-15,Q4-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Đỗ Quốc Thảo,109,2,350000,20000,680000,448000,35000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1143,2025-11-06,Q4-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Võ Thanh Kiệt,290,4,520000,0,2080000,1144000,263000,5.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1144,2025-12-21,Q4-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Lê Thị Vy,63,1,190000,0,190000,91000,11000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1145,2025-01-24,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Nguyễn Thị Quân,101,2,680000,0,1360000,789000,131000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1146,2025-02-17,Q1-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Ngô Mai Kiệt,69,2,350000,0,700000,448000,34000,4.0,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1147,2025-03-15,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lê Thị Long,141,4,520000,0,2080000,1144000,289000,4.9,Đã hủy,Phản hồi giao chậm giờ cao điểm
+THTR09-1148,2025-04-16,Q2-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Lê Thu Hưng,35,1,190000,20000,170000,91000,22000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1149,2025-05-28,Q2-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Ngô Minh Dũng,55,1,680000,0,680000,394000,87000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1150,2025-06-15,Q2-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Phan Anh Long,31,1,350000,0,350000,224000,37000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1151,2025-07-18,Q3-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Lê Tuấn Hưng,46,1,520000,50000,470000,286000,43000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1152,2025-08-21,Q3-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Phan Ngọc Linh,212,4,190000,50000,710000,365000,94000,4.0,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1153,2025-09-28,Q3-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Trần Văn Huyền,107,2,680000,50000,1310000,789000,163000,4.8,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1154,2025-10-26,Q4-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Phạm Gia Ngân,57,1,350000,0,350000,224000,42000,4.8,Đã hủy,Phản hồi giao chậm giờ cao điểm
+THTR09-1155,2025-11-19,Q4-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Hồ Thu Bình,78,2,520000,50000,990000,572000,133000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1156,2025-12-18,Q4-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Lê Ngọc Giang,52,1,190000,0,190000,91000,17000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1157,2025-01-05,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Hồ Tuấn Đạt,70,1,680000,50000,630000,394000,63000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1158,2025-02-06,Q1-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Đinh Hải Huyền,98,2,350000,0,700000,448000,88000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1159,2025-03-23,Q1-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Dương Khánh Long,181,3,520000,0,1560000,858000,121000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1160,2025-04-18,Q2-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Lý Thu Hưng,277,4,190000,0,760000,365000,77000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1161,2025-05-08,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đinh Thanh Dũng,266,4,680000,0,2720000,1578000,239000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1162,2025-06-15,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trịnh Gia Long,30,1,350000,0,350000,224000,49000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1163,2025-07-19,Q3-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đinh Tuấn Yến,226,4,520000,0,2080000,1144000,188000,3.9,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1164,2025-08-14,Q3-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Lê Thị Trang,334,5,190000,50000,900000,456000,90000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1165,2025-09-17,Q3-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Bùi Thanh Kiệt,136,2,680000,0,1360000,789000,161000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1166,2025-10-23,Q4-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Ngô Hoàng Nam,102,2,350000,0,700000,448000,87000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1167,2025-11-17,Q4-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Hồ Tuấn Long,57,1,520000,0,520000,286000,43000,4.7,Đã hủy,Phản hồi giao chậm giờ cao điểm
+THTR09-1168,2025-12-13,Q4-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Phan Ngọc Trang,91,2,190000,20000,360000,182000,41000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1169,2025-01-26,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Dương Anh Đạt,81,2,680000,0,1360000,789000,162000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1170,2025-02-10,Q1-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Nguyễn Đức Yến,126,2,350000,0,700000,448000,93000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1171,2025-03-02,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Hoàng Thu Huyền,71,1,520000,50000,470000,286000,64000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1172,2025-04-18,Q2-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Trịnh Ngọc Thảo,163,4,190000,0,760000,365000,37000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1173,2025-05-06,Q2-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Phan Hoàng Sơn,33,1,680000,0,680000,394000,40000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1174,2025-06-27,Q2-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Hoàng Thu Vy,111,2,350000,0,700000,448000,51000,4.3,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1175,2025-07-25,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lý Thanh Huyền,64,1,520000,0,520000,286000,59000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1176,2025-08-24,Q3-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Hoàng Văn Tuấn,188,3,190000,0,570000,274000,25000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1177,2025-09-14,Q3-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Phạm Khánh Thảo,103,3,680000,0,2040000,1183000,124000,4.3,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1178,2025-10-03,Q4-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Phan Thanh Hưng,100,2,350000,50000,650000,448000,58000,4.9,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1179,2025-11-20,Q4-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Phan Ngọc Đạt,55,1,520000,0,520000,286000,32000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1180,2025-12-04,Q4-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hoàng Hoàng Kiệt,108,3,190000,20000,550000,274000,64000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1181,2025-01-23,Q1-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Ngô Quốc Sơn,56,1,680000,0,680000,394000,62000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1182,2025-02-08,Q1-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Trần Thanh Long,87,3,350000,0,1050000,672000,97000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1183,2025-03-07,Q1-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Phạm Hoàng Yến,86,3,520000,0,1560000,858000,93000,3.9,Đã hủy,Phản hồi giao chậm giờ cao điểm
+THTR09-1184,2025-04-26,Q2-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Ngô Văn Đạt,63,1,190000,0,190000,91000,8000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1185,2025-05-28,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Trần Mai Đạt,46,1,680000,20000,660000,394000,49000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1186,2025-06-19,Q2-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Bùi Đức Long,216,3,350000,0,1050000,672000,106000,3.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1187,2025-07-23,Q3-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Đặng Thanh Hà,224,5,520000,0,2600000,1430000,149000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1188,2025-08-06,Q3-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Lý Hải Huyền,86,2,190000,0,380000,182000,40000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1189,2025-09-04,Q3-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Ngô Hải Hưng,122,4,680000,0,2720000,1578000,238000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1190,2025-10-08,Q4-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Hoàng Tuấn Kiệt,54,1,350000,0,350000,224000,21000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1191,2025-11-17,Q4-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Hồ Đức Huyền,59,1,520000,20000,500000,286000,67000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1192,2025-12-10,Q4-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Đỗ Thanh Vy,250,4,190000,0,760000,365000,47000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1193,2025-01-14,Q1-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Trần Tuấn Vy,60,2,680000,50000,1310000,789000,52000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1194,2025-02-04,Q1-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Hoàng Tuấn Linh,67,1,350000,0,350000,224000,29000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1195,2025-03-27,Q1-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Đinh Anh Ngân,123,4,520000,0,2080000,1144000,245000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1196,2025-04-12,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Vũ Gia Thảo,211,3,190000,0,570000,274000,33000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1197,2025-05-06,Q2-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Hoàng Phương Khoa,94,2,680000,20000,1340000,789000,86000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1198,2025-06-21,Q2-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Hoàng Khánh Quân,78,2,350000,50000,650000,448000,30000,3.6,Đã hủy,Phản hồi giao chậm giờ cao điểm
+THTR09-1199,2025-07-07,Q3-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Ngô Tuấn Hưng,124,2,520000,50000,990000,572000,83000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1200,2025-08-22,Q3-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Lý Anh Dũng,62,1,190000,0,190000,91000,10000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1201,2025-09-12,Q3-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Hoàng Ngọc Ngân,94,2,680000,0,1360000,789000,90000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1202,2025-10-11,Q4-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Hoàng Hoàng Châu,297,4,350000,0,1400000,896000,169000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1203,2025-11-02,Q4-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Phan Thu Vy,144,4,520000,0,2080000,1144000,135000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1204,2025-12-02,Q4-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Ngô Gia Giang,96,2,190000,50000,330000,182000,19000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1205,2025-01-26,Q1-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Bùi Phương Kiệt,333,5,680000,0,3400000,1972000,281000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1206,2025-02-04,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Võ Phương Yến,271,4,350000,0,1400000,896000,147000,4.6,Đã hủy,Phản hồi giao chậm giờ cao điểm
+THTR09-1207,2025-03-06,Q1-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Bùi Hoàng Huyền,62,1,520000,0,520000,286000,24000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1208,2025-04-17,Q2-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Bùi Tuấn Hưng,73,1,190000,0,190000,91000,14000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1209,2025-05-25,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Trần Phương Bình,67,2,680000,0,1360000,789000,107000,4.5,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1210,2025-06-09,Q2-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Hồ Ngọc Ngân,38,1,350000,0,350000,224000,20000,3.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1211,2025-07-18,Q3-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đỗ Gia Vy,205,3,520000,50000,1510000,858000,177000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1212,2025-08-28,Q3-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Đặng Anh Tuấn,108,2,190000,20000,360000,182000,24000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1213,2025-09-18,Q3-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Võ Hải Khoa,29,1,680000,0,680000,394000,86000,4.3,Đã hủy,Phản hồi giao chậm giờ cao điểm
+THTR09-1214,2025-10-15,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lý Văn Nam,103,2,350000,0,700000,448000,78000,4.2,Đã hủy,Khách hài lòng tốc độ phục vụ
+THTR09-1215,2025-11-21,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Vũ Hoàng Giang,197,3,520000,0,1560000,858000,145000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1216,2025-12-11,Q4-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Hoàng Minh Mai,124,2,190000,0,380000,182000,32000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1217,2025-01-16,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Lý Văn Yến,38,1,680000,0,680000,394000,60000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1218,2025-02-12,Q1-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Vũ Ngọc Châu,66,1,350000,0,350000,224000,27000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1219,2025-03-06,Q1-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Vũ Ngọc Đạt,43,1,520000,0,520000,286000,57000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1220,2025-04-18,Q2-2025,Hải Phòng,Website Chính thức,Nhóm Phụ kiện & Combo,Đinh Ngọc Linh,201,3,190000,0,570000,274000,33000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1221,2025-05-23,Q2-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Phạm Minh Vy,56,1,680000,0,680000,394000,66000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1222,2025-06-07,Q2-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Đặng Hải Tuấn,93,3,350000,0,1050000,672000,67000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1223,2025-07-25,Q3-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Bùi Đức An,105,2,520000,50000,990000,572000,50000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1224,2025-08-02,Q3-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Hồ Đức Nam,316,5,190000,20000,930000,456000,127000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1225,2025-09-03,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Dương Hải Ngân,82,2,680000,20000,1340000,789000,116000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1226,2025-10-15,Q4-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Vũ Bảo Khoa,139,2,350000,0,700000,448000,59000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1227,2025-11-19,Q4-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Võ Minh Thảo,28,1,520000,0,520000,286000,66000,4.7,Đã hủy,Khách hài lòng tốc độ phục vụ
+THTR09-1228,2025-12-28,Q4-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Trần Thị Thảo,68,1,190000,20000,170000,91000,10000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1229,2025-01-10,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đặng Khánh Ngân,130,2,680000,0,1360000,789000,188000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1230,2025-02-28,Q1-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Võ Bảo Thảo,185,3,350000,20000,1030000,672000,49000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1231,2025-03-16,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Bùi Hải Yến,56,1,520000,0,520000,286000,43000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1232,2025-04-10,Q2-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đinh Ngọc Chi,128,3,190000,20000,550000,274000,32000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1233,2025-05-21,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Phan Gia Hưng,31,1,680000,0,680000,394000,33000,3.7,Hoàn trả,Khách hài lòng tốc độ phục vụ
+THTR09-1234,2025-06-23,Q2-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Trịnh Thanh Kiệt,108,3,350000,0,1050000,672000,44000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1235,2025-07-25,Q3-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Đặng Tuấn Khoa,128,4,520000,0,2080000,1144000,159000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1236,2025-08-14,Q3-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Đặng Hải Vy,49,1,190000,20000,170000,91000,19000,4.3,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1237,2025-09-26,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lý Gia Chi,52,1,680000,0,680000,394000,79000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1238,2025-10-01,Q4-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Võ Thị Dũng,84,2,350000,0,700000,448000,85000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1239,2025-11-10,Q4-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Trịnh Bảo Lan,94,3,520000,0,1560000,858000,134000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1240,2025-12-17,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Phan Quốc Sơn,194,3,190000,0,570000,274000,26000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1241,2025-01-09,Q1-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Ngô Quốc Tùng,149,2,680000,0,1360000,789000,188000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1242,2025-02-22,Q1-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Hoàng Hải Hưng,198,3,350000,0,1050000,672000,132000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1243,2025-03-20,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đặng Mai Đạt,136,2,520000,0,1040000,572000,129000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1244,2025-04-13,Q2-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Vũ Hoàng Hưng,105,2,190000,50000,330000,182000,22000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1245,2025-05-10,Q2-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Trần Ngọc Nam,115,4,680000,0,2720000,1578000,318000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1246,2025-06-10,Q2-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Dương Thu Nam,129,2,350000,20000,680000,448000,54000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1247,2025-07-22,Q3-2025,Đà Nẵng,Shopee Mall,Dòng Mới Ra mắt 2025,Ngô Ngọc Linh,69,1,520000,0,520000,286000,72000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1248,2025-08-10,Q3-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Phan Hải Hà,127,3,190000,50000,520000,274000,64000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1249,2025-09-24,Q3-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Trần Minh Yến,43,1,680000,0,680000,394000,84000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1250,2025-10-28,Q4-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Hoàng Hoàng Vy,69,2,350000,0,700000,448000,43000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1251,2025-11-11,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Dương Mai Quân,38,1,520000,20000,500000,286000,66000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1252,2025-12-16,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hồ Văn Yến,116,2,190000,0,380000,182000,34000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1253,2025-01-28,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Vũ Thanh Long,44,1,680000,20000,660000,394000,39000,4.9,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1254,2025-02-18,Q1-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Dương Bảo Linh,111,2,350000,50000,650000,448000,41000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1255,2025-03-26,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Phạm Ngọc Long,57,2,520000,0,1040000,572000,99000,3.9,Đã hủy,Khách hài lòng tốc độ phục vụ
+THTR09-1256,2025-04-06,Q2-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Lê Thị Long,68,1,190000,50000,140000,91000,18000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1257,2025-05-12,Q2-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Phạm Hải Huyền,75,1,680000,0,680000,394000,62000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1258,2025-06-16,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Dương Hoàng Ngân,40,1,350000,0,350000,224000,16000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1259,2025-07-21,Q3-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Nguyễn Tuấn Thảo,90,2,520000,20000,1020000,572000,96000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1260,2025-08-21,Q3-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Phạm Anh Khoa,164,4,190000,0,760000,365000,57000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1261,2025-09-25,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Phạm Thanh Thảo,122,2,680000,0,1360000,789000,156000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1262,2025-10-17,Q4-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Trần Gia Hà,83,2,350000,0,700000,448000,51000,4.3,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1263,2025-11-08,Q4-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Phan Gia Trang,71,2,520000,0,1040000,572000,135000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1264,2025-12-20,Q4-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Đinh Bảo Ngân,29,1,190000,0,190000,91000,14000,4.7,Đã hủy,Phản hồi giao chậm giờ cao điểm
+THTR09-1265,2025-01-14,Q1-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Trần Minh Sơn,98,2,680000,20000,1340000,789000,93000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1266,2025-02-07,Q1-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Vũ Đức Phúc,187,3,350000,0,1050000,672000,100000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1267,2025-03-02,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đặng Thanh Bình,50,1,520000,0,520000,286000,71000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1268,2025-04-26,Q2-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Lý Văn Sơn,114,2,190000,50000,330000,182000,32000,4.6,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1269,2025-05-27,Q2-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Võ Thu Vy,46,1,680000,0,680000,394000,33000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1270,2025-06-04,Q2-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Hồ Minh Thảo,40,1,350000,0,350000,224000,26000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1271,2025-07-24,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hoàng Bảo Long,216,5,520000,0,2600000,1430000,194000,4.5,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1272,2025-08-21,Q3-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Võ Phương Long,117,2,190000,20000,360000,182000,36000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1273,2025-09-14,Q3-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Lý Minh Nam,84,3,680000,0,2040000,1183000,87000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1274,2025-10-20,Q4-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Phạm Văn Long,71,1,350000,0,350000,224000,38000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1275,2025-11-04,Q4-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Đinh Thu Vy,37,1,520000,20000,500000,286000,49000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1276,2025-12-12,Q4-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Lê Hải Giang,55,1,190000,0,190000,91000,21000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1277,2025-01-22,Q1-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Lý Khánh Kiệt,149,4,680000,20000,2700000,1578000,180000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1278,2025-02-02,Q1-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Nguyễn Hoàng Chi,364,5,350000,0,1750000,1120000,243000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1279,2025-03-09,Q1-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Nguyễn Quốc Mai,58,1,520000,50000,470000,286000,34000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1280,2025-04-19,Q2-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Lê Gia Bình,229,4,190000,20000,740000,365000,40000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1281,2025-05-12,Q2-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Phạm Hoàng Khoa,242,4,680000,20000,2700000,1578000,290000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1282,2025-06-01,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Phan Anh Ngân,118,3,350000,0,1050000,672000,48000,4.3,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1283,2025-07-25,Q3-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Lý Tuấn Quân,105,2,520000,0,1040000,572000,111000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1284,2025-08-09,Q3-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Phan Hoàng Sơn,49,1,190000,0,190000,91000,14000,4.3,Đã hủy,Khách hài lòng tốc độ phục vụ
+THTR09-1285,2025-09-09,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lý Gia Khoa,114,2,680000,0,1360000,789000,59000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1286,2025-10-16,Q4-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Đinh Hải Bình,86,2,350000,0,700000,448000,63000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1287,2025-11-20,Q4-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Hoàng Khánh Sơn,64,1,520000,0,520000,286000,60000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1288,2025-12-15,Q4-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Đinh Hoàng Trang,49,1,190000,0,190000,91000,10000,3.9,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1289,2025-01-20,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Ngô Thu Bình,50,1,680000,20000,660000,394000,60000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1290,2025-02-05,Q1-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Hồ Thanh Hưng,72,1,350000,0,350000,224000,36000,4.5,Đã hủy,Khách hài lòng tốc độ phục vụ
+THTR09-1291,2025-03-14,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Trịnh Minh Tuấn,70,1,520000,20000,500000,286000,22000,4.2,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1292,2025-04-13,Q2-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đinh Quốc Quân,53,1,190000,0,190000,91000,9000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1293,2025-05-21,Q2-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Đinh Đức Lan,89,2,680000,0,1360000,789000,151000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1294,2025-06-04,Q2-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Đỗ Gia Khoa,196,3,350000,50000,1000000,672000,118000,4.9,Đã hủy,Phản hồi giao chậm giờ cao điểm
+THTR09-1295,2025-07-27,Q3-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Phan Đức Châu,148,2,520000,20000,1020000,572000,115000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1296,2025-08-13,Q3-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Đỗ Ngọc Nam,135,2,190000,0,380000,182000,47000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1297,2025-09-16,Q3-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Hoàng Thị Thảo,147,2,680000,0,1360000,789000,94000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1298,2025-10-13,Q4-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Ngô Mai Chi,254,5,350000,0,1750000,1120000,75000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1299,2025-11-14,Q4-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Nguyễn Phương Sơn,115,3,520000,0,1560000,858000,186000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1300,2025-12-04,Q4-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Võ Đức Dũng,29,1,190000,0,190000,91000,8000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1301,2025-01-21,Q1-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Trịnh Bảo Hưng,50,1,680000,20000,660000,394000,55000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1302,2025-02-04,Q1-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Hoàng Đức Long,142,2,350000,0,700000,448000,79000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1303,2025-03-28,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Trần Hải Chi,64,1,520000,0,520000,286000,72000,4.9,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1304,2025-04-13,Q2-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trịnh Mai Huyền,91,2,190000,50000,330000,182000,43000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1305,2025-05-09,Q2-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Đinh Ngọc Bình,118,2,680000,20000,1340000,789000,79000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1306,2025-06-16,Q2-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Lê Thanh An,49,1,350000,20000,330000,224000,31000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1307,2025-07-08,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Trần Minh Sơn,57,1,520000,0,520000,286000,24000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1308,2025-08-04,Q3-2025,Hải Phòng,Website Chính thức,Nhóm Phụ kiện & Combo,Trần Hoàng Yến,72,1,190000,0,190000,91000,19000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1309,2025-09-20,Q3-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Trịnh Mai Khoa,179,3,680000,0,2040000,1183000,214000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1310,2025-10-05,Q4-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Đặng Thanh Nam,51,1,350000,0,350000,224000,35000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1311,2025-11-16,Q4-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Võ Anh Tuấn,143,2,520000,20000,1020000,572000,114000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1312,2025-12-27,Q4-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hồ Mai Trang,114,3,190000,20000,550000,274000,74000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1313,2025-01-10,Q1-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Võ Khánh Ngân,44,1,680000,0,680000,394000,34000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1314,2025-02-11,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đặng Hải Sơn,56,1,350000,50000,300000,224000,14000,4.4,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1315,2025-03-23,Q1-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Trịnh Quốc An,41,1,520000,0,520000,286000,63000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1316,2025-04-15,Q2-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Phạm Hoàng Đạt,112,2,190000,0,380000,182000,23000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1317,2025-05-20,Q2-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Bùi Hoàng Dũng,59,1,680000,0,680000,394000,95000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1318,2025-06-11,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đỗ Đức Huyền,218,3,350000,50000,1000000,672000,100000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1319,2025-07-12,Q3-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Võ Thu Trang,134,2,520000,0,1040000,572000,73000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1320,2025-08-10,Q3-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đinh Bảo Trang,110,2,190000,20000,360000,182000,17000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1321,2025-09-11,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lý Bảo Sơn,151,4,680000,0,2720000,1578000,259000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1322,2025-10-26,Q4-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Trần Bảo Linh,150,2,350000,0,700000,448000,97000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1323,2025-11-14,Q4-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Đinh Văn Bình,152,3,520000,0,1560000,858000,169000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1324,2025-12-25,Q4-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Phan Minh Hưng,42,1,190000,0,190000,91000,20000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1325,2025-01-23,Q1-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Bùi Hải Yến,173,4,680000,0,2720000,1578000,278000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1326,2025-02-03,Q1-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Trần Hải Tùng,34,1,350000,20000,330000,224000,42000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1327,2025-03-20,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Vũ Anh Tùng,95,3,520000,0,1560000,858000,217000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1328,2025-04-12,Q2-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Phạm Mai Hà,185,4,190000,50000,710000,365000,54000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1329,2025-05-12,Q2-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Trần Thu Long,82,2,680000,20000,1340000,789000,170000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1330,2025-06-03,Q2-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Dương Hải Kiệt,131,3,350000,0,1050000,672000,48000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1331,2025-07-13,Q3-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Nguyễn Văn Nam,73,1,520000,0,520000,286000,57000,4.3,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+THTR09-1332,2025-08-25,Q3-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Lý Anh Huyền,119,4,190000,20000,740000,365000,53000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1333,2025-09-20,Q3-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Đinh Quốc Giang,141,5,680000,50000,3350000,1972000,289000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1334,2025-10-09,Q4-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Ngô Bảo Tùng,36,1,350000,0,350000,224000,16000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1335,2025-11-23,Q4-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Phạm Hoàng Phúc,57,2,520000,0,1040000,572000,61000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1336,2025-12-21,Q4-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Vũ Thị Quân,91,3,190000,0,570000,274000,37000,4.5,Đã hủy,Khách hài lòng tốc độ phục vụ
+THTR09-1337,2025-01-28,Q1-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Lê Khánh Dũng,146,2,680000,0,1360000,789000,86000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1338,2025-02-12,Q1-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Hoàng Mai Vy,122,2,350000,50000,650000,448000,82000,4.9,Đã hủy,Khách hài lòng tốc độ phục vụ
+THTR09-1339,2025-03-13,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đinh Bảo Ngân,122,2,520000,0,1040000,572000,116000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1340,2025-04-23,Q2-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Đinh Bảo Đạt,161,4,190000,0,760000,365000,79000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1341,2025-05-17,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đinh Anh Hà,45,1,680000,50000,630000,394000,48000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1342,2025-06-14,Q2-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Nguyễn Tuấn Linh,104,2,350000,0,700000,448000,32000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1343,2025-07-24,Q3-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Dương Tuấn Trang,298,5,520000,0,2600000,1430000,178000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1344,2025-08-23,Q3-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Ngô Thanh Hưng,57,1,190000,0,190000,91000,9000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1345,2025-09-19,Q3-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Ngô Văn Hưng,41,1,680000,0,680000,394000,75000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1346,2025-10-18,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Đặng Hải Châu,167,4,350000,0,1400000,896000,98000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1347,2025-11-15,Q4-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Võ Hoàng Mai,55,1,520000,0,520000,286000,30000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1348,2025-12-01,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hoàng Đức Tuấn,329,5,190000,0,950000,456000,80000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1349,2025-01-10,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Dương Hoàng Sơn,64,2,680000,50000,1310000,789000,57000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1350,2025-02-07,Q1-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Trịnh Đức Thảo,293,4,350000,0,1400000,896000,85000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1351,2025-03-27,Q1-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Phạm Hoàng Đạt,276,5,520000,0,2600000,1430000,150000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1352,2025-04-26,Q2-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Lý Khánh Quân,142,2,190000,0,380000,182000,25000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1353,2025-05-25,Q2-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Lê Thu Sơn,45,1,680000,50000,630000,394000,51000,4.7,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1354,2025-06-27,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Đinh Anh Vy,126,2,350000,0,700000,448000,53000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1355,2025-07-04,Q3-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Võ Thu Hà,31,1,520000,50000,470000,286000,64000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1356,2025-08-08,Q3-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Nguyễn Văn Tùng,41,1,190000,0,190000,91000,24000,4.8,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1357,2025-09-15,Q3-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Nguyễn Khánh Hưng,118,4,680000,0,2720000,1578000,117000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1358,2025-10-10,Q4-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Trịnh Mai Phúc,147,2,350000,50000,650000,448000,68000,4.6,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1359,2025-11-14,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Dương Khánh Yến,172,4,520000,0,2080000,1144000,96000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1360,2025-12-25,Q4-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Đặng Gia Quân,72,1,190000,50000,140000,91000,12000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1361,2025-01-18,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lê Quốc Tùng,119,2,680000,50000,1310000,789000,113000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1362,2025-02-22,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Ngô Thu Yến,69,1,350000,0,350000,224000,16000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1363,2025-03-02,Q1-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Ngô Khánh Yến,115,2,520000,0,1040000,572000,68000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1364,2025-04-24,Q2-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Vũ Quốc Thảo,44,1,190000,0,190000,91000,17000,5.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1365,2025-05-22,Q2-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Ngô Quốc Hà,44,1,680000,0,680000,394000,90000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1366,2025-06-24,Q2-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Phan Quốc Tùng,68,2,350000,0,700000,448000,33000,3.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1367,2025-07-11,Q3-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Hồ Đức Phúc,189,5,520000,20000,2580000,1430000,215000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1368,2025-08-15,Q3-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Bùi Phương Chi,118,2,190000,0,380000,182000,25000,3.9,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1369,2025-09-23,Q3-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Phan Phương Long,210,4,680000,0,2720000,1578000,315000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1370,2025-10-28,Q4-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Đặng Anh Hà,90,2,350000,0,700000,448000,52000,4.0,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1371,2025-11-09,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Võ Hải Sơn,52,1,520000,0,520000,286000,33000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1372,2025-12-16,Q4-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Dương Văn Huyền,50,1,190000,20000,170000,91000,10000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1373,2025-01-07,Q1-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Lý Bảo Vy,275,5,680000,0,3400000,1972000,403000,4.0,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+THTR09-1374,2025-02-07,Q1-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Võ Bảo Huyền,46,1,350000,50000,300000,224000,15000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1375,2025-03-12,Q1-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Ngô Ngọc Tùng,93,2,520000,50000,990000,572000,104000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1376,2025-04-06,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Phạm Anh Tuấn,67,1,190000,20000,170000,91000,8000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1377,2025-05-24,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Phạm Hải Hưng,113,3,680000,0,2040000,1183000,187000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1378,2025-06-23,Q2-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Võ Hoàng Phúc,159,3,350000,0,1050000,672000,132000,4.8,Đã hủy,Phản hồi giao chậm giờ cao điểm
+THTR09-1379,2025-07-15,Q3-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Võ Quốc Linh,64,1,520000,0,520000,286000,23000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1380,2025-08-03,Q3-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Hoàng Bảo Hưng,256,4,190000,0,760000,365000,88000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1381,2025-09-20,Q3-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Lý Minh Mai,102,3,680000,0,2040000,1183000,112000,4.7,Đã hủy,Khách hài lòng tốc độ phục vụ
+THTR09-1382,2025-10-25,Q4-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Bùi Thanh Lan,152,4,350000,0,1400000,896000,57000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1383,2025-11-06,Q4-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Phạm Mai Chi,137,2,520000,0,1040000,572000,112000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1384,2025-12-12,Q4-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Trịnh Hoàng Vy,47,1,190000,20000,170000,91000,12000,3.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1385,2025-01-16,Q1-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Ngô Anh Hưng,53,1,680000,0,680000,394000,76000,4.8,Đã hủy,Khách hài lòng tốc độ phục vụ
+THTR09-1386,2025-02-18,Q1-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Võ Bảo Hà,125,2,350000,20000,680000,448000,55000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1387,2025-03-28,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Hoàng Hoàng Hà,120,2,520000,0,1040000,572000,118000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1388,2025-04-28,Q2-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Ngô Ngọc Ngân,111,3,190000,0,570000,274000,68000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1389,2025-05-13,Q2-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Hồ Thanh Khoa,31,1,680000,20000,660000,394000,47000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1390,2025-06-17,Q2-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Đỗ Mai Giang,87,2,350000,50000,650000,448000,57000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+THTR09-1391,2025-07-20,Q3-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Lê Anh Sơn,74,1,520000,0,520000,286000,45000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1392,2025-08-20,Q3-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Trần Thanh Đạt,135,2,190000,50000,330000,182000,33000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1393,2025-09-22,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lý Thanh Yến,104,2,680000,20000,1340000,789000,126000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+THTR09-1394,2025-10-01,Q4-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Nguyễn Gia Quân,102,2,350000,20000,680000,448000,79000,3.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1395,2025-11-14,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Ngô Minh Bình,110,3,520000,20000,1540000,858000,62000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+THTR09-1396,2025-12-19,Q4-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đinh Phương Long,47,1,190000,0,190000,91000,25000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1397,2025-01-14,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lê Bảo Giang,48,1,680000,0,680000,394000,92000,4.1,Hoàn trả,Khách hài lòng tốc độ phục vụ
+THTR09-1398,2025-02-20,Q1-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Ngô Minh Thảo,72,1,350000,50000,300000,224000,38000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+THTR09-1399,2025-03-15,Q1-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Lê Thanh Bình,51,1,520000,20000,500000,286000,24000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+THTR09-1400,2025-04-23,Q2-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Võ Minh An,145,2,190000,0,380000,182000,47000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ

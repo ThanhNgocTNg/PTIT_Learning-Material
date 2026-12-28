@@ -1,0 +1,41 @@
+﻿test_lead_id,contact_name,company,industry,budget_vnd,timeline_days,decision_maker,ground_truth_category
+MVP-LEAD-001,Ngô Thị Dũng,Công ty Cổ phần Sản xuất Phúc Long 1,Bán lẻ,148000000,148,True,Warm
+MVP-LEAD-002,Lê Bảo Vinh,Công ty Cổ phần Dịch vụ Nam An 2,F&B,563000000,51,False,Hot
+MVP-LEAD-003,Nguyễn Minh Khoa,Công ty Cổ phần Bán lẻ Hoàng Phát 3,F&B,258000000,97,True,Warm
+MVP-LEAD-004,Ngô Quốc An,Công ty Cổ phần Công nghệ Nam An 4,Logistics,638000000,170,False,Warm
+MVP-LEAD-005,Võ Thành Phúc,Công ty Cổ phần Công nghệ Phúc Long 5,Sản xuất,783000000,28,True,Hot
+MVP-LEAD-006,Hoàng Hồng An,Công ty Cổ phần Sản xuất Hoàng Phát 6,Sản xuất,191000000,71,False,Cold
+MVP-LEAD-007,Đặng Văn Em,Công ty Cổ phần Công nghệ Vĩnh Thuận 7,Bán lẻ,593000000,103,True,Warm
+MVP-LEAD-008,Võ Ngọc Minh,Công ty Cổ phần Sản xuất Phúc Long 8,Sản xuất,417000000,178,True,Warm
+MVP-LEAD-009,Đặng Đức Hương,Công ty Cổ phần Dịch vụ Phúc Long 9,Bán lẻ,58000000,90,True,Hot
+MVP-LEAD-010,Phạm Xuân Vinh,Công ty Cổ phần Sản xuất Nam An 10,Bán lẻ,612000000,44,False,Hot
+MVP-LEAD-011,Huỳnh Xuân Minh,Công ty Cổ phần Dịch vụ Hoàng Phát 11,F&B,731000000,116,True,Hot
+MVP-LEAD-012,Trần Anh Giang,Công ty Cổ phần Sản xuất Hoàng Phát 12,F&B,486000000,119,True,Hot
+MVP-LEAD-013,Lê Đức Vinh,Công ty Cổ phần Sản xuất Vĩnh Thuận 13,Logistics,138000000,22,True,Cold
+MVP-LEAD-014,Huỳnh Minh Em,Công ty Cổ phần Công nghệ Hoàng Phát 14,F&B,141000000,47,True,Cold
+MVP-LEAD-015,Võ Hoàng Nam,Công ty Cổ phần Bán lẻ Phúc Long 15,Logistics,495000000,98,True,Cold
+MVP-LEAD-016,Võ Hồng Phúc,Công ty Cổ phần Bán lẻ Nam An 16,Sản xuất,197000000,127,False,Hot
+MVP-LEAD-017,Đặng Quốc An,Công ty Cổ phần Bán lẻ Hoàng Phát 17,F&B,292000000,16,False,Warm
+MVP-LEAD-018,Phan Ngọc Linh,Công ty Cổ phần Công nghệ Vĩnh Thuận 18,F&B,290000000,104,False,Hot
+MVP-LEAD-019,Lý Quốc Vinh,Công ty Cổ phần Sản xuất Vĩnh Thuận 19,F&B,153000000,47,False,Cold
+MVP-LEAD-020,Huỳnh Quốc Sơn,Công ty Cổ phần Bán lẻ Phúc Long 20,Logistics,770000000,114,False,Cold
+MVP-LEAD-021,Hồ Đức Em,Công ty Cổ phần Dịch vụ Hoàng Phát 21,Logistics,468000000,154,False,Cold
+MVP-LEAD-022,Võ Xuân Linh,Công ty Cổ phần Công nghệ Phúc Long 22,Bán lẻ,728000000,55,True,Cold
+MVP-LEAD-023,Phan Thanh An,Công ty Cổ phần Bán lẻ Phúc Long 23,Bán lẻ,572000000,92,False,Warm
+MVP-LEAD-024,Hoàng Đức Hương,Công ty Cổ phần Dịch vụ Nam An 24,Sản xuất,364000000,28,False,Cold
+MVP-LEAD-025,Ngô Ngọc Phúc,Công ty Cổ phần Sản xuất Hoàng Phát 25,Sản xuất,138000000,101,False,Warm
+MVP-LEAD-026,Đỗ Đức Nam,Công ty Cổ phần Dịch vụ Vĩnh Thuận 26,Bán lẻ,459000000,85,False,Cold
+MVP-LEAD-027,Lê Xuân Dũng,Công ty Cổ phần Bán lẻ Phúc Long 27,Sản xuất,609000000,155,True,Cold
+MVP-LEAD-028,Hoàng Anh Hương,Công ty Cổ phần Bán lẻ Phúc Long 28,Sản xuất,364000000,72,False,Cold
+MVP-LEAD-029,Đặng Hoàng Tùng,Công ty Cổ phần Sản xuất Hoàng Phát 29,F&B,650000000,122,True,Warm
+MVP-LEAD-030,Hồ Hồng An,Công ty Cổ phần Dịch vụ Hoàng Phát 30,Bán lẻ,94000000,61,True,Hot
+MVP-LEAD-031,Đỗ Hồng Hải,Công ty Cổ phần Dịch vụ Hoàng Phát 31,Sản xuất,303000000,22,True,Cold
+MVP-LEAD-032,Hồ Văn Linh,Công ty Cổ phần Công nghệ Hoàng Phát 32,Sản xuất,558000000,51,True,Cold
+MVP-LEAD-033,Hồ Văn Bình,Công ty Cổ phần Sản xuất Vĩnh Thuận 33,Bán lẻ,765000000,66,True,Cold
+MVP-LEAD-034,Dương Hoàng Yên,Công ty Cổ phần Bán lẻ Hoàng Phát 34,Bán lẻ,332000000,23,True,Hot
+MVP-LEAD-035,Đặng Anh Dũng,Công ty Cổ phần Sản xuất Hoàng Phát 35,Logistics,151000000,165,False,Cold
+MVP-LEAD-036,Ngô Văn Dũng,Công ty Cổ phần Công nghệ Vĩnh Thuận 36,F&B,750000000,172,True,Cold
+MVP-LEAD-037,Võ Thị Yên,Công ty Cổ phần Dịch vụ Phúc Long 37,F&B,423000000,17,True,Hot
+MVP-LEAD-038,Phan Anh Minh,Công ty Cổ phần Sản xuất Nam An 38,Sản xuất,773000000,45,True,Warm
+MVP-LEAD-039,Huỳnh Hoàng Tùng,Công ty Cổ phần Công nghệ Hoàng Phát 39,Logistics,190000000,134,True,Cold
+MVP-LEAD-040,Vũ Anh Dũng,Công ty Cổ phần Công nghệ Hoàng Phát 40,Logistics,78000000,156,True,Cold

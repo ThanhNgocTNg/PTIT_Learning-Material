@@ -1,0 +1,17 @@
+﻿product_id,product_name,category,spec_or_segment_note,list_price_vnd,unit_cost_vnd,active_from
+BSE_PKG_001,Gói Quản Trị Công Việc & Dự Án Work+ (30 Users/năm) - Mẫu 1,Quản trị công việc,SME 25-80 NS,28800000,6200000,2024-01-01
+BSE_PKG_002,Gói Quản Trị Công Việc & Dự Án Work+ (80 Users/năm) - Mẫu 1,Quản trị công việc,SME 80-200 NS,64000000,12800000,2024-01-01
+BSE_PKG_003,Gói Quản Trị Nhân Sự Toàn Diện HRM+ (50 Users/năm) - Mẫu 1,Quản trị nhân sự,SME 40-120 NS,42000000,9500000,2024-01-01
+BSE_PKG_004,Gói Quản Trị Bán Hàng & Phễu Khách Hàng CRM+ (30 Users/năm) - Mẫu 1,Quản trị bán hàng,SME 25-100 NS,36000000,8100000,2024-01-01
+BSE_PKG_005,Gói Phê Duyệt Đề Xuất & Chi Phí Nội Bộ Request+ (50 Users/năm) - Mẫu 1,Quản trị quy trình,SME 40-150 NS,26000000,5600000,2024-01-01
+BSE_PKG_006,Bộ Giải Pháp Tích Hợp SME Growth Bundle (Work+ & HRM+) - Mẫu 1,Gói tích hợp,SME 50-200 NS,62000000,13500000,2024-01-01
+BSE_PKG_007,Bộ Giải Pháp Toàn Diện Digital Enterprise Suite (120 Users/năm) - Mẫu 1,Gói toàn diện,SME 100-300 NS,118000000,,2024-01-01
+BSE_PKG_008,Gói Khởi Đầu Micro Starter (<15 Users/năm) - Mẫu 1,Gói siêu nhỏ,Dưới 15 NS - Rủi ro rời bỏ cao,14400000,4800000,2024-01-01
+BSE_PKG_009,Gói Quản Trị Công Việc & Dự Án Work+ (30 Users/năm) - Mẫu 2,Quản trị công việc,SME 25-80 NS,28800000,6200000,2024-01-01
+BSE_PKG_010,Gói Quản Trị Công Việc & Dự Án Work+ (80 Users/năm) - Mẫu 2,Quản trị công việc,SME 80-200 NS,64000000,12800000,2024-01-01
+BSE_PKG_011,Gói Quản Trị Nhân Sự Toàn Diện HRM+ (50 Users/năm) - Mẫu 2,Quản trị nhân sự,SME 40-120 NS,42000000,9500000,2024-01-01
+BSE_PKG_012,Gói Quản Trị Bán Hàng & Phễu Khách Hàng CRM+ (30 Users/năm) - Mẫu 2,Quản trị bán hàng,SME 25-100 NS,36000000,8100000,2024-01-01
+BSE_PKG_013,Gói Phê Duyệt Đề Xuất & Chi Phí Nội Bộ Request+ (50 Users/năm) - Mẫu 2,Quản trị quy trình,SME 40-150 NS,26000000,5600000,2024-01-01
+BSE_PKG_014,Bộ Giải Pháp Tích Hợp SME Growth Bundle (Work+ & HRM+) - Mẫu 2,Gói tích hợp,SME 50-200 NS,62000000,13500000,2024-01-01
+BSE_PKG_015,Bộ Giải Pháp Toàn Diện Digital Enterprise Suite (120 Users/năm) - Mẫu 2,Gói toàn diện,SME 100-300 NS,118000000,,2024-01-01
+BSE_PKG_016,Gói Khởi Đầu Micro Starter (<15 Users/năm) - Mẫu 2,Gói siêu nhỏ,Dưới 15 NS - Rủi ro rời bỏ cao,14400000,4800000,2024-01-01

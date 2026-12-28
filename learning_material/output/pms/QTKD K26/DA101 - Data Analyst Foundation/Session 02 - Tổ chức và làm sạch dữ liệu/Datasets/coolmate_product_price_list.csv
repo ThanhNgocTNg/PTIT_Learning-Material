@@ -1,0 +1,6 @@
+﻿SKU_Prefix,Product_Category,Standard_Unit_Price_VND,Standard_COGS_VND,Target_Gross_Margin_Pct,Min_Valid_Qty,Max_Normal_Qty,Category_Note
+CM-AT,Áo thun thể thao,199000,89500,55.0,1,10,Dòng chủ lực bán chạy nhất (chuẩn 199.000 VNĐ)
+CM-QS,Quần Short thể thao,249000,117000,53.0,1,10,Dòng thể thao nam mùa hè (chuẩn 249.000 VNĐ)
+CM-CB,Combo 3 Quần lót nam,299000,134500,55.0,1,10,Combo định kỳ tỷ lệ mua lại cao (chuẩn 299.000 VNĐ)
+CM-PL,Áo Polo Café,329000,151000,54.1,1,10,Dòng công sở chất liệu sợi cà phê (chuẩn 329.000 VNĐ)
+CM-AK,Áo khoác gió,449000,215500,52.0,1,10,Dòng giá trị cao theo mùa (chuẩn 449.000 VNĐ)

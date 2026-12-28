@@ -1,0 +1,15 @@
+# Câu hỏi bài đọc: Lesson 2 - Cấu trúc của một Prompt hiệu quả
+
+## Danh sách câu hỏi tự luận
+
+### Câu 1: Vai trò của năm thành phần trong khung thiết kế câu lệnh RCTCO
+**Câu hỏi:** Để đồng bộ chất lượng phản hồi giữa các ca trực của đội ngũ `CSKH Intern` tại UrbanMate (nâng điểm trung bình từ `4,20/10` lên `8,93/10`), nhóm chất lượng đã chuẩn hóa câu lệnh theo khung 5 thành phần RCTCO. Bạn hãy nêu tên và giải thích chức năng cốt lõi của từng thành phần trong khung RCTCO.
+**Câu trả lời:** Khung RCTCO gồm 5 thành phần bổ trợ chặt chẽ: (1) `Role` (Vai trò) xác định vị trí chuyên môn, ngôi xưng và giọng văn giao tiếp phù hợp đối tượng nhận tin; (2) `Context` (Bối cảnh) cung cấp thông số thực tế của ca việc như kênh liên hệ, mặt hàng, số ngày đã mua và nội dung tin nhắn khách gửi; (3) `Task` (Nhiệm vụ) mở đầu bằng động từ hành động cụ thể chỉ rõ những việc AI cần thực hiện; (4) `Constraints` (Ràng buộc) khóa chặt điều khoản chính sách áp dụng, các cam kết bị cấm và giới hạn độ dài định lượng (như tối đa `90 từ` trên kênh chat); và (5) `Output Format` (Định dạng đầu ra) quy định rõ bố cục đoạn văn hoặc cấu trúc cột bảng Markdown.
+
+### Câu 2: Tác dụng của Dấu phân tách dữ liệu (`Delimiters`) và lý do `Role` không thay thế được `Constraints`
+**Câu hỏi:** Khi soạn câu lệnh theo khung RCTCO, vì sao người viết cần bọc tin nhắn gốc của khách hàng trong cặp thẻ dấu phân tách như `<data>...</data>`, và vì sao đã gán vai *"Nhân viên CSKH giàu kinh nghiệm của UrbanMate"* ở phần `Role` mà vẫn bắt buộc phải viết rõ hạn đổi trả 60 ngày ở phần `Constraints`?
+**Câu trả lời:** Việc bọc văn bản thô của khách hàng trong dấu phân tách dữ liệu (`<data>...</data>`) giúp mô hình phân biệt rạch ròi đâu là chỉ dẫn điều khiển của người thiết kế và đâu là dữ liệu đầu vào cần xử lý, ngăn ngừa lỗi hiểu nhầm các câu mệnh lệnh bức xúc trong lời nhắn của khách thành yêu cầu hệ thống. Bên cạnh đó, thành phần `Role` chỉ định hình phong cách ngôn từ và thái độ giao tiếp chứ không giúp mô hình tự biết quy chế nội bộ riêng của từng doanh nghiệp; vì vậy mọi con số thời hạn đổi trả 60 ngày, điều cấm hứa voucher và trần `90 từ` đều phải khai báo tường minh ở `Context` và `Constraints`.
+
+### Câu 3: Thao tác trình bày khối lệnh và chỉnh sửa tại gốc trên Google Gemini
+**Câu hỏi:** Trong quá trình thực hành gõ câu lệnh RCTCO trên giao diện web Google Gemini, hai thao tác `Shift + Enter` và nút biểu tượng cây bút `Edit` trên câu lệnh gốc mang lại lợi ích gì so với việc bấm `Enter` liên tục và gõ nối đuôi nhiều tin nhắn sửa lẻ tẻ?
+**Câu trả lời:** Tổ hợp phím `Shift + Enter` giúp ngắt dòng tạo thành 5 khối nhãn `[Vai trò]`, `[Bối cảnh]`, `[Nhiệm vụ]`, `[Ràng buộc]`, `[Định dạng đầu ra]` trực quan, dễ kiểm tra đủ thành phần mà không làm gửi câu lệnh đi sớm khi chưa gõ xong. Khi cần bổ sung điều kiện còn thiếu sau lần chạy đầu, thao tác bấm biểu tượng cây bút (`Edit`) để sửa trực tiếp trên câu lệnh gốc rồi nhấn `Update` giúp giữ cửa sổ ngữ cảnh gọn sạch, không bị nhiễu bởi các bản nháp sai trước đó và tạo ra một văn bản câu lệnh hoàn chỉnh duy nhất để sao chép lưu vào sổ tay nhóm.

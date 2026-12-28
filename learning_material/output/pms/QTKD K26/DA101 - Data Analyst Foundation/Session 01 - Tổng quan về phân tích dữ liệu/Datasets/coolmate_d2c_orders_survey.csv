@@ -1,0 +1,401 @@
+﻿Record_ID,Order_Date,Quarter,Region,Sales_Channel,Product_Combo,Customer_Name,Traffic_Visits,Quantity,Unit_Price_VND,Discount_VND,Net_Revenue_VND,COGS_VND,Marketing_Cost_VND,Customer_Rating_5,Order_Status,Customer_Note
+COOL01-1001,2025-01-21,Q1-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Phan Thu Hưng,137,2,680000,0,1360000,789000,130000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1002,2025-02-09,Q1-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Vũ Ngọc Thảo,151,3,350000,0,1050000,672000,63000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1003,2025-03-02,Q1-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Lý Ngọc Yến,34,1,520000,0,520000,286000,55000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1004,2025-04-08,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đinh Minh Tuấn,50,1,190000,0,190000,91000,20000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1005,2025-05-24,Q2-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Đặng Phương Khoa,63,1,680000,0,680000,394000,31000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1006,2025-06-06,Q2-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Đặng Thu Long,52,1,350000,20000,330000,224000,34000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1007,2025-07-24,Q3-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Đỗ Hải Ngân,193,3,520000,0,1560000,858000,136000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1008,2025-08-13,Q3-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Trần Gia Chi,72,1,190000,0,190000,91000,26000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1009,2025-09-02,Q3-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Phạm Thị Dũng,67,1,680000,0,680000,394000,33000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1010,2025-10-14,Q4-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Đỗ Văn Sơn,55,1,350000,20000,330000,224000,14000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1011,2025-11-15,Q4-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Ngô Bảo Bình,42,1,520000,0,520000,286000,57000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1012,2025-12-10,Q4-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Đinh Ngọc Nam,66,2,190000,50000,330000,182000,28000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1013,2025-01-21,Q1-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Bùi Khánh Nam,158,3,680000,20000,2020000,1183000,202000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1014,2025-02-15,Q1-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Đinh Hoàng Kiệt,257,4,350000,0,1400000,896000,161000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1015,2025-03-25,Q1-2025,Đà Nẵng,Shopee Mall,Dòng Mới Ra mắt 2025,Trịnh Gia Linh,49,1,520000,0,520000,286000,24000,3.8,Đã hủy,Phản hồi giao chậm giờ cao điểm
+COOL01-1016,2025-04-19,Q2-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Phan Gia Linh,146,2,190000,50000,330000,182000,44000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1017,2025-05-05,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Nguyễn Bảo Quân,240,4,680000,50000,2670000,1578000,199000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1018,2025-06-14,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trịnh Gia Đạt,62,1,350000,0,350000,224000,18000,3.8,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1019,2025-07-03,Q3-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Vũ Anh Kiệt,132,2,520000,0,1040000,572000,104000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1020,2025-08-07,Q3-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Vũ Quốc Chi,72,1,190000,0,190000,91000,10000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1021,2025-09-02,Q3-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Phạm Mai Dũng,177,4,680000,0,2720000,1578000,367000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1022,2025-10-14,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Trịnh Thị Giang,141,2,350000,0,700000,448000,79000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1023,2025-11-21,Q4-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Ngô Khánh Thảo,31,1,520000,20000,500000,286000,45000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1024,2025-12-04,Q4-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Vũ Anh Mai,123,4,190000,0,760000,365000,89000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1025,2025-01-03,Q1-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Phạm Anh Lan,179,3,680000,0,2040000,1183000,268000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1026,2025-02-12,Q1-2025,Hà Nội,Shopee Mall,Dòng Phổ thông Bán chạy,Đỗ Thị Ngân,121,3,350000,0,1050000,672000,95000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1027,2025-03-15,Q1-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Lý Thị Huyền,248,4,520000,0,2080000,1144000,124000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1028,2025-04-14,Q2-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Nguyễn Quốc Đạt,55,1,190000,0,190000,91000,8000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1029,2025-05-08,Q2-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hoàng Khánh Tùng,63,1,680000,0,680000,394000,38000,4.1,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1030,2025-06-04,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trịnh Tuấn Tuấn,144,3,350000,50000,1000000,672000,126000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1031,2025-07-05,Q3-2025,Đà Nẵng,Shopee Mall,Dòng Mới Ra mắt 2025,Hồ Ngọc Nam,87,2,520000,0,1040000,572000,94000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1032,2025-08-12,Q3-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Vũ Khánh Dũng,122,2,190000,0,380000,182000,25000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1033,2025-09-20,Q3-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Phạm Minh Quân,88,2,680000,0,1360000,789000,164000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1034,2025-10-20,Q4-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Trịnh Thanh Linh,38,1,350000,0,350000,224000,42000,4.1,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1035,2025-11-06,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hồ Khánh Giang,49,1,520000,0,520000,286000,62000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1036,2025-12-14,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Ngô Anh An,50,1,190000,0,190000,91000,12000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1037,2025-01-22,Q1-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Hoàng Gia Hà,73,1,680000,0,680000,394000,37000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1038,2025-02-14,Q1-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Phan Bảo Bình,180,4,350000,0,1400000,896000,113000,4.7,Đã hủy,Khách hài lòng tốc độ phục vụ
+COOL01-1039,2025-03-22,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đỗ Văn Lan,40,1,520000,0,520000,286000,52000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1040,2025-04-19,Q2-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Vũ Hoàng Hà,60,1,190000,0,190000,91000,17000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1041,2025-05-01,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Võ Thị Mai,304,5,680000,0,3400000,1972000,350000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1042,2025-06-12,Q2-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Bùi Quốc Long,129,2,350000,0,700000,448000,92000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1043,2025-07-12,Q3-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Bùi Thị Lan,133,3,520000,0,1560000,858000,191000,4.4,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1044,2025-08-09,Q3-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Bùi Phương Hà,69,1,190000,50000,140000,91000,12000,4.5,Đã hủy,Phản hồi giao chậm giờ cao điểm
+COOL01-1045,2025-09-04,Q3-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Hồ Tuấn Đạt,194,3,680000,0,2040000,1183000,170000,3.8,Hoàn trả,Khách hài lòng tốc độ phục vụ
+COOL01-1046,2025-10-28,Q4-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Võ Minh Đạt,46,1,350000,0,350000,224000,48000,4.8,Đã hủy,Khách hài lòng tốc độ phục vụ
+COOL01-1047,2025-11-09,Q4-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Phạm Ngọc Vy,53,1,520000,20000,500000,286000,43000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1048,2025-12-22,Q4-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Lê Ngọc Bình,146,2,190000,0,380000,182000,31000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1049,2025-01-14,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Trần Anh Thảo,60,1,680000,0,680000,394000,74000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1050,2025-02-27,Q1-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Lý Quốc Giang,125,3,350000,50000,1000000,672000,97000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1051,2025-03-24,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Nguyễn Bảo Quân,32,1,520000,0,520000,286000,40000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1052,2025-04-25,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đỗ Gia Quân,102,2,190000,0,380000,182000,24000,4.8,Đã hủy,Khách hài lòng tốc độ phục vụ
+COOL01-1053,2025-05-23,Q2-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Ngô Khánh Chi,34,1,680000,0,680000,394000,76000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1054,2025-06-23,Q2-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Hồ Hải Bình,123,2,350000,0,700000,448000,33000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1055,2025-07-28,Q3-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Nguyễn Tuấn Long,34,1,520000,0,520000,286000,37000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1056,2025-08-14,Q3-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Hoàng Đức Đạt,190,3,190000,0,570000,274000,62000,3.8,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1057,2025-09-02,Q3-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Dương Phương Thảo,51,1,680000,0,680000,394000,36000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1058,2025-10-22,Q4-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Hoàng Gia Nam,139,2,350000,0,700000,448000,79000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1059,2025-11-15,Q4-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Dương Hải Hưng,48,1,520000,50000,470000,286000,52000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1060,2025-12-03,Q4-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Phạm Thị Châu,273,4,190000,0,760000,365000,47000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1061,2025-01-18,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lý Văn Giang,35,1,680000,50000,630000,394000,44000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1062,2025-02-19,Q1-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Đỗ Minh Dũng,138,2,350000,0,700000,448000,33000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1063,2025-03-22,Q1-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Lê Thu Ngân,65,1,520000,0,520000,286000,47000,4.7,Hoàn trả,Khách hài lòng tốc độ phục vụ
+COOL01-1064,2025-04-22,Q2-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Đỗ Thu Kiệt,70,1,190000,0,190000,91000,17000,3.7,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1065,2025-05-10,Q2-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Ngô Hoàng Khoa,50,1,680000,0,680000,394000,60000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1066,2025-06-04,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Phan Anh An,89,2,350000,0,700000,448000,28000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1067,2025-07-16,Q3-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Đinh Gia An,57,1,520000,50000,470000,286000,43000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1068,2025-08-28,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Phạm Văn Phúc,28,1,190000,0,190000,91000,14000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1069,2025-09-07,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hồ Thị Linh,202,3,680000,0,2040000,1183000,212000,3.7,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1070,2025-10-16,Q4-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Võ Tuấn Long,59,1,350000,0,350000,224000,45000,4.4,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1071,2025-11-22,Q4-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Lý Tuấn Khoa,139,2,520000,50000,990000,572000,138000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1072,2025-12-06,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đỗ Gia Ngân,147,4,190000,0,760000,365000,35000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1073,2025-01-14,Q1-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Vũ Hải Thảo,232,4,680000,0,2720000,1578000,274000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1074,2025-02-18,Q1-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Đinh Bảo Phúc,128,2,350000,50000,650000,448000,88000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1075,2025-03-12,Q1-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Vũ Mai Khoa,106,2,520000,0,1040000,572000,45000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1076,2025-04-08,Q2-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Phạm Tuấn Long,192,3,190000,0,570000,274000,30000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1077,2025-05-06,Q2-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Lý Khánh An,63,2,680000,0,1360000,789000,98000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1078,2025-06-14,Q2-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Võ Mai Khoa,48,1,350000,50000,300000,224000,38000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1079,2025-07-20,Q3-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Phạm Minh Nam,140,2,520000,20000,1020000,572000,69000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1080,2025-08-27,Q3-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Bùi Thanh An,92,2,190000,0,380000,182000,42000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1081,2025-09-04,Q3-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Phạm Hoàng Huyền,47,1,680000,0,680000,394000,76000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1082,2025-10-25,Q4-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Hồ Đức Hà,58,1,350000,0,350000,224000,14000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1083,2025-11-06,Q4-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Đinh Anh Khoa,32,1,520000,50000,470000,286000,22000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1084,2025-12-18,Q4-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Phan Anh Châu,55,1,190000,0,190000,91000,15000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1085,2025-01-15,Q1-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Bùi Tuấn Hà,56,1,680000,0,680000,394000,49000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1086,2025-02-11,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đặng Bảo Thảo,71,1,350000,50000,300000,224000,20000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1087,2025-03-07,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lê Quốc Vy,35,1,520000,0,520000,286000,30000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1088,2025-04-26,Q2-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Phạm Hải An,72,1,190000,0,190000,91000,26000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1089,2025-05-02,Q2-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Bùi Bảo Lan,120,3,680000,0,2040000,1183000,94000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1090,2025-06-28,Q2-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Lý Gia Sơn,182,3,350000,0,1050000,672000,147000,3.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1091,2025-07-03,Q3-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Đặng Hoàng Huyền,35,1,520000,0,520000,286000,59000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1092,2025-08-28,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đinh Minh Phúc,78,2,190000,0,380000,182000,42000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1093,2025-09-12,Q3-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Phạm Ngọc Dũng,122,4,680000,0,2720000,1578000,231000,3.9,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1094,2025-10-24,Q4-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Dương Quốc Dũng,120,2,350000,50000,650000,448000,79000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1095,2025-11-18,Q4-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Ngô Gia Hà,79,2,520000,0,1040000,572000,133000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1096,2025-12-06,Q4-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hoàng Tuấn Vy,56,1,190000,50000,140000,91000,13000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1097,2025-01-19,Q1-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Trịnh Thanh Vy,64,1,680000,0,680000,394000,60000,4.3,Đã hủy,Khách hài lòng tốc độ phục vụ
+COOL01-1098,2025-02-24,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Trịnh Hải Nam,87,3,350000,50000,1000000,672000,114000,4.7,Hoàn trả,Khách hài lòng tốc độ phục vụ
+COOL01-1099,2025-03-21,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Trần Phương Đạt,297,5,520000,0,2600000,1430000,332000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1100,2025-04-23,Q2-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Đặng Anh Thảo,183,3,190000,0,570000,274000,52000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1101,2025-05-12,Q2-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Dương Gia Giang,45,1,680000,0,680000,394000,70000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1102,2025-06-01,Q2-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Phan Thu Bình,129,2,350000,20000,680000,448000,27000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1103,2025-07-15,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đinh Văn Hưng,42,1,520000,0,520000,286000,28000,4.3,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1104,2025-08-01,Q3-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Phạm Bảo Lan,68,1,190000,0,190000,91000,25000,4.1,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1105,2025-09-21,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lê Hoàng Tuấn,117,4,680000,50000,2670000,1578000,344000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1106,2025-10-26,Q4-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Phan Thanh Dũng,73,2,350000,50000,650000,448000,89000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1107,2025-11-20,Q4-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đặng Bảo Châu,60,1,520000,50000,470000,286000,37000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1108,2025-12-27,Q4-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Phạm Hoàng Hưng,193,3,190000,0,570000,274000,26000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1109,2025-01-13,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Trịnh Khánh Chi,35,1,680000,20000,660000,394000,67000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1110,2025-02-10,Q1-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Dương Hải Kiệt,219,4,350000,0,1400000,896000,91000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1111,2025-03-04,Q1-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Trịnh Ngọc Dũng,53,1,520000,50000,470000,286000,46000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1112,2025-04-05,Q2-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Hoàng Thanh Ngân,60,1,190000,0,190000,91000,9000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1113,2025-05-07,Q2-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Ngô Đức Huyền,30,1,680000,0,680000,394000,80000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1114,2025-06-03,Q2-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Đỗ Khánh Ngân,37,1,350000,50000,300000,224000,31000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1115,2025-07-17,Q3-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Vũ Gia Dũng,35,1,520000,20000,500000,286000,66000,4.4,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1116,2025-08-20,Q3-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Lê Minh Trang,52,1,190000,0,190000,91000,23000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1117,2025-09-01,Q3-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Phạm Mai Linh,29,1,680000,0,680000,394000,54000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1118,2025-10-10,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trần Quốc Dũng,126,2,350000,20000,680000,448000,85000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1119,2025-11-20,Q4-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Đinh Hải Long,67,1,520000,0,520000,286000,41000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1120,2025-12-02,Q4-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Vũ Thu Vy,121,4,190000,0,760000,365000,89000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1121,2025-01-02,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Nguyễn Gia Kiệt,121,2,680000,0,1360000,789000,118000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1122,2025-02-19,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lê Hải Tùng,67,2,350000,0,700000,448000,62000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1123,2025-03-13,Q1-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Vũ Quốc Phúc,62,1,520000,20000,500000,286000,31000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1124,2025-04-08,Q2-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Ngô Hoàng Kiệt,71,1,190000,0,190000,91000,21000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1125,2025-05-19,Q2-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Ngô Ngọc An,75,1,680000,0,680000,394000,65000,4.9,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1126,2025-06-04,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Lý Minh Yến,225,4,350000,50000,1350000,896000,119000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1127,2025-07-11,Q3-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Ngô Bảo Trang,87,2,520000,0,1040000,572000,75000,4.7,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+COOL01-1128,2025-08-05,Q3-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Bùi Văn Mai,199,4,190000,0,760000,365000,42000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1129,2025-09-20,Q3-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Lê Hải Long,197,3,680000,50000,1990000,1183000,196000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1130,2025-10-26,Q4-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Hoàng Thanh Sơn,98,2,350000,0,700000,448000,47000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1131,2025-11-11,Q4-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Hoàng Văn Dũng,40,1,520000,0,520000,286000,42000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1132,2025-12-01,Q4-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Đỗ Đức Vy,165,5,190000,0,950000,456000,97000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1133,2025-01-10,Q1-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Phạm Văn Khoa,41,1,680000,20000,660000,394000,78000,4.6,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1134,2025-02-10,Q1-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Nguyễn Bảo Yến,85,3,350000,0,1050000,672000,73000,3.9,Đã hủy,Khách hài lòng tốc độ phục vụ
+COOL01-1135,2025-03-03,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đỗ Đức An,61,1,520000,0,520000,286000,40000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1136,2025-04-11,Q2-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hồ Phương Đạt,88,2,190000,0,380000,182000,17000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1137,2025-05-23,Q2-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Bùi Khánh Thảo,84,2,680000,0,1360000,789000,160000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1138,2025-06-20,Q2-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Hồ Phương Yến,199,5,350000,0,1750000,1120000,89000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1139,2025-07-25,Q3-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Dương Thị Kiệt,116,2,520000,50000,990000,572000,123000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1140,2025-08-20,Q3-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Vũ Đức Kiệt,137,2,190000,0,380000,182000,43000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1141,2025-09-15,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hồ Đức Huyền,198,4,680000,0,2720000,1578000,252000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1142,2025-10-05,Q4-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Dương Tuấn Hưng,49,1,350000,0,350000,224000,37000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1143,2025-11-11,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Trịnh Mai Chi,342,5,520000,50000,2550000,1430000,242000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1144,2025-12-27,Q4-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Dương Đức Yến,170,3,190000,20000,550000,274000,67000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1145,2025-01-02,Q1-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Võ Văn Trang,147,2,680000,50000,1310000,789000,130000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1146,2025-02-12,Q1-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Võ Đức An,34,1,350000,0,350000,224000,25000,3.7,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+COOL01-1147,2025-03-16,Q1-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Phạm Khánh Nam,29,1,520000,50000,470000,286000,28000,4.6,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1148,2025-04-22,Q2-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Nguyễn Quốc Phúc,133,3,190000,0,570000,274000,30000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1149,2025-05-22,Q2-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Nguyễn Minh Bình,220,3,680000,0,2040000,1183000,131000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1150,2025-06-14,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trịnh Gia Lan,60,2,350000,0,700000,448000,77000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1151,2025-07-12,Q3-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Phạm Quốc Khoa,96,2,520000,20000,1020000,572000,128000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1152,2025-08-23,Q3-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Đinh Văn Hưng,92,3,190000,20000,550000,274000,34000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1153,2025-09-21,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Dương Đức Châu,61,1,680000,20000,660000,394000,72000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1154,2025-10-13,Q4-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Võ Gia Lan,57,1,350000,0,350000,224000,16000,3.9,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1155,2025-11-08,Q4-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Đặng Mai Thảo,65,1,520000,0,520000,286000,40000,4.7,Đã hủy,Khách hài lòng tốc độ phục vụ
+COOL01-1156,2025-12-07,Q4-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Đỗ Anh Linh,70,1,190000,0,190000,91000,9000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1157,2025-01-15,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Phạm Thanh Yến,52,1,680000,20000,660000,394000,59000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1158,2025-02-20,Q1-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Hoàng Mai Vy,56,1,350000,0,350000,224000,34000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1159,2025-03-22,Q1-2025,Cần Thơ,TikTok Shop,Dòng Mới Ra mắt 2025,Phan Gia Long,61,2,520000,0,1040000,572000,61000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1160,2025-04-07,Q2-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Bùi Quốc Tuấn,116,2,190000,0,380000,182000,41000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1161,2025-05-28,Q2-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Dương Đức Bình,72,1,680000,20000,660000,394000,73000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1162,2025-06-22,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Phạm Khánh Hưng,161,4,350000,0,1400000,896000,72000,4.3,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1163,2025-07-19,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Bùi Đức Thảo,102,3,520000,20000,1540000,858000,172000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1164,2025-08-09,Q3-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Hồ Minh Hà,95,2,190000,20000,360000,182000,41000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1165,2025-09-24,Q3-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Lý Đức Yến,47,1,680000,50000,630000,394000,51000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1166,2025-10-07,Q4-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Phan Minh Nam,100,2,350000,0,700000,448000,34000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1167,2025-11-25,Q4-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Bùi Đức Yến,65,1,520000,20000,500000,286000,36000,4.4,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1168,2025-12-17,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đặng Hải Long,68,1,190000,0,190000,91000,14000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1169,2025-01-09,Q1-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Hoàng Quốc Mai,54,1,680000,0,680000,394000,62000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1170,2025-02-27,Q1-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Lê Thị Trang,62,1,350000,0,350000,224000,39000,4.2,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1171,2025-03-19,Q1-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Phan Tuấn Phúc,72,1,520000,0,520000,286000,24000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1172,2025-04-21,Q2-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Lê Minh Phúc,50,1,190000,0,190000,91000,24000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1173,2025-05-06,Q2-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Phạm Quốc Linh,243,4,680000,0,2720000,1578000,225000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1174,2025-06-01,Q2-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Ngô Ngọc Thảo,235,4,350000,0,1400000,896000,191000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1175,2025-07-23,Q3-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Đinh Phương Khoa,140,3,520000,0,1560000,858000,202000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1176,2025-08-26,Q3-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Võ Tuấn Tùng,120,2,190000,20000,360000,182000,20000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1177,2025-09-13,Q3-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Trần Hải Chi,137,2,680000,0,1360000,789000,102000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1178,2025-10-09,Q4-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Đỗ Minh Châu,52,1,350000,0,350000,224000,48000,3.7,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1179,2025-11-17,Q4-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Hoàng Văn Giang,229,4,520000,0,2080000,1144000,233000,4.5,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1180,2025-12-24,Q4-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Lê Khánh Hà,171,3,190000,0,570000,274000,64000,4.3,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1181,2025-01-04,Q1-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Dương Thị Hưng,132,2,680000,0,1360000,789000,177000,4.5,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1182,2025-02-12,Q1-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Đặng Quốc Quân,173,4,350000,20000,1380000,896000,82000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1183,2025-03-25,Q1-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Đinh Đức Vy,59,1,520000,0,520000,286000,23000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1184,2025-04-12,Q2-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Phạm Bảo Tùng,214,3,190000,0,570000,274000,37000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1185,2025-05-21,Q2-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Võ Anh Giang,84,2,680000,0,1360000,789000,161000,4.9,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1186,2025-06-21,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Đinh Ngọc Tùng,261,5,350000,0,1750000,1120000,149000,4.2,Đã hủy,Phản hồi giao chậm giờ cao điểm
+COOL01-1187,2025-07-23,Q3-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Nguyễn Thu Long,38,1,520000,20000,500000,286000,33000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1188,2025-08-07,Q3-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trịnh Thu Sơn,63,1,190000,0,190000,91000,10000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1189,2025-09-28,Q3-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Phạm Mai Linh,39,1,680000,0,680000,394000,54000,4.7,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1190,2025-10-20,Q4-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Trịnh Mai Bình,358,5,350000,0,1750000,1120000,134000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1191,2025-11-16,Q4-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Phạm Hoàng Trang,337,5,520000,0,2600000,1430000,239000,4.2,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1192,2025-12-14,Q4-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trịnh Đức Nam,72,1,190000,0,190000,91000,13000,4.4,Đã hủy,Phản hồi giao chậm giờ cao điểm
+COOL01-1193,2025-01-14,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Lý Đức Hà,177,4,680000,20000,2700000,1578000,356000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1194,2025-02-15,Q1-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Lê Đức Phúc,201,3,350000,50000,1000000,672000,126000,3.9,Hoàn trả,Khách hài lòng tốc độ phục vụ
+COOL01-1195,2025-03-15,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Dương Bảo Yến,139,4,520000,20000,2060000,1144000,187000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1196,2025-04-18,Q2-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Dương Tuấn Trang,111,2,190000,20000,360000,182000,17000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1197,2025-05-17,Q2-2025,Hải Phòng,Shopee Mall,Dòng Chủ lực Cao cấp,Đỗ Hoàng Thảo,153,3,680000,20000,2020000,1183000,202000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1198,2025-06-27,Q2-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Phạm Minh Tuấn,33,1,350000,0,350000,224000,44000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1199,2025-07-28,Q3-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Phan Hoàng Đạt,145,2,520000,0,1040000,572000,129000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1200,2025-08-11,Q3-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Nguyễn Gia Nam,161,4,190000,0,760000,365000,40000,3.7,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1201,2025-09-22,Q3-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Hoàng Phương Kiệt,118,2,680000,0,1360000,789000,111000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1202,2025-10-15,Q4-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Ngô Văn Hà,75,1,350000,0,350000,224000,19000,4.6,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1203,2025-11-19,Q4-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Trịnh Thanh Huyền,114,4,520000,0,2080000,1144000,221000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1204,2025-12-03,Q4-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Phan Văn An,137,2,190000,0,380000,182000,44000,4.0,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1205,2025-01-16,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Vũ Minh Trang,159,3,680000,0,2040000,1183000,226000,5.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1206,2025-02-16,Q1-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Trần Tuấn Ngân,43,1,350000,50000,300000,224000,24000,3.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1207,2025-03-09,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Phan Hoàng Mai,34,1,520000,0,520000,286000,42000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1208,2025-04-21,Q2-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đỗ Đức Ngân,225,4,190000,0,760000,365000,41000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1209,2025-05-17,Q2-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Lê Tuấn Vy,156,3,680000,0,2040000,1183000,88000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1210,2025-06-22,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Võ Khánh Dũng,60,1,350000,0,350000,224000,45000,4.1,Đã hủy,Phản hồi giao chậm giờ cao điểm
+COOL01-1211,2025-07-02,Q3-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Trần Văn Lan,212,3,520000,20000,1540000,858000,98000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1212,2025-08-16,Q3-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Nguyễn Hoàng Dũng,38,1,190000,20000,170000,91000,9000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1213,2025-09-08,Q3-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Trần Phương Thảo,118,2,680000,0,1360000,789000,178000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1214,2025-10-07,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Phan Hoàng Châu,215,4,350000,0,1400000,896000,177000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1215,2025-11-28,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lý Minh Huyền,41,1,520000,0,520000,286000,31000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1216,2025-12-02,Q4-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Đỗ Mai Long,35,1,190000,50000,140000,91000,15000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1217,2025-01-01,Q1-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Bùi Đức Linh,148,2,680000,0,1360000,789000,130000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1218,2025-02-08,Q1-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Hồ Hải Linh,50,1,350000,50000,300000,224000,33000,4.9,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1219,2025-03-21,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Vũ Bảo Kiệt,31,1,520000,0,520000,286000,68000,4.1,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1220,2025-04-18,Q2-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Đinh Gia Kiệt,30,1,190000,50000,140000,91000,18000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1221,2025-05-17,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Phạm Quốc Tuấn,99,2,680000,0,1360000,789000,166000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1222,2025-06-02,Q2-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Lý Hoàng Chi,38,1,350000,50000,300000,224000,36000,4.1,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+COOL01-1223,2025-07-06,Q3-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Lý Văn Long,290,4,520000,20000,2060000,1144000,220000,3.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1224,2025-08-13,Q3-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Phan Anh Hà,53,1,190000,0,190000,91000,23000,4.8,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1225,2025-09-14,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lý Hải Chi,67,1,680000,0,680000,394000,27000,4.2,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1226,2025-10-24,Q4-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Vũ Hoàng Bình,86,2,350000,0,700000,448000,28000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1227,2025-11-01,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lý Ngọc Mai,119,2,520000,20000,1020000,572000,113000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1228,2025-12-16,Q4-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Lê Bảo Yến,94,2,190000,50000,330000,182000,36000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1229,2025-01-08,Q1-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Phan Ngọc Long,74,1,680000,0,680000,394000,34000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1230,2025-02-23,Q1-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Ngô Phương Thảo,102,2,350000,0,700000,448000,98000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1231,2025-03-05,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Phạm Tuấn Sơn,214,3,520000,0,1560000,858000,150000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1232,2025-04-01,Q2-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Phan Văn Huyền,60,1,190000,50000,140000,91000,7000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1233,2025-05-20,Q2-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Bùi Ngọc An,39,1,680000,0,680000,394000,85000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1234,2025-06-04,Q2-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Đặng Khánh Huyền,134,2,350000,0,700000,448000,75000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1235,2025-07-17,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Võ Văn Kiệt,319,5,520000,0,2600000,1430000,222000,4.0,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+COOL01-1236,2025-08-24,Q3-2025,Cần Thơ,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hoàng Thanh Long,112,2,190000,0,380000,182000,49000,4.2,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1237,2025-09-15,Q3-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Phan Phương Linh,38,1,680000,0,680000,394000,92000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1238,2025-10-27,Q4-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Hồ Mai Dũng,61,2,350000,20000,680000,448000,72000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1239,2025-11-03,Q4-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lý Ngọc Châu,46,1,520000,20000,500000,286000,21000,4.6,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1240,2025-12-05,Q4-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Phạm Anh Châu,54,1,190000,0,190000,91000,9000,5.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1241,2025-01-27,Q1-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Võ Bảo Tùng,78,2,680000,0,1360000,789000,74000,4.5,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1242,2025-02-07,Q1-2025,TP.HCM,Website Chính thức,Dòng Phổ thông Bán chạy,Dương Gia Nam,175,3,350000,0,1050000,672000,124000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1243,2025-03-25,Q1-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Ngô Mai Bình,148,3,520000,0,1560000,858000,65000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1244,2025-04-21,Q2-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Đinh Phương Tuấn,76,2,190000,50000,330000,182000,43000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1245,2025-05-08,Q2-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Hồ Anh Linh,128,2,680000,50000,1310000,789000,82000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1246,2025-06-12,Q2-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Lý Minh Vy,49,1,350000,0,350000,224000,34000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1247,2025-07-25,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Trần Thị Tùng,64,1,520000,0,520000,286000,28000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1248,2025-08-09,Q3-2025,Cần Thơ,TikTok Shop,Nhóm Phụ kiện & Combo,Võ Thu Linh,353,5,190000,0,950000,456000,83000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1249,2025-09-14,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Nguyễn Hải Lan,210,4,680000,50000,2670000,1578000,128000,4.0,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1250,2025-10-05,Q4-2025,Đà Nẵng,Website Chính thức,Dòng Phổ thông Bán chạy,Đặng Mai Hưng,73,1,350000,0,350000,224000,47000,4.8,Đã hủy,Khách hài lòng tốc độ phục vụ
+COOL01-1251,2025-11-12,Q4-2025,Hà Nội,Shopee Mall,Dòng Mới Ra mắt 2025,Đặng Minh Thảo,70,1,520000,20000,500000,286000,49000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1252,2025-12-15,Q4-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Nguyễn Mai Yến,203,3,190000,0,570000,274000,74000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1253,2025-01-25,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Phan Phương Yến,95,2,680000,0,1360000,789000,187000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1254,2025-02-03,Q1-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Phan Thanh Đạt,32,1,350000,0,350000,224000,41000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1255,2025-03-06,Q1-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Võ Gia Hưng,106,3,520000,0,1560000,858000,141000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1256,2025-04-05,Q2-2025,TP.HCM,TikTok Shop,Nhóm Phụ kiện & Combo,Ngô Thu Kiệt,60,1,190000,0,190000,91000,18000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1257,2025-05-17,Q2-2025,Hải Phòng,Website Chính thức,Dòng Chủ lực Cao cấp,Đỗ Văn Mai,41,1,680000,0,680000,394000,91000,4.3,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1258,2025-06-08,Q2-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Đinh Anh Huyền,50,1,350000,0,350000,224000,40000,4.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1259,2025-07-03,Q3-2025,Hải Phòng,TikTok Shop,Dòng Mới Ra mắt 2025,Võ Thu Tuấn,318,5,520000,0,2600000,1430000,119000,3.9,Hoàn trả,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1260,2025-08-17,Q3-2025,Đà Nẵng,Website Chính thức,Nhóm Phụ kiện & Combo,Nguyễn Anh Dũng,58,2,190000,0,380000,182000,16000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1261,2025-09-01,Q3-2025,Hải Phòng,TikTok Shop,Dòng Chủ lực Cao cấp,Phạm Mai Kiệt,118,2,680000,0,1360000,789000,126000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1262,2025-10-25,Q4-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Võ Quốc Quân,124,4,350000,50000,1350000,896000,93000,4.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1263,2025-11-24,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Vũ Mai Châu,133,2,520000,50000,990000,572000,122000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1264,2025-12-20,Q4-2025,Cần Thơ,Website Chính thức,Nhóm Phụ kiện & Combo,Đỗ Gia Lan,43,1,190000,50000,140000,91000,13000,3.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1265,2025-01-02,Q1-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Lê Thanh Dũng,69,1,680000,50000,630000,394000,87000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1266,2025-02-09,Q1-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Nguyễn Minh An,104,2,350000,0,700000,448000,28000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1267,2025-03-09,Q1-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Hồ Bảo Khoa,273,4,520000,20000,2060000,1144000,175000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1268,2025-04-27,Q2-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Đinh Mai Bình,281,4,190000,0,760000,365000,102000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1269,2025-05-10,Q2-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Dương Hoàng Yến,47,1,680000,0,680000,394000,74000,3.7,Hoàn trả,Khách hài lòng tốc độ phục vụ
+COOL01-1270,2025-06-20,Q2-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Lê Khánh Mai,74,1,350000,0,350000,224000,28000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1271,2025-07-05,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hoàng Phương Huyền,67,1,520000,0,520000,286000,45000,4.4,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1272,2025-08-20,Q3-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trần Thanh Linh,144,4,190000,0,760000,365000,37000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1273,2025-09-26,Q3-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Trần Hoàng Long,207,3,680000,0,2040000,1183000,196000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1274,2025-10-24,Q4-2025,Hà Nội,Website Chính thức,Dòng Phổ thông Bán chạy,Đỗ Hải Huyền,149,3,350000,20000,1030000,672000,77000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1275,2025-11-05,Q4-2025,Hà Nội,Website Chính thức,Dòng Mới Ra mắt 2025,Nguyễn Ngọc Vy,61,1,520000,20000,500000,286000,60000,3.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1276,2025-12-14,Q4-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Nguyễn Mai Lan,206,4,190000,0,760000,365000,45000,4.2,Đã hủy,Phản hồi giao chậm giờ cao điểm
+COOL01-1277,2025-01-17,Q1-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Phạm Hoàng Trang,231,4,680000,0,2720000,1578000,131000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1278,2025-02-11,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trần Đức Nam,71,1,350000,0,350000,224000,28000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1279,2025-03-09,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Trần Hải Dũng,121,2,520000,50000,990000,572000,120000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1280,2025-04-18,Q2-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Đinh Minh Long,65,1,190000,0,190000,91000,11000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1281,2025-05-14,Q2-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Hồ Thị Long,75,1,680000,0,680000,394000,75000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1282,2025-06-24,Q2-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Vũ Ngọc Châu,115,2,350000,0,700000,448000,75000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1283,2025-07-01,Q3-2025,Cần Thơ,Website Chính thức,Dòng Mới Ra mắt 2025,Trần Thị Hà,71,1,520000,0,520000,286000,49000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1284,2025-08-07,Q3-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Trần Mai Thảo,35,1,190000,0,190000,91000,14000,4.3,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1285,2025-09-05,Q3-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Bùi Bảo Kiệt,75,2,680000,50000,1310000,789000,153000,4.3,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+COOL01-1286,2025-10-25,Q4-2025,TP.HCM,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Trịnh Ngọc Lan,49,1,350000,0,350000,224000,43000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1287,2025-11-16,Q4-2025,Đà Nẵng,Website Chính thức,Dòng Mới Ra mắt 2025,Lý Văn Giang,190,3,520000,0,1560000,858000,167000,4.0,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1288,2025-12-21,Q4-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Phan Hải Nam,54,1,190000,0,190000,91000,13000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1289,2025-01-18,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Võ Văn Yến,32,1,680000,50000,630000,394000,33000,4.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1290,2025-02-26,Q1-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Phan Thu Trang,114,2,350000,0,700000,448000,79000,4.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1291,2025-03-25,Q1-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Vũ Ngọc Nam,145,5,520000,0,2600000,1430000,311000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1292,2025-04-10,Q2-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Phạm Gia Huyền,136,3,190000,0,570000,274000,57000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1293,2025-05-25,Q2-2025,Hà Nội,Shopee Mall,Dòng Chủ lực Cao cấp,Trần Bảo Thảo,150,3,680000,0,2040000,1183000,175000,3.8,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1294,2025-06-19,Q2-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Bùi Văn Thảo,101,2,350000,0,700000,448000,97000,4.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1295,2025-07-19,Q3-2025,Hải Phòng,Website Chính thức,Dòng Mới Ra mắt 2025,Vũ Anh Châu,121,2,520000,0,1040000,572000,115000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1296,2025-08-25,Q3-2025,Hà Nội,TikTok Shop,Nhóm Phụ kiện & Combo,Lý Phương Dũng,66,1,190000,0,190000,91000,19000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1297,2025-09-27,Q3-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Phạm Tuấn Sơn,137,3,680000,0,2040000,1183000,207000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1298,2025-10-20,Q4-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Đỗ Đức Ngân,30,1,350000,0,350000,224000,21000,3.8,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1299,2025-11-26,Q4-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Hồ Bảo Phúc,51,1,520000,20000,500000,286000,42000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1300,2025-12-04,Q4-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Võ Thu Hưng,35,1,190000,20000,170000,91000,22000,3.7,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1301,2025-01-05,Q1-2025,TP.HCM,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hồ Quốc Tùng,95,2,680000,0,1360000,789000,161000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1302,2025-02-15,Q1-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Phan Quốc Châu,90,2,350000,0,700000,448000,91000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1303,2025-03-19,Q1-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Hồ Văn Quân,114,2,520000,0,1040000,572000,66000,3.9,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1304,2025-04-10,Q2-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Đỗ Thu An,234,4,190000,0,760000,365000,68000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1305,2025-05-22,Q2-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Lê Gia Linh,152,3,680000,50000,1990000,1183000,181000,3.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1306,2025-06-04,Q2-2025,Hà Nội,TikTok Shop,Dòng Phổ thông Bán chạy,Lý Thị Thảo,64,1,350000,50000,300000,224000,37000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1307,2025-07-17,Q3-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Phan Tuấn Nam,192,3,520000,0,1560000,858000,98000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1308,2025-08-22,Q3-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Nguyễn Văn Long,56,1,190000,0,190000,91000,10000,4.2,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1309,2025-09-08,Q3-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Bùi Mai Giang,100,2,680000,0,1360000,789000,138000,4.5,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1310,2025-10-15,Q4-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Ngô Văn Nam,36,1,350000,0,350000,224000,41000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1311,2025-11-21,Q4-2025,Hải Phòng,Shopee Mall,Dòng Mới Ra mắt 2025,Bùi Thanh Yến,81,2,520000,50000,990000,572000,104000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1312,2025-12-20,Q4-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Phan Thu Lan,57,1,190000,20000,170000,91000,19000,4.4,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+COOL01-1313,2025-01-06,Q1-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Phan Đức Hà,61,1,680000,20000,660000,394000,80000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1314,2025-02-15,Q1-2025,Cần Thơ,Website Chính thức,Dòng Phổ thông Bán chạy,Dương Thanh Châu,65,1,350000,0,350000,224000,22000,4.0,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1315,2025-03-06,Q1-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Nguyễn Thu Tùng,65,2,520000,0,1040000,572000,113000,4.7,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1316,2025-04-24,Q2-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Dương Thanh Khoa,118,2,190000,0,380000,182000,44000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1317,2025-05-22,Q2-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Đỗ Anh Yến,35,1,680000,20000,660000,394000,54000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1318,2025-06-18,Q2-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Vũ Minh Châu,29,1,350000,0,350000,224000,36000,4.0,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1319,2025-07-25,Q3-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Trần Hải Ngân,38,1,520000,0,520000,286000,35000,4.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1320,2025-08-17,Q3-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hồ Hoàng Thảo,31,1,190000,0,190000,91000,10000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1321,2025-09-14,Q3-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Hồ Ngọc Quân,43,1,680000,0,680000,394000,43000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1322,2025-10-17,Q4-2025,TP.HCM,Shopee Mall,Dòng Phổ thông Bán chạy,Lê Hải Quân,36,1,350000,0,350000,224000,25000,4.2,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1323,2025-11-27,Q4-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Nguyễn Thị Trang,127,2,520000,0,1040000,572000,103000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1324,2025-12-25,Q4-2025,TP.HCM,Shopee Mall,Nhóm Phụ kiện & Combo,Đặng Anh Vy,59,1,190000,0,190000,91000,15000,4.9,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1325,2025-01-27,Q1-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Hoàng Phương Vy,66,1,680000,0,680000,394000,82000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1326,2025-02-25,Q1-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Phan Hoàng Đạt,131,2,350000,0,700000,448000,78000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1327,2025-03-10,Q1-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Vũ Gia Dũng,86,2,520000,0,1040000,572000,80000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1328,2025-04-07,Q2-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Phan Bảo Giang,128,2,190000,0,380000,182000,25000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1329,2025-05-14,Q2-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Phan Ngọc Tuấn,62,1,680000,0,680000,394000,90000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1330,2025-06-15,Q2-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Vũ Hải Yến,115,2,350000,0,700000,448000,46000,4.3,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1331,2025-07-19,Q3-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Phạm Khánh Trang,145,2,520000,0,1040000,572000,53000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1332,2025-08-06,Q3-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Hoàng Quốc Dũng,65,2,190000,0,380000,182000,34000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1333,2025-09-01,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Ngô Anh Chi,56,1,680000,20000,660000,394000,60000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1334,2025-10-28,Q4-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Trần Gia Dũng,207,3,350000,0,1050000,672000,146000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1335,2025-11-08,Q4-2025,TP.HCM,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Vũ Ngọc Hà,37,1,520000,0,520000,286000,33000,4.9,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1336,2025-12-12,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đỗ Hải Giang,337,5,190000,50000,900000,456000,53000,3.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1337,2025-01-04,Q1-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Dương Quốc An,132,2,680000,0,1360000,789000,153000,4.5,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1338,2025-02-27,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Võ Thanh Khoa,70,1,350000,0,350000,224000,23000,3.7,Đã hủy,Phản hồi giao chậm giờ cao điểm
+COOL01-1339,2025-03-06,Q1-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Lý Anh Linh,120,2,520000,0,1040000,572000,88000,3.7,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1340,2025-04-20,Q2-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Lý Hải Yến,64,1,190000,50000,140000,91000,11000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1341,2025-05-10,Q2-2025,Cần Thơ,Shopee Mall,Dòng Chủ lực Cao cấp,Đỗ Minh Dũng,53,1,680000,0,680000,394000,89000,3.8,Hoàn trả,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1342,2025-06-19,Q2-2025,Hải Phòng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lý Gia Dũng,53,1,350000,0,350000,224000,24000,4.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1343,2025-07-12,Q3-2025,Cần Thơ,Shopee Mall,Dòng Mới Ra mắt 2025,Hồ Hoàng Dũng,178,4,520000,0,2080000,1144000,196000,4.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1344,2025-08-24,Q3-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hoàng Hải Linh,74,1,190000,0,190000,91000,12000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1345,2025-09-25,Q3-2025,Cần Thơ,Website Chính thức,Dòng Chủ lực Cao cấp,Bùi Ngọc Bình,63,1,680000,50000,630000,394000,46000,4.6,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1346,2025-10-12,Q4-2025,Hải Phòng,Website Chính thức,Dòng Phổ thông Bán chạy,Đỗ Tuấn Chi,52,1,350000,0,350000,224000,26000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1347,2025-11-16,Q4-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Hoàng Văn Dũng,89,2,520000,50000,990000,572000,70000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1348,2025-12-20,Q4-2025,Hà Nội,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Đinh Bảo Linh,58,1,190000,50000,140000,91000,8000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1349,2025-01-25,Q1-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Trần Mai An,45,1,680000,0,680000,394000,94000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1350,2025-02-23,Q1-2025,Hải Phòng,TikTok Shop,Dòng Phổ thông Bán chạy,Trịnh Phương Châu,91,3,350000,0,1050000,672000,132000,4.1,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1351,2025-03-23,Q1-2025,TP.HCM,Shopee Mall,Dòng Mới Ra mắt 2025,Phan Đức Long,72,1,520000,0,520000,286000,49000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1352,2025-04-18,Q2-2025,Hà Nội,Website Chính thức,Nhóm Phụ kiện & Combo,Phạm Mai Sơn,84,3,190000,50000,520000,274000,21000,4.8,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1353,2025-05-27,Q2-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Phan Thu Linh,101,2,680000,0,1360000,789000,104000,3.7,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1354,2025-06-12,Q2-2025,Hà Nội,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Võ Hải Mai,68,1,350000,0,350000,224000,15000,4.0,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1355,2025-07-16,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đỗ Anh Châu,45,1,520000,0,520000,286000,49000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1356,2025-08-18,Q3-2025,Đà Nẵng,Shopee Mall,Nhóm Phụ kiện & Combo,Nguyễn Hoàng Thảo,86,2,190000,20000,360000,182000,34000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1357,2025-09-21,Q3-2025,Đà Nẵng,Website Chính thức,Dòng Chủ lực Cao cấp,Ngô Anh Huyền,68,1,680000,0,680000,394000,83000,3.9,Đã hủy,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1358,2025-10-15,Q4-2025,TP.HCM,TikTok Shop,Dòng Phổ thông Bán chạy,Lê Bảo Vy,41,1,350000,0,350000,224000,42000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1359,2025-11-27,Q4-2025,TP.HCM,Website Chính thức,Dòng Mới Ra mắt 2025,Đỗ Hoàng Nam,65,1,520000,0,520000,286000,51000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1360,2025-12-09,Q4-2025,TP.HCM,Website Chính thức,Nhóm Phụ kiện & Combo,Phạm Đức Bình,50,1,190000,0,190000,91000,17000,4.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1361,2025-01-24,Q1-2025,Hà Nội,Website Chính thức,Dòng Chủ lực Cao cấp,Lê Văn Ngân,37,1,680000,0,680000,394000,63000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1362,2025-02-24,Q1-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Hoàng Minh Thảo,59,1,350000,0,350000,224000,27000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1363,2025-03-19,Q1-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Dương Hải Sơn,91,2,520000,0,1040000,572000,62000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1364,2025-04-26,Q2-2025,TP.HCM,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Vũ Gia Trang,196,4,190000,0,760000,365000,106000,4.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1365,2025-05-23,Q2-2025,TP.HCM,TikTok Shop,Dòng Chủ lực Cao cấp,Lê Phương Long,65,1,680000,0,680000,394000,89000,4.1,Hoàn trả,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1366,2025-06-27,Q2-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Đinh Bảo Quân,180,3,350000,0,1050000,672000,70000,3.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1367,2025-07-16,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đỗ Hải Khoa,324,5,520000,0,2600000,1430000,274000,4.5,Đã hủy,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1368,2025-08-15,Q3-2025,Đà Nẵng,TikTok Shop,Nhóm Phụ kiện & Combo,Đỗ Ngọc Phúc,128,3,190000,0,570000,274000,66000,4.5,Hoàn trả,Khách hài lòng tốc độ phục vụ
+COOL01-1369,2025-09-20,Q3-2025,Hải Phòng,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Lý Đức Ngân,165,3,680000,20000,2020000,1183000,82000,4.6,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1370,2025-10-01,Q4-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Hoàng Ngọc Long,175,5,350000,20000,1730000,1120000,102000,4.7,Hoàn trả,Khách hài lòng tốc độ phục vụ
+COOL01-1371,2025-11-17,Q4-2025,Hà Nội,TikTok Shop,Dòng Mới Ra mắt 2025,Phan Tuấn Yến,225,4,520000,0,2080000,1144000,199000,4.1,Đã hủy,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1372,2025-12-11,Q4-2025,Hải Phòng,Shopee Mall,Nhóm Phụ kiện & Combo,Lý Mai Lan,130,2,190000,0,380000,182000,23000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1373,2025-01-19,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Chủ lực Cao cấp,Trịnh Quốc Chi,73,2,680000,50000,1310000,789000,97000,3.8,Hoàn trả,Phản hồi giao chậm giờ cao điểm
+COOL01-1374,2025-02-01,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Phổ thông Bán chạy,Hồ Gia Bình,37,1,350000,0,350000,224000,20000,4.1,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1375,2025-03-14,Q1-2025,Đà Nẵng,TikTok Shop,Dòng Mới Ra mắt 2025,Phạm Mai Khoa,28,1,520000,0,520000,286000,65000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1376,2025-04-17,Q2-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Trần Phương Vy,54,1,190000,50000,140000,91000,15000,4.4,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1377,2025-05-26,Q2-2025,Cần Thơ,TikTok Shop,Dòng Chủ lực Cao cấp,Trịnh Thị Tùng,47,1,680000,0,680000,394000,47000,4.7,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1378,2025-06-25,Q2-2025,Đà Nẵng,Shopee Mall,Dòng Phổ thông Bán chạy,Phạm Minh Huyền,121,2,350000,0,700000,448000,47000,4.3,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1379,2025-07-07,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Nguyễn Đức Hưng,126,2,520000,50000,990000,572000,124000,4.3,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1380,2025-08-24,Q3-2025,Hà Nội,Shopee Mall,Nhóm Phụ kiện & Combo,Lý Minh Mai,158,3,190000,50000,520000,274000,49000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1381,2025-09-01,Q3-2025,Hà Nội,TikTok Shop,Dòng Chủ lực Cao cấp,Trần Hoàng Hưng,293,4,680000,20000,2700000,1578000,350000,3.6,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1382,2025-10-15,Q4-2025,Hải Phòng,Shopee Mall,Dòng Phổ thông Bán chạy,Hoàng Thị Khoa,28,1,350000,0,350000,224000,44000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1383,2025-11-26,Q4-2025,TP.HCM,TikTok Shop,Dòng Mới Ra mắt 2025,Phạm Đức Tuấn,54,1,520000,0,520000,286000,30000,4.8,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1384,2025-12-27,Q4-2025,Cần Thơ,Shopee Mall,Nhóm Phụ kiện & Combo,Nguyễn Gia Hà,97,2,190000,0,380000,182000,18000,4.9,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1385,2025-01-08,Q1-2025,Đà Nẵng,Shopee Mall,Dòng Chủ lực Cao cấp,Đặng Anh Sơn,130,2,680000,0,1360000,789000,169000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1386,2025-02-14,Q1-2025,Cần Thơ,TikTok Shop,Dòng Phổ thông Bán chạy,Hồ Mai An,59,1,350000,0,350000,224000,26000,4.4,Hoàn trả,Khách hài lòng tốc độ phục vụ
+COOL01-1387,2025-03-16,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Phạm Tuấn Nam,37,1,520000,0,520000,286000,27000,4.5,Hoàn thành,Yêu cầu tư vấn đổi kích cỡ/quy cách
+COOL01-1388,2025-04-06,Q2-2025,Hải Phòng,Website Chính thức,Nhóm Phụ kiện & Combo,Trần Hoàng Châu,241,4,190000,0,760000,365000,97000,5.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1389,2025-05-08,Q2-2025,Cần Thơ,Cửa hàng Flagship,Dòng Chủ lực Cao cấp,Đặng Thị Trang,62,1,680000,0,680000,394000,78000,3.9,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1390,2025-06-21,Q2-2025,Cần Thơ,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Lý Tuấn Kiệt,127,2,350000,20000,680000,448000,38000,4.4,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1391,2025-07-26,Q3-2025,Hà Nội,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Ngô Bảo Hà,132,2,520000,0,1040000,572000,143000,4.8,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1392,2025-08-14,Q3-2025,Hải Phòng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Bùi Gia Kiệt,148,2,190000,0,380000,182000,25000,4.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1393,2025-09-07,Q3-2025,TP.HCM,Website Chính thức,Dòng Chủ lực Cao cấp,Bùi Hoàng Tuấn,138,3,680000,0,2040000,1183000,214000,4.6,Hoàn thành,Đặt mua lặp lại qua chương trình ưu đãi
+COOL01-1394,2025-10-06,Q4-2025,Cần Thơ,Shopee Mall,Dòng Phổ thông Bán chạy,Nguyễn Mai Trang,60,1,350000,20000,330000,224000,26000,4.1,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1395,2025-11-23,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Đinh Minh Hà,263,4,520000,50000,2030000,1144000,261000,3.9,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi
+COOL01-1396,2025-12-08,Q4-2025,Đà Nẵng,Cửa hàng Flagship,Nhóm Phụ kiện & Combo,Hồ Văn Vy,37,1,190000,20000,170000,91000,22000,3.9,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1397,2025-01-24,Q1-2025,TP.HCM,Shopee Mall,Dòng Chủ lực Cao cấp,Hồ Thanh Châu,100,2,680000,0,1360000,789000,119000,5.0,Hoàn thành,Phản hồi giao chậm giờ cao điểm
+COOL01-1398,2025-02-07,Q1-2025,Đà Nẵng,Cửa hàng Flagship,Dòng Phổ thông Bán chạy,Vũ Đức Linh,172,3,350000,20000,1030000,672000,97000,4.0,Hoàn thành,Khách hài lòng tốc độ phục vụ
+COOL01-1399,2025-03-04,Q1-2025,Cần Thơ,Cửa hàng Flagship,Dòng Mới Ra mắt 2025,Bùi Mai Thảo,107,2,520000,0,1040000,572000,132000,3.9,Đã hủy,Phản hồi giao chậm giờ cao điểm
+COOL01-1400,2025-04-08,Q2-2025,Hải Phòng,TikTok Shop,Nhóm Phụ kiện & Combo,Võ Hải Tùng,97,2,190000,0,380000,182000,29000,4.4,Hoàn thành,Cần kiểm tra đồng bộ mã khuyến mãi

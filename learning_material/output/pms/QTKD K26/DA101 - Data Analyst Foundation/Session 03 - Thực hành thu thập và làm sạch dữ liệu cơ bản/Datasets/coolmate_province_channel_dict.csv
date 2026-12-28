@@ -1,0 +1,17 @@
+﻿Dict_Code,Field_Type,Raw_Value,Standard_Value,Region_Group,Standard_Shipping_Fee_VND,Active_Flag,Mapping_Note
+PRV-01,Province,HCM,TP.HCM,Miền Nam,20000,Yes,Mã viết tắt cần chuẩn hóa về TP.HCM
+PRV-02,Province,SG,TP.HCM,Miền Nam,20000,Yes,Mã cũ Sài Gòn cần chuẩn hóa về TP.HCM
+PRV-03,Province,TP.HCM,TP.HCM,Miền Nam,20000,Yes,Giá trị chuẩn
+PRV-04,Province,HN,Hà Nội,Miền Bắc,20000,Yes,Mã viết tắt cần chuẩn hóa về Hà Nội
+PRV-05,Province,Hà Nội,Hà Nội,Miền Bắc,20000,Yes,Giá trị chuẩn
+PRV-06,Province,DN,Đà Nẵng,Miền Trung,25000,Yes,Mã viết tắt cần chuẩn hóa về Đà Nẵng
+PRV-07,Province,Đà Nẵng,Đà Nẵng,Miền Trung,25000,Yes,Giá trị chuẩn
+PRV-08,Province,HP,Hải Phòng,Miền Bắc,25000,Yes,Mã viết tắt cần chuẩn hóa về Hải Phòng
+PRV-09,Province,BD,Bình Dương,Miền Nam,25000,Yes,Mã viết tắt cần chuẩn hóa về Bình Dương
+PRV-10,Province,Bình Dương,Bình Dương,Miền Nam,25000,Yes,Giá trị chuẩn
+CHN-01,Sales_Channel,Shopee,Shopee Mall,Sàn TMĐT,20000,Yes,Gộp về kênh chính thức Shopee Mall
+CHN-02,Sales_Channel,Shopee Mall,Shopee Mall,Sàn TMĐT,20000,Yes,Giá trị chuẩn
+CHN-03,Sales_Channel,TikTok,TikTok Shop,Social Commerce,20000,Yes,Gộp về kênh chính thức TikTok Shop
+CHN-04,Sales_Channel,TikTok Shop,TikTok Shop,Social Commerce,20000,Yes,Giá trị chuẩn
+CHN-05,Sales_Channel,Website,Coolmate.me,D2C Website,0,Yes,Gộp về website chính thức Coolmate.me
+CHN-06,Sales_Channel,Coolmate.me,Coolmate.me,D2C Website,0,Yes,Giá trị chuẩn

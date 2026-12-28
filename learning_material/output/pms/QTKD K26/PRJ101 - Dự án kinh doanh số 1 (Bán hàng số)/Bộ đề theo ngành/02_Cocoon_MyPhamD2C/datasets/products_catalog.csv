@@ -1,0 +1,49 @@
+﻿product_id,product_name,category,spec_or_segment_note,list_price_vnd,unit_cost_vnd,active_from
+CC_SKU_001,Nước Tẩy Trang Bí Đao 500ml - Mẫu 1,Làm sạch da dầu mụn,45 ngày,295000,108000,2024-01-01
+CC_SKU_002,Gel Rửa Mặt Bí Đao 310ml - Mẫu 1,Làm sạch da dầu mụn,50 ngày,295000,105000,2024-01-01
+CC_SKU_003,Cà Phê Đắk Lắk Làm Sạch Da Chết Cơ Thể 200ml - Mẫu 1,Chăm sóc cơ thể,45 ngày,125000,46000,2024-01-01
+CC_SKU_004,Nước Dưỡng Tóc Tinh Dầu Bưởi 140ml - Mẫu 1,Chăm sóc tóc,35 ngày,165000,58000,2024-01-01
+CC_SKU_005,Tinh Chất Nghệ Hưng Yên C22 (Công thức v2) - Mẫu 1,Tinh chất sáng da,40 ngày,465000,175000,2025-02-15
+CC_SKU_006,Serum Phục Hồi Bí Đao B5 (Công thức v2) - Mẫu 1,Tinh chất phục hồi,40 ngày,395000,148000,2025-02-15
+CC_SKU_007,Sữa Chống Nắng Bí Đao Quang Phổ Rộng 50ml - Mẫu 1,Chống nắng,35 ngày,395000,,2024-01-01
+CC_SKU_008,Bơ Dưỡng Thể Cà Phê Đắk Lắk 200ml - Mẫu 1,Chăm sóc cơ thể,50 ngày,215000,79000,2024-01-01
+CC_SKU_009,Nước Tẩy Trang Bí Đao 500ml - Mẫu 2,Làm sạch da dầu mụn,45 ngày,295000,108000,2024-01-01
+CC_SKU_010,Gel Rửa Mặt Bí Đao 310ml - Mẫu 2,Làm sạch da dầu mụn,50 ngày,295000,105000,2024-01-01
+CC_SKU_011,Cà Phê Đắk Lắk Làm Sạch Da Chết Cơ Thể 200ml - Mẫu 2,Chăm sóc cơ thể,45 ngày,125000,46000,2024-01-01
+CC_SKU_012,Nước Dưỡng Tóc Tinh Dầu Bưởi 140ml - Mẫu 2,Chăm sóc tóc,35 ngày,165000,58000,2024-01-01
+CC_SKU_013,Tinh Chất Nghệ Hưng Yên C22 (Công thức v2) - Mẫu 2,Tinh chất sáng da,40 ngày,465000,175000,2025-02-15
+CC_SKU_014,Serum Phục Hồi Bí Đao B5 (Công thức v2) - Mẫu 2,Tinh chất phục hồi,40 ngày,395000,148000,2025-02-15
+CC_SKU_015,Sữa Chống Nắng Bí Đao Quang Phổ Rộng 50ml - Mẫu 2,Chống nắng,35 ngày,395000,,2024-01-01
+CC_SKU_016,Bơ Dưỡng Thể Cà Phê Đắk Lắk 200ml - Mẫu 2,Chăm sóc cơ thể,50 ngày,215000,79000,2024-01-01
+CC_SKU_017,Nước Tẩy Trang Bí Đao 500ml - Mẫu 3,Làm sạch da dầu mụn,45 ngày,295000,108000,2024-01-01
+CC_SKU_018,Gel Rửa Mặt Bí Đao 310ml - Mẫu 3,Làm sạch da dầu mụn,50 ngày,295000,105000,2024-01-01
+CC_SKU_019,Cà Phê Đắk Lắk Làm Sạch Da Chết Cơ Thể 200ml - Mẫu 3,Chăm sóc cơ thể,45 ngày,125000,46000,2024-01-01
+CC_SKU_020,Nước Dưỡng Tóc Tinh Dầu Bưởi 140ml - Mẫu 3,Chăm sóc tóc,35 ngày,165000,58000,2024-01-01
+CC_SKU_021,Tinh Chất Nghệ Hưng Yên C22 (Công thức v2) - Mẫu 3,Tinh chất sáng da,40 ngày,465000,175000,2025-02-15
+CC_SKU_022,Serum Phục Hồi Bí Đao B5 (Công thức v2) - Mẫu 3,Tinh chất phục hồi,40 ngày,395000,148000,2025-02-15
+CC_SKU_023,Sữa Chống Nắng Bí Đao Quang Phổ Rộng 50ml - Mẫu 3,Chống nắng,35 ngày,395000,152000,2024-01-01
+CC_SKU_024,Bơ Dưỡng Thể Cà Phê Đắk Lắk 200ml - Mẫu 3,Chăm sóc cơ thể,50 ngày,215000,79000,2024-01-01
+CC_SKU_025,Nước Tẩy Trang Bí Đao 500ml - Mẫu 4,Làm sạch da dầu mụn,45 ngày,295000,108000,2024-01-01
+CC_SKU_026,Gel Rửa Mặt Bí Đao 310ml - Mẫu 4,Làm sạch da dầu mụn,50 ngày,295000,105000,2024-01-01
+CC_SKU_027,Cà Phê Đắk Lắk Làm Sạch Da Chết Cơ Thể 200ml - Mẫu 4,Chăm sóc cơ thể,45 ngày,125000,46000,2024-01-01
+CC_SKU_028,Nước Dưỡng Tóc Tinh Dầu Bưởi 140ml - Mẫu 4,Chăm sóc tóc,35 ngày,165000,58000,2024-01-01
+CC_SKU_029,Tinh Chất Nghệ Hưng Yên C22 (Công thức v2) - Mẫu 4,Tinh chất sáng da,40 ngày,465000,175000,2025-02-15
+CC_SKU_030,Serum Phục Hồi Bí Đao B5 (Công thức v2) - Mẫu 4,Tinh chất phục hồi,40 ngày,395000,148000,2025-02-15
+CC_SKU_031,Sữa Chống Nắng Bí Đao Quang Phổ Rộng 50ml - Mẫu 4,Chống nắng,35 ngày,395000,152000,2024-01-01
+CC_SKU_032,Bơ Dưỡng Thể Cà Phê Đắk Lắk 200ml - Mẫu 4,Chăm sóc cơ thể,50 ngày,215000,79000,2024-01-01
+CC_SKU_033,Nước Tẩy Trang Bí Đao 500ml - Mẫu 5,Làm sạch da dầu mụn,45 ngày,295000,108000,2024-01-01
+CC_SKU_034,Gel Rửa Mặt Bí Đao 310ml - Mẫu 5,Làm sạch da dầu mụn,50 ngày,295000,105000,2024-01-01
+CC_SKU_035,Cà Phê Đắk Lắk Làm Sạch Da Chết Cơ Thể 200ml - Mẫu 5,Chăm sóc cơ thể,45 ngày,125000,46000,2024-01-01
+CC_SKU_036,Nước Dưỡng Tóc Tinh Dầu Bưởi 140ml - Mẫu 5,Chăm sóc tóc,35 ngày,165000,58000,2024-01-01
+CC_SKU_037,Tinh Chất Nghệ Hưng Yên C22 (Công thức v2) - Mẫu 5,Tinh chất sáng da,40 ngày,465000,175000,2025-02-15
+CC_SKU_038,Serum Phục Hồi Bí Đao B5 (Công thức v2) - Mẫu 5,Tinh chất phục hồi,40 ngày,395000,148000,2025-02-15
+CC_SKU_039,Sữa Chống Nắng Bí Đao Quang Phổ Rộng 50ml - Mẫu 5,Chống nắng,35 ngày,395000,152000,2024-01-01
+CC_SKU_040,Bơ Dưỡng Thể Cà Phê Đắk Lắk 200ml - Mẫu 5,Chăm sóc cơ thể,50 ngày,215000,79000,2024-01-01
+CC_SKU_041,Nước Tẩy Trang Bí Đao 500ml - Mẫu 6,Làm sạch da dầu mụn,45 ngày,295000,108000,2024-01-01
+CC_SKU_042,Gel Rửa Mặt Bí Đao 310ml - Mẫu 6,Làm sạch da dầu mụn,50 ngày,295000,105000,2024-01-01
+CC_SKU_043,Cà Phê Đắk Lắk Làm Sạch Da Chết Cơ Thể 200ml - Mẫu 6,Chăm sóc cơ thể,45 ngày,125000,46000,2024-01-01
+CC_SKU_044,Nước Dưỡng Tóc Tinh Dầu Bưởi 140ml - Mẫu 6,Chăm sóc tóc,35 ngày,165000,58000,2024-01-01
+CC_SKU_045,Tinh Chất Nghệ Hưng Yên C22 (Công thức v2) - Mẫu 6,Tinh chất sáng da,40 ngày,465000,175000,2025-02-15
+CC_SKU_046,Serum Phục Hồi Bí Đao B5 (Công thức v2) - Mẫu 6,Tinh chất phục hồi,40 ngày,395000,148000,2025-02-15
+CC_SKU_047,Sữa Chống Nắng Bí Đao Quang Phổ Rộng 50ml - Mẫu 6,Chống nắng,35 ngày,395000,152000,2024-01-01
+CC_SKU_048,Bơ Dưỡng Thể Cà Phê Đắk Lắk 200ml - Mẫu 6,Chăm sóc cơ thể,50 ngày,215000,79000,2024-01-01

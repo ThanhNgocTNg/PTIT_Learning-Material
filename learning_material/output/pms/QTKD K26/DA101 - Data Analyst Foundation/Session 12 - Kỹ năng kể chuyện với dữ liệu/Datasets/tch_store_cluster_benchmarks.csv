@@ -1,0 +1,11 @@
+﻿Benchmark_ID,City,Store_Cluster,Max_Wait_Time_Min,Target_CSAT_5,Target_Retention_Pct,Max_Churn_Pct,Benchmark_Note
+TCH-BM-01,TP.HCM,Bình Thạnh - Đại học,4.0,4.4,82.0,18.0,Chuẩn SLA vận hành & giữ chân hội viên TCH 2025
+TCH-BM-02,Hà Nội,Cầu Giấy - Văn phòng,4.0,4.4,82.0,18.0,Chuẩn SLA vận hành & giữ chân hội viên TCH 2025
+TCH-BM-03,Hà Nội,Hoàn Kiếm - Trung tâm,4.0,4.4,82.0,18.0,Chuẩn SLA vận hành & giữ chân hội viên TCH 2025
+TCH-BM-04,Đà Nẵng,Hải Châu - Trung tâm,4.0,4.4,82.0,18.0,Chuẩn SLA vận hành & giữ chân hội viên TCH 2025
+TCH-BM-05,TP.HCM,Quận 1 - Văn phòng,4.0,4.4,82.0,18.0,Chuẩn SLA vận hành & giữ chân hội viên TCH 2025
+TCH-BM-06,TP.HCM,Quận 3 - Văn phòng,4.0,4.4,82.0,18.0,Chuẩn SLA vận hành & giữ chân hội viên TCH 2025
+TCH-BM-07,TP.HCM,Quận 7 - Khu dân cư,4.0,4.4,82.0,18.0,Chuẩn SLA vận hành & giữ chân hội viên TCH 2025
+TCH-BM-08,Đà Nẵng,Sơn Trà - Du lịch,4.0,4.4,82.0,18.0,Chuẩn SLA vận hành & giữ chân hội viên TCH 2025
+TCH-BM-09,TP.HCM,Thủ Đức - Khu công nghệ,4.0,4.4,82.0,18.0,Chuẩn SLA vận hành & giữ chân hội viên TCH 2025
+TCH-BM-10,Hà Nội,Đống Đa - Đại học,4.0,4.4,82.0,18.0,Chuẩn SLA vận hành & giữ chân hội viên TCH 2025

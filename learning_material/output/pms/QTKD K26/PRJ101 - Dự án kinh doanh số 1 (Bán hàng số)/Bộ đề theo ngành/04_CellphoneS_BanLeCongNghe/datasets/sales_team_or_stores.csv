@@ -1,0 +1,25 @@
+﻿rep_or_unit_id,unit_or_rep_name,city,region,shift_group,tenure_months,sales_approach_note
+UNIT_04_01,Đội/Điểm bán CellphoneS #01 (Phạm Quốc Hiếu),TP. Hồ Chí Minh,Miền Nam,Ca hành chính (08h-18h),12,Kịch bản SPIN & Upsell chuẩn
+UNIT_04_02,Đội/Điểm bán CellphoneS #02 (Trần Thị Thảo),Hà Nội,Miền Bắc,Ca hành chính (08h-18h),32,Kịch bản SPIN & Upsell chuẩn
+UNIT_04_03,Đội/Điểm bán CellphoneS #03 (Đỗ Ngọc Hải),Đà Nẵng,Miền Trung,Ca hành chính (08h-18h),2,Điểm bán quá tải / Thiếu gợi ý bán kèm
+UNIT_04_04,Đội/Điểm bán CellphoneS #04 (Lê Bảo Nhung),Hải Phòng,Miền Bắc,Ca tối (18h-23h),10,Kịch bản SPIN & Upsell chuẩn
+UNIT_04_05,Đội/Điểm bán CellphoneS #05 (Phạm Minh Trung),Cần Thơ,Miền Nam,Ca hành chính (08h-18h),12,Kịch bản SPIN & Upsell chuẩn
+UNIT_04_06,Đội/Điểm bán CellphoneS #06 (Ngô Ngọc Ngân),Bình Dương,Miền Nam,Ca hành chính (08h-18h),5,Điểm bán quá tải / Thiếu gợi ý bán kèm
+UNIT_04_07,Đội/Điểm bán CellphoneS #07 (Nguyễn Khánh Uyên),TP. Hồ Chí Minh,Miền Nam,Ca hành chính (08h-18h),35,Kịch bản SPIN & Upsell chuẩn
+UNIT_04_08,Đội/Điểm bán CellphoneS #08 (Ngô Minh Yến),Hà Nội,Miền Bắc,Ca tối (18h-23h),25,Kịch bản SPIN & Upsell chuẩn
+UNIT_04_09,Đội/Điểm bán CellphoneS #09 (Ngô Đức Hương),Đà Nẵng,Miền Trung,Ca hành chính (08h-18h),3,Điểm bán quá tải / Thiếu gợi ý bán kèm
+UNIT_04_10,Đội/Điểm bán CellphoneS #10 (Bùi Phương Việt),Hải Phòng,Miền Bắc,Ca hành chính (08h-18h),15,Kịch bản SPIN & Upsell chuẩn
+UNIT_04_11,Đội/Điểm bán CellphoneS #11 (Trần Tuấn Long),Cần Thơ,Miền Nam,Ca hành chính (08h-18h),26,Điểm bán quá tải / Thiếu gợi ý bán kèm
+UNIT_04_12,Đội/Điểm bán CellphoneS #12 (Lê Ngọc Hiếu),Bình Dương,Miền Nam,Ca tối (18h-23h),5,Chưa tuân thủ SPIN / Tư vấn rập khuôn
+UNIT_04_13,Đội/Điểm bán CellphoneS #13 (Lý Minh Dũng),TP. Hồ Chí Minh,Miền Nam,Ca hành chính (08h-18h),22,Kịch bản SPIN & Upsell chuẩn
+UNIT_04_14,Đội/Điểm bán CellphoneS #14 (Hoàng Hải Uyên),Hà Nội,Miền Bắc,Ca hành chính (08h-18h),20,Kịch bản SPIN & Upsell chuẩn
+UNIT_04_15,Đội/Điểm bán CellphoneS #15 (Ngô Hải Nhung),Đà Nẵng,Miền Trung,Ca hành chính (08h-18h),2,Chưa tuân thủ SPIN / Tư vấn rập khuôn
+UNIT_04_16,Đội/Điểm bán CellphoneS #16 (Huỳnh Tuấn Hiếu),Hải Phòng,Miền Bắc,Ca tối (18h-23h),21,Kịch bản SPIN & Upsell chuẩn
+UNIT_04_17,Đội/Điểm bán CellphoneS #17 (Huỳnh Thị Long),Cần Thơ,Miền Nam,Ca hành chính (08h-18h),16,Kịch bản SPIN & Upsell chuẩn
+UNIT_04_18,Đội/Điểm bán CellphoneS #18 (Phan Thị Khoa),Bình Dương,Miền Nam,Ca hành chính (08h-18h),5,Chưa tuân thủ SPIN / Tư vấn rập khuôn
+UNIT_04_19,Đội/Điểm bán CellphoneS #19 (Hồ Thu Việt),TP. Hồ Chí Minh,Miền Nam,Ca hành chính (08h-18h),22,Kịch bản SPIN & Upsell chuẩn
+UNIT_04_20,Đội/Điểm bán CellphoneS #20 (Nguyễn Ngọc Trang),Hà Nội,Miền Bắc,Ca tối (18h-23h),28,Kịch bản SPIN & Upsell chuẩn
+UNIT_04_21,Đội/Điểm bán CellphoneS #21 (Huỳnh Gia Hiếu),Đà Nẵng,Miền Trung,Ca hành chính (08h-18h),5,Chưa tuân thủ SPIN / Tư vấn rập khuôn
+UNIT_04_22,Đội/Điểm bán CellphoneS #22 (Phan Thu Uyên),Hải Phòng,Miền Bắc,Ca hành chính (08h-18h),33,Kịch bản SPIN & Upsell chuẩn
+UNIT_04_23,Đội/Điểm bán CellphoneS #23 (Bùi Bảo Trang),Cần Thơ,Miền Nam,Ca hành chính (08h-18h),9,Kịch bản SPIN & Upsell chuẩn
+UNIT_04_24,Đội/Điểm bán CellphoneS #24 (Hoàng Bảo Nhung),Bình Dương,Miền Nam,Ca tối (18h-23h),3,Chưa tuân thủ SPIN / Tư vấn rập khuôn

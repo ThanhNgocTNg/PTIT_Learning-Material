@@ -1,0 +1,49 @@
+﻿product_id,product_name,category,spec_or_segment_note,list_price_vnd,unit_cost_vnd,active_from
+HL_ITEM_001,Phin Sữa Đá - Mẫu 1,Cà phê truyền thống,Giá vốn thấp 24%,39000,9500,2024-01-01
+HL_ITEM_002,Bạc Xỉu Đá - Mẫu 1,Cà phê truyền thống,Giá vốn thấp 25%,39000,9800,2024-01-01
+HL_ITEM_003,Trà Sen Vàng - Mẫu 1,Trà đặc trưng,Giá vốn chuẩn 28%,55000,15400,2024-01-01
+HL_ITEM_004,Trà Thạch Đào - Mẫu 1,Trà trái cây,Giá vốn chuẩn 29%,55000,15900,2024-01-01
+HL_ITEM_005,Freeze Trà Xanh - Mẫu 1,Đá xay,Giá vốn chuẩn 30%,65000,19500,2024-01-01
+HL_ITEM_006,Bánh Mì Que Pate Nóng - Mẫu 1,Bánh mặn ăn kèm,Giá vốn 38%,25000,9500,2024-01-01
+HL_ITEM_007,Bánh Tiramisu Cà Phê - Mẫu 1,Bánh ngọt tráng miệng,Giá vốn cao 46%,39000,,2024-01-01
+HL_ITEM_008,Bánh Mousse Đào - Mẫu 1,Bánh ngọt tráng miệng,Giá vốn cao 47%,39000,18400,2024-01-01
+HL_ITEM_009,Phin Sữa Đá - Mẫu 2,Cà phê truyền thống,Giá vốn thấp 24%,39000,9500,2024-01-01
+HL_ITEM_010,Bạc Xỉu Đá - Mẫu 2,Cà phê truyền thống,Giá vốn thấp 25%,39000,9800,2024-01-01
+HL_ITEM_011,Trà Sen Vàng - Mẫu 2,Trà đặc trưng,Giá vốn chuẩn 28%,55000,15400,2024-01-01
+HL_ITEM_012,Trà Thạch Đào - Mẫu 2,Trà trái cây,Giá vốn chuẩn 29%,55000,15900,2024-01-01
+HL_ITEM_013,Freeze Trà Xanh - Mẫu 2,Đá xay,Giá vốn chuẩn 30%,65000,19500,2024-01-01
+HL_ITEM_014,Bánh Mì Que Pate Nóng - Mẫu 2,Bánh mặn ăn kèm,Giá vốn 38%,25000,9500,2024-01-01
+HL_ITEM_015,Bánh Tiramisu Cà Phê - Mẫu 2,Bánh ngọt tráng miệng,Giá vốn cao 46%,39000,,2024-01-01
+HL_ITEM_016,Bánh Mousse Đào - Mẫu 2,Bánh ngọt tráng miệng,Giá vốn cao 47%,39000,18400,2024-01-01
+HL_ITEM_017,Phin Sữa Đá - Mẫu 3,Cà phê truyền thống,Giá vốn thấp 24%,39000,9500,2024-01-01
+HL_ITEM_018,Bạc Xỉu Đá - Mẫu 3,Cà phê truyền thống,Giá vốn thấp 25%,39000,9800,2024-01-01
+HL_ITEM_019,Trà Sen Vàng - Mẫu 3,Trà đặc trưng,Giá vốn chuẩn 28%,55000,15400,2024-01-01
+HL_ITEM_020,Trà Thạch Đào - Mẫu 3,Trà trái cây,Giá vốn chuẩn 29%,55000,15900,2024-01-01
+HL_ITEM_021,Freeze Trà Xanh - Mẫu 3,Đá xay,Giá vốn chuẩn 30%,65000,19500,2024-01-01
+HL_ITEM_022,Bánh Mì Que Pate Nóng - Mẫu 3,Bánh mặn ăn kèm,Giá vốn 38%,25000,9500,2024-01-01
+HL_ITEM_023,Bánh Tiramisu Cà Phê - Mẫu 3,Bánh ngọt tráng miệng,Giá vốn cao 46%,39000,18000,2024-01-01
+HL_ITEM_024,Bánh Mousse Đào - Mẫu 3,Bánh ngọt tráng miệng,Giá vốn cao 47%,39000,18400,2024-01-01
+HL_ITEM_025,Phin Sữa Đá - Mẫu 4,Cà phê truyền thống,Giá vốn thấp 24%,39000,9500,2024-01-01
+HL_ITEM_026,Bạc Xỉu Đá - Mẫu 4,Cà phê truyền thống,Giá vốn thấp 25%,39000,9800,2024-01-01
+HL_ITEM_027,Trà Sen Vàng - Mẫu 4,Trà đặc trưng,Giá vốn chuẩn 28%,55000,15400,2024-01-01
+HL_ITEM_028,Trà Thạch Đào - Mẫu 4,Trà trái cây,Giá vốn chuẩn 29%,55000,15900,2024-01-01
+HL_ITEM_029,Freeze Trà Xanh - Mẫu 4,Đá xay,Giá vốn chuẩn 30%,65000,19500,2024-01-01
+HL_ITEM_030,Bánh Mì Que Pate Nóng - Mẫu 4,Bánh mặn ăn kèm,Giá vốn 38%,25000,9500,2024-01-01
+HL_ITEM_031,Bánh Tiramisu Cà Phê - Mẫu 4,Bánh ngọt tráng miệng,Giá vốn cao 46%,39000,18000,2024-01-01
+HL_ITEM_032,Bánh Mousse Đào - Mẫu 4,Bánh ngọt tráng miệng,Giá vốn cao 47%,39000,18400,2024-01-01
+HL_ITEM_033,Phin Sữa Đá - Mẫu 5,Cà phê truyền thống,Giá vốn thấp 24%,39000,9500,2024-01-01
+HL_ITEM_034,Bạc Xỉu Đá - Mẫu 5,Cà phê truyền thống,Giá vốn thấp 25%,39000,9800,2024-01-01
+HL_ITEM_035,Trà Sen Vàng - Mẫu 5,Trà đặc trưng,Giá vốn chuẩn 28%,55000,15400,2024-01-01
+HL_ITEM_036,Trà Thạch Đào - Mẫu 5,Trà trái cây,Giá vốn chuẩn 29%,55000,15900,2024-01-01
+HL_ITEM_037,Freeze Trà Xanh - Mẫu 5,Đá xay,Giá vốn chuẩn 30%,65000,19500,2024-01-01
+HL_ITEM_038,Bánh Mì Que Pate Nóng - Mẫu 5,Bánh mặn ăn kèm,Giá vốn 38%,25000,9500,2024-01-01
+HL_ITEM_039,Bánh Tiramisu Cà Phê - Mẫu 5,Bánh ngọt tráng miệng,Giá vốn cao 46%,39000,18000,2024-01-01
+HL_ITEM_040,Bánh Mousse Đào - Mẫu 5,Bánh ngọt tráng miệng,Giá vốn cao 47%,39000,18400,2024-01-01
+HL_ITEM_041,Phin Sữa Đá - Mẫu 6,Cà phê truyền thống,Giá vốn thấp 24%,39000,9500,2024-01-01
+HL_ITEM_042,Bạc Xỉu Đá - Mẫu 6,Cà phê truyền thống,Giá vốn thấp 25%,39000,9800,2024-01-01
+HL_ITEM_043,Trà Sen Vàng - Mẫu 6,Trà đặc trưng,Giá vốn chuẩn 28%,55000,15400,2024-01-01
+HL_ITEM_044,Trà Thạch Đào - Mẫu 6,Trà trái cây,Giá vốn chuẩn 29%,55000,15900,2024-01-01
+HL_ITEM_045,Freeze Trà Xanh - Mẫu 6,Đá xay,Giá vốn chuẩn 30%,65000,19500,2024-01-01
+HL_ITEM_046,Bánh Mì Que Pate Nóng - Mẫu 6,Bánh mặn ăn kèm,Giá vốn 38%,25000,9500,2024-01-01
+HL_ITEM_047,Bánh Tiramisu Cà Phê - Mẫu 6,Bánh ngọt tráng miệng,Giá vốn cao 46%,39000,18000,2024-01-01
+HL_ITEM_048,Bánh Mousse Đào - Mẫu 6,Bánh ngọt tráng miệng,Giá vốn cao 47%,39000,18400,2024-01-01

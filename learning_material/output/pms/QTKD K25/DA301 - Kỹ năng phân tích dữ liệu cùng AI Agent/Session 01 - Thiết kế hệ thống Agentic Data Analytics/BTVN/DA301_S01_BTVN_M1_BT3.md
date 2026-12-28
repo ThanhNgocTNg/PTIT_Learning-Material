@@ -1,0 +1,87 @@
+# Bài tập về nhà: Ánh xạ kiến trúc 5 tầng Data Analytics Agent vào bài toán theo dõi tỷ lệ đứt hàng tại Thế Giới Di Động
+
+## 1. Thông tin bài tập
+- **Mã bài tập:** `DA301_S01_BTVN_M1_BT3`
+- **Học phần:** DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent
+- **Session:** Session 01 - Thiết kế hệ thống Agentic Data Analytics
+- **Mức độ:** Mức 1: Vận dụng cơ bản (VDCB - Dễ)
+- **Thời gian làm bài dự kiến:** Tối đa 45 phút
+- **Hình thức thực hiện:** Cá nhân
+- **Mục tiêu cốt lõi:** Vận dụng trực tiếp kiến thức và kỹ năng phân tích dữ liệu cùng AI Agent vào giải quyết bài toán thực tế tại Thế Giới Di Động (MWG), đảm bảo 100% số liệu được kiểm chứng qua Python Sandbox và xuất bản sản phẩm đạt chuẩn quản trị.
+
+## 2. Bối cảnh nghiệp vụ và tình huống dữ liệu
+- **Vai trò đảm nhiệm:** Chuyên viên Phân tích Nghiệp vụ (Business Data Analyst) tại Thế Giới Di Động (MWG).
+- **Tình huống phát sinh:** Ban điều hành Thế Giới Di Động phát hiện tỷ lệ đứt hàng (`stockout_rate_pct`) tại nhiều chi nhánh Miền Trung và Miền Nam vượt mức cảnh báo 5%, làm sụt giảm sản lượng `units_sold` nhưng báo cáo phát hiện luôn chậm 1 ngày.
+- **Yêu cầu đặt ra:** Thay vì thao tác thủ công rời rạc hoặc để mô hình ngôn ngữ tự suy diễn cảm tính, bạn cần thiết lập quy trình phối hợp chặt chẽ giữa tư duy phân tích dữ liệu (Data Analytics) và công cụ tính toán số học trong Sandbox của Google Antigravity để giải quyết dứt điểm bài toán quản trị trên.
+
+## 3. Dữ liệu đầu vào
+- **Thư mục Dataset Google Drive (Session 01):** [Mở thư mục Datasets trên Google Drive](https://drive.google.com/drive/folders/1-dbLwP4hvM1S85FBWpUQfJdtpfHJ6C28)
+- **Tệp dữ liệu sử dụng (Truy cập trực tiếp Google Sheets hoặc tải CSV):**
+  - **`mwg_manual_reporting_workflow.csv`** *(40 dòng, 8 cột)*: [Mở bằng Google Sheets](https://docs.google.com/spreadsheets/d/1KmGZpVxNsGMUaD_9DeQFkjl7OeVKK25iqy2apPBIuMQ/edit) | [Tải tệp CSV gốc](https://drive.google.com/file/d/1DBJc6UIQa0CStk1wBSr4b-1FqIAR4DKj/view)
+- **Từ điển dữ liệu & Quy tắc nghiệp vụ:** [Xem DATA_DICTIONARY.md trên Google Drive](https://drive.google.com/file/d/1xobGWB0ZsMlssohHjwbMfSZAQG8yXLRc/view)
+
+#### Bảng 3.1: Trích xuất mẫu dữ liệu hiệu suất vận hành chi nhánh (`mwg_manual_reporting_workflow.csv`)
+| store_id | store_name | region | category | target_revenue_mil | actual_revenue_mil | units_sold | stockout_rate_pct |
+| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
+| ST_001 | MWG Chi nhanh 1 | Mien Trung | Laptop | 535.0 | 476.0 | 95 | 3.7% |
+| ST_002 | MWG Chi nhanh 2 | Mien Nam | Phu kien | 570.0 | 530.0 | 106 | 4.9% |
+| ST_003 | MWG Chi nhanh 3 | Tay Nguyen | Dien gia dung | 605.0 | 586.0 | 117 | 6.1% |
+| ST_004 | MWG Chi nhanh 4 | Mien Tay | Dong ho | 640.0 | 646.0 | 129 | 7.3% |
+| ST_005 | MWG Chi nhanh 5 | Mien Bac | Dien thoai | 675.0 | 708.0 | 141 | 8.5% |
+| ST_006 | MWG Chi nhanh 6 | Mien Trung | Laptop | 710.0 | 660.0 | 132 | 9.7% |
+| ST_007 | MWG Chi nhanh 7 | Mien Nam | Phu kien | 745.0 | 714.0 | 143 | 10.9% |
+| ST_008 | MWG Chi nhanh 8 | Tay Nguyen | Dien gia dung | 780.0 | 770.0 | 154 | 12.1% |
+
+#### Bảng tổng hợp đối soát dữ liệu chuẩn (Control Totals):
+- **Quy mô khảo sát:** 40 cửa hàng đại diện phân bổ đều tại 5 vùng miền kinh doanh (8 cửa hàng mỗi vùng).
+- **Tổng chỉ tiêu doanh thu kế hoạch (Target):** 34,300.0 triệu VNĐ.
+- **Tổng doanh thu thực tế đạt được (Actual):** 33,252.0 triệu VNĐ.
+- **Chênh lệch doanh thu toàn chuỗi (Actual - Target):** -1,048.0 triệu VNĐ (Hụt kế hoạch 3.06%, tỷ lệ hoàn thành đạt 96.94%).
+- **Tổng sản lượng sản phẩm bán ra:** 6,636 sản phẩm.
+- **Tỷ lệ đứt hàng bình quân toàn chuỗi:** 7.12% (Dao động từ 3.7% đến 12.1% tại các chi nhánh).
+- **Tỷ lệ hoàn thành kế hoạch theo vùng:**
+  - Miền Bắc (8 cửa hàng): Target 7,100.0 mil | Actual 6,969.0 mil | Đạt 98.15%
+  - Tây Nguyên (8 cửa hàng): Target 6,540.0 mil | Actual 6,404.0 mil | Đạt 97.92%
+  - Miền Tây (8 cửa hàng): Target 6,820.0 mil | Actual 6,671.0 mil | Đạt 97.82%
+  - Miền Nam (8 cửa hàng): Target 7,060.0 mil | Actual 6,777.0 mil | Đạt 95.99%
+  - Miền Trung (8 cửa hàng): Target 6,780.0 mil | Actual 6,431.0 mil | Đạt 94.85% (Khu vực có tỷ lệ hụt chỉ tiêu cao nhất: -349.0 triệu VNĐ).
+
+*Quy tắc bắt buộc: Toàn bộ phép tính tổng, trung bình, tỷ lệ hoàn thành kế hoạch và tỷ lệ hụt chỉ tiêu phải được thực thi thông qua Python Sandbox trong Google Antigravity, tuyệt đối không tự suy diễn nhẩm.*
+
+## 4. Nhiệm vụ thực hành chi tiết
+- **Nhiệm vụ 1: Khảo sát cấu trúc và tiền kiểm định dữ liệu đầu vào (10 phút)**
+  - Nạp tệp `mwg_manual_reporting_workflow.csv` vào môi trường làm việc của Google Antigravity Agent và đối chiếu đầy đủ các trường dữ liệu (`store_id, store_name, region, category, target_revenue_mil, actual_revenue_mil, units_sold, stockout_rate_pct`) với tệp `datasets/DATA_DICTIONARY.md`.
+  - Xác nhận số dòng, kiểu dữ liệu, tỷ lệ khuyết thiếu và các giá trị bất thường ban đầu trong Python Sandbox trước khi thực hiện phép tính.
+- **Nhiệm vụ 2: Thực thi quy trình phân tích dữ liệu trọng tâm cùng AI Agent (25 phút)**
+  - Điều phối AI Agent chạy tính toán trong môi trường Sandbox cô lập (cấm mô hình ngôn ngữ tự ước lượng số học) để hoàn thành yêu cầu cốt lõi: Sử dụng dữ liệu `mwg_manual_reporting_workflow.csv` để lọc các bản ghi có `stockout_rate_pct > 5.0`, tính chênh lệch doanh thu `Gap_mil = actual_revenue_mil - target_revenue_mil`, đồng thời lập bản đồ phân rã đúng 5 tầng kiến trúc Data Analytics Agent (Data Ingestion, Analytical Planner, Specialized Skills, Deterministic Sandbox, Verification Guardrails) cho bài toán giám sát đứt hàng.
+  - Đối chiếu tổng đối soát (Control Total) nhằm đảm bảo độ chính xác số học 100% giữa bảng chi tiết và bảng tổng hợp.
+- **Nhiệm vụ 3: Rút trích nhận định kinh doanh và đề xuất khuyến nghị vận hành (10 phút)**
+  - Tóm tắt ít nhất 02 phát hiện định lượng có dẫn chứng số liệu rõ ràng từ kết quả phân tích.
+  - Đề xuất tối thiểu 02 khuyến nghị hành động cụ thể, khả thi cho ban quản lý Thế Giới Di Động (MWG).
+
+## 5. Yêu cầu sản phẩm đầu ra
+- **Báo cáo phân tích hoàn chỉnh (Markdown hoặc PDF, dung lượng 450 - 600 từ):** Trình bày rõ ràng gồm 3 phần: (1) Phương pháp phân tích và bảng số liệu đã kiểm chứng từ Sandbox, (2) Nhận định chuyên sâu có dẫn chứng định lượng, (3) Khuyến nghị hành động cụ thể cho Thế Giới Di Động (MWG).
+- **Sản phẩm kỹ thuật đặc thù của bài:** Sơ đồ mô tả 5 tầng kiến trúc Agent (dạng văn bản phân cấp) kèm danh sách các chi nhánh có `stockout_rate_pct > 5%` và tổng mức thiếu hụt doanh thu tương ứng.
+- **Minh chứng phối hợp AI Agent:** Lưu lại câu lệnh điều phối (Prompt), bảng đối soát số học hoặc ảnh chụp màn hình quá trình thực thi cùng AI Agent trên Google Antigravity.
+
+## 6. Hướng dẫn nộp bài
+- Sinh viên hoàn thành toàn bộ sản phẩm và đóng gói vào một thư mục đặt tên theo quy chuẩn: `DA301_S01_BTVN_M1_BT3_[MãSinhViên]`.
+- Nén thư mục thành tệp `.zip` (hoặc lưu trên Google Drive ở chế độ cho phép người có liên kết xem) và nộp đúng vị trí bài tập trên cổng hệ thống LMS trước thời hạn quy định.
+- Kiểm tra kỹ tính toàn vẹn của tệp báo cáo, bảng số liệu CSV/Excel (nếu có) và ảnh minh chứng trước khi nhấn gửi bài.
+
+## 7. Tiêu chí đánh giá sản phẩm (Rubric)
+Toàn bộ bài làm được chấm theo thang điểm 10.0 với cấu trúc tiêu chí phân cấp như sau:
+
+- **Tiêu chí 1: Độ chính xác số học và mức độ hoàn thành quy trình kỹ thuật (40% - 4.0 điểm)**
+  - Nạp đúng tập dữ liệu `mwg_manual_reporting_workflow.csv`, kiểm định đầy đủ cấu trúc trường và không bỏ sót bản ghi hoặc lỗi tham chiếu (1.0 điểm).
+  - Toàn bộ công thức tính toán, chỉ số định lượng và bảng đối soát Control Totals thực thi chính xác 100% trong Sandbox, không có sai số tính nhẩm (2.0 điểm).
+  - Hoàn thiện đầy đủ sản phẩm đặc thù theo yêu cầu: Sơ đồ mô tả 5 tầng kiến trúc Agent (dạng văn bản phân cấp) kèm danh sách các chi nhánh có `stockout_rate_pct > 5%` và tổng mức thiếu hụt doanh thu tương ứng. (1.0 điểm).
+- **Tiêu chí 2: Chiều sâu phân tích nghiệp vụ và tính khả thi của khuyến nghị (40% - 4.0 điểm)**
+  - Nhận định chỉ ra đúng bản chất vấn đề kinh doanh tại Thế Giới Di Động (MWG), dựa hoàn toàn trên bằng chứng số liệu thực chứng và tránh suy diễn cảm tính (2.0 điểm).
+  - Khuyến nghị giải pháp cụ thể, khả thi, có thứ tự ưu tiên rõ ràng và gắn với tác động kinh doanh định lượng (2.0 điểm).
+- **Tiêu chí 3: Cấu trúc trình bày chuyên nghiệp và lưu vết thao tác AI Agent (20% - 2.0 điểm)**
+  - Báo cáo mạch lạc, đạt chuẩn dung lượng (450 - 600 từ), văn phong học thuật - kinh doanh chuẩn mực, không lỗi chính tả (1.0 điểm).
+  - Lưu vết rõ quy trình điều phối AI Agent, đặt tên gói nộp đúng chuẩn `DA301_S01_BTVN_M1_BT3_[MãSinhViên]` và nộp đúng hạn (1.0 điểm).
+
+---
+*Ghi chú: Dữ liệu giả định phục vụ mục đích học tập và thực hành phân tích kinh doanh cùng AI Agent.*
