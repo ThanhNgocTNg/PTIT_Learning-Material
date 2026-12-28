@@ -1,0 +1,7 @@
+<svg viewBox="0 0 420 380">
+  <rect x="58" y="96" width="304" height="214" rx="18" fill="rgba(255,255,255,.14)" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+  <path d="M210 122c-34-22-78-24-118-14v168c40-10 84-8 118 14 34-22 78-24 118-14V108c-40-10-84-8-118 14z" fill="#fff"/>
+  <path d="M210 122v168" stroke="#BC2626" stroke-width="4"/>
+  <path d="M116 146c24-4 48-2 70 8M116 180c24-4 48-2 70 8M116 214c24-4 48-2 70 8M304 146c-24-4-48-2-70 8M304 180c-24-4-48-2-70 8" fill="none" stroke="#BC2626" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+  <circle class="float d2" cx="316" cy="70" r="12" fill="#F2B705"/><circle class="float" cx="92" cy="58" r="8" fill="rgba(255,255,255,.7)"/>
+</svg>

@@ -193,11 +193,11 @@ This file serves as the system's **Long-Term Reflection Memory Store**. All AI A
 2. **Backup bắt buộc trước khi chỉnh sửa**: Mọi thao tác can thiệp, ghi đè file quan trọng phải được sao lưu dự phòng trước khi thay đổi.
 3. **QUY ĐỊNH VỊ TRÍ BACKUP (TUYỆT ĐỐI CẤM LƯU TỆP .BAK TRONG OUTPUT)**:
    - Tuyệt đối **KHÔNG** lưu file .bak, file nháp hoặc bản sao lưu trực tiếp trong thư mục learning_material/output/ (tránh làm rác và ô nhiễm thư mục xuất bản/bàn giao học liệu).
-   - Mọi tệp sao lưu BẮT BUỘC phải được lưu trữ tập trung tại thư mục độc lập D:\Tài nguyên học tập\backups\output_bak\ (giữ nguyên cấu trúc đường dẫn tương đối của file gốc).
+   - Mọi tệp sao lưu BẮT BUỘC phải được lưu trữ tập trung tại thư mục độc lập backups/output_bak/ (giữ nguyên cấu trúc đường dẫn tương đối của file gốc).
 4. **Quy tắc uỷ quyền xoá**: Nếu phát hiện file rác/trùng lặp, gom vào thư mục cách ly (trong ackups/) và chỉ được phép xoá khi có chỉ đạo bằng văn bản cụ thể từ người dùng.
 
 ## 🔒 NGUYÊN TẮC GIỚI HẠN PHẠM VI (WORKSPACE CONFINEMENT)
-- Phạm vi hoạt động được giới hạn tuyệt đối bên trong D:\Tài nguyên học tập\.
+- Phạm vi hoạt động được giới hạn tuyệt đối bên trong thư mục gốc của repo.
 - Tuyệt đối không can thiệp, không đọc, không ghi, không quét ra ngoài thư mục này.
 
 - **[QUIZ ANSWER POSITION RANDOMIZATION - ANTI-BIAS]**:
@@ -242,7 +242,7 @@ This file serves as the system's **Long-Term Reflection Memory Store**. All AI A
 ## 8. Capstone Project Architecture (`PRJ101 / PRJ202 / PRJ301 / PRJ303 / PRJ404`)
 
 - **[CAPSTONE CONSULTING RFP & 2-LAYER ENGINEERED DATASETS (`PRJ301/PRJ303` K25 GOLD STANDARD)]**:
-  - Khi thiết kế các học phần Dự án tích hợp cuối kỳ (`PRJ*`), bắt buộc áp dụng kiến trúc của [`capstone_project_builder`](file:///d:/Tài%20nguyên%20học%20tập/.agents/skills/capstone_project_builder/SKILL.md):
+  - Khi thiết kế các học phần Dự án tích hợp cuối kỳ (`PRJ*`), bắt buộc áp dụng kiến trúc của [`capstone_project_builder`](../capstone_project_builder/SKILL.md):
     1. **Tách biệt 2 khối `Giảng viên/` (tuyệt mật) và `Bộ đề theo ngành/` (8–9 ngành thương hiệu thật – tình huống & dữ liệu giả định)** kèm Disclaimer pháp lý rõ ràng và cách diễn đạt trung tính trong RFP để không lộ đáp án.
     2. **Mỗi bộ đề ngành gồm 4 thành phần đồng bộ:** `01_Ho_so_moi_tu_van_RFP.docx` (12 mục, có phát biểu đa chiều đúng/sai đan xen của các Trưởng bộ phận), `02_Hướng dẫn từng buổi/` (`Buoi_01..10`), `03_Mẫu báo cáo tiến độ/` (`Phien_01..10` khớp 1-1 cho 9 sản phẩm `SP1–SP9`), và `datasets/` (`7–11` bảng CSV quan hệ hàng trăm nghìn dòng + `ERD.md` Mermaid + `data_dictionary.md`).
     3. **Cài đặt 2 tầng thử thách trong mã sinh dữ liệu (`seed` cố định):** Tầng 1 gồm 11 loại lỗi Data Quality thực tế (6 chiều chất lượng, phân biệt rõ thiếu tự nhiên vs thiếu do lỗi); Tầng 2 gồm 6–8 "Vấn đề kinh doanh ẩn" liên bảng đòi hỏi `JOIN` + cắt điểm gãy thời gian (`Before/After`) + Cohort/RFM/Text Analytics để chẩn đoán nguyên nhân gốc rễ, lượng hóa thiệt hại bằng tiền nối sang *Business Case* và chọn đúng bài toán *AI Agent* thực chất.

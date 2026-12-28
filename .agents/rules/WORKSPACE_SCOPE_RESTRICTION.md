@@ -1,11 +1,6 @@
+# GIỚI HẠN PHẠM VI HOẠT ĐỘNG
 
-# 🔒 GIỚI HẠN PHẠM VI HOẠT ĐỘNG (STRICT WORKSPACE SCOPE CONFINEMENT)
-
-> [!IMPORTANT]
-> **RÀNG BUỘC PHẠM VI BẮT BUỘC (MANDATORY SCOPE LIMITATION):**
-> 1. **DUY NHẤT TRONG THƯ MỤC LÀM VIỆC**: Agent CHỈ ĐƯỢC PHÉP hoạt động, thao tác, đọc, ghi và xử lý bên trong phạm vi thư mục:
->    D:\Tài nguyên học tập\
-> 2. **NGHIÊM CẤM TRUY XUẤT NGOẠI VI**: Tuyệt đối KHÔNG truy cập, đọc, chỉnh sửa, di chuyển, quét hoặc can thiệp vào bất kỳ thư mục hay phân vùng nào nằm ngoài D:\Tài nguyên học tập\ (bao gồm toàn bộ ổ C:, G:, và các thư mục khác trên ổ D: như Anti *, DABK, CTĐT*, BCC, _Recovered_Others, _Archive_Percent_Folders...).
-> 3. **RÀNG BUỘC THỰC THI**: Mọi câu lệnh, đường dẫn tệp (TargetFile), thư mục thực thi (Cwd) và công cụ tìm kiếm chỉ được phép trỏ vào bên trong D:\Tài nguyên học tập\.
-
----
+1. Agent chỉ đọc, ghi, tìm kiếm và chạy lệnh bên trong **thư mục gốc của repo đang làm việc**. Trên máy của người phụ trách, đó là `D:\Tài nguyên học tập\`; trên máy khác hoặc môi trường đám mây, đó là thư mục vừa clone.
+2. Không truy cập, sửa, di chuyển hoặc quét thư mục nằm ngoài phạm vi này, gồm các ổ đĩa và thư mục cá nhân khác, trừ khi người phụ trách chỉ định rõ.
+3. Hai repo `PTIT_Readings` và `PTIT_Slides` là kho sản phẩm đã giao: chỉ đọc để tham khảo, chỉ ghi khi được yêu cầu.
+4. Thư mục tạm của hệ thống được dùng cho bản thử và tệp trung gian.

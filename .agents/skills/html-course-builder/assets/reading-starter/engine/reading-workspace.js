@@ -1,0 +1,40 @@
+(() => {
+  'use strict';
+  const dialog = document.createElement('dialog');
+  dialog.className = 'reading-workspace-dialog';
+  dialog.setAttribute('aria-labelledby', 'reading-workspace-title');
+  dialog.innerHTML = '<div class="reading-workspace-bar"><strong id="reading-workspace-title">Vùng đọc toàn trang</strong><button type="button" data-reading-workspace-close>Thu gọn vùng đọc</button></div><div class="reading-workspace-content"></div>';
+  document.body.append(dialog);
+  const content = dialog.querySelector('.reading-workspace-content');
+  let panel, anchor, trigger, pageY = 0, bodyOverflow = '';
+  document.addEventListener('click', event => {
+    const button = event.target.closest('[data-reading-workspace]');
+    if (!button || dialog.open) return;
+    const target = button.closest('.lesson-panel');
+    if (!target) return;
+    trigger = button;
+    panel = target;
+    anchor = document.createComment('reading-workspace-position');
+    pageY = window.scrollY;
+    bodyOverflow = document.body.style.overflow;
+    panel.before(anchor);
+    content.append(panel);
+    dialog.querySelector('strong').textContent = panel.dataset.lessonTitle;
+    document.body.style.overflow = 'hidden';
+    dialog.showModal();
+    content.scrollTop = 0;
+    dialog.querySelector('[data-reading-workspace-close]').focus({preventScroll: true});
+  });
+  dialog.querySelector('[data-reading-workspace-close]').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('close', () => {
+    if (!panel || !anchor) return;
+    anchor.replaceWith(panel);
+    document.body.style.overflow = bodyOverflow;
+    window.scrollTo({top: pageY, behavior: 'auto'});
+    const focusTarget = trigger?.isConnected ? trigger : panel.querySelector('[data-reading-workspace]');
+    const utilities = focusTarget?.closest('.reading-utilities');
+    if (utilities) utilities.open = true;
+    focusTarget?.focus({preventScroll: true});
+    panel = anchor = trigger = null;
+  });
+})();

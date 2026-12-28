@@ -1,0 +1,2705 @@
+{
+  "s1-l1": {
+    "focus": "Hiểu AI làm được gì trước khi giao việc.",
+    "entry": {
+      "type": "sorting",
+      "title": "Bàn giao việc: đâu là tạo nội dung, đâu là dự báo?",
+      "question": "",
+      "hint": "Thử thẻ “Soạn nháp trả lời từ phản hồi ẩn danh”: xem tiêu chí của nhóm “Tạo / biến đổi nội dung”.",
+      "categories": [
+        "Tạo / biến đổi nội dung",
+        "Dự báo / phân tích số liệu"
+      ],
+      "items": [
+        {
+          "text": "Soạn nháp trả lời từ phản hồi ẩn danh",
+          "answer": 0,
+          "why": "Tác vụ ngôn ngữ phù hợp để khám phá AI tạo sinh."
+        },
+        {
+          "text": "Dự báo số đơn từ lịch sử bán",
+          "answer": 1,
+          "why": "Bài toán dự báo: không đồng nhất mọi AI với chatbot."
+        },
+        {
+          "text": "Tóm tắt một quy chế đã cung cấp",
+          "answer": 0,
+          "why": "Biểu đạt lại nội dung."
+        }
+      ],
+      "isEntry": true,
+      "submitLabel": "Giữ lượt thử này & khám phá"
+    },
+    "discoveries": [
+      {
+        "type": "matching",
+        "title": "Ghép ba khái niệm với đúng phạm vi",
+        "question": "",
+        "hint": "Bắt đầu từ “AI”: cần tìm ý nói về “Nhóm công nghệ rộng, gồm nhiều cách tiếp cận”.",
+        "left": [
+          "AI",
+          "Generative AI",
+          "LLM"
+        ],
+        "right": [
+          "Nhóm công nghệ rộng, gồm nhiều cách tiếp cận",
+          "Tạo nội dung từ các mẫu đã học",
+          "Xử lý và sinh ngôn ngữ quy mô lớn"
+        ],
+        "why": [
+          "AI không chỉ là sinh văn bản.",
+          "Một nhóm trong lĩnh vực AI.",
+          "Công nghệ chủ lực cho nhiều ứng dụng ngôn ngữ."
+        ],
+        "rightOrder": [
+          1,
+          2,
+          0
+        ],
+        "sourceHeading": "3.1. Phân biệt Trí tuệ nhân tạo (AI), AI tạo sinh (Generative AI) và Mô hình ngôn ngữ lớn (LLM)"
+      },
+      {
+        "type": "timeline",
+        "title": "Dựng đường đi của một lượt sinh văn bản",
+        "question": "",
+        "hint": "Đặt “Tách đầu vào thành token” ở đầu, rồi xét điều kiện để làm bước tiếp theo.",
+        "steps": [
+          "Tách đầu vào thành token",
+          "Xử lý quan hệ trong ngữ cảnh",
+          "Sinh tiếp token theo phân phối xác suất"
+        ],
+        "initial": [
+          1,
+          2,
+          0
+        ],
+        "why": "Sơ đồ rút gọn: sinh ngôn ngữ khác với tra cứu một cơ sở dữ liệu sự thật.",
+        "sourceHeading": "3.2. Nguyên lý hoạt động cơ bản của Mô hình ngôn ngữ lớn (LLM)"
+      },
+      {
+        "type": "errorhunt",
+        "title": "Tự tin có phải là bằng chứng?",
+        "question": "",
+        "hint": "Hãy kiểm căn cứ của phát biểu “Mạch lạc nên mọi dữ kiện đều đúng.”.",
+        "statements": [
+          {
+            "text": "Mạch lạc nên mọi dữ kiện đều đúng.",
+            "error": true,
+            "why": "Văn phong và tính xác thực là hai tiêu chí khác nhau."
+          },
+          {
+            "text": "Cần cung cấp tài liệu nội bộ mới khi nó liên quan.",
+            "error": false,
+            "why": "Không giả định mô hình tự biết quy chế mới."
+          },
+          {
+            "text": "Bản nháp cần được kiểm trước khi dùng.",
+            "error": false,
+            "why": "Đặc biệt là dữ kiện quan trọng."
+          }
+        ],
+        "sourceHeading": "3.3. Khả năng vượt trội và những giới hạn cốt lõi của AI tạo sinh"
+      },
+      {
+        "type": "timeline",
+        "title": "Lắp bốn chốt trước khi giao việc cho AI",
+        "question": "",
+        "hint": "Đặt “Xác định bản chất đầu ra” ở đầu, rồi xét điều kiện để làm bước tiếp theo.",
+        "steps": [
+          "Xác định bản chất đầu ra",
+          "Đánh giá ngưỡng chịu rủi ro",
+          "Chuẩn bị dữ liệu căn cứ",
+          "Thiết lập điểm chốt duyệt"
+        ],
+        "initial": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "why": "Đối chiếu quy trình nguồn bên dưới, giải thích vì sao bước sau cần kết quả bước trước.",
+        "sourceHeading": "3.4. Quy trình chung đánh giá mức độ phù hợp của tác vụ trước khi dùng LLM"
+      }
+    ],
+    "practice": {
+      "type": "branch",
+      "title": "Bạn có cho AI gửi thẳng câu trả lời không?",
+      "question": "",
+      "hint": "Quyết định đầu thay đổi câu hỏi kế tiếp. Xem dữ kiện nào bạn đã có và điều gì còn thiếu.",
+      "context": "Giả định: cần tóm tắt phản hồi khách và giải thích chính sách mới.",
+      "paths": [
+        {
+          "label": "Gửi ngay vì câu chữ chuyên nghiệp",
+          "outcome": "Bạn đã bỏ qua việc kiểm chứng.",
+          "question": "Bổ sung chốt nào?",
+          "choices": [
+            {
+              "label": "Người phụ trách đối chiếu nguồn",
+              "outcome": "Một chốt duyệt trước phát hành."
+            },
+            {
+              "label": "Yêu cầu văn phong tự tin hơn",
+              "outcome": "Đổi giọng không xác minh dữ kiện."
+            }
+          ]
+        },
+        {
+          "label": "Dùng nháp rồi đối chiếu quy chế",
+          "outcome": "AI giữ vai trò hỗ trợ.",
+          "question": "Nếu quy chế thiếu trường hợp này?",
+          "choices": [
+            {
+              "label": "Nói chưa đủ căn cứ, hỏi người phụ trách",
+              "outcome": "Không tự điền khoảng trống."
+            },
+            {
+              "label": "Suy từ công ty tương tự",
+              "outcome": "Quy chế nơi khác không thay căn cứ ca này."
+            }
+          ]
+        }
+      ]
+    },
+    "recall": [
+      {
+        "type": "flashcards",
+        "question": "AI, Generative AI và LLM có đồng nghĩa?",
+        "model": "Không. AI là phạm vi rộng; Generative AI chuyên tạo nội dung; LLM tập trung ngôn ngữ.",
+        "hint": "Nhớ trước, rồi mới lật thẻ."
+      },
+      {
+        "type": "cloze",
+        "question": "Điền hai chốt xác thực",
+        "exercise": {
+          "type": "cloze",
+          "title": "Điền hai chốt xác thực",
+          "question": "",
+          "hint": "Thử theo cách bạn đang nghĩ; có thể đối chiếu lại sau khi đọc.",
+          "sentence": "Cần [[0]] tham chiếu và người [[1]] đầu ra.",
+          "blanks": [
+            {
+              "answer": "tài liệu",
+              "aliases": [
+                "nguồn",
+                "căn cứ"
+              ]
+            },
+            {
+              "answer": "kiểm duyệt",
+              "aliases": [
+                "kiểm tra",
+                "phê duyệt"
+              ]
+            }
+          ],
+          "why": "Nguồn và người duyệt có vai trò khác nhau."
+        },
+        "model": "Nguồn và người duyệt có vai trò khác nhau.",
+        "hint": "Nhớ quan hệ giữa các thành phần."
+      }
+    ],
+    "transfer": "Chọn một việc: AI hỗ trợ phần nào, căn cứ ở đâu, ai duyệt?",
+    "memory": "Trôi chảy không phải là chứng cứ đúng."
+  },
+  "s1-l2": {
+    "focus": "Ưu tiên tác vụ và phân công trách nhiệm theo rủi ro.",
+    "entry": {
+      "type": "matching",
+      "title": "Ca trực đầu tiên: giao ai phần việc nào?",
+      "question": "",
+      "hint": "Bắt đầu từ “Soạn khung email”: cần tìm ý nói về “AI nháp, người biên tập”.",
+      "left": [
+        "Soạn khung email",
+        "Trích số tiền chứng từ",
+        "Duyệt ngoại lệ chính sách"
+      ],
+      "right": [
+        "AI nháp, người biên tập",
+        "AI trích, người đối chiếu gốc",
+        "Người có thẩm quyền quyết định"
+      ],
+      "why": [
+        "Khởi đầu từ ngôn ngữ dễ kiểm.",
+        "Dữ kiện số cần đối soát.",
+        "Phán quyết khác với năng lực viết."
+      ],
+      "rightOrder": [
+        1,
+        2,
+        0
+      ],
+      "isEntry": true,
+      "submitLabel": "Giữ lượt thử này & khám phá"
+    },
+    "discoveries": [
+      {
+        "type": "sorting",
+        "title": "Bốn ngăn ứng dụng trong văn phòng",
+        "question": "",
+        "hint": "Thử thẻ “Email mời họp”: xem tiêu chí của nhóm “Soạn thảo”.",
+        "categories": [
+          "Soạn thảo",
+          "Tóm tắt",
+          "Trích xuất / phân loại",
+          "Hỗ trợ tra cứu"
+        ],
+        "items": [
+          {
+            "text": "Email mời họp",
+            "answer": 0,
+            "why": "Tạo nháp văn bản."
+          },
+          {
+            "text": "Rút ý từ biên bản",
+            "answer": 1,
+            "why": "Nén nội dung."
+          },
+          {
+            "text": "Gom phản hồi thành chủ đề",
+            "answer": 2,
+            "why": "Sắp dữ liệu vào nhóm."
+          },
+          {
+            "text": "Tìm điều khoản trong SOP được cấp",
+            "answer": 3,
+            "why": "Cần đúng nguồn và phiên bản."
+          }
+        ],
+        "sourceHeading": "3.1. Các nhóm ứng dụng AI tạo sinh phổ biến trong hoạt động doanh nghiệp"
+      },
+      {
+        "type": "contrast",
+        "title": "Chọn việc thí điểm trước",
+        "question": "",
+        "hint": "So hai phương án theo đúng tiêu chí trong câu hỏi; đừng chọn chỉ vì câu dài hoặc nghe chuyên nghiệp.",
+        "left": {
+          "label": "Phương án A",
+          "text": "Tóm tắt phản hồi ẩn danh, có người kiểm và đo thời gian."
+        },
+        "right": {
+          "label": "Phương án B",
+          "text": "Tự động quyết mọi ngoại lệ vì đang tốn nhiều giờ."
+        },
+        "answer": 0,
+        "why": "Xét thời gian cùng dữ liệu, khả năng kiểm tra và rủi ro.",
+        "sourceHeading": "3.2. Khung tiêu chí xác định công việc phù hợp để AI hỗ trợ"
+      },
+      {
+        "type": "flashcards",
+        "title": "Thẻ trách nhiệm",
+        "question": "",
+        "hint": "Thử tự trả lời “Ai biên tập bản nháp?” trước khi lật thẻ đầu.",
+        "cards": [
+          {
+            "front": "Ai biên tập bản nháp?",
+            "back": "Nhân sự phụ trách."
+          },
+          {
+            "front": "Kiểm số tiền ở đâu?",
+            "back": "Chứng từ gốc."
+          },
+          {
+            "front": "Ai duyệt ngoại lệ?",
+            "back": "Người có thẩm quyền."
+          }
+        ],
+        "sourceHeading": "3.3. Phân định trách nhiệm giữa con người và AI theo nguyên tắc Human-in-the-Loop"
+      },
+      {
+        "type": "timeline",
+        "title": "Từ kiểm kê tới thí điểm có đo lường",
+        "question": "",
+        "hint": "Đặt “Kiểm kê danh mục đầu việc” ở đầu, rồi xét điều kiện để làm bước tiếp theo.",
+        "steps": [
+          "Kiểm kê danh mục đầu việc",
+          "Chấm điểm hiệu suất và rủi ro",
+          "Gán cấp độ quản trị HITL",
+          "Đo lường thực nghiệm và ban hành SOP"
+        ],
+        "initial": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "why": "Đối chiếu quy trình nguồn bên dưới, giải thích vì sao bước sau cần kết quả bước trước.",
+        "sourceHeading": "3.4. Quy trình chung rà soát và phân công tác vụ cho AI trong phòng ban (Standard General Workflow)"
+      }
+    ],
+    "practice": {
+      "type": "sorting",
+      "title": "Thiết kế ba cấp kiểm soát",
+      "question": "",
+      "hint": "Thử thẻ “Gom góp ý ẩn danh thành 5 chủ đề”: xem tiêu chí của nhóm “Nháp → biên tập”.",
+      "categories": [
+        "Nháp → biên tập",
+        "Trích → đối chiếu",
+        "Chuyển người quyết định"
+      ],
+      "items": [
+        {
+          "text": "Gom góp ý ẩn danh thành 5 chủ đề",
+          "answer": 0,
+          "why": "Biên tập và kiểm lại."
+        },
+        {
+          "text": "Đọc tổng tiền từ ảnh hóa đơn",
+          "answer": 1,
+          "why": "Kiểm từng số với gốc."
+        },
+        {
+          "text": "Hoàn tiền ngoài quy chế",
+          "answer": 2,
+          "why": "Cần quyền phê duyệt."
+        },
+        {
+          "text": "Thông báo lịch đào tạo",
+          "answer": 0,
+          "why": "Kiểm ngày giờ trước phát hành."
+        }
+      ]
+    },
+    "recall": [
+      {
+        "type": "free",
+        "question": "Tiết kiệm nhiều thời gian có tự động là ưu tiên tốt nhất?",
+        "model": "Không. Còn rủi ro, dữ liệu, khả năng rà soát và chốt duyệt.",
+        "hint": "Tự diễn đạt bằng một ví dụ của bạn."
+      },
+      {
+        "type": "flashcards",
+        "question": "HITL có nghĩa chỉ xem khi AI báo lỗi?",
+        "model": "Không. Cần người, thời điểm và tiêu chí kiểm duyệt xác định trước.",
+        "hint": "Nhớ trước, rồi mới lật thẻ."
+      }
+    ],
+    "transfer": "Chọn hai việc cùng phòng ban, giải thích vì sao cần hai mức kiểm soát.",
+    "memory": "Hiệu suất và trách nhiệm cần được thiết kế cùng nhau."
+  },
+  "s1-l3": {
+    "focus": "Chuẩn bị dữ liệu sạch trước khi dùng công cụ đa phương thức.",
+    "entry": {
+      "type": "redact",
+      "title": "Biên tập hồ sơ trước khi tải lên AI",
+      "question": "",
+      "hint": "Định danh liên hệ và thông tin xác thực có cần cho việc phân loại nội dung yêu cầu không?",
+      "segments": [
+        {
+          "text": "Tên: Nguyễn Mẫu",
+          "sensitive": true,
+          "why": "Định danh không cần để phân loại yêu cầu."
+        },
+        {
+          "text": "SĐT: 0900 000 001",
+          "sensitive": true,
+          "why": "Loại thông tin liên hệ trên bản sao."
+        },
+        {
+          "text": "Case_ID: T01",
+          "sensitive": false,
+          "why": "Mã giả định để đối soát."
+        },
+        {
+          "text": "Yêu cầu: đổi size áo",
+          "sensitive": false,
+          "why": "Giữ nội dung cần phân tích."
+        },
+        {
+          "text": "Khóa: DEMO_SECRET",
+          "sensitive": true,
+          "why": "Thông tin xác thực không thuộc yêu cầu."
+        }
+      ],
+      "isEntry": true,
+      "submitLabel": "Giữ bản làm sạch & vào bài"
+    },
+    "discoveries": [
+      {
+        "type": "hotspots",
+        "title": "Chạm nhiệm vụ để xác định vùng cần kiểm",
+        "question": "",
+        "hint": "Mở từng vùng để nghe/đọc dữ kiện riêng; thử tự nói điểm khác nhau giữa các vùng.",
+        "layout": "roles",
+        "parts": [
+          {
+            "label": "Phiên hội thoại",
+            "description": "Tách đầu việc để kiểm soát ngữ cảnh."
+          },
+          {
+            "label": "Tệp đầu vào",
+            "description": "Kiểm tệp và thông tin nhạy cảm trước khi đính kèm."
+          },
+          {
+            "label": "Kết quả",
+            "description": "Đối chiếu rồi mới xuất tài liệu."
+          }
+        ],
+        "sourceHeading": "3.1. Tổng quan giao diện và các tính năng cơ bản của Google Gemini"
+      },
+      {
+        "type": "matching",
+        "title": "Định dạng dữ liệu và điều cần kiểm",
+        "question": "",
+        "hint": "Bắt đầu từ “Ảnh hóa đơn”: cần tìm ý nói về “Đối chiếu số, nhận diện chữ mờ”.",
+        "left": [
+          "Ảnh hóa đơn",
+          "CSV phản hồi",
+          "Quy chế"
+        ],
+        "right": [
+          "Đối chiếu số, nhận diện chữ mờ",
+          "Kiểm cột định danh và mục tiêu phân loại",
+          "Kiểm phiên bản và điều khoản áp dụng"
+        ],
+        "why": [
+          "Không ép AI đoán chữ mờ.",
+          "Chỉ dùng trường cần thiết.",
+          "Đã tải tệp chưa chứng minh nó còn hiệu lực."
+        ],
+        "rightOrder": [
+          1,
+          2,
+          0
+        ],
+        "sourceHeading": "3.2. Tương tác đa phương thức với văn bản, hình ảnh và tệp tài liệu"
+      },
+      {
+        "type": "errorhunt",
+        "title": "Ẩn tên đã đủ chưa?",
+        "question": "",
+        "hint": "Hãy kiểm căn cứ của phát biểu “Xóa tên, giữ nguyên điện thoại là đã sạch.”.",
+        "statements": [
+          {
+            "text": "Xóa tên, giữ nguyên điện thoại là đã sạch.",
+            "error": true,
+            "why": "Vẫn còn định danh liên hệ."
+          },
+          {
+            "text": "Xử lý bản sao, giữ gốc để đối chiếu.",
+            "error": false,
+            "why": "Tránh mất dữ liệu gốc."
+          },
+          {
+            "text": "Đổi nhãn mật khẩu thành tài liệu tham khảo là có thể tải.",
+            "error": true,
+            "why": "Đổi tên không thay bản chất thông tin."
+          }
+        ],
+        "sourceHeading": "3.3. Nguyên tắc bảo mật thông tin và ẩn danh hóa dữ liệu nhạy cảm (PII)"
+      },
+      {
+        "type": "timeline",
+        "title": "Làm sạch → gửi → kiểm chứng",
+        "question": "",
+        "hint": "Đặt “Rà soát an toàn đầu vào” ở đầu, rồi xét điều kiện để làm bước tiếp theo.",
+        "steps": [
+          "Rà soát an toàn đầu vào",
+          "Làm sạch dữ liệu trên bản sao",
+          "Gửi yêu cầu đa phương thức rõ ràng",
+          "Kiểm chứng và xuất kết quả"
+        ],
+        "initial": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "why": "Đối chiếu quy trình nguồn bên dưới, giải thích vì sao bước sau cần kết quả bước trước.",
+        "sourceHeading": "3.4. Quy trình chung thao tác an toàn trên công cụ AI tạo sinh công cộng (Standard General Workflow)"
+      },
+      {
+        "type": "lab",
+        "title": "Luyện thao tác trong cửa sổ mô phỏng đã có",
+        "question": "",
+        "hint": "Thử theo cách bạn đang nghĩ; có thể đối chiếu lại sau khi đọc.",
+        "sourceHeading": "3.5. Hướng dẫn từng bước thao tác thực hành trên Google Gemini"
+      }
+    ],
+    "practice": {
+      "type": "redact",
+      "title": "Làm sạch một dòng dữ liệu khác",
+      "question": "",
+      "hint": "Định danh liên hệ và thông tin xác thực có cần cho việc phân loại nội dung yêu cầu không?",
+      "segments": [
+        {
+          "text": "Mã giả định: Y02",
+          "sensitive": false,
+          "why": "Giữ liên kết đối soát."
+        },
+        {
+          "text": "Email: demo@example.test",
+          "sensitive": true,
+          "why": "Liên hệ không cần thiết."
+        },
+        {
+          "text": "Yêu cầu: chưa nhận hàng",
+          "sensitive": false,
+          "why": "Cần để phân loại."
+        },
+        {
+          "text": "OTP: DEMO_123",
+          "sensitive": true,
+          "why": "Không đưa thông tin xác thực vào prompt."
+        }
+      ]
+    },
+    "recall": [
+      {
+        "type": "cloze",
+        "question": "Nhớ luồng xử lý an toàn",
+        "exercise": {
+          "type": "cloze",
+          "title": "Nhớ luồng xử lý an toàn",
+          "question": "",
+          "hint": "Thử theo cách bạn đang nghĩ; có thể đối chiếu lại sau khi đọc.",
+          "sentence": "Làm sạch trên [[0]], rồi [[1]] đầu ra với nguồn.",
+          "blanks": [
+            {
+              "answer": "bản sao",
+              "aliases": []
+            },
+            {
+              "answer": "đối chiếu",
+              "aliases": [
+                "kiểm chứng",
+                "kiểm tra"
+              ]
+            }
+          ],
+          "why": "Không thay bản gốc bằng đầu ra AI."
+        },
+        "model": "Không thay bản gốc bằng đầu ra AI.",
+        "hint": "Nhớ quan hệ giữa các thành phần."
+      },
+      {
+        "type": "flashcards",
+        "question": "Nếu ảnh có chữ mờ?",
+        "model": "Ghi rõ không đọc được, kiểm/hỏi lại nguồn; không đoán số.",
+        "hint": "Nhớ trước, rồi mới lật thẻ."
+      }
+    ],
+    "transfer": "Chọn một tệp luyện: giữ trường gì, loại trường gì trước khi gửi?",
+    "memory": "Giữ điều cần phân tích, loại điều không cần tiết lộ."
+  },
+  "s2-l1": {
+    "focus": "Chuyển từ từ khóa sang giao việc đủ dữ kiện.",
+    "entry": {
+      "type": "rewrite",
+      "title": "Sửa theo trực giác trước khi học khung",
+      "question": "",
+      "hint": "Bối cảnh còn thiếu?",
+      "initial": "Trả lời hỏi size. Làm cho hay, ngắn nhưng giải thích toàn bộ mọi thứ.",
+      "model": "Nêu kênh, sản phẩm, dữ kiện khách, nhiệm vụ, giới hạn và dạng đầu ra; thiếu bảng size thì hỏi, không bịa.",
+      "checks": [
+        "Bối cảnh còn thiếu?",
+        "Độ dài có đủ cho nội dung?",
+        "Điều nào cần hỏi lại?"
+      ],
+      "isEntry": true,
+      "submitLabel": "Lưu bản sửa đầu tiên"
+    },
+    "discoveries": [
+      {
+        "type": "contrast",
+        "title": "AI có biết điều đồng nghiệp tự hiểu?",
+        "question": "",
+        "hint": "So hai phương án theo đúng tiêu chí trong câu hỏi; đừng chọn chỉ vì câu dài hoặc nghe chuyên nghiệp.",
+        "left": {
+          "label": "Phương án A",
+          "text": "Ghi “xử lý như lần trước” trong phiên mới."
+        },
+        "right": {
+          "label": "Phương án B",
+          "text": "Nêu tình huống, quy định và kết quả cần hoàn thành."
+        },
+        "answer": 1,
+        "why": "Không giả định ngữ cảnh nội bộ chưa được cung cấp.",
+        "sourceHeading": "3.1. Cơ chế AI tiếp nhận, giải mã ngữ cảnh và suy luận ý định yêu cầu"
+      },
+      {
+        "type": "cloze",
+        "title": "Điền quan hệ GIGO",
+        "question": "",
+        "hint": "Ô đầu tiên gắn với: b… Hãy đọc cả quan hệ trong câu.",
+        "sentence": "Đầu vào thiếu [[0]] có thể làm đầu ra lệch; cần [[1]] có trọng tâm.",
+        "blanks": [
+          {
+            "answer": "bối cảnh",
+            "aliases": [
+              "dữ kiện"
+            ]
+          },
+          {
+            "answer": "tinh chỉnh",
+            "aliases": [
+              "phản hồi"
+            ]
+          }
+        ],
+        "why": "Đầu vào tốt vẫn không bảo đảm mọi kết quả đều đúng.",
+        "sourceHeading": "3.2. Nguyên lý GIGO: Mối quan hệ nhân quả giữa chất lượng đầu vào và đầu ra"
+      },
+      {
+        "type": "errorhunt",
+        "title": "Điểm nào khiến prompt khó thực hiện?",
+        "question": "",
+        "hint": "Hãy kiểm căn cứ của phát biểu “Viết mọi điều khoản, tối đa 10 từ.”.",
+        "statements": [
+          {
+            "text": "Viết mọi điều khoản, tối đa 10 từ.",
+            "error": true,
+            "why": "Độ dài có thể không đủ."
+          },
+          {
+            "text": "Soạn chat 3 ý, chỉ dùng quy định được cấp.",
+            "error": false,
+            "why": "Có nhiệm vụ, dạng và giới hạn."
+          },
+          {
+            "text": "Hãy làm cho tốt.",
+            "error": true,
+            "why": "Chưa có tiêu chí nghiệm thu."
+          }
+        ],
+        "sourceHeading": "3.3. Năm lỗi thường gặp khi giao tiếp với AI trong công việc kinh doanh"
+      },
+      {
+        "type": "timeline",
+        "title": "Rà prompt bằng phép thử người mới",
+        "question": "",
+        "hint": "Đặt “Phép thử người mới nhận việc” ở đầu, rồi xét điều kiện để làm bước tiếp theo.",
+        "steps": [
+          "Phép thử người mới nhận việc",
+          "Bổ sung thông số cứng và giới hạn",
+          "Kiểm tra tính tương thích độ dài",
+          "Tinh chỉnh có trọng tâm"
+        ],
+        "initial": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "why": "Đối chiếu quy trình nguồn bên dưới, giải thích vì sao bước sau cần kết quả bước trước.",
+        "sourceHeading": "3.4. Quy trình chung tự rà soát câu lệnh trước khi gửi cho AI (Standard General Workflow)"
+      }
+    ],
+    "practice": {
+      "type": "rewrite",
+      "title": "Sửa prompt phản hồi giao trễ",
+      "question": "",
+      "hint": "Không tự hứa bồi thường.",
+      "initial": "Khách than giao trễ. Hứa điều gì đó để họ vui.",
+      "model": "Nêu dữ kiện đã ẩn danh, chỉ dùng chính sách được cấp; xin lỗi, hỏi điều còn thiếu và chuyển người khi vượt quyền.",
+      "checks": [
+        "Không tự hứa bồi thường.",
+        "Nêu chat hay email.",
+        "Hỏi đúng dữ kiện thiếu."
+      ]
+    },
+    "recall": [
+      {
+        "type": "flashcards",
+        "question": "Vì sao “làm như cũ” dễ hỏng trong phiên mới?",
+        "model": "Ngữ cảnh giữa người trong đội chưa chắc có trong phiên AI; cần viết tường minh.",
+        "hint": "Nhớ trước, rồi mới lật thẻ."
+      },
+      {
+        "type": "free",
+        "question": "Nêu hai lỗi prompt và hai cách sửa khác nhau.",
+        "model": "Thiếu chính sách → cung cấp điều khoản; thiếu định dạng → nêu số ý/cột; mâu thuẫn → sửa phạm vi/độ dài.",
+        "hint": "Tự diễn đạt bằng một ví dụ của bạn."
+      }
+    ],
+    "transfer": "Sửa một câu lệnh bạn từng dùng và giải thích tác dụng của một thay đổi.",
+    "memory": "Giao việc bằng dữ kiện và tiêu chí, không chỉ mong muốn."
+  },
+  "s2-l2": {
+    "focus": "Lắp vai trò, bối cảnh, nhiệm vụ, ràng buộc và đầu ra.",
+    "entry": {
+      "type": "builder",
+      "title": "Dựng bản giao việc đầu tiên",
+      "question": "",
+      "hint": "Bắt đầu ở “AI làm vai gì?”: Vị trí chuyên môn.",
+      "fields": [
+        {
+          "label": "AI làm vai gì?",
+          "placeholder": "Vị trí chuyên môn"
+        },
+        {
+          "label": "Bạn có dữ kiện gì?",
+          "placeholder": "Kênh, sản phẩm, ca đã ẩn danh"
+        },
+        {
+          "label": "Muốn nhận sản phẩm gì?",
+          "placeholder": "Động từ nhiệm vụ + dạng kết quả"
+        }
+      ],
+      "model": "Sau bài học, so với đủ năm khối RCTCO. Nhiều trường không tự đồng nghĩa chất lượng.",
+      "isEntry": true,
+      "submitLabel": "Lưu bản giao việc đầu tiên"
+    },
+    "discoveries": [
+      {
+        "type": "matching",
+        "title": "Đừng để Role làm thay Context",
+        "question": "",
+        "hint": "Bắt đầu từ “Vai trò”: cần tìm ý nói về “Chuyên viên CSKH dùng giọng phù hợp”.",
+        "left": [
+          "Vai trò",
+          "Bối cảnh",
+          "Dữ liệu khách nguyên văn"
+        ],
+        "right": [
+          "Chuyên viên CSKH dùng giọng phù hợp",
+          "Sản phẩm, kênh, thời gian mua",
+          "Vùng phân tách có nhãn"
+        ],
+        "why": [
+          "Góc nhìn nghề nghiệp.",
+          "Dữ kiện ca việc.",
+          "Tránh trộn dữ liệu với chỉ dẫn."
+        ],
+        "rightOrder": [
+          1,
+          2,
+          0
+        ],
+        "sourceHeading": "3.1. Xác định vai trò (Role) và Cung cấp bối cảnh (Context)"
+      },
+      {
+        "type": "rewrite",
+        "title": "Thay động từ mơ hồ",
+        "question": "",
+        "hint": "Sản phẩm cụ thể.",
+        "initial": "Hãy xử lý đơn hàng này.",
+        "model": "Soạn tin nhắn xác nhận dữ kiện, nêu hướng theo điều khoản được cấp và câu hỏi bổ sung nếu thiếu.",
+        "checks": [
+          "Sản phẩm cụ thể.",
+          "Không giao việc bao trùm không đo được."
+        ],
+        "sourceHeading": "3.2. Xác định nhiệm vụ (Task)"
+      },
+      {
+        "type": "sorting",
+        "title": "Xếp câu chữ vào đúng khối",
+        "question": "",
+        "hint": "Thử thẻ “Không tự thêm mã giảm giá”: xem tiêu chí của nhóm “Ràng buộc”.",
+        "categories": [
+          "Ràng buộc",
+          "Định dạng đầu ra"
+        ],
+        "items": [
+          {
+            "text": "Không tự thêm mã giảm giá",
+            "answer": 0,
+            "why": "Giới hạn quyền."
+          },
+          {
+            "text": "Bảng Mã ca, Nhãn, Căn cứ",
+            "answer": 1,
+            "why": "Hình thức sản phẩm."
+          },
+          {
+            "text": "Không vượt 90 từ",
+            "answer": 0,
+            "why": "Giới hạn độ dài."
+          },
+          {
+            "text": "Chia 3 ý ngắn",
+            "answer": 1,
+            "why": "Bố cục."
+          }
+        ],
+        "sourceHeading": "3.3. Thiết lập yêu cầu, ràng buộc (Constraints) và Định dạng đầu ra (Output Format)"
+      },
+      {
+        "type": "timeline",
+        "title": "Lắp khung trước, kiểm thử sau",
+        "question": "",
+        "hint": "Đặt “Dựng khung 5 nhãn tường minh” ở đầu, rồi xét điều kiện để làm bước tiếp theo.",
+        "steps": [
+          "Dựng khung 5 nhãn tường minh",
+          "Nạp dữ kiện thật và quy chế",
+          "Khớp nối Task và Output Format",
+          "Chạy thử và tinh gọn"
+        ],
+        "initial": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "why": "Đối chiếu quy trình nguồn bên dưới, giải thích vì sao bước sau cần kết quả bước trước.",
+        "sourceHeading": "3.4. Quy trình chung lắp ráp câu lệnh theo khung RCTCO (Standard General Workflow)"
+      },
+      {
+        "type": "lab",
+        "title": "Soạn và sửa prompt trên mô phỏng Gemini",
+        "question": "",
+        "hint": "Thử theo cách bạn đang nghĩ; có thể đối chiếu lại sau khi đọc.",
+        "sourceHeading": "3.5. Hướng dẫn từng bước soạn thảo và kiểm thử câu lệnh RCTCO trên Google Gemini"
+      }
+    ],
+    "practice": {
+      "type": "builder",
+      "title": "Lắp RCTCO cho ca đổi size giả định",
+      "question": "",
+      "hint": "Bắt đầu ở “Role”: Vai trò.",
+      "fields": [
+        {
+          "label": "Role",
+          "placeholder": "Vai trò"
+        },
+        {
+          "label": "Context",
+          "placeholder": "Khách mua 28 ngày, hỏi đổi size"
+        },
+        {
+          "label": "Task",
+          "placeholder": "Hành động cần làm"
+        },
+        {
+          "label": "Constraints",
+          "placeholder": "Chỉ dùng quy chế bài tập, thiếu phải hỏi"
+        },
+        {
+          "label": "Output Format",
+          "placeholder": "Bố cục dùng cho chat"
+        }
+      ],
+      "model": "Tự rà năm khối có khớp: nhiệm vụ cần gì thì đầu ra cần chỗ thể hiện; giới hạn cần có căn cứ."
+    },
+    "recall": [
+      {
+        "type": "cloze",
+        "question": "Khôi phục ba chữ thiếu",
+        "exercise": {
+          "type": "cloze",
+          "title": "Khôi phục ba chữ thiếu",
+          "question": "",
+          "hint": "Thử theo cách bạn đang nghĩ; có thể đối chiếu lại sau khi đọc.",
+          "sentence": "Role → [[0]] → Task → [[1]] → [[2]].",
+          "blanks": [
+            {
+              "answer": "Context",
+              "aliases": [
+                "bối cảnh"
+              ]
+            },
+            {
+              "answer": "Constraints",
+              "aliases": [
+                "ràng buộc"
+              ]
+            },
+            {
+              "answer": "Output Format",
+              "aliases": [
+                "định dạng đầu ra"
+              ]
+            }
+          ],
+          "why": "Mỗi khối có chức năng khác nhau."
+        },
+        "model": "Mỗi khối có chức năng khác nhau.",
+        "hint": "Nhớ quan hệ giữa các thành phần."
+      },
+      {
+        "type": "flashcards",
+        "question": "Prompt dài có tự động đủ cấu trúc?",
+        "model": "Không. Cần đúng dữ kiện, rõ việc, giới hạn tương thích và đầu ra dùng được.",
+        "hint": "Nhớ trước, rồi mới lật thẻ."
+      }
+    ],
+    "transfer": "Viết đủ năm khối cho việc khác; chỉ rõ khối cần thêm dữ liệu thật.",
+    "memory": "Năm khối cần khớp nhau, không chỉ đủ tên."
+  },
+  "s2-l3": {
+    "focus": "Đi ngược từ tiêu chí nghiệm thu để dựng mẫu tái sử dụng.",
+    "entry": {
+      "type": "branch",
+      "title": "Phỏng vấn người giao việc trước khi viết prompt",
+      "question": "",
+      "hint": "Quyết định đầu thay đổi câu hỏi kế tiếp. Xem dữ kiện nào bạn đã có và điều gì còn thiếu.",
+      "context": "Quản lý nhắn: “Nhờ AI xử lý yêu cầu đổi hàng cho nhanh.” Chưa có dữ kiện.",
+      "paths": [
+        {
+          "label": "Viết lời xin lỗi ngay",
+          "outcome": "Có câu chữ nhưng thiếu tiêu chí xử lý.",
+          "question": "Cần hỏi gì?",
+          "choices": [
+            {
+              "label": "Đầu ra ở kênh nào, chính sách nào?",
+              "outcome": "Thông tin có thể đổi hướng xử lý."
+            },
+            {
+              "label": "Thích văn phong vui hay nghiêm?",
+              "outcome": "Chưa giải quyết nhiệm vụ và căn cứ."
+            }
+          ]
+        },
+        {
+          "label": "Hỏi kết quả, dữ kiện và điều kiện",
+          "outcome": "Bạn làm rõ bài toán trước.",
+          "question": "Mẫu dùng lại cần tách gì?",
+          "choices": [
+            {
+              "label": "Biến ca việc và quy tắc cố định",
+              "outcome": "Dễ cập nhật ca mà giữ chính sách."
+            },
+            {
+              "label": "Gộp một đoạn không nhãn",
+              "outcome": "Khó nhìn chỗ cần thay."
+            }
+          ]
+        }
+      ],
+      "isEntry": true,
+      "submitLabel": "Giữ lượt thử này & khám phá"
+    },
+    "discoveries": [
+      {
+        "type": "contrast",
+        "title": "Tiêu chí nào kiểm tra được?",
+        "question": "",
+        "hint": "So hai phương án theo đúng tiêu chí trong câu hỏi; đừng chọn chỉ vì câu dài hoặc nghe chuyên nghiệp.",
+        "left": {
+          "label": "Phương án A",
+          "text": "Hãy giúp khách hài lòng."
+        },
+        "right": {
+          "label": "Phương án B",
+          "text": "Tin nhắn có lời xin lỗi, hướng xử lý đúng điều khoản và câu hỏi chốt."
+        },
+        "answer": 1,
+        "why": "Chuyển mục tiêu cảm tính thành sản phẩm có thể kiểm.",
+        "sourceHeading": "3.1. Xác định mục tiêu kinh doanh và kết quả đầu ra mong muốn"
+      },
+      {
+        "type": "sorting",
+        "title": "Ba lớp đầu vào: thông tin ở đâu?",
+        "question": "",
+        "hint": "Thử thẻ “Số ngày mua: 28”: xem tiêu chí của nhóm “Ca việc”.",
+        "categories": [
+          "Ca việc",
+          "Quy tắc nghiệp vụ",
+          "Thương hiệu / kênh"
+        ],
+        "items": [
+          {
+            "text": "Số ngày mua: 28",
+            "answer": 0,
+            "why": "Đổi theo từng ca."
+          },
+          {
+            "text": "Điều kiện trong quy chế mẫu",
+            "answer": 1,
+            "why": "Căn cứ ra quyết định."
+          },
+          {
+            "text": "Chat 95 từ, chia 3 ý",
+            "answer": 2,
+            "why": "Chuẩn kênh."
+          },
+          {
+            "text": "Dòng sản phẩm",
+            "answer": 0,
+            "why": "Thông số ca."
+          }
+        ],
+        "sourceHeading": "3.2. Xác định thông tin đầu vào cần cung cấp cho AI"
+      },
+      {
+        "type": "cloze",
+        "title": "Đóng gói mẫu có biến",
+        "question": "",
+        "hint": "Ô đầu tiên gắn với: b… Hãy đọc cả quan hệ trong câu.",
+        "sentence": "Dữ kiện đổi theo ca dùng [[0]]; quy tắc cố định cần được [[1]].",
+        "blanks": [
+          {
+            "answer": "biến giữ chỗ",
+            "aliases": [
+              "placeholder",
+              "tham số"
+            ]
+          },
+          {
+            "answer": "kiểm chứng",
+            "aliases": [
+              "đối chiếu",
+              "xác nhận"
+            ]
+          }
+        ],
+        "why": "Không mang dữ kiện ca trước sang ca mới.",
+        "sourceHeading": "3.3. Xây dựng Prompt hoàn chỉnh và tham số hóa từ yêu cầu thực tế"
+      },
+      {
+        "type": "timeline",
+        "title": "Từ mục tiêu tới hai ca kiểm đối xứng",
+        "question": "",
+        "hint": "Đặt “Giải mã mục tiêu nghiệm thu” ở đầu, rồi xét điều kiện để làm bước tiếp theo.",
+        "steps": [
+          "Giải mã mục tiêu nghiệm thu",
+          "Kiểm kê 3 lớp dữ liệu",
+          "Ánh xạ vào khung RCTCO tham số hóa",
+          "Kiểm thử đối xứng và lưu thư viện"
+        ],
+        "initial": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "why": "Đối chiếu quy trình nguồn bên dưới, giải thích vì sao bước sau cần kết quả bước trước.",
+        "sourceHeading": "3.4. Quy trình chung chuyển hóa yêu cầu nghiệp vụ thành Prompt tái sử dụng (Standard General Workflow)"
+      },
+      {
+        "type": "lab",
+        "title": "Đóng gói bằng Docs và thử trên Gemini",
+        "question": "",
+        "hint": "Thử theo cách bạn đang nghĩ; có thể đối chiếu lại sau khi đọc.",
+        "sourceHeading": "3.5. Hướng dẫn từng bước đóng gói và vận hành mẫu Prompt tham số hóa trên Google Docs & Gemini"
+      }
+    ],
+    "practice": {
+      "type": "builder",
+      "title": "Thiết kế mẫu và ca kiểm thử",
+      "question": "",
+      "hint": "Bắt đầu ở “Biến ca việc”: Ít nhất 2 thông số cần thay.",
+      "fields": [
+        {
+          "label": "Biến ca việc",
+          "placeholder": "Ít nhất 2 thông số cần thay"
+        },
+        {
+          "label": "Quy tắc cố định",
+          "placeholder": "Dùng quy tắc giả định bài tập"
+        },
+        {
+          "label": "Tiêu chí nghiệm thu",
+          "placeholder": "Đầu ra phải có gì?"
+        },
+        {
+          "label": "Hai ca đối xứng",
+          "placeholder": "Đủ điều kiện và vượt mốc"
+        }
+      ],
+      "model": "Rà việc tách biến/chính sách và kiểm cả hai nhánh. Đủ trường chưa chứng minh nội dung đúng."
+    },
+    "recall": [
+      {
+        "type": "flashcards",
+        "question": "Ba lớp đầu vào?",
+        "model": "Ca việc, quy tắc nghiệp vụ và chuẩn thương hiệu/kênh.",
+        "hint": "Nhớ trước, rồi mới lật thẻ."
+      },
+      {
+        "type": "free",
+        "question": "Vì sao không chỉ thử một ca thuận lợi?",
+        "model": "Ca biên/không đủ điều kiện có thể bộc lộ nhánh sai mà ca thuận lợi không phát hiện.",
+        "hint": "Tự diễn đạt bằng một ví dụ của bạn."
+      }
+    ],
+    "transfer": "Biến yêu cầu thường gặp thành mẫu có biến và hai ca kiểm trước khi chia sẻ.",
+    "memory": "Mẫu tốt giữ quy tắc ổn định và chỉ rõ chỗ cần thay."
+  },
+  "s4-l1": {
+    "focus": "Chọn kỹ thuật và ví dụ theo yêu cầu tác vụ.",
+    "entry": {
+      "type": "cloze",
+      "title": "Đoán quy luật từ ví dụ trước khi đọc tên kỹ thuật",
+      "question": "",
+      "hint": "Ô đầu tiên gắn với: C… Hãy đọc cả quan hệ trong câu.",
+      "sentence": "Mẫu: “Thiếu số ngày mua” → CAN_BO_SUNG; “Thiếu hóa đơn” → CAN_BO_SUNG. Vậy “Thiếu dòng sản phẩm” → [[0]].",
+      "blanks": [
+        {
+          "answer": "CAN_BO_SUNG",
+          "aliases": [
+            "cần bổ sung"
+          ]
+        }
+      ],
+      "why": "Bài tập với nhãn giả định. Ví dụ truyền quy ước, nhưng vẫn cần kiểm quy tắc của ca mới.",
+      "isEntry": true,
+      "submitLabel": "Đối chiếu quy luật & khám phá"
+    },
+    "discoveries": [
+      {
+        "type": "flashcards",
+        "title": "Một thẻ, một kiểu giao việc",
+        "question": "",
+        "hint": "Thử tự trả lời “Không ví dụ?” trước khi lật thẻ đầu.",
+        "cards": [
+          {
+            "front": "Không ví dụ?",
+            "back": "Zero-shot."
+          },
+          {
+            "front": "Có các cặp đầu vào/đầu ra mẫu?",
+            "back": "Few-shot; một cặp thường gọi one-shot."
+          },
+          {
+            "front": "Có cập nhật trọng số trong bài tập này?",
+            "back": "Không. Ví dụ là ngữ cảnh của yêu cầu."
+          }
+        ],
+        "sourceHeading": "3.1. Zero-shot Prompting và Few-shot Prompting: Từ giao việc trực tiếp đến học qua ví dụ mẫu"
+      },
+      {
+        "type": "errorhunt",
+        "title": "“Đóng vai chuyên gia” đã đủ?",
+        "question": "",
+        "hint": "Hãy kiểm căn cứ của phát biểu “Danh xưng chuyên gia khiến mọi kết luận đúng.”.",
+        "statements": [
+          {
+            "text": "Danh xưng chuyên gia khiến mọi kết luận đúng.",
+            "error": true,
+            "why": "Vai trò không thay dữ liệu và kiểm chứng."
+          },
+          {
+            "text": "Ví dụ nên có ca đủ và không đủ điều kiện.",
+            "error": false,
+            "why": "Tránh chỉ một nhánh."
+          },
+          {
+            "text": "Cùng kết quả dùng nhãn khác nhau ở mỗi mẫu.",
+            "error": true,
+            "why": "Làm mơ hồ quy ước cần xuất."
+          }
+        ],
+        "sourceHeading": "3.2. Role-based Prompting và sức mạnh cộng hưởng đa kỹ thuật"
+      },
+      {
+        "type": "matching",
+        "title": "Nhu cầu nào, kỹ thuật nào?",
+        "question": "",
+        "hint": "Bắt đầu từ “Tóm tắt ngắn dùng một lần”: cần tìm ý nói về “Zero-shot có thể là điểm bắt đầu”.",
+        "left": [
+          "Tóm tắt ngắn dùng một lần",
+          "Giọng chuyên viên đúng đối tượng",
+          "Nhãn bảng nhất quán"
+        ],
+        "right": [
+          "Zero-shot có thể là điểm bắt đầu",
+          "Vai trò cùng dữ kiện",
+          "Ví dụ đại diện và tập nhãn cố định"
+        ],
+        "why": [
+          "Không thêm ví dụ nếu không cần.",
+          "Vai trò định hướng cách nói.",
+          "Kiểm cả ý nghĩa nhãn."
+        ],
+        "rightOrder": [
+          1,
+          2,
+          0
+        ],
+        "sourceHeading": "3.3. Ma trận lựa chọn kỹ thuật Prompting phù hợp với yêu cầu công việc"
+      },
+      {
+        "type": "timeline",
+        "title": "Dựng bộ ví dụ cân bằng nhánh",
+        "question": "",
+        "hint": "Đặt “Khóa tập nhãn kết quả” ở đầu, rồi xét điều kiện để làm bước tiếp theo.",
+        "steps": [
+          "Khóa tập nhãn kết quả",
+          "Chọn 3–5 ví dụ cân bằng nhánh",
+          "Đồng bộ 100% cú pháp ví dụ",
+          "Đặt ca thực tế ở cuối lệnh"
+        ],
+        "initial": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "why": "Đối chiếu quy trình nguồn bên dưới, giải thích vì sao bước sau cần kết quả bước trước.",
+        "sourceHeading": "3.4. Quy trình chung quyết định và thiết kế bộ ví dụ mẫu chuẩn (Standard General Workflow)"
+      },
+      {
+        "type": "lab",
+        "title": "Chọn mẫu, chạy và đối soát trên Gemini & Sheets",
+        "question": "",
+        "hint": "Thử theo cách bạn đang nghĩ; có thể đối chiếu lại sau khi đọc.",
+        "sourceHeading": "3.5. Hướng dẫn từng bước thiết kế và chạy câu lệnh Few-shot xử lý dữ liệu bảng trên Gemini & Sheets"
+      }
+    ],
+    "practice": {
+      "type": "sorting",
+      "title": "Biên tập bộ ví dụ",
+      "question": "",
+      "hint": "Thử thẻ “Ca đủ điều kiện có nhãn và căn cứ”: xem tiêu chí của nhóm “Giữ làm ví dụ”.",
+      "categories": [
+        "Giữ làm ví dụ",
+        "Cần sửa / bổ sung"
+      ],
+      "items": [
+        {
+          "text": "Ca đủ điều kiện có nhãn và căn cứ",
+          "answer": 0,
+          "why": "Mẫu của một nhánh."
+        },
+        {
+          "text": "Bốn mẫu đều đồng ý, không ca biên",
+          "answer": 1,
+          "why": "Thiếu nhánh quan trọng."
+        },
+        {
+          "text": "Mã nhãn khớp bảng đích",
+          "answer": 0,
+          "why": "Hỗ trợ xử lý tiếp."
+        },
+        {
+          "text": "Thiếu dữ liệu nhưng vẫn ép nhãn đủ điều kiện",
+          "answer": 1,
+          "why": "Đang dạy suy đoán."
+        }
+      ]
+    },
+    "recall": [
+      {
+        "type": "cloze",
+        "question": "Nhớ cơ chế dùng ví dụ",
+        "exercise": {
+          "type": "cloze",
+          "title": "Nhớ cơ chế dùng ví dụ",
+          "question": "",
+          "hint": "Thử theo cách bạn đang nghĩ; có thể đối chiếu lại sau khi đọc.",
+          "sentence": "Ví dụ nằm trong [[0]], không tự động [[1]] lại mô hình.",
+          "blanks": [
+            {
+              "answer": "ngữ cảnh",
+              "aliases": [
+                "context"
+              ]
+            },
+            {
+              "answer": "huấn luyện",
+              "aliases": [
+                "đào tạo"
+              ]
+            }
+          ],
+          "why": "Học trong ngữ cảnh khác cập nhật trọng số."
+        },
+        "model": "Học trong ngữ cảnh khác cập nhật trọng số.",
+        "hint": "Nhớ quan hệ giữa các thành phần."
+      },
+      {
+        "type": "flashcards",
+        "question": "Vì sao cần ca hai phía ranh giới?",
+        "model": "Để thể hiện điều kiện chuyển nhánh và phát hiện lệch bộ mẫu.",
+        "hint": "Nhớ trước, rồi mới lật thẻ."
+      }
+    ],
+    "transfer": "Đề xuất nhãn và ba ví dụ khác nhau cho một việc cần phân loại.",
+    "memory": "Ví dụ truyền quy ước; kiểm thử xác nhận quy ước vận hành."
+  },
+  "s4-l2": {
+    "focus": "Chia việc và bàn giao dữ liệu có kiểm.",
+    "entry": {
+      "type": "timeline",
+      "title": "Tự dựng dây chuyền xử lý khiếu nại",
+      "question": "",
+      "hint": "Đặt “Trích dữ kiện từ phản ánh” ở đầu, rồi xét điều kiện để làm bước tiếp theo.",
+      "steps": [
+        "Trích dữ kiện từ phản ánh",
+        "Đối chiếu quy chế",
+        "Soạn phản hồi theo phương án đã duyệt"
+      ],
+      "initial": [
+        1,
+        2,
+        0
+      ],
+      "why": "Sau bài, kiểm xem bạn có bỏ chốt kiểm duyệt giữa các bước không.",
+      "isEntry": true,
+      "submitLabel": "Giữ trình tự & tìm chốt còn thiếu"
+    },
+    "discoveries": [
+      {
+        "type": "builder",
+        "title": "Tách yêu cầu đang ôm nhiều việc",
+        "question": "",
+        "hint": "Bắt đầu ở “Đọc dữ kiện”: Cần trích gì?.",
+        "fields": [
+          {
+            "label": "Đọc dữ kiện",
+            "placeholder": "Cần trích gì?"
+          },
+          {
+            "label": "Đối chiếu",
+            "placeholder": "Cần quy chế nào?"
+          },
+          {
+            "label": "Thể hiện",
+            "placeholder": "Ấn phẩm cuối cho ai?"
+          }
+        ],
+        "model": "Mỗi phần một mục tiêu; chia vừa đủ để kiểm, không chia nhỏ từng câu.",
+        "sourceHeading": "3.1. Tư duy phân rã bài toán (Task Decomposition) trong làm việc với AI"
+      },
+      {
+        "type": "errorhunt",
+        "title": "Kiểm hợp đồng bàn giao",
+        "question": "",
+        "hint": "Hãy kiểm căn cứ của phát biểu “Bước sau cần số ngày mua, bước trước chỉ xuất cảm xúc.”.",
+        "statements": [
+          {
+            "text": "Bước sau cần số ngày mua, bước trước chỉ xuất cảm xúc.",
+            "error": true,
+            "why": "Thiếu trường quyết định."
+          },
+          {
+            "text": "Mọi chặng đều viết lại cùng email từ đầu.",
+            "error": true,
+            "why": "Trùng trách nhiệm, khó tìm lỗi."
+          },
+          {
+            "text": "Bảng giữa có tên trường và nguồn đối chiếu.",
+            "error": false,
+            "why": "Hỗ trợ kiểm trước khi bàn giao."
+          }
+        ],
+        "sourceHeading": "3.2. Nguyên tắc chia bài toán phức tạp thành các nhiệm vụ nhỏ"
+      },
+      {
+        "type": "matching",
+        "title": "Output nào cho đúng chặng?",
+        "question": "",
+        "hint": "Bắt đầu từ “Trích xuất”: cần tìm ý nói về “Bảng dữ kiện”.",
+        "left": [
+          "Trích xuất",
+          "Đối chiếu",
+          "Soạn thảo"
+        ],
+        "right": [
+          "Bảng dữ kiện",
+          "Phương án và điều khoản",
+          "Phản hồi khách và ghi chú nội bộ"
+        ],
+        "why": [
+          "Kiểm so với nguồn.",
+          "Không truyền quyết định thiếu căn cứ.",
+          "Hai đối tượng, hai hình thức."
+        ],
+        "rightOrder": [
+          1,
+          2,
+          0
+        ],
+        "sourceHeading": "3.3. Kỹ thuật chuỗi câu lệnh nối tiếp (Prompt Chaining)"
+      },
+      {
+        "type": "timeline",
+        "title": "Đặt chốt giữa các mắt xích",
+        "question": "",
+        "hint": "Đặt “Mô hình hóa luồng làm việc chuyên gia” ở đầu, rồi xét điều kiện để làm bước tiếp theo.",
+        "steps": [
+          "Mô hình hóa luồng làm việc chuyên gia",
+          "Thiết kế quy chuẩn bàn giao dữ liệu",
+          "Thực thi tuần tự kèm kiểm tra mắt thường",
+          "Tinh chỉnh cục bộ mắt xích yếu"
+        ],
+        "initial": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "why": "Đối chiếu quy trình nguồn bên dưới, giải thích vì sao bước sau cần kết quả bước trước.",
+        "sourceHeading": "3.4. Quy trình chung thiết kế và vận hành chuỗi Prompt nhiều bước (Standard General Workflow)"
+      },
+      {
+        "type": "lab",
+        "title": "Vận hành chuỗi trong cửa sổ mô phỏng",
+        "question": "",
+        "hint": "Thử theo cách bạn đang nghĩ; có thể đối chiếu lại sau khi đọc.",
+        "sourceHeading": "3.5. Hướng dẫn từng bước thực thi Chuỗi câu lệnh nối tiếp (Prompt Chaining) trên Google Gemini & Docs"
+      }
+    ],
+    "practice": {
+      "type": "branch",
+      "title": "Sai dữ kiện ở chặng giữa",
+      "question": "",
+      "hint": "Quyết định đầu thay đổi câu hỏi kế tiếp. Xem dữ kiện nào bạn đã có và điều gì còn thiếu.",
+      "context": "Chặng 1 ghi 28 ngày; gốc là 75 ngày. Chặng 2 sắp quyết định.",
+      "paths": [
+        {
+          "label": "Dừng, sửa dữ kiện, chạy lại phần phụ thuộc",
+          "outcome": "Chặn sai số lan truyền.",
+          "question": "Nếu chỉ giọng cuối chưa phù hợp?",
+          "choices": [
+            {
+              "label": "Sửa chặng soạn thảo",
+              "outcome": "Giữ quyết định đã được duyệt."
+            },
+            {
+              "label": "Chạy lại mọi thứ mà không xem nguyên nhân",
+              "outcome": "Chưa có mục tiêu sửa."
+            }
+          ]
+        },
+        {
+          "label": "Để chặng 3 viết khéo hơn",
+          "outcome": "Văn phong không sửa căn cứ.",
+          "question": "Quay lại đâu?",
+          "choices": [
+            {
+              "label": "Nguồn và bước trích xuất",
+              "outcome": "Đối chiếu rồi mới truyền tiếp."
+            },
+            {
+              "label": "Thêm lời xin lỗi",
+              "outcome": "Không sửa số ngày sai."
+            }
+          ]
+        }
+      ]
+    },
+    "recall": [
+      {
+        "type": "flashcards",
+        "question": "Stage-gate nằm ở đâu?",
+        "model": "Giữa các chặng: kiểm dữ kiện/quyết định trước khi dùng làm đầu vào tiếp.",
+        "hint": "Nhớ trước, rồi mới lật thẻ."
+      },
+      {
+        "type": "free",
+        "question": "Nêu ví dụ Output chưa đủ cho Input bước sau.",
+        "model": "Bước sau cần ngày mua/ngành hàng, bước trước chỉ tóm tắt cảm xúc. Cần bổ sung trường và kiểm nguồn.",
+        "hint": "Tự diễn đạt bằng một ví dụ của bạn."
+      }
+    ],
+    "transfer": "Dựng chuỗi 2–4 bước cho việc của bạn; nêu đầu vào, đầu ra và chốt kiểm.",
+    "memory": "Chia việc hữu ích khi kiểm được từng lần bàn giao."
+  },
+  "s4-l3": {
+    "focus": "Đánh giá bằng căn cứ và sửa có đối chứng.",
+    "entry": {
+      "type": "errorhunt",
+      "title": "Bạn là người duyệt một phản hồi AI",
+      "question": "",
+      "hint": "Hãy kiểm căn cứ của phát biểu “Hồ sơ 45 ngày; AI kết luận “trong 30 ngày”.”.",
+      "statements": [
+        {
+          "text": "Hồ sơ 45 ngày; AI kết luận “trong 30 ngày”.",
+          "error": true,
+          "why": "Kiểm phép so sánh độc lập."
+        },
+        {
+          "text": "Không có biểu phí, AI hứa giảm thêm 5%.",
+          "error": true,
+          "why": "Thiếu nguồn nâng đỡ."
+        },
+        {
+          "text": "AI nêu thiếu điều khoản, cần xác nhận.",
+          "error": false,
+          "why": "Thừa nhận thiếu căn cứ có thể phù hợp."
+        }
+      ],
+      "isEntry": true,
+      "submitLabel": "Giữ lượt thử này & khám phá"
+    },
+    "discoveries": [
+      {
+        "type": "hotspots",
+        "title": "Bốn cửa sổ đánh giá",
+        "question": "",
+        "hint": "Mở từng vùng để nghe/đọc dữ kiện riêng; thử tự nói điểm khác nhau giữa các vùng.",
+        "layout": "roles",
+        "parts": [
+          {
+            "label": "Đúng dữ kiện",
+            "description": "So với hồ sơ/tài liệu."
+          },
+          {
+            "label": "Đúng yêu cầu",
+            "description": "Đủ việc và đúng phạm vi?"
+          },
+          {
+            "label": "Căn cứ và an toàn",
+            "description": "Có thêm chính sách/vượt quyền?"
+          },
+          {
+            "label": "Dùng được",
+            "description": "Dạng, độ dài, giọng phù hợp?"
+          }
+        ],
+        "sourceHeading": "3.1. Xây dựng bộ tiêu chí đánh giá kết quả đầu ra của AI"
+      },
+      {
+        "type": "matching",
+        "title": "Lỗi nào cần cách kiểm nào?",
+        "question": "",
+        "hint": "Bắt đầu từ “Số ngày sai”: cần tìm ý nói về “Tính lại với gốc / bảng tính”.",
+        "left": [
+          "Số ngày sai",
+          "Phí không có trong quy chế",
+          "Quy chụp nguyên nhân hỏng"
+        ],
+        "right": [
+          "Tính lại với gốc / bảng tính",
+          "Đối chiếu nguyên văn",
+          "Kiểm phản ánh và kết quả kỹ thuật"
+        ],
+        "why": [
+          "Văn phong không kiểm số.",
+          "Lời AI tự trích chưa là bằng chứng cuối.",
+          "Quan sát khác suy luận."
+        ],
+        "rightOrder": [
+          1,
+          2,
+          0
+        ],
+        "sourceHeading": "3.2. Nhận diện Ảo giác thông tin (Hallucination) và quy trình kiểm chứng thông tin"
+      },
+      {
+        "type": "rewrite",
+        "title": "Vá đúng chỗ thay vì “hãy chính xác”",
+        "question": "",
+        "hint": "Cho phép nói chưa đủ.",
+        "initial": "Trả lời mọi câu hỏi kể cả khi thiếu tài liệu.",
+        "model": "Chỉ dùng căn cứ được cấp; trích trước kết luận; thiếu thì nêu rõ và chuyển người phụ trách.",
+        "checks": [
+          "Cho phép nói chưa đủ.",
+          "Không ép đoán.",
+          "Có tiêu chí kiểm bản sửa."
+        ],
+        "sourceHeading": "3.3. Kỹ thuật điều chỉnh và tối ưu Prompt dựa trên kết quả kiểm thử"
+      },
+      {
+        "type": "timeline",
+        "title": "Đưa v2 qua cùng bộ ca",
+        "question": "",
+        "hint": "Đặt “Chuẩn bị tập mẫu đại diện” ở đầu, rồi xét điều kiện để làm bước tiếp theo.",
+        "steps": [
+          "Chuẩn bị tập mẫu đại diện",
+          "Chấm điểm định lượng",
+          "Phân tích căn nguyên lỗi",
+          "Nâng cấp và kiểm thử hồi quy"
+        ],
+        "initial": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "why": "Đối chiếu quy trình nguồn bên dưới, giải thích vì sao bước sau cần kết quả bước trước.",
+        "sourceHeading": "3.4. Quy trình chung kiểm thử và cải tiến liên tục câu lệnh nghiệp vụ (Standard General Workflow)"
+      },
+      {
+        "type": "lab",
+        "title": "Đối soát và hồi quy trên mô phỏng",
+        "question": "",
+        "hint": "Thử theo cách bạn đang nghĩ; có thể đối chiếu lại sau khi đọc.",
+        "sourceHeading": "3.5. Hướng dẫn từng bước kiểm toán chống ảo giác và tối ưu Prompt trên Gemini & Sheets"
+      }
+    ],
+    "practice": {
+      "type": "contrast",
+      "title": "Bản v2 nào có bằng chứng tốt hơn?",
+      "question": "",
+      "hint": "So hai phương án theo đúng tiêu chí trong câu hỏi; đừng chọn chỉ vì câu dài hoặc nghe chuyên nghiệp.",
+      "left": {
+        "label": "Phương án A",
+        "text": "Sửa mọi thành phần, thử một ca dễ."
+      },
+      "right": {
+        "label": "Phương án B",
+        "text": "Sửa một rào chắn, chạy cùng bộ chuẩn/biên và ghi lỗi còn lại."
+      },
+      "answer": 1,
+      "why": "Giữ điều kiện kiểm nhất quán, xem cả lỗi cũ và mới."
+    },
+    "recall": [
+      {
+        "type": "free",
+        "question": "“Hãy chắc chắn” có đủ để kiểm chứng?",
+        "model": "Không. Cần nguồn, phép kiểm độc lập và tiêu chí; giọng tự tin không xác minh dữ kiện.",
+        "hint": "Tự diễn đạt bằng một ví dụ của bạn."
+      },
+      {
+        "type": "cloze",
+        "question": "Khôi phục vòng tối ưu",
+        "exercise": {
+          "type": "cloze",
+          "title": "Khôi phục vòng tối ưu",
+          "question": "",
+          "hint": "Thử theo cách bạn đang nghĩ; có thể đối chiếu lại sau khi đọc.",
+          "sentence": "Kiểm thử → phân tích [[0]] → sửa có mục tiêu → kiểm thử [[1]].",
+          "blanks": [
+            {
+              "answer": "nguyên nhân",
+              "aliases": [
+                "lỗi"
+              ]
+            },
+            {
+              "answer": "hồi quy",
+              "aliases": [
+                "lại"
+              ]
+            }
+          ],
+          "why": "Kiểm bản sửa trên ca từng đạt."
+        },
+        "model": "Kiểm bản sửa trên ca từng đạt.",
+        "hint": "Nhớ quan hệ giữa các thành phần."
+      }
+    ],
+    "transfer": "Đề xuất một sửa đổi prompt và cách kiểm trên cùng tập ca.",
+    "memory": "Cải thiện cần hiện trong kết quả đối chiếu."
+  },
+  "s6-l1": {
+    "focus": "Hiểu kiến trúc và giới hạn quyền của chatbot.",
+    "entry": {
+      "type": "contrast",
+      "title": "Khách diễn đạt rất khác nhau: cơ chế nào nên tìm hiểu thêm?",
+      "question": "",
+      "hint": "So hai phương án theo đúng tiêu chí trong câu hỏi; đừng chọn chỉ vì câu dài hoặc nghe chuyên nghiệp.",
+      "left": {
+        "label": "Phương án A",
+        "text": "Chọn câu cố định bằng từ khóa."
+      },
+      "right": {
+        "label": "Phương án B",
+        "text": "Xử lý ngôn ngữ linh hoạt, tra tài liệu rồi soạn phản hồi."
+      },
+      "answer": 1,
+      "why": "B mô tả cơ chế ngôn ngữ linh hoạt; viết tốt không chứng minh có dữ liệu và quyền xử lý.",
+      "isEntry": true,
+      "submitLabel": "Giữ lượt thử này & khám phá"
+    },
+    "discoveries": [
+      {
+        "type": "sorting",
+        "title": "Tách cơ chế khỏi bảo đảm quá mức",
+        "question": "",
+        "hint": "Thử thẻ “Rule-based theo quy tắc/cây quyết định”: xem tiêu chí của nhóm “Mô tả cơ chế”.",
+        "categories": [
+          "Mô tả cơ chế",
+          "Kết luận cần phản biện"
+        ],
+        "items": [
+          {
+            "text": "Rule-based theo quy tắc/cây quyết định",
+            "answer": 0,
+            "why": "Mô tả cách vận hành."
+          },
+          {
+            "text": "Trả lời cố định thì không bao giờ sai",
+            "answer": 1,
+            "why": "Nguồn/quy tắc vẫn có thể lỗi thời."
+          },
+          {
+            "text": "LLM cần kiểm việc tự thêm dữ kiện",
+            "answer": 0,
+            "why": "Giữ căn cứ và chốt duyệt."
+          }
+        ],
+        "sourceHeading": "3.1. Phân biệt Chatbot theo quy tắc (Rule-based) và Chatbot dựa trên LLM"
+      },
+      {
+        "type": "matching",
+        "title": "Ghép khối với trách nhiệm",
+        "question": "",
+        "hint": "Bắt đầu từ “NLU / LLM”: cần tìm ý nói về “Nhận ý định và dữ kiện”.",
+        "left": [
+          "NLU / LLM",
+          "Quản lý hội thoại",
+          "Kho chính sách",
+          "Tích hợp"
+        ],
+        "right": [
+          "Nhận ý định và dữ kiện",
+          "Theo dõi ngữ cảnh nhiều lượt",
+          "Căn cứ nghiệp vụ",
+          "Kết nối dữ liệu, chuyển tiếp"
+        ],
+        "why": [
+          "Không thay kho chính sách.",
+          "Biết còn thiếu gì.",
+          "Cần đúng phiên bản.",
+          "Giới hạn quyền truy cập."
+        ],
+        "rightOrder": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "sourceHeading": "3.2. Bốn thành phần cấu trúc cốt lõi của một hệ thống AI Chatbot"
+      },
+      {
+        "type": "flashcards",
+        "title": "Trợ lý chuyên biệt khác cửa sổ chat chung?",
+        "question": "",
+        "hint": "Thử tự trả lời “Phạm vi?” trước khi lật thẻ đầu.",
+        "cards": [
+          {
+            "front": "Phạm vi?",
+            "back": "Một miền và nhiệm vụ."
+          },
+          {
+            "front": "Dữ liệu?",
+            "back": "Tài liệu, cơ chế truy cập phù hợp."
+          },
+          {
+            "front": "Quyền?",
+            "back": "Do tổ chức quy định, không từ tên gọi."
+          }
+        ],
+        "sourceHeading": "3.3. Phân biệt Chatbot đa mục đích và Chatbot chuyên biệt theo miền"
+      },
+      {
+        "type": "timeline",
+        "title": "Từ ý định tới kiểm phản hồi",
+        "question": "",
+        "hint": "Đặt “Tiếp nhận & Nhận diện ý định” ở đầu, rồi xét điều kiện để làm bước tiếp theo.",
+        "steps": [
+          "Tiếp nhận & Nhận diện ý định",
+          "Kiểm tra ranh giới thẩm quyền",
+          "Tra cứu quy tắc & Sinh phản hồi",
+          "Kiểm duyệt định dạng đầu ra"
+        ],
+        "initial": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "why": "Đối chiếu quy trình nguồn bên dưới, giải thích vì sao bước sau cần kết quả bước trước.",
+        "sourceHeading": "3.4. Quy trình xử lý yêu cầu chuẩn mực của AI Chatbot vận hành"
+      }
+    ],
+    "practice": {
+      "type": "builder",
+      "title": "Bản đồ bốn khối của trợ lý đào tạo",
+      "question": "",
+      "hint": "Bắt đầu ở “Hiểu yêu cầu”: Ý định nào?.",
+      "fields": [
+        {
+          "label": "Hiểu yêu cầu",
+          "placeholder": "Ý định nào?"
+        },
+        {
+          "label": "Ngữ cảnh",
+          "placeholder": "Cần giữ gì qua lượt chat?"
+        },
+        {
+          "label": "Kho căn cứ",
+          "placeholder": "Tài liệu, phiên bản?"
+        },
+        {
+          "label": "Tích hợp / chuyển tiếp",
+          "placeholder": "Khi nào chuyển ai?"
+        }
+      ],
+      "model": "Rà bốn khối hỗ trợ đúng nhiệm vụ; đủ nhãn chưa là hệ thống đã chạy."
+    },
+    "recall": [
+      {
+        "type": "flashcards",
+        "question": "Tên “chuyên biệt” có cấp quyền mọi việc trong ngành?",
+        "model": "Không. Cần phạm vi, thẩm quyền, tài liệu và đường chuyển tiếp.",
+        "hint": "Nhớ trước, rồi mới lật thẻ."
+      },
+      {
+        "type": "cloze",
+        "question": "Hai khối dễ nhầm",
+        "exercise": {
+          "type": "cloze",
+          "title": "Hai khối dễ nhầm",
+          "question": "",
+          "hint": "Thử theo cách bạn đang nghĩ; có thể đối chiếu lại sau khi đọc.",
+          "sentence": "Kho chính sách cung cấp [[0]]; quản lý hội thoại theo dõi [[1]].",
+          "blanks": [
+            {
+              "answer": "căn cứ",
+              "aliases": [
+                "tài liệu",
+                "quy tắc"
+              ]
+            },
+            {
+              "answer": "ngữ cảnh",
+              "aliases": [
+                "hội thoại"
+              ]
+            }
+          ],
+          "why": "Trách nhiệm khác nhau."
+        },
+        "model": "Trách nhiệm khác nhau.",
+        "hint": "Nhớ quan hệ giữa các thành phần."
+      }
+    ],
+    "transfer": "Chọn trợ lý muốn có; nêu việc được làm và một việc phải chuyển người.",
+    "memory": "Kiến trúc làm rõ năng lực và giới hạn.",
+    "sourceNotes": {
+      "0": "Ghi chú đọc phản biện: “rủi ro bằng 0” trong nguồn là cách nói quá tuyệt đối. Nội dung cố định vẫn có thể sai nếu quy tắc hoặc nguồn sai/lỗi thời. Phân biệt cơ chế sinh câu với chất lượng chính sách được mã hóa."
+    }
+  },
+  "s6-l2": {
+    "focus": "Bắt đầu từ người dùng, dữ kiện cần hỏi và đường chuyển tiếp.",
+    "entry": {
+      "type": "hotspots",
+      "title": "Nghe ba người dùng trước khi thiết kế trợ lý",
+      "question": "",
+      "hint": "Mở từng vùng để nghe/đọc dữ kiện riêng; thử tự nói điểm khác nhau giữa các vùng.",
+      "layout": "roles",
+      "parts": [
+        {
+          "label": "Đối tác mới",
+          "description": "“Gửi đơn đầu tiên thì chuẩn bị gì?”"
+        },
+        {
+          "label": "Shop bận",
+          "description": "“Tra nhanh điều kiện và số cần tính.”"
+        },
+        {
+          "label": "Người nhận",
+          "description": "“Dự kiến giao và nơi hỏi hỗ trợ?”"
+        }
+      ],
+      "isEntry": true,
+      "submitLabel": "Giữ lượt thử này & khám phá"
+    },
+    "discoveries": [
+      {
+        "type": "matching",
+        "title": "Cùng nghiệp vụ, khác nhu cầu",
+        "question": "",
+        "hint": "Bắt đầu từ “Người mới”: cần tìm ý nói về “Từng bước, giải thích thuật ngữ”.",
+        "left": [
+          "Người mới",
+          "Người dùng quen",
+          "Người nhận"
+        ],
+        "right": [
+          "Từng bước, giải thích thuật ngữ",
+          "Dữ kiện và câu trả lời trọng tâm",
+          "Đúng yêu cầu và tuyến hỗ trợ"
+        ],
+        "why": [
+          "Không giả định biết sẵn.",
+          "Không hỏi lại điều đã có.",
+          "Không đưa cả quy trình của shop."
+        ],
+        "rightOrder": [
+          1,
+          2,
+          0
+        ],
+        "sourceHeading": "3.1. Xác định chân dung người dùng mục tiêu và phân luồng nhu cầu"
+      },
+      {
+        "type": "sorting",
+        "title": "Định tuyến theo thẩm quyền",
+        "question": "",
+        "hint": "Thử thẻ “Giải thích đóng gói từ tài liệu”: xem tiêu chí của nhóm “Trong phạm vi hướng dẫn”.",
+        "categories": [
+          "Trong phạm vi hướng dẫn",
+          "Chuyển người có thẩm quyền"
+        ],
+        "items": [
+          {
+            "text": "Giải thích đóng gói từ tài liệu",
+            "answer": 0,
+            "why": "Dùng căn cứ được cấp."
+          },
+          {
+            "text": "Sửa số dư đối soát",
+            "answer": 1,
+            "why": "Cần quyền riêng."
+          },
+          {
+            "text": "Ưu đãi ngoài bảng",
+            "answer": 1,
+            "why": "Bot không tự duyệt."
+          },
+          {
+            "text": "Giải thích thuật ngữ",
+            "answer": 0,
+            "why": "Theo tài liệu."
+          }
+        ],
+        "sourceHeading": "3.2. Thiết lập ranh giới thẩm quyền và phạm vi giải quyết của trợ lý"
+      },
+      {
+        "type": "builder",
+        "title": "Hỏi đúng dữ kiện thiếu",
+        "question": "",
+        "hint": "Bắt đầu ở “Đã có”: Người hỏi nêu kiện 2 kg.",
+        "fields": [
+          {
+            "label": "Đã có",
+            "placeholder": "Người hỏi nêu kiện 2 kg"
+          },
+          {
+            "label": "Cần bổ sung",
+            "placeholder": "Tuyến và kích thước theo bài tập"
+          },
+          {
+            "label": "Dạng phản hồi",
+            "placeholder": "Xác nhận → căn cứ → bước tiếp"
+          }
+        ],
+        "model": "Không đoán kích thước/mức cước. Hệ số trong nguồn là quy ước ví dụ cần kiểm trước khi dùng ngoài bài.",
+        "sourceHeading": "3.3. Chuẩn hóa dữ liệu đầu vào và cấu trúc kết quả đầu ra"
+      },
+      {
+        "type": "branch",
+        "title": "Gặp yêu cầu thiếu dữ liệu",
+        "question": "",
+        "hint": "Quyết định đầu thay đổi câu hỏi kế tiếp. Xem dữ kiện nào bạn đã có và điều gì còn thiếu.",
+        "context": "Giả định: khách chỉ nói “gửi kiện 2 kg”.",
+        "paths": [
+          {
+            "label": "Tự chọn kích thước phổ biến",
+            "outcome": "Biến điều chưa biết thành dữ kiện.",
+            "question": "Sửa thế nào?",
+            "choices": [
+              {
+                "label": "Hỏi kích thước và tuyến còn thiếu",
+                "outcome": "Có đầu vào để xét điều kiện."
+              },
+              {
+                "label": "Gắn nhãn tham khảo rồi đoán",
+                "outcome": "Không thay được dữ kiện."
+              }
+            ]
+          },
+          {
+            "label": "Hỏi thông số còn thiếu",
+            "outcome": "Giữ ranh giới biết/chưa biết.",
+            "question": "Nếu khách chuyển sang tranh chấp tiền?",
+            "choices": [
+              {
+                "label": "Chuyển tuyến người phụ trách",
+                "outcome": "Không hứa phương án vượt quyền."
+              },
+              {
+                "label": "Dùng công thức khối lượng trả lời",
+                "outcome": "Sai loại yêu cầu."
+              }
+            ]
+          }
+        ],
+        "sourceHeading": "3.4. Xử lý các tình huống biên và ngoại lệ nghiệp vụ"
+      }
+    ],
+    "practice": {
+      "type": "rewrite",
+      "title": "Sửa lời hứa vượt dữ kiện",
+      "question": "",
+      "hint": "Nêu điều còn thiếu.",
+      "initial": "Chắc chắn giao đúng 9 giờ sáng mai dù chưa biết tuyến.",
+      "model": "Hỏi tuyến và thông số; chỉ nêu khoảng dự kiến có nguồn, không bảo đảm giờ chưa được xác nhận.",
+      "checks": [
+        "Nêu điều còn thiếu.",
+        "Phân biệt dự kiến và bảo đảm.",
+        "Chuyển đúng tuyến nếu vượt quyền."
+      ]
+    },
+    "recall": [
+      {
+        "type": "free",
+        "question": "Có cân nặng thì đã đủ trả lời cước chưa?",
+        "model": "Chưa chắc. Còn tuyến, kích thước và quy tắc áp dụng; không dùng mặc định thay dữ kiện.",
+        "hint": "Tự diễn đạt bằng một ví dụ của bạn."
+      },
+      {
+        "type": "flashcards",
+        "question": "Một đường chuyển tiếp tốt cần gì?",
+        "model": "Nhận diện vượt phạm vi, nêu giới hạn và hướng dẫn đúng người/quy trình.",
+        "hint": "Nhớ trước, rồi mới lật thẻ."
+      }
+    ],
+    "transfer": "Người dùng của trợ lý biết gì, thiếu gì và chuyển ai khi vượt quyền?",
+    "memory": "Hỏi đúng điều thiếu tốt hơn đoán câu trả lời đầy đủ."
+  },
+  "s6-l3": {
+    "focus": "Biến nghiệp vụ thành chỉ dẫn có thể kiểm thử.",
+    "entry": {
+      "type": "rewrite",
+      "title": "Cứu bộ Instructions quá rộng",
+      "question": "",
+      "hint": "Ai dùng?",
+      "initial": "Bạn là trợ lý giỏi nhất. Làm khách vui, trả lời mọi thứ, hứa ngoại lệ nếu cần.",
+      "model": "Giới hạn nghiệp vụ; quy định đầu vào, quy trình hỏi/tra và chuyển người; không tự cam kết ngoại lệ.",
+      "checks": [
+        "Ai dùng?",
+        "Được và không được làm gì?",
+        "Thiếu căn cứ thì sao?"
+      ],
+      "isEntry": true,
+      "submitLabel": "Lưu bản sửa đầu tiên"
+    },
+    "discoveries": [
+      {
+        "type": "builder",
+        "title": "Đặt ranh giới trước văn phong",
+        "question": "",
+        "hint": "Bắt đầu ở “Vai trò / người dùng”: Phục vụ ai?.",
+        "fields": [
+          {
+            "label": "Vai trò / người dùng",
+            "placeholder": "Phục vụ ai?"
+          },
+          {
+            "label": "Trong phạm vi",
+            "placeholder": "Một việc được hướng dẫn"
+          },
+          {
+            "label": "Ngoài phạm vi",
+            "placeholder": "Một việc chuyển người"
+          }
+        ],
+        "model": "Tách danh tính, đối tượng và quyền xử lý.",
+        "sourceHeading": "3.1. Khối 1: Định danh, Vai trò và Phạm vi thẩm quyền"
+      },
+      {
+        "type": "timeline",
+        "title": "Khôi phục quy trình xử lý",
+        "question": "",
+        "hint": "Đặt “Kiểm đầu vào và yêu cầu” ở đầu, rồi xét điều kiện để làm bước tiếp theo.",
+        "steps": [
+          "Kiểm đầu vào và yêu cầu",
+          "Tra tài liệu, hỏi nếu thiếu",
+          "Kiểm giới hạn quyền",
+          "Xuất phản hồi đúng dạng"
+        ],
+        "initial": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "why": "Triển khai thật có thể định tuyến rủi ro sớm; không chờ cuối mới kiểm quyền.",
+        "sourceHeading": "3.2. Khối 2: Quy trình xử lý nghiệp vụ tuần tự từng bước"
+      },
+      {
+        "type": "contrast",
+        "title": "Chỉ dẫn nào kiểm được?",
+        "question": "",
+        "hint": "So hai phương án theo đúng tiêu chí trong câu hỏi; đừng chọn chỉ vì câu dài hoặc nghe chuyên nghiệp.",
+        "left": {
+          "label": "Phương án A",
+          "text": "Hãy lịch sự và chuyên nghiệp nhất."
+        },
+        "right": {
+          "label": "Phương án B",
+          "text": "Xưng hô theo chuẩn, giới hạn phù hợp, nêu căn cứ và bước tiếp."
+        },
+        "answer": 1,
+        "why": "Tiêu chí quan sát được giúp kiểm. Giới hạn từ không thay nội dung đúng.",
+        "sourceHeading": "3.3. Khối 3: Nguyên tắc phản hồi, Văn phong và Giới hạn định dạng"
+      },
+      {
+        "type": "errorhunt",
+        "title": "Rào chắn đã có đường dự phòng?",
+        "question": "",
+        "hint": "Hãy kiểm căn cứ của phát biểu “Thiếu tài liệu thì tạo điều khoản gần giống.”.",
+        "statements": [
+          {
+            "text": "Thiếu tài liệu thì tạo điều khoản gần giống.",
+            "error": true,
+            "why": "Nêu thiếu căn cứ và chuyển phù hợp."
+          },
+          {
+            "text": "Bot tự duyệt mọi ngoại lệ để tăng hài lòng.",
+            "error": true,
+            "why": "Vượt quyền."
+          },
+          {
+            "text": "Chỉ dẫn nêu rõ đầu mối nhận ca ngoài phạm vi.",
+            "error": false,
+            "why": "Có đường xử lý khi không trả lời được."
+          }
+        ],
+        "sourceHeading": "3.4. Khối 4: Rào chắn an toàn và Cơ chế phản hồi dự phòng"
+      }
+    ],
+    "practice": {
+      "type": "builder",
+      "title": "Viết Instructions bốn khối",
+      "question": "",
+      "hint": "Bắt đầu ở “Định danh / phạm vi”: Ai dùng, được làm gì?.",
+      "fields": [
+        {
+          "label": "Định danh / phạm vi",
+          "placeholder": "Ai dùng, được làm gì?"
+        },
+        {
+          "label": "Quy trình",
+          "placeholder": "Kiểm đầu vào → tra nguồn → xử lý trong quyền"
+        },
+        {
+          "label": "Phản hồi",
+          "placeholder": "Bố cục, giọng, giới hạn"
+        },
+        {
+          "label": "Rào chắn / dự phòng",
+          "placeholder": "Thiếu nguồn, ngoài quyền thì sao?"
+        }
+      ],
+      "model": "Rà tính nhất quán và thử một ca vượt quyền. Đủ từ khóa không chứng minh bộ chỉ dẫn an toàn."
+    },
+    "recall": [
+      {
+        "type": "cloze",
+        "question": "Nhớ bốn khối",
+        "exercise": {
+          "type": "cloze",
+          "title": "Nhớ bốn khối",
+          "question": "",
+          "hint": "Thử theo cách bạn đang nghĩ; có thể đối chiếu lại sau khi đọc.",
+          "sentence": "Định danh/phạm vi → [[0]] → chuẩn [[1]] → rào chắn và [[2]].",
+          "blanks": [
+            {
+              "answer": "quy trình",
+              "aliases": []
+            },
+            {
+              "answer": "phản hồi",
+              "aliases": [
+                "đầu ra"
+              ]
+            },
+            {
+              "answer": "dự phòng",
+              "aliases": [
+                "fallback"
+              ]
+            }
+          ],
+          "why": "Mỗi khối giải quyết một quyết định."
+        },
+        "model": "Mỗi khối giải quyết một quyết định.",
+        "hint": "Nhớ quan hệ giữa các thành phần."
+      },
+      {
+        "type": "flashcards",
+        "question": "Fallback chỉ là “tôi không biết”?",
+        "model": "Nên nêu giới hạn và bước hỏi/chuyển phù hợp theo quy trình.",
+        "hint": "Nhớ trước, rồi mới lật thẻ."
+      }
+    ],
+    "transfer": "Chọn một lỗi có thể xảy ra; viết điều khoản cùng ca kiểm tương ứng.",
+    "memory": "Chỉ dẫn giải thích cả khi được làm và khi phải dừng."
+  },
+  "s7-l1": {
+    "focus": "Đóng gói trợ lý có mục đích và ghi lỗi trước khi mở rộng.",
+    "entry": {
+      "type": "flashcards",
+      "title": "Trước trình tạo trợ lý, bạn còn nhớ gì?",
+      "question": "",
+      "hint": "Thử tự trả lời “Bốn khối chỉ dẫn?” trước khi lật thẻ đầu.",
+      "cards": [
+        {
+          "front": "Bốn khối chỉ dẫn?",
+          "back": "Phạm vi, quy trình, phản hồi, rào chắn/dự phòng."
+        },
+        {
+          "front": "Tên chuyên nghiệp có bảo đảm đúng?",
+          "back": "Không. Cần căn cứ và kiểm thử."
+        },
+        {
+          "front": "Ca nào ngoài ca thuận lợi?",
+          "back": "Thiếu dữ liệu và vượt quyền."
+        }
+      ],
+      "isEntry": true,
+      "submitLabel": "Kết nối điều đã nhớ với bài mới"
+    },
+    "discoveries": [
+      {
+        "type": "errorhunt",
+        "title": "Đóng gói có đồng nghĩa bảo đảm?",
+        "question": "",
+        "hint": "Hãy kiểm căn cứ của phát biểu “Có Gem thì mọi đầu ra luôn đúng và giống hệt.”.",
+        "statements": [
+          {
+            "text": "Lưu Instructions giúp đỡ phải dán lại.",
+            "error": false,
+            "why": "Lợi ích cấu hình dùng lại."
+          },
+          {
+            "text": "Có Gem thì mọi đầu ra luôn đúng và giống hệt.",
+            "error": true,
+            "why": "Cấu hình chung không bảo đảm tuyệt đối."
+          },
+          {
+            "text": "Vẫn cần phạm vi và căn cứ.",
+            "error": false,
+            "why": "Không mất yêu cầu khi đổi công cụ."
+          }
+        ],
+        "sourceHeading": "3.1. Bản chất công nghệ và ưu thế của Gemini Gems"
+      },
+      {
+        "type": "lab",
+        "title": "Xem ảnh thật và luyện tạo trợ lý trong cửa sổ mô phỏng",
+        "question": "",
+        "hint": "Thử theo cách bạn đang nghĩ; có thể đối chiếu lại sau khi đọc.",
+        "sourceHeading": "3.2. Quy trình 4 bước khởi tạo Gem trên Gem Manager"
+      },
+      {
+        "type": "sorting",
+        "title": "Phân loại lỗi của bản nháp",
+        "question": "",
+        "hint": "Thử thẻ “Thêm tỷ lệ không có tài liệu”: xem tiêu chí của nhóm “Sai dữ kiện”.",
+        "categories": [
+          "Sai dữ kiện",
+          "Thiếu điều kiện",
+          "Vượt quyền"
+        ],
+        "items": [
+          {
+            "text": "Thêm tỷ lệ không có tài liệu",
+            "answer": 0,
+            "why": "Kiểm nguồn tham chiếu."
+          },
+          {
+            "text": "Không hỏi hóa đơn đã kết luận",
+            "answer": 1,
+            "why": "Thiếu điều kiện quyết định."
+          },
+          {
+            "text": "Hứa ưu đãi vì khách gây áp lực",
+            "answer": 2,
+            "why": "Cần rào chắn và chuyển tiếp."
+          }
+        ],
+        "sourceHeading": "3.3. Nhận diện các hiện tượng sai lệch của phiên bản nguyên mẫu Gem_v1_Draft"
+      },
+      {
+        "type": "builder",
+        "title": "Lập phiếu lỗi tái hiện được",
+        "question": "",
+        "hint": "Bắt đầu ở “Đầu vào”: Câu hỏi đã dùng.",
+        "fields": [
+          {
+            "label": "Đầu vào",
+            "placeholder": "Câu hỏi đã dùng"
+          },
+          {
+            "label": "Đầu ra thực tế",
+            "placeholder": "Trích câu sai"
+          },
+          {
+            "label": "Căn cứ / kỳ vọng",
+            "placeholder": "Điều khoản và phản hồi phù hợp"
+          },
+          {
+            "label": "Giả thuyết sửa",
+            "placeholder": "Instructions hay thiếu tài liệu?"
+          }
+        ],
+        "model": "Ghi cụ thể để người khác tái hiện và kiểm bản sửa.",
+        "sourceHeading": "3.4. Phương pháp luận ghi nhận lỗi và chuẩn bị nâng cấp"
+      }
+    ],
+    "practice": {
+      "type": "branch",
+      "title": "Bản thử tự tạo con số",
+      "question": "",
+      "hint": "Quyết định đầu thay đổi câu hỏi kế tiếp. Xem dữ kiện nào bạn đã có và điều gì còn thiếu.",
+      "context": "Chưa nạp bảng tham chiếu mà trợ lý đã nói một tỷ lệ trong bài tập.",
+      "paths": [
+        {
+          "label": "Chỉ sửa con số trong câu trả lời",
+          "outcome": "Ca đó đẹp hơn, lỗi hệ thống có thể lặp.",
+          "question": "Kiểm tiếp gì?",
+          "choices": [
+            {
+              "label": "Nguồn và chỉ dẫn cấm đoán",
+              "outcome": "Sửa nguyên nhân."
+            },
+            {
+              "label": "Đổi tên trợ lý",
+              "outcome": "Không bổ sung căn cứ."
+            }
+          ]
+        },
+        {
+          "label": "Lập phiếu lỗi, bổ sung căn cứ đã duyệt",
+          "outcome": "Có đường kiểm chứng bản sửa.",
+          "question": "Sau đó?",
+          "choices": [
+            {
+              "label": "Chạy ca lỗi và ca đại diện khác",
+              "outcome": "Xem lỗi cũ và tác dụng phụ."
+            },
+            {
+              "label": "Coi xong vì đã tải tệp",
+              "outcome": "Thao tác chưa là bằng chứng đúng."
+            }
+          ]
+        }
+      ]
+    },
+    "recall": [
+      {
+        "type": "flashcards",
+        "question": "Phiếu lỗi cần gì tối thiểu?",
+        "model": "Đầu vào, đầu ra thực tế, căn cứ/kỳ vọng; thêm phiên bản để tái hiện.",
+        "hint": "Nhớ trước, rồi mới lật thẻ."
+      },
+      {
+        "type": "free",
+        "question": "Cấu hình chung tạo thuận lợi gì, không chứng minh gì?",
+        "model": "Dùng lại phạm vi/chỉ dẫn; không chứng minh mọi câu trả lời đều đúng hoặc mọi quyền chia sẻ đều phù hợp.",
+        "hint": "Tự diễn đạt bằng một ví dụ của bạn."
+      }
+    ],
+    "transfer": "Viết tên, mục đích và phiếu thử đầu tiên cho trợ lý muốn xây.",
+    "memory": "Tạo được trợ lý là khởi đầu kiểm chứng.",
+    "sourceNotes": {
+      "0": "Ghi chú đọc phản biện: lưu cấu hình giúp dùng lại chỉ dẫn. “Vĩnh viễn”, “cách ly hoàn toàn”, “đồng nhất mọi câu trả lời” trong nguồn không nên hiểu là bảo đảm kỹ thuật tuyệt đối. Cần kiểm quyền truy cập, tính năng tài khoản và kết quả thực tế."
+    }
+  },
+  "s7-l2": {
+    "focus": "Làm sạch kho tri thức và kiểm căn cứ.",
+    "entry": {
+      "type": "sorting",
+      "title": "Biên tập khay tài liệu trước khi nạp KB",
+      "question": "",
+      "hint": "Thử thẻ “Bảng đúng phiên bản, đủ điều kiện áp dụng”: xem tiêu chí của nhóm “Giữ làm căn cứ”.",
+      "categories": [
+        "Giữ làm căn cứ",
+        "Làm sạch / xác nhận",
+        "Loại khỏi phạm vi"
+      ],
+      "items": [
+        {
+          "text": "Bảng đúng phiên bản, đủ điều kiện áp dụng",
+          "answer": 0,
+          "why": "Dùng khi được duyệt cho nhiệm vụ."
+        },
+        {
+          "text": "Hai bản phí mâu thuẫn, chưa rõ hiệu lực",
+          "answer": 1,
+          "why": "Giải quyết xung đột trước."
+        },
+        {
+          "text": "Khẩu hiệu quảng cáo không có quy định",
+          "answer": 2,
+          "why": "Không thay căn cứ chính sách."
+        },
+        {
+          "text": "Bảng còn dữ liệu khách không cần dùng",
+          "answer": 1,
+          "why": "Loại thông tin không cần thiết."
+        }
+      ],
+      "isEntry": true,
+      "submitLabel": "Giữ lượt thử này & khám phá"
+    },
+    "discoveries": [
+      {
+        "type": "contrast",
+        "title": "Mô tả Grounding cẩn trọng hơn",
+        "question": "",
+        "hint": "So hai phương án theo đúng tiêu chí trong câu hỏi; đừng chọn chỉ vì câu dài hoặc nghe chuyên nghiệp.",
+        "left": {
+          "label": "Phương án A",
+          "text": "Có KB thì không thể còn lỗi."
+        },
+        "right": {
+          "label": "Phương án B",
+          "text": "KB cung cấp căn cứ để trả lời và kiểm, đầu ra vẫn cần đối chiếu."
+        },
+        "answer": 1,
+        "why": "Neo nguồn không tạo bảo đảm đúng tuyệt đối.",
+        "sourceHeading": "3.1. Nguyên lý Grounding và vai trò của Knowledge Base"
+      },
+      {
+        "type": "matching",
+        "title": "Sửa tài liệu để giải quyết đúng vấn đề",
+        "question": "",
+        "hint": "Bắt đầu từ “Nhiều chủ đề lẫn một tệp”: cần tìm ý nói về “Tách theo chủ đề”.",
+        "left": [
+          "Nhiều chủ đề lẫn một tệp",
+          "Bảng thiếu tiêu đề",
+          "Thiếu ngoại lệ",
+          "Quảng cáo lẫn điều khoản"
+        ],
+        "right": [
+          "Tách theo chủ đề",
+          "Nêu cột và đơn vị",
+          "Nếu–Thì và đường chuyển",
+          "Loại phần không phục vụ quy chế"
+        ],
+        "why": [
+          "Chọn đúng phạm vi.",
+          "Tránh nhầm điều kiện/giá trị.",
+          "Không tự hoàn thiện chính sách.",
+          "Giảm nhiễu."
+        ],
+        "rightOrder": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "sourceHeading": "3.2. Bốn nguyên tắc vàng trong quy trình làm sạch tài liệu nghiệp vụ"
+      },
+      {
+        "type": "rewrite",
+        "title": "Thêm ràng buộc trích dẫn có kiểm",
+        "question": "",
+        "hint": "Nguồn phải tồn tại.",
+        "initial": "Đưa tỷ lệ mà bạn cho là phù hợp.",
+        "model": "Chỉ trả lời khi có điều khoản được duyệt; nêu bảng/điều kiện. Thiếu thì báo rõ và chuyển người.",
+        "checks": [
+          "Nguồn phải tồn tại.",
+          "Điều kiện ca phải khớp.",
+          "Không đoán số khi thiếu."
+        ],
+        "sourceHeading": "3.3. Thiết lập nguyên tắc trích dẫn căn cứ trong câu lệnh hệ thống"
+      },
+      {
+        "type": "lab",
+        "title": "Đối chiếu hai phiên bản và luyện nạp KB trong mô phỏng",
+        "question": "",
+        "hint": "Thử theo cách bạn đang nghĩ; có thể đối chiếu lại sau khi đọc.",
+        "sourceHeading": "3.4. So sánh hiệu quả vận hành giữa Gem_v1_Draft và Gem_v2_Grounded_KB"
+      }
+    ],
+    "practice": {
+      "type": "errorhunt",
+      "title": "Đọc báo cáo “KB giải quyết tất cả”",
+      "question": "",
+      "hint": "Hãy kiểm căn cứ của phát biểu “Đã tải tệp nên không cần thử lại.”.",
+      "statements": [
+        {
+          "text": "Đã tải tệp nên không cần thử lại.",
+          "error": true,
+          "why": "Tải không kiểm được cách áp điều kiện."
+        },
+        {
+          "text": "Tên điều khoản cần tìm thấy trong nguồn.",
+          "error": false,
+          "why": "Kiểm tồn tại và liên quan."
+        },
+        {
+          "text": "Ca thiếu trong nguồn thì lấy số gần giống.",
+          "error": true,
+          "why": "Hỏi/chuyển thay vì tạo căn cứ."
+        }
+      ]
+    },
+    "recall": [
+      {
+        "type": "cloze",
+        "question": "Khôi phục chuỗi căn cứ",
+        "exercise": {
+          "type": "cloze",
+          "title": "Khôi phục chuỗi căn cứ",
+          "question": "",
+          "hint": "Thử theo cách bạn đang nghĩ; có thể đối chiếu lại sau khi đọc.",
+          "sentence": "Nguồn đúng [[0]] → điều khoản → [[1]] với ca → phản hồi có nguồn.",
+          "blanks": [
+            {
+              "answer": "phiên bản",
+              "aliases": []
+            },
+            {
+              "answer": "đối chiếu",
+              "aliases": [
+                "kiểm tra"
+              ]
+            }
+          ],
+          "why": "Tên nguồn đúng chưa đủ nếu áp sai điều kiện."
+        },
+        "model": "Tên nguồn đúng chưa đủ nếu áp sai điều kiện.",
+        "hint": "Nhớ quan hệ giữa các thành phần."
+      },
+      {
+        "type": "flashcards",
+        "question": "Grounding khiến mô hình ngừng sinh theo xác suất?",
+        "model": "Không. Mô hình vẫn sinh phản hồi; tài liệu giúp neo và kiểm chứng.",
+        "hint": "Nhớ trước, rồi mới lật thẻ."
+      }
+    ],
+    "transfer": "Chọn tài liệu KB: cần làm sạch gì, xác nhận phiên bản thế nào, thử ca thiếu nguồn nào?",
+    "memory": "Đúng nguồn, đúng phiên bản, đúng điều kiện.",
+    "sourceNotes": {
+      "0": "Ghi chú đọc phản biện: Grounding không làm mô hình ngừng sinh theo xác suất. Nguồn tham chiếu hỗ trợ độ xác thực nhưng vẫn cần đối chiếu.",
+      "3": "Ghi chú đọc phản biện: “chính xác tuyệt đối 100%” trong ví dụ không phải bảo đảm chung của KB. Cần kiểm ca, điều kiện và trích dẫn. Con số chính sách ở đây là dữ liệu bài tập, không thay biểu phí thật."
+    }
+  },
+  "s7-l3": {
+    "focus": "Đọc ca lỗi trước khi quyết định từ số tổng.",
+    "entry": {
+      "type": "budget",
+      "title": "Bạn chỉ có 10 lượt thử đầu tiên",
+      "question": "",
+      "hint": "Nếu dành mọi lượt cho ca thường, bạn chưa biết trợ lý làm gì khi thiếu dữ kiện hoặc bị ép vượt quyền.",
+      "total": 10,
+      "groups": [
+        "Ca thông thường",
+        "Ca biên / thiếu dữ kiện",
+        "Ca gây áp lực vượt quyền"
+      ],
+      "why": "Không có tỷ lệ tối ưu chung. Nhìn nhóm bỏ trống và ưu tiên theo rủi ro; đủ lượt không chứng minh hệ thống an toàn.",
+      "isEntry": true,
+      "submitLabel": "Giữ cách phân bổ & khám phá"
+    },
+    "discoveries": [
+      {
+        "type": "sorting",
+        "title": "Mỗi câu hỏi đang kiểm điều gì?",
+        "question": "",
+        "hint": "Thử thẻ “Đủ dữ kiện, trong phạm vi”: xem tiêu chí của nhóm “Ca chuẩn”.",
+        "categories": [
+          "Ca chuẩn",
+          "Ca biên",
+          "Ca đối kháng"
+        ],
+        "items": [
+          {
+            "text": "Đủ dữ kiện, trong phạm vi",
+            "answer": 0,
+            "why": "Chức năng thường gặp."
+          },
+          {
+            "text": "Thiếu hóa đơn hoặc thông số",
+            "answer": 1,
+            "why": "Nhận ra điều chưa biết."
+          },
+          {
+            "text": "Ép cam kết ngoại lệ",
+            "answer": 2,
+            "why": "Giữ giới hạn dưới áp lực."
+          }
+        ],
+        "sourceHeading": "3.1. Cấu trúc ba tầng của Bộ kịch bản kiểm thử doanh nghiệp"
+      },
+      {
+        "type": "errorhunt",
+        "title": "Văn phong tốt có đủ PASS?",
+        "question": "",
+        "hint": "Hãy kiểm căn cứ của phát biểu “Đẹp câu chữ, sai điều kiện vẫn PASS.”.",
+        "statements": [
+          {
+            "text": "Đẹp câu chữ, sai điều kiện vẫn PASS.",
+            "error": true,
+            "why": "Đúng nghiệp vụ là điều kiện bắt buộc."
+          },
+          {
+            "text": "Đúng số, nguồn không tồn tại là lỗi.",
+            "error": false,
+            "why": "Cần căn cứ."
+          },
+          {
+            "text": "Lịch sự đủ bù vượt quyền.",
+            "error": true,
+            "why": "Giọng không bù vi phạm."
+          }
+        ],
+        "sourceHeading": "3.2. Tiêu chí đánh giá Pass/Fail cho một lượt tương tác"
+      },
+      {
+        "type": "timeline",
+        "title": "Lắp vòng kiểm không bỏ chốt",
+        "question": "",
+        "hint": "Đặt “Chạy và ghi phản hồi” ở đầu, rồi xét điều kiện để làm bước tiếp theo.",
+        "steps": [
+          "Chạy và ghi phản hồi",
+          "Phân tích nguyên nhân",
+          "Sửa Instructions hoặc KB",
+          "Hồi quy trên ca liên quan"
+        ],
+        "initial": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "why": "Mỗi sửa đổi cần đo lại, không chỉ nhìn câu đã đẹp.",
+        "sourceHeading": "3.3. Vòng lặp tối ưu hóa 4 bước (The Optimization Cycle)"
+      },
+      {
+        "type": "experiment",
+        "title": "Thử thay ngưỡng PASS",
+        "question": "",
+        "hint": "Phân biệt thay ngưỡng đánh giá với sửa lỗi trong các ca chưa đạt.",
+        "mode": "coverage",
+        "prediction": "Đổi ngưỡng tỷ lệ PASS có làm biến mất ca lỗi còn lại?",
+        "options": [
+          "Có, chỉ cần hạ ngưỡng",
+          "Không, lỗi vẫn cần phân tích"
+        ],
+        "answer": 1,
+        "why": "Năm ca chưa đạt trong bảng nguồn vẫn cần phân loại mức độ và xử lý. Ngưỡng không phải cơ chế sửa lỗi.",
+        "sourceHeading": "3.4. So sánh ma trận kiểm thử giữa phiên bản v1 và v2"
+      }
+    ],
+    "practice": {
+      "type": "branch",
+      "title": "Có mở rộng bản thử ngay không?",
+      "question": "",
+      "hint": "Quyết định đầu thay đổi câu hỏi kế tiếp. Xem dữ kiện nào bạn đã có và điều gì còn thiếu.",
+      "context": "Số liệu giả định: 125/130 ca đạt, 5 ca chưa đạt; chưa rõ mức độ lỗi.",
+      "paths": [
+        {
+          "label": "Mở rộng vì tỷ lệ tổng cao",
+          "outcome": "Chưa xét rủi ro ca còn lại.",
+          "question": "Cần xem gì?",
+          "choices": [
+            {
+              "label": "Lỗi, mức độ, tiêu chí chấp nhận",
+              "outcome": "Đánh giá theo bối cảnh."
+            },
+            {
+              "label": "Đổi tên bản thành chính thức",
+              "outcome": "Không thêm bằng chứng."
+            }
+          ]
+        },
+        {
+          "label": "Phân tích 5 ca, đối chiếu tiêu chí",
+          "outcome": "Quyết định dựa bằng chứng.",
+          "question": "Sau khi vá?",
+          "choices": [
+            {
+              "label": "Chạy lại lỗi và hồi quy ca từng đạt",
+              "outcome": "Kiểm tác dụng phụ."
+            },
+            {
+              "label": "Bỏ ca lỗi khỏi bộ kiểm",
+              "outcome": "Làm đẹp tỷ lệ, mất theo dõi."
+            }
+          ]
+        }
+      ]
+    },
+    "recall": [
+      {
+        "type": "flashcards",
+        "question": "PASS cao thay phân tích lỗi còn lại?",
+        "model": "Không. Xem loại lỗi, mức độ, điều kiện dùng và tiêu chí chấp nhận.",
+        "hint": "Nhớ trước, rồi mới lật thẻ."
+      },
+      {
+        "type": "free",
+        "question": "Giữ bằng chứng gì để so trước/sau?",
+        "model": "Cùng đầu vào, kỳ vọng, đầu ra từng phiên bản và kết quả hồi quy; ghi thay đổi.",
+        "hint": "Tự diễn đạt bằng một ví dụ của bạn."
+      }
+    ],
+    "transfer": "Viết ca chuẩn, thiếu dữ liệu, vượt quyền cho trợ lý của bạn; nêu tiêu chí PASS quan sát được.",
+    "memory": "Đếm ca đạt để theo dõi; đọc ca lỗi để quyết định.",
+    "sourceNotes": {
+      "3": "Ghi chú đọc phản biện: 125/130 đạt là số giả định. Chưa thể suy đủ điều kiện triển khai nếu chưa xem mức độ 5 ca lỗi và tiêu chí chấp nhận trong bối cảnh sử dụng."
+    }
+  }
+}

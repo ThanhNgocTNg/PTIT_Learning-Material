@@ -1,0 +1,26 @@
+/* Reading polish shared by the course readings. */
+.lesson-panel .reading-current-lesson{font:700 14px/1.6 var(--f);color:#263f66;white-space:nowrap}
+.lesson-panel .topbar{gap:14px}.lesson-panel .reading-scroll-status{margin-left:auto}
+.lesson-panel .prose .lesson-section-card.sec{padding-top:52px;padding-bottom:52px}
+.lesson-panel .sec-head>:is(h2,h4){font-size:clamp(28px,3.3vw,38px);line-height:1.35;max-width:30ch}
+.lesson-panel .hero h1.long-title{font-size:clamp(34px,4vw,52px);line-height:1.2}
+.lesson-panel .reading-content :is(code,kbd,samp){font-family:var(--f)!important}
+.lesson-panel .reading-content pre code{font-family:Consolas,monospace!important}
+.lesson-panel .reading-content :is(.dv-button,.gl-button,input,select,textarea,.gl-discovery-mark,.dv-step-index,.dv-pair-column b){font-family:var(--f)!important}
+.lesson-panel .reading-content .gl-discovery-body{display:block!important}
+.reading-concept-check{margin-top:26px;padding-top:18px;border-top:1px solid #d6e0eb}
+.reading-concept-check>summary{font:700 15px/1.7 var(--f);cursor:pointer;color:#34577e;padding:5px 0}
+.reading-concept-check>.dv-engine{margin-top:18px}
+.lesson-panel .reading-concept-check .dv-engine.act{padding:22px 24px;border:1px solid #cad7e6;box-shadow:none;border-radius:12px}
+.lesson-panel .dv-help,.lesson-panel .dv-review{border-radius:10px;box-shadow:none}
+.lesson-panel .dv-order-feedback>li>strong{font-size:15px}
+.lesson-panel .dv-engine .dv-format,.lesson-panel .dv-review .dv-format{letter-spacing:.04em}
+.lesson-panel .prose .dv-engine :is(h4,h5){font-family:var(--f)!important}
+.lesson-panel .gl-discovery-label{font-size:14px!important}
+.lesson-panel .dv-map-roles:has(>[data-index="3"]):not(:has(>[data-index="4"])){grid-template-columns:repeat(2,minmax(0,1fr))}
+.lesson-panel .reading-utilities .gl-tools{display:flex;flex-wrap:wrap;gap:10px}
+.lesson-panel .ar-entry-status:empty{display:none!important}
+.lesson-panel .prose .table-scroll>table.reading-data-table{font-size:15px;line-height:1.7}
+.lesson-panel .source-visualization [style*="grid-template-columns"]{min-width:0}
+.reading-workspace-dialog .lesson-panel{--reading-header-offset:0px!important}
+@media(max-width:760px){.lesson-panel .prose .lesson-section-card.sec{padding:38px 18px}.lesson-panel .sec-head>:is(h2,h4){font-size:28px;line-height:1.4}.lesson-panel .reading-concept-check .dv-engine.act{padding:22px 14px}.lesson-panel .source-visualization [style*="grid-template-columns"]{grid-template-columns:minmax(0,1fr)!important}.lesson-panel .dv-map-roles{grid-template-columns:1fr!important}.lesson-panel .reading-current-lesson{font-size:13px}.lesson-panel .dv-unpair{font-size:14px!important}}

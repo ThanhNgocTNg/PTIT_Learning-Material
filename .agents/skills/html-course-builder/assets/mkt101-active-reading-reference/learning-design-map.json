@@ -1,0 +1,408 @@
+{
+  "s1-l1": {
+    "focus": "Một hệ sinh thái, ba vai trò",
+    "entry": "choice",
+    "discoveries": [
+      {
+        "type": "contrast",
+        "title": "Hai cách dùng cùng một website",
+        "question": "Nếu đưa một tờ rơi lên mạng, điều gì vẫn còn thiếu để gọi đó là tư duy marketing số?"
+      },
+      {
+        "type": "hotspots",
+        "title": "Khám phá ba vai trò bằng cách chạm vào từng điểm",
+        "question": "Sau khi kéo được người xem về website, doanh nghiệp còn phải làm được hai việc gì?"
+      },
+      {
+        "type": "matching",
+        "title": "Nối quyền kiểm soát với đúng nhóm POEM",
+        "question": "Website, quảng cáo và đánh giá tự nguyện liên kết với nhau ra sao?"
+      }
+    ],
+    "practice": "classify",
+    "recall": [
+      {
+        "type": "flashcards",
+        "question": "Không nhìn tài liệu: hãy nói ba nhóm POEM và vai trò của mỗi nhóm."
+      },
+      {
+        "type": "flashcards",
+        "question": "Vì sao thêm tiền quảng cáo chưa chắc làm doanh nghiệp bền vững hơn?"
+      }
+    ],
+    "transfer": "Chọn một sản phẩm quen thuộc. Đề xuất một hoạt động Paid dẫn về một tài sản Owned và một trải nghiệm có thể tạo Earned. Viết rõ mối liên kết giữa chúng."
+  },
+  "s1-l2": {
+    "focus": "Theo chân một quyết định mua",
+    "entry": "choice",
+    "discoveries": [
+      {
+        "type": "timeline",
+        "title": "Dựng lại một hành trình trước khi đọc mô hình",
+        "question": "Người đã biết thương hiệu có nhất thiết mua ngay không? Khoảng giữa đó họ thường làm gì?"
+      },
+      {
+        "type": "flashcards",
+        "title": "Lật thẻ để phân biệt “con đường” và “khoảnh khắc”",
+        "question": "“Website” và “bảng chọn kích thước trên website” có cùng cấp độ khái niệm không?"
+      },
+      {
+        "type": "sorting",
+        "title": "Đưa điểm tiếp xúc vào đúng tầng phễu",
+        "question": "Ba tầng phễu nên đáp ứng nhu cầu gì từ lúc chưa biết tới lúc sẵn sàng mua?"
+      }
+    ],
+    "practice": "sequence",
+    "recall": [
+      {
+        "type": "free",
+        "question": "Nêu một kênh và hai điểm chạm khác nhau trên chính kênh đó."
+      },
+      {
+        "type": "cloze",
+        "question": "ZMOT thường liên quan đến hành vi nào và nằm ở tầng phễu nào trong bài?"
+      }
+    ],
+    "transfer": "Vẽ bằng lời một hành trình mua gần đây của bạn: ba điểm chạm, tầng phễu của từng điểm và một chỗ có thể làm khách bỏ đi."
+  },
+  "s3-l1": {
+    "focus": "Chọn một nhóm có cơ sở",
+    "entry": "choice",
+    "discoveries": [
+      {
+        "type": "contrast",
+        "title": "Hai hồ sơ cùng nhóm tuổi: bạn dùng hồ sơ nào để chọn kênh?",
+        "question": "Hai người cùng tuổi có thể cần hai cách tiếp cận số khác nhau không?"
+      },
+      {
+        "type": "errorhunt",
+        "title": "Bắt lỗi một lập luận chọn phân khúc",
+        "question": "Nếu một nhóm rất đông nhưng cửa hàng không đủ sức phục vụ, bạn có chọn ngay không?"
+      },
+      {
+        "type": "branch",
+        "title": "Bạn điều phối chiến dịch cho một quán cà phê",
+        "question": "Điều gì khiến nhóm công sở gần cửa hàng khả thi trong tình huống Highlands?"
+      }
+    ],
+    "practice": "matrix",
+    "recall": [
+      {
+        "type": "cloze",
+        "question": "Nêu đủ ba tiêu chí chọn khách hàng mục tiêu mà không nhìn bài."
+      },
+      {
+        "type": "flashcards",
+        "question": "Vì sao chỉ dùng tuổi và giới tính có thể chưa đủ để thiết kế chiến dịch số?"
+      }
+    ],
+    "transfer": "Chọn đúng một phân khúc cho sản phẩm bạn quan tâm. Viết một bằng chứng cần thu thập cho mỗi tiêu chí trong ba tiêu chí."
+  },
+  "s3-l2": {
+    "focus": "Phân biệt điều khách cần và điều cản họ",
+    "entry": "choice",
+    "discoveries": [
+      {
+        "type": "cloze",
+        "title": "Điền hai mắt xích của một vấn đề",
+        "question": "“Tôi muốn cà phê” khác “Tôi sợ phải xếp hàng” ở điểm nào?"
+      },
+      {
+        "type": "sorting",
+        "title": "Thả bằng cách chọn thẻ rồi chọn nhóm",
+        "question": "Việc mở nhiều ứng dụng có nhất thiết nghĩa là khách không trung thành không?"
+      },
+      {
+        "type": "hotspots",
+        "title": "Một truy vấn để lại những loại dấu vết nào?",
+        "question": "Gợi ý tìm kiếm và xu hướng từ khóa giúp bạn đặt câu hỏi nào về khách hàng?"
+      },
+      {
+        "type": "branch",
+        "title": "Bạn muốn gỡ trở ngại “chờ lâu”",
+        "question": "Nếu điểm đau là chờ lâu, giảm giá có phải cách giải quyết trực tiếp nhất không?"
+      }
+    ],
+    "practice": "classify",
+    "recall": [
+      {
+        "type": "free",
+        "question": "Tự giải thích khác biệt giữa nhu cầu và điểm đau bằng ví dụ mới."
+      },
+      {
+        "type": "flashcards",
+        "question": "Nêu hai dấu vết giúp bạn kiểm chứng một giả thuyết về điểm đau."
+      }
+    ],
+    "transfer": "Chọn một lời phàn nàn về sản phẩm quen thuộc. Viết nhu cầu phía sau nó, nhóm điểm đau và cách kiểm chứng trước khi đề xuất giải pháp."
+  },
+  "s5-l1": {
+    "focus": "Từ mong muốn sang mục tiêu có thể kiểm tra",
+    "entry": "text",
+    "discoveries": [
+      {
+        "type": "flashcards",
+        "title": "Mỗi chữ SMART đang hỏi bạn điều gì?",
+        "question": "Bạn sẽ đánh giá “tăng nhận biết” bằng bằng chứng nào?"
+      },
+      {
+        "type": "matching",
+        "title": "Ghép mục tiêu với tầng phễu",
+        "question": "Reach tăng có đồng nghĩa doanh thu tăng không?"
+      },
+      {
+        "type": "cloze",
+        "title": "Hoàn thiện khung câu mục tiêu",
+        "question": "Một câu mục tiêu cần nói rõ những thành phần nào để hai người hiểu giống nhau?"
+      },
+      {
+        "type": "experiment",
+        "title": "Phòng thử: tham vọng có vượt năng lực?",
+        "question": "Nếu đại lý chỉ phục vụ được 3.000 lượt lái thử, đặt đích 8.000 có hợp lý chỉ vì ngân sách lớn không?"
+      }
+    ],
+    "practice": "smart",
+    "recall": [
+      {
+        "type": "cloze",
+        "question": "Viết lại năm chữ SMART theo cách hiểu của bạn."
+      },
+      {
+        "type": "flashcards",
+        "question": "Phải kiểm tra gì trước khi khẳng định mục tiêu là khả thi?"
+      }
+    ],
+    "transfer": "Chọn một câu mục tiêu còn mơ hồ. Viết lại và nêu một giả định bạn phải kiểm chứng trước khi chốt mục tiêu."
+  },
+  "s5-l2": {
+    "focus": "Nói đúng giá trị ở đúng tầng phễu",
+    "entry": "choice",
+    "discoveries": [
+      {
+        "type": "matching",
+        "title": "Nối vật cản với một lời giải trực tiếp",
+        "question": "Một tính năng chỉ trở thành giá trị khi nó giúp khách giải quyết điều gì?"
+      },
+      {
+        "type": "sorting",
+        "title": "Biên tập ba nội dung theo trạng thái người mua",
+        "question": "Người mới biết thương hiệu và người sắp đặt cọc có cần cùng một thông điệp không?"
+      },
+      {
+        "type": "contrast",
+        "title": "Đề nghị nào đang nói bằng ngôn ngữ điểm đau?",
+        "question": "Thông tin tiết kiệm chi phí vận hành phù hợp để hỗ trợ quyết định ở tầng nào, vì sao?"
+      }
+    ],
+    "practice": "match",
+    "recall": [
+      {
+        "type": "flashcards",
+        "question": "Hãy tự giải thích “Điểm đau – Giải pháp” khác một danh sách tính năng thế nào."
+      },
+      {
+        "type": "cloze",
+        "question": "Nói một nhiệm vụ nội dung của từng tầng TOFU, MOFU và BOFU."
+      }
+    ],
+    "transfer": "Chọn một điểm đau và một giải pháp. Viết ba câu thông điệp cho TOFU, MOFU và BOFU; chỉ ra vì sao chúng khác nhau."
+  },
+  "s5-l3": {
+    "focus": "Từ điểm khác biệt đến thông điệp nhất quán",
+    "entry": "text",
+    "discoveries": [
+      {
+        "type": "errorhunt",
+        "title": "Tìm chỗ làm định vị bị lệch",
+        "question": "Điều kiện khiến khách cân nhắc một thương hiệu có giống lý do khiến họ chọn thương hiệu ấy không?"
+      },
+      {
+        "type": "cloze",
+        "title": "Lắp khung tuyên ngôn định vị",
+        "question": "Nếu không nói “dành cho ai”, một tuyên ngôn định vị còn thiếu mắt xích gì?"
+      },
+      {
+        "type": "flashcards",
+        "title": "Tách hai tầng thông điệp trước khi lật thẻ",
+        "question": "Văn bản định hướng nội bộ và thông điệp gửi khách hàng khác nhau thế nào?"
+      },
+      {
+        "type": "branch",
+        "title": "Bạn duyệt nội dung cho hai kênh",
+        "question": "Cùng một định vị có thể thể hiện khác nhau trên video và trang đích mà vẫn nhất quán không?"
+      }
+    ],
+    "practice": "classify",
+    "recall": [
+      {
+        "type": "free",
+        "question": "Giải thích POP và POD bằng một ví dụ do bạn tự nghĩ."
+      },
+      {
+        "type": "flashcards",
+        "question": "Tại sao không nên bắt đầu định vị bằng việc nghĩ một câu khẩu hiệu?"
+      }
+    ],
+    "transfer": "Với một sản phẩm, viết một câu định vị và một Key Message ngắn. Gạch ra POD làm cầu nối giữa hai câu."
+  },
+  "s9-l1": {
+    "focus": "Nhìn website qua trải nghiệm khách",
+    "entry": "choice",
+    "discoveries": [
+      {
+        "type": "hotspots",
+        "title": "Khám phá “trụ sở số” qua từng khu vực",
+        "question": "Nếu mọi kênh cùng dẫn khách tới website, website phải làm gì ngoài trưng bày sản phẩm?"
+      },
+      {
+        "type": "experiment",
+        "title": "Thử kéo thời gian chờ của một trang",
+        "question": "Ba điều nào trên điện thoại có thể khiến khách bỏ đi dù sản phẩm phù hợp?"
+      },
+      {
+        "type": "contrast",
+        "title": "Chọn CTA làm rõ bước tiếp theo",
+        "question": "Một nút CTA rõ cần giúp khách trả lời ngay câu hỏi nào?"
+      }
+    ],
+    "practice": "ux",
+    "recall": [
+      {
+        "type": "cloze",
+        "question": "Nêu ba tiêu chuẩn UX cơ bản và cách kiểm tra nhanh từng tiêu chuẩn."
+      },
+      {
+        "type": "flashcards",
+        "question": "Vì sao website có thể là trung tâm của hệ sinh thái số?"
+      }
+    ],
+    "transfer": "Tự quan sát một trang sản phẩm. Ghi một vấn đề UX, bằng chứng quan sát được và một thay đổi bạn muốn kiểm tra."
+  },
+  "s9-l2": {
+    "focus": "Đọc ý định đằng sau từ khóa",
+    "entry": "choice",
+    "discoveries": [
+      {
+        "type": "sorting",
+        "title": "Mỗi truy vấn đang muốn làm gì?",
+        "question": "“Cách chọn”, “website chính thức”, “so sánh” và “đặt mua” có nói cùng một nhu cầu không?"
+      },
+      {
+        "type": "contrast",
+        "title": "Hai cách tạo sự hiện diện trong tìm kiếm",
+        "question": "Một kết quả tự nhiên và một vị trí quảng cáo có cùng cách tạo ra sự hiện diện không?"
+      },
+      {
+        "type": "hotspots",
+        "title": "Chạm để biên tập các vùng On-page",
+        "question": "Ngoài thân bài, người và công cụ tìm kiếm còn dựa vào những phần nào để hiểu trang?"
+      }
+    ],
+    "practice": "classify",
+    "recall": [
+      {
+        "type": "cloze",
+        "question": "Nêu bốn nhóm Search Intent và một dấu hiệu nhận biết mỗi nhóm."
+      },
+      {
+        "type": "free",
+        "question": "Vì sao nhắc từ khóa thật dày chưa phải tối ưu SEO On-page tốt?"
+      }
+    ],
+    "transfer": "Chọn một sản phẩm và viết hai truy vấn có ý định khác nhau. Với mỗi truy vấn, phác một tiêu đề trang đáp ứng đúng nhu cầu."
+  },
+  "s9-l3": {
+    "focus": "Thiết kế một đường đi tới chuyển đổi",
+    "entry": "choice",
+    "discoveries": [
+      {
+        "type": "contrast",
+        "title": "Chọn hướng tổ chức cho một chiến dịch đăng ký",
+        "question": "Một website đa năng và một trang dành riêng cho chiến dịch khác nhau ở mục đích nào?"
+      },
+      {
+        "type": "timeline",
+        "title": "Lắp bản phác thảo trang đích",
+        "question": "Trước khi điền form, khách thường cần được thuyết phục theo những lớp thông tin nào?"
+      },
+      {
+        "type": "errorhunt",
+        "title": "Bản duyệt nào cần được hỏi lại?",
+        "question": "Nếu form ngắn nhưng khách vẫn bỏ đi, những yếu tố nào khác cần xem xét?"
+      }
+    ],
+    "practice": "sequence",
+    "recall": [
+      {
+        "type": "flashcards",
+        "question": "Không nhìn bài: hãy kể lại năm khối và vai trò của mỗi khối."
+      },
+      {
+        "type": "flashcards",
+        "question": "Tại sao một trang có nhiều nút khác nhau có thể làm chuyển đổi kém hơn?"
+      }
+    ],
+    "transfer": "Chọn một mục tiêu chuyển đổi. Viết tên năm khối và một ý nội dung cho từng khối để dẫn tới đúng mục tiêu đó."
+  },
+  "s11-l1": {
+    "focus": "Đọc kết quả thay vì chỉ nhìn lượt thích",
+    "entry": "choice",
+    "discoveries": [
+      {
+        "type": "experiment",
+        "title": "Đổi CTR và quan sát hai kết quả",
+        "question": "Cùng một con số 300, nếu là lượt xem và nếu là đơn hàng thì ý nghĩa khác nhau thế nào?"
+      },
+      {
+        "type": "errorhunt",
+        "title": "Đọc một bản báo cáo quá lạc quan",
+        "question": "Khi nào một chỉ số “đẹp” vẫn không giúp quyết định điều gì?"
+      }
+    ],
+    "practice": "calculate",
+    "recall": [
+      {
+        "type": "cloze",
+        "question": "Nói mẫu số của CTR, CR và CPA trong ví dụ vừa làm."
+      },
+      {
+        "type": "free",
+        "question": "Tự nêu một chỉ số có thể trở thành vanity metric và cách đặt nó về đúng ngữ cảnh."
+      }
+    ],
+    "transfer": "Một chiến dịch bạn quan tâm có mục tiêu gì? Chọn một chỉ số kết quả, một chỉ số giúp chẩn đoán và một hành động bạn sẽ làm khi chúng lệch nhau."
+  },
+  "s11-l2": {
+    "focus": "Kiểm tra một kết luận bằng số liệu",
+    "entry": "choice",
+    "discoveries": [
+      {
+        "type": "matching",
+        "title": "Nối câu hỏi với đúng góc đọc dữ liệu",
+        "question": "“Khách đến từ đâu” và “khách làm gì trên trang” cần cùng một báo cáo không?"
+      },
+      {
+        "type": "errorhunt",
+        "title": "Hãy phản biện trước khi tin kết luận",
+        "question": "Nếu một bảng ghi rớt 80% ở một chặng và 75% ở chặng khác, chặng nào có tỷ lệ rớt cao hơn?"
+      },
+      {
+        "type": "branch",
+        "title": "Bạn quyết định cách thử một giả thuyết",
+        "question": "Nếu đổi cả giá, quảng cáo và trang cùng lúc, bạn sẽ biết điều gì tạo ra thay đổi không?"
+      }
+    ],
+    "practice": "funnel",
+    "recall": [
+      {
+        "type": "flashcards",
+        "question": "Nhắc lại quy trình tối ưu ba bước mà không nhìn tài liệu."
+      },
+      {
+        "type": "free",
+        "question": "Một tỷ lệ rớt cao có chứng minh được vì sao khách bỏ đi không?"
+      }
+    ],
+    "transfer": "Viết một giả thuyết có thể kiểm chứng cho một điểm rớt phễu. Nêu đúng một thay đổi và chỉ số bạn sẽ theo dõi để đối chiếu."
+  }
+}

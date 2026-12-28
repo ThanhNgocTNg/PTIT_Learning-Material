@@ -1,0 +1,53 @@
+.lesson-panel .prose .instruction-guide{margin:24px 0;border:1px solid #cbd5e1;border-radius:16px;background:#fff;overflow:hidden;max-width:100%;min-width:0;text-align:center}
+.instruction-guide>figcaption{display:grid;gap:5px;padding:16px 18px;background:#eff6ff;text-align:center;border-bottom:1px solid #dbeafe}
+.guide-kicker{font:800 14px/1.6 Inter,Arial,sans-serif;letter-spacing:.08em;color:#64748b}
+.instruction-guide>figcaption>strong{font:800 15px/1.65 Inter,Arial,sans-serif;color:#1e3a8a}
+.guide-image-button{display:block;width:100%;padding:18px 16px 12px;border:0;background:#fff;cursor:zoom-in;text-align:center;min-width:0;max-width:100%}
+.guide-image-canvas{display:block;max-width:100%;height:auto;margin:0 auto;background:#fff;border:1px solid #e2e8f0;border-radius:7px;overflow:hidden;font-family:Arial,sans-serif}
+.guide-mark>rect{fill:none;stroke:#dc2626;stroke-width:2.5;vector-effect:non-scaling-stroke}
+.guide-mark>circle{fill:#b91c1c;stroke:white;stroke-width:2}
+.guide-mark>text{fill:white;text-anchor:middle;font:700 12px Arial,sans-serif}
+.guide-zoom-hint{display:block;margin:10px 0 0;font:500 14px/1.6 Inter,Arial,sans-serif;color:#64748b}
+.lesson-panel .prose .guide-steps{list-style:none!important;margin:0!important;padding:4px 20px 16px!important;display:grid;gap:12px;counter-reset:none}
+.lesson-panel .prose .guide-steps>li{list-style:none!important;display:block!important;margin:0!important;padding:0!important;counter-increment:none;background:none;border:0;min-width:0}
+.guide-steps>li::before{content:none!important}
+.guide-steps>li>b{display:grid;place-items:center;width:23px;height:23px;margin:0 auto 5px;border-radius:50%;background:#fef2f2;color:#991b1b;font:800 14px/1 Arial,sans-serif;border:1px solid #fecaca}
+.lesson-panel .prose .guide-steps>li>p,.lesson-panel .prose .instruction-guide>.guide-note,.lesson-panel .prose .instruction-guide>.guide-source,.lesson-panel .prose .instruction-guide>.guide-expected{margin:0!important;text-indent:0!important;text-align:center!important;font-size:13px;line-height:1.8}
+.lesson-panel .prose .instruction-guide>.guide-expected{margin:0 18px 14px!important;padding:12px 16px;border:1px solid #a7f3d0;background:#ecfdf5;border-radius:10px;color:#065f46}
+.guide-expected>strong{display:block;color:#047857;font-size:14px;margin-bottom:4px}
+.lesson-panel .prose .instruction-guide>.guide-note{padding:0 18px 14px;font-size:14px;color:#64748b}
+.lesson-panel .prose .instruction-guide>.guide-source{padding:0 18px 16px;font-size:14px}
+.guide-source>a{color:#2563eb;text-decoration:underline;text-underline-offset:3px}
+.lesson-panel .prose .instruction-guide>.guide-formula{margin:0 18px 14px!important;padding:12px;border:1px solid #e2e8f0;border-radius:10px;background:#f8fafc;max-width:calc(100% - 36px);overflow:auto;text-align:left;white-space:pre}
+.guide-formula>code{padding:0!important;background:none!important;color:#334155!important;font-size:14px}
+#guide-lightbox{width:max-content;max-width:96vw;max-height:94vh;margin:auto;padding:0;border:1px solid #cbd5e1;border-radius:14px;background:white;color:#0f172a;box-shadow:0 24px 80px #0005;overflow:hidden}
+#guide-lightbox::backdrop{background:#0f172acc}
+.guide-lightbox-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 18px;border-bottom:1px solid #e2e8f0;min-width:min(520px,90vw)}
+.guide-lightbox-header>strong{font-size:14px;line-height:1.6;max-width:75vw}
+.guide-lightbox-header>button{flex-shrink:0;padding:8px 12px;border:1px solid #e2e8f0;border-radius:8px;background:#f1f5f9;color:#334155;font-size:14px;cursor:pointer}
+.guide-pan-hint{margin:0;padding:10px 18px;color:#64748b;font-size:14px;line-height:1.6;text-align:center}
+.guide-zoom-stage{max-height:calc(94vh - 118px);max-width:96vw;overflow:auto;padding:18px;overscroll-behavior:contain}
+.guide-zoom-stage .guide-image-canvas{max-width:none!important;flex-shrink:0;margin:0}
+@media(max-width:640px){.instruction-guide>figcaption{padding:12px 14px}.instruction-guide>figcaption>strong{font-size:14px}.guide-image-button{padding:12px 8px}.lesson-panel .prose .guide-steps{padding:4px 12px 14px!important}.lesson-panel .prose .instruction-guide>.guide-expected{margin-left:12px!important;margin-right:12px!important}.guide-lightbox-header{padding:12px}.guide-zoom-stage{padding:12px}.guide-kicker{font-size:14px}}
+.tool-walkthrough{margin:20px 0 24px;padding:20px;border:1px solid #bfdbfe;border-radius:16px;background:white;max-width:100%;min-width:0;text-align:center}
+.tool-walkthrough-header>span{font:800 14px/1.7 Inter,Arial,sans-serif;letter-spacing:.07em;color:#2563eb}
+.lesson-panel .prose .tool-walkthrough-header>h4{margin:6px 0 0!important;color:#1e3a8a;font-size:17px;line-height:1.65;text-align:center}
+.lesson-panel .prose .tool-click-path,.lesson-panel .prose .instruction-guide>.guide-click-path{display:flex;justify-content:center;align-items:center;gap:7px;flex-wrap:wrap;text-indent:0!important;text-align:center!important;margin:16px 0!important;font:600 14px/1.8 Inter,Arial,sans-serif;color:#64748b}
+.tool-click-path>b,.guide-click-path>b{display:inline-block;padding:4px 9px;border:1px solid #dbeafe;border-radius:8px;background:#eff6ff;color:#1e40af;overflow-wrap:anywhere;max-width:100%}
+.lesson-panel .prose .instruction-guide>.guide-click-path{padding:0 14px;margin:12px 0 0!important}
+.lesson-panel .prose .tool-click-steps{list-style:none!important;display:grid;gap:0;margin:0!important;padding:0!important;counter-reset:none}
+.lesson-panel .prose .tool-click-steps>li{display:grid!important;grid-template-columns:28px minmax(0,1fr);gap:12px;position:relative;padding:0 0 22px!important;margin:0!important;list-style:none!important;min-width:0;background:none;border:0;counter-increment:none}
+.tool-click-steps>li::before{content:none!important}
+.tool-click-steps>li:not(:last-child)::after{content:'';position:absolute;left:13px;top:29px;bottom:3px;border-left:2px solid #dbeafe}
+.tool-click-number{display:grid;place-items:center;position:relative;z-index:1;width:28px;height:28px;border-radius:50%;background:#2563eb;color:#fff;font:800 14px/1 Arial,sans-serif}
+.tool-click-steps>li>div{padding:12px 14px;border:1px solid #e2e8f0;border-radius:12px;background:#f8fafc;min-width:0}
+.tool-click-steps>li>div>strong{display:block;text-align:center;font-size:14px;color:#1e3a8a}
+.lesson-panel .prose .tool-click-steps>li>div>p{margin:6px 0 0!important;padding:0;text-align:center!important;text-indent:0!important;font-size:13px;line-height:1.8}
+.lesson-panel .prose .tool-click-steps>li>div>.tool-step-result{padding-top:7px;margin-top:8px!important;border-top:1px dashed #cbd5e1;color:#047857;font-size:14px}
+.tool-account-variant{margin:0;padding:14px;border:1px solid #fcd34d;border-radius:12px;background:#fffbeb;text-align:center}
+.tool-account-variant>summary{cursor:pointer;font-weight:750;color:#92400e;line-height:1.8;font-size:13px}
+.tool-account-variant[open]>.tool-click-steps{margin-top:14px!important}
+.lesson-panel .prose .tool-walkthrough-note,.lesson-panel .prose .tool-walkthrough-source{margin:12px 0 0!important;text-indent:0!important;text-align:center!important;font-size:14px;line-height:1.8}
+.tool-walkthrough-source>a{color:#2563eb;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.tool-walkthrough{padding:14px 10px}.lesson-panel .prose .tool-walkthrough-header>h4{font-size:15px}.lesson-panel .prose .tool-click-steps>li{grid-template-columns:24px minmax(0,1fr);gap:8px}.tool-click-number{width:24px;height:24px}.tool-click-steps>li:not(:last-child)::after{left:11px}.tool-click-steps>li>div{padding:10px}.tool-account-variant{padding:10px}.tool-click-path>b,.guide-click-path>b{padding:4px 7px;font-size:14px}}
+.tool-reference{margin:18px 0;padding:14px 18px;border:1px solid #d8e1ee;border-radius:12px;background:#fff}.tool-reference>summary{cursor:pointer;font-weight:700;color:#315c99}.sim-launch{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;padding:10px 18px;background:#2456cc;color:white;border:0;border-radius:9px;font:600 14px Arial,sans-serif;cursor:pointer}.sim-launch:hover{background:#1745ad}

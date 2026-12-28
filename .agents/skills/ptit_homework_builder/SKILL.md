@@ -20,7 +20,7 @@ Tài liệu này quy định kiến trúc và tiêu chuẩn bắt buộc khi Age
 
 ## 1.1. Quy định Lưu trữ Tệp Sao lưu (.bak / Backup)
 - **TUYỆT ĐỐI KHÔNG lưu file .bak hoặc file tạm** trực tiếp trong thư mục BTVN/ của learning_material/output/.
-- Mọi tệp sao lưu trước khi chỉnh sửa BẮT BUỘC lưu vào D:\Tài nguyên học tập\backups\output_bak\... theo đúng cấu trúc cây thư mục.
+- Mọi tệp sao lưu trước khi chỉnh sửa BẮT BUỘC lưu vào backups/output_bak/... theo đúng cấu trúc cây thư mục.
 
 ## 2. Tiêu chuẩn Đặt tên Bài tập trên LMS và Tiêu đề File
 - **Tiêu đề bài tập trên hệ thống LMS:**

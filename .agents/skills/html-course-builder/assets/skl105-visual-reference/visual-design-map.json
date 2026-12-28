@@ -1,0 +1,52 @@
+{
+  "S01_L01:0": {
+    "variant": "competency-bridge",
+    "title": "Từ khoảng cách năng lực đến bằng chứng nghề nghiệp",
+    "tag": "CHẨN ĐOÁN NĂNG LỰC"
+  },
+  "S01_L02:0": {
+    "variant": "goal-staircase",
+    "title": "Xây mục tiêu rõ ràng, đi từ gốc đến ngọn",
+    "tag": "THIẾT KẾ LỘ TRÌNH"
+  },
+  "S02_L01:0": {
+    "variant": "recall-notebook",
+    "title": "Gấp sách lại: bạn có tự diễn giải được không?",
+    "tag": "HỌC CHỦ ĐỘNG"
+  },
+  "S02_L02:0": {
+    "variant": "practice-target",
+    "title": "Đưa điểm yếu vào tâm điểm luyện tập",
+    "tag": "LUYỆN TẬP CÓ CHỦ ĐÍCH"
+  },
+  "S02_L02:1": {
+    "variant": "six-step-route",
+    "title": "Sáu bước từ mục tiêu đến vận dụng",
+    "tag": "QUY TRÌNH TỰ HỌC"
+  },
+  "S03_L01:0": {
+    "variant": "product-workshop",
+    "title": "Đưa kiến thức qua xưởng thực hành",
+    "tag": "HỌC ĐỂ TẠO SẢN PHẨM"
+  },
+  "S03_L01:1": {
+    "variant": "evidence-pipeline",
+    "title": "Mỗi chặng tiến gần hơn đến năng lực thực tế",
+    "tag": "MẠCH HỌC QUA THỰC HÀNH"
+  },
+  "S03_L02:0": {
+    "variant": "ai-checkpoints",
+    "title": "Giữ tư duy của bạn ở cả hai đầu quy trình AI",
+    "tag": "PHẢN HỒI VÀ KIỂM CHỨNG"
+  },
+  "S04_L01:0": {
+    "variant": "knowledge-cabinet",
+    "title": "Biến kho tài liệu thành hệ thống có thể sử dụng",
+    "tag": "HỆ THỐNG TRI THỨC CÁ NHÂN"
+  },
+  "S04_L02:0": {
+    "variant": "ninety-day-calendar",
+    "title": "Một quý phát triển, ba lần nghiệm thu",
+    "tag": "KẾ HOẠCH 90 NGÀY"
+  }
+}

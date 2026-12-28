@@ -13,15 +13,15 @@ Kỹ năng này định nghĩa bộ tiêu chuẩn cấu trúc và giao diện b�
 - Tuyệt đối **KHÔNG TỰ Ý THÊM BỚT**, không thêm phụ đề (subtitles) hay diễn đạt lại.
 
 ## 0.1. Tiêu chuẩn Nhất quán Doanh nghiệp trong cùng Session (Single Enterprise per Session Standard)
-- **QUY TẮC SỐNG CÒN:** Trong cùng một Session học tập, **100% CÁC BÀI ĐỌC (Lesson 1, Lesson 2, Lesson 3...) BẮT BUỘC DÙNG CHUNG DUY NHẤT 1 DOANH NGHIỆP / CASE STUDY XUYÊN SUỐT** (Chuẩn mực môn BI301: Session 01 toàn bộ là Zara, Session 02 toàn bộ là Netflix, Session 04 toàn bộ là Target, Session 06 toàn bộ là Highlands Coffee...).
+- **Quy tắc bắt buộc:** Trong cùng một Session học tập, **100% CÁC BÀI ĐỌC (Lesson 1, Lesson 2, Lesson 3...) BẮT BUỘC DÙNG CHUNG DUY NHẤT 1 DOANH NGHIỆP / CASE STUDY XUYÊN SUỐT** (ví dụ AI101: mọi bài đọc của Session 01 cùng dùng NovaCare Retail). Môn kỹ năng `SKL`, `SSK` dùng tình huống cá nhân theo `soft_skills_material_builder`.
 - **Tiêu chuẩn Gần gũi & Thời gian Hiện đại:** Bắt buộc ưu tiên các doanh nghiệp, thương hiệu thân thuộc, gần gũi với sinh viên và bối cảnh Việt Nam (Vinamilk, Thế Giới Di Động, VinFast, Highlands Coffee, Haidilao, CellphoneS, Base.vn, Coolmate, FPT...). Dữ liệu, bối cảnh và tình huống phải **thuộc các năm gần đây (ưu tiên từ 2020 đến nay)**; tuyệt đối không dùng các ví dụ cũ kỹ từ thế kỷ trước (thập niên 1970, 1980, 1990).
 - **Tuyệt đối KHÔNG phân mảnh:** Cấm hoàn toàn việc mỗi Lesson dùng một doanh nghiệp rời rạc (Ví dụ vi phạm: L01 IBM, L02 FPT, L03 Vinamilk). Mạch truyện phải liền mạch: L01 đặt bối cảnh & thách thức -> L02 đào sâu công cụ/quy trình giải quyết tại doanh nghiệp đó -> L03 tối ưu/mở rộng tại doanh nghiệp đó.
-- **Đồng bộ bài tự luận Essay (Áp dụng từ môn SEL101 và các môn sau):** Câu hỏi bài đọc bám sát 100% lý thuyết cốt lõi của bài học ở Mức độ Nhớ (Bloom Level 1), không hỏi nâng cao, không phân tích mở rộng tình huống case study phức tạp.
+- **Đồng bộ bài tự luận Essay:** 3 câu hỏi bám lý thuyết cốt lõi của bài, gắn với tình huống của Session để kiểm tra mức độ hiểu; không hỏi chép lại định nghĩa, không đòi phân tích ngoài phạm vi bài. Chi tiết ở mục 6.
 
 
 ## 0.2. Quy định Lưu trữ Tệp Sao lưu (.bak / Backup)
 - **TUYỆT ĐỐI KHÔNG lưu file .bak hoặc file tạm** trực tiếp trong thư mục Bài đọc/ hay bất kỳ thư mục con nào của learning_material/output/.
-- Mọi bản sao lưu trước khi cập nhật nội dung bài đọc BẮT BUỘC phải lưu tại D:\Tài nguyên học tập\backups\output_bak\... theo đúng cấu trúc đường dẫn tương đối.
+- Mọi bản sao lưu trước khi cập nhật nội dung bài đọc BẮT BUỘC phải lưu tại backups/output_bak/... theo đúng cấu trúc đường dẫn tương đối.
 
 ## 0.3. Tiêu chuẩn Ngôn ngữ Phổ thông & Quy trình Chung (Plain Business Language & Standard General Workflow)
 - **Ngôn ngữ phổ thông, tự nhiên, sát thực tế doanh nghiệp (Tuyệt đối KHÔNG viết lộ các câu meta-comment như 'Dành cho sinh viên khối ngành kinh tế...', 'Sinh viên kinh tế không cần...' vào nội dung học liệu):**
@@ -44,7 +44,9 @@ Kỹ năng này định nghĩa bộ tiêu chuẩn cấu trúc và giao diện b�
     6. `## 6. Lưu ý` *(Đứng sau Tổng kết)*
     7. `## 7. Tài liệu tham khảo` *(Tối thiểu 3–5 nguồn học thuật/báo cáo ngành chuẩn APA 7th)*
 
-## 1. Cấu trúc nội dung chuẩn (5 phần bắt buộc)
+## 1. Cách viết từng phần
+
+> **Bố cục áp dụng là 8 thành phần, 7 mục H2 ở mục 0.3.** Phần dưới đây viết theo bố cục cũ (SEL101, MKT101), nên số mục trong ví dụ lệch một bậc: tình huống `## 1` nay là `## 2`, lý thuyết `## 2` nay là `## 3`, phần giải quyết tình huống nay là mục riêng `## 4`. Giữ lại vì cách viết và mẫu giao diện vẫn dùng được; khi khác nhau, theo mục 0.3.
 
 1. **[Tên tình huống thực tế / doanh nghiệp]:** Trình bày trực tiếp tên câu chuyện kinh doanh thực tế của chính doanh nghiệp xuyên suốt Session (Ví dụ: `## 1. Vinamilk và Cuộc Chuyển Mình Lịch Sử Sang Bán Hàng Tư Vấn Giải Pháp Dinh Dưỡng`, `## 1. Thế Giới Di Động (MWG) và Nghệ thuật Đọc vị Chân dung Khách hàng`). **BẮT BUỘC BỎ TIỀN TỐ "Case Study Thực Tiễn:", "Tình huống thực tế:"**. Kèm thẻ hình ảnh minh họa bằng HTML:
    `<div style="margin: 20px 0; text-align: center;"><img src="..." style="width: 100%; max-width: 800px; border-radius: 12px; box-shadow: 0 8px 15px rgba(0,0,0,0.1);"></div>`
@@ -208,7 +210,7 @@ Mỗi khi agent được gọi để xử lý Bài đọc, agent PHẢI:
 
 ## 5. Tiêu chuẩn Thời lượng Buổi học & Slide (120 Phút)
 - Thời lượng tiêu chuẩn của 1 buổi học (Session) là **120 phút** (không dùng 150 phút).
-- Khi tạo hoặc cập nhật Slide hay Kế hoạch bài giảng (Lesson Plan), toàn bộ cấu trúc phân bổ thời gian và dung lượng nội dung phải chuẩn hóa theo tổng thời lượng **120 phút**. Slide bài giảng dùng 100% pure markdown, không HTML, không code, không speaker notes, tập trung giải quyết vấn đề thực tế.
+- Khi tạo hoặc cập nhật Slide hay Kế hoạch bài giảng (Lesson Plan), toàn bộ cấu trúc phân bổ thời gian và dung lượng nội dung phải chuẩn hóa theo tổng thời lượng **120 phút**. Slide làm theo `rikkei-course-slides` (tệp `.pptx`, có ghi chú giảng viên).
 
 ## 6. Tiêu chuẩn Câu hỏi Bài đọc & Tự luận (`*_Essay.md`)
 - **Phân cấp Heading nghiêm ngặt (`H1 -> H2 -> H3`, cấm nhảy cấp `# -> ###`):**
