@@ -1,0 +1,823 @@
+"""
+core/renderers/reading_renderer.py
+Enterprise Reading Material Renderer Engine (Jinja2 + Domain Component Registry)
+Converts structured LLM JSON payloads into 100% gold-standard HTML matching templates/reading.html.
+"""
+
+import os
+import json
+import re
+import html
+from pathlib import Path
+from typing import Dict, Any, List, Optional
+import jinja2
+
+# Directory containing templates
+TEMPLATES_HTML_DIR = Path(__file__).resolve().parent.parent.parent / "templates" / "html"
+TEMPLATES_ROOT_DIR = Path(__file__).resolve().parent.parent.parent / "templates"
+
+class ReadingTemplateRenderer:
+    """Master Jinja2 Renderer for Reading Materials."""
+
+    def __init__(self):
+        self.env = jinja2.Environment(
+            loader=jinja2.FileSystemLoader([str(TEMPLATES_HTML_DIR), str(TEMPLATES_ROOT_DIR)]),
+            autoescape=jinja2.select_autoescape(['html', 'xml']),
+            trim_blocks=True,
+            lstrip_blocks=True
+        )
+
+    def render(self, context: Dict[str, Any]) -> str:
+        template = self.env.get_template("reading_master.html.j2")
+        return template.render(**context)
+
+def resolve_domain_engine(tech_stack: str) -> Dict[str, str]:
+    """
+    Determines engine type, hljs languages, and visualizer type based on tech_stack.
+    STRICTLY FORBIDS hardcoded fallback defaults (no fallback to python, java, etc.).
+    """
+    if not tech_stack or not str(tech_stack).strip():
+        raise ValueError("❌ [LỖI THIẾU TECHNOLOGY STACK] resolve_domain_engine: 'tech_stack' bị trống. Hệ thống TUYỆT ĐỐI KHÔNG fallback/hardcode ngầm bất kỳ công nghệ nào. Vui lòng truyền --tech-stack chính xác từ PM.")
+    
+    tech_lower = str(tech_stack).lower().strip()
+
+    # 1. Database / SQL
+    if any(kw in tech_lower for kw in ["sql", "mysql", "postgres", "sqlite", "oracle", "database"]):
+        return {
+            "engine_type": "sql_sim",
+            "hljs_languages": ["sql"],
+            "visualizer_type": "sql",
+            "name": "SQL"
+        }
+
+    # 2. CLI / DevOps / Tooling
+    cli_keywords = ["git", "vcs", "github", "gitlab", "terminal", "bash", "shell", "cli", "cmd", "powershell", "docker", "kubernetes", "devops", "linux", "unix"]
+    if any(kw in tech_lower for kw in cli_keywords):
+        return {
+            "engine_type": "static",
+            "hljs_languages": ["bash"],
+            "visualizer_type": "cli",
+            "name": tech_stack or "Git/CLI"
+        }
+
+    # 3. Pure Concept / Architecture / Agile / Process
+    concept_keywords = ["agile", "scrum", "diagram", "uml", "design", "word", "excel", "powerpoint", "office", "phân tích", "thiết kế", "kiến trúc", "system analysis", "software architecture", "management", "theory", "concept", "process"]
+    if any(kw in tech_lower for kw in concept_keywords):
+        return {
+            "engine_type": "static",
+            "hljs_languages": ["plaintext"],
+            "visualizer_type": "concept",
+            "name": tech_stack or "Architecture"
+        }
+
+    # 4. Programming Languages
+    if "typescript" in tech_lower or re.search(r'\bts\b', tech_lower):
+        return {"engine_type": "js_worker", "hljs_languages": ["typescript"], "visualizer_type": "programming", "name": "TypeScript"}
+    if "javascript" in tech_lower or re.search(r'\bjs\b', tech_lower) or "react" in tech_lower or "node" in tech_lower or "vue" in tech_lower:
+        return {"engine_type": "js_worker", "hljs_languages": ["javascript"], "visualizer_type": "programming", "name": "JavaScript"}
+    if "python" in tech_lower or re.search(r'\bpy\b', tech_lower) or "django" in tech_lower or "flask" in tech_lower or "fastapi" in tech_lower:
+        return {"engine_type": "pyodide", "hljs_languages": ["python"], "visualizer_type": "programming", "name": "Python"}
+    if "javascript" not in tech_lower and "java" in tech_lower:
+        return {"engine_type": "static", "hljs_languages": ["java"], "visualizer_type": "programming", "name": "Java"}
+    if re.search(r'c\+\+|\bcpp\b', tech_lower):
+        return {"engine_type": "static", "hljs_languages": ["cpp"], "visualizer_type": "programming", "name": "C++"}
+    if re.search(r'c#|\bcsharp\b|\.net\b|\bdotnet\b', tech_lower):
+        return {"engine_type": "static", "hljs_languages": ["csharp"], "visualizer_type": "programming", "name": "C#"}
+    if re.search(r'(?<![a-z])c(?![a-z])', tech_lower):
+        return {"engine_type": "static", "hljs_languages": ["c"], "visualizer_type": "programming", "name": "C"}
+
+    # Không khớp bất kỳ nhóm nào đã đăng ký -> báo lỗi rõ ràng thay vì âm thầm fallback về
+    # Python. Đây từng là bug thật: mọi tech_stack lạ (Go, Rust, PHP, Kotlin, Swift...) bị
+    # âm thầm render bằng engine Python/Pyodide, vi phạm chính cam kết "STRICTLY FORBIDS
+    # hardcoded fallback defaults" đã ghi ở docstring hàm này.
+    raise ValueError(
+        f"❌ [LỖI TECH_STACK CHƯA ĐƯỢC ĐĂNG KÝ] resolve_domain_engine: không tìm thấy engine "
+        f"phù hợp cho tech_stack='{tech_stack}'. Vui lòng bổ sung nhóm nhận diện cho công nghệ "
+        f"này trong resolve_domain_engine() thay vì để hệ thống âm thầm mặc định về ngôn ngữ khác."
+    )
+
+
+def extract_h3_subsections(html_content: str) -> List[Dict[str, str]]:
+    """
+    Extracts all <h3> subheadings with IDs for TOC generation.
+    """
+    if not html_content:
+        return []
+    
+    matches = re.findall(r'<h3\s+id="([^"]+)"[^>]*>(.*?)</h3>', html_content, re.DOTALL)
+    subsections = []
+    for anchor_id, title in matches:
+        clean_title = re.sub(r'<[^>]+>', '', title).strip()
+        subsections.append({"id": anchor_id, "title": clean_title})
+    return subsections
+
+
+def sanitize_and_repair_dom(raw_html: str) -> str:
+    """
+    Sanitizes and repairs common HTML structure flaws.
+    """
+    if not raw_html:
+        return ""
+    
+    # Strip forbidden markdown code markers if any leaked
+    cleaned = re.sub(r'```html\s*', '', raw_html)
+    cleaned = re.sub(r'```\s*$', '', cleaned)
+    
+    return cleaned
+
+
+def assemble_reading_html(json_payload: Dict[str, Any], metadata: Dict[str, Any]) -> str:
+    """
+    Master Assembly Function: Combines structured JSON payload + domain visualizers + Jinja2 template.
+    STRICTLY FORBIDS hardcoded fallback defaults for tech_stack.
+    """
+    tech_stack = (metadata.get("tech_stack") if isinstance(metadata, dict) else None) or (json_payload.get("tech_stack") if isinstance(json_payload, dict) else None)
+    if not tech_stack or not str(tech_stack).strip():
+        raise ValueError("❌ [LỖI THIẾU TECHNOLOGY STACK] assemble_reading_html: 'tech_stack' bị trống trong metadata/payload. Hệ thống TUYỆT ĐỐI KHÔNG fallback/hardcode ngầm bất kỳ công nghệ nào.")
+    
+    domain_info = resolve_domain_engine(tech_stack)
+
+    lesson_title = metadata.get("lesson_title") or json_payload.get("lesson_title") or "Bài đọc học liệu"
+    lesson_clean_title = lesson_title.split(" - ")[-1] if " - " in lesson_title else lesson_title
+
+    # Section Titles
+    sec_titles = json_payload.get("section_titles") or {}
+
+    # Check if sec2_html already contains Section 2.4 visualizer (prevent duplicate injection)
+    sec2_raw = json_payload.get("sec2_html", "")
+    has_existing_viz = (
+        'id="sec-2-4' in sec2_raw
+        or 'viz-step-badge' in sec2_raw
+        or 'viz-code-display' in sec2_raw
+        or 'Mô phỏng cơ chế vận hành từng bước' in sec2_raw
+    )
+
+    # Visualizer — the real per-lesson visualizer is built upstream (reading_creator.py via
+    # build_domain_adaptive_visualizer) and already inlined into sec2_html by the time it
+    # reaches here; this hook only forwards an externally-supplied component, if any, instead
+    # of calling the removed generic/hardcoded-Python-fallback generator.
+    viz_html = json_payload.get("visualizer_component_html", "") if not has_existing_viz else ""
+    show_viz = bool(viz_html) and not has_existing_viz
+
+    # Subsections for TOC navigation (auto-extract from HTML if not provided)
+    sec2_subs = json_payload.get("sec2_subsections") or extract_h3_subsections(sec2_raw)
+    sec3_subs = json_payload.get("sec3_subsections") or extract_h3_subsections(json_payload.get("sec3_html", ""))
+
+    # Self-test questions JSON serialization for JS handler
+    self_test = json_payload.get("self_test_questions") or []
+    st_answers = {}
+    st_explanations = {}
+    for idx, q in enumerate(self_test, 1):
+        st_answers[idx] = q.get("correct_idx", 0)
+        st_explanations[idx] = q.get("explanation", "")
+
+    # References
+    references = json_payload.get("reference_links") or [
+        {"title": f"Tài liệu chính thức {tech_stack.capitalize()}", "url": "https://docs.python.org/3/"}
+    ]
+
+    context = {
+        "lesson_title": lesson_title,
+        "lesson_clean_title": lesson_clean_title,
+        "engine_type": domain_info["engine_type"],
+        "hljs_languages": domain_info["hljs_languages"],
+        "section_titles": sec_titles,
+        "sec2_subsections": sec2_subs,
+        "sec3_subsections": sec3_subs,
+        "show_visualizer": show_viz,
+        "visualizer_component_html": viz_html,
+        "sec1_html": json_payload.get("sec1_html", "<p>Nội dung đang được cập nhật...</p>"),
+        "sec1_visual_html": json_payload.get("sec1_visual_html"),
+        "sec2_html": sec2_raw or "<p>Nội dung cú pháp đang được cập nhật...</p>",
+        "sec3_html": json_payload.get("sec3_html", "<p>Ví dụ thực hành đang được cập nhật...</p>"),
+        "sec4_html": json_payload.get("sec4_html", "<p>Tổng kết đang được cập nhật...</p>"),
+        "context_image_url": json_payload.get("context_image_url"),
+        "reference_links": references,
+        "self_test_questions": self_test,
+        "self_test_answers_json": json.dumps(st_answers, ensure_ascii=False),
+        "self_test_explanations_json": json.dumps(st_explanations, ensure_ascii=False),
+    }
+
+    renderer = ReadingTemplateRenderer()
+    raw_html = renderer.render(context)
+    return sanitize_and_repair_dom(raw_html)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           # BỘ SLIDE BÀI GIẢNG: SESSION 07: THỰC HÀNH PHÂN TÍCH DỮ LIỆU ĐA CHIỀU
+**Học phần**: BI301 - Business Intelligent  
+**Chương trình**: Cử nhân Công nghệ Thông tin & Kinh tế số (PTIT x Rikkei Education)  
+**Thời lượng chuẩn**: 120 phút thực chiến  
+**Doanh nghiệp thực tiễn trọng tâm**: FPT Shop & F.Studio  
+
+---
+
+## Slide 1: BÌA BÀI GIẢNG
+
+### Tiêu đề Slide:
+**BI301 - BUSINESS INTELLIGENT**  
+*Session 07: Thực hành phân tích dữ liệu đa chiều*
+
+### Nội dung chính trên Slide:
+* **Đơn vị đào tạo**: Học viện Công nghệ Bưu chính Viễn thông liên kết cùng Rikkei Education.
+* **Mục tiêu buổi học**: Làm chủ tư duy và công cụ Business Intelligence thực chiến, giải quyết triệt để bài toán kinh doanh thực tế tại doanh nghiệp FPT Shop & F.Studio.
+* **Thời lượng buổi học**: 120 phút chuẩn sư phạm hiện đại.
+* **Sản phẩm thực hành tại lớp**: Hoàn thiện báo cáo phân tích số liệu, bảng chỉ số hoặc dashboard đáp ứng tiêu chuẩn quản trị chuyên nghiệp.
+
+* **Thiết kế trực quan trên slide**:
+  * Đồ họa biểu trưng: Khối dữ liệu kinh doanh đa chiều kết nối với các biểu đồ phân tích xu hướng hiện đại và logo đại diện mô phỏng doanh nghiệp FPT Shop & F.Studio.
+
+---
+
+## Slide 2: CHUẨN ĐẦU RA BUỔI HỌC (KHUNG NĂNG LỰC K-S-A)
+
+### Tiêu đề Slide:
+**MỤC TIÊU HỌC TẬP VÀ CHUẨN ĐẦU RA BUỔI HỌC**  
+*Định hình tư duy phân tích sắc bén và năng lực thực thi hệ thống chỉ số*
+
+### Nội dung chính trên Slide:
+* **Kiến thức (Knowledge)**:
+  * Nắm vững nền tảng học thuật cốt lõi: Phần 1: Xây dựng PivotTable đa chiều kết hợp Slicer và Timeline.
+  * Hiểu sâu cơ chế vận hành hệ thống: Phần 2: Tính toán chỉ số Growth, Variance và Contribution bằng công thức chuyên sâu.
+  * Nắm chắc quy trình tiêu chuẩn: Phần 3: Trực quan hóa và trình bày báo cáo tóm tắt phát hiện (Findings Summary).
+* **Kỹ năng (Skills)**:
+  * Khai thác, làm sạch và xử lý dữ liệu kinh doanh thực tế phục vụ ra quyết định.
+  * Phân rã bài toán kinh doanh, tính toán chính xác các chỉ số đo lường hiệu suất (Tăng trưởng doanh thu MoM, Variance so với Target, Xếp hạng danh mục Top/Bottom).
+  * Trực quan hóa số liệu và truyền tải kết quả phân tích mạch lạc tới các cấp quản lý.
+* **Thái độ (Attitude)**:
+  * Hình thành phản xạ tư duy dựa trên bằng chứng định lượng khách quan.
+  * Tuân thủ kỷ luật bảo mật thông tin và tính toàn vẹn của dữ liệu doanh nghiệp.
+
+* **Thiết kế trực quan trên slide**:
+  * Bố cục 3 khối hộp cân đối tương ứng Kiến thức (biểu tượng não bộ tư duy), Kỹ năng (biểu tượng thước đo công cụ), Thái độ (biểu tượng huy hiệu chuyên nghiệp).
+
+---
+
+## Slide 3: LỘ TRÌNH TIẾN TRÌNH DẠY HỌC 120 PHÚT
+
+### Tiêu đề Slide:
+**LỘ TRÌNH TIẾN TRÌNH BUỔI HỌC 120 PHÚT**  
+*Phân bổ thời lượng khoa học theo chuẩn đào tạo ứng dụng thực chiến*
+
+### Nội dung chính trên Slide:
+* **Giai đoạn 1 (10 - 15 phút)**: Khởi động, kết nối và dẫn nhập tình huống thực tiễn tại FPT Shop & F.Studio.
+* **Giai đoạn 2 (35 - 40 phút)**: Khám phá bản chất, quy luật lý thuyết và phân tích giải pháp nghiệp vụ.
+* **Giai đoạn 3 (30 - 35 phút)**: Hướng dẫn công cụ xử lý, thao tác tính toán và kỹ thuật phân tích thực chiến.
+* **Giai đoạn 4 (20 - 25 phút)**: Thực hành tại lớp theo nhóm/cá nhân, giải quyết bài toán tình huống.
+* **Giai đoạn 5 (10 phút)**: Tổng kết bài học, Đánh giá đầu ra (Exit Quiz) và giao nhiệm vụ về nhà.
+
+* **Thiết kế trực quan trên slide**:
+  * Thanh tiến trình nằm ngang chia thành 5 chặng với màu sắc trực quan, gắn mốc thời gian rõ ràng và biểu tượng tương ứng mỗi hoạt động.
+
+---
+
+## Slide 4: BỐI CẢNH DOANH NGHIỆP THỰC TIỄN (FPT SHOP & F.STUDIO)
+
+### Tiêu đề Slide:
+**TÌNH HUỐNG THỰC TẾ: THÁCH THỨC QUẢN TRỊ TẠI FPT SHOP & F.STUDIO**  
+*Từ điểm nghẽn vận hành đến yêu cầu cấp thiết về hệ thống Business Intelligence*
+
+### Nội dung chính trên Slide:
+* **Vai trò giả định của học viên**: Retail Business Analyst tại FPT Shop.
+* **Thách thức kinh doanh hiện hữu**: Bóc tách biến động doanh thu 10 danh mục sản phẩm công nghệ trên 6 vùng kinh doanh trọng điểm.
+* **Tác động trực tiếp**:
+  * Doanh nghiệp thiếu góc nhìn tức thời về hiệu suất, dẫn đến quyết định phân bổ nguồn lực chậm trễ.
+  * Các phòng ban tranh cãi do dùng số liệu rời rạc, không thống nhất nguồn dữ liệu duy nhất đáng tin cậy.
+* **Câu hỏi chiến lược cần giải quyết**:
+  * Đâu là nguyên nhân gốc rễ tạo nên sự suy giảm chỉ số?
+  * Làm thế nào để thiết lập hệ thống đo lường minh bạch giúp ban giám đốc ra quyết định can thiệp kịp thời?
+
+* **Thiết kế trực quan trên slide**:
+  * Sơ đồ dòng chảy vấn đề mô tả chuỗi tác động tiêu cực khi thiếu hụt dữ liệu, kết hợp với hộp cảnh báo rủi ro màu cam nổi bật.
+
+---
+
+## Slide 5: NỀN TẢNG LÝ THUYẾT CỐT LÕI - PHẦN 1
+
+### Tiêu đề Slide:
+**NỀN TẢNG KIẾN THỨC CỐT LÕI**  
+*Phần 1: Xây dựng PivotTable đa chiều kết hợp Slicer và Timeline*
+
+### Nội dung chính trên Slide:
+* **Bản chất học thuật**:
+  * Dữ liệu thô chỉ mang giá trị tiềm năng; giá trị kinh tế chỉ phát sinh khi dữ liệu được làm sạch, bóc tách quan hệ và chuyển hóa thành quyết định hành động.
+  * Sự khác biệt bản chất giữa dữ liệu mô tả (Descriptive), chẩn đoán (Diagnostic), dự báo (Predictive) và đề xuất can thiệp (Prescriptive).
+* **Ứng dụng tại doanh nghiệp**:
+  * Tránh việc thu thập dữ liệu tràn lan gây lãng phí hạ tầng lưu trữ.
+  * Tập trung nguồn lực xây dựng các chỉ báo phản ánh đúng sức khỏe mô hình kinh doanh.
+
+* **Thiết kế trực quan trên slide**:
+  * Mô hình tháp 4 tầng trực quan thể hiện bước chuyển từ Dữ liệu thô lên Quyết định quản trị cấp cao.
+
+---
+
+## Slide 6: NỀN TẢNG LÝ THUYẾT CỐT LÕI - PHẦN 2
+
+### Tiêu đề Slide:
+**NGUYÊN LÝ VẬN HÀNH HỆ THỐNG BI**  
+*Phần 2: Tính toán chỉ số Growth, Variance và Contribution bằng công thức chuyên sâu*
+
+### Nội dung chính trên Slide:
+* **Cơ chế hoạt động**:
+  * Quy trình đồng bộ và chuẩn hóa từ các nguồn giao dịch phân tán vào kho dữ liệu trung tâm.
+  * Phân định rõ ràng trách nhiệm giữa khâu làm sạch, mô hình hóa số liệu và khâu phân tích khai phá thông tin.
+* **Nguyên tắc thiết kế hệ thống chỉ số**:
+  * Chỉ số phải phản ánh mục tiêu chiến lược, có khả năng phân rã và đo lường nhất quán theo thời gian.
+  * Thiết lập ngưỡng cảnh báo sớm (Threshold) để phát hiện sớm các nguy cơ sụt giảm hiệu suất.
+
+* **Thiết kế trực quan trên slide**:
+  * Sơ đồ cấu trúc dạng khối hộp liên kết bằng mũi tên dòng dữ liệu từ Hệ thống nguồn sang Kho dữ liệu đến Báo cáo người dùng cuối.
+
+---
+
+## Slide 7: NỀN TẢNG LÝ THUYẾT CỐT LÕI - PHẦN 3
+
+### Tiêu đề Slide:
+**QUY TRÌNH VÀ TIÊU CHUẨN THỰC THI CHUYÊN NGHIỆP**  
+*Phần 3: Trực quan hóa và trình bày báo cáo tóm tắt phát hiện (Findings Summary)*
+
+### Nội dung chính trên Slide:
+* **Quy trình chuẩn hóa từng bước**:
+  * Bước 1: Tiếp nhận yêu cầu nghiệp vụ và đóng khung bài toán kinh doanh.
+  * Bước 2: Thiết kế hệ thống câu hỏi định hướng và chỉ số đo lường.
+  * Bước 3: Thu thập, thẩm định chất lượng và mô hình hóa dữ liệu.
+  * Bước 4: Khai phá dữ liệu đa chiều, bóc tách độ lệch và tìm kiếm phát hiện cốt lõi.
+  * Bước 5: Đóng gói đề xuất hành động và theo dõi hiệu quả cải thiện.
+* **Sai lầm phổ biến cần phòng tránh**:
+  * Tập trung quá mức vào biểu đồ cầu kỳ mà bỏ qua tính chính xác và giá trị thực tế của thông tin.
+  * Báo cáo phát hiện nhưng không chỉ ra được nguyên nhân và hành động khắc phục cụ thể.
+
+* **Thiết kế trực quan trên slide**:
+  * Lưu đồ quy trình 5 bước thẳng đứng với các biểu tượng kiểm soát chất lượng tại từng giao đoạn chuyển tiếp.
+
+---
+
+## Slide 8: CÔNG CỤ PHÂN TÍCH VÀ KỸ THUẬT THỰC CHIẾN - BƯỚC 1
+
+### Tiêu đề Slide:
+**THAO TÁC CÔNG CỤ THỰC HÀNH: TỔNG QUAN VÀ THIẾT LẬP DỮ LIỆU**  
+*Làm chủ công cụ phân tích để chuẩn bị tập dữ liệu chuẩn mực*
+
+### Nội dung chính trên Slide:
+* **Mục tiêu thao tác**: Nạp dữ liệu, kiểm tra tính toàn vẹn và cấu trúc bảng số liệu.
+* **Các bước triển khai cụ thể**:
+  * Bước 1: Nhập tập dữ liệu giao dịch của FPT Shop & F.Studio vào phần mềm bảng tính hoặc công cụ phân tích.
+  * Bước 2: Kiểm tra kiểu dữ liệu các cột trường ngày tháng, mã định danh, số lượng và doanh thu.
+  * Bước 3: Sử dụng các thao tác lọc để phát hiện các dòng dữ liệu trống hoặc giá trị bất thường.
+* **Điểm lưu ý kỹ thuật**:
+  * Khóa cố định các trường mã định danh để tránh sai lệch khi thực hiện truy vấn kết nối bảng.
+
+* **Thiết kế trực quan trên slide**:
+  * Ảnh chụp màn hình giao diện làm việc được chú thích rõ ràng các vùng chức năng chính và các phím tắt quan trọng.
+
+---
+
+## Slide 9: CÔNG CỤ PHÂN TÍCH VÀ KỸ THUẬT THỰC CHIẾN - BƯỚC 2
+
+### Tiêu đề Slide:
+**THAO TÁC CÔNG CỤ THỰC HÀNH: TÍNH TOÁN VÀ MÔ HÌNH HÓA CHỈ SỐ**  
+*Áp dụng công thức và kỹ thuật tổng hợp số liệu đa chiều*
+
+### Nội dung chính trên Slide:
+* **Nhiệm vụ trọng tâm**: Tính toán chính xác các chỉ số hiệu suất (Tăng trưởng doanh thu MoM, Variance so với Target, Xếp hạng danh mục Top/Bottom).
+* **Kỹ thuật thực hiện**:
+  * Sử dụng các hàm tổng hợp có điều kiện hoặc kỹ thuật PivotTable để phân rã số liệu theo từng chiều không gian và thời gian.
+  * Tính toán tỷ lệ phần trăm chênh lệch so với kỳ trước và so với kế hoạch mục tiêu đề ra.
+  * Phân loại các đối tượng thành từng nhóm hiệu suất để phục vụ công tác đánh giá chuyên sâu.
+* **Quy tắc kiểm tra chéo (Sanity Check)**:
+  * Tổng giá trị các phân nhóm sau khi chia nhỏ phải khớp 100% với tổng doanh thu toàn doanh nghiệp.
+
+* **Thiết kế trực quan trên slide**:
+  * Bảng minh họa trực tiếp với các dòng tô màu nổi bật chỉ ra công thức logic và kết quả mẫu sau khi tính toán.
+
+---
+
+## Slide 10: CÔNG CỤ PHÂN TÍCH VÀ KỸ THUẬT THỰC CHIẾN - BƯỚC 3
+
+### Tiêu đề Slide:
+**THAO TÁC CÔNG CỤ THỰC HÀNH: TRỰC QUAN HÓA VÀ TRÌNH BÀY THÔNG TIN**  
+*Biến đổi các bảng số liệu khô khan thành biểu đồ quản trị trực quan, dễ hiểu*
+
+### Nội dung chính trên Slide:
+* **Nguyên tắc lựa chọn biểu đồ**:
+  * Biểu đồ đường (Line Chart): Thể hiện xu hướng biến động liên tục theo thời gian.
+  * Biểu đồ cột (Column/Bar Chart): So sánh tương quan quy mô giữa các danh mục, chi nhánh.
+  * Biểu đồ phân tán hoặc ma trận: Đánh giá mối quan hệ đa biến và phân loại đối tượng ưu tiên.
+* **Quy chuẩn định dạng thẩm mỹ**:
+  * Giảm thiểu các yếu tố gây nhiễu thị giác như đường lưới quá dày hoặc màu sắc quá rực rỡ.
+  * Làm nổi bật điểm dị biệt hoặc danh mục cần can thiệp bằng tông màu tương phản có chủ đích.
+
+* **Thiết kế trực quan trên slide**:
+  * So sánh đối chiếu trực tiếp: Một bên là biểu đồ lộn xộn vi phạm nguyên tắc và một bên là biểu đồ chuẩn mực sau khi tối ưu.
+
+---
+
+## Slide 11: NHIỆM VỤ THỰC HÀNH TẠI LỚP (IN-CLASS PRACTICE)
+
+### Tiêu đề Slide:
+**NHIỆM VỤ THỰC HÀNH TẠI LỚP (20 - 25 PHÚT)**  
+*Giải quyết bài toán thực chiến tại doanh nghiệp FPT Shop & F.Studio*
+
+### Nội dung chính trên Slide:
+* **Đề bài tình huống**:
+  * Dựa trên bộ dữ liệu mô phỏng tình hình kinh doanh của FPT Shop & F.Studio, học viên thực hiện bóc tách hiện tượng Bóc tách biến động doanh thu 10 danh mục sản phẩm công nghệ trên 6 vùng kinh doanh trọng điểm.
+* **Sản phẩm cụ thể cần nộp**:
+  * Bản tính toán chuẩn xác hệ thống chỉ số đo lường (Tăng trưởng doanh thu MoM, Variance so với Target, Xếp hạng danh mục Top/Bottom).
+  * 03 phát hiện quan trọng nhất (Findings) giải thích nguyên nhân tạo nên biến động.
+  * 02 khuyến nghị hành động ngắn hạn có tính khả thi cao nhằm đảo ngược xu hướng suy giảm.
+* **Hình thức làm việc**: Làm việc cá nhân hoặc phối hợp theo nhóm 2 người, nộp kết quả trên hệ thống học tập.
+
+* **Thiết kế trực quan trên slide**:
+  * Đồng hồ đếm ngược 25 phút đồ họa ở góc màn hình cùng danh sách checklist 3 tiêu chí nghiệm thu bài làm.
+
+---
+
+## Slide 12: ĐÁNH GIÁ VÀ SỬA BÀI THỰC HÀNH MẪU
+
+### Tiêu đề Slide:
+**RÚT KINH NGHIỆM VÀ SỬA BÀI THỰC HÀNH TRỰC TIẾP**  
+*Phân tích các bài làm tiêu biểu và chuẩn hóa tư duy giải quyết vấn đề*
+
+### Nội dung chính trên Slide:
+* **Điểm sáng cần phát huy**:
+  * Tính toán số liệu nhanh chóng, chính xác, sử dụng linh hoạt các hàm phân tích nâng cao.
+  * Nhận diện đúng sự phân hóa hiệu suất giữa các nhóm đối tượng và kênh bán hàng.
+* **Lỗi sai thường gặp cần khắc phục**:
+  * Nhầm lẫn giữa quan sát bề mặt (Observation) và hiểu biết sâu sắc về nguyên nhân (Insight).
+  * Đề xuất giải pháp chung chung, thiếu sự ràng buộc về mặt định lượng và nguồn lực thực thi.
+* **Bài học rút ra**: Luôn đặt câu hỏi Tại sao ít nhất 3 lần trước khi đưa ra kết luận phân tích cuối cùng.
+
+* **Thiết kế trực quan trên slide**:
+  * Bảng 2 cột so sánh: Cách diễn đạt sơ sài phổ biến đối lập với cách trình bày học thuật, sắc bén của chuyên viên BI.
+
+---
+
+## Slide 13: TỔNG KẾT BÀI HỌC VÀ CÂU HỎI THU HOẠCH ĐẦU RA (EXIT QUIZ)
+
+### Tiêu đề Slide:
+**TỔNG KẾT BÀI HỌC VÀ ĐÁNH GIÁ ĐẦU RA (EXIT QUIZ)**  
+*Củng cố kiến thức trọng tâm và đánh giá mức độ tiếp thu của học viên*
+
+### Nội dung chính trên Slide:
+* **3 Thông điệp then chốt của buổi học**:
+  * 1. Hệ thống BI chỉ phát huy sức mạnh khi gắn chặt với mục tiêu kinh doanh và quyết định của người dùng.
+  * 2. Phân tích đa chiều là chìa khóa bóc tách điểm nghẽn và phát hiện cơ hội tăng trưởng tiềm ẩn.
+  * 3. Mọi kết luận phân tích bắt buộc phải có bằng chứng số liệu và dẫn dắt đến hành động cụ thể.
+* **Thực hiện Exit Quiz (5 phút)**:
+  * Sinh viên quét mã QR hoặc truy cập hệ thống LMS để hoàn thành bài trắc nghiệm 10 câu hỏi đánh giá mức độ hiểu bài.
+  * Tiêu chuẩn đạt yêu cầu: Tối thiểu 8/10 câu trả lời chính xác.
+
+* **Thiết kế trực quan trên slide**:
+  * Khối mã QR nổi bật kèm theo sơ đồ tư duy tóm lược 3 thông điệp bài học ngắn gọn, dễ nhớ.
+
+---
+
+## Slide 14: NHIỆM VỤ VỀ NHÀ (HOMEWORK ASSIGNMENT)
+
+### Tiêu đề Slide:
+**HƯỚNG DẪN BÀI TẬP VỀ NHÀ VÀ CHUẨN BỊ BUỔI TIẾP THEO**  
+*Mở rộng năng lực thực hành độc lập và chuẩn bị kiến thức cho bài học mới*
+
+### Nội dung chính trên Slide:
+* **Nhiệm vụ bài tập về nhà**:
+  * Hoàn thành toàn diện bộ bài tập về nhà Session 07 theo 5 cấp độ nhận thức Bloom trên tệp dữ liệu nâng cao.
+  * Tính toán đầy đủ các chỉ số, bóc tách cấu trúc và viết báo cáo phân tích theo mẫu quy định.
+* **Thời hạn và hình thức nộp**:
+  * Nộp tệp bài làm trực tiếp lên cổng LMS trước 23h59 ngày hôm trước buổi học kế tiếp.
+  * Tên tệp nộp chuẩn hóa: BI301_S07_[Họ_và_Tên]_[Mã_Sinh_Viên].
+* **Chuẩn bị cho buổi học tiếp theo**:
+  * Đọc trước tài liệu đọc của Session tiếp theo để sẵn sàng cho các bài thực hành nâng cao.
+
+* **Thiết kế trực quan trên slide**:
+  * Biểu tượng cuốn sách và lịch nhắc nhở deadline nổi bật, liệt kê tóm tắt 3 bước thực hiện bài tập về nhà.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    # -*- coding: utf-8 -*-
+"""
+build_ai301_practical_labs.py
+Tạo 10 file Practical Lab (AI301_S01_Practical_Lab.md đến AI301_S10_Practical_Lab.md)
+Tuân thủ nghiêm ngặt tiêu chuẩn buổi học 120 phút, GEMINI.md, ptit_homework_builder, không từ cấm.
+"""
+
+import os
+import sys
+
+sys.stdout.reconfigure(encoding='utf-8')
+
+BASE_DIR = r"d:\Tài nguyên học tập\learning_material\output\pms\AI301 - AI Agent"
+
+labs_data = [
+    {
+        "session_dir": "Session 01 - Tổng quan về AI Agent và tư duy Agentic",
+        "file_name": "AI301_S01_Practical_Lab.md",
+        "code": "AI301_S01",
+        "session_num": "01",
+        "title": "Phân tích quy trình công việc và nhận diện cơ hội ứng dụng AI Agent",
+        "enterprise": "FPT Software / FPT Telecom",
+        "clo": "CLO1",
+        "duration": "25 Phút (Trong buổi học 120 phút)",
+        "goal": "Vận dụng tư duy Agentic Thinking để bóc tách một quy trình vận hành CNTT thực tế, phân định rạch ròi các khâu nên dùng Chatbot, RPA hay AI Agent tự chủ.",
+        "context": "Tại Trung tâm Hỗ trợ Kỹ thuật FPT Telecom, hệ thống IT Helpdesk tiếp nhận yêu cầu phân quyền và xử lý sự cố mạng. Sinh viên nhập vai Chuyên viên Phân tích Nghiệp vụ (BA) để khảo sát quy trình xử lý sự cố đứt kết nối Internet của khách hàng doanh nghiệp.",
+        "tools": "Gemini 1.5 Pro, Google Antigravity, Draw.io",
+        "tasks": [
+            ("Phân tích quy trình hiện tại (As-Is Process) (7 Phút)", "Vẽ sơ đồ luồng tiếp nhận sự cố mạng tại FPT Telecom từ lúc tiếp nhận thông tin qua tổng đài đến khi cử kỹ thuật viên hiện trường."),
+            ("Nhận diện điểm nghẽn & Phân loại công nghệ (10 Phút)", "Chỉ ra 3 điểm nghẽn gây chậm trễ. Đánh giá từng tác vụ xem nên tiếp tục dùng Chatbot, tự động hóa tuyến tính (RPA) hay chuyển sang AI Agent tự chủ."),
+            ("Đề xuất mô hình mục tiêu (To-Be Agentic Flow) (8 Phút)", "Thiết kế luồng vận hành mới khi có sự tham gia của AI Agent tự chủ: tự tiếp nhận mã lỗi OLT, tự chạy script kiểm tra đường truyền và tự tạo phiếu điều phối.")
+        ],
+        "output": "01 Bản báo cáo phân tích quy trình nghiệp vụ định dạng Markdown (khoảng 500-600 từ) gồm sơ đồ luồng, bảng đối chiếu công nghệ và ước tính thời gian tiết kiệm.",
+        "rubric": [
+            ("Phân tích đúng điểm nghẽn quy trình thực tế FPT", "2.5 điểm"),
+            ("Phân loại chuẩn xác giữa Chatbot, RPA và AI Agent", "3.5 điểm"),
+            ("Tính khả thi và mạch lạc của luồng To-Be đề xuất", "3.0 điểm"),
+            ("Văn phong học thuật chuẩn mực, trình bày trực quan", "1.0 điểm")
+        ]
+    },
+    {
+        "session_dir": "Session 02 - Phân tích bài toán và thiết kế AI Agent",
+        "file_name": "AI301_S02_Practical_Lab.md",
+        "code": "AI301_S02",
+        "session_num": "02",
+        "title": "Phân rã nhiệm vụ và Xây dựng bản thiết kế Agent Blueprint",
+        "enterprise": "Base.vn",
+        "clo": "CLO2",
+        "duration": "30 Phút (Trong buổi học 120 phút)",
+        "goal": "Thực hành kỹ thuật phân rã nhiệm vụ (Task Decomposition) và hoàn thiện bản thiết kế Agent Blueprint theo khung IPOC cho bài toán thẩm định đề xuất thanh toán.",
+        "context": "Trên nền tảng Base Request của Base.vn, các doanh nghiệp cần tự động hóa khâu rà soát phiếu đề xuất thanh toán chi phí tiếp khách và tạm ứng công tác phí. Sinh viên đóng vai trò Kỹ sư Thiết kế Giải pháp AI (AI Solution Architect).",
+        "tools": "Gemini 1.5 Pro, Google Docs, Base Request Templates",
+        "tasks": [
+            ("Xác định mục tiêu & Ranh giới phạm vi (Scope Boundary) (8 Phút)", "Thiết lập tuyên ngôn mục tiêu SMART-A và ma trận In-Scope / Out-of-Scope cho tác tử thẩm định đề xuất Base Request."),
+            ("Phân rã chuỗi nhiệm vụ dạng Đồ thị DAG (12 Phút)", "Phân rã bài toán thẩm định thành 4 bước con: Trích xuất số tiền hóa đơn -> Kiểm tra ngân sách phòng ban -> So khớp chính sách công tác phí -> Gắn nhãn khuyến nghị."),
+            ("Hoàn thiện bản đặc tả Agent Blueprint IPOC (10 Phút)", "Điền đầy đủ 4 trường: Input (JSON Schema), Process (Logic xử lý), Output (Báo cáo Markdown & cờ duyệt), Constraints (Ràng buộc an toàn ngân sách).")
+        ],
+        "output": "01 Bản thiết kế Agent Blueprint hoàn chỉnh định dạng Markdown (khoảng 600-700 từ) có cấu trúc IPOC và sơ đồ cây phân rã nhiệm vụ DAG.",
+        "rubric": [
+            ("Xác định mục tiêu và ranh giới an toàn chuẩn xác", "2.5 điểm"),
+            ("Phân rã nhiệm vụ đúng cấu trúc DAG, bước con đơn nguyên", "3.5 điểm"),
+            ("Đặc tả chi tiết Input/Output theo JSON Schema và Constraints", "3.0 điểm"),
+            ("Trình bày mạch lạc, cấu trúc kỹ thuật chuyên nghiệp", "1.0 điểm")
+        ]
+    },
+    {
+        "session_dir": "Session 03 - Thực hành xây dựng AI Agent đầu tiên",
+        "file_name": "AI301_S03_Practical_Lab.md",
+        "code": "AI301_S03",
+        "session_num": "03",
+        "title": "Khởi tạo và Vận hành Tác tử AI Đầu tiên trên Google Antigravity",
+        "enterprise": "VinFast / VinAI",
+        "clo": "CLO2, CLO3",
+        "duration": "120 Phút (Phiên thực hành chuyên sâu)",
+        "goal": "Làm quen môi trường Google Antigravity, thiết lập Workspace dự án, định nghĩa tác tử đầu tiên, giao nhiệm vụ và theo dõi chu trình Goal - Planning - Action - Reflection để tạo sản phẩm Artifacts hoàn chỉnh.",
+        "context": "VinFast đang mở rộng mạng lưới trạm sạc xe điện thông minh trên toàn quốc. Bộ phận chăm sóc khách hàng cần một Agent tiếp nhận phản hồi của chủ xe về sự cố súng sạc, phân loại lỗi trạm sạc và đề xuất trạm sạc thay thế trong bán kính 3km.",
+        "tools": "Google Antigravity IDE, Gemini 1.5 Pro",
+        "tasks": [
+            ("Phần 1: Thiết lập Workspace & Khởi tạo Cấu hình Agent (25 Phút)", "Khởi tạo thư mục dự án trên Antigravity, cấu hình Workspace, soạn thảo file System Instructions cơ bản cho tác tử VinFast Charging Assistant."),
+            ("Phần 2: Giao nhiệm vụ & Theo dõi Chu trình Lập luận (35 Phút)", "Gửi yêu cầu giả lập của khách hàng về trạm sạc VinFast Landmark 81. Quan sát cách Agent phân tích Intent, lập kế hoạch từng bước và theo dõi nhật ký thực thi Execution Logs."),
+            ("Phần 3: Thẩm định & Yêu cầu Agent Tự điều chỉnh kết quả (35 Phút)", "Đưa ra phản hồi yêu cầu Agent bổ sung thông tin cổng sạc nhanh DC 150kW. Quan sát cơ chế Reflection và cách Agent cập nhật sản phẩm Artifacts."),
+            ("Phần 4: Đánh giá & Báo cáo Nghiệm thu Phiên làm việc (25 Phút)", "Trích xuất sản phẩm Artifacts, đánh giá thời gian phản hồi, lượng token tiêu thụ và viết báo cáo nghiệm thu kết quả thực hành.")
+        ],
+        "output": "01 Không gian Workspace Antigravity hoạt động hoàn chỉnh gồm file cấu hình Agent, nhật ký phiên làm việc (Transcript) và 01 Báo cáo Artifacts xử lý sự cố trạm sạc VinFast.",
+        "rubric": [
+            ("Cấu hình Workspace và System Instructions chuẩn mực", "2.5 điểm"),
+            ("Vận hành thành công Agent, theo dõi chu trình 5 bước", "3.0 điểm"),
+            ("Thực hiện đánh giá, phản hồi và Agent tự điều chỉnh thành công", "3.0 điểm"),
+            ("Sản phẩm Artifact hoàn thiện, thẩm mỹ cao theo chuẩn EdTech", "1.5 điểm")
+        ]
+    },
+    {
+        "session_dir": "Session 04 - Thiết kế hành vi và quy trình hoạt động của Agent",
+        "file_name": "AI301_S04_Practical_Lab.md",
+        "code": "AI301_S04",
+        "session_num": "04",
+        "title": "Thiết lập Instructions, Rules và Đóng gói Skills cho Agent Bán hàng",
+        "enterprise": "Thế Giới Di Động (MWG)",
+        "clo": "CLO3",
+        "duration": "30 Phút (Trong buổi học 120 phút)",
+        "goal": "Cải tiến tác tử đã xây dựng bằng cách áp dụng khung chỉ dẫn RGCC, cấu trúc bộ Rules toàn cục và đóng gói ít nhất 01 Skill nghiệp vụ tính toán trả góp theo chuẩn Antigravity.",
+        "context": "Tại hệ thống Thế Giới Di Động, trợ lý ảo cần tư vấn gói trả góp 0% cho học sinh - sinh viên mua laptop mùa tựu trường. Tác tử cần tuân thủ nghiêm ngặt quy định bảo mật số điện thoại và chính sách lãi suất đối tác.",
+        "tools": "Google Antigravity IDE, Markdown Editor",
+        "tasks": [
+            ("Xây dựng bộ System Instructions chuẩn RGCC (10 Phút)", "Soạn thảo Role, Goal, Context và Constraints chi tiết cho tác tử tư vấn trả góp laptop MWG."),
+            ("Thiết lập file Rules toàn cục kiểm soát an ninh (8 Phút)", "Viết file quy tắc bắt buộc kiểm tra tính hợp lệ số điện thoại và ngăn chặn tiết lộ bảng chiết khấu nội bộ."),
+            ("Đóng gói Skill `installment_calculator` hoàn chỉnh (12 Phút)", "Tạo thư mục `skills/installment_calculator/` chứa file `SKILL.md` có đầy đủ YAML frontmatter, công thức tính số tiền trả góp hàng tháng và bảng đối chuẩn mẫu.")
+        ],
+        "output": "Bộ mã nguồn cấu hình tác tử gồm file Instructions RGCC, file Rules an ninh và thư mục Skill `installment_calculator` hoạt động được trên môi trường Antigravity.",
+        "rubric": [
+            ("Bộ Instructions đầy đủ 4 thành tố RGCC, văn phong chuẩn mực", "3.0 điểm"),
+            ("File Rules định nghĩa ranh giới an ninh phủ định rõ ràng", "2.5 điểm"),
+            ("Đóng gói Skill đúng chuẩn metadata frontmatter và công thức tính", "3.5 điểm"),
+            ("Kiểm thử thực thi mượt mà trên môi trường giả lập", "1.0 điểm")
+        ]
+    },
+    {
+        "session_dir": "Session 05 - Kiểm tra giữa môn",
+        "file_name": "AI301_S05_Practical_Lab.md",
+        "code": "AI301_S05",
+        "session_num": "05",
+        "title": "Đề thi Thực hành Kiểm tra Giữa kỳ: Xây dựng Hệ thống AI Agent Hoàn chỉnh",
+        "enterprise": "Tập đoàn Viettel (Viettel Telecom)",
+        "clo": "CLO1, CLO2, CLO3",
+        "duration": "120 Phút (Bài kiểm tra đánh giá năng lực giữa kỳ)",
+        "goal": "Tổng hợp toàn bộ kiến thức từ Session 1 đến Session 4 để thiết kế, cấu hình và vận hành hoàn chỉnh một AI Agent chuyên trách trên Google Antigravity đáp ứng bài toán thực tế.",
+        "context": "Viettel Telecom triển khai chương trình chuyển đổi số toàn diện. Ban Giám đốc yêu cầu nhóm kỹ sư xây dựng 'Viettel Roaming Assistant' - tác tử có khả năng tự động tư vấn gói cước chuyển vùng quốc tế, kiểm tra điều kiện kích hoạt thuê bao và lập dự toán chi phí du lịch nước ngoài.",
+        "tools": "Google Antigravity IDE, Gemini 1.5 Pro",
+        "tasks": [
+            ("Đề mục 1: Xây dựng bản thiết kế Agent Blueprint chi tiết (25 Phút)", "Phân tích yêu cầu nghiệp vụ, xác định mục tiêu SMART-A, phân rã nhiệm vụ và hoàn thiện tài liệu Blueprint theo chuẩn IPOC."),
+            ("Đề mục 2: Soạn thảo Instructions RGCC và Rules an ninh (25 Phút)", "Thiết lập vai trò Chuyên viên Viễn thông Quốc tế, định nghĩa các ràng buộc về bảo mật thông tin cá nhân khách hàng."),
+            ("Đề mục 3: Đóng gói 02 Skills chuyên sâu (35 Phút)", "Xây dựng Skill tra cứu cước chuyển vùng theo quốc gia và Skill kiểm tra trạng thái dịch vụ thuê bao."),
+            ("Đề mục 4: Triển khai kiểm thử 3 kịch bản thực tế & Xuất báo cáo (35 Phút)", "Chạy thử nghiệm Agent với 3 tình huống khách hàng: Đi du lịch Singapore 5 ngày; Đi công tác Nhật Bản 14 ngày; Thuê bao chưa mở dịch vụ quốc tế. Xuất báo cáo Artifact nghiệm thu.")
+        ],
+        "output": "01 Gói mã nguồn Workspace dự án hoàn chỉnh trên Antigravity và 01 Bản báo cáo nghiệm thu kết quả kiểm thử giữa kỳ có kèm bằng chứng thực thi.",
+        "rubric": [
+            ("Agent Blueprint đúng chuẩn IPOC, phân rã logic sâu sắc", "2.5 điểm"),
+            ("Bộ Instructions RGCC và Rules an ninh chặt chẽ, 0 từ cấm", "2.5 điểm"),
+            ("Hai Skills đóng gói chuẩn quy cách, nạp đúng ngữ cảnh", "2.5 điểm"),
+            ("Kết quả kiểm thử 3 kịch bản đạt yêu cầu, xử lý lỗi mượt mà", "2.5 điểm")
+        ]
+    },
+    {
+        "session_dir": "Session 06 - Mở rộng năng lực Agent với Tools và dữ liệu",
+        "file_name": "AI301_S06_Practical_Lab.md",
+        "code": "AI301_S06",
+        "session_num": "06",
+        "title": "Tích hợp Công cụ (Tools) và Kết nối MCP Server Tra cứu Dữ liệu",
+        "enterprise": "MoMo (M-Service)",
+        "clo": "CLO4",
+        "duration": "30 Phút (Trong buổi học 120 phút)",
+        "goal": "Thực hành cấu hình Function Calling, kết nối công cụ qua giao thức Model Context Protocol (MCP) và thiết kế quy trình xử lý dữ liệu để xuất bản Báo cáo Chi tiêu có cấu trúc.",
+        "context": "Tại ví MoMo, tác tử quản lý chi tiêu cần kết nối với MCP Server giả lập để đọc danh sách giao dịch thanh toán hóa đơn điện thoại và chuyển tiền P2P trong tháng của người dùng.",
+        "tools": "Google Antigravity IDE, MCP Mock Server",
+        "tasks": [
+            ("Đặc tả Schema cho 2 công cụ cốt lõi (10 Phút)", "Viết định nghĩa JSON Schema cho công cụ `query_transactions` và `calculate_budget_balance` với đầy đủ mô tả tham số."),
+            ("Cấu hình kết nối MCP Server trên Antigravity (10 Phút)", "Thiết lập cấu hình kết nối MCP Server trong môi trường làm việc, kích hoạt công cụ và kiểm tra tính sẵn sàng."),
+            ("Thiết kế Pipeline xử lý dữ liệu và xuất Báo cáo Artifact (10 Phút)", "Điều phối Agent gọi công cụ, lấy dữ liệu thô, thực hiện phân tích tỷ trọng và xuất Báo cáo Tài chính Cá nhân bằng Markdown có thẻ trực quan.")
+        ],
+        "output": "File cấu hình công cụ JSON Schema, kịch bản kết nối MCP và 01 Báo cáo Tài chính Cá nhân Artifact được xuất bản thành công từ dữ liệu công cụ.",
+        "rubric": [
+            ("Khai báo JSON Schema đúng quy chuẩn, tham số chặt chẽ", "3.0 điểm"),
+            ("Cấu hình và kích hoạt thành công công cụ qua MCP", "3.0 điểm"),
+            ("Quy trình xử lý dữ liệu đúng 4 bước Ingestion -> Packaging", "3.0 điểm"),
+            ("Báo cáo đầu ra có cấu trúc đẹp mắt, chỉ số chính xác", "1.0 điểm")
+        ]
+    },
+    {
+        "session_dir": "Session 07 - Thực hành xây dựng hệ thống Multi-Agent",
+        "file_name": "AI301_S07_Practical_Lab.md",
+        "code": "AI301_S07",
+        "session_num": "07",
+        "title": "Xây dựng và Điều phối Hệ thống Multi-Agent Phân tích Thị trường",
+        "enterprise": "Tiki / Sàn TMĐT Việt Nam",
+        "clo": "CLO4, CLO5",
+        "duration": "120 Phút (Phiên thực hành chuyên sâu)",
+        "goal": "Thiết kế và triển khai hệ thống Nhiều tác tử (Multi-Agent System) trên Google Antigravity gồm 3 Agent chuyên trách: Research Agent -> Analysis Agent -> Report Agent phối hợp tự động giải quyết bài toán khảo sát giá thị trường.",
+        "context": "Tiki muốn tự động hóa quy trình khảo sát giá và chương trình khuyến mãi của ngành hàng gia dụng. Hệ thống cần phối hợp: Agent 1 thu thập thông tin giá; Agent 2 phân tích biên độ biến động giá; Agent 3 xuất bản bản tin chiến lược giá cho giám đốc ngành hàng.",
+        "tools": "Google Antigravity Multi-Agent Orchestrator, Gemini 1.5 Pro",
+        "tasks": [
+            ("Phần 1: Thiết kế Cơ chế Phối hợp & Bàn giao (Orchestration) (25 Phút)", "Vẽ sơ đồ luồng dữ liệu bàn giao (Handoff Flow) giữa 3 Agent; định nghĩa cấu trúc dữ liệu trung gian chuẩn hóa JSON giữa các chặng."),
+            ("Phần 2: Cấu hình 3 Subagents Chuyên trách trên Antigravity (35 Phút)", "Khởi tạo và phân quyền cho Research Agent (thu thập), Analysis Agent (tính toán toán học), Report Agent (biên soạn Markdown trực quan)."),
+            ("Phần 3: Kích hoạt & Kiểm soát Tiến trình Thực thi Tổng thể (35 Phút)", "Chạy quy trình khảo sát cho sản phẩm 'Nồi chiên không dầu 5L'. Theo dõi quá trình bàn giao nhiệm vụ, xử lý nghẽn dữ liệu và kiểm soát vòng lặp giữa các Agent."),
+            ("Phần 4: Đánh giá Hiệu năng & Hoàn thiện Báo cáo (25 Phút)", "Đo lường thời gian xử lý tổng thể so với Single Agent, kiểm tra tính toàn vẹn của dữ liệu và đóng gói sản phẩm Artifacts.")
+        ],
+        "output": "01 Không gian Multi-Agent System hoạt động ổn định trên Antigravity gồm 3 cấu hình Subagents và 01 Báo cáo Khảo sát Thị trường TMĐT hoàn chỉnh.",
+        "rubric": [
+            ("Kiến trúc phân rã trách nhiệm giữa các Agent rõ ràng, không trùng lặp", "2.5 điểm"),
+            ("Cấu hình Subagents đúng chuẩn Antigravity, giao tiếp trơn tru", "3.0 điểm"),
+            ("Cơ chế bàn giao (Handoff) hoạt động ổn định, bảo toàn dữ liệu", "3.0 điểm"),
+            ("Báo cáo khảo sát thị trường sâu sắc, trực quan, thẩm mỹ cao", "1.5 điểm")
+        ]
+    },
+    {
+        "session_dir": "Session 08 - Kiểm thử và tối ưu hệ thống AI Agent",
+        "file_name": "AI301_S08_Practical_Lab.md",
+        "code": "AI301_S08",
+        "session_num": "08",
+        "title": "Kiểm thử Đối chuẩn, Bẫy lỗi và Tối ưu hóa Human-in-the-loop",
+        "enterprise": "VinBrain / Vingroup",
+        "clo": "CLO5",
+        "duration": "30 Phút (Trong buổi học 120 phút)",
+        "goal": "Xây dựng ma trận Test Cases kiểm thử tác tử, kích hoạt tình huống bẫy lỗi Hallucination / Tool Failure và cấu hình điểm chặn Human-in-the-loop an toàn.",
+        "context": "Tại VinBrain, tác tử hỗ trợ chẩn đoán DrAid cần được kiểm thử trước khi cập nhật phiên bản mới. Sinh viên đóng vai trò Kỹ sư Đảm bảo Chất lượng AI (AI QA Lead) để kiểm tra độ tin cậy và thiết lập chốt chặn phê duyệt.",
+        "tools": "Google Antigravity IDE, Test Runner Suite",
+        "tasks": [
+            ("Thiết kế ma trận 3 Test Cases kiểm thử đa tầng (10 Phút)", "Soạn thảo 1 Test Case chuẩn (Happy Path), 1 Test Case bẫy lỗi Hallucination (thiếu dữ liệu), và 1 Test Case lỗi công cụ Tool Failure."),
+            ("Thực thi kiểm thử & Nhận diện sai lệch (10 Phút)", "Chạy kiểm thử trên Agent đã dựng, ghi nhận lỗi sai lệch mục tiêu hoặc gọi nhầm tham số trong bảng nhật ký lỗi."),
+            ("Cấu hình Cổng Chặn Phê duyệt Human-in-the-loop (10 Phút)", "Thiết lập cơ chế dừng chờ xác nhận của bác sĩ trước khi Agent xuất báo cáo chẩn đoán chính thức.")
+        ],
+        "output": "Bảng ma trận 3 Test Cases chi tiết, nhật ký phân tích nguyên nhân lỗi và đoạn cấu hình điểm chặn Human-in-the-loop đã được kích hoạt thành công.",
+        "rubric": [
+            ("Ma trận Test Cases bao quát cả tình huống chuẩn và biên rủi ro", "3.0 điểm"),
+            ("Nhận diện chính xác nguyên nhân gốc rễ của lỗi vận hành", "3.0 điểm"),
+            ("Cấu hình điểm chặn HITL hoạt động chính xác, an toàn", "3.0 điểm"),
+            ("Trình bày báo cáo kiểm thử khoa học, văn phong chuẩn mực", "1.0 điểm")
+        ]
+    },
+    {
+        "session_dir": "Session 09 - Thực hành phát triển dự án AI Agent",
+        "file_name": "AI301_S09_Practical_Lab.md",
+        "code": "AI301_S09",
+        "session_num": "09",
+        "title": "Triển khai Tác tử Thẩm định Tín dụng Doanh nghiệp và Chuẩn bị Kịch bản Demo",
+        "enterprise": "Techcombank",
+        "clo": "CLO4, CLO5",
+        "duration": "120 Phút (Phiên thực hành chuyên sâu chuẩn bị đồ án)",
+        "goal": "Hoàn thiện bản thiết kế Agent Blueprint, tích hợp các thành phần Instructions, Rules, Skills, Tools và kiểm thử tổng thể quy trình xử lý hồ sơ tín dụng doanh nghiệp SME.",
+        "context": "Techcombank triển khai chiến lược ngân hàng số phục vụ doanh nghiệp vừa và nhỏ (SME). Nhóm phát triển 'SME Credit Underwriting Agent' - tác tử có nhiệm vụ đọc báo cáo tài chính, tra cứu lịch sử tín dụng CIC, tính toán hệ số khả năng trả nợ và xuất bản đề xuất hạn mức tín dụng.",
+        "tools": "Google Antigravity IDE, Gemini 1.5 Pro, Financial Datasets",
+        "tasks": [
+            ("Phần 1: Hoàn thiện Agent Blueprint & Cấu hình Hệ thống (30 Phút)", "Cập nhật các ràng buộc pháp lý ngân hàng vào Blueprint, thiết lập Instructions RGCC, Rules an ninh tài chính và cấu trúc Skills."),
+            ("Phần 2: Tích hợp Dữ liệu & Kiểm thử Tích hợp End-to-End (40 Phút)", "Nạp dữ liệu báo cáo tài chính giả lập của 2 doanh nghiệp, kích hoạt chu trình thẩm định tự động, ghi nhận nhật ký lập luận và giải quyết các lỗi phát sinh."),
+            ("Phần 3: Tối ưu hóa Hiệu năng & Cấu hình Điểm chặn Phê duyệt (25 Phút)", "Cắt tỉa ngữ cảnh Context Pruning, thiết lập điểm dừng chờ Trưởng phòng Tín dụng phê duyệt đối với các khoản vay trên 5 tỷ VNĐ."),
+            ("Phần 4: Xây dựng Kịch bản Demo & Bộ Slide Thuyết minh (25 Phút)", "Soạn thảo kịch bản Demo tương tác trực tiếp (Live Demo Script) cho đồ án cuối kỳ, hoàn thiện tài liệu mô tả kỹ thuật.")
+        ],
+        "output": "01 Không gian dự án hoàn chỉnh trên Antigravity chạy được quy trình thẩm định tín dụng, bộ tài liệu kỹ thuật và kịch bản Demo trực tiếp.",
+        "rubric": [
+            ("Bản thiết kế Blueprint và cấu hình Agent đạt chuẩn ngân hàng", "2.5 điểm"),
+            ("Quy trình tích hợp End-to-End chạy mượt mà, tính toán chính xác", "3.0 điểm"),
+            ("Kiểm soát ngữ cảnh và cơ chế HITL được thiết lập chuẩn xác", "2.5 điểm"),
+            ("Kịch bản Demo bài bản, giải thích rõ ràng các quyết định kỹ thuật", "2.0 điểm")
+        ]
+    },
+    {
+        "session_dir": "Session 10 - Dự án cuối môn (Capstone Project)",
+        "file_name": "AI301_S10_Practical_Lab.md",
+        "code": "AI301_S10",
+        "session_num": "10",
+        "title": "Bảo vệ Đồ án Capstone: Hệ thống AI Agent Toàn diện cho Doanh nghiệp",
+        "enterprise": "Tổng công ty Hàng không Việt Nam (Vietnam Airlines)",
+        "clo": "CLO1, CLO2, CLO3, CLO4, CLO5",
+        "duration": "120 Phút (Báo cáo & Đánh giá Đồ án Tốt nghiệp Môn học)",
+        "goal": "Trình bày, vận hành Demo trực tiếp và phản biện giải pháp hệ thống AI Agent hoàn chỉnh giải quyết bài toán chuyển đổi số chiến lược tại doanh nghiệp thực tế.",
+        "context": "Tại Vietnam Airlines, trung tâm điều hành khai thác mặt đất và chăm sóc khách hàng bông sen vàng (Lotusmiles) cần một hệ thống tác tử AI thông minh giải quyết sự cố hoãn hủy chuyến bay (Irregular Operations - IROP), tự động hỗ trợ hành khách đổi vé, đặt phòng khách sạn và bồi thường theo đúng luật hàng không.",
+        "tools": "Google Antigravity Platform, Presentation Deck",
+        "tasks": [
+            ("Phần 1: Báo cáo Kiến trúc & Tư duy Thiết kế Hệ thống (30 Phút)", "Trình bày lý do lựa chọn bài toán, bản thiết kế Agent Blueprint, cấu trúc Instructions, phân tầng Rules và đóng gói Skills."),
+            ("Phần 2: Demo Trực tiếp Vận hành Hệ thống trên Antigravity (40 Phút)", "Vận hành hệ thống Agent trực tiếp trước hội đồng với tình huống khẩn cấp: Chuyến bay VN214 bị hoãn 6 tiếng do thời tiết xấu. Thao diễn cơ chế tự lập kế hoạch, gọi công cụ tra cứu ghế trống và xuất vé mới."),
+            ("Phần 3: Trình diễn Cơ chế Kiểm soát Lỗi & Human-in-the-loop (25 Phút)", "Minh chứng khả năng chống ảo giác thông tin, cơ chế tự phục hồi khi API sân bay quá tải và chốt chặn phê duyệt của Trực ban trưởng."),
+            ("Phần 4: Vấn đáp & Phản biện Chuyên môn trước Hội đồng (25 Phút)", "Trả lời các câu hỏi phản biện của hội đồng giảng viên về tính khả thi kinh tế, khả năng mở rộng quy mô và kiến trúc bảo mật dữ liệu.")
+        ],
+        "output": "01 Hệ thống AI Agent hoàn chỉnh chạy thực tế trên Google Antigravity, 01 Bộ Slide thuyết minh đồ án và 01 Bản báo cáo tài liệu kỹ thuật toàn diện.",
+        "rubric": [
+            ("Tư duy thiết kế hệ thống và chất lượng bản Agent Blueprint", "2.5 điểm"),
+            ("Mức độ hoàn thiện, tính ổn định khi Demo trực tiếp trên Antigravity", "3.0 điểm"),
+            ("Cơ chế kiểm soát an toàn, chống ảo giác và tích hợp HITL", "2.5 điểm"),
+            ("Năng lực thuyết trình, phản biện và giải thích các quyết định thiết kế", "2.0 điểm")
+        ]
+    }
+]
+
+def generate_lab_content(lab):
+    tasks_md = ""
+    for idx, (t_title, t_desc) in enumerate(lab["tasks"], 1):
+        tasks_md += f"### Nhiệm vụ {idx}: {t_title}\n{t_desc}\n\n"
+        
+    rubric_md = ""
+    for r_item, r_pts in lab["rubric"]:
+        rubric_md += f"- **{r_item}:** {r_pts}\n"
+        
+    content = f"""# {lab['code']}: Bài tập thực hành trên lớp - {lab['title']} (In-Class Practical Lab)
+
+<div style="background: linear-gradient(135deg, #1e3a8a, #3b82f6); color: white; padding: 20px 24px; border-radius: 14px; margin-bottom: 22px; box-shadow: 0 4px 14px rgba(30, 58, 138, 0.15);">
+  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+    <span style="font-size: 0.85em; letter-spacing: 1px; text-transform: uppercase; background: rgba(255,255,255,0.2); padding: 4px 12px; border-radius: 20px; font-weight: 700;">Học phần AI301 · Session {lab['session_num']}</span>
+    <span style="font-size: 0.85em; background: #fef08a; color: #713f12; padding: 4px 10px; border-radius: 6px; font-weight: 700;">Thời lượng: {lab['duration']}</span>
+  </div>
+  <h2 style="margin: 6px 0 8px 0; font-size: 1.45em; color: #ffffff; font-weight: 800; border: none;">BÀI TẬP THỰC HÀNH TẠI LỚP: {lab['title'].upper()}</h2>
+  <p style="margin: 0; font-size: 0.95em; line-height: 1.6; opacity: 0.95;">
+    Bối cảnh thực nghiệm doanh nghiệp: <strong>{lab['enterprise']}</strong> · Chuẩn đầu ra tích hợp: <strong>{lab['clo']}</strong>
+  </p>
+</div>
+
+## 1. Mục tiêu Hoạt động Thực hành
+{lab['goal']}
+
+## 2. Bối cảnh & Tình huống Thực tiễn Doanh nghiệp
+{lab['context']}
+
+## 3. Dữ liệu & Công cụ Triển khai
+- **Công cụ hỗ trợ:** {lab['tools']}
+- **Môi trường:** Google Antigravity IDE, Python 3.10+
+- **Dữ liệu đầu vào:** Tập dữ liệu mẫu được cung cấp sẵn trong tài nguyên bài học của học phần.
+*Ghi chú: Dữ liệu giả định phục vụ mục đích học tập.*
+
+## 4. Tiến trình Thực hành Chi tiết
+{tasks_md}
+## 5. Yêu cầu Sản phẩm Đầu ra
+{lab['output']}
+
+## 6. Tiêu chí Đánh giá Sản phẩm (Rubric)
+{rubric_md}
+"""
+    return content
+
+def save_file(session_dir, file_name, content):
+    folder = os.path.join(BASE_DIR, session_dir)
+    os.makedirs(folder, exist_ok=True)
+    file_path = os.path.join(folder, file_name)
+    with open(file_path, "w", encoding="utf-8") as f:
+        f.write(content)
+    print(f"Created Practical Lab: {file_name}")
+
+def main():
+    print("=== ĐANG TẠO 10 FILE PRACTICAL LABS CHO MÔN AI301 ===")
+    for lab in labs_data:
+        content = generate_lab_content(lab)
+        save_file(lab["session_dir"], lab["file_name"], content)
+    print("=== HOÀN TẤT 10 PRACTICAL LABS ===")
+
+if __name__ == "__main__":
+    main()
+                                                                                                                                                                                                                                                                

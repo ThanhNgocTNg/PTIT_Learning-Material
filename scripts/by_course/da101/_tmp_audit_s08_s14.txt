@@ -1,0 +1,120 @@
+Total files scanned: 105
+
+=== Session 08 - Kiểm tra giữa môn (15 files) ===
+  DA101_S08_BTVN_M1_BT1.md: DRIVE | H1=# Bài tập về nhà: Thực hành kiểm tra giữa môn tại FPT Long Châu
+  DA101_S08_BTVN_M1_BT2.md: DRIVE | H1=# Bài tập về nhà: Thực hành kiểm tra giữa môn tại Guardian Việt Nam
+  DA101_S08_BTVN_M1_BT3.md: DRIVE | H1=# Bài tập về nhà: Thực hành kiểm tra giữa môn tại Con Cưng
+  DA101_S08_BTVN_M2_BT1.md: DRIVE | H1=# Bài tập về nhà: Đối soát đa chiều và kiểm tra giữa môn tại FPT Long Châu
+  DA101_S08_BTVN_M2_BT2.md: DRIVE | H1=# Bài tập về nhà: Đối soát đa chiều và kiểm tra giữa môn tại Guardian Việt 
+  DA101_S08_BTVN_M2_BT3.md: DRIVE | H1=# Bài tập về nhà: Đối soát đa chiều và kiểm tra giữa môn tại Con Cưng
+  DA101_S08_BTVN_M3_BT1.md: DRIVE | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua kiểm tra giữa môn tại FP
+  DA101_S08_BTVN_M3_BT2.md: DRIVE | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua kiểm tra giữa môn tại Gu
+  DA101_S08_BTVN_M3_BT3.md: DRIVE | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua kiểm tra giữa môn tại Co
+  DA101_S08_BTVN_M4_BT1.md: DRIVE | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ kiểm tra giữa môn tại
+  DA101_S08_BTVN_M4_BT2.md: DRIVE | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ kiểm tra giữa môn tại
+  DA101_S08_BTVN_M4_BT3.md: DRIVE | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ kiểm tra giữa môn tại
+  DA101_S08_BTVN_M5_BT1.md: DRIVE | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và kiểm tra giữa môn tại
+  DA101_S08_BTVN_M5_BT2.md: DRIVE | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và kiểm tra giữa môn tại
+  DA101_S08_BTVN_M5_BT3.md: DRIVE | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và kiểm tra giữa môn tại
+
+=== Session 09 - Bảng tổng hợp (Pivot table) (15 files) ===
+  DA101_S09_BTVN_M1_BT1.md: DRIVE, CALC_FIELD | H1=# Bài tập về nhà: Thực hành bảng tổng hợp (Pivot table) tại Vinamilk
+  DA101_S09_BTVN_M1_BT2.md: DRIVE, CALC_FIELD | H1=# Bài tập về nhà: Thực hành bảng tổng hợp (Pivot table) tại TH True Milk
+  DA101_S09_BTVN_M1_BT3.md: DRIVE, CALC_FIELD | H1=# Bài tập về nhà: Thực hành bảng tổng hợp (Pivot table) tại Masan Consumer
+  DA101_S09_BTVN_M2_BT1.md: DRIVE, CALC_FIELD | H1=# Bài tập về nhà: Đối soát đa chiều và bảng tổng hợp (Pivot table) tại Vina
+  DA101_S09_BTVN_M2_BT2.md: DRIVE, CALC_FIELD | H1=# Bài tập về nhà: Đối soát đa chiều và bảng tổng hợp (Pivot table) tại TH T
+  DA101_S09_BTVN_M2_BT3.md: DRIVE, CALC_FIELD | H1=# Bài tập về nhà: Đối soát đa chiều và bảng tổng hợp (Pivot table) tại Masa
+  DA101_S09_BTVN_M3_BT1.md: DRIVE, CALC_FIELD | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua bảng tổng hợp (Pivot tab
+  DA101_S09_BTVN_M3_BT2.md: DRIVE, CALC_FIELD | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua bảng tổng hợp (Pivot tab
+  DA101_S09_BTVN_M3_BT3.md: DRIVE, CALC_FIELD | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua bảng tổng hợp (Pivot tab
+  DA101_S09_BTVN_M4_BT1.md: DRIVE, CALC_FIELD | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ bảng tổng hợp (Pivot 
+  DA101_S09_BTVN_M4_BT2.md: DRIVE, CALC_FIELD | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ bảng tổng hợp (Pivot 
+  DA101_S09_BTVN_M4_BT3.md: DRIVE, CALC_FIELD | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ bảng tổng hợp (Pivot 
+  DA101_S09_BTVN_M5_BT1.md: DRIVE, CALC_FIELD | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và bảng tổng hợp (Pivot 
+  DA101_S09_BTVN_M5_BT2.md: DRIVE, CALC_FIELD | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và bảng tổng hợp (Pivot 
+  DA101_S09_BTVN_M5_BT3.md: DRIVE, CALC_FIELD | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và bảng tổng hợp (Pivot 
+
+=== Session 10 - Trực quan hoá dữ liệu (15 files) ===
+  DA101_S10_BTVN_M1_BT1.md: DRIVE | H1=# Bài tập về nhà: Thực hành trực quan hoá dữ liệu tại Sunhouse Mall (Shopee
+  DA101_S10_BTVN_M1_BT2.md: DRIVE | H1=# Bài tập về nhà: Thực hành trực quan hoá dữ liệu tại Lock&Lock Việt Nam
+  DA101_S10_BTVN_M1_BT3.md: DRIVE | H1=# Bài tập về nhà: Thực hành trực quan hoá dữ liệu tại Tập đoàn Kangaroo
+  DA101_S10_BTVN_M2_BT1.md: DRIVE | H1=# Bài tập về nhà: Đối soát đa chiều và trực quan hoá dữ liệu tại Sunhouse M
+  DA101_S10_BTVN_M2_BT2.md: DRIVE | H1=# Bài tập về nhà: Đối soát đa chiều và trực quan hoá dữ liệu tại Lock&Lock 
+  DA101_S10_BTVN_M2_BT3.md: DRIVE | H1=# Bài tập về nhà: Đối soát đa chiều và trực quan hoá dữ liệu tại Tập đoàn K
+  DA101_S10_BTVN_M3_BT1.md: DRIVE | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua trực quan hoá dữ liệu tạ
+  DA101_S10_BTVN_M3_BT2.md: DRIVE | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua trực quan hoá dữ liệu tạ
+  DA101_S10_BTVN_M3_BT3.md: DRIVE | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua trực quan hoá dữ liệu tạ
+  DA101_S10_BTVN_M4_BT1.md: DRIVE | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ trực quan hoá dữ liệu
+  DA101_S10_BTVN_M4_BT2.md: DRIVE | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ trực quan hoá dữ liệu
+  DA101_S10_BTVN_M4_BT3.md: DRIVE | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ trực quan hoá dữ liệu
+  DA101_S10_BTVN_M5_BT1.md: DRIVE | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và trực quan hoá dữ liệu
+  DA101_S10_BTVN_M5_BT2.md: DRIVE | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và trực quan hoá dữ liệu
+  DA101_S10_BTVN_M5_BT3.md: DRIVE | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và trực quan hoá dữ liệu
+
+=== Session 11 - Thực hành trực quan hoá dữ liệu (15 files) ===
+  DA101_S11_BTVN_M1_BT1.md: DRIVE, SCORECARD/EXEC_DASH, DUP_THUC_HANH | H1=# Bài tập về nhà: Thực hành thực hành trực quan hoá dữ liệu tại Sunhouse Ma
+  DA101_S11_BTVN_M1_BT2.md: DRIVE, SCORECARD/EXEC_DASH, DUP_THUC_HANH | H1=# Bài tập về nhà: Thực hành thực hành trực quan hoá dữ liệu tại Philips Gia
+  DA101_S11_BTVN_M1_BT3.md: DRIVE, SCORECARD/EXEC_DASH, DUP_THUC_HANH | H1=# Bài tập về nhà: Thực hành thực hành trực quan hoá dữ liệu tại Tefal Việt 
+  DA101_S11_BTVN_M2_BT1.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Đối soát đa chiều và thực hành trực quan hoá dữ liệu tại 
+  DA101_S11_BTVN_M2_BT2.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Đối soát đa chiều và thực hành trực quan hoá dữ liệu tại 
+  DA101_S11_BTVN_M2_BT3.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Đối soát đa chiều và thực hành trực quan hoá dữ liệu tại 
+  DA101_S11_BTVN_M3_BT1.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua thực hành trực quan hoá 
+  DA101_S11_BTVN_M3_BT2.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua thực hành trực quan hoá 
+  DA101_S11_BTVN_M3_BT3.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua thực hành trực quan hoá 
+  DA101_S11_BTVN_M4_BT1.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ thực hành trực quan h
+  DA101_S11_BTVN_M4_BT2.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ thực hành trực quan h
+  DA101_S11_BTVN_M4_BT3.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ thực hành trực quan h
+  DA101_S11_BTVN_M5_BT1.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và thực hành trực quan h
+  DA101_S11_BTVN_M5_BT2.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và thực hành trực quan h
+  DA101_S11_BTVN_M5_BT3.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và thực hành trực quan h
+
+=== Session 12 - Kỹ năng kể chuyện với dữ liệu (15 files) ===
+  DA101_S12_BTVN_M1_BT1.md: DRIVE | H1=# Bài tập về nhà: Thực hành kỹ năng kể chuyện với dữ liệu tại The Coffee Ho
+  DA101_S12_BTVN_M1_BT2.md: DRIVE | H1=# Bài tập về nhà: Thực hành kỹ năng kể chuyện với dữ liệu tại Phúc Long Cof
+  DA101_S12_BTVN_M1_BT3.md: DRIVE | H1=# Bài tập về nhà: Thực hành kỹ năng kể chuyện với dữ liệu tại Katinat Saigo
+  DA101_S12_BTVN_M2_BT1.md: DRIVE | H1=# Bài tập về nhà: Đối soát đa chiều và kỹ năng kể chuyện với dữ liệu tại Th
+  DA101_S12_BTVN_M2_BT2.md: DRIVE | H1=# Bài tập về nhà: Đối soát đa chiều và kỹ năng kể chuyện với dữ liệu tại Ph
+  DA101_S12_BTVN_M2_BT3.md: DRIVE | H1=# Bài tập về nhà: Đối soát đa chiều và kỹ năng kể chuyện với dữ liệu tại Ka
+  DA101_S12_BTVN_M3_BT1.md: DRIVE | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua kỹ năng kể chuyện với dữ
+  DA101_S12_BTVN_M3_BT2.md: DRIVE | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua kỹ năng kể chuyện với dữ
+  DA101_S12_BTVN_M3_BT3.md: DRIVE | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua kỹ năng kể chuyện với dữ
+  DA101_S12_BTVN_M4_BT1.md: DRIVE | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ kỹ năng kể chuyện với
+  DA101_S12_BTVN_M4_BT2.md: DRIVE | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ kỹ năng kể chuyện với
+  DA101_S12_BTVN_M4_BT3.md: DRIVE | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ kỹ năng kể chuyện với
+  DA101_S12_BTVN_M5_BT1.md: DRIVE | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và kỹ năng kể chuyện với
+  DA101_S12_BTVN_M5_BT2.md: DRIVE | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và kỹ năng kể chuyện với
+  DA101_S12_BTVN_M5_BT3.md: DRIVE | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và kỹ năng kể chuyện với
+
+=== Session 13 - Thực hành giải quyết bài toán kinh doanh (15 files) ===
+  DA101_S13_BTVN_M1_BT1.md: DRIVE, DUP_THUC_HANH | H1=# Bài tập về nhà: Thực hành thực hành giải quyết bài toán kinh doanh tại Ce
+  DA101_S13_BTVN_M1_BT2.md: DRIVE, DUP_THUC_HANH | H1=# Bài tập về nhà: Thực hành thực hành giải quyết bài toán kinh doanh tại Ho
+  DA101_S13_BTVN_M1_BT3.md: DRIVE, DUP_THUC_HANH | H1=# Bài tập về nhà: Thực hành thực hành giải quyết bài toán kinh doanh tại Di
+  DA101_S13_BTVN_M2_BT1.md: DRIVE | H1=# Bài tập về nhà: Đối soát đa chiều và thực hành giải quyết bài toán kinh d
+  DA101_S13_BTVN_M2_BT2.md: DRIVE | H1=# Bài tập về nhà: Đối soát đa chiều và thực hành giải quyết bài toán kinh d
+  DA101_S13_BTVN_M2_BT3.md: DRIVE | H1=# Bài tập về nhà: Đối soát đa chiều và thực hành giải quyết bài toán kinh d
+  DA101_S13_BTVN_M3_BT1.md: DRIVE | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua thực hành giải quyết bài
+  DA101_S13_BTVN_M3_BT2.md: DRIVE | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua thực hành giải quyết bài
+  DA101_S13_BTVN_M3_BT3.md: DRIVE | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua thực hành giải quyết bài
+  DA101_S13_BTVN_M4_BT1.md: DRIVE | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ thực hành giải quyết 
+  DA101_S13_BTVN_M4_BT2.md: DRIVE | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ thực hành giải quyết 
+  DA101_S13_BTVN_M4_BT3.md: DRIVE | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ thực hành giải quyết 
+  DA101_S13_BTVN_M5_BT1.md: DRIVE | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và thực hành giải quyết 
+  DA101_S13_BTVN_M5_BT2.md: DRIVE | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và thực hành giải quyết 
+  DA101_S13_BTVN_M5_BT3.md: DRIVE | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và thực hành giải quyết 
+
+=== Session 14 - Thuyết trình (15 files) ===
+  DA101_S14_BTVN_M1_BT1.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Thực hành thuyết trình tại PNJ (Vàng bạc Đá quý Phú Nhuận
+  DA101_S14_BTVN_M1_BT2.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Thực hành thuyết trình tại Tập đoàn Vàng bạc Đá quý DOJI
+  DA101_S14_BTVN_M1_BT3.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Thực hành thuyết trình tại Bảo Tín Minh Châu
+  DA101_S14_BTVN_M2_BT1.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Đối soát đa chiều và thuyết trình tại PNJ (Vàng bạc Đá qu
+  DA101_S14_BTVN_M2_BT2.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Đối soát đa chiều và thuyết trình tại Tập đoàn Vàng bạc Đ
+  DA101_S14_BTVN_M2_BT3.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Đối soát đa chiều và thuyết trình tại Bảo Tín Minh Châu
+  DA101_S14_BTVN_M3_BT1.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua thuyết trình tại PNJ (Và
+  DA101_S14_BTVN_M3_BT2.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua thuyết trình tại Tập đoà
+  DA101_S14_BTVN_M3_BT3.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Chẩn đoán hiệu suất vận hành qua thuyết trình tại Bảo Tín
+  DA101_S14_BTVN_M4_BT1.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ thuyết trình tại PNJ 
+  DA101_S14_BTVN_M4_BT2.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ thuyết trình tại Tập 
+  DA101_S14_BTVN_M4_BT3.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Tối ưu hóa quyết định kinh doanh từ thuyết trình tại Bảo 
+  DA101_S14_BTVN_M5_BT1.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và thuyết trình tại PNJ 
+  DA101_S14_BTVN_M5_BT2.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và thuyết trình tại Tập 
+  DA101_S14_BTVN_M5_BT3.md: DRIVE, SCORECARD/EXEC_DASH | H1=# Bài tập về nhà: Thiết kế khung báo cáo điều hành và thuyết trình tại Bảo 

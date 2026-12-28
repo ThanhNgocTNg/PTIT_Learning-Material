@@ -1,0 +1,15 @@
+[
+  "ad_spend_daily.csv",
+  "b2b_invoices.csv",
+  "cs_tickets.csv",
+  "customers.csv",
+  "distributors.csv",
+  "inventory_writeoffs.csv",
+  "kol_campaigns.csv",
+  "order_items.csv",
+  "orders.csv",
+  "production_batches.csv",
+  "products.csv",
+  "returns.csv",
+  "reviews.csv"
+]

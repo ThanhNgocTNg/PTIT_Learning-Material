@@ -1,0 +1,11 @@
+[
+  "customer_feedback.csv",
+  "employees.csv",
+  "inventory_weekly.csv",
+  "members.csv",
+  "menu_items.csv",
+  "receipt_items.csv",
+  "receipts.csv",
+  "shift_staffing.csv",
+  "stores.csv"
+]

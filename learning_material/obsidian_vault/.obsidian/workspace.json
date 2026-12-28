@@ -1,0 +1,222 @@
+{
+  "main": {
+    "id": "1a2b0e3dd8ddd996",
+    "type": "split",
+    "children": [
+      {
+        "id": "dd6505f3bc00885e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a6bbd7f926e60e95",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00_K26_MASTER_PROGRAM_SSOT.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00_K26_MASTER_PROGRAM_SSOT"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5e8f58a2bbf54aeb",
+    "type": "split",
+    "children": [
+      {
+        "id": "2091a1b08aa07e05",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e46b99007aa62332",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "effa36039dc023f4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Tìm kiếm"
+            }
+          },
+          {
+            "id": "9db9841d9c567273",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Đánh dấu"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "646817d5ced53f17",
+    "type": "split",
+    "children": [
+      {
+        "id": "84f4f26309b06da1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2152bbd1d6debbc8",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Session 21 - Authorization, Middleware & CORS/Lesson 01 - Authorization/Lesson 01 - Reading.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Liên kết đến của Lesson 01 - Reading"
+            }
+          },
+          {
+            "id": "5bd562980ad9c780",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Session 21 - Authorization, Middleware & CORS/Lesson 01 - Authorization/Lesson 01 - Reading.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Liên kết đi ra từ Lesson 01 - Reading"
+            }
+          },
+          {
+            "id": "450ebab53b1529ad",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Thẻ"
+            }
+          },
+          {
+            "id": "7297c8d12bcafe8f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Tất cả thuộc tính"
+            }
+          },
+          {
+            "id": "89253dd4ff950709",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Session 21 - Authorization, Middleware & CORS/Lesson 01 - Authorization/Lesson 01 - Reading.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Đề cương của Lesson 01 - Reading"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "a6bbd7f926e60e95",
+  "lastOpenFiles": [
+    "00_K26_MASTER_PROGRAM_SSOT.md",
+    "01_AI_Agent_Directives.md",
+    "Học kỳ V/SSK511 - Kỹ năng viết CV và phỏng vấn.md",
+    "Học kỳ V/SSK510 - Kỹ năng thực tập hiệu quả.md",
+    "Học kỳ V/OJT501 - Thực tập doanh nghiệp (OJT).md",
+    "Học kỳ V",
+    "Học kỳ IV/SSK409 - Khả năng học tập suốt đời (Lifelong Learning).md",
+    "Học kỳ IV/SSK408 - Khả năng lãnh đạo và tạo ảnh hưởng.md",
+    "Học kỳ IV/PRJ404 - Dự án AI Transfomation.md",
+    "Học kỳ IV/MAN405 - Quản trị dự án.md",
+    "Học kỳ IV/AI405 - Phân tích bài toán và thiết kế giải pháp bằng AI.md",
+    "Học kỳ IV/AI404 - AI Builder.md",
+    "Học kỳ IV",
+    "Học kỳ III/SSK307 - Tư duy sáng tạo.md",
+    "Học kỳ III/SSK306 - Kỹ năng thuyết trình.md",
+    "Học kỳ III/PRJ303 - Dự án chuyển đổi số và phân tích dữ liệu kinh doanh.md",
+    "Học kỳ III/MAN304 - Quản trị chiến lược doanh nghiệp.md",
+    "Học kỳ III/DA303 - Business Intelligence.md",
+    "Học kỳ III/DA302 - Phân tích nghiệp vụ kinh doanh (BA).md",
+    "Học kỳ III/AI303 - Kỹ năng phân tích dữ liệu cùng AI Agent.md",
+    "Học kỳ III",
+    "Học kỳ II/SSK205 - Kỹ năng làm việc nhóm.md",
+    "Học kỳ II/SSK204 - Kỹ năng Giao tiếp.md",
+    "Học kỳ II/PRJ202 - Dự án kinh doanh số 2 (Khởi nghiệp KD số).md",
+    "Học kỳ II/MAN203 - Business Developer.md",
+    "Học kỳ II/MAN202 - Quản trị tổng hợp và vận hành doanh nghiệp.md",
+    "Học kỳ II/DX201 - Digital Transfomation.md",
+    "Học kỳ II/AI202 - AI Agent.md",
+    "Học kỳ II",
+    "Chương trình Cử nhân Quản trị kinh doanh số K26.xlsx",
+    "Lập_trình_Python"
+  ]
+}

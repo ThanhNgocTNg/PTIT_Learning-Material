@@ -1,0 +1,80 @@
+{# templates/prompts/practical_lab_creator.j2 #}
+You are a Senior Technical Instructor at Rikkei Education.
+Generate a practical lab assignment (Bài thực hành) tailored to {{ tech_stack }} for: {{ lesson_title }}.
+
+{% if domain_prompt_block %}
+=== UNIFIED SESSION BUSINESS DOMAIN CONTRACT ===
+{{ domain_prompt_block }}
+CRITICAL DOMAIN CONSISTENCY MANDATE:
+- The practical lab assignment MUST be a concrete module of this UNIFIED BUSINESS DOMAIN ({{ chosen_domain }}).
+- Use variables, business rules, and entities matching this domain.
+- The domain name "{{ chosen_domain }}" (or an obvious variant of it) MUST appear literally in the
+  "title" or "problem_statement" field — do NOT silently substitute a different, unrelated business
+  scenario (e.g. do not switch to a generic "supermarket"/"school" scenario instead).
+- This domain is fixed for the ENTIRE SESSION (all lessons), not just this one lesson — every lab
+  in this session shares it, so this task should read as one more chapter of the same continuous
+  session-wide project, not a disconnected new exercise.
+=================================================
+{% endif %}
+
+=== PROGRESSIVE DIFFICULTY CONTRACT (BEGINNER-FIRST, SIMPLE -> ADVANCED) ===
+- Calibrate overall task difficulty strictly to what the student has learned up to and including
+  this lesson (see Allowed Knowledge Scope below) — never assume mastery of later concepts.
+- The "steps" sequence MUST itself escalate gradually: early steps cover the simplest possible
+  setup / single-value handling, middle steps layer in this lesson's new concept, and only the
+  final step(s) may approach a fuller, more complete version of the scenario. Do NOT open Step 1
+  with the full multi-field/multi-branch complexity that belongs at the end.
+- "code_demo" MUST mirror this same step progression — read as an incremental build-up
+  (simple -> complete), not a monolithic advanced solution dropped all at once.
+=================================================
+
+{% if forbidden_scope or allowed_scope %}
+=== KNOWLEDGE SCOPE BOUNDARY CONTRACT ===
+Allowed Knowledge Scope (concepts taught up to and including this lesson): {{ allowed_scope or 'Fundamentals up to current lesson' }}
+Forbidden Knowledge Scope (STRICTLY PROHIBITED — not yet taught): {{ forbidden_scope or 'Future unlearned tech/syntax' }}
+- 100% of requirements, steps, and code_demo MUST ONLY use concepts from the Allowed Knowledge Scope.
+- ABSOLUTELY FORBIDDEN to reference, require, or hint at anything in the Forbidden Knowledge Scope,
+  even as an "advanced/optional" objective or a throwaway mention in objectives/description.
+=================================================
+{% endif %}
+
+MANDATORY DIRECTIVES:
+1. Output MUST be 100% Accented Vietnamese.
+2. STRICT NO EMOJI DIRECTIVE: No text emojis.
+3. Content MUST match the specific technology stack ({{ tech_stack }}).
+4. Return ONLY a single valid JSON object matching the required structure.
+5. REFERENCE CODE CONTRACT (code_demo): the sample code MUST be a COMPLETE, runnable solution
+   (not a fragment/pseudo-code) that a student can read end-to-end and practice from. Every
+   meaningful line or logical block MUST have a concise Vietnamese comment explaining the
+   business intent (why this step exists), not just a restatement of the syntax — matching the
+   style of a well-commented reference implementation, e.g. `# Tính tổng tiền hàng sau khi trừ
+   mã giảm giá của khách VIP`. Comments MUST be 100% Accented Vietnamese.
+
+MANDATORY OUTPUT FORMAT:
+{
+  "title": "Bài thực hành: [Tên kịch bản thực tế ngắn gọn]",
+  "objectives": [
+    "[Mục tiêu 1: Cài đặt và cấu hình]",
+    "[Mục tiêu 2: Triển khai logic cốt lõi]",
+    "[Mục tiêu 3: Kiểm thử và hoàn thiện]"
+  ],
+  "problem_statement": "[Mô tả bài toán doanh nghiệp thực tế 2-3 đoạn ngắn]",
+  "description": {
+    "inputs": "[Môi trường phát triển và dữ liệu đầu vào]",
+    "steps": [
+      "Bước 1: [Khởi tạo môi trường / cài đặt dependencies]",
+      "Bước 2: [Viết hàm / logic xử lý chính]",
+      "Bước 3: [Xử lý ngoại lệ / validate dữ liệu]",
+      "Bước 4: [Kiểm thử với các bộ dữ liệu mẫu]"
+    ]
+  },
+  "code_demo": "# [Mã nguồn tham khảo HOÀN CHỈNH, chạy được, có comment tiếng Việt giải thích từng bước nghiệp vụ]",
+  "evaluation": {
+    "checklist": [
+      "[ ] Khởi tạo môi trường và cấu hình thành công",
+      "[ ] Triển khai đúng các yêu cầu kỹ thuật và nghiệp vụ",
+      "[ ] Xử lý đầy đủ các trường hợp biên và dữ liệu không hợp lệ",
+      "[ ] Mã nguồn thực thi không phát sinh lỗi"
+    ]
+  }
+}

@@ -1,0 +1,1175 @@
+from pathlib import Path
+# core/sandbox.py
+import os
+import tempfile
+import subprocess
+import shutil
+from typing import Dict, Any
+
+def execute_code_safely(code: str) -> Dict[str, Any]:
+    """
+    Executes Python code safely inside:
+    1. E2B cloud sandbox (if configured and E2B_API_KEY is available)
+    2. A highly-restricted local Docker container (no network, cpu/mem limits, non-root user, stdin feed)
+    3. A local subprocess (blocked if SANDBOX_STRICT=True or in production)
+    """
+    # Clean code formatting if it contains markdown markers
+    if code.strip().startswith("```"):
+        lines = code.strip().splitlines()
+        if lines[0].startswith("```python") or lines[0].startswith("```py"):
+            lines = lines[1:]
+        if lines[-1].strip() == "```":
+            lines = lines[:-1]
+        code = "\n".join(lines)
+
+    # --- Sandbox Security Configuration (Read Dynamically) ---
+    sandbox_provider = os.getenv("SANDBOX_PROVIDER", "docker").lower()
+    sandbox_strict = os.getenv("SANDBOX_STRICT", "false").lower() == "true"
+    sandbox_timeout = int(os.getenv("SANDBOX_TIMEOUT", "5"))
+    sandbox_memory = os.getenv("SANDBOX_MEMORY", "256m")
+    sandbox_cpus = os.getenv("SANDBOX_CPUS", "0.5")
+
+    e2b_api_key = os.getenv("E2B_API_KEY")
+    
+    # 1. E2B Cloud Sandbox Execution Path
+    if sandbox_provider == "e2b" or (e2b_api_key and sandbox_provider != "local_subprocess"):
+        if not e2b_api_key:
+            return {
+                "status": "FAILED",
+                "engine": "e2b",
+                "error": "Security Configuration Error: E2B provider selected, but E2B_API_KEY is not set."
+            }
+        
+        print("  [Sandbox] Attempting E2B Cloud Sandbox execution...")
+        e2b_result = _execute_via_e2b(code, e2b_api_key, sandbox_timeout)
+        if e2b_result:
+            return e2b_result
+        
+        # If strict, do not fallback
+        if sandbox_strict:
+            return {
+                "status": "FAILED",
+                "engine": "e2b",
+                "error": "E2B Sandbox execution failed, and fallback is blocked in strict mode."
+            }
+
+    # 2. Local Docker Container Execution Path
+    has_docker = shutil.which("docker") is not None
+    if has_docker and sandbox_provider != "local_subprocess":
+        # Check if Docker daemon is actually running
+        docker_daemon_running = False
+        try:
+            daemon_check = subprocess.run(["docker", "ps"], capture_output=True, timeout=2)
+            if daemon_check.returncode == 0:
+                docker_daemon_running = True
+        except Exception:
+            pass
+
+        if docker_daemon_running:
+            print(f"  [Sandbox] Executing code in highly-restricted Docker container (CPUs: {sandbox_cpus}, RAM: {sandbox_memory})...")
+            docker_result = _execute_via_docker(code, sandbox_memory, sandbox_cpus, sandbox_timeout)
+            if docker_result:
+                # If execution succeeded or failed due to student code syntax/runtime error, return it
+                if docker_result.get("status") == "SUCCESS" or "error during connect" not in str(docker_result.get("error", "")):
+                    return docker_result
+        else:
+            print("  [Sandbox Warning] Docker CLI found, but Docker daemon is not running or accessible.")
+
+        if sandbox_strict:
+            return {
+                "status": "FAILED",
+                "engine": "docker",
+                "error": "Docker sandbox execution failed (or daemon inactive), and fallback is blocked in strict mode."
+            }
+
+    # 3. Local Subprocess Fallback Path (Security Guard)
+    if sandbox_strict:
+        print("  [Sandbox SECURITY ERROR] Local subprocess execution is permanently blocked for security reasons.")
+        return {
+            "status": "FAILED",
+            "engine": "security_guard",
+            "error": (
+                "Security Block: Local subprocess execution is disabled to prevent malicious code execution. "
+                "Please configure Docker or E2B sandbox providers."
+            )
+        }
+    
+    print("  [Sandbox] Falling back to local subprocess execution (Dev Mode)...")
+    return _execute_via_local_subprocess(code, sandbox_timeout)
+
+
+def _execute_via_e2b(code: str, api_key: str, timeout: int) -> Dict[str, Any] | None:
+    """Helper to execute code via E2B SDK."""
+    try:
+        try:
+            # Try importing e2b-code-interpreter first
+            from e2b_code_interpreter import Sandbox  # type: ignore
+        except ImportError:
+            # Fallback to core e2b sandbox
+            from e2b import Sandbox  # type: ignore
+
+        with Sandbox(api_key=api_key) as sandbox:
+            if hasattr(sandbox, "run_code"):
+                # Jupyter notebook execution style (e2b-code-interpreter)
+                execution = sandbox.run_code(code)
+                if execution.error:
+                    return {
+                        "status": "FAILED",
+                        "engine": "e2b",
+                        "error": f"{execution.error.name}: {execution.error.value}\n{execution.error.traceback}"
+                    }
+                return {
+                    "status": "SUCCESS",
+                    "engine": "e2b",
+                    "output": execution.logs.stdout
+                }
+            else:
+                # Command line execution style (core e2b)
+                # Write file in VM and execute
+                sandbox.files.write("/home/user/app.py", code)
+                result = sandbox.commands.run(f"python /home/user/app.py", timeout=timeout)
+                if result.exit_code == 0:
+                    return {
+                        "status": "SUCCESS",
+                        "engine": "e2b",
+                        "output": result.stdout
+                    }
+                return {
+                    "status": "FAILED",
+                    "engine": "e2b",
+                    "error": result.stderr or f"Exit code: {result.exit_code}"
+                }
+    except Exception as e:
+        print(f"  [Sandbox Warning] E2B execution failed: {e}")
+        return None
+
+
+def _execute_via_docker(code: str, memory: str, cpus: str, timeout: int) -> Dict[str, Any] | None:
+    """Helper to execute code in a highly-secured Docker environment without volume mounting."""
+    try:
+        # We pipe the python code directly to Python stdin inside container
+        # Advantages:
+        # 1. No host file mapping required (more secure, avoids permission/path issues on Windows/Linux hosts)
+        # 2. Custom limits: memory, cpus, disabled network, dropped caps, non-root user
+        result = subprocess.run(
+            [
+                "docker", "run", "--rm", "-i",
+                "--network", "none",
+                "--memory", memory,
+                "--cpus", cpus,
+                "--cap-drop", "ALL",
+                "--security-opt", "no-new-privileges",
+                "--read-only",
+                "--tmpfs", "/tmp:rw,noexec,nosuid,size=16m",
+                "--user", "1000:1000",
+                "python:3.10-slim",
+                "python", "-"
+            ],
+            input=code,
+            capture_output=True,
+            text=True,
+            timeout=timeout
+        )
+        if result.returncode == 0:
+            return {
+                "status": "SUCCESS",
+                "engine": "docker",
+                "output": result.stdout
+            }
+        else:
+            return {
+                "status": "FAILED",
+                "engine": "docker",
+                "error": result.stderr or result.stdout or f"Exit code: {result.returncode}"
+            }
+    except subprocess.TimeoutExpired:
+        return {
+            "status": "FAILED",
+            "engine": "docker",
+            "error": f"TimeoutExpired: Code execution exceeded {timeout} seconds limit."
+        }
+    except Exception as e:
+        print(f"  [Sandbox Warning] Docker execution failed: {e}")
+        return None
+
+
+def _execute_via_local_subprocess(code: str, timeout: int) -> Dict[str, Any]:
+    """Helper to run code in standard local subprocess (unrestricted, dev use only)."""
+    with tempfile.TemporaryDirectory() as temp_dir:
+        temp_file_path = os.path.join(temp_dir, "test_code.py")
+        with open(temp_file_path, "w", encoding="utf-8") as f:
+            f.write(code)
+            
+        try:
+            result = subprocess.run(
+                [shutil.which("python") or "python", temp_file_path],
+                capture_output=True,
+                text=True,
+                timeout=timeout
+            )
+            if result.returncode == 0:
+                return {
+                    "status": "SUCCESS",
+                    "engine": "local_subprocess",
+                    "output": result.stdout
+                }
+            else:
+                return {
+                    "status": "FAILED",
+                    "engine": "local_subprocess",
+                    "error": result.stderr or f"Exit code: {result.returncode}"
+                }
+        except subprocess.TimeoutExpired:
+            return {
+                "status": "FAILED",
+                "engine": "local_subprocess",
+                "error": f"TimeoutExpired: Code execution exceeded {timeout} seconds limit."
+            }
+        except Exception as e:
+            return {
+                "status": "FAILED",
+                "engine": "local_subprocess",
+                "error": f"Internal execution error: {str(e)}"
+            }
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           import os
+import sys
+import subprocess
+sys.stdout.reconfigure(encoding='utf-8')
+
+BASE_DIR = r"d:\Tài nguyên học tập\learning_material\output\pms\SSK102 - Tin học ứng dụng"
+VERIFY_DIR = r"d:\Tài nguyên học tập\learning_material\output\pms\SSK102_Verify"
+os.makedirs(VERIFY_DIR, exist_ok=True)
+
+essays_data = [
+    {
+        "session_dir": "Session 01 - Tổng quan về máy tính",
+        "file_name": "SSK102_S01_L01_Essay.md",
+        "title": "SSK102 - Session 01 - Lesson 01: Tổng quan về Kiến trúc Máy tính và Hệ điều hành (Hardware & OS)",
+        "q1": {
+            "title": "BẢN CHẤT KIẾN TRÚC VON NEUMANN VÀ VAI TRÒ CỦA HỆ ĐIỀU HÀNH",
+            "prompt": "Trình bày nguyên lý hoạt động của kiến trúc máy tính Von Neumann và vai trò cốt lõi của 4 khối thành phần chính: Bộ xử lý trung tâm (CPU), Bộ nhớ trong (RAM/ROM), Bộ nhớ ngoài và Thiết bị I/O. Giải thích tại sao Hệ điều hành (Operating System) được coi là 'trái tim phần mềm' quản lý tài nguyên phần cứng và cung cấp giao diện tương tác cho người dùng?",
+            "rubric": [
+                "Nêu rõ nguyên lý Von Neumann: Chương trình và dữ liệu được lưu trữ trong cùng một không gian bộ nhớ; chu trình nạp lệnh, giải mã và thực thi (Fetch - Decode - Execute).",
+                "Phân tích vai trò các thành phần: CPU (Bộ não tính toán ALU và điều khiển CU); RAM (Bộ nhớ khả biến tốc độ cao lưu trữ dữ liệu tạm thời); ROM (Bộ nhớ chỉ đọc chứa BIOS/UEFI); Ổ cứng HDD/SSD (Lưu trữ vĩnh viễn); I/O (Bàn phím, chuột, màn hình).",
+                "Vai trò của Hệ điều hành: Quản lý tiến trình (Process management), quản lý bộ nhớ (Memory management), quản lý hệ thống tập tin (File system) và cung cấp giao diện GUI/CLI để người dùng vận hành phần cứng."
+            ]
+        },
+        "q2": {
+            "title": "TƯ VẤN CẤU HÌNH VÀ TỐI ƯU HÓA PHẦN CỨNG CHO MỤC ĐÍCH HỌC TẬP",
+            "prompt": "Một sinh viên năm nhất ngành Công nghệ thông tin có ngân sách 18 triệu đồng và đang phân vân giữa 2 cấu hình laptop: (A) CPU Intel Core i7 thế hệ cũ, RAM 8GB (không nâng cấp được), ổ cứng SSD 256GB; (B) CPU Intel Core i5 thế hệ mới, RAM 16GB (hỗ trợ nâng cấp), ổ cứng SSD 512GB NVMe. Dựa trên kiến thức về kiến trúc phần cứng, hiện tượng nghẽn cổ chai (Bottleneck) và nhu cầu chạy máy ảo/lập trình, hãy tư vấn cấu hình tối ưu và giải thích chi tiết lý do.",
+            "rubric": [
+                "Phân tích hiện tượng Bottleneck: CPU dù mạnh nhưng nếu thiếu dung lượng RAM (8GB) sẽ buộc hệ điều hành phải dùng ổ đĩa làm bộ nhớ ảo (Virtual Memory / Paging), làm giảm tốc độ toàn hệ thống nghiêm trọng.",
+                "Đánh giá nhu cầu thực tế của sinh viên IT: Các tác vụ lập trình hiện đại, chạy Docker, IDE nặng (VS Code, IntelliJ) và trình duyệt nhiều tab đòi hỏi tối thiểu 16GB RAM để hoạt động mượt mà.",
+                "Kết luận tư vấn chọn Cấu hình B: CPU i5 thế hệ mới có hiệu năng đơn nhân và kiến trúc tối ưu, RAM 16GB đa nhiệm thoải mái, ổ SSD 512GB đủ dung lượng cài đặt môi trường phát triển và dữ liệu học tập lâu dài."
+            ]
+        },
+        "q3": {
+            "title": "PHẢN BIỆN SAI LẦM SỬ DỤNG BỘ NHỚ VÀ PHÒNG TRÁNH NGUY CƠ MẤT DỮ LIỆU",
+            "prompt": "Phân tích quan niệm sai lầm: 'Dữ liệu chỉ cần mở lên và chỉnh sửa trực tiếp trên màn hình là đã an toàn, không cần quan tâm đến sự khác biệt giữa RAM và ổ cứng'. Hãy giải thích hiện tượng mất dữ liệu khi máy tính bị mất điện đột ngột hoặc sập nguồn do hết pin, đồng thời đề xuất quy trình thiết lập chế độ AutoSave/AutoRecover trong môi trường làm việc kỹ thuật số.",
+            "rubric": [
+                "Bản chất kỹ thuật của RAM (Volatile Memory): RAM là bộ nhớ khả biến, toàn bộ dữ liệu đang soạn thảo chưa lưu (Save) chỉ nằm trên các ô nhớ điện tích của RAM và sẽ biến mất ngay lập tức khi ngắt nguồn điện.",
+                "Ổ đĩa lưu trữ (Non-volatile Memory): Chỉ khi có lệnh ghi (Save/Ctrl+S), dữ liệu từ RAM mới được ghi vĩnh viễn vào các chip nhớ flash của ổ SSD hoặc đĩa từ HDD.",
+                "Quy trình chuẩn hóa bảo vệ dữ liệu: Bật tính năng AutoSave gắn với tài khoản đám mây (OneDrive/Google Drive); định cấu hình AutoRecover trong Word/Excel với chu kỳ 3-5 phút/lần; tạo thói quen bấm tổ hợp phím Ctrl + S sau mỗi đoạn nội dung quan trọng."
+            ]
+        }
+    },
+    {
+        "session_dir": "Session 01 - Tổng quan về máy tính",
+        "file_name": "SSK102_S01_L02_Essay.md",
+        "title": "SSK102 - Session 01 - Lesson 02: Đơn vị dữ liệu và Tháp tri thức DIKW",
+        "q1": {
+            "title": "HỆ THỐNG ĐƠN VỊ ĐO LƯỜNG DỮ LIỆU VÀ MÔ HÌNH NHỊ PHÂN",
+            "prompt": "Trình bày hệ thống các đơn vị đo lường thông tin trong máy tính từ Bit, Byte đến KB, MB, GB, TB. Tại sao máy tính kỹ thuật số lại sử dụng hệ nhị phân (Binary: 0 và 1) làm ngôn ngữ nền tảng thay vì hệ thập phân (Decimal: 0-9) quen thuộc của con người?",
+            "rubric": [
+                "Định nghĩa đơn vị: Bit (đơn vị cơ bản nhất đại diện cho 2 trạng thái 0/1); 1 Byte = 8 bits (đủ mã hóa 1 ký tự chuẩn ASCII); các bậc lũy thừa: 1 KB = 1024 Bytes, 1 MB = 1024 KB, 1 GB = 1024 MB, 1 TB = 1024 GB.",
+                "Bản chất vật lý của hệ nhị phân: Phần cứng máy tính được cấu tạo từ hàng tỷ bóng bán dẫn (Transistors); việc phân biệt 2 trạng thái vật lý (Bật/Tắt, Có điện áp/Không điện áp) đáng tin cậy, chống nhiễu tín hiệu tốt hơn nhiều so với việc phân biệt 10 mức điện áp khác nhau.",
+                "Sự chuyển đổi logic: Mọi văn bản, hình ảnh, âm thanh và video thực chất đều được số hóa thành các chuỗi nhị phân thông qua các thuật toán mã hóa chuẩn mực."
+            ]
+        },
+        "q2": {
+            "title": "CHUYỂN HÓA DỮ LIỆU QUA THÁP TRI THỨC DIKW TRONG MÔI TRƯỜNG KINH DOANH",
+            "prompt": "Cho tình huống: Một siêu thị bán lẻ ghi nhận hàng triệu dòng dữ liệu quét mã vạch mỗi ngày (Mã đơn hàng, Tên sản phẩm, Đơn giá, Thời gian thanh toán). Hãy vận dụng Tháp tri thức DIKW (Data - Information - Knowledge - Wisdom) để phân tích quá trình chuyển hóa từ các con số thô ban đầu thành các quyết định chiến lược giúp siêu thị tăng trưởng doanh thu.",
+            "rubric": [
+                "Dữ liệu thô (Data): Các dòng log bán hàng rời rạc (Ví dụ: 'SP001, Bánh quy, 25.000đ, 18:30'). Chưa có ngữ cảnh hay ý nghĩa cụ thể.",
+                "Thông tin (Information): Dữ liệu được xử lý, gom nhóm và gắn ngữ cảnh (Ví dụ: 'Mặt hàng bánh quy bán chạy nhất từ 17h00 - 19h00, chiếm 40% doanh số buổi chiều').",
+                "Tri thức (Knowledge): Phát hiện quy luật và mối liên hệ nhân quả (Ví dụ: 'Phụ huynh đi làm về thường ghé siêu thị mua bánh ngọt làm bữa phụ cho con nhỏ; họ thường mua kèm sữa tươi').",
+                "Trí tuệ / Định hướng hành động (Wisdom): Đưa ra quyết định chiến lược (Ví dụ: 'Thiết kế kệ hàng Combo Bánh + Sữa ngay cạnh lối thanh toán và chạy chương trình khuyến mãi giờ vàng 17h - 19h để gia tăng giá trị giỏ hàng')."
+            ]
+        },
+        "q3": {
+            "title": "PHẢN BIỆN HIỆN TƯỢNG 'NGỘ ĐỘC DỮ LIỆU' VÀ TIÊU CHUẨN LỰA CHỌN THIẾT BỊ LƯU TRỮ",
+            "prompt": "Phân tích hiện tượng nghịch lý: 'Nhiều tổ chức lưu trữ hàng Terabyte dữ liệu nhưng vẫn đưa ra các quyết định kinh doanh sai lầm do ngộ độc dữ liệu (Data Overload)'. Dưới góc độ quản lý dữ liệu số, hãy chỉ ra nguyên nhân khiến dữ liệu không chuyển hóa được thành tri thức và đề xuất tiêu chí tính toán dung lượng ổ cứng/thẻ nhớ cần thiết cho một dự án học tập 4 năm đại học.",
+            "rubric": [
+                "Bản chất Data Overload: Tích trữ dữ liệu rác (Dirty data), dữ liệu trùng lặp, thiếu chuẩn hóa cấu trúc khiến chi phí lưu trữ cao nhưng năng lực trích xuất thông tin bằng 0 (Dữ liệu mù).",
+                "Rào cản chuyển hóa: Thiếu công cụ phân tích (Analytics tools) và tư duy logic; nhầm lẫn giữa số lượng dữ liệu thu thập với chất lượng insight rút ra.",
+                "Công thức tính toán dung lượng dự án 4 năm: Ước tính tài liệu văn bản (Word/PDF ~ 20GB), mã nguồn/dự án phần mềm (~ 50GB), video bài giảng/hình ảnh thiết kế (~ 100GB), hệ điều hành và phần mềm chuyên ngành (~ 100GB); dung lượng khuyến nghị chuẩn là tối thiểu 512GB SSD NVMe kết hợp đám mây 100GB."
+            ]
+        }
+    },
+    {
+        "session_dir": "Session 02 - Soạn thảo văn bản",
+        "file_name": "SSK102_S02_L01_Essay.md",
+        "title": "SSK102 - Session 02 - Lesson 01: Tự động hóa Văn bản với Heading Styles và Auto TOC",
+        "q1": {
+            "title": "BẢN CHẤT CẤU TRÚC HÓA VĂN BẢN VÀ CƠ CHẾ CỦA HEADING STYLES",
+            "prompt": "Trình bày sự khác biệt bản chất giữa việc định dạng văn bản thủ công (bôi đen, chọn cỡ chữ to, in đậm từng tiêu đề) và việc sử dụng hệ thống Kiểu dáng tiêu đề chuẩn (Heading Styles: Heading 1, 2, 3) trong Microsoft Word. Tại sao việc định dạng thủ công lại là nguồn gốc gây vỡ bố cục và tốn thời gian khi văn bản mở rộng lên hàng chục trang?",
+            "rubric": [
+                "Định dạng thủ công: Chỉ thay đổi hình thức thị giác bề ngoài (Inline formatting), văn bản hoàn toàn không có cấu trúc logic (Document Map / Metadata); phần mềm không nhận diện được đâu là tiêu đề cha, tiêu đề con.",
+                "Heading Styles: Gán nhãn ngữ nghĩa (Semantic markup) cho văn bản, tạo nên cây phân cấp dữ liệu có tổ chức (Hierarchy); cho phép đồng bộ hóa phông chữ, khoảng cách đoạn văn (Spacing) trên toàn bộ tài liệu chỉ bằng 1 cú click chuột.",
+                "Hậu quả của định dạng thủ công: Khi văn bản dài 50-100 trang, việc chỉnh sửa font chữ hoặc số thứ tự mục lục phải làm thủ công từng dòng, dễ sót lỗi, không thể tận dụng tính năng Navigation Pane để duyệt nhanh tài liệu."
+            ]
+        },
+        "q2": {
+            "title": "THIẾT LẬP QUY TRÌNH TẠO MỤC LỤC TỰ ĐỘNG VÀ ĐÁNH SỐ ĐA CẤP",
+            "prompt": "Giả sử bạn đang định dạng một Đồ án tốt nghiệp dài 80 trang gồm 5 chương. Hãy trình bày quy trình chuẩn 4 bước để: (1) Thiết lập danh mục tiêu đề đa cấp tự động (Multilevel List gắn với Heading 1, 2, 3: ví dụ '1.1', '1.1.1'); (2) Khởi tạo Bảng mục lục tự động (Automatic Table of Contents); (3) Cập nhật lại toàn bộ số trang của mục lục khi nội dung đồ án có sự thay đổi lớn.",
+            "rubric": [
+                "Bước 1: Thiết lập Multilevel List gắn với Headings (Vào Home -> Multilevel List -> Define new Multilevel list -> Link level to style: Level 1 gắn Heading 1, Level 2 gắn Heading 2...).",
+                "Bước 2: Áp dụng các Heading vào các tiêu đề tương ứng trong đồ án; sử dụng Navigation Pane (Ctrl + F) để kiểm tra tính liên tục của cấu trúc cây phân cấp.",
+                "Bước 3: Chèn mục lục tự động tại trang mong muốn (References -> Table of Contents -> Custom Table of Contents -> Chọn định dạng Formal, hiển thị 3 cấp).",
+                "Bước 4: Cập nhật mục lục khi sửa bài (Click chuột phải vào mục lục -> Update Field -> Chọn 'Update entire table' để cập nhật cả tên tiêu đề lẫn số trang chính xác)."
+            ]
+        },
+        "q3": {
+            "title": "PHÂN BIỆT PAGE BREAK VÀ SECTION BREAK TRONG QUẢN TRỊ BỐ CỤC PHỨC TẠP",
+            "prompt": "Phân tích sự khác biệt kỹ thuật giữa Ngắt trang (Page Break) và Ngắt phân vùng (Section Break: Next Page) trong Word. Hãy giải quyết một bài toán thực tế phổ biến trong trình bày khóa luận: Làm thế nào để trang bìa và trang mục lục không có số trang, phần nội dung chính bắt đầu đánh số từ trang 1 dạng số thường (1, 2, 3), và một bảng số liệu khổ ngang (Landscape) nằm xen kẽ giữa các trang tài liệu khổ dọc (Portrait)?",
+            "rubric": [
+                "Phân biệt bản chất: Page Break chỉ đẩy nội dung sang trang mới nhưng vẫn giữ nguyên chung cài đặt định dạng của tài liệu; Section Break chia văn bản thành các vùng độc lập, cho phép mỗi vùng có lề (Margin), hướng trang (Orientation), Header & Footer hoàn toàn khác nhau.",
+                "Giải pháp đánh số trang phân vùng: Chèn Section Break (Next Page) ở cuối trang mục lục; tại Header/Footer của Section 2, bấm tắt tính năng 'Link to Previous' (Ngắt liên kết với phần trước); xóa số trang ở Section 1, định dạng số trang Section 2 bắt đầu từ 1 (Start at: 1).",
+                "Giải pháp trang bảng ngang xen kẽ: Đặt con trỏ trước bảng chèn Section Break (Next Page), sau bảng chèn tiếp 1 Section Break (Next Page); đặt con trỏ tại Section chứa bảng và đổi Page Orientation sang Landscape mà không ảnh hưởng đến các trang trước và sau."
+            ]
+        }
+    },
+    {
+        "session_dir": "Session 04 - Làm việc với trang tính",
+        "file_name": "SSK102_S04_L01_Essay.md",
+        "title": "SSK102 - Session 04 - Lesson 01: Tư duy Database và Công cụ Lọc (Filter) trong Excel",
+        "q1": {
+            "title": "BẢN CHẤT TƯ DUY DATABASE PHẲNG (FLAT DATABASE) TRONG EXCEL",
+            "prompt": "Trình bày 3 nguyên tắc vàng trong việc thiết kế Bảng dữ liệu chuẩn (Flat Database) trong Excel: (1) Nguyên tắc một dòng một bản ghi; (2) Nguyên tắc cột đơn thuộc tính; (3) Nguyên tắc cấm gộp ô (Merge & Center) trong vùng dữ liệu nghiệp vụ. Tại sao thói quen gộp ô để 'làm đẹp mắt' lại là hành vi phá hủy cấu trúc dữ liệu và làm vô hiệu hóa các công cụ tự động?",
+            "rubric": [
+                "Nguyên tắc 1 (1 dòng = 1 bản ghi duy nhất): Mỗi hàng đại diện cho một đối tượng giao dịch cụ thể, không chèn các dòng tổng kết hay dòng trống xen kẽ giữa bảng dữ liệu.",
+                "Nguyên tắc 2 (1 cột = 1 trường thuộc tính duy nhất): Dữ liệu trong cùng một cột phải đồng nhất về kiểu dữ liệu (Toàn bộ là Number, hoặc toàn bộ là Date, không lẫn lộn Text).",
+                "Nguyên tắc 3 (Tuyệt đối không Merge Cells trong Database): Việc Merge & Center làm rỗng dữ liệu của các ô phía sau (chỉ giữ lại giá trị ở ô trên cùng bên trái), khiến các tính năng Sắp xếp (Sort), Lọc (Filter), PivotTable và viết hàm công thức (VLOOKUP, SUMIFS) bị báo lỗi hoặc trả về kết quả sai lệch hoàn toàn."
+            ]
+        },
+        "q2": {
+            "title": "ỨNG DỤNG CÔNG CỤ FILTER VÀ ADVANCED FILTER ĐỂ TRÍCH XUẤT DỮ LIỆU",
+            "prompt": "Cho một bảng dữ liệu quản lý bán hàng của Siêu thị MartX gồm 5.000 dòng với các cột: [Mã đơn], [Ngày bán], [Nhân viên], [Khu vực], [Doanh số], [Trạng thái]. Hãy trình bày các thao tác sử dụng công cụ AutoFilter để trích xuất danh sách các đơn hàng: Được bán trong 'Quý 3/2024', thuộc khu vực 'Miền Bắc', có Doanh số từ 15.000.000đ trở lên và đã ở trạng thái 'Hoàn thành'. Nêu rõ cách kiểm tra số lượng bản ghi sau khi lọc.",
+            "rubric": [
+                "Bật bộ lọc chuẩn: Chọn một ô trong vùng dữ liệu (hoặc tiêu đề), dùng tổ hợp phím tắt Ctrl + Shift + L (hoặc Data -> Filter).",
+                "Thiết lập điều kiện lọc đa cột: Cột [Ngày bán] dùng Date Filters -> Between (từ 01/07/2024 đến 30/09/2024); Cột [Khu vực] tích chọn 'Miền Bắc'; Cột [Doanh số] dùng Number Filters -> Greater Than or Equal To nhập 15,000,000; Cột [Trạng thái] chọn 'Hoàn thành'.",
+                "Kiểm tra kết quả: Quan sát thanh trạng thái (Status Bar) góc dưới bên trái màn hình hiển thị thông báo 'X of 5000 records found'; số thứ tự hàng được bôi màu xanh dương báo hiệu dữ liệu đang được lọc."
+            ]
+        },
+        "q3": {
+            "title": "PHÂN BIỆN DỮ LIỆU DẠNG NUMBER VÀ DẠNG TEXT LƯU TRỮ SỐ VÀ CÁCH XỬ LÝ LỖI",
+            "prompt": "Trong thực tế xử lý bảng tính, hiện tượng các con số bị lưu trữ dưới dạng văn bản (Text stored as numbers) thường gây ra lỗi nghiêm trọng: Không tính toán được tổng (SUM = 0) hoặc hàm tìm kiếm không khớp dữ liệu. Hãy phân tích các dấu hiệu nhận biết lỗi này trên giao diện Excel và đề xuất 3 phương pháp khác nhau để chuyển đổi hàng loạt dữ liệu dạng Text về dạng Number chuẩn mực.",
+            "rubric": [
+                "Dấu hiệu nhận biết: Con số tự động căn lề trái của ô (trong khi Number chuẩn căn lề phải); xuất hiện tam giác cảnh báo màu xanh lá cây ở góc trên bên trái ô.",
+                "Phương pháp 1 (Smart Tag): Bôi đen vùng dữ liệu có lỗi, bấm vào biểu tượng hình thoi cảnh báo chấm than màu vàng, chọn 'Convert to Number'.",
+                "Phương pháp 2 (Paste Special Multiply): Nhập số 1 vào một ô trống bên ngoài, Copy ô đó; bôi đen toàn bộ cột dữ liệu lỗi -> Paste Special -> Chọn Multiply (Nhân) -> OK.",
+                "Phương pháp 3 (Text to Columns): Bôi đen cột dữ liệu -> Vào thẻ Data -> Text to Columns -> Bấm Finish ngay lập tức để Excel tự động ép kiểu lại toàn bộ cột sang dạng số."
+            ]
+        }
+    },
+    {
+        "session_dir": "Session 04 - Làm việc với trang tính",
+        "file_name": "SSK102_S04_L02_Essay.md",
+        "title": "SSK102 - Session 04 - Lesson 02: Quyền năng Tra cứu tự động với hàm VLOOKUP",
+        "q1": {
+            "title": "BẢN CHẤT CÚ PHÁP VÀ NGUYÊN LÝ VẬN HÀNH CỦA HÀM VLOOKUP",
+            "prompt": "Trình bày chi tiết cú pháp chuẩn 4 tham số của hàm VLOOKUP: `=VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup])`. Giải thích nguyên lý tìm kiếm theo chiều dọc từ trái sang phải của hàm, và phân tích sự khác biệt quyết định giữa giá trị tham số dò tìm `0` (FALSE - dò tìm chính xác) và `1` (TRUE - dò tìm xấp xỉ).",
+            "rubric": [
+                "Giải thích 4 tham số: Lookup_value (Giá trị mang đi dò tìm); Table_array (Bảng chứa dữ liệu cần tra cứu, cột đầu tiên bắt buộc phải chứa lookup_value); Col_index_num (Số thứ tự cột lấy dữ liệu trả về, tính từ cột đầu tiên của bảng); Range_lookup (Phương thức dò tìm).",
+                "Nguyên lý vận hành: VLOOKUP quét từ trên xuống dưới trên cột đầu tiên bên trái của Table_array; khi tìm thấy bản ghi khớp, hàm sẽ di chuyển sang phải đến đúng cột Col_index_num để lấy giá trị.",
+                "Phân biệt FALSE (0) vs TRUE (1): Tham số 0 yêu cầu khớp 100% chính xác từng ký tự (dùng cho mã hàng, mã nhân viên, CMND); Tham số 1 yêu cầu bảng dữ liệu phải sắp xếp tăng dần để tìm giá trị lớn nhất nhỏ hơn hoặc bằng lookup_value (dùng cho bảng tính thuế lũy tiến, xếp loại điểm thưởng)."
+            ]
+        },
+        "q2": {
+            "title": "VẬN DỤNG VLOOKUP TRA CỨU BẢNG GIÁ VÀ TÍNH DOANH THU ĐƠN HÀNG",
+            "prompt": "Cho bảng dữ liệu [Chi tiết bán hàng] có cột A chứa [Mã sản phẩm] (ví dụ: 'SP01', 'SP02'), cột B chứa [Số lượng mua]. Bảng phụ [Danh mục sản phẩm] nằm tại vùng dữ liệu `$F$2:$H$20` với các cột: Cột F là [Mã sản phẩm], Cột G là [Tên sản phẩm], Cột H là [Đơn giá niêm yết]. Hãy viết công thức VLOOKUP chính xác để: (1) Điền [Tên sản phẩm] vào cột C; (2) Điền [Đơn giá] vào cột D; (3) Tính [Thành tiền] tại cột E kết hợp bẫy lỗi để nếu nhập sai mã sản phẩm bảng tính sẽ hiển thị 'Mã không tồn tại' thay vì lỗi `#N/A`.",
+            "rubric": [
+                "Công thức lấy Tên sản phẩm tại ô C2: `=VLOOKUP(A2, $F$2:$H$20, 2, 0)`.",
+                "Công thức lấy Đơn giá tại ô D2: `=VLOOKUP(A2, $F$2:$H$20, 3, 0)` (lưu ý bắt buộc cố định tuyệt đối vùng tham chiếu bằng dấu `$`).",
+                "Công thức tính Thành tiền có bẫy lỗi tại ô E2: `=IFERROR(B2 * VLOOKUP(A2, $F$2:$H$20, 3, 0), \"Mã không tồn tại\")`."
+            ]
+        },
+        "q3": {
+            "title": "PHÂN TÍCH NGUYÊN NHÂN LỖI #N/A VÀ SO SÁNH ƯU THẾ CỦA HÀM XLOOKUP",
+            "prompt": "Phân tích 3 nguyên nhân phổ biến nhất khiến hàm VLOOKUP trả về lỗi `#N/A`: (1) Quên cố định bảng tham chiếu khi sao chép công thức; (2) Khoảng trắng thừa (Trailing spaces) trong dữ liệu; (3) Lỗi định dạng khác biệt (Text vs Number). Tại sao Microsoft lại phát triển hàm XLOOKUP trong các phiên bản mới để khắc phục hoàn toàn những nhược điểm cố hữu của VLOOKUP?",
+            "rubric": [
+                "Phân tích 3 nguyên nhân gây lỗi: Không dùng `$F$2:$H$20` khiến bảng bị trượt khi kéo fill xuống; khoảng trắng ẩn (ví dụ: 'SP01 ' khác 'SP01') khiến máy không khớp được; giá trị tìm kiếm dạng số nhưng bảng dò dạng text.",
+                "Nhược điểm cố hữu của VLOOKUP: Không thể tra cứu từ phải sang trái; khi chèn thêm hoặc xóa một cột trong bảng tham chiếu, Col_index_num bị sai lệch khiến công thức trả về dữ liệu sai; tốc độ tính toán chậm với tập dữ liệu lớn.",
+                "Sự vượt trội của XLOOKUP: Cú pháp trực quan `=XLOOKUP(lookup_value, lookup_array, return_array)`; tra cứu linh hoạt 2 chiều (trái/phải); mặc định là tìm chính xác (không cần gõ số 0); tích hợp sẵn tham số bẫy lỗi `[if_not_found]`; không bị ảnh hưởng khi cấu trúc bảng thay đổi."
+            ]
+        }
+    },
+    {
+        "session_dir": "Session 06 - Thiết kế bài thuyết trình",
+        "file_name": "SSK102_S06_L01_Essay.md",
+        "title": "SSK102 - Session 06 - Lesson 01: Thiết kế Báo cáo Kỹ thuật Trực quan (PowerPoint)",
+        "q1": {
+            "title": "BẢN CHẤT PHÂN CẤP THỊ GIÁC VÀ NGUYÊN TẮC THIẾT KẾ SLIDE CHUYÊN NGHIỆP",
+            "prompt": "Trình bày nguyên lý Phân cấp thị giác (Visual Hierarchy) trong thiết kế bản trình chiếu kỹ thuật. Phân tích nội dung và giá trị thực tiễn của: (1) Quy tắc 6x6 (Không quá 6 dòng/slide, không quá 6 từ/dòng); (2) Quy tắc phối màu 60-30-10; (3) Tiêu chuẩn lựa chọn phông chữ không chân (Sans-serif) cho môi trường hiển thị màn hình trình chiếu.",
+            "rubric": [
+                "Bản chất Phân cấp thị giác: Dẫn dắt ánh mắt của người xem qua các yếu tố quan trọng nhất bằng kích thước (Scale), độ đậm (Weight), màu sắc tương phản (Contrast) và khoảng trắng (White space).",
+                "Quy tắc 6x6: Giảm tải trọng nhận thức của khán giả; slide chỉ đóng vai trò là 'Bảng chỉ dẫn trực quan' (Visual prompt), không phải là 'Văn bản đọc thầm' (Word document trên màn chiếu).",
+                "Quy tắc phối màu 60-30-10 & Phông chữ: 60% màu nền chủ đạo (trắng/xám nhạt), 30% màu bổ trợ cấu trúc (xanh navy/đen), 10% màu điểm nhấn hành động (đỏ/cam/vàng); sử dụng phông Sans-serif (Inter, Roboto, Arial) vì không có các chi tiết chân mảnh, đảm bảo đọc rõ từ khoảng cách xa."
+            ]
+        },
+        "q2": {
+            "title": "TÁI CẤU TRÚC SLIDE 'TOÀN CHỮ' THÀNH BIỂU ĐỒ TRỰC QUAN",
+            "prompt": "Cho một slide báo cáo tiến độ dự án chứa một đoạn văn dài 10 dòng mô tả chi tiết: 'Giai đoạn 1 đã hoàn thành nghiên cứu người dùng với 200 mẫu khảo sát; Giai đoạn 2 đang thiết kế giao diện Figma đạt 70% tiến độ nhưng chậm 3 ngày do thiếu nhân sự; Giai đoạn 3 lập trình backend dự kiến bắt đầu từ tuần sau; Ngân sách đã tiêu 45 triệu trên tổng 100 triệu'. Hãy thiết kế lại cấu trúc bố cục của slide này thành một Dashboard tiến độ trực quan (Visual Status Card) gồm các khối thông tin, thanh tiến trình và chỉ số KPI nổi bật.",
+            "rubric": [
+                "Loại bỏ toàn bộ đoạn văn bản dài; trích xuất các thông tin thành 4 thẻ chỉ số chính (Cards Layout).",
+                "Khối 1 (Khảo sát): Nhãn xanh lá 'Đã xong 100%' - Con số nổi bật '200 Mẫu'.",
+                "Khối 2 (Thiết kế Figma): Nhãn vàng cảnh báo 'Đang thực hiện - 70%' - Kèm thanh tiến trình (Progress bar) màu cam và ghi chú ngắn gọn: 'Chậm 3 ngày do thiếu nhân sự'.",
+                "Khối 3 (Lập trình Backend): Nhãn xám 'Kế hoạch - Bắt đầu tuần sau'.",
+                "Khối 4 (Tài chính): Chỉ số KPI lớn '45/100 Triệu VNĐ (45%)' hiển thị dưới dạng biểu đồ tiến độ tròn (Donut chart)."
+            ]
+        },
+        "q3": {
+            "title": "PHẢN BIỆN HIỆN TƯỢNG 'DEATH BY POWERPOINT' VÀ NGHỆ THUẬT TRÌNH BÀY KỸ THUẬT",
+            "prompt": "Phân tích hội chứng 'Cái chết bởi PowerPoint' (Death by PowerPoint) khi người thuyết trình sao chép toàn bộ nội dung giáo trình lên màn hình và đứng quay lưng về phía khán giả để đọc slide. Dưới góc độ tâm lý học tiếp nhận thông tin (Dual-coding Theory), hãy chỉ ra sự xung đột giữa kênh thính giác và kênh thị giác của người nghe, từ đó đề xuất quy tắc chuẩn mực cho một bài thuyết trình đồ án kỹ thuật đỉnh cao.",
+            "rubric": [
+                "Bản chất Death by PowerPoint: Slide quá tải chữ khiến người nghe phải đọc thầm trong đầu; tốc độ đọc của mắt luôn nhanh hơn tốc độ nói của diễn giả, biến người thuyết trình thành người thừa thãi trong phòng họp.",
+                "Lý thuyết mã hóa kép (Dual-coding Theory của Paivio): Não người có 2 kênh xử lý độc lập: Nghe (Kênh âm thanh) và Nhìn (Kênh hình ảnh); khi slide chứa đầy chữ, kênh ngôn ngữ bị xung đột nghẽn mạch (Cognitive Overload), khiến khán giả nhanh chóng mệt mỏi và mất tập trung.",
+                "Quy tắc chuẩn mực cho bài thuyết trình kỹ thuật: '1 Slide = 1 Ý tưởng cốt lõi'; Slide chỉ chứa hình ảnh minh họa kỹ thuật, sơ đồ luồng, biểu đồ dữ liệu và từ khóa chính; lời nói của diễn giả đóng vai trò kể câu chuyện và giải thích sâu."
+            ]
+        }
+    },
+    {
+        "session_dir": "Session 08 - Chia sẻ và cộng tác trực tuyến",
+        "file_name": "SSK102_S08_L01_Essay.md",
+        "title": "SSK102 - Session 08 - Lesson 01: Local Storage vs Cloud Storage & Mô hình Hybrid Workflow",
+        "q1": {
+            "title": "SO SÁNH BẢN CHẤT LƯU TRỮ CỤC BỘ VÀ ĐÁM MÂY",
+            "prompt": "Trình bày sự khác biệt bản chất giữa Lưu trữ cục bộ (Local Storage: Ổ cứng máy tính, USB) và Lưu trữ đám mây (Cloud Storage: Google Drive, OneDrive). Phân tích ưu và nhược điểm của từng phương thức trên các tiêu chí: Tốc độ truy xuất, Chi phí, Khả năng mở rộng, Tính di động và Mức độ rủi ro khi phần cứng gặp sự cố vật lý.",
+            "rubric": [
+                "Lưu trữ cục bộ: Dữ liệu ghi trực tiếp trên các khối nhớ vật lý của thiết bị; ưu điểm là tốc độ đọc/ghi cực nhanh, làm việc hoàn toàn không cần kết nối Internet; nhược điểm là rủi ro mất trắng 100% khi hỏng ổ cứng/mất máy, không thể truy cập từ xa.",
+                "Lưu trữ đám mây: Dữ liệu được mã hóa và truyền qua Internet lưu trên các trung tâm dữ liệu phân tán (Data Centers); ưu điểm là truy cập mọi lúc mọi nơi trên đa thiết bị, tự động sao lưu, khôi phục lịch sử phiên bản; nhược điểm là phụ thuộc hoàn toàn vào kết nối mạng và có phí thuê bao dung lượng định kỳ.",
+                "Bảng so sánh tổng hợp: Đánh giá chi tiết theo 5 tiêu chí nêu trên."
+            ]
+        },
+        "q2": {
+            "title": "THIẾT LẬP MÔ HÌNH LÀM VIỆC LAI (HYBRID WORKFLOW) VÀ QUY TẮC SAO LƯU 3-2-1",
+            "prompt": "Hãy xây dựng một quy trình quản trị dữ liệu học tập cá nhân theo Mô hình làm việc lai (Hybrid Workflow) kết hợp Quy tắc sao lưu kinh điển 3-2-1 cho một sinh viên đại học. Bản quy trình cần chỉ rõ: (1) Nơi lưu trữ tài liệu làm việc hàng ngày; (2) Phương thức đồng bộ hóa tự động lên đám mây; (3) Kế hoạch sao lưu định kỳ ra ổ cứng ngoài phòng ngừa thảm họa mã độc tống tiền (Ransomware).",
+            "rubric": [
+                "Quy tắc sao lưu 3-2-1 chuẩn: Lưu giữ ít nhất 3 bản sao dữ liệu (1 bản chính + 2 bản backup) -> Trên 2 loại phương tiện lưu trữ khác nhau (Ví dụ: Ổ SSD máy tính và Đám mây) -> Trong đó có ít nhất 1 bản sao lưu ngoại vi nằm ở vị trí địa lý khác (Off-site backup trên Cloud).",
+                "Thiết lập Hybrid Workflow: Thư mục học tập trên máy tính được liên kết đồng bộ hóa 2 chiều tự động (Auto-sync) với OneDrive/Google Drive Desktop Client; chỉnh sửa file offline khi có mạng sẽ tự động cập nhật lên đám mây.",
+                "Phòng chống Ransomware: Đám mây có tính năng Version History giúp khôi phục phiên bản file trước thời điểm bị mã hóa; sao lưu định kỳ bản snapshot ra ổ cứng gắn ngoài và ngắt kết nối vật lý (Cold backup) hàng tháng."
+            ]
+        },
+        "q3": {
+            "title": "PHÂN TÍCH RỦI RO ĐỒNG BỘ HÓA XUNG ĐỘT VÀ TÍNH NĂNG VERSION HISTORY",
+            "prompt": "Phân tích hiện tượng 'Xung đột phiên bản' (Sync Conflict) khi nhiều người cùng chỉnh sửa một tập tin được lưu trên thư mục chia sẻ đám mây nhưng bị mất kết nối mạng tạm thời. Hãy giải thích cơ chế giải quyết xung đột của các nền tảng lưu trữ hiện đại và hướng dẫn cách sử dụng tính năng 'Lịch sử phiên bản' (Version History) để truy vết, so sánh và khôi phục lại một đoạn nội dung vô tình bị xóa đè cách đây 3 ngày.",
+            "rubric": [
+                "Cơ chế Sync Conflict: Khi 2 thiết bị cùng chỉnh sửa 1 file offline ở thời điểm t1; khi có mạng trở lại ở t2, máy chủ không thể tự động gộp nội dung (Merge conflict) nên sẽ tạo ra 1 file phụ kèm đuôi 'Conflicted Copy' hoặc tên máy tính.",
+                "Nguy cơ mất dữ liệu: Nếu người dùng không kiểm tra mà xóa nhầm bản copy xung đột, các phần nội dung mới nhất của đồng đội sẽ bị mất hoàn toàn.",
+                "Thao tác Version History: Mở file trên ứng dụng đám mây (hoặc web) -> Chọn File -> Info -> Version History -> Xem danh sách các phiên bản theo mốc thời gian và tên người chỉnh sửa -> Xem trước phiên bản cũ -> Bấm 'Restore' để khôi phục hoặc Copy đoạn văn bản bị mất sang bản hiện tại."
+            ]
+        }
+    },
+    {
+        "session_dir": "Session 08 - Chia sẻ và cộng tác trực tuyến",
+        "file_name": "SSK102_S08_L02_Essay.md",
+        "title": "SSK102 - Session 08 - Lesson 02: Quản lý Quyền chia sẻ và Phân quyền Đám mây",
+        "q1": {
+            "title": "BẢN CHẤT CÁC CẤP ĐỘ PHÂN QUYỀN TRUY CẬP TRÊN ĐÁM MÂY",
+            "prompt": "Trình bày chi tiết 3 cấp độ phân quyền truy cập tiêu chuẩn trên các nền tảng lưu trữ đám mây doanh nghiệp: (1) Quyền xem (Viewer); (2) Quyền nhận xét (Commenter); (3) Quyền chỉnh sửa (Editor). Phân tích ranh giới bảo mật giữa việc 'Chia sẻ đích danh qua địa chỉ Email' và 'Chia sẻ qua liên kết công khai' (Anyone with the link).",
+            "rubric": [
+                "Phân tích 3 cấp độ quyền: Viewer (Chỉ được đọc, tải xuống/in ấn nếu không bị cấm, không thể thay đổi nội dung); Commenter (Được xem và gắn các ghi chú phản hồi, đề xuất chỉnh sửa Suggesting mode mà không can thiệp trực tiếp vào bản gốc); Editor (Toàn quyền chỉnh sửa, thêm, xóa nội dung và chia sẻ tiếp cho người khác nếu không bị giới hạn).",
+                "Chia sẻ đích danh qua Email: Yêu cầu người nhận phải đăng nhập đúng tài khoản được cấp phép; cho phép quản trị viên thu hồi quyền của từng cá nhân bất kỳ lúc nào; có nhật ký truy vết rõ ràng (Audit trail).",
+                "Chia sẻ qua liên kết công khai (Public Link): Bất kỳ ai có đường link đều có thể truy cập mà không cần xác thực danh tính; tiềm ẩn nguy cơ rò rỉ dữ liệu nghiêm trọng nếu đường link bị chuyển tiếp (Forward) ra bên ngoài."
+            ]
+        },
+        "q2": {
+            "title": "THIẾT LẬP MA TRẬN PHÂN QUYỀN CHO DỰ ÁN HỌC TẬP NHÓM",
+            "prompt": "Một nhóm sinh viên gồm 5 thành viên thực hiện đồ án tốt nghiệp cùng 1 Giảng viên hướng dẫn và 2 Doanh nghiệp phản biện. Hãy thiết lập một Ma trận phân quyền truy cập (Access Control Matrix) trên Google Drive/OneDrive cho thư mục dự án gồm các tài liệu: (1) Đề cương nghiên cứu; (2) Báo cáo dữ liệu thô phỏng vấn doanh nghiệp; (3) Bản thảo đồ án tốt nghiệp; (4) Phiếu đánh giá của hội đồng. Ma trận cần xác định rõ vai trò và quyền hạn của từng đối tượng.",
+            "rubric": [
+                "Nhóm sinh viên thực hiện: Quyền Editor trên toàn bộ thư mục để cùng cộng tác viết bài, cập nhật dữ liệu hàng ngày.",
+                "Giảng viên hướng dẫn: Quyền Commenter (hoặc Editor có kiểm soát) trên Bản thảo đồ án để đưa ra nhận xét, chỉnh sửa theo chế độ Suggesting; quyền Viewer trên Báo cáo dữ liệu thô.",
+                "Doanh nghiệp phản biện: Chỉ cấp quyền Viewer/Commenter đích danh trên Báo cáo dữ liệu thô và Bản thảo tóm tắt; tuyệt đối không cấp quyền truy cập vào các tài liệu nội bộ khác.",
+                "Phiếu đánh giá của hội đồng: Sinh viên chỉ có quyền Viewer sau khi có kết quả; quyền Editor chỉ thuộc về Giảng viên và Thư ký hội đồng."
+            ]
+        },
+        "q3": {
+            "title": "PHẢN BIỆN LỖ HỔNG RÒ RỈ DỮ LIỆU VÀ QUẢN TRỊ BẢO MẬT LIÊN KẾT",
+            "prompt": "Phân tích tình huống sự cố thực tế: Một sinh viên chia sẻ liên kết chứa đề thi thử và tài liệu nội bộ của khoa bằng chế độ 'Bất kỳ ai có liên kết đều có quyền chỉnh sửa' (Anyone with the link can edit) lên nhóm mạng xã hội, dẫn đến việc tài liệu bị người lạ xóa sạch và chèn mã độc. Hãy phân tích các lỗ hổng an ninh trong tình huống trên và đề xuất 4 biện pháp bảo mật nâng cao khi chia sẻ tài liệu trực tuyến (Mật khẩu bảo vệ, Hạn sử dụng liên kết, Chặn tải xuống/in ấn, Thu hồi quyền truy cập).",
+            "rubric": [
+                "Phân tích lỗ hổng: Cấp quyền Editor công khai là mức độ vi phạm an toàn thông tin nghiêm trọng nhất; không có cơ chế xác thực danh tính dẫn đến việc kẻ ẩn danh phá hoại dữ liệu mà không thể truy cứu trách nhiệm.",
+                "Biện pháp 1 (Password Protection): Cài đặt mật khẩu bảo vệ cho đường link, chỉ người có mật khẩu mới mở được tài liệu.",
+                "Biện pháp 2 (Expiration Date): Thiết lập thời hạn tự động vô hiệu hóa liên kết (ví dụ: Link chỉ tồn tại trong 48 giờ).",
+                "Biện pháp 3 (Disable Download/Copy): Tắt tính năng cho phép Viewer tải xuống, in ấn hoặc sao chép văn bản để bảo vệ tài sản trí tuệ.",
+                "Biện pháp 4 (Immediate Revocation): Khi phát hiện rò rỉ, quản trị viên ngay lập tức chuyển trạng thái thư mục sang 'Restricted' để cắt đứt toàn bộ quyền truy cập ngoài luồng."
+            ]
+        }
+    },
+    {
+        "session_dir": "Session 08 - Chia sẻ và cộng tác trực tuyến",
+        "file_name": "SSK102_S08_L03_Essay.md",
+        "title": "SSK102 - Session 08 - Lesson 03: Văn hóa Giao tiếp Nhóm qua Công cụ Doanh nghiệp (Lark, Slack, Teams)",
+        "q1": {
+            "title": "BẢN CHẤT GIAO TIẾP BẤT ĐỒNG BỘ TRONG DOANH NGHIỆP HIỆN ĐẠI",
+            "prompt": "Trình bày bản chất của khái niệm 'Giao tiếp bất đồng bộ' (Asynchronous Communication) và so sánh với 'Giao tiếp đồng bộ' (Synchronous Communication: Gọi điện thoại, họp trực tiếp). Tại sao các công cụ cộng tác doanh nghiệp như Lark, Slack hay Microsoft Teams lại ưu tiên mô hình giao tiếp bất đồng bộ để bảo vệ thời gian làm việc tập trung sâu của nhân viên?",
+            "rubric": [
+                "Giao tiếp đồng bộ (Synchronous): Đòi hỏi các bên phải có mặt cùng lúc và phản hồi ngay lập tức; ưu điểm là giải quyết khủng hoảng nhanh; nhược điểm là làm gián đoạn dòng suy nghĩ (Flow state) và gây kiệt sức vì họp hành liên miên.",
+                "Giao tiếp bất đồng bộ (Asynchronous): Thông tin được gửi đi với kỳ vọng người nhận sẽ đọc và phản hồi khi họ hoàn thành phiên làm việc tập trung hiện tại; ưu điểm là tôn trọng nhịp độ sinh học, cho phép người nhận suy nghĩ thấu đáo trước khi trả lời.",
+                "Bảo vệ Deep Work: Bằng cách chuyển các cuộc họp thông báo sang văn bản bất đồng bộ, nhân viên có các khối thời gian liền mạch từ 2-4 tiếng để sáng tạo và lập trình mà không bị chuông thông báo làm gián đoạn liên tục."
+            ]
+        },
+        "q2": {
+            "title": "THIẾT LẬP VĂN HÓA TRAO ĐỔI THEO THREAD VÀ NGUYÊN TẮC TIN NHẮN ĐẦY ĐỦ",
+            "prompt": "Một thành viên trong nhóm làm việc nhắn vào kênh chung (Channel) vỏn vẹn một tin: 'Bạn ơi, file bị lỗi rồi' và liên tục tag `@all`. Hãy phân tích tại sao hành vi này gây ô nhiễm thông tin và làm giảm năng suất của toàn bộ nhóm. Hãy viết lại tin nhắn trên theo 'Nguyên tắc tin nhắn hoàn chỉnh' (Complete Context Message) và giải thích tại sao bắt buộc phải phản hồi dưới dạng Luồng thảo luận con (Thread)?",
+            "rubric": [
+                "Tác hại của tin nhắn cụt và lạm dụng `@all`: Đánh thức thông báo của hàng chục người không liên quan, tạo ra sự hoang mang nhưng không cung cấp thông tin để giải quyết; làm trôi các thông báo quan trọng khác của kênh.",
+                "Viết lại tin nhắn chuẩn Context: '[Báo lỗi file] Chào nhóm, khi mình mở file `BaoCao_Q3.xlsx` tại Sheet 'Doanh thu' thì công thức cột D bị báo lỗi `#REF!`. Mình gửi kèm ảnh chụp màn hình lỗi bên dưới. Nhờ bạn Nam (phụ trách phần này) kiểm tra lại liên kết giúp mình trước 15h00 nhé! Cảm ơn bạn.'",
+                "Ý nghĩa của việc dùng Thread: Giữ cho kênh chính luôn gọn gàng; toàn bộ quá trình trao đổi kỹ thuật, sửa lỗi chỉ diễn ra trong nhánh con, giúp những người cần tra cứu sau này dễ dàng theo dõi toàn bộ mạch câu chuyện mà không làm phiền người khác."
+            ]
+        },
+        "q3": {
+            "title": "TÍCH HỢP TÀI LIỆU SỐ TRONG QUẢN TRỊ DỰ ÁN VÀ NGHỆ THUẬT PHẢN HỒI KỸ THUẬT SỐ",
+            "prompt": "Phân tích sự khác biệt giữa văn hóa giao tiếp qua mạng xã hội cá nhân (Zalo, Messenger) và nền tảng quản trị công việc chuyên nghiệp (Lark, Slack, Teams). Dưới góc độ quản lý dự án số, hãy giải thích tại sao việc 'Giao việc qua tin nhắn chat riêng lẻ' là nguồn gốc gây mất mát thông tin và chậm tiến độ, từ đó đề xuất quy chuẩn quản lý tài liệu và nhiệm vụ gắn liền với công cụ đám mây.",
+            "rubric": [
+                "Nhược điểm của chat mạng xã hội cá nhân: Dữ liệu file bị tự động xóa sau một thời gian (lỗi hết hạn file của Zalo); tin nhắn bị trôi, khó tìm kiếm lại; lẫn lộn giữa cuộc sống riêng tư và công việc gây xao nhãng.",
+                "Nguyên nhân mất mát thông tin: Giao việc qua tin nhắn riêng (Direct Message) tạo ra các 'Hòn đảo dữ liệu' (Information Silos); các thành viên khác trong nhóm không nắm được tiến độ, không có người giám sát chéo, dẫn đến tình trạng đùn đẩy trách nhiệm khi trễ hạn.",
+                "Quy chuẩn số hóa dự án: Mọi đầu việc phải được tạo thành Task/Ticket có người phụ trách (Assignee), thời hạn (Due date) và mô tả đầu ra cụ thể; tài liệu làm việc phải dẫn link trực tiếp từ kho lưu trữ đám mây dùng chung, cập nhật trạng thái tiến độ công khai trên bảng Kanban."
+            ]
+        }
+    }
+]
+
+for item in essays_data:
+    target_dir = os.path.join(BASE_DIR, item["session_dir"])
+    target_file = os.path.join(target_dir, item["file_name"])
+    
+    # Generate content using same template
+    md = f"""# {item['title']}
+
+<div style="background: linear-gradient(135deg, #f8fafc, #edf2f7); border: 1px solid #cbd5e1; border-left: 6px solid #be111c; border-radius: 12px; padding: 20px; margin-bottom: 25px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
+  <h3 style="margin-top: 0; color: #be111c; font-size: 1.2em; display: flex; align-items: center; gap: 8px;">
+    🎯 KHUNG ĐÁNH GIÁ NĂNG LỰC HỌC PHẦN
+  </h3>
+  <p style="margin: 8px 0; color: #334155; font-size: 0.95em; line-height: 1.6;">
+    Bộ câu hỏi tự luận được thiết kế phân tầng theo Thang đo nhận thức Bloom kết hợp giải quyết tình huống thực tế, nhằm đánh giá toàn diện chiều sâu hiểu biết lý thuyết và năng lực ứng dụng nghiệp vụ của sinh viên.
+  </p>
+  <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px;">
+    <span style="background: #eff6ff; color: #1d4ed8; padding: 4px 12px; border-radius: 20px; font-size: 0.85em; font-weight: 600; border: 1px solid #bfdbfe;">📘 Câu 1: Thông hiểu (Understand)</span>
+    <span style="background: #fef3c7; color: #b45309; padding: 4px 12px; border-radius: 20px; font-size: 0.85em; font-weight: 600; border: 1px solid #fde68a;">📙 Câu 2: Vận dụng (Apply)</span>
+    <span style="background: #fee2e2; color: #b91c1c; padding: 4px 12px; border-radius: 20px; font-size: 0.85em; font-weight: 600; border: 1px solid #fecaca;">📕 Câu 3: Phân tích & Đánh giá (Analyze & Evaluate)</span>
+  </div>
+</div>
+
+---
+
+## 📝 DANH SÁCH CÂU HỎI TỰ LUẬN
+
+### 📘 Câu 1 (Mức độ Thông hiểu - Bloom Level 2)
+<div style="background: #ffffff; border: 1px solid #bfdbfe; border-left: 5px solid #2563eb; border-radius: 10px; padding: 20px; margin: 15px 0 25px 0; box-shadow: 0 2px 5px rgba(0,0,0,0.03);">
+  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+    <span style="font-weight: 700; color: #1d4ed8; font-size: 1.05em;">{item['q1']['title']}</span>
+    <span style="background: #dbeafe; color: #1e40af; font-size: 0.8em; padding: 3px 10px; border-radius: 12px; font-weight: 600;">30 Điểm</span>
+  </div>
+  <p style="color: #1e293b; font-size: 0.95em; line-height: 1.6; margin: 0 0 12px 0;">
+    <strong>Đề bài:</strong> {item['q1']['prompt']}
+  </p>
+  <div style="background: #f8fafc; border-radius: 8px; padding: 12px 16px; border: 1px dashed #cbd5e1;">
+    <div style="font-weight: 600; color: #475569; font-size: 0.9em; margin-bottom: 6px;">💡 Gợi ý dàn ý trả lời & Tiêu chí đánh giá:</div>
+    <ul style="margin: 0; padding-left: 20px; color: #334155; font-size: 0.9em; line-height: 1.6;">
+"""
+    for r in item['q1']['rubric']:
+        md += f"      <li>{r}</li>\n"
+    md += f"""    </ul>
+  </div>
+</div>
+
+### 📙 Câu 2 (Mức độ Vận dụng - Bloom Level 3)
+<div style="background: #ffffff; border: 1px solid #fde68a; border-left: 5px solid #d97706; border-radius: 10px; padding: 20px; margin: 15px 0 25px 0; box-shadow: 0 2px 5px rgba(0,0,0,0.03);">
+  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+    <span style="font-weight: 700; color: #b45309; font-size: 1.05em;">{item['q2']['title']}</span>
+    <span style="background: #fef3c7; color: #92400e; font-size: 0.8em; padding: 3px 10px; border-radius: 12px; font-weight: 600;">35 Điểm</span>
+  </div>
+  <p style="color: #1e293b; font-size: 0.95em; line-height: 1.6; margin: 0 0 12px 0;">
+    <strong>Đề bài:</strong> {item['q2']['prompt']}
+  </p>
+  <div style="background: #f8fafc; border-radius: 8px; padding: 12px 16px; border: 1px dashed #cbd5e1;">
+    <div style="font-weight: 600; color: #475569; font-size: 0.9em; margin-bottom: 6px;">💡 Gợi ý dàn ý trả lời & Tiêu chí đánh giá:</div>
+    <ul style="margin: 0; padding-left: 20px; color: #334155; font-size: 0.9em; line-height: 1.6;">
+"""
+    for r in item['q2']['rubric']:
+        md += f"      <li>{r}</li>\n"
+    md += f"""    </ul>
+  </div>
+</div>
+
+### 📕 Câu 3 (Mức độ Phân tích & Đánh giá - Bloom Level 4 & 5)
+<div style="background: #ffffff; border: 1px solid #fecaca; border-left: 5px solid #dc2626; border-radius: 10px; padding: 20px; margin: 15px 0 25px 0; box-shadow: 0 2px 5px rgba(0,0,0,0.03);">
+  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+    <span style="font-weight: 700; color: #b91c1c; font-size: 1.05em;">{item['q3']['title']}</span>
+    <span style="background: #fee2e2; color: #991b1b; font-size: 0.8em; padding: 3px 10px; border-radius: 12px; font-weight: 600;">35 Điểm</span>
+  </div>
+  <p style="color: #1e293b; font-size: 0.95em; line-height: 1.6; margin: 0 0 12px 0;">
+    <strong>Đề bài:</strong> {item['q3']['prompt']}
+  </p>
+  <div style="background: #f8fafc; border-radius: 8px; padding: 12px 16px; border: 1px dashed #cbd5e1;">
+    <div style="font-weight: 600; color: #475569; font-size: 0.9em; margin-bottom: 6px;">💡 Gợi ý dàn ý trả lời & Tiêu chí đánh giá:</div>
+    <ul style="margin: 0; padding-left: 20px; color: #334155; font-size: 0.9em; line-height: 1.6;">
+"""
+    for r in item['q3']['rubric']:
+        md += f"      <li>{r}</li>\n"
+    md += f"""    </ul>
+  </div>
+</div>
+
+---
+
+## ⚖️ QUY ĐỊNH VÀ HƯỚNG DẪN NỘP BÀI
+<div style="background: #f1f5f9; border-radius: 8px; padding: 15px; border-left: 4px solid #64748b; font-size: 0.9em; color: #334155; line-height: 1.6;">
+  - <strong>Hình thức làm bài:</strong> Tự luận phân tích, viết đoạn văn hoặc chia mục rõ ràng, lập luận có căn cứ lý thuyết và dẫn chứng thực tiễn.<br>
+  - <strong>Dung lượng khuyến nghị:</strong> Từ 300 – 500 từ cho mỗi câu hỏi.<br>
+  - <strong>Tiêu chí đánh giá chung:</strong> <em>Đúng trọng tâm (40%) - Chiều sâu lập luận & Dẫn chứng (40%) - Cấu trúc trình bày & Tính sáng tạo (20%)</em>.
+</div>
+"""
+    with open(target_file, "w", encoding="utf-8") as f:
+        f.write(md)
+    print(f"Đã tạo file: {item['file_name']}")
+
+    # Convert to docx
+    docx_file = os.path.join(VERIFY_DIR, item["file_name"].replace(".md", ".docx"))
+    try:
+        subprocess.run(["pandoc", target_file, "-o", docx_file], check=True)
+        print(f"  -> Pandoc sang docx thành công: {os.path.basename(docx_file)}")
+    except Exception as e:
+        print(f"  -> Lỗi pandoc {item['file_name']}: {e}")
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   import os
+
+pms_dir = r"d:\Tài nguyên học tập\learning_material\output\pms\BI301 - Business Intelligent"
+
+# Session 02
+s02_dir = os.path.join(pms_dir, "Session 02 - Từ vấn đề kinh doanh đến hệ thống chỉ số")
+os.makedirs(s02_dir, exist_ok=True)
+
+s02_l01 = """# Lesson 1: Business Problem và Business Question
+
+<div style="background: linear-gradient(135deg, #eff6ff, #dbeafe); border-left: 5px solid #2563eb; padding: 18px 22px; border-radius: 8px; margin: 20px 0; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
+  <h4 style="color: #1e40af; margin-top: 0; margin-bottom: 8px; font-size: 1.1em;">🎯 MỤC TIÊU BÀI HỌC</h4>
+  <ul style="margin: 0; padding-left: 20px; color: #1e3a8a; line-height: 1.7; font-size: 0.95em;">
+    <li><strong>Hiểu (Bloom Level 2):</strong> Nhận diện đúng vấn đề kinh doanh (Business Problem) cốt lõi đang tác động đến doanh nghiệp.</li>
+    <li><strong>Phân tích (Bloom Level 4):</strong> Phân rã vấn đề lớn thành các câu hỏi phân tích cụ thể (Business Questions) có khả năng định hướng quá trình xử lý dữ liệu.</li>
+  </ul>
+</div>
+
+---
+
+## 1. Case Study Thực Tiễn: Khủng hoảng "Rời bỏ" của Netflix
+
+Vào đầu năm 2022, Netflix lần đầu tiên ghi nhận sự sụt giảm lượng người dùng trả phí (Subscriber Churn) lớn nhất trong suốt 10 năm. Nếu chỉ nhìn vào báo cáo sụt giảm, ban lãnh đạo có thể vội vã đưa ra quyết định sai lầm như "Giảm giá gói cước" hoặc "Bơm tiền quảng cáo".
+
+Thay vì nhảy thẳng vào hành động, đội ngũ BI của Netflix định nghĩa lại **Business Problem**: *"Tỷ lệ rời bỏ (Churn rate) trong 3 tháng đầu năm 2022 tăng đột biến 15% so với quý trước, đe dọa trực tiếp đến dòng tiền và giá trị cổ phiếu"*. 
+
+Từ vấn đề này, họ phân rã thành các **Business Questions**:
+- Nhóm khách hàng nào đang rời đi nhiều nhất? (Theo độ tuổi, gói cước, khu vực địa lý).
+- Họ rời đi ngay sau khi xem xong một bộ phim cụ thể hay do không tìm thấy nội dung mới?
+- Có sự tương quan nào giữa việc tăng giá cước ở khu vực Bắc Mỹ và tỷ lệ hủy gói không?
+
+Nhờ việc đặt đúng câu hỏi, Netflix phát hiện ra rằng một lượng lớn tài khoản hủy gói là do chính sách siết chặt chia sẻ mật khẩu (Password sharing) khiến trải nghiệm bị gián đoạn, kết hợp với việc thiếu hụt các tựa phim bom tấn (Blockbuster) mới ở một số khu vực. Từ đó, họ ra quyết định tung ra gói cước giá rẻ có quảng cáo (Ad-supported tier) và thay đổi chiến lược phát hành phim.
+
+---
+
+## 2. Business Problem và Kỹ thuật đặt Business Question
+
+### 2.1. Xác định Business Problem (Vấn đề kinh doanh)
+**Business Problem** là một tình huống hiện tại gây cản trở doanh nghiệp đạt được mục tiêu chiến lược, hoặc một cơ hội tiềm năng đang bị bỏ lỡ. Một Business Problem tốt phải thỏa mãn 3 yếu tố:
+- **Cụ thể (Specific):** Rõ ràng, không mơ hồ (Ví dụ: "Doanh thu sản phẩm A giảm 10%" thay vì "Kinh doanh dạo này kém").
+- **Đo lường được (Measurable):** Có gắn với các con số tài chính hoặc chỉ số vận hành.
+- **Có tầm ảnh hưởng (Impactful):** Vấn đề đó đủ lớn để xứng đáng đầu tư nguồn lực BI giải quyết.
+
+### 2.2. Phân rã vấn đề thành Business Questions
+Một vấn đề lớn không thể giải quyết trong một bước. Chuyên gia BI sử dụng kỹ thuật phân rã để biến Problem thành các **Business Questions**. Đây là những câu hỏi mà dữ liệu có thể trả lời được.
+Các nhóm câu hỏi kinh doanh thường tuân theo logic 4 bước:
+1.  **Descriptive (Mô tả):** Chuyện gì đang xảy ra? *(Kênh bán hàng nào đang sụt giảm doanh thu mạnh nhất?)*
+2.  **Diagnostic (Chẩn đoán):** Tại sao lại xảy ra? *(Tỷ lệ chuyển đổi của kênh đó giảm ở bước nào? Do thiếu lượng truy cập hay do giá cao?)*
+3.  **Predictive (Dự báo):** Nếu tiếp tục thì điều gì sẽ xảy ra? *(Nếu giữ nguyên ngân sách hiện tại, tồn kho tháng sau sẽ là bao nhiêu?)*
+4.  **Prescriptive (Khuyến nghị):** Chúng ta nên làm gì? *(Nên dồn ngân sách từ kênh B sang kênh A với tỷ lệ bao nhiêu để bù đắp sự sụt giảm?)*
+
+---
+
+## 3. Lưu ý
+
+<div style="background: linear-gradient(to right, #fee2e2, #fecaca); border: 2px solid #ef4444; border-radius: 8px; padding: 20px; margin: 20px 0; box-shadow: 0 4px 6px rgba(0,0,0,0.05); position: relative; overflow: hidden;">
+  <div style="position: absolute; right: -20px; top: -20px; font-size: 100px; opacity: 0.1;">❌</div>
+  <h4 style="color: #991b1b; margin-top: 0; font-size: 1.1em;">Khi đối mặt với yêu cầu báo cáo, nhân viên phân tích rất dễ mắc phải lỗi "Nhận lệnh thụ động":</h4>
+  <p style="color: #7f1d1d; margin-bottom: 0; line-height: 1.6;">Khi Giám đốc yêu cầu <em>"Trích xuất cho tôi báo cáo doanh thu theo từng tỉnh thành tháng này"</em>, hầu hết nhân sự sẽ cắm cúi kéo dữ liệu và gửi đi. Đây là cái bẫy <strong>Báo cáo mù (Blind Reporting)</strong>. Người làm báo cáo không biết sếp định dùng báo cáo đó để làm gì, giải quyết vấn đề gì, dẫn đến việc báo cáo làm ra không trúng đích và sếp lại tiếp tục yêu cầu trích xuất thêm các chiều dữ liệu khác.</p>
+</div>
+
+<div style="background: linear-gradient(to right, #dcfce7, #bbf7d0); border: 2px solid #22c55e; border-radius: 8px; padding: 20px; margin: 20px 0; box-shadow: 0 4px 6px rgba(0,0,0,0.05); position: relative; overflow: hidden;">
+  <div style="position: absolute; right: -20px; top: -20px; font-size: 100px; opacity: 0.1;">✅</div>
+  <h4 style="color: #166534; margin-top: 0; font-size: 1.1em;">Để tạo ra giá trị thực sự, chuyên gia BI phải là người tư vấn vấn đề:</h4>
+  <p style="color: #14532d; margin-bottom: 0; line-height: 1.6;">Sử dụng kỹ thuật <strong>"5 Whys" (Hỏi tại sao 5 lần)</strong> để đi từ yêu cầu bề mặt xuống Business Problem cốt lõi. Khi nhận yêu cầu trên, hãy phản hồi lại: <em>"Dạ, em sẽ chuẩn bị báo cáo này. Tuy nhiên, để em có thể bổ sung thêm các chỉ số hữu ích hơn, sếp có thể chia sẻ hiện tại chúng ta đang gặp khó khăn gì ở khu vực các tỉnh thành không ạ?"</em>.</p>
+</div>
+
+---
+
+## 4. Tổng kết
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 15px; margin: 20px 0;">
+  <div style="background-color: #f8fafc; padding: 18px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-left: 5px solid #ef4444;">
+    <h4 style="margin-top: 0; color: #b91c1c; font-size: 1em;">Business Problem</h4>
+    <p style="margin: 0; color: #475569; font-size: 0.88em; line-height: 1.5;">Vấn đề lớn của doanh nghiệp, mang tính định tính và tác động mạnh đến mục tiêu tài chính, vận hành.</p>
+  </div>
+  <div style="background-color: #f8fafc; padding: 18px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-left: 5px solid #3b82f6;">
+    <h4 style="margin-top: 0; color: #1e40af; font-size: 1em;">Business Question</h4>
+    <p style="margin: 0; color: #475569; font-size: 0.88em; line-height: 1.5;">Các câu hỏi phân rã từ Problem, mang tính định lượng và có thể trả lời trực tiếp bằng dữ liệu.</p>
+  </div>
+</div>
+
+---
+
+## 5. Tài liệu tham khảo
+- Vercellis, C. (2009). *Business Intelligence: Data Mining and Optimization for Decision Making*. Wiley.
+- Sharda, R., Delen, D., & Turban, E. (2020). *Analytics, Data Science, & Artificial Intelligence*. Pearson.
+"""
+with open(os.path.join(s02_dir, 'BI301_S02_L01_Reading.md'), 'w', encoding='utf-8') as f: f.write(s02_l01)
+
+s02_l02 = """# Lesson 2: Metric và KPI
+
+<div style="background: linear-gradient(135deg, #eff6ff, #dbeafe); border-left: 5px solid #2563eb; padding: 18px 22px; border-radius: 8px; margin: 20px 0; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
+  <h4 style="color: #1e40af; margin-top: 0; margin-bottom: 8px; font-size: 1.1em;">🎯 MỤC TIÊU BÀI HỌC</h4>
+  <ul style="margin: 0; padding-left: 20px; color: #1e3a8a; line-height: 1.7; font-size: 0.95em;">
+    <li><strong>Hiểu (Bloom Level 2):</strong> Phân biệt rõ bản chất của Đo lường (Measure), Chỉ số (Metric) và Chỉ số đo lường hiệu suất cốt lõi (KPI).</li>
+    <li><strong>Vận dụng (Bloom Level 3):</strong> Lựa chọn và thiết lập KPI phù hợp, bám sát các mục tiêu chiến lược và Business Question của tổ chức.</li>
+  </ul>
+</div>
+
+---
+
+## 1. Case Study Thực Tiễn: Lầm tưởng về "Lượt tải app" của các Startup công nghệ
+
+Trong giai đoạn 2015-2018, rất nhiều Startup công nghệ gọi vốn thành công nhờ báo cáo những chỉ số tăng trưởng cực kỳ ấn tượng, điển hình nhất là **Số lượng lượt tải ứng dụng (App Downloads)**. Các nhà sáng lập ăn mừng mỗi khi vượt mốc 1 triệu, 2 triệu lượt tải.
+
+Tuy nhiên, khi bong bóng khởi nghiệp vỡ, các nhà đầu tư nhận ra một thực tế tàn khốc: Hàng triệu người tải app về để nhận mã khuyến mãi, và sau đó 80% trong số họ xóa app hoặc không bao giờ mở lại sau 3 ngày.
+- Số lượt tải (App Downloads) chỉ là một **Metric (Chỉ số)**, và trong trường hợp này, nó là một "Vanity Metric" (Chỉ số hư ảo) - trông có vẻ đẹp nhưng không phản ánh sức khỏe thực sự của kinh doanh.
+- Để sống sót, các Startup buộc phải chuyển hướng đo lường sang các **KPI (Key Performance Indicator)** cốt lõi thực sự: **Lượng người dùng hoạt động hàng tháng (MAU)**, **Chi phí thu hút một khách hàng (CAC)** và **Giá trị vòng đời khách hàng (LTV)**. 
+
+Chỉ khi thay đổi lăng kính đo lường từ Metric ảo sang KPI cốt lõi, doanh nghiệp mới có thể ra quyết định tập trung vào chất lượng sản phẩm thay vì đốt tiền chạy quảng cáo tải app vô tội vạ.
+
+---
+
+## 2. Phân biệt Measure, Metric và KPI
+
+Trong Business Intelligence, mọi thứ bắt đầu bằng việc đo lường, nhưng không phải mọi con số đều quan trọng như nhau. Hệ thống chỉ số được phân cấp thành 3 tầng:
+
+### 2.1. Measure (Đại lượng đo lường cơ bản)
+- **Bản chất:** Là những giá trị định lượng thô sơ nhất, thu thập trực tiếp từ các sự kiện. Measure thường là số đếm hoặc tổng đơn giản.
+- **Ví dụ:** Số lượng đơn hàng (Order Count), Tổng số tiền (Total Amount), Số nhân viên, Số lượt truy cập website.
+- **Đặc điểm:** Tự bản thân Measure không nói lên trạng thái tốt hay xấu. Ví dụ, "Có 1.000 lượt truy cập" không có nghĩa lý gì nếu không so sánh với thứ khác.
+
+### 2.2. Metric (Chỉ số)
+- **Bản chất:** Là kết quả của phép tính toán (tỷ lệ, phần trăm, trung bình) kết hợp nhiều Measure hoặc tính trên một đơn vị thời gian/không gian. Metric dùng để theo dõi các quá trình hoạt động.
+- **Ví dụ:** Doanh thu trung bình trên mỗi đơn hàng (AOV = Total Amount / Order Count), Tỷ lệ chuyển đổi (Conversion Rate), Số đơn hàng mỗi ngày.
+- **Đặc điểm:** Cung cấp nhiều ngữ cảnh hơn Measure. Doanh nghiệp có thể có hàng trăm Metrics ở khắp các phòng ban.
+
+### 2.3. KPI (Key Performance Indicator - Chỉ số đo lường hiệu suất cốt lõi)
+- **Bản chất:** Là một dạng Metric đặc biệt, nhưng nó gắn liền sống còn với **Mục tiêu chiến lược (Strategic Goal)** của doanh nghiệp. Nó là "Key" (Cốt lõi).
+- **Ví dụ:** Đối với mục tiêu "Đạt lợi nhuận mục tiêu quý 3", KPI sẽ là Biên lợi nhuận gộp (Gross Margin Rate).
+- **Đặc điểm:** Một doanh nghiệp có hàng trăm Metric nhưng chỉ nên có từ 3 - 5 KPI cốt lõi cho mỗi phòng ban để duy trì sự tập trung. Mọi KPI đều là Metric, nhưng chỉ những Metric quan trọng nhất mới được gọi là KPI.
+
+---
+
+## 3. Lưu ý
+
+<div style="background: linear-gradient(to right, #fee2e2, #fecaca); border: 2px solid #ef4444; border-radius: 8px; padding: 20px; margin: 20px 0; box-shadow: 0 4px 6px rgba(0,0,0,0.05); position: relative; overflow: hidden;">
+  <div style="position: absolute; right: -20px; top: -20px; font-size: 100px; opacity: 0.1;">❌</div>
+  <h4 style="color: #991b1b; margin-top: 0; font-size: 1.1em;">Sai lầm lớn nhất trong xây dựng hệ thống báo cáo BI là "Ngộ độc KPI":</h4>
+  <p style="color: #7f1d1d; margin-bottom: 0; line-height: 1.6;">Nhiều tổ chức đưa mọi chỉ số có thể đếm được vào Dashboard và gọi tất cả chúng là KPI (Ví dụ: Dashboard có tận 40 "KPIs"). Điều này dẫn đến sự mất tập trung nghiêm trọng. Khi mọi thứ đều được coi là "cốt lõi" (Key), thì không có gì thực sự là cốt lõi cả. Người quản lý sẽ bị chìm nghỉm trong dữ liệu và không biết phải hành động ưu tiên vào đâu.</p>
+</div>
+
+<div style="background: linear-gradient(to right, #dcfce7, #bbf7d0); border: 2px solid #22c55e; border-radius: 8px; padding: 20px; margin: 20px 0; box-shadow: 0 4px 6px rgba(0,0,0,0.05); position: relative; overflow: hidden;">
+  <div style="position: absolute; right: -20px; top: -20px; font-size: 100px; opacity: 0.1;">✅</div>
+  <h4 style="color: #166534; margin-top: 0; font-size: 1.1em;">Để hệ thống đo lường hiệu quả, hãy tuân thủ nguyên tắc "Ít nhưng chất lượng":</h4>
+  <p style="color: #14532d; margin-bottom: 0; line-height: 1.6;">Chỉ chọn tối đa <strong>3 đến 5 KPI thực sự phản ánh mục tiêu chiến lược</strong> cho một cấp quản lý. Các chỉ số còn lại chỉ được xem là Diagnostic Metrics (Chỉ số chẩn đoán) - chúng được đặt ở các tầng sâu (Drill-down) của Dashboard để phục vụ việc giải thích tại sao KPI chính lại thay đổi, chứ không xuất hiện ngay ở màn hình tổng quan (Overview).</p>
+</div>
+
+---
+
+## 4. Tổng kết
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0;">
+  <div style="background-color: #f8fafc; padding: 15px; border-radius: 8px; border-left: 5px solid #94a3b8; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+    <strong style="color: #475569;">1. Measure</strong>
+    <p style="font-size: 13px; margin: 5px 0 0 0; color: #64748b;">Số lượng đơn thuần. <br><em>VD: 1.000 khách truy cập.</em></p>
+  </div>
+  <div style="background-color: #f8fafc; padding: 15px; border-radius: 8px; border-left: 5px solid #3b82f6; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+    <strong style="color: #1d4ed8;">2. Metric</strong>
+    <p style="font-size: 13px; margin: 5px 0 0 0; color: #475569;">Tỷ lệ, trung bình theo thời gian. <br><em>VD: Tỷ lệ chuyển đổi 2%.</em></p>
+  </div>
+  <div style="background-color: #f8fafc; padding: 15px; border-radius: 8px; border-left: 5px solid #10b981; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+    <strong style="color: #047857;">3. KPI</strong>
+    <p style="font-size: 13px; margin: 5px 0 0 0; color: #475569;">Metric sống còn gắn với mục tiêu. <br><em>VD: Lợi nhuận ròng tăng 10%.</em></p>
+  </div>
+</div>
+
+---
+
+## 5. Tài liệu tham khảo
+- Parmenter, D. (2015). *Key Performance Indicators: Developing, Implementing, and Using Winning KPIs* (3rd ed.). Wiley.
+- Marr, B. (2012). *Key Performance Indicators (KPI): The 75 measures every manager needs to know*. Pearson.
+"""
+with open(os.path.join(s02_dir, 'BI301_S02_L02_Reading.md'), 'w', encoding='utf-8') as f: f.write(s02_l02)
+
+s02_l03 = """# Lesson 3: KPI Tree và hệ thống đo lường
+
+<div style="background: linear-gradient(135deg, #eff6ff, #dbeafe); border-left: 5px solid #2563eb; padding: 18px 22px; border-radius: 8px; margin: 20px 0; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
+  <h4 style="color: #1e40af; margin-top: 0; margin-bottom: 8px; font-size: 1.1em;">🎯 MỤC TIÊU BÀI HỌC</h4>
+  <ul style="margin: 0; padding-left: 20px; color: #1e3a8a; line-height: 1.7; font-size: 0.95em;">
+    <li><strong>Hiểu (Bloom Level 2):</strong> Nắm bắt nguyên lý phân rã chỉ số thành Cây KPI (KPI Tree); phân biệt Chỉ số dẫn dắt (Leading Indicator) và Chỉ số kết quả (Lagging Indicator).</li>
+    <li><strong>Vận dụng (Bloom Level 3):</strong> Xây dựng KPI Tree thực tế và thiết lập Target (Mục tiêu), Benchmark (Chuẩn đối sánh), Threshold (Ngưỡng cảnh báo).</li>
+  </ul>
+</div>
+
+---
+
+## 1. Case Study Thực Tiễn: Lái xe bằng kính chiếu hậu tại Thế Giới Di Động (Giả định)
+
+Một doanh nghiệp bán lẻ thiết bị điện tử có quy mô lớn luôn đánh giá hiệu suất của Giám đốc chi nhánh dựa trên một chỉ số duy nhất: **Tổng doanh thu cuối tháng**. Tuy nhiên, khi doanh thu tháng 7 bất ngờ sụt giảm 15%, ban lãnh đạo mới chất vấn thì Giám đốc chi nhánh cũng không hiểu tại sao, vì "tất cả các tháng trước vẫn bình thường".
+
+Việc chỉ nhìn vào doanh thu cuối tháng giống như việc **"Lái xe bằng kính chiếu hậu"**. Doanh thu là một Chỉ số kết quả (Lagging Indicator) - nó cho biết cái gì đã xảy ra, nhưng khi nhận được báo cáo thì đã quá muộn để can thiệp.
+
+Để thay đổi, hệ thống BI của doanh nghiệp áp dụng **KPI Tree**. Họ phân rã:
+`Doanh thu = Lưu lượng khách tới cửa hàng (Traffic) × Tỷ lệ mua hàng (Conversion Rate) × Giá trị trung bình đơn (AOV)`.
+- *Traffic* và *Tỷ lệ mua hàng* là các Chỉ số dẫn dắt (Leading Indicators) được đo lường theo từng ngày (Daily). 
+- Khi hệ thống BI cảnh báo: Ngay tuần đầu tiên của tháng 7, Traffic đang sụt giảm 20% do thời tiết mưa bão (Threshold báo động đỏ), Giám đốc chi nhánh có thể lập tức ra quyết định chạy chương trình khuyến mãi mua sắm online để bù đắp, thay vì đợi đến cuối tháng mới phát hiện ra sự sụt giảm doanh thu.
+
+---
+
+## 2. Xây dựng Cây chỉ số (KPI Tree) và Các yếu tố chuẩn hóa
+
+### 2.1. KPI Tree là gì?
+**KPI Tree (Cây chỉ số hiệu suất)** là một sơ đồ phân rã có cấu trúc hình cây, chia một KPI cấp cao (Top-level KPI) thành các chỉ số thành phần (Sub-metrics) có mối quan hệ toán học hoặc logic với nhau.
+- **Lợi ích:** Giúp truy vết nguyên nhân gốc rễ (Root Cause) nhanh chóng. Khi KPI trên cùng biến động, người dùng Dashboard chỉ cần nhìn xuống các nhánh bên dưới để biết chính xác chỉ số thành phần nào là tác nhân gây ra sự thay đổi.
+- **Ví dụ phân rã cơ bản (Ngành Thương mại điện tử):**
+  - **Cấp 1:** Doanh thu (Revenue)
+  - **Cấp 2:** Revenue = Số lượt truy cập (Traffic) × Tỷ lệ chuyển đổi (Conversion Rate) × Giá trị trung bình đơn hàng (AOV)
+  - **Cấp 3 (Phân rã Traffic):** Traffic = Organic Search + Paid Ads + Direct + Social Media
+
+### 2.2. Phân biệt Leading Indicator và Lagging Indicator
+Trong một KPI Tree, cần phân định rõ hai loại chỉ số:
+- **Lagging Indicator (Chỉ số kết quả / Chỉ số theo sau):** Đo lường kết quả của những hành động đã diễn ra trong quá khứ. Rất dễ đo lường nhưng rất khó thay đổi. 
+  - *Ví dụ:* Tổng doanh thu tháng, Số lượng sản phẩm lỗi, Lợi nhuận ròng.
+- **Leading Indicator (Chỉ số dẫn dắt / Chỉ số dự báo):** Đo lường các hoạt động hiện tại có khả năng dự báo kết quả tương lai. Khó đo lường chính xác nhưng là thứ mà nhân sự có thể trực tiếp tác động để xoay chuyển tình thế.
+  - *Ví dụ:* Số cuộc gọi tư vấn (dự báo doanh thu), Số giờ đào tạo nhân viên (dự báo giảm sản phẩm lỗi).
+
+### 2.3. Khung thiết lập mục tiêu: Target, Benchmark và Threshold
+Một KPI không có mốc so sánh thì không thể dùng để ra quyết định. Bất kỳ KPI nào trên Dashboard cũng phải đi kèm với:
+1.  **Target (Mục tiêu):** Con số kỳ vọng doanh nghiệp tự đặt ra cần đạt được trong kỳ (Ví dụ: Doanh thu 10 tỷ).
+2.  **Benchmark (Chuẩn đối sánh):** Mốc so sánh với quá trình (tháng trước, cùng kỳ năm ngoái) hoặc so sánh với trung bình ngành (Ví dụ: Tăng trưởng 15% so với cùng kỳ năm trước - YoY).
+3.  **Threshold (Ngưỡng cảnh báo):** Điểm kích hoạt màu sắc (Đỏ/Vàng/Xanh) trên Dashboard để báo động cho nhà quản lý. (Ví dụ: Dưới 80% Target báo Đỏ, từ 80-99% báo Vàng, đạt 100% báo Xanh).
+
+---
+
+## 3. Lưu ý
+
+<div style="background: linear-gradient(to right, #fee2e2, #fecaca); border: 2px solid #ef4444; border-radius: 8px; padding: 20px; margin: 20px 0; box-shadow: 0 4px 6px rgba(0,0,0,0.05); position: relative; overflow: hidden;">
+  <div style="position: absolute; right: -20px; top: -20px; font-size: 100px; opacity: 0.1;">❌</div>
+  <h4 style="color: #991b1b; margin-top: 0; font-size: 1.1em;">Khi thiết kế hệ thống báo cáo, sai lầm cốt tử là thiết kế Dashboard hoàn toàn bằng Lagging Indicators:</h4>
+  <p style="color: #7f1d1d; margin-bottom: 0; line-height: 1.6;">Nếu một Dashboard điều hành hàng ngày (Operational Dashboard) chỉ chứa các chỉ số như Tổng doanh thu, Chi phí, Lợi nhuận (đều là Lagging), nó giống như một <strong>"Bản báo cáo khám nghiệm tử thi"</strong> (Post-mortem report). Sếp nhìn vào bảng màu đỏ chỉ để biết tháng qua công ty đã thất bại, nhưng đội ngũ thực thi không biết phải can thiệp vào hành động nào ngày hôm nay để cứu vãn tháng tới.</p>
+</div>
+
+<div style="background: linear-gradient(to right, #dcfce7, #bbf7d0); border: 2px solid #22c55e; border-radius: 8px; padding: 20px; margin: 20px 0; box-shadow: 0 4px 6px rgba(0,0,0,0.05); position: relative; overflow: hidden;">
+  <div style="position: absolute; right: -20px; top: -20px; font-size: 100px; opacity: 0.1;">✅</div>
+  <h4 style="color: #166534; margin-top: 0; font-size: 1.1em;">Cấu trúc chuẩn của một Dashboard điều hành hiệu quả:</h4>
+  <p style="color: #14532d; margin-bottom: 0; line-height: 1.6;">Áp dụng tỷ lệ <strong>80/20 trong việc bố trí chỉ số</strong>. 20% không gian hiển thị các Top-level Lagging Indicators (như Doanh thu) kèm Target rõ ràng để đo lường thành quả. 80% không gian còn lại phải đi sâu phân rã thành các Leading Indicators (Lưu lượng khách, Tỷ lệ chuyển đổi, Tốc độ giao hàng) được gắn Threshold cảnh báo thời gian thực, giúp đội ngũ sửa sai ngay trong ngày.</p>
+</div>
+
+---
+
+## 4. Tổng kết
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0;">
+  <div style="background-color: #f8fafc; padding: 15px; border-radius: 8px; border-left: 5px solid #2563eb; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+    <strong style="color: #1d4ed8;">KPI Tree</strong>
+    <p style="font-size: 13px; margin: 5px 0 0 0; color: #475569;">Cấu trúc phân rã nguyên nhân - kết quả của các chỉ số hiệu suất.</p>
+  </div>
+  <div style="background-color: #f8fafc; padding: 15px; border-radius: 8px; border-left: 5px solid #f59e0b; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+    <strong style="color: #b45309;">Leading vs Lagging</strong>
+    <p style="font-size: 13px; margin: 5px 0 0 0; color: #475569;">Dẫn dắt (Đo hành động dự báo) và Kết quả (Đo thành quả quá khứ).</p>
+  </div>
+  <div style="background-color: #f8fafc; padding: 15px; border-radius: 8px; border-left: 5px solid #10b981; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+    <strong style="color: #047857;">Mốc đo lường</strong>
+    <p style="font-size: 13px; margin: 5px 0 0 0; color: #475569;">Target (Mục tiêu), Benchmark (Chuẩn so sánh), Threshold (Ngưỡng màu).</p>
+  </div>
+</div>
+
+---
+
+## 5. Tài liệu tham khảo
+- Bernard Marr. (2012). *Key Performance Indicators (KPI): The 75 measures every manager needs to know*. Pearson.
+- Wayne W. Eckerson. (2010). *Performance Dashboards: Measuring, Monitoring, and Managing Your Business*. Wiley.
+"""
+with open(os.path.join(s02_dir, 'BI301_S02_L03_Reading.md'), 'w', encoding='utf-8') as f: f.write(s02_l03)
+
+
+# Session 04
+s04_dir = os.path.join(pms_dir, "Session 04 - Hiểu và tổ chức dữ liệu phục vụ BI")
+os.makedirs(s04_dir, exist_ok=True)
+
+s04_l01 = """# Lesson 1: Cấu trúc dữ liệu kinh doanh
+
+<div style="background: linear-gradient(135deg, #eff6ff, #dbeafe); border-left: 5px solid #2563eb; padding: 18px 22px; border-radius: 8px; margin: 20px 0; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
+  <h4 style="color: #1e40af; margin-top: 0; margin-bottom: 8px; font-size: 1.1em;">🎯 MỤC TIÊU BÀI HỌC</h4>
+  <ul style="margin: 0; padding-left: 20px; color: #1e3a8a; line-height: 1.7; font-size: 0.95em;">
+    <li><strong>Hiểu (Bloom Level 2):</strong> Nắm bắt cấu trúc các nhóm dữ liệu phổ biến trong hệ thống vận hành doanh nghiệp (Khách hàng, Giao dịch, Sản phẩm, Nhân sự).</li>
+    <li><strong>Phân tích (Bloom Level 4):</strong> Giải mã mối liên hệ cốt lõi giữa các bảng dữ liệu (Table relationships) để xây dựng nền tảng báo cáo phân tích.</li>
+  </ul>
+</div>
+
+---
+
+## 1. Case Study Thực Tiễn: Khủng hoảng "Rác dữ liệu" tại Target (Giả định)
+
+Một hệ thống siêu thị quy mô lớn quyết định triển khai phần mềm Business Intelligence để xây dựng báo cáo Khách hàng trung thành. Khi ban giám đốc yêu cầu trích xuất danh sách "Top 100 khách hàng chi tiêu nhiều nhất trong năm", hệ thống BI liên tục báo lỗi hoặc đưa ra những con số vô lý: Một khách hàng có mã là `KH001` lại có tổng chi tiêu lên tới 50 tỷ đồng nhưng thực tế chỉ mua lẻ tẻ.
+
+Sau quá trình điều tra, đội ngũ Data Architect phát hiện nguyên nhân đến từ **Cấu trúc dữ liệu phi tập trung và thiếu liên kết**:
+- Thông tin khách hàng được lưu ở phòng Marketing bằng bảng Excel.
+- Dữ liệu hóa đơn (Giao dịch) được lưu trên máy POS của cửa hàng.
+- Khi kết xuất, mã `KH001` ở Hà Nội vô tình bị trùng với mã `KH001` ở TP.HCM (do hai cửa hàng tự sinh mã độc lập). Hệ thống BI không có mối liên kết chuẩn xác (Primary Key - Khóa chính) nên đã cộng gộp doanh thu của hai người này làm một.
+
+Chỉ khi quy hoạch lại cấu trúc dữ liệu, tách bạch Bảng Khách Hàng (chứa thông tin danh tính) và Bảng Giao Dịch (chứa hóa đơn mua hàng), đồng thời thiết lập mối liên kết chuẩn xác bằng mã định danh duy nhất (Unique ID), hệ thống BI mới có thể chạy báo cáo một cách đáng tin cậy.
+
+---
+
+## 2. Các nhóm dữ liệu kinh doanh và Mối liên hệ (Relationships)
+
+### 2.1. Phân loại cấu trúc dữ liệu kinh doanh cơ bản
+Để hệ thống BI hoạt động, dữ liệu trong doanh nghiệp không được lưu thành một bảng tính Excel khổng lồ (Flat file), mà được tổ chức thành các tập hợp bảng (Tables) chuyên biệt, bao gồm:
+1.  **Dữ liệu Khách hàng (Customer Data):** Quản lý hồ sơ định danh, thông tin nhân khẩu học (Tên, SDT, Địa chỉ, Ngày sinh, Hạng thẻ).
+2.  **Dữ liệu Sản phẩm (Product/Item Data):** Danh mục mặt hàng kinh doanh (Mã SKU, Tên sản phẩm, Danh mục, Nhóm ngành hàng, Giá vốn).
+3.  **Dữ liệu Giao dịch (Transaction/Sales Data):** Ghi nhận các sự kiện phát sinh (Mã hóa đơn, Thời gian mua, Số lượng, Thành tiền). Đây là bảng chứa các con số biến động liên tục nhất.
+4.  **Dữ liệu Nhân sự/Kênh (Employee/Channel Data):** Thông tin người bán hàng hoặc kênh bán hàng phục vụ giao dịch (Mã nhân viên sale, Chi nhánh, Khu vực).
+
+### 2.2. Mối liên hệ giữa các bảng (Table Relationships)
+Trong một kho dữ liệu (Data Warehouse) hoặc mô hình dữ liệu của BI (như Data Model trong Power BI), các bảng không đứng độc lập mà liên kết với nhau bằng các "Khóa" (Keys):
+- **Khóa chính (Primary Key):** Là cột chứa mã định danh duy nhất không trùng lặp trong một bảng (Ví dụ: `Mã Khách Hàng` trong bảng Khách hàng).
+- **Khóa ngoại (Foreign Key):** Là cột nằm ở bảng khác, trỏ về Khóa chính để xác lập mối quan hệ (Ví dụ: Cột `Mã Khách Hàng` nằm trong bảng Giao Dịch, giúp biết hóa đơn này do ai mua).
+
+Các mô hình kết nối phổ biến nhất trong BI:
+- **Mô hình Hình Sao (Star Schema):** Đặt bảng Giao Dịch (Fact Table) ở vị trí trung tâm, và các bảng Danh mục (Khách hàng, Sản phẩm, Thời gian) ở xung quanh như các cánh sao. Đây là mô hình tối ưu nhất cho hiệu suất xử lý của các hệ thống BI hiện đại.
+
+---
+
+## 3. Lưu ý
+
+<div style="background: linear-gradient(to right, #fee2e2, #fecaca); border: 2px solid #ef4444; border-radius: 8px; padding: 20px; margin: 20px 0; box-shadow: 0 4px 6px rgba(0,0,0,0.05); position: relative; overflow: hidden;">
+  <div style="position: absolute; right: -20px; top: -20px; font-size: 100px; opacity: 0.1;">❌</div>
+  <h4 style="color: #991b1b; margin-top: 0; font-size: 1.1em;">Khi lưu trữ dữ liệu kinh doanh, sai lầm phổ biến nhất của người không có nền tảng phân tích là thiết kế bảng tính kiểu "Tất cả trong một" (Flat Table):</h4>
+  <p style="color: #7f1d1d; margin-bottom: 0; line-height: 1.6;">Gom chung mọi cột từ Tên khách, Số điện thoại, Địa chỉ, Tên Sản phẩm, Giá bán, Ngày mua... vào cùng một bảng Excel duy nhất. Cách lưu trữ này dẫn đến hiện tượng <strong>Dư thừa dữ liệu (Data Redundancy)</strong>. Mỗi lần ông Nguyễn Văn A mua hàng, toàn bộ thông tin địa chỉ nhà, số điện thoại của ông lại bị gõ lại một lần. Khi ông A đổi số điện thoại, nhân viên phải dò tìm và sửa hàng chục dòng, gây ra sai lệch nghiêm trọng nếu sót dòng.</p>
+</div>
+
+<div style="background: linear-gradient(to right, #dcfce7, #bbf7d0); border: 2px solid #22c55e; border-radius: 8px; padding: 20px; margin: 20px 0; box-shadow: 0 4px 6px rgba(0,0,0,0.05); position: relative; overflow: hidden;">
+  <div style="position: absolute; right: -20px; top: -20px; font-size: 100px; opacity: 0.1;">✅</div>
+  <h4 style="color: #166534; margin-top: 0; font-size: 1.1em;">Để hệ thống báo cáo BI mượt mà và chính xác, doanh nghiệp bắt buộc phải chuẩn hóa dữ liệu:</h4>
+  <p style="color: #14532d; margin-bottom: 0; line-height: 1.6;">Áp dụng cấu trúc <strong>Cơ sở dữ liệu quan hệ (Relational Database)</strong>. Bảng Hóa Đơn chỉ lưu Mã Khách Hàng và Mã Sản Phẩm cùng số lượng mua. Khi cần hiển thị Tên Khách Hàng hay Tên Sản Phẩm trên Dashboard, hệ thống BI sẽ tự động đối chiếu thông qua mối liên kết (Relationship) Khóa chính - Khóa ngoại, giúp tiết kiệm dung lượng lưu trữ và đảm bảo tính nhất quán tuyệt đối (Single Source of Truth).</p>
+</div>
+
+---
+
+## 4. Tổng kết
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 15px; margin: 20px 0;">
+  <div style="background-color: #f8fafc; padding: 18px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-left: 5px solid #64748b;">
+    <h4 style="margin-top: 0; color: #334155; font-size: 1em;">Customer & Product Data</h4>
+    <p style="margin: 0; color: #475569; font-size: 0.88em; line-height: 1.5;">Chứa thuộc tính, danh tính và đặc điểm. Ít biến động, thường là bảng Danh mục.</p>
+  </div>
+  <div style="background-color: #f8fafc; padding: 18px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-left: 5px solid #2563eb;">
+    <h4 style="margin-top: 0; color: #1e40af; font-size: 1em;">Transaction Data</h4>
+    <p style="margin: 0; color: #475569; font-size: 0.88em; line-height: 1.5;">Ghi nhận sự kiện giao dịch. Khối lượng lớn, phát sinh liên tục theo thời gian.</p>
+  </div>
+  <div style="background-color: #f8fafc; padding: 18px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-left: 5px solid #f59e0b;">
+    <h4 style="margin-top: 0; color: #b45309; font-size: 1em;">Khóa chính & Khóa ngoại</h4>
+    <p style="margin: 0; color: #475569; font-size: 0.88em; line-height: 1.5;">Cơ chế móc nối các bảng dữ liệu chuyên biệt lại với nhau một cách chính xác.</p>
+  </div>
+</div>
+
+---
+
+## 5. Tài liệu tham khảo
+- Kimball, R., & Ross, M. (2013). *The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling*. Wiley.
+- Ferrari, A., & Russo, M. (2017). *Analyzing Data with Power BI and Power Pivot for Excel*. Microsoft Press.
+"""
+with open(os.path.join(s04_dir, 'BI301_S04_L01_Reading.md'), 'w', encoding='utf-8') as f: f.write(s04_l01)
+
+s04_l02 = """# Lesson 2: Dimension, Measure và Grain
+
+<div style="background: linear-gradient(135deg, #eff6ff, #dbeafe); border-left: 5px solid #2563eb; padding: 18px 22px; border-radius: 8px; margin: 20px 0; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
+  <h4 style="color: #1e40af; margin-top: 0; margin-bottom: 8px; font-size: 1.1em;">🎯 MỤC TIÊU BÀI HỌC</h4>
+  <ul style="margin: 0; padding-left: 20px; color: #1e3a8a; line-height: 1.7; font-size: 0.95em;">
+    <li><strong>Hiểu (Bloom Level 2):</strong> Phân định rạch ròi khái niệm Dimension (Chiều phân tích) và Measure (Đại lượng đo lường) trong kiến trúc dữ liệu BI.</li>
+    <li><strong>Phân tích (Bloom Level 4):</strong> Đánh giá mức độ chi tiết của dữ liệu thông qua khái niệm Grain (Hạt dữ liệu) để tránh các lỗi tính toán gộp (Aggregation errors).</li>
+  </ul>
+</div>
+
+---
+
+## 1. Case Study Thực Tiễn: Khi dữ liệu doanh thu bị nhân đôi vô cớ
+
+Tại một công ty thương mại điện tử, Giám đốc kinh doanh kéo biểu đồ báo cáo "Tổng doanh thu theo Tỉnh thành" và phát hiện doanh thu của khu vực miền Nam cao gấp 3 lần so với thực tế ghi nhận trên sổ cái kế toán. 
+
+Đội phân tích dữ liệu hoảng hốt kiểm tra và phát hiện nguyên nhân gốc rễ: Họ đã join (kết nối) Bảng Giao Dịch với một Bảng Khuyến Mãi sai **Hạt dữ liệu (Grain)**. 
+- Một hóa đơn (`Mã HD_01`) có tổng giá trị 1 triệu đồng.
+- Tuy nhiên, trong Bảng Khuyến Mãi, hóa đơn này được áp dụng 3 loại mã giảm giá khác nhau (Freeship, Giảm 10%, Quà tặng kèm), tạo ra 3 dòng dữ liệu.
+- Khi kết xuất biểu đồ, hệ thống BI không hiểu cấu trúc Grain, nó tự động nhân bản 1 triệu đồng của `Mã HD_01` lên thành 3 dòng, cộng gộp thành 3 triệu đồng. 
+
+Sai lầm nghiêm trọng này nhắc nhở mọi nhà phân tích: Trước khi kéo bất kỳ Measure (Đại lượng) nào vào biểu đồ, phải hiểu rõ Grain (Hạt) của dữ liệu đang đại diện cho điều gì.
+
+---
+
+## 2. Dimension, Measure và Grain trong Mô hình Dữ liệu
+
+Để công cụ BI hiểu và vẽ được biểu đồ, mọi cột trong cơ sở dữ liệu phải được phân loại thành Dimension hoặc Measure.
+
+### 2.1. Dimension (Chiều phân tích dữ liệu)
+- **Bản chất:** Là các khía cạnh, góc nhìn, thuộc tính phân loại dùng để "cắt" (slice), "lọc" (filter), hoặc "nhóm" (group by) các con số đo lường. Chúng thường là văn bản (Text), ngày tháng (Date) hoặc dữ liệu định tính.
+- **Vai trò:** Trả lời cho các câu hỏi *Ai, Ở đâu, Khi nào, Cái gì*.
+- **Ví dụ tiêu biểu:** 
+  - Chiều thời gian (Năm, Quý, Tháng, Ngày).
+  - Chiều địa lý (Quốc gia, Vùng miền, Tỉnh thành).
+  - Chiều sản phẩm (Danh mục hàng, Màu sắc, Thương hiệu).
+  - Chiều khách hàng (Nhóm tuổi, Giới tính, Hạng thành viên).
+
+### 2.2. Measure (Đại lượng đo lường / Fact)
+- **Bản chất:** Là các con số định lượng có thể thực hiện phép tính toán học (Cộng, Trừ, Nhân, Chia, Trung bình). 
+- **Vai trò:** Trả lời cho câu hỏi *Bao nhiêu (How much/How many)*.
+- **Ví dụ tiêu biểu:** Doanh thu (Revenue), Số lượng bán (Quantity Sold), Chi phí quảng cáo (Ad Spend), Số lượt nhấp chuột (Clicks).
+
+*Mối quan hệ:* Một biểu đồ luôn là sự kết hợp giữa ít nhất một Measure được "nhóm" theo một hoặc nhiều Dimension (Ví dụ: Biểu đồ cột thể hiện `Measure: Doanh thu` cắt theo `Dimension: Tháng`).
+
+### 2.3. Grain (Hạt dữ liệu / Mức độ chi tiết)
+- **Bản chất:** Grain định nghĩa **ý nghĩa của một dòng duy nhất (a single row)** trong bảng dữ liệu đại diện cho điều gì. Grain càng nhỏ, dữ liệu càng chi tiết.
+- **Ví dụ các cấp độ Grain từ thô đến tinh:**
+  - *Cấp cao (Thô):* Mỗi dòng là tổng doanh thu của 1 Cửa hàng trong 1 Tháng.
+  - *Cấp trung:* Mỗi dòng là 1 Hóa đơn mua hàng.
+  - *Cấp thấp (Tinh):* Mỗi dòng là 1 Sản phẩm cụ thể (Line item) nằm trong 1 Hóa đơn cụ thể.
+
+---
+
+## 3. Lưu ý
+
+<div style="background: linear-gradient(to right, #fee2e2, #fecaca); border: 2px solid #ef4444; border-radius: 8px; padding: 20px; margin: 20px 0; box-shadow: 0 4px 6px rgba(0,0,0,0.05); position: relative; overflow: hidden;">
+  <div style="position: absolute; right: -20px; top: -20px; font-size: 100px; opacity: 0.1;">❌</div>
+  <h4 style="color: #991b1b; margin-top: 0; font-size: 1.1em;">Khi xây dựng Dashboard, lỗi sai logic kinh điển là thực hiện phép tính (Measure) trên một tập dữ liệu không đồng nhất về Grain:</h4>
+  <p style="color: #7f1d1d; margin-bottom: 0; line-height: 1.6;">Kết nối dữ liệu Target Doanh Thu (có Grain là: <em>1 dòng = 1 Cửa hàng / 1 Tháng</em>) với Dữ liệu Bán Hàng thực tế (có Grain là: <em>1 dòng = 1 Giao dịch mua hàng</em>) bằng quan hệ 1-Nhiều thông thường. Khi hiển thị biểu đồ theo từng Ngày, Target của cả tháng sẽ bị lặp lại hoặc tính sai lệch, dẫn đến việc đánh giá năng lực hoàn thành KPI bị sai hoàn toàn.</p>
+</div>
+
+<div style="background: linear-gradient(to right, #dcfce7, #bbf7d0); border: 2px solid #22c55e; border-radius: 8px; padding: 20px; margin: 20px 0; box-shadow: 0 4px 6px rgba(0,0,0,0.05); position: relative; overflow: hidden;">
+  <div style="position: absolute; right: -20px; top: -20px; font-size: 100px; opacity: 0.1;">✅</div>
+  <h4 style="color: #166534; margin-top: 0; font-size: 1.1em;">Giải pháp kiến trúc: Nắm vững nguyên lý cấp độ hạt (Granularity):</h4>
+  <p style="color: #14532d; margin-bottom: 0; line-height: 1.6;">Trước khi thực hiện các phép cộng gộp (Aggregation), phải luôn trả lời câu hỏi: <strong>\"Một dòng trong bảng này đang đại diện cho một hóa đơn hay một dòng sản phẩm trong hóa đơn?\"</strong>. Nếu muốn kết hợp dữ liệu Target Tháng và Doanh thu Ngày, chuyên gia BI phải sử dụng các hàm cấp phát (Allocation) để chia nhỏ Target Tháng thành Target Ngày, hoặc Roll-up (cuộn) doanh thu ngày thành tháng để hai bảng đồng nhất về cấp độ Grain.</p>
+</div>
+
+---
+
+## 4. Tổng kết
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0;">
+  <div style="background-color: #f8fafc; padding: 15px; border-radius: 8px; border-left: 5px solid #64748b; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+    <strong style="color: #334155;">Dimension</strong>
+    <p style="font-size: 13px; margin: 5px 0 0 0; color: #475569;">Thuộc tính dùng để chia cắt, phân loại và lọc dữ liệu. Là trục X, Y trên biểu đồ.</p>
+  </div>
+  <div style="background-color: #f8fafc; padding: 15px; border-radius: 8px; border-left: 5px solid #2563eb; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+    <strong style="color: #1d4ed8;">Measure</strong>
+    <p style="font-size: 13px; margin: 5px 0 0 0; color: #475569;">Số liệu định lượng dùng để tính toán tổng, trung bình. Là độ cao của cột trên biểu đồ.</p>
+  </div>
+  <div style="background-color: #f8fafc; padding: 15px; border-radius: 8px; border-left: 5px solid #10b981; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+    <strong style="color: #047857;">Grain</strong>
+    <p style="font-size: 13px; margin: 5px 0 0 0; color: #475569;">Độ phân giải chi tiết của 1 dòng dữ liệu. Quyết định giới hạn khả năng Drill-down.</p>
+  </div>
+</div>
+
+---
+
+## 5. Tài liệu tham khảo
+- Kimball, R., & Ross, M. (2013). *The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling*. Wiley.
+- Ferrari, A., & Russo, M. (2017). *Analyzing Data with Power BI and Power Pivot for Excel*. Microsoft Press.
+"""
+with open(os.path.join(s04_dir, 'BI301_S04_L02_Reading.md'), 'w', encoding='utf-8') as f: f.write(s04_l02)
+
+s04_l03 = """# Lesson 3: Chất lượng dữ liệu
+
+<div style="background: linear-gradient(135deg, #eff6ff, #dbeafe); border-left: 5px solid #2563eb; padding: 18px 22px; border-radius: 8px; margin: 20px 0; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
+  <h4 style="color: #1e40af; margin-top: 0; margin-bottom: 8px; font-size: 1.1em;">🎯 MỤC TIÊU BÀI HỌC</h4>
+  <ul style="margin: 0; padding-left: 20px; color: #1e3a8a; line-height: 1.7; font-size: 0.95em;">
+    <li><strong>Hiểu (Bloom Level 2):</strong> Nhận diện các vấn đề cốt lõi gây suy giảm chất lượng dữ liệu (Missing, Duplicate, Invalid, Inconsistent, Outlier).</li>
+    <li><strong>Vận dụng (Bloom Level 3):</strong> Ứng dụng Business Rule và xây dựng Checklist kiểm tra chất lượng dữ liệu trước khi phân tích.</li>
+  </ul>
+</div>
+
+---
+
+## 1. Case Study Thực Tiễn: Thảm họa phóng tàu vũ trụ Mars Climate Orbiter
+
+Vào năm 1999, NASA mất hoàn toàn liên lạc với tàu vũ trụ Mars Climate Orbiter trị giá 125 triệu USD ngay khi nó vừa tiến vào quỹ đạo sao Hỏa. Tàu vũ trụ đã bay quá thấp và bốc cháy trong khí quyển.
+
+Một cuộc điều tra lớn được tiến hành. Nguyên nhân không đến từ lỗi thiết kế cơ khí hay động cơ, mà xuất phát từ một lỗi **Chất lượng dữ liệu (Data Quality)** cực kỳ cơ bản giữa hai nhóm kỹ sư làm việc trên hệ thống phần mềm:
+- Nhóm chế tạo tại Lockheed Martin lập trình phần mềm để tính toán lực đẩy động cơ bằng **đơn vị hệ Anh (Pounds-seconds)**.
+- Trong khi đó, phần mềm dẫn đường điều hướng của NASA lại được cấu hình để tiếp nhận dữ liệu đầu vào bằng **đơn vị hệ mét chuẩn quốc tế (Newton-seconds)**.
+- Hệ thống máy tính (giống như các Dashboard BI) tiếp nhận con số một cách mù quáng, thực hiện phép tính cộng dồn mà không có bất kỳ bộ lọc kiểm tra tính nhất quán (Inconsistent data check) nào.
+
+Sự bất đồng nhất về quy ước định dạng dữ liệu đã tạo ra chuỗi sai số tích lũy khổng lồ, khiến toàn bộ chiến lược thám hiểm sụp đổ hoàn toàn. Bài học xương máu: **Garbage In, Garbage Out (Rác đầu vào, Rác đầu ra)**.
+
+---
+
+## 2. Các vấn đề Chất lượng dữ liệu (Data Quality) và Business Rule
+
+Hệ thống Business Intelligence chỉ mạnh mẽ khi dữ liệu nạp vào nó có độ tin cậy cao. Nếu người dùng kinh doanh phát hiện ra một chỉ số sai trên Dashboard, họ sẽ mất niềm tin vĩnh viễn vào hệ thống. Các vấn đề rác dữ liệu phổ biến nhất bao gồm:
+
+### 2.1. 5 Loại lỗi dữ liệu kinh điển
+1.  **Dữ liệu thiếu hụt (Missing Data/Null):** Các trường thông tin quan trọng bị bỏ trống. 
+    *   *Ví dụ:* Khách hàng đăng ký nhưng không nhập Ngày sinh, khiến hệ thống không thể phân tích doanh thu theo nhóm độ tuổi.
+2.  **Dữ liệu trùng lặp (Duplicate Data):** Một thực thể xuất hiện nhiều lần một cách vô lý.
+    *   *Ví dụ:* Một hóa đơn bị máy POS ghi nhận 2 lần do mạng lag, khiến doanh thu báo cáo bị nhân đôi.
+3.  **Dữ liệu không hợp lệ (Invalid Data):** Dữ liệu vi phạm các quy tắc logic tự nhiên hoặc kiểu dữ liệu.
+    *   *Ví dụ:* Tuổi của khách hàng là "-5" hoặc "150"; Cột định dạng Ngày tháng chứa chữ "Chưa cập nhật".
+4.  **Dữ liệu thiếu nhất quán (Inconsistent Data):** Cùng một thông tin nhưng được ghi nhận bằng nhiều cách khác nhau.
+    *   *Ví dụ:* Tỉnh thành được ghi là "Hà Nội", "HN", "Ha Noi", "Thủ đô Hà Nội". Khi phân tích, hệ thống sẽ hiểu đây là 4 tỉnh khác nhau.
+5.  **Dữ liệu ngoại lai (Outliers):** Những giá trị cực đoan, khác biệt bất thường so với phần còn lại của tập dữ liệu, có khả năng làm sai lệch điểm trung bình.
+    *   *Ví dụ:* Một đơn hàng bị nhân viên gõ nhầm số lượng từ 10 thành 1.000.000.
+
+### 2.2. Kiểm soát chất lượng thông qua Business Rule và Data Quality Checklist
+Để dọn dẹp rác, chuyên gia BI phải thiết lập các **Business Rule (Quy tắc nghiệp vụ)** và tự động hóa kiểm tra.
+- **Quy tắc tính đầy đủ (Completeness):** Cột "Mã Sản Phẩm" và "Thành Tiền" bắt buộc phải có giá trị (Not Null).
+- **Quy tắc tính duy nhất (Uniqueness):** Mã hóa đơn (Invoice_ID) không được phép trùng lặp trong cơ sở dữ liệu.
+- **Quy tắc tính hợp lệ (Validity):** Giá bán sản phẩm (Price) phải luôn > 0.
+- **Quy tắc chuẩn hóa (Standardization):** Định dạng text tên tỉnh thành phải được tự động map về một bảng chuẩn (Dictionary table) trước khi hiển thị.
+
+---
+
+## 3. Lưu ý
+
+<div style="background: linear-gradient(to right, #fee2e2, #fecaca); border: 2px solid #ef4444; border-radius: 8px; padding: 20px; margin: 20px 0; box-shadow: 0 4px 6px rgba(0,0,0,0.05); position: relative; overflow: hidden;">
+  <div style="position: absolute; right: -20px; top: -20px; font-size: 100px; opacity: 0.1;">❌</div>
+  <h4 style="color: #991b1b; margin-top: 0; font-size: 1.1em;">Khi đối mặt với dữ liệu bẩn, sai lầm lớn nhất của người phân tích là tự ý sửa đổi hoặc xóa bỏ dữ liệu mà không có cơ sở:</h4>
+  <p style="color: #7f1d1d; margin-bottom: 0; line-height: 1.6;">Gặp trường hợp Outlier (Giá trị ngoại lai cực lớn), nhà phân tích lập tức xóa bỏ (Delete) dòng dữ liệu đó cho "đẹp biểu đồ". Hành động này phá vỡ tính toàn vẹn của dữ liệu gốc. Đôi khi Outlier không phải là lỗi gõ nhầm, mà chính là một giao dịch B2B đột biến, hoặc một lỗ hổng gian lận tài chính (Fraud) cần được điều tra.</p>
+</div>
+
+<div style="background: linear-gradient(to right, #dcfce7, #bbf7d0); border: 2px solid #22c55e; border-radius: 8px; padding: 20px; margin: 20px 0; box-shadow: 0 4px 6px rgba(0,0,0,0.05); position: relative; overflow: hidden;">
+  <div style="position: absolute; right: -20px; top: -20px; font-size: 100px; opacity: 0.1;">✅</div>
+  <h4 style="color: #166534; margin-top: 0; font-size: 1.1em;">Phương pháp tiếp cận Data Quality chuẩn mực:</h4>
+  <p style="color: #14532d; margin-bottom: 0; line-height: 1.6;"><strong>Luôn giữ nguyên vẹn dữ liệu gốc (Raw Data)</strong>. Thay vì xóa bỏ thủ công, hãy sử dụng các công cụ ETL (Extract, Transform, Load - ví dụ Power Query) để xây dựng luồng xử lý tự động. Phải trao đổi lại với người sở hữu hệ thống nhập liệu (Data Owner/Admin) để khắc phục lỗi từ gốc (Ví dụ: Thêm ràng buộc bắt buộc nhập số điện thoại 10 số trên màn hình phần mềm POS), thay vì âm thầm sửa phần ngọn mỗi tháng.</p>
+</div>
+
+---
+
+## 4. Tổng kết
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0;">
+  <div style="background-color: #f8fafc; padding: 15px; border-radius: 8px; border-left: 5px solid #ef4444; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+    <strong style="color: #b91c1c;">Missing & Duplicate</strong>
+    <p style="font-size: 13px; margin: 5px 0 0 0; color: #475569;">Thiếu dữ liệu phá vỡ khả năng phân khúc; Trùng lặp làm khuếch đại sai số doanh thu.</p>
+  </div>
+  <div style="background-color: #f8fafc; padding: 15px; border-radius: 8px; border-left: 5px solid #f59e0b; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+    <strong style="color: #b45309;">Invalid & Inconsistent</strong>
+    <p style="font-size: 13px; margin: 5px 0 0 0; color: #475569;">Dữ liệu vi phạm logic đời thực và thiếu tính đồng nhất về định dạng (Format).</p>
+  </div>
+  <div style="background-color: #f8fafc; padding: 15px; border-radius: 8px; border-left: 5px solid #10b981; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+    <strong style="color: #047857;">Business Rules</strong>
+    <p style="font-size: 13px; margin: 5px 0 0 0; color: #475569;">Bộ

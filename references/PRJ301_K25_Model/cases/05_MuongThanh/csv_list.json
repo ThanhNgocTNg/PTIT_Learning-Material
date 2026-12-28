@@ -1,0 +1,10 @@
+[
+  "ancillary_charges.csv",
+  "bookings.csv",
+  "competitor_rates_daily.csv",
+  "guest_reviews.csv",
+  "guests.csv",
+  "hotels.csv",
+  "room_inventory_daily.csv",
+  "room_types.csv"
+]

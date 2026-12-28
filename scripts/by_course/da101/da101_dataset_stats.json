@@ -1,0 +1,429 @@
+{
+  "01": {
+    "folder": "Session 01 - Tổng quan về phân tích dữ liệu",
+    "primary_csv": "highlands_store_orders_sample.csv",
+    "master_csv": "highlands_store_master.csv",
+    "bt2_csv": "coolmate_d2c_orders_survey.csv",
+    "bt3_csv": "winmart_fresh_batch_logs.csv",
+    "primary_meta": {
+      "total_rows": 480,
+      "unique_orders": 480,
+      "total_qty": 803,
+      "total_rev_vnd": 40009000,
+      "note": "480 dòng giao dịch sạch (0 trùng lặp, 0 ô trống) tại 6 cửa hàng Highlands Coffee Hà Nội trong tháng 03/2025."
+    },
+    "master_rows": 30,
+    "bt2_meta": {
+      "total_rows": 400,
+      "duplicate_rows": 0,
+      "unique_records": 400,
+      "valid_completed_orders": 332,
+      "valid_net_revenue_vnd": 285360000
+    },
+    "bt3_meta": {
+      "total_rows": 380,
+      "duplicate_rows": 0,
+      "unique_records": 380,
+      "valid_completed_orders": 320,
+      "valid_net_revenue_vnd": 314280000
+    }
+  },
+  "02": {
+    "folder": "Session 02 - Tổ chức và làm sạch dữ liệu",
+    "primary_csv": "coolmate_raw_orders_basic.csv",
+    "master_csv": "coolmate_product_price_list.csv",
+    "bt2_csv": "phuclong_pos_raw_logs.csv",
+    "bt3_csv": "pharmacity_inventory_raw_check.csv",
+    "primary_meta": {
+      "total_rows": 450,
+      "duplicate_rows": 15,
+      "unique_orders": 435,
+      "abnormal_qty_rows": 6,
+      "missing_zero_price_rows": 5,
+      "empty_city_rows": 5,
+      "empty_status_rows": 3,
+      "valid_orders_for_revenue": 429,
+      "clean_valid_revenue_vnd": 246721000,
+      "note": "450 dòng thô (gồm 15 dòng trùng Order_ID -> 435 đơn duy nhất; 6 dòng Quantity lỗi/ngoại lai; 5 dòng đơn giá thiếu số 0; 5 ô trống City; 3 ô trống Order_Status)."
+    },
+    "master_rows": 30,
+    "bt2_meta": {
+      "total_rows": 400,
+      "duplicate_rows": 16,
+      "unique_records": 384,
+      "valid_completed_orders": 303,
+      "valid_net_revenue_vnd": 304230000
+    },
+    "bt3_meta": {
+      "total_rows": 380,
+      "duplicate_rows": 16,
+      "unique_records": 364,
+      "valid_completed_orders": 295,
+      "valid_net_revenue_vnd": 262740000
+    }
+  },
+  "03": {
+    "folder": "Session 03 - Thực hành thu thập và làm sạch dữ liệu cơ bản",
+    "primary_csv": "coolmate_multichannel_orders_dirty.csv",
+    "master_csv": "coolmate_province_channel_dict.csv",
+    "bt2_csv": "canifa_omnichannel_dirty_sales.csv",
+    "bt3_csv": "yody_loyalty_members_dirty.csv",
+    "primary_meta": {
+      "total_rows": 520,
+      "duplicate_rows": 20,
+      "unique_orders": 500,
+      "invalid_blank_cells": 10,
+      "bad_qty_rows": 8,
+      "neg_ship_rows": 5,
+      "logic_conflict_rows": 6,
+      "note": "520 dòng thô (gồm 20 dòng trùng Order_ID -> 500 đơn duy nhất; 10 ô rỗng bất hợp lệ; 4 dòng Quantity <= 0; 2 dòng Quantity >= 100; 5 dòng Shipping_Fee_VND < 0; 6 dòng mâu thuẫn Order_Status = Hoàn thành nhưng có Return_Reason)."
+    },
+    "master_rows": 30,
+    "bt2_meta": {
+      "total_rows": 400,
+      "duplicate_rows": 16,
+      "unique_records": 384,
+      "valid_completed_orders": 324,
+      "valid_net_revenue_vnd": 310560000
+    },
+    "bt3_meta": {
+      "total_rows": 380,
+      "duplicate_rows": 16,
+      "unique_records": 364,
+      "valid_completed_orders": 302,
+      "valid_net_revenue_vnd": 279180000
+    }
+  },
+  "04": {
+    "folder": "Session 04 - Làm sạch dữ liệu nâng cao",
+    "primary_csv": "bitis_hunter_raw_transactions.csv",
+    "master_csv": "bitis_hunter_sku_catalog.csv",
+    "bt2_csv": "juno_warehouse_dispatch_raw.csv",
+    "bt3_csv": "routine_campaign_invoices_raw.csv",
+    "primary_meta": {
+      "total_rows": 420,
+      "unique_orders": 420,
+      "total_pairs": 570,
+      "total_discount_vnd": 20500000,
+      "total_net_revenue_vnd": 683347000,
+      "note": "420 giao dịch Quý 1/2025 trộn 3 định dạng ngày (YYYY-MM-DD, DD/MM/YYYY, MM-DD-YYYY), cột gộp SKU-Màu-Size, tên khách hàng dư khoảng trắng và chuỗi tiền tệ chứa 'đ'/'VND'."
+    },
+    "master_rows": 30,
+    "bt2_meta": {
+      "total_rows": 400,
+      "duplicate_rows": 16,
+      "unique_records": 384,
+      "valid_completed_orders": 323,
+      "valid_net_revenue_vnd": 301470000
+    },
+    "bt3_meta": {
+      "total_rows": 380,
+      "duplicate_rows": 16,
+      "unique_records": 364,
+      "valid_completed_orders": 311,
+      "valid_net_revenue_vnd": 274690000
+    }
+  },
+  "05": {
+    "folder": "Session 05 - Thực hành thu thập và làm sạch dữ liệu",
+    "primary_csv": "bitis_hunter_q1_dirty_export.csv",
+    "master_csv": "bitis_hunter_channel_sla_ref.csv",
+    "bt2_csv": "shopee_fashion_reconciliation_raw.csv",
+    "bt3_csv": "tiki_express_shipment_raw.csv",
+    "primary_meta": {
+      "total_rows": 540,
+      "duplicate_rows": 20,
+      "unique_orders": 520,
+      "invalid_qty_rows": 12,
+      "valid_completed_orders": 421,
+      "valid_net_revenue_vnd": 790277000,
+      "note": "540 dòng thô (gồm 20 dòng trùng Order_ID -> 520 đơn duy nhất; 12 dòng Quantity lỗi [-1, -2, 0, rỗng] cần gắn cờ Valid_Flag)."
+    },
+    "master_rows": 30,
+    "bt2_meta": {
+      "total_rows": 400,
+      "duplicate_rows": 16,
+      "unique_records": 384,
+      "valid_completed_orders": 318,
+      "valid_net_revenue_vnd": 291940000
+    },
+    "bt3_meta": {
+      "total_rows": 380,
+      "duplicate_rows": 16,
+      "unique_records": 364,
+      "valid_completed_orders": 304,
+      "valid_net_revenue_vnd": 270320000
+    }
+  },
+  "06": {
+    "folder": "Session 06 - Các chỉ số phân tích trong kinh doanh",
+    "primary_csv": "mwg_monthly_business_metrics.csv",
+    "master_csv": "mwg_category_kpi_benchmarks.csv",
+    "bt2_csv": "fptshop_regional_channel_kpis.csv",
+    "bt3_csv": "cellphones_digital_campaign_metrics.csv",
+    "primary_meta": {
+      "total_rows": 432,
+      "total_orders": 518852,
+      "total_revenue_vnd": 2497598094000,
+      "total_gross_profit_vnd": 442721481000,
+      "total_net_profit_vnd": 180736788000,
+      "note": "432 dòng dữ liệu sạch (6 tháng đầu năm 2025 x 3 khu vực x 4 ngành hàng x 6 cụm điểm bán MWG)."
+    },
+    "master_rows": 30,
+    "bt2_meta": {
+      "total_rows": 400,
+      "duplicate_rows": 0,
+      "unique_records": 400,
+      "valid_completed_orders": 320,
+      "valid_net_revenue_vnd": 290830000
+    },
+    "bt3_meta": {
+      "total_rows": 380,
+      "duplicate_rows": 0,
+      "unique_records": 380,
+      "valid_completed_orders": 301,
+      "valid_net_revenue_vnd": 278300000
+    }
+  },
+  "07": {
+    "folder": "Session 07 - Thực hành tính toán các chỉ số phân tích kinh doanh",
+    "primary_csv": "mwg_q2_orders_marketing_finance.csv",
+    "master_csv": "mwg_store_cluster_targets.csv",
+    "bt2_csv": "bachhoaxanh_fresh_dry_operations.csv",
+    "bt3_csv": "winmart_store_format_financials.csv",
+    "primary_meta": {
+      "total_rows": 540,
+      "total_completed_orders": 286832,
+      "total_gross_revenue_vnd": 2389826832000,
+      "total_net_revenue_vnd": 2282926362000,
+      "note": "540 bản ghi vận hành sạch Quý 2/2025 của MWG trên 3 kênh, 3 miền và các cụm cửa hàng."
+    },
+    "master_rows": 30,
+    "bt2_meta": {
+      "total_rows": 400,
+      "duplicate_rows": 0,
+      "unique_records": 400,
+      "valid_completed_orders": 311,
+      "valid_net_revenue_vnd": 288440000
+    },
+    "bt3_meta": {
+      "total_rows": 380,
+      "duplicate_rows": 0,
+      "unique_records": 380,
+      "valid_completed_orders": 316,
+      "valid_net_revenue_vnd": 287420000
+    }
+  },
+  "08": {
+    "folder": "Session 08 - Kiểm tra giữa môn",
+    "primary_csv": "longchau_midterm_raw_sales.csv",
+    "master_csv": "longchau_pharmacy_directory.csv",
+    "bt2_csv": "guardian_beauty_midterm_raw.csv",
+    "bt3_csv": "concung_mothercare_midterm_raw.csv",
+    "primary_meta": {
+      "total_rows": 525,
+      "duplicate_rows": 25,
+      "unique_orders": 500,
+      "invalid_qty_rows": 15,
+      "valid_completed_orders": 407,
+      "valid_revenue_vnd": 307230000,
+      "note": "525 dòng thô Quý 1/2025 của FPT Long Châu (gồm 25 dòng trùng Order_ID -> 500 đơn duy nhất; 15 dòng Quantity lỗi [-1, -2, 0, rỗng])."
+    },
+    "master_rows": 30,
+    "bt2_meta": {
+      "total_rows": 400,
+      "duplicate_rows": 16,
+      "unique_records": 384,
+      "valid_completed_orders": 315,
+      "valid_net_revenue_vnd": 278190000
+    },
+    "bt3_meta": {
+      "total_rows": 380,
+      "duplicate_rows": 16,
+      "unique_records": 364,
+      "valid_completed_orders": 295,
+      "valid_net_revenue_vnd": 277930000
+    }
+  },
+  "09": {
+    "folder": "Session 09 - Bảng tổng hợp (Pivot table)",
+    "primary_csv": "vinamilk_regional_sales_2025.csv",
+    "master_csv": "vinamilk_distributor_targets_2025.csv",
+    "bt2_csv": "th_truemilk_channel_quarterly.csv",
+    "bt3_csv": "masan_fmcg_regional_distribution.csv",
+    "primary_meta": {
+      "total_rows": 600,
+      "completed_rows": 570,
+      "cancelled_rows": 30,
+      "completed_revenue_mil": 405740.45,
+      "completed_gp_mil": 163862.04,
+      "note": "600 bản ghi doanh số năm 2025 của Vinamilk (gồm đúng 570 bản ghi 'Hoàn thành' và 30 bản ghi 'Đã hủy/Điều chỉnh' cần lọc qua Pivot Filter)."
+    },
+    "master_rows": 30,
+    "bt2_meta": {
+      "total_rows": 400,
+      "duplicate_rows": 0,
+      "unique_records": 400,
+      "valid_completed_orders": 328,
+      "valid_net_revenue_vnd": 307340000
+    },
+    "bt3_meta": {
+      "total_rows": 380,
+      "duplicate_rows": 0,
+      "unique_records": 380,
+      "valid_completed_orders": 316,
+      "valid_net_revenue_vnd": 287390000
+    }
+  },
+  "10": {
+    "folder": "Session 10 - Trực quan hoá dữ liệu",
+    "primary_csv": "sunhouse_shopee_campaign_2025.csv",
+    "master_csv": "sunhouse_campaign_roas_targets.csv",
+    "bt2_csv": "locknlock_multichannel_quarters.csv",
+    "bt3_csv": "kangaroo_seasonal_appliance_sales.csv",
+    "primary_meta": {
+      "total_rows": 480,
+      "total_orders": 134322,
+      "total_revenue_mil": 160648.5,
+      "total_ad_spend_mil": 24156.0,
+      "total_net_profit_mil": 25602.8,
+      "note": "480 bản ghi chiến dịch Sunhouse Mall trên Shopee xuyên suốt 12 tháng năm 2025."
+    },
+    "master_rows": 30,
+    "bt2_meta": {
+      "total_rows": 400,
+      "duplicate_rows": 0,
+      "unique_records": 400,
+      "valid_completed_orders": 325,
+      "valid_net_revenue_vnd": 271720000
+    },
+    "bt3_meta": {
+      "total_rows": 380,
+      "duplicate_rows": 0,
+      "unique_records": 380,
+      "valid_completed_orders": 307,
+      "valid_net_revenue_vnd": 274870000
+    }
+  },
+  "11": {
+    "folder": "Session 11 - Thực hành trực quan hoá dữ liệu",
+    "primary_csv": "sunhouse_shopee_full_year_2025.csv",
+    "master_csv": "sunhouse_sku_rating_reviews.csv",
+    "bt2_csv": "philips_home_omnichannel_monthly.csv",
+    "bt3_csv": "tefal_dealer_scorecard_2025.csv",
+    "primary_meta": {
+      "total_rows": 576,
+      "total_orders": 79279,
+      "total_revenue_mil": 112658.7,
+      "total_net_profit_mil": 21761.2,
+      "note": "576 bản ghi vận hành cả năm 2025 (12 tháng x 4 nhóm hàng x 3 nguồn traffic x 4 tuần/tháng) của Sunhouse Mall."
+    },
+    "master_rows": 30,
+    "bt2_meta": {
+      "total_rows": 400,
+      "duplicate_rows": 0,
+      "unique_records": 400,
+      "valid_completed_orders": 326,
+      "valid_net_revenue_vnd": 262780000
+    },
+    "bt3_meta": {
+      "total_rows": 380,
+      "duplicate_rows": 0,
+      "unique_records": 380,
+      "valid_completed_orders": 322,
+      "valid_net_revenue_vnd": 289470000
+    }
+  },
+  "12": {
+    "folder": "Session 12 - Kỹ năng kể chuyện với dữ liệu",
+    "primary_csv": "tch_loyalty_retention_2025.csv",
+    "master_csv": "tch_store_cluster_benchmarks.csv",
+    "bt2_csv": "phuclong_tea_launch_hourly.csv",
+    "bt3_csv": "katinat_delivery_app_retention.csv",
+    "primary_meta": {
+      "total_rows": 540,
+      "total_repeat_orders": 900431,
+      "total_revenue_mil": 69947.8,
+      "avg_wait_min": 4.9,
+      "note": "540 bản ghi sạch trong 6 tháng đầu năm 2025 (6 tháng x 10 cụm cửa hàng tại 3 thành phố x 3 khung giờ x 3 hạng thẻ hội viên The Coffee House)."
+    },
+    "master_rows": 30,
+    "bt2_meta": {
+      "total_rows": 400,
+      "duplicate_rows": 0,
+      "unique_records": 400,
+      "valid_completed_orders": 328,
+      "valid_net_revenue_vnd": 315840000
+    },
+    "bt3_meta": {
+      "total_rows": 380,
+      "duplicate_rows": 0,
+      "unique_records": 380,
+      "valid_completed_orders": 302,
+      "valid_net_revenue_vnd": 266490000
+    }
+  },
+  "13": {
+    "folder": "Session 13 - Thực hành giải quyết bài toán kinh doanh",
+    "primary_csv": "cellphones_omnichannel_raw_2025.csv",
+    "master_csv": "cellphones_warranty_margin_policy.csv",
+    "bt2_csv": "hoanghamobile_tradein_program.csv",
+    "bt3_csv": "didongviet_store_location_roi.csv",
+    "primary_meta": {
+      "total_rows": 624,
+      "duplicate_rows": 24,
+      "unique_orders": 600,
+      "invalid_qty_rows": 12,
+      "valid_completed_orders": 516,
+      "valid_revenue_vnd": 12143280000,
+      "note": "624 dòng giao dịch thô 6 tháng đầu năm 2025 của CellphoneS (gồm 24 dòng trùng Order_ID -> 600 đơn duy nhất; 12 dòng Quantity lỗi [-1, -2, 0, rỗng])."
+    },
+    "master_rows": 30,
+    "bt2_meta": {
+      "total_rows": 400,
+      "duplicate_rows": 16,
+      "unique_records": 384,
+      "valid_completed_orders": 312,
+      "valid_net_revenue_vnd": 285610000
+    },
+    "bt3_meta": {
+      "total_rows": 380,
+      "duplicate_rows": 16,
+      "unique_records": 364,
+      "valid_completed_orders": 292,
+      "valid_net_revenue_vnd": 260100000
+    }
+  },
+  "14": {
+    "folder": "Session 14 - Thuyết trình",
+    "primary_csv": "pnj_final_capstone_raw_2025.csv",
+    "master_csv": "pnj_collection_store_master.csv",
+    "bt2_csv": "doji_gold_gift_portfolio_2025.csv",
+    "bt3_csv": "baotinminhchau_generational_sales.csv",
+    "primary_meta": {
+      "total_rows": 750,
+      "duplicate_rows": 30,
+      "unique_orders": 720,
+      "invalid_qty_rows": 16,
+      "empty_qty_rows": 6,
+      "valid_completed_orders": 613,
+      "valid_net_revenue_vnd": 14452730000,
+      "note": "750 dòng giao dịch thô cả năm 2025 của PNJ (gồm 30 dòng trùng Order_ID -> 720 đơn duy nhất; 16 dòng Quantity lỗi gồm 5 dòng âm, 5 dòng bằng 0 và 6 ô rỗng)."
+    },
+    "master_rows": 30,
+    "bt2_meta": {
+      "total_rows": 400,
+      "duplicate_rows": 0,
+      "unique_records": 400,
+      "valid_completed_orders": 319,
+      "valid_net_revenue_vnd": 283180000
+    },
+    "bt3_meta": {
+      "total_rows": 380,
+      "duplicate_rows": 0,
+      "unique_records": 380,
+      "valid_completed_orders": 321,
+      "valid_net_revenue_vnd": 284730000
+    }
+  }
+}

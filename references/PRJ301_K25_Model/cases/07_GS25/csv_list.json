@@ -1,0 +1,14 @@
+[
+  "inventory_count_monthly.csv",
+  "members.csv",
+  "products.csv",
+  "promotions.csv",
+  "purchase_order_lines.csv",
+  "purchase_orders.csv",
+  "receipt_items.csv",
+  "receipts.csv",
+  "stock_weekly_top_sku.csv",
+  "stores.csv",
+  "suppliers.csv",
+  "waste_log.csv"
+]

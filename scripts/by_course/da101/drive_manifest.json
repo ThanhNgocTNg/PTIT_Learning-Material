@@ -1,0 +1,484 @@
+{
+  "drive_root_id": "1uxsq2l0MKB2W9tMEDktqI0yifoaMGCS-",
+  "drive_root_url": "https://drive.google.com/drive/folders/1uxsq2l0MKB2W9tMEDktqI0yifoaMGCS-",
+  "sessions": {
+    "Session 01 - Tổng quan về phân tích dữ liệu": {
+      "session_folder_id": "1A7BOkOrkOhKCY2MbqFTDB884UBkWrNc0",
+      "session_folder_url": "https://drive.google.com/drive/folders/1A7BOkOrkOhKCY2MbqFTDB884UBkWrNc0",
+      "datasets_folder_id": "1e-Jrx4PMPvPcqle06f3IO2EBRBq8fmtP",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1e-Jrx4PMPvPcqle06f3IO2EBRBq8fmtP",
+      "csvs": {
+        "coolmate_d2c_orders_survey.csv": {
+          "csv_id": "1ZLBtP4srNIS3hQ3CizKx92MGfGkcc_gB",
+          "csv_url": "https://drive.google.com/file/d/1ZLBtP4srNIS3hQ3CizKx92MGfGkcc_gB/view",
+          "sheet_id": "1l6Of6Rkdy4OFEtlIXGlib4-0orXdk2KEzsVaQBZxmIs",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1l6Of6Rkdy4OFEtlIXGlib4-0orXdk2KEzsVaQBZxmIs/edit"
+        },
+        "highlands_store_master.csv": {
+          "csv_id": "1G2LqF02OL7NtPAQMwNdSCRXe08hFGrgY",
+          "csv_url": "https://drive.google.com/file/d/1G2LqF02OL7NtPAQMwNdSCRXe08hFGrgY/view",
+          "sheet_id": "1rUoPIcIPFll_7WTjfR6iHEJ4ZrVnK4ynmRjdkzHeZM4",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1rUoPIcIPFll_7WTjfR6iHEJ4ZrVnK4ynmRjdkzHeZM4/edit"
+        },
+        "highlands_store_orders_sample.csv": {
+          "csv_id": "13dsFnUfmxx0geELW-jx5BmSDaDQZxido",
+          "csv_url": "https://drive.google.com/file/d/13dsFnUfmxx0geELW-jx5BmSDaDQZxido/view",
+          "sheet_id": "1weS9TBaKsqRBEKjBYqwOB9vWtPRD7tYoLlNBLhDXF8o",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1weS9TBaKsqRBEKjBYqwOB9vWtPRD7tYoLlNBLhDXF8o/edit"
+        },
+        "winmart_fresh_batch_logs.csv": {
+          "csv_id": "1QxibwqZhDEyr9n7bsUs4EQJBCqdZOHZm",
+          "csv_url": "https://drive.google.com/file/d/1QxibwqZhDEyr9n7bsUs4EQJBCqdZOHZm/view",
+          "sheet_id": "1dxyTcbYxBIHkB7ob2Gul46nwgG40vYgfnGIFKDAdXLc",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1dxyTcbYxBIHkB7ob2Gul46nwgG40vYgfnGIFKDAdXLc/edit"
+        }
+      },
+      "data_dictionary_id": "19E8jxSxI8gcNpPqsJfdgTcFbug4hOf1A",
+      "data_dictionary_url": "https://drive.google.com/file/d/19E8jxSxI8gcNpPqsJfdgTcFbug4hOf1A/view"
+    },
+    "Session 02 - Tổ chức và làm sạch dữ liệu": {
+      "session_folder_id": "1-L8630biZ52WVxpo-XPyOaEt9AFKMsmD",
+      "session_folder_url": "https://drive.google.com/drive/folders/1-L8630biZ52WVxpo-XPyOaEt9AFKMsmD",
+      "datasets_folder_id": "1r-elwpBD6dxgS1nY9extOMB3-5hJ3gHC",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1r-elwpBD6dxgS1nY9extOMB3-5hJ3gHC",
+      "csvs": {
+        "coolmate_product_price_list.csv": {
+          "csv_id": "1GAaLk8c9jF0qN8n5lc-udijuK5X7U_mN",
+          "csv_url": "https://drive.google.com/file/d/1GAaLk8c9jF0qN8n5lc-udijuK5X7U_mN/view",
+          "sheet_id": "18Ju2vyO-17dh41UpM9VjliPVei8ea0xsi1RTExn93U8",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/18Ju2vyO-17dh41UpM9VjliPVei8ea0xsi1RTExn93U8/edit"
+        },
+        "coolmate_raw_orders_basic.csv": {
+          "csv_id": "1z2c7piyHLGUq3hYiOZBb4-7MDfc-BtcJ",
+          "csv_url": "https://drive.google.com/file/d/1z2c7piyHLGUq3hYiOZBb4-7MDfc-BtcJ/view",
+          "sheet_id": "1LDbR6PD-s9ndArBhnUcKOIc-J6S-ChfGC_PML-za1pY",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1LDbR6PD-s9ndArBhnUcKOIc-J6S-ChfGC_PML-za1pY/edit"
+        },
+        "pharmacity_inventory_raw_check.csv": {
+          "csv_id": "1NsilOpXZt9YsMDunnj6DWa8P90BhA0Vp",
+          "csv_url": "https://drive.google.com/file/d/1NsilOpXZt9YsMDunnj6DWa8P90BhA0Vp/view",
+          "sheet_id": "1zuYYcJaznJRA6AHuyqUBi1x5Bq5oLtKsDHbcp2cRpfs",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1zuYYcJaznJRA6AHuyqUBi1x5Bq5oLtKsDHbcp2cRpfs/edit"
+        },
+        "phuclong_pos_raw_logs.csv": {
+          "csv_id": "1DMgXbXgK9UljEboB8MOmvezf0Amyt8Oz",
+          "csv_url": "https://drive.google.com/file/d/1DMgXbXgK9UljEboB8MOmvezf0Amyt8Oz/view",
+          "sheet_id": "1mVAOH5HBWPVxQX0YvflthW6ljsL1GffKLYTjal75_p8",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1mVAOH5HBWPVxQX0YvflthW6ljsL1GffKLYTjal75_p8/edit"
+        }
+      },
+      "data_dictionary_id": "19U6ieKK7AVhnxCRawzdMQbRBlc91KnaZ",
+      "data_dictionary_url": "https://drive.google.com/file/d/19U6ieKK7AVhnxCRawzdMQbRBlc91KnaZ/view"
+    },
+    "Session 03 - Thực hành thu thập và làm sạch dữ liệu cơ bản": {
+      "session_folder_id": "1Wu9nSpzwyPIT9n5xOO5xSMjI0vQLYrXA",
+      "session_folder_url": "https://drive.google.com/drive/folders/1Wu9nSpzwyPIT9n5xOO5xSMjI0vQLYrXA",
+      "datasets_folder_id": "1nQBy9FIPNUG2f-zCjCKbWfX4hNyTwleq",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1nQBy9FIPNUG2f-zCjCKbWfX4hNyTwleq",
+      "csvs": {
+        "canifa_omnichannel_dirty_sales.csv": {
+          "csv_id": "1G5qBAJmMIDz3dUwrSDXzeHTFsY9QXkf7",
+          "csv_url": "https://drive.google.com/file/d/1G5qBAJmMIDz3dUwrSDXzeHTFsY9QXkf7/view",
+          "sheet_id": "1iX6nWP-cXfAdgYEgbLBVPPrl6ALPsbi38370IqmiRyk",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1iX6nWP-cXfAdgYEgbLBVPPrl6ALPsbi38370IqmiRyk/edit"
+        },
+        "coolmate_multichannel_orders_dirty.csv": {
+          "csv_id": "1ZQ8pvoJlu-G0c-gSk-TV1cuk-wBT4lLC",
+          "csv_url": "https://drive.google.com/file/d/1ZQ8pvoJlu-G0c-gSk-TV1cuk-wBT4lLC/view",
+          "sheet_id": "1alglWkabeNDF2TPQ7fF-WSnQLZLWy6TnOeYHRUyZuXk",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1alglWkabeNDF2TPQ7fF-WSnQLZLWy6TnOeYHRUyZuXk/edit"
+        },
+        "coolmate_province_channel_dict.csv": {
+          "csv_id": "1KrHHSg1EdZbmQA9cx_-NtSlZtIATFzif",
+          "csv_url": "https://drive.google.com/file/d/1KrHHSg1EdZbmQA9cx_-NtSlZtIATFzif/view",
+          "sheet_id": "1fuKiKKlF1V6hb47ISlNWONwI3RP8yHoLnnd95U2hhvo",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1fuKiKKlF1V6hb47ISlNWONwI3RP8yHoLnnd95U2hhvo/edit"
+        },
+        "yody_loyalty_members_dirty.csv": {
+          "csv_id": "1Jk6E7pCi5QPHgs_2vKBeiKGu8RPbLQ15",
+          "csv_url": "https://drive.google.com/file/d/1Jk6E7pCi5QPHgs_2vKBeiKGu8RPbLQ15/view",
+          "sheet_id": "1Lqrmm1mQ8Kc1D0uQlQtFwsDaWQpe4XpFaPUcD3MnLwA",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1Lqrmm1mQ8Kc1D0uQlQtFwsDaWQpe4XpFaPUcD3MnLwA/edit"
+        }
+      },
+      "data_dictionary_id": "1j5nMxknVV-H7LiY8ce8IzX67R6zhyJt2",
+      "data_dictionary_url": "https://drive.google.com/file/d/1j5nMxknVV-H7LiY8ce8IzX67R6zhyJt2/view"
+    },
+    "Session 04 - Làm sạch dữ liệu nâng cao": {
+      "session_folder_id": "1tR-qMmP3ygol7fLB7zq3R3T0VQYzn9xw",
+      "session_folder_url": "https://drive.google.com/drive/folders/1tR-qMmP3ygol7fLB7zq3R3T0VQYzn9xw",
+      "datasets_folder_id": "1ASTsuHxFWI-o-SwB-NAGzo4juloMpaCp",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1ASTsuHxFWI-o-SwB-NAGzo4juloMpaCp",
+      "csvs": {
+        "bitis_hunter_raw_transactions.csv": {
+          "csv_id": "1uV_RYapGPMci4tonVvN3aI7Ff03T1inu",
+          "csv_url": "https://drive.google.com/file/d/1uV_RYapGPMci4tonVvN3aI7Ff03T1inu/view",
+          "sheet_id": "1-SazDFzkXUGrYoU3C_ZBlB-2-goiJNYyv1-JVs3B1l0",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1-SazDFzkXUGrYoU3C_ZBlB-2-goiJNYyv1-JVs3B1l0/edit"
+        },
+        "bitis_hunter_sku_catalog.csv": {
+          "csv_id": "1nEFfNnJozz13iQHJGGuzg819b3D29bX4",
+          "csv_url": "https://drive.google.com/file/d/1nEFfNnJozz13iQHJGGuzg819b3D29bX4/view",
+          "sheet_id": "1lKdFX2A4bpI-xeNix73D_RQ_KIrMIXuPGrB51pjdlZE",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1lKdFX2A4bpI-xeNix73D_RQ_KIrMIXuPGrB51pjdlZE/edit"
+        },
+        "juno_warehouse_dispatch_raw.csv": {
+          "csv_id": "1hOyk9OC_2aHFipGzML8VYME180DvbHMO",
+          "csv_url": "https://drive.google.com/file/d/1hOyk9OC_2aHFipGzML8VYME180DvbHMO/view",
+          "sheet_id": "1c60B06kzcSiGJYvkDXhLSWSo-bovDeoU0f3sb7syeMA",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1c60B06kzcSiGJYvkDXhLSWSo-bovDeoU0f3sb7syeMA/edit"
+        },
+        "routine_campaign_invoices_raw.csv": {
+          "csv_id": "1SmiiNJTvao5hnIOgHl92bdQ9_ZYMGIP9",
+          "csv_url": "https://drive.google.com/file/d/1SmiiNJTvao5hnIOgHl92bdQ9_ZYMGIP9/view",
+          "sheet_id": "1WafxHr5EVGofCG9iRJPHH9uICCkHHpExLqT20AIAv6c",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1WafxHr5EVGofCG9iRJPHH9uICCkHHpExLqT20AIAv6c/edit"
+        }
+      },
+      "data_dictionary_id": "1Uk7gS53JrGbxB9MC7nPX_1X7FEUqJjAg",
+      "data_dictionary_url": "https://drive.google.com/file/d/1Uk7gS53JrGbxB9MC7nPX_1X7FEUqJjAg/view"
+    },
+    "Session 05 - Thực hành thu thập và làm sạch dữ liệu": {
+      "session_folder_id": "1EUp2-mdHbEkO6Un8AF_QaLY79pwLqjkB",
+      "session_folder_url": "https://drive.google.com/drive/folders/1EUp2-mdHbEkO6Un8AF_QaLY79pwLqjkB",
+      "datasets_folder_id": "1sW4zxfsb-B3-DEg6Ei2Q-afsXLOzF1sj",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1sW4zxfsb-B3-DEg6Ei2Q-afsXLOzF1sj",
+      "csvs": {
+        "bitis_hunter_channel_sla_ref.csv": {
+          "csv_id": "1ustTOu0znnlf6rrycm05g6iL1rSZ9QHe",
+          "csv_url": "https://drive.google.com/file/d/1ustTOu0znnlf6rrycm05g6iL1rSZ9QHe/view",
+          "sheet_id": "1IMo91kcIJejS4pRrY8uxTLyp2tSnsUUCviXHtI1EMS0",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1IMo91kcIJejS4pRrY8uxTLyp2tSnsUUCviXHtI1EMS0/edit"
+        },
+        "bitis_hunter_q1_dirty_export.csv": {
+          "csv_id": "1yqiz1vJuB5qmA__-rQAAYMNjxFbLMs4Z",
+          "csv_url": "https://drive.google.com/file/d/1yqiz1vJuB5qmA__-rQAAYMNjxFbLMs4Z/view",
+          "sheet_id": "1GW2Cai1rFfo_pY2iGCHleBc8YiCQ-TW1SFjIOiBpNu8",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1GW2Cai1rFfo_pY2iGCHleBc8YiCQ-TW1SFjIOiBpNu8/edit"
+        },
+        "shopee_fashion_reconciliation_raw.csv": {
+          "csv_id": "1Pt-DYZTE4oFMh8CN3_HikKqotBeXmA9C",
+          "csv_url": "https://drive.google.com/file/d/1Pt-DYZTE4oFMh8CN3_HikKqotBeXmA9C/view",
+          "sheet_id": "1oWpw_ivBzmEDVcdEkSQsttEqG-D05uChzKVKnxlR1jk",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1oWpw_ivBzmEDVcdEkSQsttEqG-D05uChzKVKnxlR1jk/edit"
+        },
+        "tiki_express_shipment_raw.csv": {
+          "csv_id": "1VWmB0LNLtd4GYVp69p7pA3LZPVuUbpRl",
+          "csv_url": "https://drive.google.com/file/d/1VWmB0LNLtd4GYVp69p7pA3LZPVuUbpRl/view",
+          "sheet_id": "128fEox_6apnOeW_a0Nv94R8ivP0pTvHbneTwfkvt9HU",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/128fEox_6apnOeW_a0Nv94R8ivP0pTvHbneTwfkvt9HU/edit"
+        }
+      },
+      "data_dictionary_id": "1q6MFK1t-Sunxc0MQF0jfgMeUH5JLq5fE",
+      "data_dictionary_url": "https://drive.google.com/file/d/1q6MFK1t-Sunxc0MQF0jfgMeUH5JLq5fE/view"
+    },
+    "Session 06 - Các chỉ số phân tích trong kinh doanh": {
+      "session_folder_id": "1p3Adkzv5E80aApeXNmBywmXRHnn9s3e8",
+      "session_folder_url": "https://drive.google.com/drive/folders/1p3Adkzv5E80aApeXNmBywmXRHnn9s3e8",
+      "datasets_folder_id": "1myevUnELPqb0ggjNKXedxns2lFt2oZEt",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1myevUnELPqb0ggjNKXedxns2lFt2oZEt",
+      "csvs": {
+        "cellphones_digital_campaign_metrics.csv": {
+          "csv_id": "1U807JHULfprK6N61k3hEk22fd-CMjy0t",
+          "csv_url": "https://drive.google.com/file/d/1U807JHULfprK6N61k3hEk22fd-CMjy0t/view",
+          "sheet_id": "1oaH0OD1RRXpdOcAyBNsECc58Xy2EEoT26y4rpyBW5Zw",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1oaH0OD1RRXpdOcAyBNsECc58Xy2EEoT26y4rpyBW5Zw/edit"
+        },
+        "fptshop_regional_channel_kpis.csv": {
+          "csv_id": "1eGaC7u-BA9k1qR7rePCM6_VxnVDiP8Df",
+          "csv_url": "https://drive.google.com/file/d/1eGaC7u-BA9k1qR7rePCM6_VxnVDiP8Df/view",
+          "sheet_id": "1yCYH2XRvzjHx04Y9SWNZm8KkCwnTKpY9jKYu2FN-QGk",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1yCYH2XRvzjHx04Y9SWNZm8KkCwnTKpY9jKYu2FN-QGk/edit"
+        },
+        "mwg_category_kpi_benchmarks.csv": {
+          "csv_id": "1KZX1CPKxom92kGglwt2QHO1SQxFNgal7",
+          "csv_url": "https://drive.google.com/file/d/1KZX1CPKxom92kGglwt2QHO1SQxFNgal7/view",
+          "sheet_id": "17EXwRehV82LOuGJcVav3cqk28IUkiVgyON2dVMxImzg",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/17EXwRehV82LOuGJcVav3cqk28IUkiVgyON2dVMxImzg/edit"
+        },
+        "mwg_monthly_business_metrics.csv": {
+          "csv_id": "1PbFUPsqQHsCEJir-PnCTQWfbNo1SZoED",
+          "csv_url": "https://drive.google.com/file/d/1PbFUPsqQHsCEJir-PnCTQWfbNo1SZoED/view",
+          "sheet_id": "15oPjS9kc1ZGBbjTLPUWiYDte7Lb5NYjPlKBoKnK4OGE",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/15oPjS9kc1ZGBbjTLPUWiYDte7Lb5NYjPlKBoKnK4OGE/edit"
+        }
+      },
+      "data_dictionary_id": "19gIc0ZZQm4g9dDwp1dtxhURnCteRIlhK",
+      "data_dictionary_url": "https://drive.google.com/file/d/19gIc0ZZQm4g9dDwp1dtxhURnCteRIlhK/view"
+    },
+    "Session 07 - Thực hành tính toán các chỉ số phân tích kinh doanh": {
+      "session_folder_id": "19ouwuQsNffTPyvb-N8uX-Upenjz2amty",
+      "session_folder_url": "https://drive.google.com/drive/folders/19ouwuQsNffTPyvb-N8uX-Upenjz2amty",
+      "datasets_folder_id": "1NvbO44aeIVZpGzObjOID6aITvMEAcKZy",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1NvbO44aeIVZpGzObjOID6aITvMEAcKZy",
+      "csvs": {
+        "bachhoaxanh_fresh_dry_operations.csv": {
+          "csv_id": "1SGw4wE6RKIJShvSu4jZOE53uOiKXK9jz",
+          "csv_url": "https://drive.google.com/file/d/1SGw4wE6RKIJShvSu4jZOE53uOiKXK9jz/view",
+          "sheet_id": "1dHvQbj6CPob-Tf6TJgOFh_9QJCgCOYd4weOwJU8aeJ4",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1dHvQbj6CPob-Tf6TJgOFh_9QJCgCOYd4weOwJU8aeJ4/edit"
+        },
+        "mwg_q2_orders_marketing_finance.csv": {
+          "csv_id": "1vU1Y8qBVQInG8Oj1jl2V1EWyjTWLmREK",
+          "csv_url": "https://drive.google.com/file/d/1vU1Y8qBVQInG8Oj1jl2V1EWyjTWLmREK/view",
+          "sheet_id": "1Z1gc2nZQg9WnkslRyK78Z7w01nf8oQFW9ByfoHbbh2o",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1Z1gc2nZQg9WnkslRyK78Z7w01nf8oQFW9ByfoHbbh2o/edit"
+        },
+        "mwg_store_cluster_targets.csv": {
+          "csv_id": "1o_tSyrCOa9PjoGzDb10Dhi0JknM-Za4H",
+          "csv_url": "https://drive.google.com/file/d/1o_tSyrCOa9PjoGzDb10Dhi0JknM-Za4H/view",
+          "sheet_id": "1PIQXS6V1S0FNTQHczjvze20ZbEtu2epfXTGTYMOW8NE",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1PIQXS6V1S0FNTQHczjvze20ZbEtu2epfXTGTYMOW8NE/edit"
+        },
+        "winmart_store_format_financials.csv": {
+          "csv_id": "1yzjkqsldQcK7AAnP3dcRpGQZQ8sCmXSJ",
+          "csv_url": "https://drive.google.com/file/d/1yzjkqsldQcK7AAnP3dcRpGQZQ8sCmXSJ/view",
+          "sheet_id": "1kuizyIjApx1e6BHm_UPuxGrERZ_ktyg4K-bSggIAhQM",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1kuizyIjApx1e6BHm_UPuxGrERZ_ktyg4K-bSggIAhQM/edit"
+        }
+      },
+      "data_dictionary_id": "1ESfPKscQ7_Cz3fCwERpMtxkD6nlu7X9b",
+      "data_dictionary_url": "https://drive.google.com/file/d/1ESfPKscQ7_Cz3fCwERpMtxkD6nlu7X9b/view"
+    },
+    "Session 08 - Kiểm tra giữa môn": {
+      "session_folder_id": "1C2oLyMjRwFHMaR-Hsiea0Ua2QKZMz-bG",
+      "session_folder_url": "https://drive.google.com/drive/folders/1C2oLyMjRwFHMaR-Hsiea0Ua2QKZMz-bG",
+      "datasets_folder_id": "1Rj8ZMWDdTJ0fXsQiNnBl6_etLWquRsE6",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1Rj8ZMWDdTJ0fXsQiNnBl6_etLWquRsE6",
+      "csvs": {
+        "concung_mothercare_midterm_raw.csv": {
+          "csv_id": "1BFQTIHD5dCmZq0jk21F_nDOecAC0qZYX",
+          "csv_url": "https://drive.google.com/file/d/1BFQTIHD5dCmZq0jk21F_nDOecAC0qZYX/view",
+          "sheet_id": "10eTTZWSD7pGIiC0JI5jkL-ZB0X0U81JNGBAkzE8d6JA",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/10eTTZWSD7pGIiC0JI5jkL-ZB0X0U81JNGBAkzE8d6JA/edit"
+        },
+        "guardian_beauty_midterm_raw.csv": {
+          "csv_id": "19Vt7KnklP7OCMRtrasjc-3WeKA6Ykma2",
+          "csv_url": "https://drive.google.com/file/d/19Vt7KnklP7OCMRtrasjc-3WeKA6Ykma2/view",
+          "sheet_id": "19EXPrkiNVN1EkR4xDBMJCU5sPgL30XJjJr-hBuInHRI",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/19EXPrkiNVN1EkR4xDBMJCU5sPgL30XJjJr-hBuInHRI/edit"
+        },
+        "longchau_midterm_raw_sales.csv": {
+          "csv_id": "1XH_jet-s3EDmmOg-klMhgT--MeqcGxPM",
+          "csv_url": "https://drive.google.com/file/d/1XH_jet-s3EDmmOg-klMhgT--MeqcGxPM/view",
+          "sheet_id": "1zx4YmGyAg8-SiX_FVqVWUXVeTQCSVj4dCVAZkYeJ6Bk",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1zx4YmGyAg8-SiX_FVqVWUXVeTQCSVj4dCVAZkYeJ6Bk/edit"
+        },
+        "longchau_pharmacy_directory.csv": {
+          "csv_id": "1ib2ZpqiXwHOtDhRCTDCB3P8W1JCmH_7s",
+          "csv_url": "https://drive.google.com/file/d/1ib2ZpqiXwHOtDhRCTDCB3P8W1JCmH_7s/view",
+          "sheet_id": "12wLrb2xRbkJon1e-GcgLOyeMvDV815R8dLaOaKZ0zMY",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/12wLrb2xRbkJon1e-GcgLOyeMvDV815R8dLaOaKZ0zMY/edit"
+        }
+      },
+      "data_dictionary_id": "189XFWe3ILlnPByCUdaABMXHzEVMI_jmU",
+      "data_dictionary_url": "https://drive.google.com/file/d/189XFWe3ILlnPByCUdaABMXHzEVMI_jmU/view"
+    },
+    "Session 09 - Bảng tổng hợp (Pivot table)": {
+      "session_folder_id": "1AnygnX1UIu-TgTVvlrs44JcaOzH_hds_",
+      "session_folder_url": "https://drive.google.com/drive/folders/1AnygnX1UIu-TgTVvlrs44JcaOzH_hds_",
+      "datasets_folder_id": "1zv2gPsm4S6XAc4_cVn2mDA20CYf8gSOp",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1zv2gPsm4S6XAc4_cVn2mDA20CYf8gSOp",
+      "csvs": {
+        "masan_fmcg_regional_distribution.csv": {
+          "csv_id": "1oor-ZOJKjDfJ4WDgWmaBBoBgcdccdN_s",
+          "csv_url": "https://drive.google.com/file/d/1oor-ZOJKjDfJ4WDgWmaBBoBgcdccdN_s/view",
+          "sheet_id": "1KQYpwXwedNv1OXyBUDxJqD2t-reN4DbOdKuuD7O1A-U",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1KQYpwXwedNv1OXyBUDxJqD2t-reN4DbOdKuuD7O1A-U/edit"
+        },
+        "th_truemilk_channel_quarterly.csv": {
+          "csv_id": "1avXmF6vmSkdpdlqKlk2nnODlm0tsqJdf",
+          "csv_url": "https://drive.google.com/file/d/1avXmF6vmSkdpdlqKlk2nnODlm0tsqJdf/view",
+          "sheet_id": "1NUCBbG7aojrOUQPxXlkcOD62RUUrZxxdvh-C6rsMk3s",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1NUCBbG7aojrOUQPxXlkcOD62RUUrZxxdvh-C6rsMk3s/edit"
+        },
+        "vinamilk_distributor_targets_2025.csv": {
+          "csv_id": "1NPXIPx9ciNMfEATH_rfitN_M9Gws-2fo",
+          "csv_url": "https://drive.google.com/file/d/1NPXIPx9ciNMfEATH_rfitN_M9Gws-2fo/view",
+          "sheet_id": "1Umh0Hd0gI81Pgbu6tCHijGpX2Cz3QPt__Fk0fqLhQl8",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1Umh0Hd0gI81Pgbu6tCHijGpX2Cz3QPt__Fk0fqLhQl8/edit"
+        },
+        "vinamilk_regional_sales_2025.csv": {
+          "csv_id": "14Kp3Co1yFwT5Wos6v7FY_d6dpIdeiFa3",
+          "csv_url": "https://drive.google.com/file/d/14Kp3Co1yFwT5Wos6v7FY_d6dpIdeiFa3/view",
+          "sheet_id": "11B-B3_YtbrKm-vXgPcsdAQsSf5TJZql9zLOdIZ6GCAA",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/11B-B3_YtbrKm-vXgPcsdAQsSf5TJZql9zLOdIZ6GCAA/edit"
+        }
+      },
+      "data_dictionary_id": "1YfB9_YLB8Vx5pk5W9JALeniIzjBUZUoZ",
+      "data_dictionary_url": "https://drive.google.com/file/d/1YfB9_YLB8Vx5pk5W9JALeniIzjBUZUoZ/view"
+    },
+    "Session 10 - Trực quan hoá dữ liệu": {
+      "session_folder_id": "18X6176-1ru7FTVBTrwByniDgPQv9yQt5",
+      "session_folder_url": "https://drive.google.com/drive/folders/18X6176-1ru7FTVBTrwByniDgPQv9yQt5",
+      "datasets_folder_id": "1zRPjnDhgclr3IHw0SQk40O7LT-bwWIOV",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1zRPjnDhgclr3IHw0SQk40O7LT-bwWIOV",
+      "csvs": {
+        "kangaroo_seasonal_appliance_sales.csv": {
+          "csv_id": "1K0-6Pw7SuDBkskxMm8vWYmVBKirVVuzu",
+          "csv_url": "https://drive.google.com/file/d/1K0-6Pw7SuDBkskxMm8vWYmVBKirVVuzu/view",
+          "sheet_id": "1VOinRpSv2iEOjwyM3Rf_ISIUFJSqjwmsVYi8rCFv_Ew",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1VOinRpSv2iEOjwyM3Rf_ISIUFJSqjwmsVYi8rCFv_Ew/edit"
+        },
+        "locknlock_multichannel_quarters.csv": {
+          "csv_id": "1Z7RltU_-z7iqCfpv4v4UGJrNwCC60y8M",
+          "csv_url": "https://drive.google.com/file/d/1Z7RltU_-z7iqCfpv4v4UGJrNwCC60y8M/view",
+          "sheet_id": "10O2AVILSA-I4VeEgOPBUeiAeKbj5A9cIeDSNGW3kLGg",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/10O2AVILSA-I4VeEgOPBUeiAeKbj5A9cIeDSNGW3kLGg/edit"
+        },
+        "sunhouse_campaign_roas_targets.csv": {
+          "csv_id": "1JsKku7f7DJZYFn-sEv3jgzmqW1X4ahHG",
+          "csv_url": "https://drive.google.com/file/d/1JsKku7f7DJZYFn-sEv3jgzmqW1X4ahHG/view",
+          "sheet_id": "1pHnigm4ItAvOPHx1TuXp_7XlAbU_TKLIyryKj1mM0Cs",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1pHnigm4ItAvOPHx1TuXp_7XlAbU_TKLIyryKj1mM0Cs/edit"
+        },
+        "sunhouse_shopee_campaign_2025.csv": {
+          "csv_id": "1F7c52ESDLn7q9yIz6viotO3nMBbhwjAH",
+          "csv_url": "https://drive.google.com/file/d/1F7c52ESDLn7q9yIz6viotO3nMBbhwjAH/view",
+          "sheet_id": "1FVVgLETccsVHi4rgGYaaCxHP6vtdvoCsQBtu9NLNVRg",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1FVVgLETccsVHi4rgGYaaCxHP6vtdvoCsQBtu9NLNVRg/edit"
+        }
+      },
+      "data_dictionary_id": "1vu_SQ3QKpLLYQ6vZnvLFbyeqZ0vtiVk6",
+      "data_dictionary_url": "https://drive.google.com/file/d/1vu_SQ3QKpLLYQ6vZnvLFbyeqZ0vtiVk6/view"
+    },
+    "Session 11 - Thực hành trực quan hoá dữ liệu": {
+      "session_folder_id": "1GrdrJnAah_Yhhcqn59FV3TvfmoHSS204",
+      "session_folder_url": "https://drive.google.com/drive/folders/1GrdrJnAah_Yhhcqn59FV3TvfmoHSS204",
+      "datasets_folder_id": "1LG_ruiMAeJSUCntXtjg5ycft8t4Vxp4F",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1LG_ruiMAeJSUCntXtjg5ycft8t4Vxp4F",
+      "csvs": {
+        "philips_home_omnichannel_monthly.csv": {
+          "csv_id": "12AldQWhxzf1rvKin0Crg30E0q-AwKo-3",
+          "csv_url": "https://drive.google.com/file/d/12AldQWhxzf1rvKin0Crg30E0q-AwKo-3/view",
+          "sheet_id": "1z8fBaNjEqNmeHh1Rao8qplsHMEQlgj7cHAyBDCZUtAA",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1z8fBaNjEqNmeHh1Rao8qplsHMEQlgj7cHAyBDCZUtAA/edit"
+        },
+        "sunhouse_shopee_full_year_2025.csv": {
+          "csv_id": "1BC3FX30c1lbq7RX0spX7rbGe4GNsN5FK",
+          "csv_url": "https://drive.google.com/file/d/1BC3FX30c1lbq7RX0spX7rbGe4GNsN5FK/view",
+          "sheet_id": "1MSQnqeFIDAshFTW5lj2o_pWoZZJ8S6nLjnvYxZ5D7No",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1MSQnqeFIDAshFTW5lj2o_pWoZZJ8S6nLjnvYxZ5D7No/edit"
+        },
+        "sunhouse_sku_rating_reviews.csv": {
+          "csv_id": "1cbjWU8QGoFgirizAL1iIBFHiOLUgyfYP",
+          "csv_url": "https://drive.google.com/file/d/1cbjWU8QGoFgirizAL1iIBFHiOLUgyfYP/view",
+          "sheet_id": "1i_K3PlNy6C4T7z9kEEWqGTVSS24cHOOrlIR4NKTW838",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1i_K3PlNy6C4T7z9kEEWqGTVSS24cHOOrlIR4NKTW838/edit"
+        },
+        "tefal_dealer_scorecard_2025.csv": {
+          "csv_id": "1g-VLK7e6fGU47e0dMEI-3UIN3zsn9M4G",
+          "csv_url": "https://drive.google.com/file/d/1g-VLK7e6fGU47e0dMEI-3UIN3zsn9M4G/view",
+          "sheet_id": "1WgwTPHpFs-6f8Xwc_rE3xRjbsc0XXAP1AnFhaEOQS2Y",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1WgwTPHpFs-6f8Xwc_rE3xRjbsc0XXAP1AnFhaEOQS2Y/edit"
+        }
+      },
+      "data_dictionary_id": "1yuZojVk-zXGs2a5WhewW6Yv0HoIL4xlz",
+      "data_dictionary_url": "https://drive.google.com/file/d/1yuZojVk-zXGs2a5WhewW6Yv0HoIL4xlz/view"
+    },
+    "Session 12 - Kỹ năng kể chuyện với dữ liệu": {
+      "session_folder_id": "1B-u-Dlf6IT3DSQ0it_DD-Dmfree5WGA1",
+      "session_folder_url": "https://drive.google.com/drive/folders/1B-u-Dlf6IT3DSQ0it_DD-Dmfree5WGA1",
+      "datasets_folder_id": "15yEVyTjx-Y9swv4VabXSJAwFQCvEIDBc",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/15yEVyTjx-Y9swv4VabXSJAwFQCvEIDBc",
+      "csvs": {
+        "katinat_delivery_app_retention.csv": {
+          "csv_id": "10VOs_D61vbFWLXL61GE9L7JHg6gvKiyS",
+          "csv_url": "https://drive.google.com/file/d/10VOs_D61vbFWLXL61GE9L7JHg6gvKiyS/view",
+          "sheet_id": "13r0GGjKZWmK3GB7abASOqKqoL9BblqDYoy1025AhSCQ",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/13r0GGjKZWmK3GB7abASOqKqoL9BblqDYoy1025AhSCQ/edit"
+        },
+        "phuclong_tea_launch_hourly.csv": {
+          "csv_id": "1pENf7D2Hvo8bhWzZ2so4-Y75mNwfIJrb",
+          "csv_url": "https://drive.google.com/file/d/1pENf7D2Hvo8bhWzZ2so4-Y75mNwfIJrb/view",
+          "sheet_id": "1M-bIikO-qNe0gQH5jjbtAdw8n8YgINqWpHUEo4meITQ",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1M-bIikO-qNe0gQH5jjbtAdw8n8YgINqWpHUEo4meITQ/edit"
+        },
+        "tch_loyalty_retention_2025.csv": {
+          "csv_id": "1NxHZxgWy7J_Wi5B4Szx1ClpB3-HkbjVS",
+          "csv_url": "https://drive.google.com/file/d/1NxHZxgWy7J_Wi5B4Szx1ClpB3-HkbjVS/view",
+          "sheet_id": "1UocSpnlvj_fzVtXu37uL4KgLFa_kuhyHOtzA5PpJBGk",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1UocSpnlvj_fzVtXu37uL4KgLFa_kuhyHOtzA5PpJBGk/edit"
+        },
+        "tch_store_cluster_benchmarks.csv": {
+          "csv_id": "1ERFTFIGLKEsVR71Gt2nGCjK4muLPODAq",
+          "csv_url": "https://drive.google.com/file/d/1ERFTFIGLKEsVR71Gt2nGCjK4muLPODAq/view",
+          "sheet_id": "1kfm7NSLLWxmCbY0q5c4qngXPFSB1iQuc6CrQh7uKbY8",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1kfm7NSLLWxmCbY0q5c4qngXPFSB1iQuc6CrQh7uKbY8/edit"
+        }
+      },
+      "data_dictionary_id": "17pZUPnB7qIlQzMpAi492Om0WaQ6Ed-f_",
+      "data_dictionary_url": "https://drive.google.com/file/d/17pZUPnB7qIlQzMpAi492Om0WaQ6Ed-f_/view"
+    },
+    "Session 13 - Thực hành giải quyết bài toán kinh doanh": {
+      "session_folder_id": "138aM_yyTLl9u8lQGjR6XjJviKDR-1z9O",
+      "session_folder_url": "https://drive.google.com/drive/folders/138aM_yyTLl9u8lQGjR6XjJviKDR-1z9O",
+      "datasets_folder_id": "1KJMusgEDrPsFobqgaaAXYpMU6houJ-_o",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1KJMusgEDrPsFobqgaaAXYpMU6houJ-_o",
+      "csvs": {
+        "cellphones_omnichannel_raw_2025.csv": {
+          "csv_id": "1JNbRoJ2LJVoqxXsmiLEYVjsKdqh2QKwU",
+          "csv_url": "https://drive.google.com/file/d/1JNbRoJ2LJVoqxXsmiLEYVjsKdqh2QKwU/view",
+          "sheet_id": "1oiNScRgWrX8g-VQtZSyzq4JP-ehhqxoVVohcwiS2bwo",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1oiNScRgWrX8g-VQtZSyzq4JP-ehhqxoVVohcwiS2bwo/edit"
+        },
+        "cellphones_warranty_margin_policy.csv": {
+          "csv_id": "1byVYAMupVwgyaO6lalh5wFGSkXHh5U-G",
+          "csv_url": "https://drive.google.com/file/d/1byVYAMupVwgyaO6lalh5wFGSkXHh5U-G/view",
+          "sheet_id": "1JlvR2o38ccl8HAyrPsJxnpd1m5I7HIMooFEqNTlV0EU",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1JlvR2o38ccl8HAyrPsJxnpd1m5I7HIMooFEqNTlV0EU/edit"
+        },
+        "didongviet_store_location_roi.csv": {
+          "csv_id": "1oVqC-8MjMmUdTyFmn2FPLlb8-iFgPV_c",
+          "csv_url": "https://drive.google.com/file/d/1oVqC-8MjMmUdTyFmn2FPLlb8-iFgPV_c/view",
+          "sheet_id": "1yF0QZIkATudqj7pkjZilWnfH4YM37XVOZM-HFyz8lZ8",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1yF0QZIkATudqj7pkjZilWnfH4YM37XVOZM-HFyz8lZ8/edit"
+        },
+        "hoanghamobile_tradein_program.csv": {
+          "csv_id": "1M0DusySmd0E86NBOp-BoI2km0jHPQWDI",
+          "csv_url": "https://drive.google.com/file/d/1M0DusySmd0E86NBOp-BoI2km0jHPQWDI/view",
+          "sheet_id": "1qTxtjZ2AQc5uW3ZzhX3HSQUrnF0AmuxxixdiwUyZIE0",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1qTxtjZ2AQc5uW3ZzhX3HSQUrnF0AmuxxixdiwUyZIE0/edit"
+        }
+      },
+      "data_dictionary_id": "1RNbW-2iFRTGfrvkb_kwqLXstBNPL0Awm",
+      "data_dictionary_url": "https://drive.google.com/file/d/1RNbW-2iFRTGfrvkb_kwqLXstBNPL0Awm/view"
+    },
+    "Session 14 - Thuyết trình": {
+      "session_folder_id": "1fzBIrnt_TkgH0UuY9ztzPihvN_g9-ksi",
+      "session_folder_url": "https://drive.google.com/drive/folders/1fzBIrnt_TkgH0UuY9ztzPihvN_g9-ksi",
+      "datasets_folder_id": "1hDdWJUu_nXGY448SiZ1uDEthcgT2g3WU",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1hDdWJUu_nXGY448SiZ1uDEthcgT2g3WU",
+      "csvs": {
+        "baotinminhchau_generational_sales.csv": {
+          "csv_id": "1kFj0z-9h0dUiI92lkj8AlCMoITZj98Cw",
+          "csv_url": "https://drive.google.com/file/d/1kFj0z-9h0dUiI92lkj8AlCMoITZj98Cw/view",
+          "sheet_id": "17nnDc0yTOdFo30IXlGMb9aWDOr8wYMra7z7Ol2rhCRY",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/17nnDc0yTOdFo30IXlGMb9aWDOr8wYMra7z7Ol2rhCRY/edit"
+        },
+        "doji_gold_gift_portfolio_2025.csv": {
+          "csv_id": "16Q9iEhh5v4wyC84tj_1ueUbyWLrJNw7p",
+          "csv_url": "https://drive.google.com/file/d/16Q9iEhh5v4wyC84tj_1ueUbyWLrJNw7p/view",
+          "sheet_id": "1D9CaMefRNN0RqlzA6ItywBGohcodNZRMUeCYyhF-1ns",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1D9CaMefRNN0RqlzA6ItywBGohcodNZRMUeCYyhF-1ns/edit"
+        },
+        "pnj_collection_store_master.csv": {
+          "csv_id": "1EHTti5Pio5nEHs0lwhVHMQbB1jBkbrU9",
+          "csv_url": "https://drive.google.com/file/d/1EHTti5Pio5nEHs0lwhVHMQbB1jBkbrU9/view",
+          "sheet_id": "1UOfpCiwl3nBalM6dLlErKar4yAxTfBHFjDitTGgiEr0",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1UOfpCiwl3nBalM6dLlErKar4yAxTfBHFjDitTGgiEr0/edit"
+        },
+        "pnj_final_capstone_raw_2025.csv": {
+          "csv_id": "1HMXiQEVnQEYAqQbhrvCZp2V-scs_sw1L",
+          "csv_url": "https://drive.google.com/file/d/1HMXiQEVnQEYAqQbhrvCZp2V-scs_sw1L/view",
+          "sheet_id": "1kiTosR75EvcSQgkVPHKQRhzLIO0wpHjQrUt371LTpBw",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1kiTosR75EvcSQgkVPHKQRhzLIO0wpHjQrUt371LTpBw/edit"
+        }
+      },
+      "data_dictionary_id": "1a1K4hprBLIWcmPRzVdzHN9_ylP5-LgiU",
+      "data_dictionary_url": "https://drive.google.com/file/d/1a1K4hprBLIWcmPRzVdzHN9_ylP5-LgiU/view"
+    }
+  },
+  "top_dataset_folder_id": "1qkioB5A5Lf_EtAv6yNxV3e2RmqEOCi0O",
+  "top_dataset_folder_url": "https://drive.google.com/drive/folders/1qkioB5A5Lf_EtAv6yNxV3e2RmqEOCi0O"
+}

@@ -1,0 +1,450 @@
+[
+  {
+    "session_id": "Session 01",
+    "session_type": "LT",
+    "session_code": "SESS_1",
+    "title": "Tổng quan về quản trị",
+    "forbidden_scope": "",
+    "allowed_scope": "",
+    "tech_stack_convention": "",
+    "lessons": [
+      {
+        "lesson_id": "Lesson 1",
+        "title": "Quản trị là gì? Vai trò của quản trị trong doanh nghiệp",
+        "details": "Quản trị là gì? Vai trò của quản trị trong doanh nghiệp",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 2",
+        "title": "Quản trị và lãnh đạo trong doanh nghiệp",
+        "details": "Quản trị và lãnh đạo trong doanh nghiệp",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 3",
+        "title": "Tư duy quản trị doanh nghiệp",
+        "details": "Tư duy quản trị doanh nghiệp",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      }
+    ]
+  },
+  {
+    "session_id": "Session 02",
+    "session_type": "LT",
+    "session_code": "SESS_2",
+    "title": "Chức năng Hoạch định trong doanh nghiệp",
+    "forbidden_scope": "",
+    "allowed_scope": "",
+    "tech_stack_convention": "",
+    "lessons": [
+      {
+        "lesson_id": "Lesson 1",
+        "title": "Xác định mục tiêu cho tổ chức",
+        "details": "Xác định mục tiêu cho tổ chức",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 2",
+        "title": "Xây dựng kế hoạch và xác định thứ tự ưu tiên công việc",
+        "details": "Xây dựng kế hoạch và xác định thứ tự ưu tiên công việc",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 3",
+        "title": "Phân bổ nguồn lực và đo lường hiệu quả công việc",
+        "details": "Phân bổ nguồn lực và đo lường hiệu quả công việc",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      }
+    ]
+  },
+  {
+    "session_id": "Session 03",
+    "session_type": "TH",
+    "session_code": "SESS_3",
+    "title": "Thực hành",
+    "forbidden_scope": "",
+    "allowed_scope": "",
+    "tech_stack_convention": "",
+    "lessons": [
+      {
+        "lesson_id": "Lesson 01",
+        "title": "Phân tích mục tiêu và xác định vấn đề cần giải quyết",
+        "details": "Phân tích mục tiêu và xác định vấn đề cần giải quyết",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 02",
+        "title": "Xây dựng mục tiêu, chỉ tiêu và kế hoạch hành động",
+        "details": "Xây dựng mục tiêu, chỉ tiêu và kế hoạch hành động",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 03",
+        "title": "Phân bổ nguồn lực và hoàn thiện kế hoạch",
+        "details": "Phân bổ nguồn lực và hoàn thiện kế hoạch",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      }
+    ]
+  },
+  {
+    "session_id": "Session 04",
+    "session_type": "LT",
+    "session_code": "SESS_4",
+    "title": "Giải quyết vấn đề và ra quyết định",
+    "forbidden_scope": "",
+    "allowed_scope": "",
+    "tech_stack_convention": "",
+    "lessons": [
+      {
+        "lesson_id": "Lesson 1",
+        "title": "Xác định vấn đề và tìm nguyên nhân gốc rễ",
+        "details": "Xác định vấn đề và tìm nguyên nhân gốc rễ",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 2",
+        "title": "Xây dựng phương án giải quyết",
+        "details": "Xây dựng phương án giải quyết",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 3",
+        "title": "Phân tích rủi ro và chi phí cơ hội",
+        "details": "Phân tích rủi ro và chi phí cơ hội",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      }
+    ]
+  },
+  {
+    "session_id": "Session 05",
+    "session_type": "TH",
+    "session_code": "SESS_5",
+    "title": "Thực hành",
+    "forbidden_scope": "",
+    "allowed_scope": "",
+    "tech_stack_convention": "",
+    "lessons": [
+      {
+        "lesson_id": "Lesson 01",
+        "title": "Phân tích một vấn đề thực tế bằng công cụ xác định nguyên nhân",
+        "details": "Phân tích một vấn đề thực tế bằng công cụ xác định nguyên nhân",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 02",
+        "title": "Xây dựng và so sánh các phương án giải quyết",
+        "details": "Xây dựng và so sánh các phương án giải quyết",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 03",
+        "title": "Lựa chọn phương án và bảo vệ quyết định",
+        "details": "Lựa chọn phương án và bảo vệ quyết định",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      }
+    ]
+  },
+  {
+    "session_id": "Session 06",
+    "session_type": "LT",
+    "session_code": "SESS_6",
+    "title": "Chức năng Tổ chức trong doanh nghiệp",
+    "forbidden_scope": "",
+    "allowed_scope": "",
+    "tech_stack_convention": "",
+    "lessons": [
+      {
+        "lesson_id": "Lesson 1",
+        "title": "Vai trò của tổ chức trong doanh nghiệp",
+        "details": "Vai trò của tổ chức trong doanh nghiệp",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 2",
+        "title": "Phân công vai trò, trách nhiệm và quyền hạn trong tổ chức",
+        "details": "Phân công vai trò, trách nhiệm và quyền hạn trong tổ chức",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 3",
+        "title": "Xây dựng và Phát triển đội nhóm trong doanh nghiệp",
+        "details": "Xây dựng và Phát triển đội nhóm trong doanh nghiệp",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      }
+    ]
+  },
+  {
+    "session_id": "Session 07",
+    "session_type": "TH",
+    "session_code": "SESS_7",
+    "title": "Thực hành",
+    "forbidden_scope": "",
+    "allowed_scope": "",
+    "tech_stack_convention": "",
+    "lessons": [
+      {
+        "lesson_id": "Lesson 01",
+        "title": "Thiết kế cơ cấu nhóm cho một bài toán doanh nghiệp",
+        "details": "Thiết kế cơ cấu nhóm cho một bài toán doanh nghiệp",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 02",
+        "title": "Phân chia công việc và xây dựng bảng trách nhiệm",
+        "details": "Phân chia công việc và xây dựng bảng trách nhiệm",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 03",
+        "title": "Giao việc, phân bổ nguồn lực và xử lý xung đột về nguồn lực",
+        "details": "Giao việc, phân bổ nguồn lực và xử lý xung đột về nguồn lực",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      }
+    ]
+  },
+  {
+    "session_id": "Session 08",
+    "session_type": "LT",
+    "session_code": "SESS_8",
+    "title": "Chức năng Lãnh đạo và quản trị con người",
+    "forbidden_scope": "",
+    "allowed_scope": "",
+    "tech_stack_convention": "",
+    "lessons": [
+      {
+        "lesson_id": "Lesson 1",
+        "title": "Lãnh đạo đội nhóm và giao tiếp trong công việc",
+        "details": "Lãnh đạo đội nhóm và giao tiếp trong công việc",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 2",
+        "title": "Tạo động lực, khen thưởng và gắn kết nhân viên",
+        "details": "Tạo động lực, khen thưởng và gắn kết nhân viên",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 3",
+        "title": "Phản hồi, huấn luyện và xử lý xung đột trong đội nhóm",
+        "details": "Phản hồi, huấn luyện và xử lý xung đột trong đội nhóm",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      }
+    ]
+  },
+  {
+    "session_id": "Session 09",
+    "session_type": "Lý thuyết",
+    "session_code": "SESS_9",
+    "title": "Thi giữa môn",
+    "forbidden_scope": "",
+    "allowed_scope": "",
+    "tech_stack_convention": "",
+    "lessons": []
+  },
+  {
+    "session_id": "Session 10",
+    "session_type": "LT",
+    "session_code": "SESS_10",
+    "title": "Đào tạo và phát triển con người trong tổ chức",
+    "forbidden_scope": "",
+    "allowed_scope": "",
+    "tech_stack_convention": "",
+    "lessons": [
+      {
+        "lesson_id": "Lesson 1",
+        "title": "Vai trò của đào tạo và phát triển năng lực trong doanh nghiệp",
+        "details": "Vai trò của đào tạo và phát triển năng lực trong doanh nghiệp",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 2",
+        "title": "Xác định nhu cầu đào tạo và xây dựng chương trình phát triển năng lực",
+        "details": "Xác định nhu cầu đào tạo và xây dựng chương trình phát triển năng lực",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 3",
+        "title": "Xây dựng lộ trình phát triển và đánh giá hiệu quả đào tạo",
+        "details": "Xây dựng lộ trình phát triển và đánh giá hiệu quả đào tạo",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      }
+    ]
+  },
+  {
+    "session_id": "Session 11",
+    "session_type": "LT",
+    "session_code": "SESS_11",
+    "title": "Chức năng Kiểm soát trong doanh nghiệp",
+    "forbidden_scope": "",
+    "allowed_scope": "",
+    "tech_stack_convention": "",
+    "lessons": [
+      {
+        "lesson_id": "Lesson 1",
+        "title": "Thiết lập các chỉ số theo dõi trong doanh nghiệp",
+        "details": "Thiết lập các chỉ số theo dõi trong doanh nghiệp",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 2",
+        "title": "Đánh giá hiệu suất",
+        "details": "Đánh giá hiệu suất",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 3",
+        "title": "Phân tích nguyên nhân và cải tiến quy trình",
+        "details": "Phân tích nguyên nhân và cải tiến quy trình",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      }
+    ]
+  },
+  {
+    "session_id": "Session 12",
+    "session_type": "TH",
+    "session_code": "SESS_12",
+    "title": "Thực hành quản trị hiệu suất và cải tiến",
+    "forbidden_scope": "",
+    "allowed_scope": "",
+    "tech_stack_convention": "",
+    "lessons": [
+      {
+        "lesson_id": "Lesson 01",
+        "title": "Phân tích và xác định vấn đề trong một tình huống doanh nghiệp",
+        "details": "Phân tích và xác định vấn đề trong một tình huống doanh nghiệp",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 02",
+        "title": "Xây dựng phương án quản trị và kế hoạch hành động",
+        "details": "Xây dựng phương án quản trị và kế hoạch hành động",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      },
+      {
+        "lesson_id": "Lesson 03",
+        "title": "Theo dõi kết quả, ra quyết định điều chỉnh và đề xuất cải tiến quy trình",
+        "details": "Theo dõi kết quả, ra quyết định điều chỉnh và đề xuất cải tiến quy trình",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      }
+    ]
+  },
+  {
+    "session_id": "Session 13",
+    "session_type": "LT",
+    "session_code": "SESS_13",
+    "title": "Tổng hợp và mô phỏng quản trị",
+    "forbidden_scope": "",
+    "allowed_scope": "",
+    "tech_stack_convention": "",
+    "lessons": [
+      {
+        "lesson_id": "Lesson 01",
+        "title": "Tổng hợp kiến thức",
+        "details": "Tổng hợp kiến thức",
+        "expected_output": "",
+        "forbidden_scope": "",
+        "allowed_scope": "",
+        "tech_stack_convention": ""
+      }
+    ]
+  }
+]

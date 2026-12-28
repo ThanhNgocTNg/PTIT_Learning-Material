@@ -1,0 +1,13 @@
+[
+  "collections.csv",
+  "customers.csv",
+  "inventory_monthly.csv",
+  "livestream_sessions.csv",
+  "locations.csv",
+  "order_lines.csv",
+  "orders.csv",
+  "returns.csv",
+  "skus.csv",
+  "store_traffic_daily.csv",
+  "styles.csv"
+]

@@ -1,0 +1,3642 @@
+{
+  "01": {
+    "case_num": "01",
+    "folder": "01_Coolmate_ThoiTrangD2C",
+    "brand_short": "Coolmate",
+    "total_rows": 73456,
+    "tables": [
+      {
+        "filename": "products_catalog.csv",
+        "table_name": "products_catalog",
+        "description": "Danh mục sản phẩm / gói giải pháp, giá niêm yết và giá vốn",
+        "rows": 48,
+        "cols": 7,
+        "col_profiles": [
+          {
+            "col": "product_id",
+            "empty_pct": "0.0%",
+            "sample": "CM_SKU_001"
+          },
+          {
+            "col": "product_name",
+            "empty_pct": "0.0%",
+            "sample": "Áo Thun Cotton Compact - Mẫu 1"
+          },
+          {
+            "col": "category",
+            "empty_pct": "0.0%",
+            "sample": "Áo thun cơ bản"
+          },
+          {
+            "col": "spec_or_segment_note",
+            "empty_pct": "0.0%",
+            "sample": "Phom chuẩn"
+          },
+          {
+            "col": "list_price_vnd",
+            "empty_pct": "0.0%",
+            "sample": "199000"
+          },
+          {
+            "col": "unit_cost_vnd",
+            "empty_pct": "4.2%",
+            "sample": "78000"
+          },
+          {
+            "col": "active_from",
+            "empty_pct": "0.0%",
+            "sample": "2024-01-01"
+          }
+        ]
+      },
+      {
+        "filename": "marketing_campaigns.csv",
+        "table_name": "marketing_campaigns",
+        "description": "Chiến dịch Digital Marketing, kênh nguồn, ngân sách, lượt hiển thị & nhấp chuột",
+        "rows": 30,
+        "cols": 9,
+        "col_profiles": [
+          {
+            "col": "campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_01_01"
+          },
+          {
+            "col": "campaign_name",
+            "empty_pct": "0.0%",
+            "sample": "Google Search SEO/Ads - Đợt 1"
+          },
+          {
+            "col": "source_channel",
+            "empty_pct": "0.0%",
+            "sample": "Google Search SEO/Ads"
+          },
+          {
+            "col": "funnel_stage",
+            "empty_pct": "0.0%",
+            "sample": "MOFU - Cân nhắc"
+          },
+          {
+            "col": "promo_code",
+            "empty_pct": "0.0%",
+            "sample": "PROMO_01_01"
+          },
+          {
+            "col": "start_month",
+            "empty_pct": "0.0%",
+            "sample": "2024-01"
+          },
+          {
+            "col": "spend_vnd",
+            "empty_pct": "0.0%",
+            "sample": "25000000"
+          },
+          {
+            "col": "impressions",
+            "empty_pct": "0.0%",
+            "sample": "266016"
+          },
+          {
+            "col": "clicks",
+            "empty_pct": "0.0%",
+            "sample": "5542"
+          }
+        ]
+      },
+      {
+        "filename": "sales_team_or_stores.csv",
+        "table_name": "sales_team_or_stores",
+        "description": "Danh sách điểm bán / chuyên viên tư vấn bán hàng, ca trực và ghi chú phương pháp",
+        "rows": 24,
+        "cols": 7,
+        "col_profiles": [
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_01_01"
+          },
+          {
+            "col": "unit_or_rep_name",
+            "empty_pct": "0.0%",
+            "sample": "Đội/Điểm bán Coolmate #01 (Trần Phương Mai)"
+          },
+          {
+            "col": "city",
+            "empty_pct": "0.0%",
+            "sample": "TP. Hồ Chí Minh"
+          },
+          {
+            "col": "region",
+            "empty_pct": "0.0%",
+            "sample": "Miền Nam"
+          },
+          {
+            "col": "shift_group",
+            "empty_pct": "0.0%",
+            "sample": "Ca hành chính (08h-18h)"
+          },
+          {
+            "col": "tenure_months",
+            "empty_pct": "0.0%",
+            "sample": "8"
+          },
+          {
+            "col": "sales_approach_note",
+            "empty_pct": "0.0%",
+            "sample": "Kịch bản SPIN & Upsell chuẩn"
+          }
+        ]
+      },
+      {
+        "filename": "customers.csv",
+        "table_name": "customers",
+        "description": "Hồ sơ khách hàng, phân khúc, tỉnh/thành, kênh thu hút đầu tiên và thông tin liên hệ",
+        "rows": 11410,
+        "cols": 10,
+        "col_profiles": [
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_01_00001"
+          },
+          {
+            "col": "full_name",
+            "empty_pct": "0.0%",
+            "sample": "Đỗ Hoàng Dũng"
+          },
+          {
+            "col": "phone",
+            "empty_pct": "0.0%",
+            "sample": "+84938910697"
+          },
+          {
+            "col": "email",
+            "empty_pct": "11.6%",
+            "sample": "khachhang1@example.vn"
+          },
+          {
+            "col": "province",
+            "empty_pct": "2.2%",
+            "sample": "ĐN"
+          },
+          {
+            "col": "customer_segment",
+            "empty_pct": "0.0%",
+            "sample": "Khách hàng VIP"
+          },
+          {
+            "col": "first_campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_01_12"
+          },
+          {
+            "col": "acquisition_source",
+            "empty_pct": "0.0%",
+            "sample": "Facebook Ads"
+          },
+          {
+            "col": "signup_date",
+            "empty_pct": "0.0%",
+            "sample": "2024-03-06"
+          },
+          {
+            "col": "birth_year",
+            "empty_pct": "0.0%",
+            "sample": "1978"
+          }
+        ]
+      },
+      {
+        "filename": "leads_and_consultations.csv",
+        "table_name": "leads_and_consultations",
+        "description": "Nhật ký Lead & phiên tư vấn bán hàng (thời gian phản hồi, lý do từ chối, kết quả chốt)",
+        "rows": 13500,
+        "cols": 10,
+        "col_profiles": [
+          {
+            "col": "consultation_id",
+            "empty_pct": "0.0%",
+            "sample": "LEAD_01_00001"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_01_00014"
+          },
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_01_08"
+          },
+          {
+            "col": "campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_01_09"
+          },
+          {
+            "col": "contact_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-11-28"
+          },
+          {
+            "col": "contact_hour",
+            "empty_pct": "0.0%",
+            "sample": "19"
+          },
+          {
+            "col": "device_or_touchpoint",
+            "empty_pct": "0.0%",
+            "sample": "Hotline/Showroom"
+          },
+          {
+            "col": "first_reply_minutes",
+            "empty_pct": "0.0%",
+            "sample": "6"
+          },
+          {
+            "col": "objection_or_topic",
+            "empty_pct": "0.0%",
+            "sample": "So sánh giá rẻ hơn trên phiên săn sale sàn TMĐT"
+          },
+          {
+            "col": "consultation_outcome",
+            "empty_pct": "0.0%",
+            "sample": "Chưa chốt - Rơi phễu"
+          }
+        ]
+      },
+      {
+        "filename": "orders.csv",
+        "table_name": "orders",
+        "description": "Bảng giao dịch đơn hàng / hợp đồng tổng hợp đa kênh (Header)",
+        "rows": 16670,
+        "cols": 14,
+        "col_profiles": [
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_01_00001"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_01_00131"
+          },
+          {
+            "col": "consultation_id",
+            "empty_pct": "84.4%",
+            "sample": "LEAD_01_00010"
+          },
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_01_23"
+          },
+          {
+            "col": "sales_channel",
+            "empty_pct": "0.0%",
+            "sample": "TikTok Shop"
+          },
+          {
+            "col": "platform",
+            "empty_pct": "0.0%",
+            "sample": "Mobile Web"
+          },
+          {
+            "col": "order_date",
+            "empty_pct": "0.0%",
+            "sample": "2024-10-15"
+          },
+          {
+            "col": "completed_date",
+            "empty_pct": "5.2%",
+            "sample": "2024-10-13"
+          },
+          {
+            "col": "voucher_code",
+            "empty_pct": "73.8%",
+            "sample": "PROMO_01_02"
+          },
+          {
+            "col": "gross_amount_vnd",
+            "empty_pct": "0.0%",
+            "sample": "898000"
+          },
+          {
+            "col": "discount_amount_vnd",
+            "empty_pct": "0.0%",
+            "sample": "0"
+          },
+          {
+            "col": "channel_and_ship_fee_vnd",
+            "empty_pct": "0.0%",
+            "sample": "197560"
+          },
+          {
+            "col": "net_revenue_vnd",
+            "empty_pct": "0.3%",
+            "sample": "898000"
+          },
+          {
+            "col": "order_status",
+            "empty_pct": "0.0%",
+            "sample": "Hoàn tất"
+          }
+        ]
+      },
+      {
+        "filename": "order_items.csv",
+        "table_name": "order_items",
+        "description": "Bảng chi tiết từng dòng sản phẩm, kích cỡ/tùy chọn và mã lô trong đơn hàng (Line Items)",
+        "rows": 26617,
+        "cols": 8,
+        "col_profiles": [
+          {
+            "col": "order_item_id",
+            "empty_pct": "0.0%",
+            "sample": "ITEM_01_000001"
+          },
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_01_00001"
+          },
+          {
+            "col": "product_id",
+            "empty_pct": "0.0%",
+            "sample": "CM_SKU_048"
+          },
+          {
+            "col": "size_or_option",
+            "empty_pct": "0.0%",
+            "sample": "2XL"
+          },
+          {
+            "col": "batch_or_version",
+            "empty_pct": "0.0%",
+            "sample": "BATCH_STD_V1"
+          },
+          {
+            "col": "quantity",
+            "empty_pct": "0.0%",
+            "sample": "2"
+          },
+          {
+            "col": "unit_price_vnd",
+            "empty_pct": "0.0%",
+            "sample": "449000"
+          },
+          {
+            "col": "line_subtotal_vnd",
+            "empty_pct": "0.0%",
+            "sample": "898000"
+          }
+        ]
+      },
+      {
+        "filename": "aftersales_reviews.csv",
+        "table_name": "aftersales_reviews",
+        "description": "Dữ liệu đánh giá sao, yêu cầu đổi trả/hoàn phí sau bán và bình luận tiếng Việt tự nhiên",
+        "rows": 5157,
+        "cols": 8,
+        "col_profiles": [
+          {
+            "col": "feedback_id",
+            "empty_pct": "0.0%",
+            "sample": "FB_01_00001"
+          },
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_01_00003"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_01_00248"
+          },
+          {
+            "col": "feedback_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-08-23"
+          },
+          {
+            "col": "star_rating",
+            "empty_pct": "0.0%",
+            "sample": "4"
+          },
+          {
+            "col": "aftersales_action",
+            "empty_pct": "0.0%",
+            "sample": "Không đổi trả"
+          },
+          {
+            "col": "return_or_support_cost_vnd",
+            "empty_pct": "0.0%",
+            "sample": "0"
+          },
+          {
+            "col": "customer_verbatim_comment",
+            "empty_pct": "0.0%",
+            "sample": "Vải mặc thoáng mát, đóng gói chỉn chu, tư vấn..."
+          }
+        ]
+      }
+    ],
+    "empirical": {
+      "vanity_repeat_pct": 8.1,
+      "normal_repeat_pct": 60.5,
+      "fast_reply_cr_pct": 36.7,
+      "slow_reply_cr_pct": 9.5,
+      "negative_reviews_cnt": 2712,
+      "direct_return_ship_cost_vnd": 121185000,
+      "duplicate_orders_injected": 70,
+      "duplicate_customers_injected": 210
+    }
+  },
+  "02": {
+    "case_num": "02",
+    "folder": "02_Cocoon_MyPhamD2C",
+    "brand_short": "Cocoon",
+    "total_rows": 73501,
+    "tables": [
+      {
+        "filename": "products_catalog.csv",
+        "table_name": "products_catalog",
+        "description": "Danh mục sản phẩm / gói giải pháp, giá niêm yết và giá vốn",
+        "rows": 48,
+        "cols": 7,
+        "col_profiles": [
+          {
+            "col": "product_id",
+            "empty_pct": "0.0%",
+            "sample": "CC_SKU_001"
+          },
+          {
+            "col": "product_name",
+            "empty_pct": "0.0%",
+            "sample": "Nước Tẩy Trang Bí Đao 500ml - Mẫu 1"
+          },
+          {
+            "col": "category",
+            "empty_pct": "0.0%",
+            "sample": "Làm sạch da dầu mụn"
+          },
+          {
+            "col": "spec_or_segment_note",
+            "empty_pct": "0.0%",
+            "sample": "45 ngày"
+          },
+          {
+            "col": "list_price_vnd",
+            "empty_pct": "0.0%",
+            "sample": "295000"
+          },
+          {
+            "col": "unit_cost_vnd",
+            "empty_pct": "4.2%",
+            "sample": "108000"
+          },
+          {
+            "col": "active_from",
+            "empty_pct": "0.0%",
+            "sample": "2024-01-01"
+          }
+        ]
+      },
+      {
+        "filename": "marketing_campaigns.csv",
+        "table_name": "marketing_campaigns",
+        "description": "Chiến dịch Digital Marketing, kênh nguồn, ngân sách, lượt hiển thị & nhấp chuột",
+        "rows": 30,
+        "cols": 9,
+        "col_profiles": [
+          {
+            "col": "campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_02_01"
+          },
+          {
+            "col": "campaign_name",
+            "empty_pct": "0.0%",
+            "sample": "Mega KOL Livestream MEGA45 - Đợt 1"
+          },
+          {
+            "col": "source_channel",
+            "empty_pct": "0.0%",
+            "sample": "Mega KOL Livestream MEGA45"
+          },
+          {
+            "col": "funnel_stage",
+            "empty_pct": "0.0%",
+            "sample": "TOFU - Thu hút rộng"
+          },
+          {
+            "col": "promo_code",
+            "empty_pct": "0.0%",
+            "sample": "MEGA45"
+          },
+          {
+            "col": "start_month",
+            "empty_pct": "0.0%",
+            "sample": "2024-01"
+          },
+          {
+            "col": "spend_vnd",
+            "empty_pct": "0.0%",
+            "sample": "105000000"
+          },
+          {
+            "col": "impressions",
+            "empty_pct": "0.0%",
+            "sample": "1179276"
+          },
+          {
+            "col": "clicks",
+            "empty_pct": "0.0%",
+            "sample": "42117"
+          }
+        ]
+      },
+      {
+        "filename": "sales_team_or_stores.csv",
+        "table_name": "sales_team_or_stores",
+        "description": "Danh sách điểm bán / chuyên viên tư vấn bán hàng, ca trực và ghi chú phương pháp",
+        "rows": 24,
+        "cols": 7,
+        "col_profiles": [
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_02_01"
+          },
+          {
+            "col": "unit_or_rep_name",
+            "empty_pct": "0.0%",
+            "sample": "Đội/Điểm bán Cocoon #01 (Dương Thu Khoa)"
+          },
+          {
+            "col": "city",
+            "empty_pct": "0.0%",
+            "sample": "TP. Hồ Chí Minh"
+          },
+          {
+            "col": "region",
+            "empty_pct": "0.0%",
+            "sample": "Miền Nam"
+          },
+          {
+            "col": "shift_group",
+            "empty_pct": "0.0%",
+            "sample": "Ca hành chính (08h-18h)"
+          },
+          {
+            "col": "tenure_months",
+            "empty_pct": "0.0%",
+            "sample": "9"
+          },
+          {
+            "col": "sales_approach_note",
+            "empty_pct": "0.0%",
+            "sample": "Kịch bản SPIN & Upsell chuẩn"
+          }
+        ]
+      },
+      {
+        "filename": "customers.csv",
+        "table_name": "customers",
+        "description": "Hồ sơ khách hàng, phân khúc, tỉnh/thành, kênh thu hút đầu tiên và thông tin liên hệ",
+        "rows": 11410,
+        "cols": 10,
+        "col_profiles": [
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_02_00001"
+          },
+          {
+            "col": "full_name",
+            "empty_pct": "0.0%",
+            "sample": "Đặng Quốc Mai"
+          },
+          {
+            "col": "phone",
+            "empty_pct": "0.0%",
+            "sample": "0835.298.876"
+          },
+          {
+            "col": "email",
+            "empty_pct": "11.2%",
+            "sample": "khachhang1@example.vn"
+          },
+          {
+            "col": "province",
+            "empty_pct": "2.2%",
+            "sample": "TP. Hồ Chí Minh"
+          },
+          {
+            "col": "customer_segment",
+            "empty_pct": "0.0%",
+            "sample": "Nhân viên văn phòng"
+          },
+          {
+            "col": "first_campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_02_24"
+          },
+          {
+            "col": "acquisition_source",
+            "empty_pct": "0.0%",
+            "sample": "Google Search Thành phần da"
+          },
+          {
+            "col": "signup_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-01-25"
+          },
+          {
+            "col": "birth_year",
+            "empty_pct": "0.0%",
+            "sample": "1989"
+          }
+        ]
+      },
+      {
+        "filename": "leads_and_consultations.csv",
+        "table_name": "leads_and_consultations",
+        "description": "Nhật ký Lead & phiên tư vấn bán hàng (thời gian phản hồi, lý do từ chối, kết quả chốt)",
+        "rows": 13500,
+        "cols": 10,
+        "col_profiles": [
+          {
+            "col": "consultation_id",
+            "empty_pct": "0.0%",
+            "sample": "LEAD_02_00001"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_02_00014"
+          },
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_02_08"
+          },
+          {
+            "col": "campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_02_15"
+          },
+          {
+            "col": "contact_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-11-13"
+          },
+          {
+            "col": "contact_hour",
+            "empty_pct": "0.0%",
+            "sample": "11"
+          },
+          {
+            "col": "device_or_touchpoint",
+            "empty_pct": "0.0%",
+            "sample": "Zalo/Inbox Chat"
+          },
+          {
+            "col": "first_reply_minutes",
+            "empty_pct": "0.0%",
+            "sample": "4"
+          },
+          {
+            "col": "objection_or_topic",
+            "empty_pct": "0.0%",
+            "sample": "Khách đồng ý chốt sau khi được giải đáp rõ lợ..."
+          },
+          {
+            "col": "consultation_outcome",
+            "empty_pct": "0.0%",
+            "sample": "Chốt đơn thành công"
+          }
+        ]
+      },
+      {
+        "filename": "orders.csv",
+        "table_name": "orders",
+        "description": "Bảng giao dịch đơn hàng / hợp đồng tổng hợp đa kênh (Header)",
+        "rows": 16670,
+        "cols": 14,
+        "col_profiles": [
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_02_00001"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_02_00014"
+          },
+          {
+            "col": "consultation_id",
+            "empty_pct": "84.5%",
+            "sample": "LEAD_02_00001"
+          },
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_02_08"
+          },
+          {
+            "col": "sales_channel",
+            "empty_pct": "0.0%",
+            "sample": "Website Chính hãng"
+          },
+          {
+            "col": "platform",
+            "empty_pct": "0.0%",
+            "sample": "App / Sàn TMĐT"
+          },
+          {
+            "col": "order_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-11-13"
+          },
+          {
+            "col": "completed_date",
+            "empty_pct": "5.0%",
+            "sample": "2025-11-15"
+          },
+          {
+            "col": "voucher_code",
+            "empty_pct": "73.7%",
+            "sample": "PROMO_02_02"
+          },
+          {
+            "col": "gross_amount_vnd",
+            "empty_pct": "0.0%",
+            "sample": "860000"
+          },
+          {
+            "col": "discount_amount_vnd",
+            "empty_pct": "0.0%",
+            "sample": "0"
+          },
+          {
+            "col": "channel_and_ship_fee_vnd",
+            "empty_pct": "0.0%",
+            "sample": "17200"
+          },
+          {
+            "col": "net_revenue_vnd",
+            "empty_pct": "0.4%",
+            "sample": "860000"
+          },
+          {
+            "col": "order_status",
+            "empty_pct": "0.0%",
+            "sample": "Hoàn tất"
+          }
+        ]
+      },
+      {
+        "filename": "order_items.csv",
+        "table_name": "order_items",
+        "description": "Bảng chi tiết từng dòng sản phẩm, kích cỡ/tùy chọn và mã lô trong đơn hàng (Line Items)",
+        "rows": 26654,
+        "cols": 8,
+        "col_profiles": [
+          {
+            "col": "order_item_id",
+            "empty_pct": "0.0%",
+            "sample": "ITEM_02_000001"
+          },
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_02_00001"
+          },
+          {
+            "col": "product_id",
+            "empty_pct": "0.0%",
+            "sample": "CC_SKU_021"
+          },
+          {
+            "col": "size_or_option",
+            "empty_pct": "0.0%",
+            "sample": "Tiêu chuẩn"
+          },
+          {
+            "col": "batch_or_version",
+            "empty_pct": "0.0%",
+            "sample": "BATCH_2025_V2"
+          },
+          {
+            "col": "quantity",
+            "empty_pct": "0.0%",
+            "sample": "1"
+          },
+          {
+            "col": "unit_price_vnd",
+            "empty_pct": "0.0%",
+            "sample": "465000"
+          },
+          {
+            "col": "line_subtotal_vnd",
+            "empty_pct": "0.0%",
+            "sample": "465000"
+          }
+        ]
+      },
+      {
+        "filename": "aftersales_reviews.csv",
+        "table_name": "aftersales_reviews",
+        "description": "Dữ liệu đánh giá sao, yêu cầu đổi trả/hoàn phí sau bán và bình luận tiếng Việt tự nhiên",
+        "rows": 5165,
+        "cols": 8,
+        "col_profiles": [
+          {
+            "col": "feedback_id",
+            "empty_pct": "0.0%",
+            "sample": "FB_02_00001"
+          },
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_02_00001"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_02_00014"
+          },
+          {
+            "col": "feedback_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-11-25"
+          },
+          {
+            "col": "star_rating",
+            "empty_pct": "0.0%",
+            "sample": "2"
+          },
+          {
+            "col": "aftersales_action",
+            "empty_pct": "0.0%",
+            "sample": "Yêu cầu đổi trả / Hoàn phí"
+          },
+          {
+            "col": "return_or_support_cost_vnd",
+            "empty_pct": "0.0%",
+            "sample": "65000"
+          },
+          {
+            "col": "customer_verbatim_comment",
+            "empty_pct": "0.0%",
+            "sample": "Nhắn tin hỏi chu trình cho da dầu lúc 9h tối ..."
+          }
+        ]
+      }
+    ],
+    "empirical": {
+      "vanity_repeat_pct": 10.8,
+      "normal_repeat_pct": 60.7,
+      "fast_reply_cr_pct": 36.9,
+      "slow_reply_cr_pct": 9.7,
+      "negative_reviews_cnt": 2708,
+      "direct_return_ship_cost_vnd": 120285000,
+      "duplicate_orders_injected": 70,
+      "duplicate_customers_injected": 210
+    }
+  },
+  "03": {
+    "case_num": "03",
+    "folder": "03_Highlands_ChuoiFnBO2O",
+    "brand_short": "Highlands Coffee",
+    "total_rows": 73577,
+    "tables": [
+      {
+        "filename": "products_catalog.csv",
+        "table_name": "products_catalog",
+        "description": "Danh mục sản phẩm / gói giải pháp, giá niêm yết và giá vốn",
+        "rows": 48,
+        "cols": 7,
+        "col_profiles": [
+          {
+            "col": "product_id",
+            "empty_pct": "0.0%",
+            "sample": "HL_ITEM_001"
+          },
+          {
+            "col": "product_name",
+            "empty_pct": "0.0%",
+            "sample": "Phin Sữa Đá - Mẫu 1"
+          },
+          {
+            "col": "category",
+            "empty_pct": "0.0%",
+            "sample": "Cà phê truyền thống"
+          },
+          {
+            "col": "spec_or_segment_note",
+            "empty_pct": "0.0%",
+            "sample": "Giá vốn thấp 24%"
+          },
+          {
+            "col": "list_price_vnd",
+            "empty_pct": "0.0%",
+            "sample": "39000"
+          },
+          {
+            "col": "unit_cost_vnd",
+            "empty_pct": "4.2%",
+            "sample": "9500"
+          },
+          {
+            "col": "active_from",
+            "empty_pct": "0.0%",
+            "sample": "2024-01-01"
+          }
+        ]
+      },
+      {
+        "filename": "marketing_campaigns.csv",
+        "table_name": "marketing_campaigns",
+        "description": "Chiến dịch Digital Marketing, kênh nguồn, ngân sách, lượt hiển thị & nhấp chuột",
+        "rows": 30,
+        "cols": 9,
+        "col_profiles": [
+          {
+            "col": "campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_03_01"
+          },
+          {
+            "col": "campaign_name",
+            "empty_pct": "0.0%",
+            "sample": "Quảng cáo đồng giá INSTALL19K - Đợt 1"
+          },
+          {
+            "col": "source_channel",
+            "empty_pct": "0.0%",
+            "sample": "Quảng cáo đồng giá INSTALL19K"
+          },
+          {
+            "col": "funnel_stage",
+            "empty_pct": "0.0%",
+            "sample": "TOFU - Thu hút rộng"
+          },
+          {
+            "col": "promo_code",
+            "empty_pct": "0.0%",
+            "sample": "INSTALL19K"
+          },
+          {
+            "col": "start_month",
+            "empty_pct": "0.0%",
+            "sample": "2024-01"
+          },
+          {
+            "col": "spend_vnd",
+            "empty_pct": "0.0%",
+            "sample": "55000000"
+          },
+          {
+            "col": "impressions",
+            "empty_pct": "0.0%",
+            "sample": "779058"
+          },
+          {
+            "col": "clicks",
+            "empty_pct": "0.0%",
+            "sample": "18549"
+          }
+        ]
+      },
+      {
+        "filename": "sales_team_or_stores.csv",
+        "table_name": "sales_team_or_stores",
+        "description": "Danh sách điểm bán / chuyên viên tư vấn bán hàng, ca trực và ghi chú phương pháp",
+        "rows": 24,
+        "cols": 7,
+        "col_profiles": [
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_03_01"
+          },
+          {
+            "col": "unit_or_rep_name",
+            "empty_pct": "0.0%",
+            "sample": "Đội/Điểm bán Highlands Coffee #01 (Lê Minh Mai)"
+          },
+          {
+            "col": "city",
+            "empty_pct": "0.0%",
+            "sample": "TP. Hồ Chí Minh"
+          },
+          {
+            "col": "region",
+            "empty_pct": "0.0%",
+            "sample": "Miền Nam"
+          },
+          {
+            "col": "shift_group",
+            "empty_pct": "0.0%",
+            "sample": "Ca hành chính (08h-18h)"
+          },
+          {
+            "col": "tenure_months",
+            "empty_pct": "0.0%",
+            "sample": "33"
+          },
+          {
+            "col": "sales_approach_note",
+            "empty_pct": "0.0%",
+            "sample": "Kịch bản SPIN & Upsell chuẩn"
+          }
+        ]
+      },
+      {
+        "filename": "customers.csv",
+        "table_name": "customers",
+        "description": "Hồ sơ khách hàng, phân khúc, tỉnh/thành, kênh thu hút đầu tiên và thông tin liên hệ",
+        "rows": 11410,
+        "cols": 10,
+        "col_profiles": [
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_03_00001"
+          },
+          {
+            "col": "full_name",
+            "empty_pct": "0.0%",
+            "sample": "Hồ Thanh Tú"
+          },
+          {
+            "col": "phone",
+            "empty_pct": "0.0%",
+            "sample": "0354397477"
+          },
+          {
+            "col": "email",
+            "empty_pct": "11.6%",
+            "sample": "khachhang1@example.vn"
+          },
+          {
+            "col": "province",
+            "empty_pct": "2.1%",
+            "sample": "Đồng Nai"
+          },
+          {
+            "col": "customer_segment",
+            "empty_pct": "0.0%",
+            "sample": "Gia đình trẻ"
+          },
+          {
+            "col": "first_campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_03_27"
+          },
+          {
+            "col": "acquisition_source",
+            "empty_pct": "0.0%",
+            "sample": "Quét QR tại quầy thu ngân"
+          },
+          {
+            "col": "signup_date",
+            "empty_pct": "0.0%",
+            "sample": "2024-01-29"
+          },
+          {
+            "col": "birth_year",
+            "empty_pct": "0.0%",
+            "sample": "1978"
+          }
+        ]
+      },
+      {
+        "filename": "leads_and_consultations.csv",
+        "table_name": "leads_and_consultations",
+        "description": "Nhật ký Lead & phiên tư vấn bán hàng (thời gian phản hồi, lý do từ chối, kết quả chốt)",
+        "rows": 13500,
+        "cols": 10,
+        "col_profiles": [
+          {
+            "col": "consultation_id",
+            "empty_pct": "0.0%",
+            "sample": "LEAD_03_00001"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_03_00014"
+          },
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_03_08"
+          },
+          {
+            "col": "campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_03_12"
+          },
+          {
+            "col": "contact_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-06-18"
+          },
+          {
+            "col": "contact_hour",
+            "empty_pct": "0.0%",
+            "sample": "21"
+          },
+          {
+            "col": "device_or_touchpoint",
+            "empty_pct": "0.0%",
+            "sample": "Zalo/Inbox Chat"
+          },
+          {
+            "col": "first_reply_minutes",
+            "empty_pct": "0.0%",
+            "sample": "166"
+          },
+          {
+            "col": "objection_or_topic",
+            "empty_pct": "0.0%",
+            "sample": "Giờ nghỉ trưa/sáng xếp hàng chờ lấy nước quá ..."
+          },
+          {
+            "col": "consultation_outcome",
+            "empty_pct": "0.0%",
+            "sample": "Chưa chốt - Rơi phễu"
+          }
+        ]
+      },
+      {
+        "filename": "orders.csv",
+        "table_name": "orders",
+        "description": "Bảng giao dịch đơn hàng / hợp đồng tổng hợp đa kênh (Header)",
+        "rows": 16670,
+        "cols": 14,
+        "col_profiles": [
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_03_00001"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_03_00053"
+          },
+          {
+            "col": "consultation_id",
+            "empty_pct": "84.8%",
+            "sample": "LEAD_03_00004"
+          },
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_03_05"
+          },
+          {
+            "col": "sales_channel",
+            "empty_pct": "0.0%",
+            "sample": "Tại quầy POS"
+          },
+          {
+            "col": "platform",
+            "empty_pct": "0.0%",
+            "sample": "App / Sàn TMĐT"
+          },
+          {
+            "col": "order_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-02-13"
+          },
+          {
+            "col": "completed_date",
+            "empty_pct": "5.2%",
+            "sample": "2025-02-15"
+          },
+          {
+            "col": "voucher_code",
+            "empty_pct": "73.9%",
+            "sample": "INSTALL19K"
+          },
+          {
+            "col": "gross_amount_vnd",
+            "empty_pct": "0.0%",
+            "sample": "195000"
+          },
+          {
+            "col": "discount_amount_vnd",
+            "empty_pct": "0.0%",
+            "sample": "0"
+          },
+          {
+            "col": "channel_and_ship_fee_vnd",
+            "empty_pct": "0.0%",
+            "sample": "3900"
+          },
+          {
+            "col": "net_revenue_vnd",
+            "empty_pct": "0.3%",
+            "sample": "195000"
+          },
+          {
+            "col": "order_status",
+            "empty_pct": "0.0%",
+            "sample": "Hoàn tất"
+          }
+        ]
+      },
+      {
+        "filename": "order_items.csv",
+        "table_name": "order_items",
+        "description": "Bảng chi tiết từng dòng sản phẩm, kích cỡ/tùy chọn và mã lô trong đơn hàng (Line Items)",
+        "rows": 26663,
+        "cols": 8,
+        "col_profiles": [
+          {
+            "col": "order_item_id",
+            "empty_pct": "0.0%",
+            "sample": "ITEM_03_000001"
+          },
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_03_00001"
+          },
+          {
+            "col": "product_id",
+            "empty_pct": "0.0%",
+            "sample": "HL_ITEM_048"
+          },
+          {
+            "col": "size_or_option",
+            "empty_pct": "0.0%",
+            "sample": "Tiêu chuẩn"
+          },
+          {
+            "col": "batch_or_version",
+            "empty_pct": "0.0%",
+            "sample": "BATCH_STD_V1"
+          },
+          {
+            "col": "quantity",
+            "empty_pct": "0.0%",
+            "sample": "3"
+          },
+          {
+            "col": "unit_price_vnd",
+            "empty_pct": "0.0%",
+            "sample": "39000"
+          },
+          {
+            "col": "line_subtotal_vnd",
+            "empty_pct": "0.0%",
+            "sample": "117000"
+          }
+        ]
+      },
+      {
+        "filename": "aftersales_reviews.csv",
+        "table_name": "aftersales_reviews",
+        "description": "Dữ liệu đánh giá sao, yêu cầu đổi trả/hoàn phí sau bán và bình luận tiếng Việt tự nhiên",
+        "rows": 5232,
+        "cols": 8,
+        "col_profiles": [
+          {
+            "col": "feedback_id",
+            "empty_pct": "0.0%",
+            "sample": "FB_03_00001"
+          },
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_03_00001"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_03_00053"
+          },
+          {
+            "col": "feedback_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-02-19"
+          },
+          {
+            "col": "star_rating",
+            "empty_pct": "0.0%",
+            "sample": "4"
+          },
+          {
+            "col": "aftersales_action",
+            "empty_pct": "0.0%",
+            "sample": "Không đổi trả"
+          },
+          {
+            "col": "return_or_support_cost_vnd",
+            "empty_pct": "0.0%",
+            "sample": "0"
+          },
+          {
+            "col": "customer_verbatim_comment",
+            "empty_pct": "0.0%",
+            "sample": "Đặt trước trên App Thành viên ghé quầy nhận n..."
+          }
+        ]
+      }
+    ],
+    "empirical": {
+      "vanity_repeat_pct": 8.7,
+      "normal_repeat_pct": 60.4,
+      "fast_reply_cr_pct": 36.5,
+      "slow_reply_cr_pct": 9.6,
+      "negative_reviews_cnt": 2754,
+      "direct_return_ship_cost_vnd": 123415000,
+      "duplicate_orders_injected": 70,
+      "duplicate_customers_injected": 210
+    }
+  },
+  "04": {
+    "case_num": "04",
+    "folder": "04_CellphoneS_BanLeCongNghe",
+    "brand_short": "CellphoneS",
+    "total_rows": 73322,
+    "tables": [
+      {
+        "filename": "products_catalog.csv",
+        "table_name": "products_catalog",
+        "description": "Danh mục sản phẩm / gói giải pháp, giá niêm yết và giá vốn",
+        "rows": 48,
+        "cols": 7,
+        "col_profiles": [
+          {
+            "col": "product_id",
+            "empty_pct": "0.0%",
+            "sample": "CPS_SKU_001"
+          },
+          {
+            "col": "product_name",
+            "empty_pct": "0.0%",
+            "sample": "Smartphone Flagship Pro Max 256GB - Mẫu 1"
+          },
+          {
+            "col": "category",
+            "empty_pct": "0.0%",
+            "sample": "Điện thoại cao cấp"
+          },
+          {
+            "col": "spec_or_segment_note",
+            "empty_pct": "0.0%",
+            "sample": "NCC Chính hãng A"
+          },
+          {
+            "col": "list_price_vnd",
+            "empty_pct": "0.0%",
+            "sample": "29990000"
+          },
+          {
+            "col": "unit_cost_vnd",
+            "empty_pct": "4.2%",
+            "sample": "27600000"
+          },
+          {
+            "col": "active_from",
+            "empty_pct": "0.0%",
+            "sample": "2024-01-01"
+          }
+        ]
+      },
+      {
+        "filename": "marketing_campaigns.csv",
+        "table_name": "marketing_campaigns",
+        "description": "Chiến dịch Digital Marketing, kênh nguồn, ngân sách, lượt hiển thị & nhấp chuột",
+        "rows": 30,
+        "cols": 9,
+        "col_profiles": [
+          {
+            "col": "campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_04_01"
+          },
+          {
+            "col": "campaign_name",
+            "empty_pct": "0.0%",
+            "sample": "Google Search Thu cũ / Giá máy - Đợt 1"
+          },
+          {
+            "col": "source_channel",
+            "empty_pct": "0.0%",
+            "sample": "Google Search Thu cũ / Giá máy"
+          },
+          {
+            "col": "funnel_stage",
+            "empty_pct": "0.0%",
+            "sample": "MOFU - Cân nhắc"
+          },
+          {
+            "col": "promo_code",
+            "empty_pct": "0.0%",
+            "sample": "PROMO_04_01"
+          },
+          {
+            "col": "start_month",
+            "empty_pct": "0.0%",
+            "sample": "2024-01"
+          },
+          {
+            "col": "spend_vnd",
+            "empty_pct": "0.0%",
+            "sample": "45000000"
+          },
+          {
+            "col": "impressions",
+            "empty_pct": "0.0%",
+            "sample": "275168"
+          },
+          {
+            "col": "clicks",
+            "empty_pct": "0.0%",
+            "sample": "8599"
+          }
+        ]
+      },
+      {
+        "filename": "sales_team_or_stores.csv",
+        "table_name": "sales_team_or_stores",
+        "description": "Danh sách điểm bán / chuyên viên tư vấn bán hàng, ca trực và ghi chú phương pháp",
+        "rows": 24,
+        "cols": 7,
+        "col_profiles": [
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_04_01"
+          },
+          {
+            "col": "unit_or_rep_name",
+            "empty_pct": "0.0%",
+            "sample": "Đội/Điểm bán CellphoneS #01 (Phạm Quốc Hiếu)"
+          },
+          {
+            "col": "city",
+            "empty_pct": "0.0%",
+            "sample": "TP. Hồ Chí Minh"
+          },
+          {
+            "col": "region",
+            "empty_pct": "0.0%",
+            "sample": "Miền Nam"
+          },
+          {
+            "col": "shift_group",
+            "empty_pct": "0.0%",
+            "sample": "Ca hành chính (08h-18h)"
+          },
+          {
+            "col": "tenure_months",
+            "empty_pct": "0.0%",
+            "sample": "12"
+          },
+          {
+            "col": "sales_approach_note",
+            "empty_pct": "0.0%",
+            "sample": "Kịch bản SPIN & Upsell chuẩn"
+          }
+        ]
+      },
+      {
+        "filename": "customers.csv",
+        "table_name": "customers",
+        "description": "Hồ sơ khách hàng, phân khúc, tỉnh/thành, kênh thu hút đầu tiên và thông tin liên hệ",
+        "rows": 11410,
+        "cols": 10,
+        "col_profiles": [
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_04_00001"
+          },
+          {
+            "col": "full_name",
+            "empty_pct": "0.0%",
+            "sample": "Vũ Hoàng Hiếu"
+          },
+          {
+            "col": "phone",
+            "empty_pct": "0.0%",
+            "sample": "907142114"
+          },
+          {
+            "col": "email",
+            "empty_pct": "11.1%",
+            "sample": "khachhang1@example.vn"
+          },
+          {
+            "col": "province",
+            "empty_pct": "2.2%",
+            "sample": "Bình Dương"
+          },
+          {
+            "col": "customer_segment",
+            "empty_pct": "0.0%",
+            "sample": "Gia đình trẻ"
+          },
+          {
+            "col": "first_campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_04_27"
+          },
+          {
+            "col": "acquisition_source",
+            "empty_pct": "0.0%",
+            "sample": "WEBSITE BẢNG ĐỊNH GIÁ TRADE-IN"
+          },
+          {
+            "col": "signup_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-03-22"
+          },
+          {
+            "col": "birth_year",
+            "empty_pct": "0.0%",
+            "sample": "1991"
+          }
+        ]
+      },
+      {
+        "filename": "leads_and_consultations.csv",
+        "table_name": "leads_and_consultations",
+        "description": "Nhật ký Lead & phiên tư vấn bán hàng (thời gian phản hồi, lý do từ chối, kết quả chốt)",
+        "rows": 13500,
+        "cols": 10,
+        "col_profiles": [
+          {
+            "col": "consultation_id",
+            "empty_pct": "0.0%",
+            "sample": "LEAD_04_00001"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_04_00014"
+          },
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_04_08"
+          },
+          {
+            "col": "campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_04_09"
+          },
+          {
+            "col": "contact_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-10-06"
+          },
+          {
+            "col": "contact_hour",
+            "empty_pct": "0.0%",
+            "sample": "11"
+          },
+          {
+            "col": "device_or_touchpoint",
+            "empty_pct": "0.0%",
+            "sample": "Zalo/Inbox Chat"
+          },
+          {
+            "col": "first_reply_minutes",
+            "empty_pct": "0.0%",
+            "sample": "12"
+          },
+          {
+            "col": "objection_or_topic",
+            "empty_pct": "0.0%",
+            "sample": "Ra showroom cuối tuần nhưng màu Titan 256GB đ..."
+          },
+          {
+            "col": "consultation_outcome",
+            "empty_pct": "0.0%",
+            "sample": "Chưa chốt - Rơi phễu"
+          }
+        ]
+      },
+      {
+        "filename": "orders.csv",
+        "table_name": "orders",
+        "description": "Bảng giao dịch đơn hàng / hợp đồng tổng hợp đa kênh (Header)",
+        "rows": 16670,
+        "cols": 14,
+        "col_profiles": [
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_04_00001"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_04_00196"
+          },
+          {
+            "col": "consultation_id",
+            "empty_pct": "84.4%",
+            "sample": "LEAD_04_00015"
+          },
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_04_10"
+          },
+          {
+            "col": "sales_channel",
+            "empty_pct": "0.0%",
+            "sample": "Tư vấn Chat/Hotline Chốt đơn"
+          },
+          {
+            "col": "platform",
+            "empty_pct": "0.0%",
+            "sample": "App / Sàn TMĐT"
+          },
+          {
+            "col": "order_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-06-03"
+          },
+          {
+            "col": "completed_date",
+            "empty_pct": "5.2%",
+            "sample": "2025-06-05"
+          },
+          {
+            "col": "voucher_code",
+            "empty_pct": "73.4%",
+            "sample": "MINIGAME50"
+          },
+          {
+            "col": "gross_amount_vnd",
+            "empty_pct": "0.0%",
+            "sample": "31270000"
+          },
+          {
+            "col": "discount_amount_vnd",
+            "empty_pct": "0.0%",
+            "sample": "0"
+          },
+          {
+            "col": "channel_and_ship_fee_vnd",
+            "empty_pct": "0.0%",
+            "sample": "625400"
+          },
+          {
+            "col": "net_revenue_vnd",
+            "empty_pct": "0.3%",
+            "sample": "31270000"
+          },
+          {
+            "col": "order_status",
+            "empty_pct": "0.0%",
+            "sample": "Hoàn tất"
+          }
+        ]
+      },
+      {
+        "filename": "order_items.csv",
+        "table_name": "order_items",
+        "description": "Bảng chi tiết từng dòng sản phẩm, kích cỡ/tùy chọn và mã lô trong đơn hàng (Line Items)",
+        "rows": 26719,
+        "cols": 8,
+        "col_profiles": [
+          {
+            "col": "order_item_id",
+            "empty_pct": "0.0%",
+            "sample": "ITEM_04_000001"
+          },
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_04_00001"
+          },
+          {
+            "col": "product_id",
+            "empty_pct": "0.0%",
+            "sample": "CPS_SKU_023"
+          },
+          {
+            "col": "size_or_option",
+            "empty_pct": "0.0%",
+            "sample": "Tiêu chuẩn"
+          },
+          {
+            "col": "batch_or_version",
+            "empty_pct": "0.0%",
+            "sample": "BATCH_2025_V2"
+          },
+          {
+            "col": "quantity",
+            "empty_pct": "0.0%",
+            "sample": "1"
+          },
+          {
+            "col": "unit_price_vnd",
+            "empty_pct": "0.0%",
+            "sample": "590000"
+          },
+          {
+            "col": "line_subtotal_vnd",
+            "empty_pct": "0.0%",
+            "sample": "590000"
+          }
+        ]
+      },
+      {
+        "filename": "aftersales_reviews.csv",
+        "table_name": "aftersales_reviews",
+        "description": "Dữ liệu đánh giá sao, yêu cầu đổi trả/hoàn phí sau bán và bình luận tiếng Việt tự nhiên",
+        "rows": 4921,
+        "cols": 8,
+        "col_profiles": [
+          {
+            "col": "feedback_id",
+            "empty_pct": "0.0%",
+            "sample": "FB_04_00001"
+          },
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_04_00002"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_04_00209"
+          },
+          {
+            "col": "feedback_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-07-10"
+          },
+          {
+            "col": "star_rating",
+            "empty_pct": "0.0%",
+            "sample": "5"
+          },
+          {
+            "col": "aftersales_action",
+            "empty_pct": "0.0%",
+            "sample": "Không đổi trả"
+          },
+          {
+            "col": "return_or_support_cost_vnd",
+            "empty_pct": "0.0%",
+            "sample": "0"
+          },
+          {
+            "col": "customer_verbatim_comment",
+            "empty_pct": "0.0%",
+            "sample": "Bạn tư vấn gửi ngay bảng khung giá thu cũ 4 m..."
+          }
+        ]
+      }
+    ],
+    "empirical": {
+      "vanity_repeat_pct": 11.2,
+      "normal_repeat_pct": 60.5,
+      "fast_reply_cr_pct": 36.8,
+      "slow_reply_cr_pct": 9.7,
+      "negative_reviews_cnt": 2344,
+      "direct_return_ship_cost_vnd": 104495000,
+      "duplicate_orders_injected": 70,
+      "duplicate_customers_injected": 210
+    }
+  },
+  "05": {
+    "case_num": "05",
+    "folder": "05_PNJ_TrangSucTuVanO2O",
+    "brand_short": "PNJ",
+    "total_rows": 73449,
+    "tables": [
+      {
+        "filename": "products_catalog.csv",
+        "table_name": "products_catalog",
+        "description": "Danh mục sản phẩm / gói giải pháp, giá niêm yết và giá vốn",
+        "rows": 48,
+        "cols": 7,
+        "col_profiles": [
+          {
+            "col": "product_id",
+            "empty_pct": "0.0%",
+            "sample": "PNJ_SKU_001"
+          },
+          {
+            "col": "product_name",
+            "empty_pct": "0.0%",
+            "sample": "Nhẫn Cầu Hôn Kim Cương GIA 4.5ly Vàng Trắng 1..."
+          },
+          {
+            "col": "category",
+            "empty_pct": "0.0%",
+            "sample": "Trang sức Kim cương"
+          },
+          {
+            "col": "spec_or_segment_note",
+            "empty_pct": "0.0%",
+            "sample": "Dịp Cầu hôn"
+          },
+          {
+            "col": "list_price_vnd",
+            "empty_pct": "0.0%",
+            "sample": "28500000"
+          },
+          {
+            "col": "unit_cost_vnd",
+            "empty_pct": "4.2%",
+            "sample": "19400000"
+          },
+          {
+            "col": "active_from",
+            "empty_pct": "0.0%",
+            "sample": "2024-01-01"
+          }
+        ]
+      },
+      {
+        "filename": "marketing_campaigns.csv",
+        "table_name": "marketing_campaigns",
+        "description": "Chiến dịch Digital Marketing, kênh nguồn, ngân sách, lượt hiển thị & nhấp chuột",
+        "rows": 30,
+        "cols": 9,
+        "col_profiles": [
+          {
+            "col": "campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_05_01"
+          },
+          {
+            "col": "campaign_name",
+            "empty_pct": "0.0%",
+            "sample": "Chiến dịch Đặt hẹn Mùa cưới / Lễ kỷ niệm - Đợt 1"
+          },
+          {
+            "col": "source_channel",
+            "empty_pct": "0.0%",
+            "sample": "Chiến dịch Đặt hẹn Mùa cưới / Lễ kỷ niệm"
+          },
+          {
+            "col": "funnel_stage",
+            "empty_pct": "0.0%",
+            "sample": "MOFU - Cân nhắc"
+          },
+          {
+            "col": "promo_code",
+            "empty_pct": "0.0%",
+            "sample": "PROMO_05_01"
+          },
+          {
+            "col": "start_month",
+            "empty_pct": "0.0%",
+            "sample": "2024-01"
+          },
+          {
+            "col": "spend_vnd",
+            "empty_pct": "0.0%",
+            "sample": "92000000"
+          },
+          {
+            "col": "impressions",
+            "empty_pct": "0.0%",
+            "sample": "950105"
+          },
+          {
+            "col": "clicks",
+            "empty_pct": "0.0%",
+            "sample": "20215"
+          }
+        ]
+      },
+      {
+        "filename": "sales_team_or_stores.csv",
+        "table_name": "sales_team_or_stores",
+        "description": "Danh sách điểm bán / chuyên viên tư vấn bán hàng, ca trực và ghi chú phương pháp",
+        "rows": 24,
+        "cols": 7,
+        "col_profiles": [
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_05_01"
+          },
+          {
+            "col": "unit_or_rep_name",
+            "empty_pct": "0.0%",
+            "sample": "Đội/Điểm bán PNJ #01 (Nguyễn Hải Dũng)"
+          },
+          {
+            "col": "city",
+            "empty_pct": "0.0%",
+            "sample": "TP. Hồ Chí Minh"
+          },
+          {
+            "col": "region",
+            "empty_pct": "0.0%",
+            "sample": "Miền Nam"
+          },
+          {
+            "col": "shift_group",
+            "empty_pct": "0.0%",
+            "sample": "Ca hành chính (08h-18h)"
+          },
+          {
+            "col": "tenure_months",
+            "empty_pct": "0.0%",
+            "sample": "14"
+          },
+          {
+            "col": "sales_approach_note",
+            "empty_pct": "0.0%",
+            "sample": "Kịch bản SPIN & Upsell chuẩn"
+          }
+        ]
+      },
+      {
+        "filename": "customers.csv",
+        "table_name": "customers",
+        "description": "Hồ sơ khách hàng, phân khúc, tỉnh/thành, kênh thu hút đầu tiên và thông tin liên hệ",
+        "rows": 11410,
+        "cols": 10,
+        "col_profiles": [
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_05_00001"
+          },
+          {
+            "col": "full_name",
+            "empty_pct": "0.0%",
+            "sample": "Lê Tuấn Tú"
+          },
+          {
+            "col": "phone",
+            "empty_pct": "0.0%",
+            "sample": "0949205008"
+          },
+          {
+            "col": "email",
+            "empty_pct": "11.6%",
+            "sample": "khachhang1@example.vn"
+          },
+          {
+            "col": "province",
+            "empty_pct": "2.1%",
+            "sample": "Hải Phòng"
+          },
+          {
+            "col": "customer_segment",
+            "empty_pct": "0.0%",
+            "sample": "Khách hàng VIP"
+          },
+          {
+            "col": "first_campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_05_08"
+          },
+          {
+            "col": "acquisition_source",
+            "empty_pct": "0.0%",
+            "sample": "Quảng cáo Facebook Đại trà quanh năm"
+          },
+          {
+            "col": "signup_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-06-27"
+          },
+          {
+            "col": "birth_year",
+            "empty_pct": "0.0%",
+            "sample": "1986"
+          }
+        ]
+      },
+      {
+        "filename": "leads_and_consultations.csv",
+        "table_name": "leads_and_consultations",
+        "description": "Nhật ký Lead & phiên tư vấn bán hàng (thời gian phản hồi, lý do từ chối, kết quả chốt)",
+        "rows": 13500,
+        "cols": 10,
+        "col_profiles": [
+          {
+            "col": "consultation_id",
+            "empty_pct": "0.0%",
+            "sample": "LEAD_05_00001"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_05_00014"
+          },
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_05_08"
+          },
+          {
+            "col": "campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_05_10"
+          },
+          {
+            "col": "contact_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-08-07"
+          },
+          {
+            "col": "contact_hour",
+            "empty_pct": "0.0%",
+            "sample": "9"
+          },
+          {
+            "col": "device_or_touchpoint",
+            "empty_pct": "0.0%",
+            "sample": "Hotline/Showroom"
+          },
+          {
+            "col": "first_reply_minutes",
+            "empty_pct": "0.0%",
+            "sample": "6"
+          },
+          {
+            "col": "objection_or_topic",
+            "empty_pct": "0.0%",
+            "sample": "Khách đồng ý chốt sau khi được giải đáp rõ lợ..."
+          },
+          {
+            "col": "consultation_outcome",
+            "empty_pct": "0.0%",
+            "sample": "Chốt đơn thành công"
+          }
+        ]
+      },
+      {
+        "filename": "orders.csv",
+        "table_name": "orders",
+        "description": "Bảng giao dịch đơn hàng / hợp đồng tổng hợp đa kênh (Header)",
+        "rows": 16670,
+        "cols": 14,
+        "col_profiles": [
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_05_00001"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_05_00014"
+          },
+          {
+            "col": "consultation_id",
+            "empty_pct": "84.6%",
+            "sample": "LEAD_05_00001"
+          },
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_05_08"
+          },
+          {
+            "col": "sales_channel",
+            "empty_pct": "0.0%",
+            "sample": "Tư vấn Chat Zalo/Facebook VIP"
+          },
+          {
+            "col": "platform",
+            "empty_pct": "0.0%",
+            "sample": "Tại quầy O2O"
+          },
+          {
+            "col": "order_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-08-07"
+          },
+          {
+            "col": "completed_date",
+            "empty_pct": "5.0%",
+            "sample": "2025-08-08"
+          },
+          {
+            "col": "voucher_code",
+            "empty_pct": "73.9%",
+            "sample": "PROMO_05_02"
+          },
+          {
+            "col": "gross_amount_vnd",
+            "empty_pct": "0.0%",
+            "sample": "15390000"
+          },
+          {
+            "col": "discount_amount_vnd",
+            "empty_pct": "0.0%",
+            "sample": "0"
+          },
+          {
+            "col": "channel_and_ship_fee_vnd",
+            "empty_pct": "0.0%",
+            "sample": "307800"
+          },
+          {
+            "col": "net_revenue_vnd",
+            "empty_pct": "0.3%",
+            "sample": "15390000"
+          },
+          {
+            "col": "order_status",
+            "empty_pct": "0.0%",
+            "sample": "Hoàn tất"
+          }
+        ]
+      },
+      {
+        "filename": "order_items.csv",
+        "table_name": "order_items",
+        "description": "Bảng chi tiết từng dòng sản phẩm, kích cỡ/tùy chọn và mã lô trong đơn hàng (Line Items)",
+        "rows": 26510,
+        "cols": 8,
+        "col_profiles": [
+          {
+            "col": "order_item_id",
+            "empty_pct": "0.0%",
+            "sample": "ITEM_05_000001"
+          },
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_05_00001"
+          },
+          {
+            "col": "product_id",
+            "empty_pct": "0.0%",
+            "sample": "PNJ_SKU_014"
+          },
+          {
+            "col": "size_or_option",
+            "empty_pct": "0.0%",
+            "sample": "Ni 10"
+          },
+          {
+            "col": "batch_or_version",
+            "empty_pct": "0.0%",
+            "sample": "BATCH_2025_V2"
+          },
+          {
+            "col": "quantity",
+            "empty_pct": "0.0%",
+            "sample": "1"
+          },
+          {
+            "col": "unit_price_vnd",
+            "empty_pct": "0.0%",
+            "sample": "890000"
+          },
+          {
+            "col": "line_subtotal_vnd",
+            "empty_pct": "0.0%",
+            "sample": "890000"
+          }
+        ]
+      },
+      {
+        "filename": "aftersales_reviews.csv",
+        "table_name": "aftersales_reviews",
+        "description": "Dữ liệu đánh giá sao, yêu cầu đổi trả/hoàn phí sau bán và bình luận tiếng Việt tự nhiên",
+        "rows": 5257,
+        "cols": 8,
+        "col_profiles": [
+          {
+            "col": "feedback_id",
+            "empty_pct": "0.0%",
+            "sample": "FB_05_00001"
+          },
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_05_00003"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_05_00248"
+          },
+          {
+            "col": "feedback_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-07-24"
+          },
+          {
+            "col": "star_rating",
+            "empty_pct": "0.0%",
+            "sample": "2"
+          },
+          {
+            "col": "aftersales_action",
+            "empty_pct": "0.0%",
+            "sample": "Phàn nàn dịch vụ"
+          },
+          {
+            "col": "return_or_support_cost_vnd",
+            "empty_pct": "0.0%",
+            "sample": "0"
+          },
+          {
+            "col": "customer_verbatim_comment",
+            "empty_pct": "0.0%",
+            "sample": "Bạn nhân viên mới ở quầy giải thích quy định ..."
+          }
+        ]
+      }
+    ],
+    "empirical": {
+      "vanity_repeat_pct": 11.4,
+      "normal_repeat_pct": 60.7,
+      "fast_reply_cr_pct": 36.9,
+      "slow_reply_cr_pct": 9.3,
+      "negative_reviews_cnt": 2770,
+      "direct_return_ship_cost_vnd": 128080000,
+      "duplicate_orders_injected": 70,
+      "duplicate_customers_injected": 210
+    }
+  },
+  "06": {
+    "case_num": "06",
+    "folder": "06_PREP_GiaoDucTrucTuyen",
+    "brand_short": "PREP",
+    "total_rows": 73571,
+    "tables": [
+      {
+        "filename": "products_catalog.csv",
+        "table_name": "products_catalog",
+        "description": "Danh mục sản phẩm / gói giải pháp, giá niêm yết và giá vốn",
+        "rows": 48,
+        "cols": 7,
+        "col_profiles": [
+          {
+            "col": "product_id",
+            "empty_pct": "0.0%",
+            "sample": "PRP_CRS_001"
+          },
+          {
+            "col": "product_name",
+            "empty_pct": "0.0%",
+            "sample": "Lộ Trình IELTS Từ Mất Gốc Lên 6.5+ Toàn Diện ..."
+          },
+          {
+            "col": "category",
+            "empty_pct": "0.0%",
+            "sample": "Lộ trình IELTS dài hạn"
+          },
+          {
+            "col": "spec_or_segment_note",
+            "empty_pct": "0.0%",
+            "sample": "36 tuần"
+          },
+          {
+            "col": "list_price_vnd",
+            "empty_pct": "0.0%",
+            "sample": "8900000"
+          },
+          {
+            "col": "unit_cost_vnd",
+            "empty_pct": "4.2%",
+            "sample": "2450000"
+          },
+          {
+            "col": "active_from",
+            "empty_pct": "0.0%",
+            "sample": "2024-01-01"
+          }
+        ]
+      },
+      {
+        "filename": "marketing_campaigns.csv",
+        "table_name": "marketing_campaigns",
+        "description": "Chiến dịch Digital Marketing, kênh nguồn, ngân sách, lượt hiển thị & nhấp chuột",
+        "rows": 30,
+        "cols": 9,
+        "col_profiles": [
+          {
+            "col": "campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_06_01"
+          },
+          {
+            "col": "campaign_name",
+            "empty_pct": "0.0%",
+            "sample": "Làm Bài Test Đầu vào Miễn phí trên Web - Đợt 1"
+          },
+          {
+            "col": "source_channel",
+            "empty_pct": "0.0%",
+            "sample": "Làm Bài Test Đầu vào Miễn phí trên Web"
+          },
+          {
+            "col": "funnel_stage",
+            "empty_pct": "0.0%",
+            "sample": "MOFU - Cân nhắc"
+          },
+          {
+            "col": "promo_code",
+            "empty_pct": "0.0%",
+            "sample": "PROMO_06_01"
+          },
+          {
+            "col": "start_month",
+            "empty_pct": "0.0%",
+            "sample": "2024-01"
+          },
+          {
+            "col": "spend_vnd",
+            "empty_pct": "0.0%",
+            "sample": "90000000"
+          },
+          {
+            "col": "impressions",
+            "empty_pct": "0.0%",
+            "sample": "983372"
+          },
+          {
+            "col": "clicks",
+            "empty_pct": "0.0%",
+            "sample": "18911"
+          }
+        ]
+      },
+      {
+        "filename": "sales_team_or_stores.csv",
+        "table_name": "sales_team_or_stores",
+        "description": "Danh sách điểm bán / chuyên viên tư vấn bán hàng, ca trực và ghi chú phương pháp",
+        "rows": 24,
+        "cols": 7,
+        "col_profiles": [
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_06_01"
+          },
+          {
+            "col": "unit_or_rep_name",
+            "empty_pct": "0.0%",
+            "sample": "Đội/Điểm bán PREP #01 (Đỗ Thị An)"
+          },
+          {
+            "col": "city",
+            "empty_pct": "0.0%",
+            "sample": "TP. Hồ Chí Minh"
+          },
+          {
+            "col": "region",
+            "empty_pct": "0.0%",
+            "sample": "Miền Nam"
+          },
+          {
+            "col": "shift_group",
+            "empty_pct": "0.0%",
+            "sample": "Ca hành chính (08h-18h)"
+          },
+          {
+            "col": "tenure_months",
+            "empty_pct": "0.0%",
+            "sample": "25"
+          },
+          {
+            "col": "sales_approach_note",
+            "empty_pct": "0.0%",
+            "sample": "Kịch bản SPIN & Upsell chuẩn"
+          }
+        ]
+      },
+      {
+        "filename": "customers.csv",
+        "table_name": "customers",
+        "description": "Hồ sơ khách hàng, phân khúc, tỉnh/thành, kênh thu hút đầu tiên và thông tin liên hệ",
+        "rows": 11410,
+        "cols": 10,
+        "col_profiles": [
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_06_00001"
+          },
+          {
+            "col": "full_name",
+            "empty_pct": "0.0%",
+            "sample": "Trần Thị Ngân"
+          },
+          {
+            "col": "phone",
+            "empty_pct": "0.0%",
+            "sample": "0971.786.597"
+          },
+          {
+            "col": "email",
+            "empty_pct": "11.5%",
+            "sample": "khachhang1@example.vn"
+          },
+          {
+            "col": "province",
+            "empty_pct": "2.0%",
+            "sample": "Hà Nội"
+          },
+          {
+            "col": "customer_segment",
+            "empty_pct": "0.0%",
+            "sample": "Gia đình trẻ"
+          },
+          {
+            "col": "first_campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_06_15"
+          },
+          {
+            "col": "acquisition_source",
+            "empty_pct": "0.0%",
+            "sample": "Học viên cũ giới thiệu"
+          },
+          {
+            "col": "signup_date",
+            "empty_pct": "0.0%",
+            "sample": "01/06/2024"
+          },
+          {
+            "col": "birth_year",
+            "empty_pct": "0.0%",
+            "sample": "1995"
+          }
+        ]
+      },
+      {
+        "filename": "leads_and_consultations.csv",
+        "table_name": "leads_and_consultations",
+        "description": "Nhật ký Lead & phiên tư vấn bán hàng (thời gian phản hồi, lý do từ chối, kết quả chốt)",
+        "rows": 13500,
+        "cols": 10,
+        "col_profiles": [
+          {
+            "col": "consultation_id",
+            "empty_pct": "0.0%",
+            "sample": "LEAD_06_00001"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_06_00014"
+          },
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_06_08"
+          },
+          {
+            "col": "campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_06_24"
+          },
+          {
+            "col": "contact_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-03-06"
+          },
+          {
+            "col": "contact_hour",
+            "empty_pct": "0.0%",
+            "sample": "14"
+          },
+          {
+            "col": "device_or_touchpoint",
+            "empty_pct": "0.0%",
+            "sample": "Zalo/Inbox Chat"
+          },
+          {
+            "col": "first_reply_minutes",
+            "empty_pct": "0.0%",
+            "sample": "4"
+          },
+          {
+            "col": "objection_or_topic",
+            "empty_pct": "0.0%",
+            "sample": "Băn khoăn bài nói và bài viết học online được..."
+          },
+          {
+            "col": "consultation_outcome",
+            "empty_pct": "0.0%",
+            "sample": "Chưa chốt - Rơi phễu"
+          }
+        ]
+      },
+      {
+        "filename": "orders.csv",
+        "table_name": "orders",
+        "description": "Bảng giao dịch đơn hàng / hợp đồng tổng hợp đa kênh (Header)",
+        "rows": 16670,
+        "cols": 14,
+        "col_profiles": [
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_06_00001"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_06_00040"
+          },
+          {
+            "col": "consultation_id",
+            "empty_pct": "84.2%",
+            "sample": "LEAD_06_00003"
+          },
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_06_22"
+          },
+          {
+            "col": "sales_channel",
+            "empty_pct": "0.0%",
+            "sample": "Tái tục Nâng cấp từ Tài khoản Học viên cũ"
+          },
+          {
+            "col": "platform",
+            "empty_pct": "0.0%",
+            "sample": "Desktop Web"
+          },
+          {
+            "col": "order_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-11-07"
+          },
+          {
+            "col": "completed_date",
+            "empty_pct": "5.2%",
+            "sample": "2025-11-08"
+          },
+          {
+            "col": "voucher_code",
+            "empty_pct": "73.5%",
+            "sample": "PROMO_06_02"
+          },
+          {
+            "col": "gross_amount_vnd",
+            "empty_pct": "0.0%",
+            "sample": "15800000"
+          },
+          {
+            "col": "discount_amount_vnd",
+            "empty_pct": "0.0%",
+            "sample": "0"
+          },
+          {
+            "col": "channel_and_ship_fee_vnd",
+            "empty_pct": "0.0%",
+            "sample": "316000"
+          },
+          {
+            "col": "net_revenue_vnd",
+            "empty_pct": "0.3%",
+            "sample": "15800000"
+          },
+          {
+            "col": "order_status",
+            "empty_pct": "0.0%",
+            "sample": "Hoàn tất"
+          }
+        ]
+      },
+      {
+        "filename": "order_items.csv",
+        "table_name": "order_items",
+        "description": "Bảng chi tiết từng dòng sản phẩm, kích cỡ/tùy chọn và mã lô trong đơn hàng (Line Items)",
+        "rows": 26776,
+        "cols": 8,
+        "col_profiles": [
+          {
+            "col": "order_item_id",
+            "empty_pct": "0.0%",
+            "sample": "ITEM_06_000001"
+          },
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_06_00001"
+          },
+          {
+            "col": "product_id",
+            "empty_pct": "0.0%",
+            "sample": "PRP_CRS_033"
+          },
+          {
+            "col": "size_or_option",
+            "empty_pct": "0.0%",
+            "sample": "Tiêu chuẩn"
+          },
+          {
+            "col": "batch_or_version",
+            "empty_pct": "0.0%",
+            "sample": "BATCH_2025_V2"
+          },
+          {
+            "col": "quantity",
+            "empty_pct": "0.0%",
+            "sample": "1"
+          },
+          {
+            "col": "unit_price_vnd",
+            "empty_pct": "0.0%",
+            "sample": "8900000"
+          },
+          {
+            "col": "line_subtotal_vnd",
+            "empty_pct": "0.0%",
+            "sample": "8900000"
+          }
+        ]
+      },
+      {
+        "filename": "aftersales_reviews.csv",
+        "table_name": "aftersales_reviews",
+        "description": "Dữ liệu đánh giá sao, yêu cầu đổi trả/hoàn phí sau bán và bình luận tiếng Việt tự nhiên",
+        "rows": 5113,
+        "cols": 8,
+        "col_profiles": [
+          {
+            "col": "feedback_id",
+            "empty_pct": "0.0%",
+            "sample": "FB_06_00001"
+          },
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_06_00002"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_06_00079"
+          },
+          {
+            "col": "feedback_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-04-20"
+          },
+          {
+            "col": "star_rating",
+            "empty_pct": "0.0%",
+            "sample": "2"
+          },
+          {
+            "col": "aftersales_action",
+            "empty_pct": "0.0%",
+            "sample": "Yêu cầu đổi trả / Hoàn phí"
+          },
+          {
+            "col": "return_or_support_cost_vnd",
+            "empty_pct": "0.0%",
+            "sample": "45000"
+          },
+          {
+            "col": "customer_verbatim_comment",
+            "empty_pct": "0.0%",
+            "sample": "Làm bài kiểm tra đầu vào trên điện thoại đến ..."
+          }
+        ]
+      }
+    ],
+    "empirical": {
+      "vanity_repeat_pct": 11.1,
+      "normal_repeat_pct": 61.0,
+      "fast_reply_cr_pct": 37.1,
+      "slow_reply_cr_pct": 10.2,
+      "negative_reviews_cnt": 2759,
+      "direct_return_ship_cost_vnd": 126600000,
+      "duplicate_orders_injected": 70,
+      "duplicate_customers_injected": 210
+    }
+  },
+  "07": {
+    "case_num": "07",
+    "folder": "07_Bitis_GiayDepDaKenh",
+    "brand_short": "Biti's",
+    "total_rows": 73325,
+    "tables": [
+      {
+        "filename": "products_catalog.csv",
+        "table_name": "products_catalog",
+        "description": "Danh mục sản phẩm / gói giải pháp, giá niêm yết và giá vốn",
+        "rows": 48,
+        "cols": 7,
+        "col_profiles": [
+          {
+            "col": "product_id",
+            "empty_pct": "0.0%",
+            "sample": "BTS_SKU_001"
+          },
+          {
+            "col": "product_name",
+            "empty_pct": "0.0%",
+            "sample": "Giày Thể Thao Hunter X LiteDash (Phom chuẩn) ..."
+          },
+          {
+            "col": "category",
+            "empty_pct": "0.0%",
+            "sample": "Sneaker Nam Nữ"
+          },
+          {
+            "col": "spec_or_segment_note",
+            "empty_pct": "0.0%",
+            "sample": "Phom chuẩn"
+          },
+          {
+            "col": "list_price_vnd",
+            "empty_pct": "0.0%",
+            "sample": "999000"
+          },
+          {
+            "col": "unit_cost_vnd",
+            "empty_pct": "4.2%",
+            "sample": "460000"
+          },
+          {
+            "col": "active_from",
+            "empty_pct": "0.0%",
+            "sample": "2024-01-01"
+          }
+        ]
+      },
+      {
+        "filename": "marketing_campaigns.csv",
+        "table_name": "marketing_campaigns",
+        "description": "Chiến dịch Digital Marketing, kênh nguồn, ngân sách, lượt hiển thị & nhấp chuột",
+        "rows": 30,
+        "cols": 9,
+        "col_profiles": [
+          {
+            "col": "campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_07_01"
+          },
+          {
+            "col": "campaign_name",
+            "empty_pct": "0.0%",
+            "sample": "Quảng cáo Facebook/Google Mùa Tựu trường & Tế..."
+          },
+          {
+            "col": "source_channel",
+            "empty_pct": "0.0%",
+            "sample": "Quảng cáo Facebook/Google Mùa Tựu trường & Tết"
+          },
+          {
+            "col": "funnel_stage",
+            "empty_pct": "0.0%",
+            "sample": "MOFU - Cân nhắc"
+          },
+          {
+            "col": "promo_code",
+            "empty_pct": "0.0%",
+            "sample": "PROMO_07_01"
+          },
+          {
+            "col": "start_month",
+            "empty_pct": "0.0%",
+            "sample": "2024-01"
+          },
+          {
+            "col": "spend_vnd",
+            "empty_pct": "0.0%",
+            "sample": "88000000"
+          },
+          {
+            "col": "impressions",
+            "empty_pct": "0.0%",
+            "sample": "941457"
+          },
+          {
+            "col": "clicks",
+            "empty_pct": "0.0%",
+            "sample": "20031"
+          }
+        ]
+      },
+      {
+        "filename": "sales_team_or_stores.csv",
+        "table_name": "sales_team_or_stores",
+        "description": "Danh sách điểm bán / chuyên viên tư vấn bán hàng, ca trực và ghi chú phương pháp",
+        "rows": 24,
+        "cols": 7,
+        "col_profiles": [
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_07_01"
+          },
+          {
+            "col": "unit_or_rep_name",
+            "empty_pct": "0.0%",
+            "sample": "Đội/Điểm bán Biti's #01 (Hồ Bảo Yến)"
+          },
+          {
+            "col": "city",
+            "empty_pct": "0.0%",
+            "sample": "TP. Hồ Chí Minh"
+          },
+          {
+            "col": "region",
+            "empty_pct": "0.0%",
+            "sample": "Miền Nam"
+          },
+          {
+            "col": "shift_group",
+            "empty_pct": "0.0%",
+            "sample": "Ca hành chính (08h-18h)"
+          },
+          {
+            "col": "tenure_months",
+            "empty_pct": "0.0%",
+            "sample": "8"
+          },
+          {
+            "col": "sales_approach_note",
+            "empty_pct": "0.0%",
+            "sample": "Kịch bản SPIN & Upsell chuẩn"
+          }
+        ]
+      },
+      {
+        "filename": "customers.csv",
+        "table_name": "customers",
+        "description": "Hồ sơ khách hàng, phân khúc, tỉnh/thành, kênh thu hút đầu tiên và thông tin liên hệ",
+        "rows": 11410,
+        "cols": 10,
+        "col_profiles": [
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_07_00001"
+          },
+          {
+            "col": "full_name",
+            "empty_pct": "0.0%",
+            "sample": "Hoàng Ngọc Dũng"
+          },
+          {
+            "col": "phone",
+            "empty_pct": "0.0%",
+            "sample": "0351024392"
+          },
+          {
+            "col": "email",
+            "empty_pct": "11.6%",
+            "sample": "khachhang1@example.vn"
+          },
+          {
+            "col": "province",
+            "empty_pct": "2.0%",
+            "sample": "TP. Hồ Chí Minh"
+          },
+          {
+            "col": "customer_segment",
+            "empty_pct": "0.0%",
+            "sample": "Nhân viên văn phòng"
+          },
+          {
+            "col": "first_campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_07_29"
+          },
+          {
+            "col": "acquisition_source",
+            "empty_pct": "0.0%",
+            "sample": "Tìm kiếm trên Sàn TMĐT"
+          },
+          {
+            "col": "signup_date",
+            "empty_pct": "0.0%",
+            "sample": "2024-05-15"
+          },
+          {
+            "col": "birth_year",
+            "empty_pct": "0.0%",
+            "sample": "1993"
+          }
+        ]
+      },
+      {
+        "filename": "leads_and_consultations.csv",
+        "table_name": "leads_and_consultations",
+        "description": "Nhật ký Lead & phiên tư vấn bán hàng (thời gian phản hồi, lý do từ chối, kết quả chốt)",
+        "rows": 13500,
+        "cols": 10,
+        "col_profiles": [
+          {
+            "col": "consultation_id",
+            "empty_pct": "0.0%",
+            "sample": "LEAD_07_00001"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_07_00014"
+          },
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_07_08"
+          },
+          {
+            "col": "campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_07_14"
+          },
+          {
+            "col": "contact_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-11-01"
+          },
+          {
+            "col": "contact_hour",
+            "empty_pct": "0.0%",
+            "sample": "22"
+          },
+          {
+            "col": "device_or_touchpoint",
+            "empty_pct": "0.0%",
+            "sample": "Zalo/Inbox Chat"
+          },
+          {
+            "col": "first_reply_minutes",
+            "empty_pct": "0.0%",
+            "sample": "172"
+          },
+          {
+            "col": "objection_or_topic",
+            "empty_pct": "0.0%",
+            "sample": "Mẫu đang thích bấm vào toàn thấy hết size 40-..."
+          },
+          {
+            "col": "consultation_outcome",
+            "empty_pct": "0.0%",
+            "sample": "Chưa chốt - Rơi phễu"
+          }
+        ]
+      },
+      {
+        "filename": "orders.csv",
+        "table_name": "orders",
+        "description": "Bảng giao dịch đơn hàng / hợp đồng tổng hợp đa kênh (Header)",
+        "rows": 16670,
+        "cols": 14,
+        "col_profiles": [
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_07_00001"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_07_00053"
+          },
+          {
+            "col": "consultation_id",
+            "empty_pct": "84.2%",
+            "sample": "LEAD_07_00004"
+          },
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_07_05"
+          },
+          {
+            "col": "sales_channel",
+            "empty_pct": "0.0%",
+            "sample": "Cửa hàng O2O (Nhận/Đổi & Mua tại quầy)"
+          },
+          {
+            "col": "platform",
+            "empty_pct": "0.0%",
+            "sample": "Mobile Web"
+          },
+          {
+            "col": "order_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-04-13"
+          },
+          {
+            "col": "completed_date",
+            "empty_pct": "4.8%",
+            "sample": "2025-04-18"
+          },
+          {
+            "col": "voucher_code",
+            "empty_pct": "73.3%",
+            "sample": "PROMO_07_02"
+          },
+          {
+            "col": "gross_amount_vnd",
+            "empty_pct": "0.0%",
+            "sample": "1669000"
+          },
+          {
+            "col": "discount_amount_vnd",
+            "empty_pct": "0.0%",
+            "sample": "166900"
+          },
+          {
+            "col": "channel_and_ship_fee_vnd",
+            "empty_pct": "0.0%",
+            "sample": "33380"
+          },
+          {
+            "col": "net_revenue_vnd",
+            "empty_pct": "0.2%",
+            "sample": "1502100"
+          },
+          {
+            "col": "order_status",
+            "empty_pct": "0.0%",
+            "sample": "Hoàn tất"
+          }
+        ]
+      },
+      {
+        "filename": "order_items.csv",
+        "table_name": "order_items",
+        "description": "Bảng chi tiết từng dòng sản phẩm, kích cỡ/tùy chọn và mã lô trong đơn hàng (Line Items)",
+        "rows": 26861,
+        "cols": 8,
+        "col_profiles": [
+          {
+            "col": "order_item_id",
+            "empty_pct": "0.0%",
+            "sample": "ITEM_07_000001"
+          },
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_07_00001"
+          },
+          {
+            "col": "product_id",
+            "empty_pct": "0.0%",
+            "sample": "BTS_SKU_002"
+          },
+          {
+            "col": "size_or_option",
+            "empty_pct": "0.0%",
+            "sample": "36"
+          },
+          {
+            "col": "batch_or_version",
+            "empty_pct": "0.0%",
+            "sample": "BATCH_2025_V2"
+          },
+          {
+            "col": "quantity",
+            "empty_pct": "0.0%",
+            "sample": "1"
+          },
+          {
+            "col": "unit_price_vnd",
+            "empty_pct": "0.0%",
+            "sample": "899000"
+          },
+          {
+            "col": "line_subtotal_vnd",
+            "empty_pct": "0.0%",
+            "sample": "899000"
+          }
+        ]
+      },
+      {
+        "filename": "aftersales_reviews.csv",
+        "table_name": "aftersales_reviews",
+        "description": "Dữ liệu đánh giá sao, yêu cầu đổi trả/hoàn phí sau bán và bình luận tiếng Việt tự nhiên",
+        "rows": 4782,
+        "cols": 8,
+        "col_profiles": [
+          {
+            "col": "feedback_id",
+            "empty_pct": "0.0%",
+            "sample": "FB_07_00001"
+          },
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_07_00005"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_07_00703"
+          },
+          {
+            "col": "feedback_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-08-14"
+          },
+          {
+            "col": "star_rating",
+            "empty_pct": "0.0%",
+            "sample": "5"
+          },
+          {
+            "col": "aftersales_action",
+            "empty_pct": "0.0%",
+            "sample": "Không đổi trả"
+          },
+          {
+            "col": "return_or_support_cost_vnd",
+            "empty_pct": "0.0%",
+            "sample": "0"
+          },
+          {
+            "col": "customer_verbatim_comment",
+            "empty_pct": "0.0%",
+            "sample": "Xem live của bạn nhân viên hãng hướng dẫn đo ..."
+          }
+        ]
+      }
+    ],
+    "empirical": {
+      "vanity_repeat_pct": 11.9,
+      "normal_repeat_pct": 60.7,
+      "fast_reply_cr_pct": 36.8,
+      "slow_reply_cr_pct": 10.2,
+      "negative_reviews_cnt": 2269,
+      "direct_return_ship_cost_vnd": 103610000,
+      "duplicate_orders_injected": 70,
+      "duplicate_customers_injected": 210
+    }
+  },
+  "08": {
+    "case_num": "08",
+    "folder": "08_BaseVN_SaaSB2B",
+    "brand_short": "Base.vn",
+    "total_rows": 73134,
+    "tables": [
+      {
+        "filename": "products_catalog.csv",
+        "table_name": "products_catalog",
+        "description": "Danh mục sản phẩm / gói giải pháp, giá niêm yết và giá vốn",
+        "rows": 16,
+        "cols": 7,
+        "col_profiles": [
+          {
+            "col": "product_id",
+            "empty_pct": "0.0%",
+            "sample": "BSE_PKG_001"
+          },
+          {
+            "col": "product_name",
+            "empty_pct": "0.0%",
+            "sample": "Gói Quản Trị Công Việc & Dự Án Work+ (30 User..."
+          },
+          {
+            "col": "category",
+            "empty_pct": "0.0%",
+            "sample": "Quản trị công việc"
+          },
+          {
+            "col": "spec_or_segment_note",
+            "empty_pct": "0.0%",
+            "sample": "SME 25-80 NS"
+          },
+          {
+            "col": "list_price_vnd",
+            "empty_pct": "0.0%",
+            "sample": "28800000"
+          },
+          {
+            "col": "unit_cost_vnd",
+            "empty_pct": "12.5%",
+            "sample": "6200000"
+          },
+          {
+            "col": "active_from",
+            "empty_pct": "0.0%",
+            "sample": "2024-01-01"
+          }
+        ]
+      },
+      {
+        "filename": "marketing_campaigns.csv",
+        "table_name": "marketing_campaigns",
+        "description": "Chiến dịch Digital Marketing, kênh nguồn, ngân sách, lượt hiển thị & nhấp chuột",
+        "rows": 30,
+        "cols": 9,
+        "col_profiles": [
+          {
+            "col": "campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_08_01"
+          },
+          {
+            "col": "campaign_name",
+            "empty_pct": "0.0%",
+            "sample": "Quảng cáo Tải 100 Biểu mẫu Excel Miễn phí - Đ..."
+          },
+          {
+            "col": "source_channel",
+            "empty_pct": "0.0%",
+            "sample": "Quảng cáo Tải 100 Biểu mẫu Excel Miễn phí"
+          },
+          {
+            "col": "funnel_stage",
+            "empty_pct": "0.0%",
+            "sample": "TOFU - Thu hút rộng"
+          },
+          {
+            "col": "promo_code",
+            "empty_pct": "0.0%",
+            "sample": "EXCEL100"
+          },
+          {
+            "col": "start_month",
+            "empty_pct": "0.0%",
+            "sample": "2024-01"
+          },
+          {
+            "col": "spend_vnd",
+            "empty_pct": "0.0%",
+            "sample": "130000000"
+          },
+          {
+            "col": "impressions",
+            "empty_pct": "0.0%",
+            "sample": "1590593"
+          },
+          {
+            "col": "clicks",
+            "empty_pct": "0.0%",
+            "sample": "42989"
+          }
+        ]
+      },
+      {
+        "filename": "sales_team_or_stores.csv",
+        "table_name": "sales_team_or_stores",
+        "description": "Danh sách điểm bán / chuyên viên tư vấn bán hàng, ca trực và ghi chú phương pháp",
+        "rows": 24,
+        "cols": 7,
+        "col_profiles": [
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_08_01"
+          },
+          {
+            "col": "unit_or_rep_name",
+            "empty_pct": "0.0%",
+            "sample": "Đội/Điểm bán Base.vn #01 (Dương Thu Tú)"
+          },
+          {
+            "col": "city",
+            "empty_pct": "0.0%",
+            "sample": "TP. Hồ Chí Minh"
+          },
+          {
+            "col": "region",
+            "empty_pct": "0.0%",
+            "sample": "Miền Nam"
+          },
+          {
+            "col": "shift_group",
+            "empty_pct": "0.0%",
+            "sample": "Ca hành chính (08h-18h)"
+          },
+          {
+            "col": "tenure_months",
+            "empty_pct": "0.0%",
+            "sample": "19"
+          },
+          {
+            "col": "sales_approach_note",
+            "empty_pct": "0.0%",
+            "sample": "Kịch bản SPIN & Upsell chuẩn"
+          }
+        ]
+      },
+      {
+        "filename": "customers.csv",
+        "table_name": "customers",
+        "description": "Hồ sơ khách hàng, phân khúc, tỉnh/thành, kênh thu hút đầu tiên và thông tin liên hệ",
+        "rows": 11410,
+        "cols": 10,
+        "col_profiles": [
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_08_00001"
+          },
+          {
+            "col": "full_name",
+            "empty_pct": "0.0%",
+            "sample": "Nguyễn Văn Yến"
+          },
+          {
+            "col": "phone",
+            "empty_pct": "0.0%",
+            "sample": "0910103665"
+          },
+          {
+            "col": "email",
+            "empty_pct": "11.5%",
+            "sample": "khachhang1@example.vn"
+          },
+          {
+            "col": "province",
+            "empty_pct": "2.1%",
+            "sample": "Nghệ An"
+          },
+          {
+            "col": "customer_segment",
+            "empty_pct": "0.0%",
+            "sample": "SME 50-150 nhân sự"
+          },
+          {
+            "col": "first_campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_08_24"
+          },
+          {
+            "col": "acquisition_source",
+            "empty_pct": "0.0%",
+            "sample": "Nội dung Case Study Chuyển đổi SME"
+          },
+          {
+            "col": "signup_date",
+            "empty_pct": "0.0%",
+            "sample": "2024-07-21"
+          },
+          {
+            "col": "birth_year",
+            "empty_pct": "0.0%",
+            "sample": "1987"
+          }
+        ]
+      },
+      {
+        "filename": "leads_and_consultations.csv",
+        "table_name": "leads_and_consultations",
+        "description": "Nhật ký Lead & phiên tư vấn bán hàng (thời gian phản hồi, lý do từ chối, kết quả chốt)",
+        "rows": 13500,
+        "cols": 10,
+        "col_profiles": [
+          {
+            "col": "consultation_id",
+            "empty_pct": "0.0%",
+            "sample": "LEAD_08_00001"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_08_00014"
+          },
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_08_08"
+          },
+          {
+            "col": "campaign_id",
+            "empty_pct": "0.0%",
+            "sample": "CMP_08_23"
+          },
+          {
+            "col": "contact_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-12-15"
+          },
+          {
+            "col": "contact_hour",
+            "empty_pct": "0.0%",
+            "sample": "14"
+          },
+          {
+            "col": "device_or_touchpoint",
+            "empty_pct": "0.0%",
+            "sample": "Desktop Web"
+          },
+          {
+            "col": "first_reply_minutes",
+            "empty_pct": "0.0%",
+            "sample": "13"
+          },
+          {
+            "col": "objection_or_topic",
+            "empty_pct": "0.0%",
+            "sample": "Buổi Demo chiếu quá nhiều tính năng phức tạp ..."
+          },
+          {
+            "col": "consultation_outcome",
+            "empty_pct": "0.0%",
+            "sample": "Chưa chốt - Rơi phễu"
+          }
+        ]
+      },
+      {
+        "filename": "orders.csv",
+        "table_name": "orders",
+        "description": "Bảng giao dịch đơn hàng / hợp đồng tổng hợp đa kênh (Header)",
+        "rows": 16670,
+        "cols": 14,
+        "col_profiles": [
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_08_00001"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_08_00040"
+          },
+          {
+            "col": "consultation_id",
+            "empty_pct": "84.2%",
+            "sample": "LEAD_08_00003"
+          },
+          {
+            "col": "rep_or_unit_id",
+            "empty_pct": "0.0%",
+            "sample": "UNIT_08_22"
+          },
+          {
+            "col": "sales_channel",
+            "empty_pct": "0.0%",
+            "sample": "Tái ký & Mở rộng Phân hệ (Customer Success)"
+          },
+          {
+            "col": "platform",
+            "empty_pct": "0.0%",
+            "sample": "App / Sàn TMĐT"
+          },
+          {
+            "col": "order_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-12-26"
+          },
+          {
+            "col": "completed_date",
+            "empty_pct": "3.7%",
+            "sample": "2025-12-30"
+          },
+          {
+            "col": "voucher_code",
+            "empty_pct": "73.9%",
+            "sample": "PROMO_08_02"
+          },
+          {
+            "col": "gross_amount_vnd",
+            "empty_pct": "0.0%",
+            "sample": "146800000"
+          },
+          {
+            "col": "discount_amount_vnd",
+            "empty_pct": "0.0%",
+            "sample": "14680000"
+          },
+          {
+            "col": "channel_and_ship_fee_vnd",
+            "empty_pct": "0.0%",
+            "sample": "2936000"
+          },
+          {
+            "col": "net_revenue_vnd",
+            "empty_pct": "0.3%",
+            "sample": "132120000"
+          },
+          {
+            "col": "order_status",
+            "empty_pct": "0.0%",
+            "sample": "Hoàn tất"
+          }
+        ]
+      },
+      {
+        "filename": "order_items.csv",
+        "table_name": "order_items",
+        "description": "Bảng chi tiết từng dòng sản phẩm, kích cỡ/tùy chọn và mã lô trong đơn hàng (Line Items)",
+        "rows": 26497,
+        "cols": 8,
+        "col_profiles": [
+          {
+            "col": "order_item_id",
+            "empty_pct": "0.0%",
+            "sample": "ITEM_08_000001"
+          },
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_08_00001"
+          },
+          {
+            "col": "product_id",
+            "empty_pct": "0.0%",
+            "sample": "BSE_PKG_016"
+          },
+          {
+            "col": "size_or_option",
+            "empty_pct": "0.0%",
+            "sample": "Tiêu chuẩn"
+          },
+          {
+            "col": "batch_or_version",
+            "empty_pct": "0.0%",
+            "sample": "BATCH_2025_V2"
+          },
+          {
+            "col": "quantity",
+            "empty_pct": "0.0%",
+            "sample": "1"
+          },
+          {
+            "col": "unit_price_vnd",
+            "empty_pct": "0.0%",
+            "sample": "14400000"
+          },
+          {
+            "col": "line_subtotal_vnd",
+            "empty_pct": "0.0%",
+            "sample": "14400000"
+          }
+        ]
+      },
+      {
+        "filename": "aftersales_reviews.csv",
+        "table_name": "aftersales_reviews",
+        "description": "Dữ liệu đánh giá sao, yêu cầu đổi trả/hoàn phí sau bán và bình luận tiếng Việt tự nhiên",
+        "rows": 4987,
+        "cols": 8,
+        "col_profiles": [
+          {
+            "col": "feedback_id",
+            "empty_pct": "0.0%",
+            "sample": "FB_08_00001"
+          },
+          {
+            "col": "order_id",
+            "empty_pct": "0.0%",
+            "sample": "ORD_08_00006"
+          },
+          {
+            "col": "customer_id",
+            "empty_pct": "0.0%",
+            "sample": "CUS_08_00482"
+          },
+          {
+            "col": "feedback_date",
+            "empty_pct": "0.0%",
+            "sample": "2025-07-28"
+          },
+          {
+            "col": "star_rating",
+            "empty_pct": "0.0%",
+            "sample": "2"
+          },
+          {
+            "col": "aftersales_action",
+            "empty_pct": "0.0%",
+            "sample": "Phàn nàn dịch vụ"
+          },
+          {
+            "col": "return_or_support_cost_vnd",
+            "empty_pct": "0.0%",
+            "sample": "0"
+          },
+          {
+            "col": "customer_verbatim_comment",
+            "empty_pct": "0.0%",
+            "sample": "Đăng ký nhận Demo trên web từ chiều thứ Sáu m..."
+          }
+        ]
+      }
+    ],
+    "empirical": {
+      "vanity_repeat_pct": 5.9,
+      "normal_repeat_pct": 54.8,
+      "fast_reply_cr_pct": 37.9,
+      "slow_reply_cr_pct": 9.6,
+      "negative_reviews_cnt": 2903,
+      "direct_return_ship_cost_vnd": 133585000,
+      "duplicate_orders_injected": 70,
+      "duplicate_customers_injected": 210
+    }
+  }
+}

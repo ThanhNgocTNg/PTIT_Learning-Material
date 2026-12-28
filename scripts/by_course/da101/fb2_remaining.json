@@ -1,0 +1,856 @@
+{
+  "btth": [
+    {
+      "row": 2,
+      "code": "[K26][Session_01,2,4,6][BTTH]",
+      "session": "Session 1,2,4,6",
+      "scope": "Session 1,2,4,6",
+      "issue": "Thời lượng BTTH đang là 30 phút cho 4 task nhiệm đang chưa chính xác và cân đối",
+      "severity": "Cao",
+      "proposal": "Cân đối lại thời gian của BTTH trong tiết lý thuyết 60p"
+    },
+    {
+      "row": 3,
+      "code": "[K26][Session_01][BTTH]",
+      "session": "Session 01",
+      "scope": "Tổng quan về phân tích dữ liệu",
+      "issue": "Vẫn đang yêu cầu Nsử dụng thành thạo Sort, Filter trong khi phần này theo PM đang là ở Session 2",
+      "severity": "Cao",
+      "proposal": "Có thể thay thế task này bằng việc cách thức thu thập dữ liệu ứng với mục tiêu đầu ra"
+    },
+    {
+      "row": 4,
+      "code": "[K26][Session_03][BTTH]",
+      "session": "Session 03",
+      "scope": "S03_Practical_Lab (Nhiệm vụ 2–3); S03_Phieu_Trinh_Bay (Task 4)",
+      "issue": "S03 thực hành nội dung S01–S02 (không có hàm). Ghi chú phạm vi chỉ nói COUNTIF/COUNTIFS được cung cấp sẵn, nhưng Lab còn dùng COUNTA, COUNTBLANK; Phiếu Task 4 yêu cầu cài CF bằng =AND($K2=\"Hoàn thành\", $L2<>\"\").",
+      "severity": "Trung bình",
+      "proposal": "Đưa COUNTA, COUNTBLANK, AND vào cùng ghi chú 'công thức mẫu dán sẵn'; hoặc thay bằng Filter (Blanks) + Status Bar COUNT (Hướng xử lý: Sửa Lab)."
+    },
+    {
+      "row": 5,
+      "code": "[K26][Session_03][BTTH]",
+      "session": "Session 03",
+      "scope": "S03_Practical_Lab (Nhiệm vụ 4); S03_Phieu_Trinh_Bay (Task 4)",
+      "issue": "Nhiệm vụ 4 (20 phút, 20%) yêu cầu 'Đề xuất 03 quy tắc SOP nhập liệu'. SOP không có trong PM; feedback lần 1 đã bỏ SOP khỏi BTVN S01–S05 vì nặng nhưng Lab S03 còn giữ.",
+      "severity": "Thấp",
+      "proposal": "Đổi thành '03 quy tắc Data Validation/nhập liệu' gắn với công cụ đã cài, bỏ chữ SOP (Hướng xử lý: Sửa Lab + Phiếu)."
+    },
+    {
+      "row": 6,
+      "code": "[K26][Session_04][BTTH]",
+      "session": "Session 04",
+      "scope": "S04_Practical_Lab (Nhiệm vụ 2); S05_Practical_Lab (bước 2)",
+      "issue": "Khung công thức mẫu chuẩn hóa ngày lồng 3 tầng IF + ISNUMBER(FIND(\"/\",TRIM(B2))) + DATE(RIGHT/MID/LEFT). S04 giao 10 phút cho cả chuẩn hóa ngày và tách cột sản phẩm. Hàm FIND không được dạy ở bài đọc nào và không có trong PM.",
+      "severity": "Trung bình",
+      "proposal": "Giải thích FIND 1 dòng ngay dưới công thức; hoặc tách thành 3 công thức riêng theo từng định dạng (lọc theo dấu phân cách bằng Filter rồi áp LEFT/MID/RIGHT + DATE) (Hướng xử lý: Sửa Lab)."
+    },
+    {
+      "row": 7,
+      "code": "[K26][Session_05][BTTH]",
+      "session": "Session 05",
+      "scope": "S05_Practical_Lab (bước Valid_Flag / SLA_Flag)",
+      "issue": "Dùng hàm IF/AND nằm ngoài PM S04 L03 để tạo Valid_Flag/SLA_Flag (nhất quán với bài đọc S04 L03 mục 3.4 và BTVN S04–S05).",
+      "severity": "Cao",
+      "proposal": "Chốt một hướng: (a) bổ sung IF cơ bản (IF, AND, ISNUMBER) vào PM S04 L03 – khuyến nghị; hoặc (b) bỏ IF khỏi Lab S05 và BTVN S04–S05 (Hướng xử lý: Sửa PM)."
+    },
+    {
+      "row": 8,
+      "code": "[K26][Session_05][BTTH]",
+      "session": "Session 05",
+      "scope": "S05_Practical_Lab (bước Valid_Flag)",
+      "issue": "Công thức Valid_Flag = IF(AND(ISNUMBER(F2), F2>0, Order_Status=\"Hoàn thành\"), \"Hợp lệ\", IF(OR(NOT(ISNUMBER(F2)), F2<=0), \"Lỗi số lượng\", \"Đã hủy\")). OR, NOT chưa được dạy (S04 L03 chỉ dạy IF + AND); 'Order_Status=\"Hoàn thành\"' viết tên cột thay vì địa chỉ ô, dán vào Sheets sẽ lỗi.",
+      "severity": "Trung bình",
+      "proposal": "Viết lại bằng IF + AND đã học, tham chiếu ô (VD $G2=\"Hoàn thành\"); bỏ OR/NOT (Hướng xử lý: Sửa Lab)."
+    },
+    {
+      "row": 9,
+      "code": "[K26][Session_06][BTTH]",
+      "session": "Session 06",
+      "scope": "Lab S06, S07 (Nhiệm vụ 1 – bọc IFERROR)",
+      "issue": "Lab S06 Nhiệm vụ 1 bắt buộc bọc IFERROR cho mọi phép chia, nhưng IFERROR nằm ngoài PM S06 L03 và chưa được dạy chính thức trong bảng cú pháp hàm.",
+      "severity": "Cao",
+      "proposal": "Thêm IFERROR vào bảng hàm mục 3.2 S06 L03 và bổ sung vào PM S06 L03; hoặc chuyển IFERROR thành 'khuyến khích' (Hướng xử lý: Sửa bài đọc + PM)."
+    },
+    {
+      "row": 10,
+      "code": "[K26][Session_06][BTTH]",
+      "session": "Session 06",
+      "scope": "Lab S06, S07 (dùng AVERAGEIFS)",
+      "issue": "Lab S06, S07 dùng AVERAGEIFS (đã dạy trong bài đọc S06 L03 nhưng nằm ngoài PM S06 L03).",
+      "severity": "Trung bình",
+      "proposal": "Bổ sung AVERAGEIFS vào PM S06 L03 (Bổ sung thêm vào PM)."
+    },
+    {
+      "row": 11,
+      "code": "[K26][Session_06][BTTH]",
+      "session": "Session 06",
+      "scope": "Lab S06 (CAC), Lab S07 (CAC, ROAS)",
+      "issue": "Lab S06–S07 chấm CAC/ROAS (vượt PM S06 L02, vì PM chỉ có CVR và CPA).",
+      "severity": "Trung bình",
+      "proposal": "Bỏ luôn CAC, ROAS chỉ dữ CVR + CPA"
+    },
+    {
+      "row": 12,
+      "code": "[K26][Session_07][BTTH]",
+      "session": "Session 07",
+      "scope": "S07_Practical_Lab (Nhiệm vụ 4, Tiêu chí 4); S07_Phieu_Trinh_Bay (Task 4)",
+      "issue": "Nhiệm vụ 4 yêu cầu 'Khung mô phỏng What-if' (giảm Discount 2 điểm %, tăng tỷ trọng Phụ kiện) nối công thức động; Rubric chấm 'Khá' nếu What-if còn đơn giản. What-if không có trong PM; feedback lần 1 đã bỏ what-if khỏi BTVN vì vượt mức.",
+      "severity": "Trung bình",
+      "proposal": "Chuyển What-if thành phần cộng điểm/không bắt buộc, hoặc thay bằng 'so sánh 2 kịch bản cho sẵn số liệu' (Hướng xử lý: Sửa Lab + Phiếu)."
+    },
+    {
+      "row": 14,
+      "code": "[K26][Session_09][BTTH]",
+      "session": "Session 09",
+      "scope": "Bảng tổng hợp (Pivot Table)",
+      "issue": "1. Sự thống nhất về thời lượng thực hành: Phần thông tin chung quy định thời lượng thực hành là 30 phút, đồng thời bối cảnh cũng yêu cầu sinh viên có 30 phút để hoàn thành bài. Bốn nhiệm vụ lần lượt phân bổ 8, 8, 8 và 6 phút, tổng cộng 30 phút. Tuy nhiên, theo tiêu chuẩn BTTH, thời gian định hướng cho 4 Task tương ứng là 10, 10, 20 và 20 phút, tổng cộng 60 phút. Như vậy, bài tập đang có sự khác biệt đáng kể về thời lượng so với khung tiêu chuẩn, đặc biệt ở Task 3 và Task 4.2. Mức độ phù hợp giữa nội dung BTTH và kiến thức Session 09: Nội dung tập trung vào khởi tạo, cấu hình Pivot Table, sử dụng Rows, Columns, Values, Filters, lọc, sắp xếp và tổng hợp dữ liệu đa chiều. Đây là các nội dung bám sát PM Session 09. Phần tính tỷ trọng, biên lợi nhuận gộp và tốc độ tăng trưởng cũng có liên hệ với kiến thức về Metrics tại Session 06. Tuy nhiên, yêu cầu phân tích và đề xuất chiến lược kinh doanh năm 2026 đã mở rộng sang năng lực giải quyết bài toán kinh doanh tổng hợp, không chỉ dừng ở kỹ năng sử dụng Pivot Table.3. Mức độ phù hợp của Task 1 – Vận dụng cơ bản: Nhiệm vụ yêu cầu sinh viên tạo Pivot Table với Rows gồm Region và Province, Columns là Channel, Values là tổng doanh thu và Filters là Order_Status. Đây là yêu cầu phù hợp với mức Vận dụng cơ bản vì sinh viên chủ yếu áp dụng trực tiếp các thành phần Pivot Table đã học. Bối cảnh và dữ liệu tương đối rõ ràng. Tuy nhiên, yêu cầu đồng thời sắp xếp cả hai cấp Region và Province giảm dần theo tổng doanh thu có thể gây khó hiểu về thứ tự sắp xếp giữa cấp nhóm và cấp tỉnh/thành.4. Mức độ phù hợp của Task 2 – Vận dụng chuyên sâu: Nhiệm vụ yêu cầu xây dựng hai Pivot Table với hai mục tiêu khác nhau: phân tích cơ cấu doanh thu, lợi nhuận theo dòng sản phẩm và phân tích doanh thu theo kênh phân phối qua bốn quý. Sinh viên phải phối hợp nhiều trường dữ liệu, thiết lập nhiều giá trị tổng hợp, sử dụng Show as để tính tỷ trọng và bổ sung công thức Gross Margin, tăng trưởng Q4 so với Q1. Đây là yêu cầu có tính kết hợp kiến thức, phù hợp với định hướng Vận dụng chuyên sâu. Tuy nhiên, khối lượng thao tác tương đối lớn nếu chỉ bố trí 8 phút.5. Mức độ phù hợp của Task 3 – Phân tích: Nhiệm vụ yêu cầu sinh viên trả lời ba câu hỏi nghiệp vụ về khu vực, tỉnh/thành có doanh thu lớn nhất, kênh phân phối tăng trưởng cao nhất và sự khác biệt giữa dòng sản phẩm có doanh thu lớn nhất với dòng sản phẩm có biên lợi nhuận gộp cao nhất. Các câu hỏi buộc sinh viên sử dụng số liệu từ nhiều bảng Pivot để so sánh, đánh giá và đưa ra nhận định. Đây là yêu cầu phù hợp với mức Phân tích. Tuy nhiên, nhiệm vụ hiện thiên về đọc kết quả tổng hợp và so sánh chỉ số; chưa yêu cầu sinh viên xác định nguyên nhân hoặc đánh giá sâu các yếu tố dẫn đến sự khác biệt trong kết quả kinh doanh.6. Mức độ phù hợp của Task 4 – Sáng tạo: Nhiệm vụ yêu cầu đề xuất hai định hướng chiến lược kênh và danh mục sản phẩm cho Vinamilk năm 2026, đồng thời thiết kế một Pivot Table thứ ba để kiểm chứng đề xuất. Đây là yêu cầu có tính mở và có sự kết nối giữa kết quả phân tích với quyết định kinh doanh. Tuy nhiên, đề bài chưa đưa ra ràng buộc thực tế cụ thể như ngân sách, nhân sự, thời gian triển khai hoặc mục tiêu KPI. Cụm từ điều kiện triển khai khả thi chưa đủ rõ để tạo thành tiêu chí đánh giá tính khả thi của giải pháp. Ngoài ra, việc vừa xây dựng hai định hướng chiến lược vừa thiết kế Pivot Table kiểm chứng trong 6 phút là tương đối khó thực hiện.7. Mức độ đầy đủ và nhất quán của dữ liệu tham chiếu: Bài tập cung cấp bộ dữ liệu doanh số 600 bản ghi, 10 cột, có từ điển dữ liệu và các chỉ số đối soát. Đây là điểm tích cực, giúp sinh viên có cơ sở kiểm tra tính chính xác của kết quả. Tuy nhiên, đề bài yêu cầu đối chiếu thêm bảng vinamilk_distributor_targets_2025.csv nhưng nội dung phân tích hiện chỉ sử dụng mức biên lợi nhuận mục tiêu 38,5%. Các trường như Annual_Target_Rev_Million_VND, Market_Tier và Max_Adjust_Rate_Pct chưa được khai thác rõ trong nhiệm vụ. Điều này khiến việc cung cấp thêm bảng dữ liệu tham chiếu chưa thực sự gắn với yêu cầu đầu ra.8. Mức độ rõ ràng của yêu cầu tính toán: Task 2A yêu cầu tính Gross Margin bằng tổng Gross Profit chia tổng Revenue, đồng thời Task 2B yêu cầu tính tốc độ tăng trưởng Q4 so với Q1. Về bản chất, đây là các chỉ số phù hợp với nội dung môn học. Đặc biệt, đề bài đã lưu ý không lấy trung bình cộng tỷ lệ biên lợi nhuận cấp dòng, đây là hướng dẫn đúng về mặt phương pháp. Tuy nhiên, công thức hiện đang được biểu diễn dưới dạng SUM_Gross_Profit / SUM_Revenue, chưa chỉ rõ cách tham chiếu ô hoặc cách triển khai công thức trên Google Sheets. Tương tự, công thức tăng trưởng chưa nêu rõ cách xử lý trường hợp doanh thu Q1 bằng 0 nếu phát sinh.9. Mức độ rõ ràng và khả thi của sản phẩm đầu ra: Bài tập đã quy định tương đối rõ các tab cần có trong Google Sheets, bao gồm Raw Data, Pivot Table 1 và Pivot Table 2A, 2B. Phiếu trình bày bài làm cũng được xác định là một sản phẩm bàn giao. Tuy nhiên, Task 3 và Task 4 chưa quy định cụ thể cấu trúc trình bày kết quả phân tích, căn cứ lựa chọn chiến lược và cách thể hiện cấu hình Pivot Table thứ ba. Đặc biệt, Task 4 chỉ yêu cầu đề xuất thiết kế Pivot Table, chưa làm rõ sinh viên cần dựng bảng thực tế hay chỉ mô tả cấu hình.10. Mức độ phù hợp của Rubric: Rubric được chia thành 4 tiêu chí tương ứng với 4 nhiệm vụ, tổng điểm 10 và tỷ trọng 20% – 30% – 30% – 20%. Cách phân bổ này tương đối hợp lý và có mô tả các mức Xuất sắc, Khá, Trung bình, Chưa đạt. Tuy nhiên, một số tiêu chí đang đánh giá kết quả đầu ra nhiều hơn quá trình tư duy. Chẳng hạn, tiêu chí Task 3 nhấn mạnh việc trả lời chính xác ba câu hỏi nhưng chưa làm rõ yêu cầu về lập luận và căn cứ dữ liệu. Tiêu chí Task 4 cũng chưa có thước đo cụ thể để đánh giá tính khả thi, tính mới và giá trị kỳ vọng của hai định hướng chiến lược.",
+      "severity": "1. Cần điều chỉnh\n2. Cơ bản phù hợp\n3. Cơ bản phù hợp\n4. Cần rà soát\n5. Cần hoàn thiện\n6. Cần điều chỉnh\n7. Cần hoàn thiện\n8. Cần hoàn thiện\n9. Cần hoàn thiện\n10. Cần hoàn thiện",
+      "proposal": "1. Nên rà soát và điều chỉnh thời lượng thực hành theo tiêu chuẩn BTTH. Nếu giữ cấu trúc thời gian 30 phút hiện tại, cần có cơ sở xác định đây là phiên bản rút gọn và điều chỉnh khối lượng nhiệm vụ tương ứng. Nếu áp dụng đúng khung tiêu chuẩn, nên phân bổ lại thành 10 phút cho Task 1, 10 phút cho Task 2, 20 phút cho Task 3 và 20 phút cho Task 4.2. Có thể giữ nguyên định hướng nội dung hiện tại. Nên xác định Pivot Table là kiến thức trọng tâm của Session 09, còn các chỉ số Gross Margin, Growth Rate và đề xuất chiến lược là nội dung vận dụng tổng hợp từ các Session trước. Cần bảo đảm sinh viên đã được học và thực hành các phương pháp tính toán này trước khi giao nhiệm vụ.3. Có thể giữ nguyên cấu trúc nhiệm vụ. Nên làm rõ yêu cầu sắp xếp theo doanh thu đối với từng cấp dữ liệu, tránh gây nhầm lẫn khi thiết lập thứ tự Region và Province. Có thể diễn đạt thành: Sắp xếp các khu vực theo tổng doanh thu giảm dần; trong từng khu vực, sắp xếp các tỉnh/thành theo tổng doanh thu giảm dần.4. Nên cân nhắc điều chỉnh thời gian thực hiện hoặc giảm bớt khối lượng thao tác. Có thể giữ cả hai Pivot Table nhưng cần xác định rõ thao tác nào là trọng tâm đánh giá. Đối với Gross Margin, nên hướng dẫn công thức tính dựa trên tổng lợi nhuận gộp chia tổng doanh thu; đối với Growth Rate, nên hướng dẫn cách xử lý trường hợp giá trị kỳ gốc bằng 0.5. Có thể giữ ba câu hỏi nghiệp vụ hiện tại vì chúng phù hợp với nội dung Pivot Table. Tuy nhiên, nên bổ sung yêu cầu sinh viên giải thích ngắn gọn ý nghĩa của kết quả và đưa ra nhận định dựa trên số liệu, thay vì chỉ tìm giá trị lớn nhất hoặc tỷ lệ cao nhất. Có thể bổ sung một câu hỏi phụ yêu cầu lý giải yếu tố nào cần được doanh nghiệp ưu tiên theo dõi dựa trên kết quả phân tích.6. Nên giữ định hướng đề xuất chiến lược nhưng bổ sung ít nhất một ràng buộc thực tế cụ thể, chẳng hạn ngân sách triển khai tối đa, thời gian thực hiện hoặc nguồn lực nhân sự. Có thể yêu cầu mỗi định hướng phải có căn cứ dữ liệu, mục tiêu kỳ vọng và điều kiện triển khai. Đồng thời, cần xác định rõ sinh viên chỉ mô tả cấu hình Pivot Table thứ ba hay phải trực tiếp xây dựng bảng này.7. Nên rà soát lại vai trò của bảng vinamilk_distributor_targets_2025.csv. Nếu tiếp tục yêu cầu đối chiếu dữ liệu này, nên khai thác thêm chỉ tiêu doanh thu mục tiêu theo tỉnh/thành để đánh giá mức độ hoàn thành kế hoạch, hoặc sử dụng Market_Tier để phân nhóm thị trường. Nếu không sử dụng các trường này, nên thu gọn yêu cầu và chỉ giữ thông tin về mức biên lợi nhuận mục tiêu 38,5%.8. Nên bổ sung ví dụ công thức cụ thể bằng tham chiếu ô hoặc hướng dẫn cách tính trên Google Sheets. Có thể ghi rõ Gross Margin = Tổng Gross Profit / Tổng Revenue và Growth Rate = (Revenue Q4 - Revenue Q1) / Revenue Q1. Bổ sung hướng dẫn kiểm tra trường hợp mẫu số bằng 0 để bảo đảm tính chính xác.9. Nên quy định rõ cấu trúc đầu ra cho từng Task. Đặc biệt, Task 3 cần có vị trí ghi số liệu, nhận định và căn cứ phân tích; Task 4 cần có vị trí trình bày hai định hướng chiến lược, cơ sở dữ liệu, điều kiện triển khai và cấu hình Pivot Table thứ ba. Nếu chỉ yêu cầu mô tả cấu hình Pivot Table thì cần ghi rõ đây là sản phẩm thiết kế, không bắt buộc dựng bảng thực tế.10. Nên bổ sung các tiêu chí đánh giá chất lượng lập luận và tính khả thi. Với Task 3, cần đánh giá khả năng sử dụng dữ liệu làm bằng chứng và giải thích nhận định. Với Task 4, nên có tiêu chí về tính mới, sự phù hợp với vấn đề kinh doanh, tính khả thi và giá trị kỳ vọng. Đồng thời, cần làm rõ các mức điểm trong Rubric để giảng viên có cơ sở đánh giá thống nhất."
+    },
+    {
+      "row": 15,
+      "code": "[K26][Session_10][BTTH]",
+      "session": "Session 10",
+      "scope": "Trực quan hoá dữ liệu",
+      "issue": "(1) Thời lượng BTTH ghi 30 phút, trong khi tổng thời gian các nhiệm vụ là 30 phút (8 + 8 + 8 + 6), chưa đáp ứng chuẩn thời lượng 60 phút của hệ thống bài tập. (2) Nội dung tập trung vào trực quan hóa dữ liệu nhưng đồng thời yêu cầu tính ROAS, Net Margin và đề xuất ngân sách; cần xác định các kiến thức này đã được học ở các buổi trước hay chưa. (3) Task 1 yêu cầu tạo 3 bảng tổng hợp và tính các chỉ số ROAS, Net Margin trong 8 phút, khối lượng công việc tương đối lớn. (4) Task 2 yêu cầu tạo 3 biểu đồ nhưng hướng dẫn lại đưa ra phương án 3A và 3B, có thể dẫn đến tổng cộng 4 biểu đồ; yêu cầu đầu ra chưa nhất quán. (5) Task 3 được phân loại là Phân tích nhưng nội dung chủ yếu tập trung vào chỉnh sửa thẩm mỹ biểu đồ, định dạng và viết Action Title; chưa thể hiện rõ hoạt động phân tích dữ liệu. (6) Task 4 được phân loại là Sáng tạo và yêu cầu đề xuất phân bổ ngân sách, nhưng chưa có ràng buộc cụ thể về tổng ngân sách, nguồn lực hoặc giới hạn vận hành để đánh giá tính khả thi. (7) Bảng mục tiêu ROAS được xây dựng theo Product_Group × Campaign_Type, trong khi bảng tổng hợp C chỉ so sánh theo Campaign_Type; chưa làm rõ cách tổng hợp hoặc đối chiếu chỉ tiêu mục tiêu. (8) Task 2 đề cập so sánh Net Profit và Net Margin (%) nhưng đây là hai chỉ số khác đơn vị; hướng dẫn sử dụng biểu đồ chưa làm rõ cách xử lý trục đo. (9) Yêu cầu Action Title chưa có ví dụ minh họa cụ thể để sinh viên phân biệt tiêu đề hành động với tiêu đề mô tả thông thường; yêu cầu gắn nhãn dữ liệu cũng cần xác định mức độ phù hợp. (10) Đầu ra yêu cầu có bảng tổng hợp, bộ sưu tập biểu đồ và phiếu trình bày, nhưng chưa quy định rõ vị trí lưu phần phân tích insight và đề xuất ngân sách. (11) Rubric dành trọng số đáng kể cho yếu tố thẩm mỹ biểu đồ, trong khi Task 3 được định hướng là Phân tích; tiêu chí đánh giá Task 4 cũng cần thể hiện rõ tính khả thi và giá trị của giải pháp. (12) Practical Lab chưa thể hiện rõ CLO liên kết; cần đối chiếu với PM môn học trước khi xác nhận mức độ phù hợp. (13) Chưa có phiếu trình bày bài làm Session 10 để đối chiếu mức độ thống nhất giữa yêu cầu trong Practical Lab và yêu cầu sinh viên phải trình bày.",
+      "severity": "(1) Cần điều chỉnh. (2) Cần rà soát. (3) Cần rà soát. (4) Cần điều chỉnh. (5) Cần điều chỉnh. (6) Cần hoàn thiện. (7) Cần làm rõ. (8) Cần hoàn thiện. (9) Cần hoàn thiện. (10) Cần hoàn thiện. (11) Cần điều chỉnh. (12) Cần rà soát. (13) Cần rà soát.",
+      "proposal": "(1) Điều chỉnh thời lượng BTTH theo chuẩn 60 phút, phân bổ lại thời gian cho từng nhiệm vụ tương ứng với khối lượng thực hiện. (2) Đối chiếu kiến thức ROAS, Net Margin và lập kế hoạch ngân sách với phạm vi kiến thức sinh viên đã học; chỉ giữ lại những nội dung phù hợp. (3) Cân nhắc tăng thời gian Task 1 hoặc tinh gọn số lượng bảng và phép tính cần thực hiện. (4) Thống nhất số lượng biểu đồ đầu ra; nếu yêu cầu 3 biểu đồ thì cần chỉnh lại phương án hướng dẫn, tránh phát sinh biểu đồ thứ tư. (5) Bổ sung yêu cầu phân tích xu hướng, so sánh hiệu quả, xác định điểm bất thường hoặc rút ra insight từ biểu đồ; chuyển phần định dạng thẩm mỹ thành tiêu chí hỗ trợ hoặc nội dung của nhiệm vụ khác. (6) Bổ sung ràng buộc cụ thể về ngân sách, nguồn lực, KPI và giới hạn triển khai để sinh viên xây dựng phương án có tính khả thi. (7) Làm rõ cách tổng hợp chỉ tiêu mục tiêu theo nhóm sản phẩm và loại chiến dịch, bảo đảm phép so sánh giữa kết quả thực tế và mục tiêu có cùng cấp độ dữ liệu. (8) Hướng dẫn sử dụng biểu đồ riêng hoặc Combo Chart có trục phụ cho các chỉ số khác đơn vị; ghi rõ chỉ số tương ứng với từng trục. (9) Bổ sung ví dụ Action Title theo cấu trúc phát hiện chính + số liệu minh chứng; chỉ yêu cầu gắn nhãn cho dữ liệu quan trọng để tránh rối biểu đồ. (10) Bổ sung đầu ra riêng, chẳng hạn sheet 04_Insights_Recommendations, để lưu nhận định và đề xuất ngân sách. (11) Cân đối lại rubric theo đúng cấp độ tư duy: Task 3 cần đánh giá khả năng phân tích và diễn giải dữ liệu; Task 4 cần đánh giá tính sáng tạo, khả thi và giá trị của đề xuất. (12) Bổ sung CLO liên kết sau khi đối chiếu với PM môn học, không tự suy diễn CLO. (13) Đối chiếu thêm phiếu trình bày bài làm khi có tài liệu để kiểm tra sự thống nhất về nhiệm vụ, đầu ra và tiêu chí đánh giá."
+    },
+    {
+      "row": 16,
+      "code": "[K26][Session_11][BTTH]",
+      "session": "Session 11",
+      "scope": "Thực hành trực quan hoá dữ liệu",
+      "issue": "(1) Thời lượng thực hành là 90 phút, trong khi quy chuẩn hệ thống BTTH quy định tổng thời lượng 60 phút; cần xác định đây là bài thực hành chuyên sâu có quy chuẩn riêng hay cần điều chỉnh theo chuẩn chung. (2) Phân bổ thời gian hiện tại là 20–25–25–20 phút, khác với khung thời lượng chuẩn của 4 nhiệm vụ; Task 1 và Task 2 đang chiếm khá nhiều thời gian. (3) Task 1 yêu cầu đối soát dữ liệu, tạo 4 Pivot Table, bảng phụ P2B và nhiều chỉ số tính toán trong 20 phút; khối lượng tương đối lớn. (4) Task 2 yêu cầu 4 biểu đồ chuyên sâu, trong đó có Combo Chart hai trục và 100% Stacked Bar; thời gian 25 phút có thể chưa đủ nếu sinh viên phải hoàn thiện cả biểu đồ lẫn định dạng. (5) Task 3 được phân loại là Phân tích nhưng nội dung chủ yếu mô tả việc bố trí Dashboard, tạo KPI Scorecards và trình bày biểu đồ; yêu cầu phân tích thực chất mới tập trung ở 3 dòng Key Takeaways. (6) Task 4 có yêu cầu 2 phát hiện và 3 khuyến nghị chiến lược 2026, phù hợp với cấp độ Sáng tạo; tuy nhiên khối lượng đầu ra tương đối lớn trong 20 phút. (7) Chỉ số ROAS toàn gian hàng được định nghĩa bằng Tổng doanh thu / Tổng Ad Spend, trong khi bài có cả Shopee Live và Organic & Voucher; cần làm rõ cách diễn giải chỉ số này khi tổng hợp nhiều nguồn traffic. (8) P2B yêu cầu tính ROAS theo 3 nguồn traffic và đối chiếu Target_ROAS từ bảng tham chiếu; cần làm rõ cách tổng hợp dữ liệu theo từng nguồn để đối chiếu đúng cấp độ. (9) P4 yêu cầu 4 tỷ trọng chi phí và lợi nhuận trên doanh thu, với tổng bằng 100%; cần bảo đảm công thức và dữ liệu đầu vào có quan hệ đối soát nhất quán. (10) Dashboard yêu cầu hiển thị 4 KPI Scorecards, 4 biểu đồ và 3 Key Takeaways trên một màn hình; chưa có quy định cụ thể về kích thước, thứ tự ưu tiên và cách xử lý khi nội dung bị chật hoặc khó đọc. (11) Task 4 yêu cầu mỗi khuyến nghị có vấn đề, hành động, căn cứ dữ liệu và KPI; tuy nhiên chưa có hướng dẫn rõ về cách xác định KPI định lượng phù hợp và tính khả thi của mục tiêu năm 2026. (12) Practical Lab chưa nêu rõ CLO liên kết; cần đối chiếu với PM môn học để xác định mức độ đóng góp của bài thực hành vào chuẩn đầu ra. (13) Chưa có file Phiếu trình bày bài làm Session 11 để kiểm tra sự thống nhất giữa yêu cầu trong Practical Lab, nội dung sinh viên phải trình bày và tiêu chí chấm điểm.",
+      "severity": "(1) Cần rà soát. (2) Cần điều chỉnh. (3) Cần rà soát. (4) Cần rà soát. (5) Cần điều chỉnh. (6) Cần rà soát. (7) Cần làm rõ. (8) Cần làm rõ. (9) Cần rà soát. (10) Cần hoàn thiện. (11) Cần hoàn thiện. (12) Cần rà soát. (13) Cần rà soát.",
+      "proposal": "(1) Xác định rõ bài này có thuộc nhóm thực hành chuyên sâu với thời lượng riêng hay không; nếu áp dụng chuẩn chung thì điều chỉnh về 60 phút. (2) Phân bổ lại thời gian theo độ khó và khối lượng từng nhiệm vụ; ưu tiên thời gian cho phần phân tích và xây dựng giải pháp. (3) Cân nhắc giảm số lượng Pivot Table hoặc cung cấp trước một phần dữ liệu đã xử lý để sinh viên tập trung vào kỹ năng trọng tâm. (4) Có thể cung cấp mẫu bố cục hoặc hướng dẫn thiết lập cơ bản; tập trung đánh giá khả năng lựa chọn và xây dựng biểu đồ phù hợp thay vì dành quá nhiều thời gian cho thao tác định dạng. (5) Bổ sung yêu cầu phân tích cụ thể trong Task 3, chẳng hạn so sánh xu hướng, xác định sự đánh đổi giữa doanh thu và biên lợi nhuận, đánh giá hiệu quả các nguồn traffic và giải thích nguyên nhân dựa trên dữ liệu. (6) Cân nhắc giảm số lượng phát hiện hoặc khuyến nghị, hoặc tăng thời gian để sinh viên có thể phân tích và xây dựng giải pháp có căn cứ. (7) Làm rõ đây là ROAS tổng hợp theo công thức của đề bài hay ROAS riêng của nguồn có chi phí quảng cáo; hướng dẫn cách diễn giải để tránh hiểu nhầm hiệu quả của Organic & Voucher. (8) Quy định rõ cách tổng hợp doanh thu và Ad Spend theo từng Traffic_Source trước khi tính ROAS và đối chiếu Target_ROAS; lưu ý nguồn không có chi phí quảng cáo cần có cách xử lý riêng. (9) Bổ sung quy tắc đối soát giữa Revenue, COGS, Ad Spend, Platform Fee và Net Profit; hướng dẫn kiểm tra sai lệch do làm tròn nếu có. (10) Bổ sung sơ đồ bố cục Dashboard mẫu hoặc quy định vùng hiển thị tối thiểu cho KPI, biểu đồ và Key Takeaways; ưu tiên khả năng đọc hiểu trên một màn hình. (11) Bổ sung ví dụ về KPI định lượng, có đơn vị và mốc mục tiêu; rubric nên đánh giá cả tính khả thi, căn cứ dữ liệu và khả năng theo dõi của từng khuyến nghị. (12) Bổ sung CLO sau khi đối chiếu PM môn học, không tự suy diễn chuẩn đầu ra. (13) Đối chiếu thêm Phiếu trình bày bài làm khi có tài liệu để rà soát sự thống nhất về nhiệm vụ, đầu ra và rubric."
+    },
+    {
+      "row": 17,
+      "code": "[K26][Session_12][BTTH]",
+      "session": "Session 12",
+      "scope": "Kỹ năng kể chuyện với dữ liệu",
+      "issue": "(1) Thời lượng BTTH là 30 phút, trong khi quy chuẩn hệ thống bài tập quy định tổng thời lượng 60 phút; cần xác định Session 12 có áp dụng quy chuẩn thời lượng riêng hay không. (2) Phân bổ thời gian 8–8–7–7 phút chưa tương xứng với độ khó, đặc biệt Task 3 yêu cầu phân tích, ước tính doanh thu suy giảm và Task 4 yêu cầu viết Data Story 200–250 từ cùng 2 khuyến nghị. (3) Task 1 yêu cầu đối soát dữ liệu, lập 2 bảng Pivot và phân loại cụm điểm nóng trong 8 phút; khối lượng tương đối lớn. (4) Bảng 1 cho phép lựa chọn một trong các chỉ số Churn, Avg Wait Time, CSAT hoặc Revenue, nhưng các nhiệm vụ sau cần sử dụng nhiều chỉ số để phân tích và xây dựng biểu đồ; yêu cầu đầu ra chưa đủ rõ. (5) Việc xác định điểm nóng dựa trên các ngưỡng Churn, Wait Time và CSAT đã rõ, nhưng chưa quy định cách xử lý khi một cụm chỉ vượt một ngưỡng hoặc vượt nhiều ngưỡng; tiêu chí phân loại cụm nóng và cụm ổn định có thể chưa thống nhất. (6) Bảng 2 yêu cầu so sánh Churn giữa các hạng thành viên có quy mô hội viên khác nhau; đề bài đã lưu ý về trọng số Active_Members nhưng chưa quy định cách tính tỷ lệ tổng hợp cụ thể. (7) Biểu đồ Line Chart thể hiện Churn của các cụm trong 6 tháng có thể gây rối khi hiển thị đồng thời 10 cụm, đặc biệt khi cần làm nổi bật nhóm điểm nóng. (8) Task 2 yêu cầu Combo Chart đối chiếu Avg_Wait_Time với Churn hoặc CSAT, nhưng chưa quy định rõ cách tổng hợp dữ liệu theo tháng và cụm điểm nóng trước khi vẽ để bảo đảm so sánh nhất quán. (9) Task 3 yêu cầu ước tính doanh thu mua lặp lại suy giảm, trong khi bộ dữ liệu không có trường doanh thu mua lặp lại riêng; cần làm rõ cách suy ra từ Repeat_Orders, Avg_Order_Value hoặc Revenue và giả định sử dụng. (10) Control Total có chỉ số trung bình toàn mẫu như Avg_Wait_Time, Churn và CSAT, nhưng chưa làm rõ cách tính trung bình khi tổng hợp các nhóm có quy mô hội viên khác nhau; điều này có thể ảnh hưởng đến việc đối chiếu và diễn giải. (11) Task 3 yêu cầu 2 Observation, 2 Insight và một phép ước tính trong 7 phút; Task 4 tiếp tục yêu cầu viết Data Story 200–250 từ và 2 giải pháp có bộ phận phụ trách, thời hạn, KPI sau 60 ngày trong 7 phút, chưa phù hợp với khối lượng tư duy và trình bày. (12) Nội dung có định hướng tốt khi yêu cầu phân biệt Observation – Insight – Recommendation và tránh suy diễn quan hệ nhân quả từ dữ liệu; tuy nhiên cần làm rõ tiêu chí đánh giá chất lượng Insight và mức độ thận trọng khi diễn giải mối liên hệ giữa thời gian chờ, CSAT và Churn. (13) Practical Lab chưa nêu rõ CLO liên kết; đồng thời chưa có Phiếu trình bày bài làm Session 12 để kiểm tra tính thống nhất giữa yêu cầu thực hành, nội dung trình bày và rubric.",
+      "severity": "(1) Cần rà soát. (2) Cần điều chỉnh. (3) Cần rà soát. (4) Cần làm rõ. (5) Cần hoàn thiện. (6) Cần làm rõ. (7) Cần hoàn thiện. (8) Cần làm rõ. (9) Cần điều chỉnh. (10) Cần rà soát. (11) Cần điều chỉnh. (12) Cần hoàn thiện. (13) Cần rà soát.",
+      "proposal": "(1) Xác định rõ thời lượng 30 phút là ngoại lệ được thiết kế riêng cho buổi học hay cần điều chỉnh theo chuẩn 60 phút của hệ thống BTTH. (2) Phân bổ lại thời gian, ưu tiên tăng thời lượng cho Task 3 và Task 4 vì đây là hai nhiệm vụ yêu cầu phân tích và xây dựng lập luận. (3) Cân nhắc cung cấp sẵn cấu trúc Pivot hoặc tinh gọn yêu cầu đối soát để sinh viên có đủ thời gian xác định điểm nóng. (4) Quy định rõ các chỉ số bắt buộc phải có trong Bảng 1, tối thiểu cần đủ dữ liệu phục vụ việc xác định điểm nóng và phân tích ở các nhiệm vụ sau. (5) Bổ sung quy tắc phân loại cụm điểm nóng, ví dụ xác định theo số lượng ngưỡng SLA bị vi phạm hoặc quy định rõ điều kiện để một cụm được xếp vào nhóm điểm nóng. (6) Hướng dẫn công thức tính tỷ lệ có trọng số, chẳng hạn tổng số hội viên thuộc nhóm rời bỏ chia cho tổng số hội viên tương ứng; tránh lấy trung bình cộng đơn giản các tỷ lệ khi quy mô nhóm khác nhau. (7) Có thể tách biểu đồ thành nhóm điểm nóng và nhóm ổn định, hoặc chỉ hiển thị các cụm tiêu biểu để bảo đảm khả năng đọc và làm nổi bật thông điệp. (8) Quy định rõ cấp độ tổng hợp dữ liệu theo tháng và cụm; thống nhất cách tính trung bình hoặc tỷ lệ trước khi đưa vào Combo Chart. (9) Bổ sung công thức ước tính cụ thể, chẳng hạn sử dụng biến động Repeat_Orders kết hợp Avg_Order_Value để ước tính doanh thu mua lặp lại; yêu cầu nêu rõ giả định và giới hạn của phép ước tính, không gọi đây là tổn thất thực tế. (10) Làm rõ Control Total được tính bằng trung bình cộng theo dòng dữ liệu hay trung bình có trọng số; thống nhất quy tắc tổng hợp khi phân tích theo cụm và hạng thành viên. (11) Tăng thời gian cho hai nhiệm vụ cuối hoặc giảm số lượng đầu ra; có thể yêu cầu 1 Observation, 1 Insight và 1–2 khuyến nghị nếu vẫn giữ thời lượng ngắn. (12) Bổ sung tiêu chí phân biệt Observation là mô tả số liệu, Insight là giải thích ý nghĩa dựa trên bằng chứng, Recommendation là hành động cụ thể; nhấn mạnh dữ liệu chỉ cho thấy mối liên hệ, không tự chứng minh quan hệ nhân quả. (13) Bổ sung CLO sau khi đối chiếu PM môn học và kiểm tra Phiếu trình bày bài làm khi có tài liệu để bảo đảm thống nhất với Practical Lab và rubric."
+    },
+    {
+      "row": 18,
+      "code": "[K26][Session_13][BTTH]",
+      "session": "Session 13",
+      "scope": "Thực hành giải quyết bài toán kinh doanh",
+      "issue": "(1) Thời lượng thực hành 90 phút, trong khi chuẩn BTTH chung là 60 phút; cần xác định đây là dự án thực hành chuyên sâu có quy chuẩn thời lượng riêng. (2) Phân bổ thời gian 20–25–25–20 phút chưa theo khung thời lượng chuẩn của 4 nhiệm vụ; cần cân nhắc mức độ phù hợp với mục tiêu từng nhiệm vụ. (3) Task 1 yêu cầu xử lý 624 dòng dữ liệu, loại trùng, chuẩn hóa nhiều trường, tách danh mục, chuyển kiểu dữ liệu và phân loại 516 đơn hợp lệ trong 20 phút; khối lượng thao tác lớn. (4) Yêu cầu xóa đúng 24 dòng trùng Order_ID chưa nêu rõ nguyên tắc giữ lại bản ghi nào nếu các dòng trùng có thông tin khác nhau; có thể dẫn đến kết quả làm sạch không thống nhất. (5) Task 1 yêu cầu chuẩn hóa Order_Date_Raw có 3 định dạng nhưng chưa nêu quy tắc diễn giải ngày tháng đối với các định dạng có thể gây nhầm lẫn giữa ngày/tháng và tháng/ngày. (6) Task 2 yêu cầu tính toán 3 chỉ số tài chính và dựng 3 Pivot Table trong 25 phút, trong khi Task 1 đã dành nhiều thời gian xử lý dữ liệu; cần xem xét tổng khối lượng thao tác từ đầu đến cuối. (7) Pivot 2 yêu cầu so sánh Gross Margin giữa nhóm Warranty Yes và No, nhưng chưa làm rõ cách đối chiếu Target_Warranty_Attach_Pct theo Category_SKU_Combo khi bảng Pivot đang tổng hợp theo Channel và Warranty_Attach. (8) Pivot 1 tính Contribution Margin và Marketing/Revenue theo kênh × quý; cần bảo đảm các tỷ lệ được tính từ tổng tử số/tổng mẫu số ở đúng cấp độ, tránh lấy trung bình các tỷ lệ cấp đơn hoặc cấp nhóm. (9) Task 3 được phân loại là Phân tích nhưng yêu cầu chính là thiết kế Dashboard, Scorecards và biểu đồ; phần phân tích insight chưa được quy định cụ thể tại nhiệm vụ này. (10) Biểu đồ 1 cho phép chọn Combo Chart hoặc Grouped Column Chart để đối chiếu doanh thu và Contribution Margin; hai chỉ số khác đơn vị nên phương án Grouped Column có thể gây hiểu nhầm nếu dùng chung trục. (11) Biểu đồ 3 yêu cầu so sánh tỷ trọng doanh thu (%) với Gross Margin (%) của 4 ngành hàng; cần làm rõ cách chọn biểu đồ và cách thể hiện hai chỉ số phần trăm có ý nghĩa khác nhau. (12) Task 4 yêu cầu Data Story 4 phần và 3 sáng kiến thương mại cho Quý 3 trong 20 phút; khối lượng tương đối lớn, nhất là khi phải sử dụng bằng chứng từ nhiều bảng và biểu đồ. (13) Bối cảnh nêu vấn đề doanh thu Online tăng nhưng lợi nhuận đóng góp không tăng tương xứng; cần bảo đảm nhiệm vụ và rubric yêu cầu sinh viên phân tích trực tiếp sự khác biệt này, thay vì chỉ mô tả kết quả của từng Pivot riêng lẻ. (14) Practical Lab chưa nêu rõ CLO liên kết; cần đối chiếu với PM môn học để xác định mức độ đóng góp của bài thực hành vào chuẩn đầu ra. (15) Chưa có Phiếu trình bày bài làm Session 13 để kiểm tra sự thống nhất giữa yêu cầu trong Practical Lab, nội dung sinh viên phải trình bày và rubric.",
+      "severity": "(1) Cần rà soát. (2) Cần điều chỉnh. (3) Cần rà soát. (4) Cần làm rõ. (5) Cần làm rõ. (6) Cần rà soát. (7) Cần điều chỉnh. (8) Cần hoàn thiện. (9) Cần điều chỉnh. (10) Cần điều chỉnh. (11) Cần hoàn thiện. (12) Cần rà soát. (13) Cần hoàn thiện. (14) Cần rà soát. (15) Cần rà soát.",
+      "proposal": "(1) Xác định rõ Session 13 là buổi thực hành chuyên sâu có thời lượng riêng hay cần điều chỉnh theo chuẩn 60 phút. (2) Phân bổ lại thời gian theo độ khó và mức độ tư duy; bảo đảm đủ thời gian cho phân tích và đề xuất. (3) Cân nhắc cung cấp trước một phần dữ liệu đã chuẩn hóa hoặc tinh gọn một số thao tác làm sạch để sinh viên tập trung vào quy trình phân tích đầu-cuối. (4) Bổ sung nguyên tắc xử lý bản ghi trùng, ví dụ giữ bản ghi có trạng thái cập nhật hợp lệ hoặc quy định rõ thứ tự ưu tiên khi dữ liệu khác nhau. (5) Nêu rõ định dạng ngày tháng được ưu tiên và quy tắc chuyển đổi đối với từng trường hợp để bảo đảm sinh viên có cùng kết quả chuẩn hóa. (6) Cân nhắc tăng thời gian Task 2 hoặc giảm số lượng phép tính/Pivot phụ; có thể cung cấp mẫu cấu trúc Pivot để giảm thao tác kỹ thuật. (7) Làm rõ cách đối chiếu mục tiêu theo Category_SKU_Combo; nếu cần đánh giá theo chính sách từng ngành hàng/sản phẩm, bổ sung chiều phân tích phù hợp hoặc hướng dẫn cách tổng hợp ngưỡng mục tiêu theo kênh. (8) Nêu rõ công thức tính tỷ lệ tại từng cấp độ tổng hợp; rubric cần kiểm tra việc dùng tổng tử số chia tổng mẫu số, không lấy trung bình cộng các tỷ lệ. (9) Bổ sung yêu cầu phân tích cụ thể trong Task 3, chẳng hạn xác định kênh có doanh thu tăng nhưng Contribution Margin giảm, so sánh chi phí Marketing và cơ cấu ngành hàng để tìm nguyên nhân có căn cứ. (10) Ưu tiên Combo Chart có trục phụ hoặc tách thành hai biểu đồ; nếu cho phép Grouped Column thì cần hướng dẫn cách thể hiện và chú thích đơn vị để không gây hiểu nhầm. (11) Quy định rõ biểu đồ sử dụng hai trục hoặc tách riêng; Action Title cần nêu thông điệp từ mối quan hệ giữa tỷ trọng doanh thu và biên lợi nhuận, không chỉ mô tả tên ngành hàng. (12) Cân nhắc giảm số lượng sáng kiến hoặc tăng thời gian; yêu cầu mỗi sáng kiến gắn với một vấn đề và bằng chứng cụ thể, có KPI và bộ phận thực thi. (13) Bổ sung câu hỏi phân tích xuyên suốt: Vì sao doanh thu Online tăng nhưng lợi nhuận đóng góp không tăng tương ứng? Yêu cầu sinh viên kết nối dữ liệu chi phí Marketing, cơ cấu ngành hàng và Warranty_Attach để trả lời trực tiếp. (14) Bổ sung CLO sau khi đối chiếu PM môn học, không tự suy diễn chuẩn đầu ra. (15) Đối chiếu thêm Phiếu trình bày bài làm khi có tài liệu để rà soát tính thống nhất về nhiệm vụ, đầu ra và tiêu chí đánh giá."
+    },
+    {
+      "row": 19,
+      "code": "[K26][Session_14][BTTH]",
+      "session": "Session 14",
+      "scope": "Thực hành cuối môn",
+      "issue": "(1) Thời lượng tổng 90 phút, dài hơn khung BTTH tiêu chuẩn 60 phút; cần xác định đây là ngoại lệ dành cho bài đánh giá tổng kết. (2) Phân bổ 20–25–25–20 phút khác khung thời lượng tiêu chuẩn 10–10–20–20 phút; cần làm rõ cơ sở phân bổ. (3) Nhiệm vụ 1 yêu cầu xử lý 750 dòng, loại trùng, chuẩn hóa ngày, danh mục, trạng thái, tách mã và kiểm tra dữ liệu trong 20 phút; khối lượng khá lớn. (4) Quy tắc xử lý 30 dòng trùng Order_ID chưa nêu cách chọn bản ghi giữ lại nếu các dòng trùng có dữ liệu khác nhau. (5) Yêu cầu chuẩn hóa 3 định dạng ngày nhưng chưa chỉ rõ cách nhận diện các định dạng có thể gây nhầm lẫn giữa ngày và tháng. (6) Nhiệm vụ 2 yêu cầu tính 4 chỉ số tài chính và dựng 4 Pivot Table, kèm bảng phụ phân khúc và đối chiếu Mall tháng 5–7 trong 25 phút; khối lượng cao. (7) Pivot 2 yêu cầu phân tích theo Collection nhưng dữ liệu master có 7 mã Collection_SKU_Combo; cần làm rõ cách quy đổi SKU sang Collection và cách xử lý khi đối chiếu master không khớp. (8) Pivot 3 có chỉ số Marketing / Revenue dùng Net Revenue làm mẫu số, trong khi Discount Rate dùng Gross Revenue; cần nhấn mạnh mẫu số khác nhau để tránh tính nhầm. (9) Nhiệm vụ 3 được xếp mức Phân tích nhưng phần yêu cầu chủ yếu là thiết kế Dashboard; chưa quy định rõ thao tác phân tích và kết luận bắt buộc từ 4 câu hỏi chiến lược. (10) Biểu đồ 2 so sánh Net Revenue và Gross Margin (%), có hướng dẫn dùng trục phụ hoặc tách biểu đồ nhưng chưa quy định trường hợp lựa chọn; cần tránh trực quan gây hiểu nhầm do khác đơn vị. (11) Biểu đồ 3 yêu cầu so sánh 3 tỷ lệ giữa các kênh và thêm điểm rơi Mall tháng 5–7; chưa làm rõ cách thể hiện dữ liệu tháng 5–7 trên biểu đồ tổng hợp theo kênh. (12) Nhiệm vụ 4 yêu cầu Data Story, 3 đề xuất chiến lược với nhiều cấu phần, thuyết trình 5–7 phút và Q&A 3 phút trong 20 phút; cần làm rõ thời gian chuẩn bị, trình bày và phản biện được tính như thế nào, nhất là khi có nhiều nhóm. (13) Rubric tiêu chí 4 yêu cầu trả lời cả 4 câu hỏi HĐQT bằng số liệu, nhưng chưa có thang điểm phân biệt mức độ hoàn thành từng câu hỏi và chất lượng phản biện. (14) Chưa có căn cứ đối chiếu Phiếu trình bày bài làm trong tài liệu hiện tại; cần kiểm tra sự thống nhất giữa các đầu mục sản phẩm, yêu cầu và rubric.",
+      "severity": "(1) Cần làm rõ (2) Cần rà soát (3) Cần điều chỉnh (4) Cần làm rõ (5) Cần làm rõ (6) Cần điều chỉnh (7) Cần làm rõ (8) Cần làm rõ (9) Cần hoàn thiện (10) Cần rà soát (11) Cần làm rõ (12) Cần điều chỉnh (13) Cần hoàn thiện (14) Cần đối chiếu",
+      "proposal": "(1) Ghi rõ S14 là bài đánh giá tổng kết 90 phút nếu được phê duyệt ngoại lệ. (2) Thuyết minh cơ sở phân bổ thời lượng theo đặc thù bài cuối môn. (3) Cân nhắc cung cấp một phần dữ liệu đã chuẩn hóa hoặc giảm thao tác làm sạch để bảo đảm thời gian. (4) Bổ sung nguyên tắc giữ bản ghi theo tiêu chí cụ thể, chẳng hạn bản ghi đầy đủ hoặc bản ghi được xác nhận hợp lệ. (5) Nêu quy tắc nhận diện định dạng ngày và cách xử lý dữ liệu không xác định được. (6) Cân nhắc giảm số Pivot hoặc cung cấp sẵn cấu trúc bảng để sinh viên tập trung vào phân tích. (7) Bổ sung quy tắc ánh xạ Collection_SKU_Combo sang Collection và xử lý mã không khớp master. (8) Ghi rõ công thức, tử số và mẫu số ngay tại phần yêu cầu tính KPI. (9) Bổ sung câu hỏi phân tích bắt buộc, yêu cầu sinh viên giải thích nguyên nhân và đưa ra kết luận dựa trên dữ liệu thay vì chỉ dựng Dashboard. (10) Nêu rõ tiêu chí chọn biểu đồ hai trục hoặc tách biểu đồ, yêu cầu ghi nhãn đơn vị đầy đủ. (11) Quy định cách thể hiện riêng dữ liệu Mall tháng 5–7, có thể dùng biểu đồ phụ hoặc phần chú thích so sánh. (12) Tách rõ thời gian chuẩn bị, thuyết trình và Q&A; quy định số nhóm hoặc phương án tổ chức để bảo đảm đủ thời lượng. (13) Bổ sung mô tả mức điểm cho khả năng trả lời từng câu hỏi chiến lược, chất lượng bằng chứng và phản biện. (14) Đối chiếu Phiếu trình bày với Practical Lab để bảo đảm thống nhất đầy đủ 4 nhiệm vụ, KPI, Pivot, biểu đồ, Storytelling và 3 đề xuất."
+    }
+  ],
+  "btvn_actionable": [
+    {
+      "row": 2,
+      "code": "[K26][Session_01-07][BTVN]",
+      "session": "Session 01–07",
+      "lesson": "M1–M5",
+      "scope": "105 BTVN S01–S07 (Rubric Tiêu chí 2, 3)",
+      "criteria": "Rubric không khớp nhiệm vụ theo mức",
+      "issue": "Tiêu chí 2 và 3 của Rubric giống hệt nhau giữa M1–M5 ở cả 7 session (1 bản duy nhất/5 mức). VD S06 M1: nhiệm vụ chỉ yêu cầu SUMIF theo Region, nhưng Rubric 'Xuất sắc' đòi 100% SUMIF/SUMIFS/COUNTIF/COUNTIFS/AVERAGEIFS/IFERROR + CPA/CAC/ROAS như M5. Góp ý có từ feedback lần 1 nhưng chưa sửa.",
+      "severity": "Cao",
+      "proposal": "Viết Tiêu chí 2–3 riêng theo từng mức, chỉ chấm đúng hàm/chỉ số mà nhiệm vụ của mức đó yêu cầu (Hướng xử lý: Sửa BTVN)."
+    },
+    {
+      "row": 3,
+      "code": "[K26][Session_04-05][BTVN]",
+      "session": "Session 04–05",
+      "lesson": "M1–M5",
+      "scope": "BTVN S04, S05 (~80 lần IF mỗi session)",
+      "criteria": "Đối chiếu PM – Nội dung hàm",
+      "issue": "BTVN S04–S05 dùng IF (~80 lần/session) để tạo Valid_Flag/SLA_Flag. Hàm IF/AND đã được dạy nhất quán trong bài đọc S04 L03 nhưng nằm ngoài PM S04 L03.",
+      "severity": "Cao",
+      "proposal": "Chốt một hướng: (a) bổ sung IF cơ bản (IF, AND, ISNUMBER) vào PM S04 L03 – khuyến nghị; hoặc (b) bỏ IF khỏi BTVN S04–S05 và Lab (Hướng xử lý: Sửa PM)."
+    },
+    {
+      "row": 4,
+      "code": "[K26][Session_06-07][BTVN]",
+      "session": "Session 06–07",
+      "lesson": "M1–M5",
+      "scope": "BTVN S06 (89 lần), S07 (88 lần)",
+      "criteria": "Đối chiếu PM – Hàm bị chấm chưa dạy chính thức",
+      "issue": "Rubric BTVN S06–S07 chấm 'bọc IFERROR' ở cả 5 mức, nhưng IFERROR nằm ngoài PM S06 L03 và không có trong bảng cú pháp hàm chính thức của bài đọc.",
+      "severity": "Cao",
+      "proposal": "Thêm IFERROR vào bảng hàm mục 3.2 S06 L03 và bổ sung vào PM S06 L03; hoặc chuyển IFERROR thành 'khuyến khích', không chấm ở M1–M2 (Hướng xử lý: Sửa bài đọc + PM)."
+    },
+    {
+      "row": 5,
+      "code": "[K26][Session_06-07][BTVN]",
+      "session": "Session 06–07",
+      "lesson": "M1–M5",
+      "scope": "BTVN S06 (65 lần), S07 (62 lần)",
+      "criteria": "Đối chiếu PM – Nội dung hàm",
+      "issue": "Rubric BTVN S06–S07 chấm AVERAGEIFS ở cả 5 mức. Nhất quán với bài đọc S06 L03 nhưng vượt PM S06 L03.",
+      "severity": "Trung bình",
+      "proposal": "Bổ sung AVERAGEIFS vào PM S06 L03 (đã dạy trong bài đọc) (Hướng xử lý: Sửa PM)."
+    },
+    {
+      "row": 6,
+      "code": "[K26][Session_06-07][BTVN]",
+      "session": "Session 06–07",
+      "lesson": "M1–M5",
+      "scope": "BTVN S06 (CAC 39, ROAS 43, CPA 39 lần), S07",
+      "criteria": "Đối chiếu PM – Chỉ số Marketing",
+      "issue": "BTVN S06–S07 chấm CAC/ROAS (vượt PM S06 L02, vì PM chỉ có CVR và CPA).",
+      "severity": "Trung bình",
+      "proposal": "Bỏ luôn CAC, ROAS chỉ dữ CVR + CPA."
+    },
+    {
+      "row": 7,
+      "code": "[K26][Session_08][ALL][BTVN]",
+      "session": "Session 08",
+      "lesson": "DA101_S08_BTVN_M1_BT1",
+      "scope": "Kiểm tra giữa môn – FPT Long Châu (Mức 1: VDCB)",
+      "criteria": "Phân tầng tư duy & Thời lượng",
+      "issue": "Đủ 7 mục chuẩn, gắn CLO1–3 (40 phút), Rubric chuẩn (Tiêu chí 1 Yếu/Kém < 1.25 điểm), Control Totals rõ ràng. Tuy nhiên ở Mức 1 (VDCB), Nhiệm vụ 1 vừa phải xử lý 525 dòng đa lỗi (25 trùng, 15 lỗi SL, ngày/đơn giá/vùng/kênh/tên) vừa phải đối chiếu thêm bảng chuẩn longchau_pharmacy_directory.csv (36 dòng) là khá nặng so với thời lượng 40 phút.",
+      "severity": "Trung bình",
+      "proposal": "Gỡ/giản lược yêu cầu đối chiếu bảng phụ ở Mức 1: Tại Nhiệm vụ 1 chỉ giữ yêu cầu \"nhập 525 dòng vào 01_Raw_Data, khử trùng, chuẩn hóa text/số lượng/ngày/đơn giá khớp Control Totals\". Bỏ phần \"so sánh chỉ tiêu từ longchau_pharmacy_directory.csv\" ở M1 (chuyển sang bắt đầu từ M2 trở lên) và bỏ nhắc bảng phụ ở Tiêu chí 1 & 3 của Rubric để khớp thời lượng 40 phút."
+    },
+    {
+      "row": 10,
+      "code": "[K26][Session_08][ALL][BTVN]",
+      "session": "Session 08",
+      "lesson": "DA101_S08_BTVN_M2_BT1",
+      "scope": "Kiểm tra giữa môn – FPT Long Châu (Mức 2: VDNC)",
+      "criteria": "Liên kết PM & Rubric",
+      "issue": "Đủ 7 mục chuẩn, CLO1–3, 45 phút, Mức 2 (VDNC), 525 dòng + đối chiếu bảng chuẩn longchau_pharmacy_directory.csv hợp lý ở Mức 2; Rubric Tiêu chí 1 & 3 đều có nhắc tên bảng chuẩn, Tiêu chí 1 đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao — cấu trúc, độ khó và Rubric đồng bộ tốt."
+    },
+    {
+      "row": 19,
+      "code": "[K26][Session_08][ALL][BTVN]",
+      "session": "Session 08",
+      "lesson": "DA101_S08_BTVN_M5_BT1",
+      "scope": "Kiểm tra giữa môn – FPT Long Châu (Mức 5: TK)",
+      "criteria": "Liên kết PM & Rubric",
+      "issue": "Đủ 7 mục chuẩn, CLO1–3, 60 phút, Mức 5 (TK), 525 dòng + đối chiếu bảng chuẩn longchau_pharmacy_directory.csv (36 dòng). Kiến trúc sổ 3 lớp (01_Raw_Data, 02_Cleaning_QC, 03_KPI_Report), có Check_Status, Ma trận Ưu tiên 4 ô theo AVERAGE/MEDIAN, SOP và lộ trình 30–60 ngày; Rubric Tiêu chí 1 & 3 đều có nhắc tên bảng chuẩn, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao — thiết kế đầy đủ, chặt chẽ, có thể làm mẫu chuẩn Mức 5 cho Session 08."
+    },
+    {
+      "row": 22,
+      "code": "[K26][Session_09][ALL][BTVN]",
+      "session": "Session 09",
+      "lesson": "DA101_S09_BTVN_M1_BT1",
+      "scope": "Bảng tổng hợp (Pivot table) – Vinamilk (Mức 1: VDCB)",
+      "criteria": "Phân tầng tư duy & Thời lượng",
+      "issue": "Đủ 7 mục chuẩn, CLO3–4, 40 phút, cá nhân, 600 dòng (0 lỗi trùng/SL), Rubric chuẩn (Tiêu chí 1 < 1.25 điểm). Nhiệm vụ 2 gọn nhẹ đúng Mức 1 (Pivot 2 chiều cơ bản, lọc Hoàn thành, % of grand total). Tuy nhiên ở Mức 1 (VDCB), Nhiệm vụ 1 yêu cầu đối chiếu thêm bảng chuẩn vinamilk_distributor_targets_2025.csv (12 dòng, 3 chỉ tiêu) là hơi nặng so với thời lượng 40 phút.",
+      "severity": "Trung bình",
+      "proposal": "Tách riêng thao tác cơ bản cho Mức 1: Sửa Nhiệm vụ 1 về \"nhập 600 dòng vào 01_Raw_Data, đóng băng tiêu đề và đối soát khớp Control Totals\". Bỏ phần đối chiếu 3 chỉ tiêu từ vinamilk_distributor_targets_2025.csv ở M1 (giữ nguyên ở M2–M5), đồng thời cập nhật lại Tiêu chí 1 & 3 cho nhất quán."
+    },
+    {
+      "row": 25,
+      "code": "[K26][Session_09][ALL][BTVN]",
+      "session": "Session 09",
+      "lesson": "DA101_S09_BTVN_M2_BT1",
+      "scope": "Bảng tổng hợp (Pivot table) – Vinamilk (Mức 2: VDNC)",
+      "criteria": "Liên kết PM & Rubric",
+      "issue": "Đủ 7 mục chuẩn, CLO3–4, 45 phút, Mức 2 (VDNC), 600 dòng + đối chiếu bảng chuẩn vinamilk_distributor_targets_2025.csv hợp lý ở Mức 2. Có 02 Pivot Table, Slicer, % of column/row, bảng phụ tính biên lợi nhuận gộp (IFERROR, khóa $); Rubric Tiêu chí 1 & 3 đều nhắc tên bảng chuẩn, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao — cấu trúc, độ khó và Rubric đồng bộ tốt."
+    },
+    {
+      "row": 34,
+      "code": "[K26][Session_09][ALL][BTVN]",
+      "session": "Session 09",
+      "lesson": "DA101_S09_BTVN_M5_BT1",
+      "scope": "Bảng tổng hợp (Pivot table) – Vinamilk (Mức 5: TK)",
+      "criteria": "Liên kết PM & Rubric",
+      "issue": "Đủ 7 mục chuẩn, CLO3–4, 60 phút, Mức 5 (TK), 600 dòng + đối chiếu bảng chuẩn vinamilk_distributor_targets_2025.csv (12 dòng). Kiến trúc 3 lớp (01_Raw_Data, 02_Pivot_Engine, 03_Management_Summary), bộ 03 Pivot Table kết nối Slicer đồng bộ, bảng phụ IFERROR, Ma trận 4 ô theo AVERAGE/MEDIAN, SOP và kế hoạch 30–60 ngày; Rubric Tiêu chí 1 & 3 đều có nhắc tên bảng chuẩn, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao — thiết kế đầy đủ, chặt chẽ, có thể làm mẫu chuẩn Mức 5 cho Session 09."
+    },
+    {
+      "row": 37,
+      "code": "[K26][Session_10][ALL][BTVN]",
+      "session": "Session 10",
+      "lesson": "DA101_S10_BTVN_M1_BT1",
+      "scope": "Trực quan hoá dữ liệu – Sunhouse Mall (Shopee) (Mức 1: VDCB)",
+      "criteria": "Phân tầng tư duy & Thời lượng",
+      "issue": "Đủ 7 mục chuẩn, CLO4, 40 phút, cá nhân, 480 dòng (0 lỗi trùng/SL), Rubric chuẩn (Tiêu chí 1 < 1.25 điểm). Nhiệm vụ 2 vừa sức Mức 1 (02 biểu đồ cơ bản Column/Bar, Line, bỏ Chart Junk, Action Title). Tuy nhiên ở Mức 1 (VDCB), Nhiệm vụ 1 yêu cầu đối chiếu thêm bảng chuẩn sunhouse_campaign_roas_targets.csv (8 dòng, 3 chỉ tiêu ROAS/biên ròng/trần ads) là hơi nặng so với thời lượng 40 phút.",
+      "severity": "Trung bình",
+      "proposal": "Giản lược yêu cầu đối chiếu bảng phụ sunhouse_campaign_roas_targets.csv ở Mức 1 (chỉ giữ nhập dữ liệu + đối soát Control Totals + 02 biểu đồ cơ bản); đẩy phần đối chiếu chỉ tiêu sang Mức 2–5."
+    },
+    {
+      "row": 40,
+      "code": "[K26][Session_10][ALL][BTVN]",
+      "session": "Session 10",
+      "lesson": "DA101_S10_BTVN_M2_BT1",
+      "scope": "Trực quan hoá dữ liệu – Sunhouse Mall (Shopee) (Mức 2: VDNC)",
+      "criteria": "Liên kết PM & Rubric",
+      "issue": "Đủ 7 mục chuẩn, CLO4, 45 phút, Mức 2 (VDNC), 480 dòng + đối chiếu bảng chuẩn sunhouse_campaign_roas_targets.csv hợp lý ở Mức 2. Có Combo Chart, Horizontal Bar/Donut Chart, khóa $, IFERROR; Rubric Tiêu chí 1 & 3 đều nhắc tên bảng chuẩn, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao — cấu trúc, độ khó và Rubric đồng bộ tốt."
+    },
+    {
+      "row": 47,
+      "code": "[K26][Session_10][ALL][BTVN]",
+      "session": "Session 10",
+      "lesson": "DA101_S10_BTVN_M4_BT2",
+      "scope": "Trực quan hoá dữ liệu – Lock&Lock Việt Nam (Mức 4: ST)",
+      "criteria": "Tính đầy đủ & Phân tầng",
+      "issue": "Đủ 7 mục chuẩn, CLO4, 55 phút, cá nhân, 400 dòng (0 lỗi trùng/SL), Control Totals rõ (Valid & Completed: 325; Net Rev: 271,720,000 VNĐ; Gross Profit: 115,147,000 VNĐ). Có khung mô phỏng +15% động, biểu đồ Trước – Sau (Before/After), ràng buộc không tăng ngân sách & bộ 03 KPI sau 30 ngày; Rubric Tiêu chí 1–4 đồng bộ, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao. Có thể bổ sung gợi ý ngắn trong Nhiệm vụ 3 về biến số đầu vào cho mô phỏng +15% (ví dụ: giảm tỷ lệ hủy/hoàn trả hay tăng tỷ lệ chuyển đổi) để sinh viên đỡ chọn chỉ tiêu quá chung chung."
+    },
+    {
+      "row": 49,
+      "code": "[K26][Session_10][ALL][BTVN]",
+      "session": "Session 10",
+      "lesson": "DA101_S10_BTVN_M5_BT1",
+      "scope": "Trực quan hoá dữ liệu – Sunhouse Mall (Shopee) (Mức 5: TK)",
+      "criteria": "Liên kết PM & Rubric",
+      "issue": "Đủ 7 mục chuẩn, CLO4, 60 phút, Mức 5 (TK), 480 dòng + đối chiếu bảng chuẩn sunhouse_campaign_roas_targets.csv (8 dòng). Kiến trúc 3 lớp (01_Raw_Data, 02_Chart_Data, 03_Visual_Report), bộ 03 biểu đồ đồng bộ bảng màu, Action Title tự cập nhật, Ma trận 4 ô theo AVERAGE/MEDIAN, Visual SOP và lộ trình 30–60 ngày; Rubric Tiêu chí 1 & 3 đều có nhắc tên bảng chuẩn, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao — thiết kế đầy đủ, chặt chẽ, có thể làm mẫu chuẩn Mức 5 cho Session 10. Gợi ý nhỏ: nêu rõ trong Visual SOP 01–02 mã màu hex mẫu (ví dụ màu nhấn vs màu xám) để sinh viên dễ đồng bộ ngay."
+    },
+    {
+      "row": 50,
+      "code": "[K26][Session_10][ALL][BTVN]",
+      "session": "Session 10",
+      "lesson": "DA101_S10_BTVN_M5_BT2",
+      "scope": "Trực quan hoá dữ liệu – Lock&Lock Việt Nam (Mức 5: TK)",
+      "criteria": "Tính đầy đủ & Phân tầng",
+      "issue": "Đủ 7 mục chuẩn, CLO4, 60 phút, Mức 5 (TK), 400 dòng, sổ 3 lớp có kiểm tra chéo Control Totals, bộ 03 biểu đồ chuẩn hóa, Ma trận Ưu tiên 4 ô, Visual SOP và lộ trình 30–60 ngày; Rubric Tiêu chí 1–4 khớp hoàn toàn với 4 nhiệm vụ và dung lượng 420–500 từ, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao. Có thể bổ sung gợi ý khung checklist 3 dòng cho Visual SOP ở Nhiệm vụ 4 (Chọn đúng biểu đồ – Màu nhấn – Action Title) để sinh viên trình bày gọn hơn trong giới hạn 420–500 từ."
+    },
+    {
+      "row": 51,
+      "code": "[K26][Session_10][ALL][BTVN]",
+      "session": "Session 10",
+      "lesson": "DA101_S10_BTVN_M5_BT3",
+      "scope": "Trực quan hoá dữ liệu – Tập đoàn Kangaroo (Mức 5: TK)",
+      "criteria": "Tính đầy đủ & Phân tầng",
+      "issue": "Đủ 7 mục chuẩn, CLO4, 60 phút, Mức 5 (TK), 380 dòng, đủ 4 nhiệm vụ cấp độ Thiết kế (3 lớp sổ, bộ 03 biểu đồ đồng bộ, Ma trận 4 ô, Visual SOP và lộ trình 30–60 ngày); Rubric Tiêu chí 1–4 đồng bộ tốt, dung lượng 420–500 từ, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao. Tương tự M5_BT2, có thể thêm gợi ý rõ cặp trục dùng cho Ma trận 4 ô (ví dụ: Doanh thu thuần vs Tỷ lệ chi phí tiếp thị/doanh thu) để sinh viên dễ bám đúng bối cảnh mùa vụ của Kangaroo."
+    },
+    {
+      "row": 52,
+      "code": "[K26][Session_11][ALL][BTVN]",
+      "session": "Session 11",
+      "lesson": "DA101_S11_BTVN_M1_BT1",
+      "scope": "Thực hành trực quan hoá dữ liệu – Sunhouse Mall (Shopee) (Mức 1: VDCB)",
+      "criteria": "Phân tầng tư duy & Thời lượng",
+      "issue": "Đủ 7 mục chuẩn, CLO4, 40 phút, cá nhân, 576 dòng (0 lỗi trùng/SL), Rubric chuẩn (< 1.25 điểm). Nhiệm vụ 2 vừa dựng 02_Pivot_Source vừa dựng 03_Simple_Dashboard (02 biểu đồ + Action Title), cộng thêm Nhiệm vụ 1 yêu cầu đối chiếu 3 chỉ tiêu từ bảng phụ sunhouse_sku_rating_reviews.csv (12 dòng) là khá nặng so với 40 phút ở Mức 1 (VDCB).",
+      "severity": "Trung bình",
+      "proposal": "Giản lược đầu vào cho Mức 1: Tại Nhiệm vụ 1 chỉ giữ \"nhập 576 dòng vào 01_Raw_Data và đối soát khớp Control Totals (79,279 đơn; 112,658.70 triệu VNĐ)\". Bỏ phần ghép bảng sunhouse_sku_rating_reviews.csv ở M1 (chuyển sang dùng từ M2–M5) và sửa lại Tiêu chí 1 & 3 tương ứng; hoặc tăng thời lượng lên 45 phút nếu muốn giữ bảng phụ."
+    },
+    {
+      "row": 55,
+      "code": "[K26][Session_11][ALL][BTVN]",
+      "session": "Session 11",
+      "lesson": "DA101_S11_BTVN_M2_BT1",
+      "scope": "Thực hành trực quan hoá dữ liệu – Sunhouse Mall (Shopee) (Mức 2: VDNC)",
+      "criteria": "Liên kết PM & Rubric",
+      "issue": "Đủ 7 mục chuẩn, CLO4, 45 phút, Mức 2 (VDNC), 576 dòng + đối chiếu bảng chuẩn sunhouse_sku_rating_reviews.csv hợp lý ở Mức 2. Có 01 bảng chỉ số động ($, IFERROR), 02 biểu đồ (Combo, Horizontal Bar) và 01 Slicer; Rubric Tiêu chí 1 & 3 đều nhắc tên bảng chuẩn, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao — cấu trúc, độ khó và Rubric đồng bộ tốt. Có thể bổ sung gợi ý rõ trong Nhiệm vụ 2 về 01 chiều Slicer ưu tiên (ví dụ Traffic_Source) để sinh viên thao tác nhanh trong 45 phút."
+    },
+    {
+      "row": 62,
+      "code": "[K26][Session_11][ALL][BTVN]",
+      "session": "Session 11",
+      "lesson": "DA101_S11_BTVN_M4_BT2",
+      "scope": "Thực hành trực quan hoá dữ liệu – Philips Gia Dụng Việt Nam (Mức 4: ST)",
+      "criteria": "Tính đầy đủ & Phân tầng",
+      "issue": "Đủ 7 mục chuẩn, CLO4, 55 phút, cá nhân, 400 dòng (0 lỗi trùng/SL), Control Totals rõ (Valid & Completed: 326; Net Rev: 262,780,000 VNĐ; Gross Profit: 110,154,000 VNĐ). Có Dashboard 1 trang (03 biểu đồ + Slicer), khung mô phỏng +15% động, biểu đồ cột Trước – Sau, ràng buộc không tăng ngân sách & bộ 03 KPI sau 30 ngày; Rubric Tiêu chí 1–4 đồng bộ, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao. Có thể bổ sung gợi ý ngắn trong Nhiệm vụ 3 về biến số đầu vào cho mô phỏng +15% (ví dụ: giảm tỷ lệ hủy/hoàn trả hoặc tăng tỷ lệ chuyển đổi ở kênh yếu nhất) để sinh viên dễ dựng công thức tham chiếu động."
+    },
+    {
+      "row": 63,
+      "code": "[K26][Session_11][ALL][BTVN]",
+      "session": "Session 11",
+      "lesson": "DA101_S11_BTVN_M4_BT3",
+      "scope": "Thực hành trực quan hoá dữ liệu – Tefal Việt Nam (Mức 4: ST)",
+      "criteria": "Tính đầy đủ & Phân tầng",
+      "issue": "Đủ 7 mục chuẩn, CLO4, 55 phút, cá nhân, 380 dòng (0 lỗi trùng/SL), Control Totals khớp rõ (Valid & Completed: 322; Net Rev: 289,470,000 VNĐ; Gross Profit: 122,020,000 VNĐ). Nhiệm vụ 1–4 khớp tốt mức Sáng tạo (ST); Rubric Tiêu chí 1–4 chuẩn xác, không lỗi mốc điểm Tiêu chí 1 (< 1.25 điểm).",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao. Gợi ý nhẹ ở Nhiệm vụ 2: nhắc sinh viên đưa thêm chỉ số Customer_Rating_5 vào bảng KPI hoặc biểu đồ để bám sát bài toán hài lòng khách hàng đã nêu trong Bối cảnh."
+    },
+    {
+      "row": 64,
+      "code": "[K26][Session_11][ALL][BTVN]",
+      "session": "Session 11",
+      "lesson": "DA101_S11_BTVN_M5_BT1",
+      "scope": "Thực hành trực quan hoá dữ liệu – Sunhouse Mall (Shopee) (Mức 5: TK)",
+      "criteria": "Liên kết PM & Rubric",
+      "issue": "Đủ 7 mục chuẩn, CLO4, 60 phút, Mức 5 (TK), 576 dòng + đối chiếu bảng chuẩn sunhouse_sku_rating_reviews.csv (12 dòng). Kiến trúc 3 lớp (01_Raw_Data, 02_Pivot_Source, 03_Visual_Dashboard), Dashboard 1 trang tái sử dụng (03 biểu đồ + 01–02 Slicer), Ma trận 4 ô theo AVERAGE/MEDIAN, SOP vận hành và kế hoạch 30–60 ngày; Rubric Tiêu chí 1 & 3 đều nhắc tên bảng chuẩn, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao — thiết kế đầy đủ, chặt chẽ, có thể làm mẫu chuẩn Mức 5 cho Session 11. Gợi ý nhỏ: thêm checklist 3 bước ngắn cho SOP cập nhật Dashboard ở Nhiệm vụ 4 (Paste dữ liệu mới – Refresh/kiểm tra dải Pivot – Đối soát ô Check_Status) để sinh viên viết gọn trong 420–500 từ."
+    },
+    {
+      "row": 65,
+      "code": "[K26][Session_11][ALL][BTVN]",
+      "session": "Session 11",
+      "lesson": "DA101_S11_BTVN_M5_BT2",
+      "scope": "Thực hành trực quan hoá dữ liệu – Philips Gia Dụng Việt Nam (Mức 5: TK)",
+      "criteria": "Tính đầy đủ & Phân tầng",
+      "issue": "Đủ 7 mục chuẩn, CLO4, 60 phút, Mức 5 (TK), 400 dòng, sổ 3 lớp có ô kiểm tra chéo Control Totals, Dashboard 1 trang đồng bộ (03 biểu đồ + 01–02 Slicer), Ma trận Ưu tiên 4 ô, SOP và kế hoạch 30–60 ngày; Rubric Tiêu chí 1–4 khớp hoàn toàn với 4 nhiệm vụ và dung lượng 420–500 từ, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao. Có thể gợi ý rõ cặp trục nên dùng cho Ma trận 4 ô (ví dụ: Doanh thu thuần vs Biên lợi nhuận gộp hoặc Tỷ lệ hủy/hoàn trả) để sinh viên phân loại kênh/khu vực nhất quán."
+    },
+    {
+      "row": 66,
+      "code": "[K26][Session_11][ALL][BTVN]",
+      "session": "Session 11",
+      "lesson": "DA101_S11_BTVN_M5_BT3",
+      "scope": "Thực hành trực quan hoá dữ liệu – Tefal Việt Nam (Mức 5: TK)",
+      "criteria": "Tính đầy đủ & Phân tầng",
+      "issue": "Đủ 7 mục chuẩn, CLO4, 60 phút, Mức 5 (TK), 380 dòng, đủ 4 nhiệm vụ cấp độ Thiết kế (3 lớp sổ, Dashboard 1 trang, Ma trận 4 ô, SOP và lộ trình 30–60 ngày); Rubric Tiêu chí 1–4 đồng bộ tốt, dung lượng 420–500 từ, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao. Tương tự M4_BT3, gợi ý nhắc sinh viên lồng ghép Customer_Rating_5 làm 1 trục trong Ma trận 4 ô hoặc chỉ số theo dõi chính trong kế hoạch 30–60 ngày."
+    },
+    {
+      "row": 67,
+      "code": "[K26][Session_12][ALL][BTVN]",
+      "session": "Session 12",
+      "lesson": "DA101_S12_BTVN_M1_BT1",
+      "scope": "Kỹ năng kể chuyện với dữ liệu – The Coffee House (Mức 1: VDCB)",
+      "criteria": "Phân tầng tư duy & Thời lượng",
+      "issue": "Đủ 7 mục chuẩn, CLO5, 40 phút, cá nhân, 540 dòng (0 lỗi trùng/SL), Rubric chuẩn (< 1.25 điểm). Nhiệm vụ 2–3 gọn nhẹ đúng Mức 1 (01 biểu đồ Highlight + Action Title và cấu trúc 4 phần). Tuy nhiên ở Mức 1 (VDCB), Nhiệm vụ 1 yêu cầu đối chiếu 4 chỉ tiêu từ bảng phụ tch_store_cluster_benchmarks.csv (10 dòng) là hơi nặng so với thời lượng 40 phút.",
+      "severity": "Trung bình",
+      "proposal": "Giản lược đầu vào cho Mức 1: Tại Nhiệm vụ 1 chỉ giữ \"nhập 540 dòng vào 01_Raw_Data và đối soát khớp Control Totals (900,431 đơn lặp lại; 69,947.80 triệu VNĐ)\". Bỏ phần ghép bảng tch_store_cluster_benchmarks.csv ở M1 (chuyển sang dùng từ M2–M5) và sửa lại Tiêu chí 1 & 3 tương ứng; hoặc tăng thời lượng lên 45 phút nếu muốn giữ bảng phụ."
+    },
+    {
+      "row": 70,
+      "code": "[K26][Session_12][ALL][BTVN]",
+      "session": "Session 12",
+      "lesson": "DA101_S12_BTVN_M2_BT1",
+      "scope": "Kỹ năng kể chuyện với dữ liệu – The Coffee House (Mức 2: VDNC)",
+      "criteria": "Liên kết PM & Rubric",
+      "issue": "Đủ 7 mục chuẩn, CLO5, 45 phút, Mức 2 (VDNC), 540 dòng + đối chiếu bảng chuẩn tch_store_cluster_benchmarks.csv hợp lý ở Mức 2. Có 02 biểu đồ Highlight, khóa $, IFERROR, cấu trúc 4 phần kèm lưu ý Tương quan vs Nhân quả; Rubric Tiêu chí 1 & 3 đều nhắc tên bảng chuẩn, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao — cấu trúc, độ khó và Rubric đồng bộ tốt."
+    },
+    {
+      "row": 77,
+      "code": "[K26][Session_12][ALL][BTVN]",
+      "session": "Session 12",
+      "lesson": "DA101_S12_BTVN_M4_BT2",
+      "scope": "Kỹ năng kể chuyện với dữ liệu – Phúc Long Coffee & Tea (Mức 4: ST)",
+      "criteria": "Tính đầy đủ & Phân tầng",
+      "issue": "Đủ 7 mục chuẩn, CLO5, 55 phút, cá nhân, 400 dòng (0 lỗi trùng/SL), Control Totals rõ (Valid & Completed: 328; Net Rev: 315,840,000 VNĐ; Gross Profit: 132,549,000 VNĐ). Có chuỗi 02–03 biểu đồ Highlight, khung mô phỏng +15% động, cấu trúc 4 phần dưới ràng buộc không tăng ngân sách & bộ 03 KPI sau 30 ngày; Rubric Tiêu chí 1–4 đồng bộ, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao. Có thể gợi ý nhẹ trong Nhiệm vụ 3 về biến số đầu vào cho mô phỏng +15% (ví dụ: giảm tỷ lệ hoàn trả ở dòng sản phẩm mới hoặc kênh giao chậm) để sinh viên dễ dựng công thức tham chiếu động."
+    },
+    {
+      "row": 78,
+      "code": "[K26][Session_12][ALL][BTVN]",
+      "session": "Session 12",
+      "lesson": "DA101_S12_BTVN_M4_BT3",
+      "scope": "Kỹ năng kể chuyện với dữ liệu – Katinat Saigon Kafe (Mức 4: ST)",
+      "criteria": "Tính đầy đủ & Phân tầng",
+      "issue": "Đủ 7 mục chuẩn, CLO5, 55 phút, cá nhân, 380 dòng (0 lỗi trùng/SL), Control Totals khớp rõ (Valid & Completed: 302; Net Rev: 266,490,000 VNĐ; Gross Profit: 112,770,000 VNĐ). Nhiệm vụ 1–4 khớp tốt mức Sáng tạo (ST); Rubric Tiêu chí 1–4 chuẩn xác, không lỗi mốc điểm Tiêu chí 1 (< 1.25 điểm).",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao. Gợi ý mở rộng nhẹ ở Nhiệm vụ 4: nhắc sinh viên lồng ghép mối liên hệ giữa chi phí khuyến mãi và Customer_Rating_5 trong phần Insight để bám sát bối cảnh đề bài."
+    },
+    {
+      "row": 79,
+      "code": "[K26][Session_12][ALL][BTVN]",
+      "session": "Session 12",
+      "lesson": "DA101_S12_BTVN_M5_BT1",
+      "scope": "Kỹ năng kể chuyện với dữ liệu – The Coffee House (Mức 5: TK)",
+      "criteria": "Liên kết PM & Rubric",
+      "issue": "Đủ 7 mục chuẩn, CLO5, 60 phút, Mức 5 (TK), 540 dòng + đối chiếu bảng chuẩn tch_store_cluster_benchmarks.csv (10 dòng). Kiến trúc 3 lớp (01_Raw_Data, 02_Story_Data, 03_Story_Deck_Model), bộ 03 biểu đồ Highlight chuẩn hóa, kiểm tra bẫy trung bình cộng & Tương quan vs Nhân quả, Ma trận 4 ô theo AVERAGE/MEDIAN, SOP kiểm duyệt câu chuyện và lộ trình 30–60 ngày; Rubric Tiêu chí 1 & 3 đều nhắc tên bảng chuẩn, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao — thiết kế đầy đủ, chặt chẽ, có thể làm mẫu chuẩn Mức 5 cho Session 12. Gợi ý nhỏ: thêm checklist 3 dòng cho SOP kiểm duyệt ở Nhiệm vụ 4 (Kiểm số liệu nguồn – Tránh ngụy biện nhân quả – Khớp Action Title với Recommendation) để sinh viên viết gọn trong 420–500 từ."
+    },
+    {
+      "row": 80,
+      "code": "[K26][Session_12][ALL][BTVN]",
+      "session": "Session 12",
+      "lesson": "DA101_S12_BTVN_M5_BT2",
+      "scope": "Kỹ năng kể chuyện với dữ liệu – Phúc Long Coffee & Tea (Mức 5: TK)",
+      "criteria": "Tính đầy đủ & Phân tầng",
+      "issue": "Đủ 7 mục chuẩn, CLO5, 60 phút, Mức 5 (TK), 400 dòng, sổ 3 lớp có kiểm tra chéo Control Totals, bộ 03 biểu đồ Highlight, Ma trận Ưu tiên 4 ô, SOP kiểm duyệt và lộ trình 30–60 ngày; Rubric Tiêu chí 1–4 khớp hoàn toàn với 4 nhiệm vụ và dung lượng 420–500 từ, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao. Có thể gợi ý rõ cặp trục nên dùng cho Ma trận 4 ô (ví dụ: Quy mô doanh thu vs Tỷ lệ hoàn trả/hủy) để sinh viên phân loại nhất quán."
+    },
+    {
+      "row": 81,
+      "code": "[K26][Session_12][ALL][BTVN]",
+      "session": "Session 12",
+      "lesson": "DA101_S12_BTVN_M5_BT3",
+      "scope": "Kỹ năng kể chuyện với dữ liệu – Katinat Saigon Kafe (Mức 5: TK)",
+      "criteria": "Tính đầy đủ & Phân tầng",
+      "issue": "Đủ 7 mục chuẩn, CLO5, 60 phút, Mức 5 (TK), 380 dòng, đủ 4 nhiệm vụ cấp độ Thiết kế (3 lớp sổ, bộ 03 biểu đồ Highlight, Ma trận 4 ô, SOP kiểm duyệt và lộ trình 30–60 ngày); Rubric Tiêu chí 1–4 đồng bộ tốt, dung lượng 420–500 từ, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao. Tương tự M4_BT3, gợi ý nhắc sinh viên đưa Customer_Rating_5 làm 1 trục trong Ma trận 4 ô hoặc chỉ số theo dõi chính trong kế hoạch 30–60 ngày."
+    },
+    {
+      "row": 86,
+      "code": "[K26][Session_13][ALL][BTVN]",
+      "session": "Session 13",
+      "lesson": "DA101_S13_BTVN_M4_BT1",
+      "scope": "Thực hành giải quyết bài toán kinh doanh – Hoàng Hà Mobile (Mức 2: VDNC)",
+      "criteria": "Liên kết PM & Rubric",
+      "issue": "Đủ 7 mục chuẩn, CLO1–5, 55 phút, Mức 4 (ST), 624 dòng (24 trùng, 12 lỗi SL) + đối chiếu bảng chuẩn cellphones_warranty_margin_policy.csv (7 dòng). Có mô phỏng +15% động, biểu đồ Trước – Sau, Data Storytelling 4 phần dưới ràng buộc không tăng ngân sách & bộ 03 KPI sau 30 ngày; Rubric Tiêu chí 1 & 3 đều nhắc tên bảng chuẩn, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao — cấu trúc, độ khó và Rubric đồng bộ rất tốt. Gợi ý nhỏ ở Nhiệm vụ 3: gợi ý biến số mô phỏng là tăng tỷ lệ mua kèm bảo hành (Warranty_Attach) để bám sát bối cảnh biên lợi nhuận ròng mỏng của CellphoneS."
+    },
+    {
+      "row": 87,
+      "code": "[K26][Session_13][ALL][BTVN]",
+      "session": "Session 13",
+      "lesson": "DA101_S13_BTVN_M4_BT2",
+      "scope": "Thực hành giải quyết bài toán kinh doanh – Di Động Việt (Mức 2: VDNC)",
+      "criteria": "Tính đầy đủ & Phân tầng",
+      "issue": "Đủ 7 mục chuẩn, CLO1–5, 55 phút, Mức 4 (ST), 400 dòng. Có khung mô phỏng +15% động, biểu đồ Trước – Sau, Data Storytelling 4 phần, ràng buộc ngân sách & 03 KPI sau 30 ngày; Rubric Tiêu chí 1–4 đồng bộ, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao. Gợi ý nhẹ ở Nhiệm vụ 3: nêu rõ biến số gợi ý cho mô phỏng (ví dụ: giảm tỷ lệ đơn hủy/hoàn trả kênh online hoặc cải thiện biên lợi nhuận gộp nhóm TradeIn)."
+    },
+    {
+      "row": 88,
+      "code": "[K26][Session_13][ALL][BTVN]",
+      "session": "Session 13",
+      "lesson": "DA101_S13_BTVN_M4_BT3",
+      "scope": "Thực hành giải quyết bài toán kinh doanh – CellphoneS (Mức 3: PT)",
+      "criteria": "Tính đầy đủ & Phân tầng",
+      "issue": "Đủ 7 mục chuẩn, CLO1–5, 55 phút, Mức 4 (ST), 380 dòng. Nhiệm vụ 1–4 khớp tốt mức Sáng tạo (ST); Rubric Tiêu chí 1–4 chuẩn xác, không lỗi mốc điểm Tiêu chí 1 (< 1.25 điểm).",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao. Tương tự M4_BT2, có thể thêm gợi ý biến số mô phỏng là giảm tỷ lệ hoàn trả trên nhóm smartphone flagship/mid-range."
+    },
+    {
+      "row": 89,
+      "code": "[K26][Session_13][ALL][BTVN]",
+      "session": "Session 13",
+      "lesson": "DA101_S13_BTVN_M5_BT1",
+      "scope": "Thực hành giải quyết bài toán kinh doanh – Hoàng Hà Mobile (Mức 3: PT)",
+      "criteria": "Liên kết PM & Rubric",
+      "issue": "Đủ 7 mục chuẩn, CLO1–5, 60 phút, Mức 5 (TK), 624 dòng + bảng chuẩn 7 dòng. Kiến trúc End-to-End 3 lớp (01_Raw_Data, 02_Cleaning_QC, 03_Business_Solution), Pivot Table + Slicer + 03 biểu đồ, Ma trận 4 ô theo AVERAGE/MEDIAN, SOP và kế hoạch 30–60 ngày; Rubric Tiêu chí 1 & 3 đều nhắc tên bảng chuẩn, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao — thiết kế đầy đủ, chặt chẽ, có thể làm mẫu chuẩn Mức 5 cho Session 13. Gợi ý nhỏ: thêm checklist 3 dòng cho SOP ở Nhiệm vụ 4 (Chuẩn hóa cột – Data Validation – Lịch đối soát) để sinh viên viết gọn trong 420–500 từ."
+    },
+    {
+      "row": 90,
+      "code": "[K26][Session_13][ALL][BTVN]",
+      "session": "Session 13",
+      "lesson": "DA101_S13_BTVN_M5_BT2",
+      "scope": "Thực hành giải quyết bài toán kinh doanh – Di Động Việt (Mức 3: PT)",
+      "criteria": "Tính đầy đủ & Phân tầng",
+      "issue": "Đủ 7 mục chuẩn, CLO1–5, 60 phút, Mức 5 (TK), 400 dòng. Đủ 4 nhiệm vụ cấp độ Thiết kế (End-to-End 3 lớp, Pivot Table + Slicer + 03 biểu đồ, Ma trận 4 ô, SOP & lộ trình 30–60 ngày); Rubric Tiêu chí 1–4 đồng bộ, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao. Có thể gợi ý rõ cặp trục nên dùng cho Ma trận 4 ô (ví dụ: Doanh thu thuần vs Biên lợi nhuận gộp hoặc Tỷ lệ hủy/hoàn trả) để sinh viên phân loại nhất quán."
+    },
+    {
+      "row": 91,
+      "code": "[K26][Session_13][ALL][BTVN]",
+      "session": "Session 13",
+      "lesson": "DA101_S13_BTVN_M5_BT3",
+      "scope": "Thực hành giải quyết bài toán kinh doanh – CellphoneS (Mức 4: ST)",
+      "criteria": "Tính đầy đủ & Phân tầng",
+      "issue": "Đủ 7 mục chuẩn, CLO1–5, 60 phút, Mức 5 (TK), 380 dòng. Đủ 4 nhiệm vụ cấp độ Thiết kế; Rubric Tiêu chí 1–4 khớp hoàn toàn dung lượng 420–500 từ, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao. Tương tự M5_BT2, gợi ý thêm cặp trục rõ cho Ma trận 4 ô (Doanh thu thuần vs Tỷ lệ hoàn trả) để sinh viên bám sát bối cảnh mặt bằng và ROI của Di Động Việt."
+    },
+    {
+      "row": 92,
+      "code": "[K26][Session_13][ALL][BTVN]",
+      "session": "Session 13",
+      "lesson": "DA101_S13_BTVN_M1_BT1",
+      "scope": "Thực hành giải quyết bài toán kinh doanh – Hoàng Hà Mobile (Mức 4: ST)",
+      "criteria": "Phân tầng tư duy & Thời lượng",
+      "issue": "Đủ 7 mục chuẩn, CLO1–5, 40 phút, cá nhân, 624 dòng (24 trùng, 12 lỗi SL) + đối chiếu bảng chuẩn 7 dòng (cellphones_warranty_margin_policy.csv), Control Totals rõ (Valid & Completed: 516; Net Rev: 12,143,280,000 VNĐ; Gross Profit: 2,209,614,000 VNĐ; Net Profit: 1,554,086,000 VNĐ), Rubric đúng mốc < 1.25 điểm. Tuy nhiên ở Mức 1 (VDCB), Nhiệm vụ 1 vừa phải làm sạch 624 dòng đa lỗi vừa phải đối chiếu thêm 3 chỉ tiêu từ bảng phụ rồi dựng Pivot Table + 01 biểu đồ là khá nặng so với 40 phút.",
+      "severity": "Trung bình",
+      "proposal": "Giản lược đầu vào cho Mức 1: Tại Nhiệm vụ 1 chỉ giữ \"nhập 624 dòng vào 01_Raw_Data, khử trùng, chuẩn hóa text/số lượng/ngày/đơn giá khớp Control Totals\". Bỏ phần đối chiếu 3 chỉ tiêu từ cellphones_warranty_margin_policy.csv ở M1 (chuyển sang bắt đầu từ M2 trở lên) và sửa lại Tiêu chí 1 & 3 tương ứng; hoặc tăng thời lượng lên 45 phút nếu muốn giữ bảng phụ."
+    },
+    {
+      "row": 93,
+      "code": "[K26][Session_13][ALL][BTVN]",
+      "session": "Session 13",
+      "lesson": "DA101_S13_BTVN_M2_BT1",
+      "scope": "Thực hành giải quyết bài toán kinh doanh – Di Động Việt (Mức 4: ST)",
+      "criteria": "Liên kết PM & Rubric",
+      "issue": "Đủ 7 mục chuẩn, CLO1–5, 45 phút, Mức 2 (VDNC), 624 dòng + đối chiếu bảng chuẩn cellphones_warranty_margin_policy.csv (7 dòng) hợp lý ở Mức 2. Có 02 bảng tổng hợp (Pivot Table/SUMIFS/COUNTIFS khóa $, IFERROR), 02 biểu đồ đối soát + Action Title, 02 khoảng cách hiệu suất & 02 giải pháp có chỉ tiêu đo lường; Rubric Tiêu chí 1 & 3 đều nhắc tên bảng chuẩn, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao — cấu trúc, độ khó và Rubric đồng bộ tốt. Gợi ý nhỏ: nhấn mạnh trong Nhiệm vụ 3 việc so sánh tỷ lệ Warranty_Attach thực tế với Target_Warranty_Attach_Pct để bám sát bối cảnh đề bài."
+    },
+    {
+      "row": 97,
+      "code": "[K26][Session_14][ALL][BTVN]",
+      "session": "Session 14",
+      "lesson": "ALL",
+      "scope": "Thuyết trình – PNJ (Vàng bạc Đá quý Phú Nhuận) (Mức 1: VDCB)",
+      "criteria": "Phân tầng tư duy & Thời lượng",
+      "issue": "Đủ 7 mục chuẩn, CLO1–5, 40 phút, cá nhân, 750 dòng (30 trùng, 16 lỗi SL) + đối chiếu bảng chuẩn pnj_collection_store_master.csv (7 dòng), Control Totals rõ (Valid & Completed: 613; Net Rev: 14,452,730,000 VNĐ; Gross Profit: 5,142,960,000 VNĐ; Net Profit: 4,287,310,000 VNĐ), Rubric đúng mốc < 1.25 điểm. Tuy nhiên ở Mức 1 (VDCB), việc vừa làm sạch 750 dòng đa lỗi, vừa đối chiếu thêm 3 chỉ tiêu từ bảng phụ rồi dựng bảng tổng hợp + biểu đồ + dàn ý 4 phần là quá nặng so với 40 phút.",
+      "severity": "Trung bình",
+      "proposal": "Giản lược đầu vào cho Mức 1: Tại Nhiệm vụ 1 chỉ giữ \"nhập 750 dòng vào 01_Raw_Data, khử trùng, chuẩn hóa text/số lượng/ngày/đơn giá khớp Control Totals\". Bỏ phần đối chiếu 3 chỉ tiêu từ pnj_collection_store_master.csv ở M1 (chuyển sang bắt đầu từ M2 trở lên) và sửa lại Tiêu chí 1 & 3 tương ứng; hoặc tăng thời lượng lên 45–50 phút nếu muốn giữ bảng phụ."
+    },
+    {
+      "row": 100,
+      "code": "[K26][Session_14][ALL][BTVN]",
+      "session": "Session 14",
+      "lesson": "ALL",
+      "scope": "Thuyết trình – PNJ (Vàng bạc Đá quý Phú Nhuận) (Mức 2: VDNC)",
+      "criteria": "Liên kết PM & Rubric",
+      "issue": "Đủ 7 mục chuẩn, CLO1–5, 45 phút, Mức 2 (VDNC), 750 dòng + đối chiếu bảng chuẩn pnj_collection_store_master.csv (7 dòng) hợp lý ở Mức 2. Có 02 Pivot Table đối soát ($, IFERROR), 02 biểu đồ Highlight + Action Title, luận điểm 4 phần kèm 01 câu hỏi phản biện; Rubric Tiêu chí 1 & 3 đều nhắc tên bảng chuẩn, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao — cấu trúc, độ khó và Rubric đồng bộ tốt. Gợi ý nhỏ: nhấn mạnh trong Nhiệm vụ 3 việc so sánh Max_Discount_Rate_Pct thực tế với bảng chuẩn để luận điểm phản biện chặt chẽ hơn."
+    },
+    {
+      "row": 107,
+      "code": "[K26][Session_14][ALL][BTVN]",
+      "session": "Session 14",
+      "lesson": "ALL",
+      "scope": "Thuyết trình – Tập đoàn Vàng bạc Đá quý DOJI (Mức 4: ST)",
+      "criteria": "Tính đầy đủ & Phân tầng",
+      "issue": "Đủ 7 mục chuẩn, CLO1–5, 55 phút, cá nhân, 400 dòng (0 trùng/lỗi SL), Control Totals rõ (Valid & Completed: 319; Net Rev: 11,245,810,000 VNĐ; Gross Profit: 3,133,200,000 VNĐ). Có khung mô phỏng +15% động, biểu đồ Trước – Sau, kịch bản thuyết trình 4 phần dưới ràng buộc không tăng ngân sách, bộ 03 KPI sau 30 ngày & trả lời 02 câu hỏi phản biện; Rubric Tiêu chí 1–4 đồng bộ, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao. Có thể gợi ý nhẹ ở Nhiệm vụ 3 về biến số đầu vào cho mô phỏng +15% (ví dụ: dịch chuyển tỷ trọng từ vàng 24K biên mỏng sang nhẫn kim cương 18K hoặc quà tặng Kim Bảo Phúc) để sát đặc thù bài toán của DOJI."
+    },
+    {
+      "row": 108,
+      "code": "[K26][Session_14][ALL][BTVN]",
+      "session": "Session 14",
+      "lesson": "ALL",
+      "scope": "Thuyết trình – Bảo Tín Minh Châu (Mức 4: ST)",
+      "criteria": "Tính đầy đủ & Phân tầng",
+      "issue": "Đủ 7 mục chuẩn, CLO1–5, 55 phút, cá nhân, 380 dòng (0 trùng/lỗi SL), Control Totals khớp rõ (Valid & Completed: 321; Net Rev: 12,547,910,000 VNĐ; Gross Profit: 2,736,510,000 VNĐ). Nhiệm vụ 1–4 khớp tốt mức Sáng tạo (ST); Rubric Tiêu chí 1–4 chuẩn xác, không lỗi mốc điểm Tiêu chí 1 (< 1.25 điểm).",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao. Tương tự M4_BT2, gợi ý thêm biến số mô phỏng ở Nhiệm vụ 3 (tăng tỷ trọng dòng TrangSucTre-14K và TrangSucCuoi-18K có biên lợi nhuận tốt hơn) để bài thuyết trình thuyết phục hơn."
+    },
+    {
+      "row": 109,
+      "code": "[K26][Session_14][ALL][BTVN]",
+      "session": "Session 14",
+      "lesson": "ALL",
+      "scope": "Thuyết trình – PNJ (Vàng bạc Đá quý Phú Nhuận) (Mức 5: TK)",
+      "criteria": "Liên kết PM & Rubric",
+      "issue": "Đủ 7 mục chuẩn, CLO1–5, 60 phút, Mức 5 (TK), 750 dòng (30 trùng, 16 lỗi SL) + đối chiếu bảng chuẩn pnj_collection_store_master.csv (7 dòng). Kiến trúc 3 lớp (01_Raw_Data, 02_Cleaning_QC, 03_Presentation_Dashboard), Pivot Table + Slicer + 03 biểu đồ đồng bộ, Ma trận 4 ô theo AVERAGE/MEDIAN, kịch bản thuyết trình 4 phần kèm SOP, lộ trình 30–60 ngày & 03 phương án trả lời phản biện; Rubric Tiêu chí 1 & 3 đều nhắc tên bảng chuẩn, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao — thiết kế đầy đủ, chặt chẽ, có thể làm mẫu chuẩn Mức 5 cho Session 14. Gợi ý nhỏ: thêm checklist 3 dòng cho SOP kiểm soát dữ liệu ở Nhiệm vụ 4 để sinh viên gói gọn tốt trong dung lượng 420–500 từ."
+    },
+    {
+      "row": 110,
+      "code": "[K26][Session_14][ALL][BTVN]",
+      "session": "Session 14",
+      "lesson": "ALL",
+      "scope": "Thuyết trình – Tập đoàn Vàng bạc Đá quý DOJI (Mức 5: TK)",
+      "criteria": "Tính đầy đủ & Phân tầng",
+      "issue": "Đủ 7 mục chuẩn, CLO1–5, 60 phút, Mức 5 (TK), 400 dòng, sổ 3 lớp có ô kiểm tra chéo Control Totals, trang tổng hợp minh họa (03 biểu đồ + Slicer), Ma trận Ưu tiên 4 ô, kịch bản 4 phần + SOP + lộ trình 30–60 ngày + 03 phản biện; Rubric Tiêu chí 1–4 khớp hoàn toàn dung lượng 420–500 từ, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao. Có thể gợi ý rõ cặp trục dùng cho Ma trận 4 ô (ví dụ: Doanh thu thuần vs Biên lợi nhuận gộp) để sinh viên phân loại danh mục sản phẩm/kênh nhất quán."
+    },
+    {
+      "row": 111,
+      "code": "[K26][Session_14][ALL][BTVN]",
+      "session": "Session 14",
+      "lesson": "ALL",
+      "scope": "Thuyết trình – Bảo Tín Minh Châu (Mức 5: TK)",
+      "criteria": "Tính đầy đủ & Phân tầng",
+      "issue": "Đủ 7 mục chuẩn, CLO1–5, 60 phút, Mức 5 (TK), 380 dòng, đủ 4 nhiệm vụ cấp độ Thiết kế và Rubric đồng bộ dung lượng 420–500 từ, đúng mốc < 1.25 điểm.",
+      "severity": "Thấp",
+      "proposal": "Đạt chuẩn bàn giao. Tương tự M5_BT2, có thể thêm gợi ý cặp trục cho Ma trận 4 ô (Doanh thu thuần vs Biên lợi nhuận gộp giữa nhóm vàng tích trữ và trang sức trẻ/cưới)."
+    }
+  ],
+  "sheet6_s14": [
+    {
+      "row": 2,
+      "code": "FB_S14_01",
+      "session": "Session 14",
+      "lesson": "DA101_S14_BTVN_M1_BT1",
+      "scope": "Thuyết trình – PNJ (pnj_final_capstone_raw_2025.csv & pnj_collection_store_master.csv)",
+      "criteria": "Phân tầng tư duy & Thời lượng",
+      "issue": "Đủ 7 mục chuẩn, CLO1–5, 40 phút, cá nhân, 750 dòng (30 trùng, 16 lỗi SL) + đối chiếu bảng chuẩn pnj_collection_store_master.csv (7 dòng), Control Totals rõ (Valid & Completed: 613; Net Rev: 14,452,730,000 VNĐ; Gross Profit: 5,142,960,000 VNĐ; Net Profit: 4,287,310,000 VNĐ), Rubric đúng mốc < 1.25 điểm. Tuy nhiên ở Mức 1 (VDCB), việc vừa làm sạch 750 dòng đa lỗi, vừa đối chiếu thêm 3 chỉ tiêu từ bảng phụ rồi dựng bảng tổng hợp + biểu đồ + dàn ý 4 phần là quá nặng so với 40 phút.",
+      "severity": "Trung bình",
+      "proposal": "Giản lược đầu vào cho Mức 1: Tại Nhiệm vụ 1 chỉ giữ \"nhập 750 dòng vào 01_Raw_Data, khử trùng, chuẩn hóa text/số lượng/ngày/đơn giá khớp Control Totals\". Bỏ phần đối chiếu 3 chỉ tiêu từ pnj_collection_store_master.csv ở M1 (chuyển sang bắt đầu từ M2 trở lên) và sửa lại Tiêu chí 1 & 3 tương ứng; hoặc tăng thời lượng lên 45–50 phút nếu muốn giữ bảng phụ."
+    }
+  ],
+  "quiz_lesson": [
+    {
+      "row": 2,
+      "code": "[K26][Session_01][Lesson_01][Quiz lesson]",
+      "lesson": "1",
+      "body": "1. Đánh giá hiện trạng\nBộ Quiz gồm 5 câu hỏi, tập trung vào các kiến thức nền tảng của Lesson 1, gồm chuỗi chuyển hóa Data – Information – Insight, phân loại dữ liệu có cấu trúc và phi cấu trúc, thu thập dữ liệu sơ cấp và xác định nguồn dữ liệu phục vụ bài toán kinh doanh.\nVề nội dung chuyên môn\nSo với nội dung Feedback lần 1, phạm vi đánh giá hiện tại đã cân đối hơn: sự trùng lặp giữa hai câu Data – Information – Insight được giảm bớt nhờ Câu 4 tập trung vào khả năng phân biệt thông tin mô tả và Insight; nội dung lập bản đồ nguồn dữ liệu đã được đưa vào Câu 5; Câu 3 có phương án nhiễu thể hiện rõ hạn chế của việc chỉ quan sát hành vi mà không tìm hiểu động cơ khách hàng.\nTuy nhiên, bộ Quiz vẫn dành 2/5 câu để kiểm tra trực tiếp chuỗi Data – Information – Insight (Câu 1 và Câu 4). Hai câu có yêu cầu tư duy khác nhau nên chưa thể xem là trùng lặp hoàn toàn, nhưng tỷ trọng này tương đối lớn trong một bài kiểm tra chỉ có 5 câu. Trong khi đó, vai trò tổng quát của phân tích dữ liệu trong hỗ trợ ra quyết định kinh doanh chưa được kiểm tra thành một nội dung độc lập.\n2. Đề xuất điều chỉnh\nCó thể giữ nguyên 5 câu hỏi hiện tại vì nội dung và đáp án cơ bản phù hợp với các kiến thức đang được kiểm tra. Không cần thay thế Câu 1 hoặc Câu 4 chỉ vì cùng đề cập đến Data – Information – Insight, bởi hai câu đang khai thác hai yêu cầu khác nhau: nhận diện ba cấp độ giá trị dữ liệu và phân biệt thông tin mô tả với Insight có khả năng định hướng hành động.\nTuy nhiên, nếu PM xác định vai trò của phân tích dữ liệu trong hỗ trợ ra quyết định là một mục tiêu học tập độc lập cần được đánh giá trực tiếp, nên cân nhắc thay thế một trong hai câu về Data – Information – Insight bằng tình huống yêu cầu người học lựa chọn cách sử dụng kết quả phân tích để hỗ trợ một quyết định kinh doanh cụ thể. Việc điều chỉnh cần giữ được mức độ tư duy phù hợp, không chuyển thành câu hỏi chỉ yêu cầu ghi nhớ vai trò của phân tích dữ liệu.\nĐối với Câu 2 và Câu 3, có thể giữ nguyên nội dung và đáp án vì các phương án đã thể hiện được sự khác biệt giữa các loại dữ liệu và phương pháp thu thập dữ liệu. Câu 5 cũng nên được duy trì vì đã bổ sung được nội dung lập bản đồ nguồn dữ liệu, giúp mở rộng phạm vi đánh giá của Lesson 1.\nCần rà soát lại độ dài câu dẫn để bảo đảm sinh viên có thể đọc, hiểu và lựa chọn đáp án trong thời lượng quy định; đồng thời duy trì các phương án nhiễu có tính hợp lý, tránh để đáp án đúng quá dễ nhận diện"
+    },
+    {
+      "row": 3,
+      "code": "[K26][Session_01][Lesson_02][Quiz lesson]",
+      "lesson": "2",
+      "body": "1. Đánh giá hiện trạng:\nBộ Quiz gồm 5 câu hỏi tập trung vào quy trình phân tích dữ liệu cơ bản gồm 5 bước, bảo đảm tính logic và mối liên hệ giữa các giai đoạn trong quá trình phân tích, nội dung câu hỏi hướng đến khả năng xác định mục tiêu hoặc vấn đề cần phân tích, thu thập dữ liệu, xử lý dữ liệu, tiến hành phân tích và diễn giải kết quả để hỗ trợ ra quyết định. Các câu hỏi không chỉ kiểm tra khả năng ghi nhớ trình tự mà còn hướng đến việc nhận diện đúng bước thực hiện và lựa chọn hướng xử lý phù hợp trong từng tình huống.\nQua rà soát Ver 2, cách sử dụng thuật ngữ và nội dung các câu hỏi đã bảo đảm tính nhất quán với quy trình 5 bước được trình bày trong bài học. Đáp án và các phương án trả lời phù hợp với bản chất kiến thức; câu dẫn được tinh gọn, rõ nghĩa và không làm thay đổi yêu cầu chuyên môn của câu hỏi. Không phát hiện vấn đề mới phát sinh\nTuy nhiên, so với yêu cầu được nêu trong Feedback lần 1, nội dung cụ thể hóa mục tiêu theo SMART vẫn chưa được kiểm tra trực tiếp. Câu 2 đã yêu cầu chuyển yêu cầu kinh doanh mơ hồ thành câu hỏi phân tích có phạm vi và chỉ số cụ thể, nhưng chưa đủ để đánh giá đầy đủ khả năng vận dụng các tiêu chí SMART. Đây là khoảng trống cần cân nhắc nếu SMART là nội dung trọng tâm bắt buộc của Lesson 2 theo PM.\nNgoài ra, Câu 3, Câu 4 và Câu 5 đều sử dụng tình huống có nhiều dữ kiện. Cần tiếp tục kiểm tra độ dài câu dẫn và cách diễn đạt để bảo đảm người học có thể xử lý trong thời lượng 30 giây/câu mà không phải đọc quá nhiều thông tin không cần thiết\n2. Đề xuất điều chỉnh:\nCần rà soát lại mục tiêu học tập trong PM đối với nội dung SMART. Nếu SMART là kiến thức bắt buộc của Lesson 2, nên điều chỉnh Câu 2 theo hướng yêu cầu người học đánh giá hoặc hoàn thiện một mục tiêu phân tích dựa trên các tiêu chí cụ thể, thay vì chỉ dừng ở việc chuyển yêu cầu chung thành câu hỏi phân tích. Có thể giữ bối cảnh doanh thu giảm của cửa hàng, nhưng cần thể hiện rõ các yếu tố về tính cụ thể, khả năng đo lường, tính khả thi, mức độ phù hợp và thời hạn thực hiện trong mục tiêu được lựa chọn.\nĐối với Câu 3, Câu 4 và Câu 5, nên tinh gọn câu dẫn, chỉ giữ lại những dữ kiện trực tiếp phục vụ việc xác định bước xử lý hoặc đánh giá rủi ro. Không nên cắt bỏ các thông tin cần thiết để người học hiểu bối cảnh và lựa chọn phương án chính xác.\nCác câu còn lại có thể giữ nguyên nội dung, đáp án và phương án nhiễu nếu đối chiếu với PM xác nhận đúng phạm vi kiến thức. Không cần thay đổi cấu trúc kỹ thuật của Quiz Lesson chỉ để bổ sung các trường không thuộc yêu cầu của mẫu Quiz Lesson"
+    },
+    {
+      "row": 4,
+      "code": "[K26][Session_02][Lesson_01][Quiz lesson]",
+      "lesson": "1",
+      "body": "Nội dung đã được điều chỉnh phù hợp. Câu hỏi đảm bảo tính chính xác, bám sát kiến thức bài học và đáp ứng yêu cầu đánh giá. Không phát sinh vấn đề cần điều chỉnh thêm"
+    },
+    {
+      "row": 5,
+      "code": "[K26][Session_02][Lesson_02][Quiz lesson]",
+      "lesson": "2",
+      "body": "Nội dung đã được điều chỉnh phù hợp. Câu hỏi đảm bảo tính chính xác, bám sát kiến thức bài học và đáp ứng yêu cầu đánh giá. Không phát sinh vấn đề cần điều chỉnh thêm"
+    },
+    {
+      "row": 6,
+      "code": "[K26][Session_02][Lesson_03][Quiz lesson]",
+      "lesson": "3",
+      "body": "Nội dung đã được điều chỉnh phù hợp. Câu hỏi đảm bảo tính chính xác, bám sát kiến thức bài học và đáp ứng yêu cầu đánh giá. Không phát sinh vấn đề cần điều chỉnh thêm"
+    },
+    {
+      "row": 7,
+      "code": "[K26][Session_04][Lesson_01][Quiz lesson]",
+      "lesson": "1",
+      "body": "Bộ Quiz gồm 5 câu hỏi, đáp ứng yêu cầu về cấu trúc và nội dung chuyên môn. Các góp ý tại Feedback lần 1 về cú pháp hàm TEXT, TODAY() và độ dài câu dẫn đã được điều chỉnh phù hợp. Câu hỏi ngắn gọn, giữ đủ dữ kiện cần thiết; đáp án chính xác, các phương án nhiễu hợp lý và có độ dài tương đối đồng đều. Không phát hiện lỗi mới về kiến thức hoặc đáp án.\nĐề xuất điều chỉnh: Nội dung đạt yêu cầu, không cần điều chỉnh thêm."
+    },
+    {
+      "row": 8,
+      "code": "[K26][Session_04][Lesson_02][Quiz lesson]",
+      "lesson": "2",
+      "body": "Bộ Quiz gồm 5 câu hỏi, bám sát nội dung bài học về thao tác tách dữ liệu và xử lý chuỗi. Góp ý rút gọn câu dẫn tại Câu 4 đã được tiếp thu phù hợp, đồng thời vẫn giữ đầy đủ dữ kiện kỹ thuật để xác định nguyên nhân lỗi #REF!. Các câu hỏi còn lại đảm bảo tính chính xác, phương án trả lời rõ ràng và phù hợp với mục tiêu đánh giá.\nĐề xuất điều chỉnh: Nội dung đạt yêu cầu, không cần điều chỉnh thêm."
+    },
+    {
+      "row": 9,
+      "code": "[K26][Session_04][Lesson_03][Quiz lesson]",
+      "lesson": "3",
+      "body": "Bộ Quiz gồm 5 câu hỏi, đáp ứng yêu cầu về nội dung và cấu trúc. Các câu hỏi kiểm tra khả năng vận dụng những hàm chuẩn hóa dữ liệu, chuyển đổi kiểu dữ liệu và xử lý chuỗi. Câu 4 đã được rút gọn câu dẫn nhưng vẫn giữ đầy đủ dữ kiện nghiệp vụ. Các công thức, đáp án và phương án nhiễu được xây dựng chính xác, không phát hiện lỗi mới.\nĐề xuất điều chỉnh: Nội dung đạt yêu cầu, không cần điều chỉnh thêm."
+    },
+    {
+      "row": 10,
+      "code": "[K26][Session_06][Lesson_01][Quiz lesson]",
+      "lesson": "1",
+      "body": "Đánh giá hiện trạng: \nBộ Quiz gồm 5 câu hỏi, đáp ứng cấu trúc 16 trường dữ liệu, 100% câu hỏi dạng SINGLE_CHOICE, points = 1, có 4 phương án và độ dài tương đối đồng đều. Nội dung được giữ nguyên phù hợp với góp ý Feedback lần 1. Không phát hiện lỗi mới theo báo cáo rà soát.\nĐề xuất điều chỉnh: \nKhông cần điều chỉnh thêm"
+    },
+    {
+      "row": 11,
+      "code": "[K26][Session_06][Lesson_02][Quiz lesson]",
+      "lesson": "2",
+      "body": "Đánh giá hiện trạng: \nBộ Quiz gồm 5 câu hỏi, đáp ứng yêu cầu về cấu trúc và chất lượng phương án trả lời. Các phép tính AOV, CVR và CAC được kiểm chứng chính xác; nội dung và đáp án phù hợp với định hướng đánh giá của bài học. Không phát hiện lỗi mới theo báo cáo rà soát.\nĐề xuất điều chỉnh: \nKhông cần điều chỉnh thêm"
+    },
+    {
+      "row": 12,
+      "code": "[K26][Session_06][Lesson_03][Quiz lesson]",
+      "lesson": "3",
+      "body": "Đánh giá hiện trạng: \nBộ Quiz gồm 5 câu hỏi, đáp ứng cấu trúc kỹ thuật của Quiz Lesson. Các góp ý tại Feedback lần 1 đã được xử lý phù hợp, bao gồm sửa cú pháp dấu ngoặc kép trong công thức SUMIF và thống nhất thuật ngữ Composition Analysis. Các câu hỏi còn lại được giữ nguyên, không phát hiện lỗi mới theo báo cáo rà soát.\nĐề xuất điều chỉnh: \nKhông cần điều chỉnh thêm"
+    },
+    {
+      "row": 13,
+      "code": "[K26][Session_09][Lesson_01][Quiz lesson]",
+      "lesson": "1",
+      "body": "1. Đánh giá hiện trạng\nBộ Quiz gồm 5 câu hỏi, cả 5 câu đều là SINGLE_CHOICE, mỗi câu 1 điểm và sử dụng đúng cấu trúc 16 cột của Quiz Lesson. Đáp án đúng được phân bổ lần lượt là 2, 3, 4, 1, 3. Độ dài câu dẫn từ 115–183 ký tự, tỷ lệ độ dài các phương án từ 1,05–1,19, bảo đảm tính ngắn gọn và tương đối đồng đều.\nQua rà soát nội dung, các câu hỏi kiểm tra được những kiến thức cơ bản về lợi ích của Pivot Table, lựa chọn trường dữ liệu trong Values, đếm giá trị duy nhất, tính tỷ trọng doanh thu và yêu cầu cấu trúc dữ liệu nguồn. Đáp án đúng và nội dung giải thích về mặt kiến thức đều phù hợp; chưa phát hiện lỗi chuyên môn mới cần điều chỉnh.\n2. Đề xuất điều chỉnh\nGiữ nguyên nội dung, đáp án và phương án nhiễu của cả 5 câu. Không cần điều chỉnh chuyên môn thêm; chỉ cần rà soát khả năng hiển thị câu hỏi và các lựa chọn sau khi import lên hệ thống"
+    },
+    {
+      "row": 14,
+      "code": "[K26][Session_09][Lesson_02][Quiz lesson]",
+      "lesson": "2",
+      "body": "1. Đánh giá hiện trạng\nBộ Quiz gồm 5 câu hỏi, cả 5 câu đều là SINGLE_CHOICE, mỗi câu 1 điểm và sử dụng đúng cấu trúc 16 cột của Quiz Lesson. Đáp án đúng được phân bổ lần lượt là 1, 4, 2, 3, 2. Độ dài câu dẫn từ 132–178 ký tự, tỷ lệ độ dài các phương án từ 1,03–1,17, đáp ứng yêu cầu về độ ngắn gọn và tính đồng đều.\nNội dung các câu hỏi bao quát thao tác Slicer, sắp xếp theo giá trị tổng hợp, phân tích ma trận hai chiều, xử lý dòng Grand Total khi trực quan hóa và cập nhật Pivot Table khi vùng dữ liệu nguồn được mở rộng. Đáp án nhìn chung chính xác. Tuy nhiên, Câu 4 sử dụng cụm “bắt buộc phải loại trừ dòng Grand Total” là chưa phù hợp trong mọi tình huống; việc loại trừ phụ thuộc vào mục đích biểu đồ và nguy cơ làm sai lệch tỷ lệ hiển thị.\n2. Đề xuất điều chỉnh\nCâu 4: Điều chỉnh câu dẫn theo hướng “Vì sao khi trực quan hóa dữ liệu chi tiết từ Pivot Table, thường nên loại trừ dòng Grand Total trong trường hợp dòng tổng làm sai lệch tỷ lệ hiển thị?”. Giữ nguyên trọng tâm phương án đúng về việc tránh giá trị tổng cộng quá lớn làm giảm khả năng so sánh các nhóm dữ liệu.\nCác câu còn lại: Giữ nguyên nội dung, đáp án và phương án nhiễu. Không phát hiện vấn đề chuyên môn bắt buộc phải điều chỉnh thêm."
+    },
+    {
+      "row": 15,
+      "code": "[K26][Session_10][Lesson_01][Quiz lesson]",
+      "lesson": "1",
+      "body": "1. Đánh giá hiện trạng:\nQuiz Lesson 1 gồm 5 câu hỏi, tập trung vào các kiến thức nền tảng về lựa chọn biểu đồ theo mục tiêu phân tích, sử dụng Pie Chart, nhận diện Chart Junk và các nguyên tắc thiết lập trục biểu đồ. Nội dung các câu hỏi tương đối rõ ràng, bám theo các kiến thức trọng tâm của Lesson và phù hợp với mục tiêu kiểm tra khả năng nhận diện, thông hiểu kiến thức của sinh viên. Các câu hỏi đều sử dụng dạng SINGLE_CHOICE, mỗi câu 1 điểm; câu dẫn ngắn gọn, không đưa ra tình huống quá dài. Phương án nhiễu có liên quan đến nội dung được kiểm tra, độ dài các phương án tương đối đồng đều và đáp án đúng được xác định chính xác. Qua rà soát lại, chưa phát hiện lỗi chuyên môn hoặc vấn đề mới cần điều chỉnh.\n2. Đề xuất điều chỉnh:\nGiữ nguyên cả 5 câu hỏi, đáp án và phương án nhiễu. Chưa cần điều chỉnh thêm về nội dung chuyên môn. Tiếp tục duy trì cách xây dựng câu hỏi ngắn gọn, tập trung vào một kiến thức hoặc kỹ năng cụ thể, tránh đưa thêm dữ kiện không cần thiết làm ảnh hưởng đến khả năng nhận diện nội dung cần kiểm tra."
+    },
+    {
+      "row": 16,
+      "code": "[K26][Session_10][Lesson_02][Quiz lesson]",
+      "lesson": "2",
+      "body": "1. Đánh giá hiện trạng:\nQuiz Lesson 2 gồm 5 câu hỏi, khai thác các nội dung về thao tác và tùy chỉnh biểu đồ trên Google Sheets, bao gồm Chart editor, Data labels, Action Title, Combo Chart và nguyên tắc sử dụng màu sắc khi trình bày dữ liệu. Các câu hỏi có tính ứng dụng, yêu cầu sinh viên nhận diện thao tác phù hợp hoặc lựa chọn cách trình bày dữ liệu trong bối cảnh báo cáo kinh doanh. Đặc biệt, nội dung về Combo Chart và sử dụng hai trục tung giúp kiểm tra khả năng lựa chọn cách biểu diễn khi cần thể hiện đồng thời các chỉ số có đơn vị hoặc thang đo khác nhau. Cả 5 câu đều sử dụng dạng SINGLE_CHOICE, mỗi câu 1 điểm; câu dẫn ngắn gọn, phương án nhiễu tương đối hợp lý và độ dài các phương án đồng đều. Qua kiểm tra, đáp án và phần giải thích đều phù hợp, chưa phát hiện lỗi chuyên môn hoặc vấn đề mới cần điều chỉnh.\n2. Đề xuất điều chỉnh:\nGiữ nguyên cả 5 câu hỏi, đáp án và phương án nhiễu. Chưa cần điều chỉnh thêm về nội dung chuyên môn. Tiếp tục duy trì các câu hỏi gắn với thao tác thực tế trên Google Sheets, đồng thời bảo đảm các đường dẫn thao tác và thuật ngữ chuyên môn được trình bày thống nhất, rõ ràng để sinh viên dễ đối chiếu khi học và thực hành."
+    },
+    {
+      "row": 17,
+      "code": "[K26][Session_13][Lesson_01][Quiz lesson]",
+      "lesson": "1",
+      "body": "1. Đánh giá hiện trạng\nBộ Quiz Lesson 1 có đủ 5 câu hỏi, đúng mẫu 16 cột, sử dụng SINGLE_CHOICE, 1 điểm/câu và đáp ứng yêu cầu thời lượng 30 giây/câu. Nội dung bao quát các kiến thức trọng tâm của Session 12, câu dẫn rõ ràng, phương án trả lời tương đối đồng đều. Đáp án và nội dung giải thích được rà soát, chưa phát hiện lỗi chuyên môn hoặc lỗi cấu hình.\n2. Đề xuất điều chỉnh\nKhông có nội dung cần chỉnh sửa thêm đối với cả hai bộ Quiz Lesson."
+    },
+    {
+      "row": 18,
+      "code": "[K26][Session_13][Lesson_02][Quiz lesson]",
+      "lesson": "2",
+      "body": "2. Đánh giá hiện trạng\nBộ Quiz Lesson 2 có đủ 5 câu hỏi, đúng mẫu 16 cột, sử dụng SINGLE_CHOICE, 1 điểm/câu và đáp ứng yêu cầu thời lượng 30 giây/câu. Nội dung bao quát các kiến thức trọng tâm của Session 12, câu dẫn rõ ràng, phương án trả lời tương đối đồng đều. Đáp án và nội dung giải thích được rà soát, chưa phát hiện lỗi chuyên môn hoặc lỗi cấu hình.\n2. Đề xuất điều chỉnh\nKhông có nội dung cần chỉnh sửa thêm đối với cả hai bộ Quiz Lesson."
+    }
+  ],
+  "quiz_exit": [
+    {
+      "row": 2,
+      "code": "[K26][Session_01][Lesson_ALL][Quiz đầu giờ]",
+      "session": "1",
+      "body": "1. Đánh giá hiện trạng\nNgân hàng Quiz hiện có 45 câu hỏi, khai thác các nội dung nền tảng của Data Analyst Foundation, bao gồm: phân biệt Data – Information – Insight; phân loại dữ liệu định tính, định lượng, có cấu trúc và phi cấu trúc; phân biệt nguồn dữ liệu sơ cấp và thứ cấp; xác định mục tiêu phân tích; quy trình phân tích dữ liệu 5 bước; nguyên tắc GIGO và sử dụng dữ liệu để hỗ trợ ra quyết định kinh doanh.\nVề mức độ phù hợp với nội dung Session 01, các câu hỏi đã tập trung hơn vào những kiến thức nền tảng được đề cập trước. Những nội dung chuyên sâu như Nominal/Ordinal, Discrete/Continuous, dữ liệu bán cấu trúc JSON/XML và tương quan – quan hệ nhân quả không còn xuất hiện trong các câu hỏi tương ứng như trước. Thay vào đó, ngân hàng khai thác các tình huống phân loại dữ liệu, xác định nguồn dữ liệu và đánh giá chất lượng dữ liệu trong bối cảnh kinh doanh cụ thể.\nVề chuyên môn, nhóm câu hỏi Data – Information – Insight được xây dựng tương đối rõ, thể hiện được sự khác biệt giữa dữ liệu thô, thông tin đã được tổng hợp và Insight có khả năng lý giải vấn đề, định hướng hành động. Các tình huống như doanh thu theo khung giờ, tỷ lệ bỏ giỏ hàng, biến động doanh thu và thời gian chờ thanh toán giúp người học nhận diện được giá trị của từng cấp độ thông tin. Bên cạnh đó, các câu hỏi về dữ liệu sơ cấp, thứ cấp, dữ liệu có cấu trúc và phi cấu trúc đã đặt trong những bối cảnh thực tế như POS, báo cáo ngành, dữ liệu GPS, ghi âm cuộc gọi và phản hồi khách hàng.\nNhóm câu hỏi về quy trình phân tích dữ liệu cũng có độ bao phủ tương đối tốt, từ xác định vấn đề, lựa chọn dữ liệu, làm sạch, phân tích đến trình bày và đề xuất. Một số tình huống có giá trị vận dụng và phân tích rõ hơn, chẳng hạn đánh giá rủi ro khi giảm giá khi chưa xác định nguyên nhân doanh thu suy giảm (Câu 19), nhận diện sai lệch do dữ liệu hóa đơn trùng (Câu 28), đánh giá tác động của việc xóa dữ liệu thiếu (Câu 31) và thiết kế khung thu thập dữ liệu để tìm hiểu nguyên nhân khách hàng rời bỏ (Câu 34).\nNhóm câu hỏi từ Câu 34 đến Câu 45 đã hướng đến khả năng kết hợp nhiều kiến thức để giải quyết bài toán kinh doanh. Các nội dung như thiết kế bộ dữ liệu phục vụ phân tích, cụ thể hóa mục tiêu kinh doanh, lựa chọn nguồn dữ liệu, xây dựng tiêu chí theo dõi và kiểm chứng giả thuyết giúp đánh giá tư duy tổ chức và sử dụng dữ liệu của người học, thay vì chỉ dừng ở ghi nhớ khái niệm.\nTuy nhiên, mức độ phân hóa giữa các cấp độ tư duy Vận dụng, Phân tích và Sáng tạo vẫn chưa thực sự đồng đều. Một số câu được gắn mức độ Sáng tạo nhưng yêu cầu chủ yếu vẫn là lựa chọn nguyên tắc hoặc phương án đúng trong tình huống đã được định hướng khá rõ. Để thể hiện đúng năng lực Sáng tạo, câu hỏi cần yêu cầu người học chủ động thiết kế, kết hợp hoặc xây dựng phương án giải quyết vấn đề dựa trên nhiều dữ kiện và ràng buộc thực tế.\nNgoài ra, một số câu vẫn sử dụng thuật ngữ hoặc cách diễn đạt cần được cân nhắc theo mức độ quen thuộc của người học, chẳng hạn non-response bias (Câu 21), AOV (Câu 25), Data Dictionary (Câu 44). Những thuật ngữ này nên được diễn giải bằng ngôn ngữ tiếng Việt hoặc gắn với nội dung đã được giới thiệu trong bài học để tránh biến câu hỏi thành bài kiểm tra khả năng ghi nhớ thuật ngữ ngoài phạm vi.\nVề cấu trúc, tệp có đủ 45 câu, sử dụng dạng SINGLE_CHOICE, mỗi câu 1 điểm, có 4 phương án trả lời và giải thích cho từng phương án. Cơ cấu độ khó gồm 18 câu mã 10, 15 câu mã 11 và 12 câu mã 6. Nhìn chung, cấu trúc ngân hàng được duy trì thống nhất; các phương án nhiễu phần lớn có liên quan đến nội dung kiểm tra và được xây dựng trong bối cảnh kinh doanh thực tế.\n2. Đề xuất điều chỉnh\nTiếp tục duy trì cấu trúc và các nhóm kiến thức hiện tại vì ngân hàng đã có độ bao phủ tương đối tốt đối với các nội dung nền tảng của Session 01. Không cần thay thế hàng loạt câu hỏi chỉ vì thay đổi cách diễn đạt nếu câu hỏi, đáp án và phần giải thích đã chính xác về chuyên môn.\nCần rà soát và chuẩn hóa cách diễn đạt tại một số câu sử dụng thuật ngữ chuyên môn. Cụ thể, Câu 21 nên giải thích trực tiếp tác động của tỷ lệ phản hồi thấp đến tính đại diện của khảo sát thay vì yêu cầu người học nhận diện thuật ngữ non-response bias; Câu 25 nên sử dụng cụm “giá trị bình quân mỗi đơn hàng” thay cho AOV; Câu 26 nên diễn đạt theo hướng “dữ liệu định tính dùng để phân nhóm”; Câu 39 cần mô tả rõ rủi ro khi chỉ dựa vào phản hồi của một nhóm khách hàng; Câu 44 nên sử dụng cách diễn đạt dễ hiểu như “quy chuẩn thu thập dữ liệu thống nhất” hoặc “danh mục mô tả các trường dữ liệu”.\nVề mức độ tư duy, cần tiếp tục phân biệt rõ yêu cầu giữa ba cấp độ. Với câu Vận dụng, tập trung vào việc sử dụng kiến thức đã học để xử lý một tình huống cụ thể. Với câu Phân tích, cần cung cấp nhiều dữ kiện có liên quan để người học đánh giá nguyên nhân, nhận diện sai lệch hoặc lựa chọn thông tin cần kiểm tra. Với câu Sáng tạo, nên tăng yêu cầu thiết kế phương án, xây dựng quy trình hoặc kết hợp nhiều nguồn dữ liệu để giải quyết một bài toán kinh doanh có mục tiêu và điều kiện cụ thể.\nĐối với phương án nhiễu, tiếp tục ưu tiên những lựa chọn sai nhưng có tính thực tế, phản ánh các sai lầm thường gặp trong quá trình phân tích dữ liệu như lựa chọn nguồn dữ liệu không phù hợp, thu thập dữ liệu không gắn với mục tiêu, bỏ qua dữ liệu thiếu hoặc đưa ra kết luận khi chưa đủ bằng chứng. Phần giải thích cần làm rõ bản chất của đáp án đúng và lý do các phương án còn lại chưa phù hợp.\nNhìn chung, ngân hàng Quiz Exit Ver 2 đã cải thiện đáng kể về phạm vi kiến thức và duy trì được các tình huống ứng dụng thực tế. Các nội dung còn lại chủ yếu liên quan đến chuẩn hóa thuật ngữ và nâng cao tính phân hóa giữa các cấp độ tư duy; chưa có căn cứ để yêu cầu thay thế toàn bộ ngân hàng câu hỏi."
+    },
+    {
+      "row": 3,
+      "code": "[K26][Session_02][Lesson_ALL][Quiz đầu giờ]",
+      "session": "2",
+      "body": "1. Đánh giá hiện trạng\nNgân hàng Quiz Session 02 có chất lượng chuyên môn tương đối tốt, tập trung vào các nội dung tổ chức, chuẩn hóa và làm sạch dữ liệu trên Google Sheets. Các tình huống kiểm tra được xây dựng theo hướng ứng dụng thực tế, bao gồm bảo toàn dữ liệu gốc, tổ chức bảng dữ liệu phẳng, nhận diện sai lệch kiểu dữ liệu, xử lý dữ liệu thiếu và không nhất quán, kiểm tra bản ghi trùng lặp, sử dụng Sort, Filter, Find & Replace, Conditional Formatting, Data Validation và lập Data Audit Log. Một số câu hỏi yêu cầu người học đánh giá rủi ro khi thao tác sai trên dữ liệu, lựa chọn quy trình làm sạch phù hợp và thiết kế biện pháp phòng ngừa lỗi trong quá trình nhập liệu.\nVề chất lượng nội dung, các câu hỏi nhìn chung có đáp án rõ ràng, phương án nhiễu gắn với những sai sót có thể xảy ra trong thực tế và phần giải thích được xây dựng đầy đủ cho cả bốn lựa chọn. Các tình huống như xác định phạm vi Sort, xử lý giá trị ngoại lai, kiểm tra trùng lặp theo tổ hợp khóa, đối soát số lượng bản ghi sau làm sạch và xây dựng Master Schema giúp đánh giá khả năng vận dụng kiến thức thay vì chỉ ghi nhớ tên công cụ.\nVề cấu trúc kỹ thuật, tệp sử dụng đúng mẫu Import Quiz 14 cột, có sheet hướng dẫn; toàn bộ 45 câu đều là SINGLE_CHOICE, mỗi câu 1 điểm và có đủ bốn phương án cùng phần giải thích tương ứng. Cả 45 câu đều thuộc nhóm BAI_MOI, phân bổ độ khó gồm 18 câu mã 10, 15 câu mã 11 và 12 câu mã 6. Vị trí đáp án đúng nhìn chung được phân bổ tương đối đồng đều giữa bốn phương án. Tuy nhiên, độ dài phương án tại một số câu vẫn có chênh lệch nhất định, đáng chú ý là Câu 9, do đó chưa nên khẳng định toàn bộ phương án có độ dài đồng đều tuyệt đối\nCâu 36 vẫn còn một điểm chưa hoàn chỉnh về tính nhất quán giữa câu hỏi và phần giải thích. Câu dẫn yêu cầu xây dựng hệ thống cảnh báo cho ba loại lỗi gồm ô trống, mã đơn trùng và doanh thu âm. Đáp án đúng lựa chọn tạo ba quy tắc Conditional Formatting riêng biệt, nhưng explanation_3 hiện mới giải thích hai quy tắc Is empty và Less than 0, chưa chỉ rõ cách nhận diện mã đơn trùng. Như vậy, phần giải thích chưa làm rõ đầy đủ cơ sở chuyên môn của phương án được lựa chọn.\nNgoài ra, kiểm tra dữ liệu import cho thấy trường isCorrect tại Câu 27 đang được lưu dưới dạng chuỗi \"4\" thay vì giá trị số như các câu còn lại. Đây là sai khác nhỏ về kiểu dữ liệu, không làm thay đổi đáp án chuyên môn nhưng cần chuẩn hóa để bảo đảm tính nhất quán khi đưa lên hệ thống.\n2. Đề xuất điều chỉnh\nĐối với Câu 36, cần xử lý dứt điểm sự chưa thống nhất giữa yêu cầu câu hỏi và phần giải thích. Nếu nội dung sử dụng công thức tùy chỉnh để phát hiện mã đơn trùng đã được giảng dạy trong phạm vi Session 02, cần bổ sung rõ quy tắc phát hiện trùng lặp, đồng thời giải thích cách thiết lập để nhận diện các Order_ID xuất hiện nhiều lần. Nếu kỹ thuật này chưa thuộc phạm vi học liệu, nên điều chỉnh câu hỏi theo hướng chỉ yêu cầu cảnh báo hai loại lỗi có thể xử lý bằng các quy tắc định dạng có sẵn, tránh đưa ra yêu cầu vượt quá nội dung đã học.\nĐối với Câu 27, chuẩn hóa trường isCorrect từ chuỗi \"4\" thành giá trị số 4 để thống nhất kiểu dữ liệu với các câu còn lại trong tệp.\nCác nội dung tại Câu 1, 39 và 41 có thể giữ nguyên. Những câu hỏi còn lại chưa phát hiện vấn đề mới rõ ràng cần thay thế hoặc chỉnh sửa bắt buộc qua đối chiếu hiện tại. Không cần thay thế toàn bộ câu hỏi; chỉ cần xử lý các điểm nêu trên và rà soát lại tệp sau điều chỉnh trước khi triển khai"
+    },
+    {
+      "row": 4,
+      "code": "[K26][Session_03][Lesson_ALL][Quiz đầu giờ]",
+      "session": "3",
+      "body": "1. Đánh giá hiện trạng\nBộ Quiz gồm 45 câu hỏi, bám sát mục tiêu thực hành thu thập và làm sạch dữ liệu cơ bản. Các câu hỏi được xây dựng theo tình huống thực tế trên Google Sheets, tập trung đánh giá khả năng nhận diện lỗi dữ liệu, lựa chọn công cụ xử lý, thực hiện thao tác làm sạch và kiểm soát chất lượng dữ liệu sau xử lý\nCác nội dung đã được điều chỉnh phù hợp. Những câu hỏi trước đây sử dụng hàm hoặc công thức tùy chỉnh vượt phạm vi kiến thức đã được thay thế bằng các thao tác trực quan phù hợp hơn như Filter, Conditional Formatting, Remove Duplicates và Data Validation. Đáp án và phần giải thích nhìn chung chính xác, thống nhất với nội dung câu hỏi.\nVề cấu trúc kỹ thuật, tệp đáp ứng yêu cầu của Exit Quiz: đủ 45 câu, đúng mẫu 14 cột, 100% câu hỏi sử dụng SINGLE_CHOICE, points = 1, đầy đủ 4 phương án và giải thích cho từng phương án. Không phát hiện lỗi dữ liệu, lỗi lệch cột hoặc câu hỏi trùng lặp.\n2. Đề xuất điều chỉnh\nNội dung cơ bản đạt yêu cầu, không phát sinh lỗi nghiêm trọng ảnh hưởng đến chất lượng bộ Quiz. Tuy nhiên, có thể hoàn thiện thêm một số chi tiết nhỏ:\nCâu 32: Lược bỏ cụm hoặc hàm TRIM trong phần giải thích phương án 2, chỉ giữ thao tác Trim whitespace để bảo đảm phù hợp với phạm vi kiến thức đã học.\nCâu 33: Thống nhất thuật ngữ Cleaning Log thành Data Audit Log trong phương án 1.\nCâu 41: Cân nhắc thay thuật ngữ CAC trong phần giải thích phương án 1 bằng cách diễn đạt về sai lệch số lượng khách hàng và tần suất mua, tránh đề cập kiến thức thuộc Session 06"
+    },
+    {
+      "row": 5,
+      "code": "[K26][Session_04][Lesson_ALL][Quiz cuối giờ]",
+      "session": "4",
+      "body": "1. Đánh giá hiện trạng\nBộ Quiz gồm 45 câu hỏi, bám sát mục tiêu và nội dung Session 04 - Làm sạch dữ liệu nâng cao. Nội dung tập trung đánh giá khả năng vận dụng các hàm và công cụ xử lý dữ liệu như VALUE, TRIM, SUBSTITUTE, TEXT, SPLIT, LEFT, RIGHT, MID, INDEX và các thao tác chuẩn hóa ngày tháng, thời gian, văn bản.\nCác góp ý đã được điều chỉnh phù hợp. Những vấn đề về lỗi tham chiếu vòng ở Câu 14, câu dẫn dài hoặc trộn nhiều tình huống ở Câu 20 và Câu 29, sai phép tính chuỗi trong giải thích Câu 33 và thiếu giải thích cơ chế hoạt động của INDEX ở Câu 40 đã được xử lý. Câu hỏi và phương án trả lời nhìn chung rõ ràng, đáp án chính xác, phần giải thích thống nhất với nội dung chuyên môn.\nVề cấu trúc kỹ thuật, tệp đáp ứng yêu cầu của Exit Quiz: đủ 45 câu, đúng mẫu 14 cột, 100% câu hỏi sử dụng SINGLE_CHOICE, points = 1, đầy đủ phương án và giải thích. Phân bổ độ khó, vị trí đáp án đúng và độ dài phương án tương đối cân bằng. Không phát hiện lỗi cấu trúc hoặc lỗi đáp án mới có tính hệ thống.\n2. Đề xuất điều chỉnh\nCần chỉnh sửa một điểm về tính chính xác của tình huống tại Câu 28: Ví dụ 'TNHH ABC, HN' được thay bằng 'TNHH ABC, Hà Nội' thực tế không phải lỗi vì thao tác SUBSTITUTE đã cho kết quả đúng mong muốn. Nên bỏ ví dụ này và chỉ giữ các trường hợp thực sự bị thay thế nhầm chuỗi con, chẳng hạn 'KHN' thành 'KHà Nội', để làm rõ rủi ro của việc thay thế chuỗi không đúng ngữ cảnh.\nNgoài ra, có thể lược bỏ cụm “ký tự xuống dòng ẩn hoặc” tại Câu 13 vì công thức SUBSTITUTE được nêu chỉ xử lý dấu gạch ngang kép --, không xử lý ký tự xuống dòng ẩn"
+    },
+    {
+      "row": 6,
+      "code": "[K26][Session_05][Lesson_ALL][Quiz đầu giờ]",
+      "session": "",
+      "body": "1. Đánh giá hiện trạng\nBộ Quiz gồm 45 câu hỏi, cấu trúc kỹ thuật đáp ứng yêu cầu của Exit Quiz với 14 trường dữ liệu, sheet Huong dan, 100% câu hỏi dạng SINGLE_CHOICE, points = 1, không có ô trống và phân bố đáp án đúng tương đối đồng đều. Các nội dung điều chỉnh theo Feedback lần 1 nhìn chung đã được cập nhật phù hợp, đặc biệt là việc loại bỏ các hàm ngoài phạm vi học liệu như XLOOKUP, VLOOKUP, COUNTA, COUNTBLANK, REGEXREPLACE, VSTACK và FLATTEN; đồng thời chuyển một số câu hỏi sang sử dụng thao tác trực quan hoặc công thức đã học trong các Session trước.\nTuy nhiên, rà soát Ver 2 vẫn phát hiện một lỗi công thức tại Câu 8: =SPLIT(E2, \" - \") chưa thiết lập tham số split_by_each = FALSE, khiến Google Sheets có thể tách chuỗi theo từng ký tự phân cách thay vì tách theo cụm \" - \". Ngoài ra, Câu 15 và Câu 36 đang kiểm tra gần như cùng một năng lực chuẩn hóa dữ liệu tiền tệ; một số câu vẫn có phương án nhiễu phi thực tế, dễ loại trừ như Câu 12, 20, 23, 34, 39, 44 và 45. Một số nội dung khác cần hoàn thiện thêm về quy trình chuẩn hóa tại Câu 14, Câu 40 và tính thống nhất thuật ngữ tại Câu 32.\n2. Đề xuất điều chỉnh\nBắt buộc: Sửa công thức tại Câu 8 thành =SPLIT(E2, \" - \", FALSE) và cập nhật giải thích tương ứng để đảm bảo tách chính xác chuỗi thành 3 trường dữ liệu.\nNên điều chỉnh: Thay đổi trọng tâm đánh giá của Câu 36 để tránh trùng lặp với Câu 15 và Câu 7, đồng thời mở rộng độ phủ kiến thức và kỹ năng thực hành.\nNên điều chỉnh: Rà soát, thay thế các phương án nhiễu phi thực tế tại Câu 12, 20, 23, 34, 39, 44 và 45 bằng các phương án sai có tính hợp lý, phản ánh những thao tác hoặc nhận định sai thường gặp trong thực tế xử lý dữ liệu.\nHoàn thiện kỹ thuật: Làm rõ các bước chuẩn hóa tại Câu 14 và Câu 40, đặc biệt là việc sử dụng Paste values only khi cần chuyển kết quả công thức từ cột phụ về dữ liệu đích.\nThống nhất thuật ngữ: Điều chỉnh Câu 32 để thống nhất cách gọi Data Audit Log với các câu hỏi khác trong cùng bộ Quiz.\nLưu ý chất lượng: Cân đối lại độ dài các phương án trả lời tại những câu có đáp án đúng dài nhất, hạn chế tạo dấu hiệu nhận biết đáp án"
+    },
+    {
+      "row": 7,
+      "code": "[K26][Session_06][Lesson_ALL][Quiz đầu giờ]",
+      "session": "",
+      "body": "1. Đánh giá hiện trạng\nBộ Quiz gồm 45 câu hỏi, đáp ứng cấu trúc kỹ thuật của Exit Quiz với mẫu 14 trường dữ liệu, sheet Huong dan, 100% câu hỏi dạng SINGLE_CHOICE, points = 1, đủ 4 phương án và phần giải thích cho từng lựa chọn. Phân bố đáp án đúng tương đối đồng đều.\nCác nội dung điều chỉnh theo Feedback lần 1 đã được xử lý ở một số câu như Câu 28, 35, 39, 43 và 45. Tuy nhiên, vẫn còn những nội dung chưa được điều chỉnh triệt để, đặc biệt là việc sử dụng ROAS tại Câu 7, Câu 22, Câu 32 và Câu 31, trong khi chỉ số này đã được xác định là ngoài phạm vi học liệu Session 06 trong Feedback lần 1. Câu 16 cũng cần tiếp tục xác minh tính phù hợp của AVERAGEIFS với nội dung bài học và làm rõ giả định mỗi dòng dữ liệu tương ứng với một đơn hàng.\nRà soát độc lập Ver 2 tiếp tục phát hiện một số lỗi chuyên môn cần xử lý: Câu 18 sai hệ số quy đổi khi định dạng số hàng tỷ đồng; Câu 12 có sự không thống nhất giữa kết quả ở phương án trả lời và phần giải thích; Câu 4 có sai lệch giữa tên chỉ số, công thức và kết quả tính toán. Ngoài ra, một số câu hỏi vẫn sử dụng phương án nhiễu thiếu tính thực tế, dễ loại trừ, làm giảm khả năng phân hóa người học.\n2. Đề xuất điều chỉnh\nXử lý các góp ý còn tồn đọng: Rà soát và thay thế nội dung sử dụng ROAS tại Câu 7, Câu 22, Câu 32 và Câu 31 bằng các chỉ số đã được xác nhận thuộc phạm vi Session 06 như AOV, CAC, CVR, Gross Profit Margin hoặc Net Profit Margin. Đồng thời loại bỏ các thuật ngữ mở rộng chưa có căn cứ trong học liệu như ACOS và LTV nếu không được giảng dạy trong phạm vi môn học.\nCâu 16: Cần đối chiếu lại AVERAGEIFS với danh sách hàm trong bài đọc S06-L03. Do chưa có bài đọc gốc để xác minh, chưa đủ căn cứ kết luận đây là hàm ngoài phạm vi. Ngoài ra, cần bổ sung điều kiện dữ liệu mỗi dòng tương ứng với một đơn hàng nếu sử dụng AVERAGEIFS để tính AOV; trường hợp dữ liệu có nhiều dòng cho một đơn hàng thì cách tính này có thể không phản ánh đúng giá trị đơn hàng trung bình.\nCâu 18: Sửa định dạng số tùy biến từ #,##0.0,, \"Tỷ\" thành #,##0.0,,, \"Tỷ\" để quy đổi giá trị về đơn vị tỷ đồng. Đồng thời điều chỉnh phần giải thích từ lược bỏ sáu chữ số thành chín chữ số để thống nhất với hệ số quy đổi.\nCâu 31: Thay mới nội dung kiểm tra ROAS và ROAS hòa vốn bằng tình huống phân tích điểm hòa vốn hoặc hiệu quả lợi nhuận dựa trên các chỉ số thuộc phạm vi Session 06, tránh tiếp tục sử dụng chỉ số đã được yêu cầu loại bỏ tại Feedback lần 1.\nCâu 12: Kiểm tra lại công thức tính tỷ lệ tăng trưởng doanh thu. Nếu câu hỏi yêu cầu tính tốc độ tăng trưởng tháng 2 so với tháng 1 thì cần lấy phần chênh lệch chia cho doanh thu tháng 1, sau đó đồng bộ kết quả ở phương án trả lời và phần giải thích.\nCâu 4: Rà soát lại cách gọi và công thức tính chỉ số. Nếu là Gross Profit Margin thì kết quả phải bằng Lợi nhuận gộp chia Doanh thu thuần; với dữ kiện hiện tại, kết quả là 25%. Nếu muốn sử dụng phép tính 1,25/3,75 = 33,3% thì cần gọi đúng là tỷ lệ lợi nhuận trên giá vốn (Markup), tránh nhầm lẫn giữa hai chỉ số.\nRà soát phương án nhiễu: Điều chỉnh các phương án sai thiếu tính thực tế tại Câu 21, 27, 30, 34, 37, 38, 40, 42 và 44. Các phương án nhiễu cần phản ánh những nhầm lẫn hoặc quyết định sai có thể xảy ra trong thực tế kinh doanh, thay vì sử dụng tình huống phi lý hoặc không liên quan đến nội dung đánh giá.\nĐối chiếu phạm vi học liệu: Tiếp tục kiểm tra các thuật ngữ Break-even Revenue, Contribution Margin, CSAT, Channel Cannibalization, Omnichannel, Click & Collect, Ship from store, Bad Debt Rate, CTR, Markup, P&L, Balance Sheet, Data Silos và Metric Governance. Do chưa truy xuất được bài đọc gốc S06-L01 đến S06-L03 trong lượt rà soát này, chưa kết luận các thuật ngữ trên là ngoài phạm vi; cần xác minh trước khi yêu cầu loại bỏ."
+    },
+    {
+      "row": 8,
+      "code": "[K26][Session_07][Lesson_ALL][Quiz đầu giờ]",
+      "session": "",
+      "body": "1. Đánh giá hiện trạng\nBộ Quiz gồm 45 câu hỏi, đáp ứng đầy đủ yêu cầu về cấu trúc kỹ thuật của Exit Quiz với mẫu 14 trường dữ liệu, sheet Huong dan, 100% câu hỏi dạng SINGLE_CHOICE, points = 1, đủ 4 phương án và phần giải thích cho từng lựa chọn. Phân bố đáp án đúng tương đối đồng đều, không có ô trống hoặc câu hỏi trùng lặp.\nCác góp ý đã được điều chỉnh phù hợp. Cụ thể, Câu 14 đã thay tính năng Data bars không được Google Sheets hỗ trợ bằng Color scale; Câu 39, 43 và 44 đã được xây dựng lại phương án nhiễu theo hướng có cơ sở chuyên môn, loại bỏ các lựa chọn phi lý hoặc mang tính đùa cợt. Nhóm câu hỏi thực hành cũng đã được cập nhật theo chuỗi thao tác tính toán và đối soát các chỉ số kinh doanh trên ba bảng dữ liệu Bán hàng, Marketing và Tài chính, bao gồm SUMIF, SUMIFS, COUNTIFS, IFERROR, Gross Margin, Net Margin, CVR, CAC, ROAS, Variance, % Achievement và Run-rate.\nQua rà soát độc lập, không phát hiện lỗi sai đáp án, sai cú pháp công thức hoặc sai lệch cột dữ liệu trên toàn bộ 45 câu. Các phép tính và công thức trọng tâm được kiểm tra đều đảm bảo tính chính xác.\n2. Đề xuất điều chỉnh\nKhông phát sinh lỗi bắt buộc phải điều chỉnh. Có thể giữ nguyên bộ Quiz hiện tại."
+    },
+    {
+      "row": 9,
+      "code": "[K26][Session_09][Lesson_ALL][Quiz đầu giờ]",
+      "session": "",
+      "body": "1. Đánh giá hiện trạng\nBộ Quiz gồm 45 câu hỏi, sử dụng đúng cấu trúc Template Import Quiz 14 cột và có sheet Huong dan\nĐối với các nội dung góp ý, Câu 40 đã được bổ sung lưu ý về việc duy trì thứ tự các khu vực và kiểm soát dòng Grand Total, đáp ứng yêu cầu điều chỉnh. Tuy nhiên, Câu 17 vẫn chưa xử lý đúng bản chất thao tác: phương án đúng tiếp tục hướng dẫn lọc Dealer_Name theo tổng doanh thu từng đại lý trong mục Filters. Google Sheets không hỗ trợ áp dụng trực tiếp điều kiện lọc trên giá trị SUM(Revenue) đã tổng hợp theo từng đại lý tại bộ lọc trường dữ liệu nguồn. Vì vậy, phần giải thích hiện tại dù đã cảnh báo không lọc trực tiếp Revenue nhưng vẫn chưa đưa ra được thao tác thay thế phù hợp.\nQua rà soát độc lập, chưa phát hiện lỗi lệch cột hoặc sai số học tại Câu 25. Tuy nhiên, vẫn còn một số vấn đề chuyên môn cần điều chỉnh:\nCâu 6 và Câu 37: Cách diễn đạt “lọc Top 5” hoặc “lọc Top 3” theo SUM of Revenue chưa phản ánh đúng khả năng lọc trực tiếp của Pivot Table trên Google Sheets. Có thể sắp xếp theo giá trị tổng hợp, nhưng cần bổ sung bước xử lý trên bảng kết quả hoặc dùng công thức/bảng phụ để trích xuất Top N.\nCâu 10, Câu 21 và Câu 43: Cần thống nhất cách viết công thức Calculated field theo phép tổng hợp. Các công thức đang ghi dưới dạng =Gross_Profit/Revenue, =Profit/Revenue, =Promo_Cost/Revenue nên được diễn đạt rõ bằng SUM ở cả tử số và mẫu số để bảo đảm đúng mục tiêu tính tỷ lệ trên tổng số liệu.\nCâu 31: Công thức =Revenue/Order_ID chưa thể hiện đúng cách tính AOV từ tổng doanh thu và số đơn hàng. Nên sử dụng =SUM(Revenue)/COUNTA(Order_ID); chỉ dùng AVERAGE of Revenue khi mỗi dòng dữ liệu tương ứng với một đơn hàng.\nCâu 33: Kết luận sản phẩm có tính mùa vụ do thời tiết nóng mùa hè chưa đủ căn cứ từ dữ liệu biến động theo quý của một năm. Cần điều chỉnh theo hướng nhận diện biến động theo kỳ hoặc bổ sung dữ liệu nhiều năm để xác định yếu tố mùa vụ.\nCâu 38: Cụm từ “chắc chắn không còn sót lỗi” đang khẳng định quá mức khả năng kiểm tra của Pivot Table. Việc rà soát danh sách giá trị duy nhất và MIN/MAX chỉ giúp phát hiện một số dấu hiệu bất thường, không bảo đảm loại bỏ toàn bộ lỗi dữ liệu.\nCâu 41: Câu hỏi yêu cầu phát hiện tỉnh có doanh thu sụt giảm nhưng phương án đúng lại dựa vào Color scale và sắp xếp doanh thu tuyệt đối. Cách làm này giúp nhận diện giá trị cao/thấp, chưa trực tiếp đo mức giảm giữa các tháng.\nNgoài ra, một số phương án nhiễu tại Câu 1, Câu 5 và Câu 12 còn khá xa thực tế, chưa tạo được độ phân hóa tốt. Nên cân nhắc thay bằng các phương án sai nhưng gần với thao tác hoặc nhầm lẫn thường gặp khi sử dụng Pivot Table.\n2. Đề xuất điều chỉnh\nCâu 6: Giữ yêu cầu tìm Top 5 tỉnh nhưng điều chỉnh phương án đúng theo hướng sắp xếp Province giảm dần theo SUM of Revenue, sau đó sử dụng SORTN hoặc bảng phụ để trích xuất 5 tỉnh có doanh thu cao nhất. Không diễn đạt như thể Pivot Table có sẵn bộ lọc Top 5 theo tổng doanh thu.\nCâu 17: Chỉnh lại phương án đúng theo hướng đưa Dealer_Name vào Rows, Revenue vào Values với phép tổng hợp SUM, sau đó lọc trên bảng kết quả theo điều kiện tổng doanh thu >= 500.000.000đ bằng công thức hoặc bảng phụ phù hợp. Không hướng dẫn áp dụng điều kiện này trực tiếp lên trường Dealer_Name trong Filters.\nCâu 37: Làm rõ cách xác định Top 3 dòng sản phẩm theo tổng doanh thu trong toàn kỳ. Có thể sử dụng Pivot Table để tổng hợp doanh thu theo tháng và dòng sản phẩm, sau đó dùng SORTN hoặc bảng phụ để trích xuất 3 dòng sản phẩm đứng đầu trước khi tạo biểu đồ. Tiếp tục lưu ý loại trừ Grand Total khỏi vùng dữ liệu biểu đồ khi dòng tổng làm sai lệch trục hiển thị.\nCâu 10: Sửa công thức Calculated field thành =SUM(Gross_Profit)/SUM(Revenue) để thống nhất với mục tiêu tính tỷ suất lợi nhuận gộp trên tổng lợi nhuận và tổng doanh thu.\nCâu 21: Giữ nguyên trọng tâm phân biệt trung bình cộng các tỷ lệ và tỷ lệ có trọng số, nhưng chỉnh công thức trong phần giải thích thành =SUM(Profit)/SUM(Revenue).\nCâu 31: Chỉnh công thức AOV thành =SUM(Revenue)/COUNTA(Order_ID). Giữ điều kiện sử dụng AVERAGE of Revenue khi dữ liệu có một dòng tương ứng với một đơn hàng.\nCâu 33: Điều chỉnh phương án đúng theo hướng dữ liệu đang thể hiện biến động doanh thu theo quý; cần đối chiếu thêm nhiều năm hoặc thông tin bổ sung trước khi kết luận nguyên nhân là tính mùa vụ.\nCâu 38: Thay cụm “chắc chắn không còn sót lỗi” bằng “rà soát nhanh một số dấu hiệu bất thường”; đồng thời làm rõ MIN/MAX giúp phát hiện giá trị cực trị, không thay thế toàn bộ quy trình kiểm tra chất lượng dữ liệu.\nCâu 41: Điều chỉnh phương án đúng theo hướng tính tỷ lệ thay đổi doanh thu giữa các tháng cho từng tỉnh, sau đó áp dụng Conditional Formatting để làm nổi bật các mức giảm bất thường. Nếu chỉ muốn kiểm tra mức doanh thu cao/thấp, cần sửa lại câu dẫn cho đúng mục tiêu.\nCác câu còn lại: Giữ nguyên những câu đã đạt yêu cầu; cân nhắc cải thiện một số phương án nhiễu quá dễ loại trừ tại Câu 1, Câu 5 và Câu 12"
+    },
+    {
+      "row": 10,
+      "code": "[K26][Session_10][Lesson_ALL][Quiz cuối giờ]",
+      "session": "",
+      "body": "1. Đánh giá hiện trạng\nBộ Quiz có 45 câu, đáp ứng cấu trúc kỹ thuật với 14 trường dữ liệu, đầy đủ đáp án và hướng dẫn. Tỷ lệ phân bổ mức độ gồm 12 câu Sáng tạo, 18 câu Vận dụng và 15 câu Phân tích, phù hợp cơ cấu yêu cầu. Nội dung nhìn chung bám sát chủ đề biểu đồ và trực quan hóa dữ liệu. So với Feedback lần 1, Câu 9 và Câu 17 đã được điều chỉnh phù hợp. Tuy nhiên, Câu 41 và Câu 43 mới khắc phục một phần yêu cầu về hướng dẫn thao tác; Câu 41 vẫn còn điểm chưa hợp lý khi đưa Bubble Chart thành phương án tương đương Scatter Chart trong tình huống chỉ sử dụng hai biến.\n2. Đề xuất điều chỉnh\nTiếp tục hoàn thiện:  Đối với Câu 41, nên thống nhất đáp án theo hướng sử dụng Scatter Chart vì tình huống chỉ có hai biến định lượng là tốc độ tăng trưởng doanh thu và biên lợi nhuận gộp. Không nên ghi Scatter Chart hoặc Bubble Chart như hai lựa chọn tương đương nếu không có biến thứ ba để biểu diễn kích thước bong bóng. Phần giải thích cần bổ sung cách xác định trục X, trục Y và cách thiết lập hai đường tham chiếu theo ngưỡng phân chia để tạo thành bốn góc phần tư. Có thể sử dụng các chuỗi dữ liệu phụ (helper series) để tạo đường ngang và đường dọc. Trường hợp không hướng dẫn được thao tác thiết lập các đường ngưỡng, nên điều chỉnh yêu cầu câu hỏi theo hướng chỉ đánh giá mối quan hệ giữa hai chỉ số, không yêu cầu phân nhóm thành bốn vùng. Đồng thời, cần đối chiếu với phạm vi kiến thức thực tế của Session 10 trước khi giữ nguyên nội dung Scatter Chart.\nĐối với Câu 43, giữ nguyên tình huống và đáp án về việc sử dụng Scatter Chart để đánh giá hiệu quả giao hàng của năm kho. Tuy nhiên, cần bổ sung hướng dẫn gắn tên kho lên từng điểm dữ liệu bằng cách thêm một cột chứa tên kho trong bảng dữ liệu và sử dụng chức năng Add labels trong Chart editor → Setup để liên kết nhãn với các điểm trên biểu đồ. Phần giải thích nên làm rõ cách đọc biểu đồ: kho có thời gian giao hàng cao và tỷ lệ giao đúng hẹn thấp là kho cần được ưu tiên xem xét cải thiện. Như vậy, sinh viên không chỉ biết cách lựa chọn loại biểu đồ mà còn hiểu cách hoàn thiện và khai thác thông tin từ biểu đồ."
+    },
+    {
+      "row": 11,
+      "code": "[K26][Session_11][Lesson_ALL][Quiz cuối giờ]",
+      "session": "",
+      "body": "1. Đánh giá hiện trạng\nBộ Quiz có đầy đủ 45 câu hỏi, sử dụng đúng mẫu Template Import Quiz gồm 14 cột và sheet Huong dan. Toàn bộ câu hỏi đều là SINGLE_CHOICE, 1 điểm/câu, có đầy đủ phương án, đáp án và giải thích. Phân bổ mức độ gồm 12 câu Sáng tạo, 18 câu Vận dụng và 15 câu Phân tích, đáp ứng cơ cấu yêu cầu. Nội dung các câu hỏi bám sát kiến thức trực quan hóa dữ liệu và thực hành xây dựng Dashboard. Qua rà soát toàn bộ 45 câu, chưa phát hiện lỗi sai đáp án, lỗi lệch cột, lỗi phương án hoặc nội dung chuyên môn cần điều chỉnh.\n2. Đề xuất điều chỉnh\nKhông có nội dung bắt buộc phải chỉnh sửa thêm. Bộ Quiz hiện tại đã đáp ứng yêu cầu về nội dung, cấu trúc và cấu hình kỹ thuật"
+    },
+    {
+      "row": 12,
+      "code": "[K26][Session_12][Lesson_ALL][Quiz cuối giờ]",
+      "session": "",
+      "body": "1. Đánh giá hiện trạng\nBộ Quiz có đầy đủ 45 câu hỏi, đúng mẫu 14 cột và có sheet hướng dẫn. Toàn bộ câu hỏi đều là SINGLE_CHOICE, 1 điểm/câu, có đầy đủ phương án, đáp án và giải thích. Phân bổ mức độ gồm 12 câu Sáng tạo, 18 câu Vận dụng và 15 câu Phân tích, đáp ứng yêu cầu của Exit Quiz. Nội dung bao quát các kiến thức trọng tâm về Data Storytelling, từ phân biệt Observation – Insight – Recommendation, cấu trúc kể chuyện 4 phần đến Action Title, Callout và các nguyên tắc trình bày dữ liệu. Qua rà soát, chưa phát hiện lỗi sai đáp án, lỗi logic chuyên môn hoặc lỗi cấu trúc dữ liệu.\n2. Đề xuất điều chỉnh\nKhông có nội dung bắt buộc phải chỉnh sửa thêm. Riêng Câu 28 có thể cân nhắc diễn đạt tên 4 nhóm theo hai trục Doanh số bán ra và Biên lợi nhuận gộp để thống nhất cách gọi với nội dung bài học"
+    },
+    {
+      "row": 13,
+      "code": "[K26][Session_13][Lesson_ALL][Quiz cuối giờ]",
+      "session": "",
+      "body": "1. Đánh giá hiện trạng\nNội dung bao quát quy trình giải quyết bài toán kinh doanh, gắn với bối cảnh CellphoneS. Các phương án nhiễu tại Câu 27, 34 và 37 đã có tính thực tế, phù hợp với tình huống quản trị và phân tích. Qua rà soát, chưa phát hiện lỗi sai đáp án, lỗi logic chuyên môn hoặc lỗi cấu trúc dữ liệu trên toàn bộ 45 câu.\n2. Đề xuất điều chỉnh\nKhông có nội dung bắt buộc phải chỉnh sửa thêm. Bộ Quiz hiện tại đã đáp ứng yêu cầu về nội dung, chất lượng câu hỏi và cấu hình kỹ thuật."
+    }
+  ]
+}

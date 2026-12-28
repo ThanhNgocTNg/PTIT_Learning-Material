@@ -1,0 +1,600 @@
+{
+  "drive_root_id": "1PERn2pDLKlYY46qstOKGDLcRgVAHPEe_",
+  "drive_root_url": "https://drive.google.com/drive/folders/1PERn2pDLKlYY46qstOKGDLcRgVAHPEe_",
+  "top_dataset_folder_id": "11jSg12GMkYySibu9CvxJuFmaf6h6pP4D",
+  "top_dataset_folder_url": "https://drive.google.com/drive/folders/11jSg12GMkYySibu9CvxJuFmaf6h6pP4D",
+  "sessions": {
+    "Session 01 - Thiết kế hệ thống Agentic Data Analytics": {
+      "session_folder_id": "1OoMGejC53uhLIdFuuLbVHxXjg89NNGKG",
+      "session_folder_url": "https://drive.google.com/drive/folders/1OoMGejC53uhLIdFuuLbVHxXjg89NNGKG",
+      "datasets_folder_id": "1-dbLwP4hvM1S85FBWpUQfJdtpfHJ6C28",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1-dbLwP4hvM1S85FBWpUQfJdtpfHJ6C28",
+      "btvn_folder_id": "1wXzUTPXS24pWKSYEVsGGgECnHEdD1SQs",
+      "btvn_folder_url": "https://drive.google.com/drive/folders/1wXzUTPXS24pWKSYEVsGGgECnHEdD1SQs",
+      "data_dictionary_id": "1xobGWB0ZsMlssohHjwbMfSZAQG8yXLRc",
+      "data_dictionary_url": "https://drive.google.com/file/d/1xobGWB0ZsMlssohHjwbMfSZAQG8yXLRc/view",
+      "csvs": {
+        "mwg_manual_reporting_workflow.csv": {
+          "csv_id": "1DBJc6UIQa0CStk1wBSr4b-1FqIAR4DKj",
+          "csv_url": "https://drive.google.com/file/d/1DBJc6UIQa0CStk1wBSr4b-1FqIAR4DKj/view",
+          "sheet_id": "1KmGZpVxNsGMUaD_9DeQFkjl7OeVKK25iqy2apPBIuMQ",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1KmGZpVxNsGMUaD_9DeQFkjl7OeVKK25iqy2apPBIuMQ/edit"
+        },
+        "mwg_retail_transactions.csv": {
+          "csv_id": "1lt7Mdp-ca-UfGoZjMZJYrI4hSRGZJF3R",
+          "csv_url": "https://drive.google.com/file/d/1lt7Mdp-ca-UfGoZjMZJYrI4hSRGZJF3R/view",
+          "sheet_id": "1cH_lqoe17dmLpntQ9-Eo0jE7jf3bk2QqMaxDof29Glc",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1cH_lqoe17dmLpntQ9-Eo0jE7jf3bk2QqMaxDof29Glc/edit"
+        },
+        "mwg_store_master.csv": {
+          "csv_id": "11FS-Cx-Tb1-GVSHUy14Adbgg1avRERAq",
+          "csv_url": "https://drive.google.com/file/d/11FS-Cx-Tb1-GVSHUy14Adbgg1avRERAq/view",
+          "sheet_id": "1GRT5MO0C0ZkDT0SMuHqKqfT9GZrTHkWDOsW9QJJOwBM",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1GRT5MO0C0ZkDT0SMuHqKqfT9GZrTHkWDOsW9QJJOwBM/edit"
+        }
+      }
+    },
+    "Session 02 - Thực hành xây dựng Data Quality & Preparation Agent": {
+      "session_folder_id": "10zMNNclgRn0SYuBvWH93jH2uC43PmikN",
+      "session_folder_url": "https://drive.google.com/drive/folders/10zMNNclgRn0SYuBvWH93jH2uC43PmikN",
+      "datasets_folder_id": "1GIx7iILYcSHaFTX4721spEWz8nczzZVS",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1GIx7iILYcSHaFTX4721spEWz8nczzZVS",
+      "btvn_folder_id": "1NGM4YfpI9Ljb8vt_4lUSKQLPYGeVGkEf",
+      "btvn_folder_url": "https://drive.google.com/drive/folders/1NGM4YfpI9Ljb8vt_4lUSKQLPYGeVGkEf",
+      "data_dictionary_id": "1_CXj39zMWc4uuvCLdyN8QBCMudcCYXlO",
+      "data_dictionary_url": "https://drive.google.com/file/d/1_CXj39zMWc4uuvCLdyN8QBCMudcCYXlO/view",
+      "csvs": {
+        "fpt_shop_raw_sales.csv": {
+          "csv_id": "1t9FCn2Xknqzu1tWU7I9B9GzQ05LLC6C5",
+          "csv_url": "https://drive.google.com/file/d/1t9FCn2Xknqzu1tWU7I9B9GzQ05LLC6C5/view",
+          "sheet_id": "1ewW8iCAhdnuQPei3fy94StGogpLmo0cm4k50n0vrhpg",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1ewW8iCAhdnuQPei3fy94StGogpLmo0cm4k50n0vrhpg/edit"
+        },
+        "fpt_shop_store_master.csv": {
+          "csv_id": "1eJOU4Y3XJdpIeqY_hLJ1th_uLZWGCE_-",
+          "csv_url": "https://drive.google.com/file/d/1eJOU4Y3XJdpIeqY_hLJ1th_uLZWGCE_-/view",
+          "sheet_id": "1wZTL1JRFcp9UZOCiAIp67A7zorKmvgh8gVc8Pj1SIj8",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1wZTL1JRFcp9UZOCiAIp67A7zorKmvgh8gVc8Pj1SIj8/edit"
+        },
+        "mwg_raw_sales_multi_source.csv": {
+          "csv_id": "1-2Qs_SxdWksNC2dIAsICDSqanwvv_Fw-",
+          "csv_url": "https://drive.google.com/file/d/1-2Qs_SxdWksNC2dIAsICDSqanwvv_Fw-/view",
+          "sheet_id": "1XOEtq_bol6RHRxc8igHgqqQwRMX81xDkMhRQYeob8lc",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1XOEtq_bol6RHRxc8igHgqqQwRMX81xDkMhRQYeob8lc/edit"
+        },
+        "mwg_store_master.csv": {
+          "csv_id": "1zKvrH-pLPPJqI9l3K_j_LwLrvA24Q9tV",
+          "csv_url": "https://drive.google.com/file/d/1zKvrH-pLPPJqI9l3K_j_LwLrvA24Q9tV/view",
+          "sheet_id": "18viSR17oheJFvQxUKfr_M8Fe-Y0pGhR5kjvNFdqHDOc",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/18viSR17oheJFvQxUKfr_M8Fe-Y0pGhR5kjvNFdqHDOc/edit"
+        }
+      }
+    },
+    "Session 03 - Phân tích khám phá dữ liệu và thống kê bằng Agent": {
+      "session_folder_id": "1WBETUtOaX2aH6ewgheZGqXKlJKC6QPXy",
+      "session_folder_url": "https://drive.google.com/drive/folders/1WBETUtOaX2aH6ewgheZGqXKlJKC6QPXy",
+      "datasets_folder_id": "15gNTAKDw5fpHMdSj4CEPu9nFgWqe2-bv",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/15gNTAKDw5fpHMdSj4CEPu9nFgWqe2-bv",
+      "btvn_folder_id": "1QkxfZRMun4zzWfgasxMfg78e_vb1pKgF",
+      "btvn_folder_url": "https://drive.google.com/drive/folders/1QkxfZRMun4zzWfgasxMfg78e_vb1pKgF",
+      "data_dictionary_id": "1dGS_92xz3BkojBkimVlBzI4aXKL4rj-w",
+      "data_dictionary_url": "https://drive.google.com/file/d/1dGS_92xz3BkojBkimVlBzI4aXKL4rj-w/view",
+      "csvs": {
+        "highlands_customer_revenue_sample.csv": {
+          "csv_id": "1fAjiiSITcXCUsCy9YkYkMQyY7zuTG6VC",
+          "csv_url": "https://drive.google.com/file/d/1fAjiiSITcXCUsCy9YkYkMQyY7zuTG6VC/view",
+          "sheet_id": "12TtXnCD85KFg13NI6nnBnJ4xASN--wmJhr3YYLvS4Ik",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/12TtXnCD85KFg13NI6nnBnJ4xASN--wmJhr3YYLvS4Ik/edit"
+        },
+        "highlands_daily_weather.csv": {
+          "csv_id": "1Xqt2aks4Egs23PY7PZ8p_S-z1VYVhRNv",
+          "csv_url": "https://drive.google.com/file/d/1Xqt2aks4Egs23PY7PZ8p_S-z1VYVhRNv/view",
+          "sheet_id": "1t5DBWOXHUDcrEb-1uCw46826oYiuui1kyDB4DZ2_BbI",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1t5DBWOXHUDcrEb-1uCw46826oYiuui1kyDB4DZ2_BbI/edit"
+        },
+        "highlands_store_orders.csv": {
+          "csv_id": "16NFF6svUaI-p0jGFULU2k5o5zOomMvLd",
+          "csv_url": "https://drive.google.com/file/d/16NFF6svUaI-p0jGFULU2k5o5zOomMvLd/view",
+          "sheet_id": "1IiJsTSL0hqFci2N9n9l40iof9CS358aroPaIVbebyoc",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1IiJsTSL0hqFci2N9n9l40iof9CS358aroPaIVbebyoc/edit"
+        }
+      }
+    },
+    "Session 04 - Thực hành xây dựng EDA & Statistical Analysis Agent": {
+      "session_folder_id": "1kLD5J0QKFHuOgPpiESst8nQLTOLkUUZ6",
+      "session_folder_url": "https://drive.google.com/drive/folders/1kLD5J0QKFHuOgPpiESst8nQLTOLkUUZ6",
+      "datasets_folder_id": "1A8q0kZvDy_JFJ7-N-Q7TRAGmzvgpEzc0",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1A8q0kZvDy_JFJ7-N-Q7TRAGmzvgpEzc0",
+      "btvn_folder_id": "1qCV5KDprCU7oiHo4TfTPEHLCSIZtKZR-",
+      "btvn_folder_url": "https://drive.google.com/drive/folders/1qCV5KDprCU7oiHo4TfTPEHLCSIZtKZR-",
+      "data_dictionary_id": "1HR_ANpp76mB_GJ8hJQ3Tjs5R_UUvnbrB",
+      "data_dictionary_url": "https://drive.google.com/file/d/1HR_ANpp76mB_GJ8hJQ3Tjs5R_UUvnbrB/view",
+      "csvs": {
+        "highlands_product_mix.csv": {
+          "csv_id": "1Uyx228KEb5H6YNP1dkrL68mRI8RJ_2P0",
+          "csv_url": "https://drive.google.com/file/d/1Uyx228KEb5H6YNP1dkrL68mRI8RJ_2P0/view",
+          "sheet_id": "1ZcPFFAxcQtG3NoKT0WnBpGXqUclUZf4ZACRVZiZCaC0",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1ZcPFFAxcQtG3NoKT0WnBpGXqUclUZf4ZACRVZiZCaC0/edit"
+        },
+        "highlands_store_daily_metrics.csv": {
+          "csv_id": "1rSmlE7wbrxvcou9dsWHjJ4LDWuCG0mnU",
+          "csv_url": "https://drive.google.com/file/d/1rSmlE7wbrxvcou9dsWHjJ4LDWuCG0mnU/view",
+          "sheet_id": "1pjIlACT_hZG4UAXH6g_vf-Yh3Zo18_swT9jmNxXxwqQ",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1pjIlACT_hZG4UAXH6g_vf-Yh3Zo18_swT9jmNxXxwqQ/edit"
+        },
+        "phuclong_customer_ratings.csv": {
+          "csv_id": "14WVPx7l_TFHlRycL-lhM8A9Oefpraz0y",
+          "csv_url": "https://drive.google.com/file/d/14WVPx7l_TFHlRycL-lhM8A9Oefpraz0y/view",
+          "sheet_id": "1guZHg7Fzgh9f0yCdY23OZ8OV_d2NWjI4ZtTyhIkjoMM",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1guZHg7Fzgh9f0yCdY23OZ8OV_d2NWjI4ZtTyhIkjoMM/edit"
+        },
+        "phuclong_menu_items.csv": {
+          "csv_id": "1Chl22qr1Jqn5tLs4sIPrfDUxW5Dus6hZ",
+          "csv_url": "https://drive.google.com/file/d/1Chl22qr1Jqn5tLs4sIPrfDUxW5Dus6hZ/view",
+          "sheet_id": "14Dovz963429Iicov1vYTYsLzscl1pKWgiw6h7iah7yg",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/14Dovz963429Iicov1vYTYsLzscl1pKWgiw6h7iah7yg/edit"
+        },
+        "phuclong_pos_orders.csv": {
+          "csv_id": "1dWMWpHYerOHPlj5SpscOFw4Z_0DL3gdg",
+          "csv_url": "https://drive.google.com/file/d/1dWMWpHYerOHPlj5SpscOFw4Z_0DL3gdg/view",
+          "sheet_id": "120JGls_onrGAqn4Rk0hEvb1ly-DmrLbRzP0VMMiSU9Y",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/120JGls_onrGAqn4Rk0hEvb1ly-DmrLbRzP0VMMiSU9Y/edit"
+        }
+      }
+    },
+    "Session 05 - Advanced Business Analytics & Diagnostic Reasoning": {
+      "session_folder_id": "1BMpIOPEupx_9itag9VOtKx4HRzlV1fAk",
+      "session_folder_url": "https://drive.google.com/drive/folders/1BMpIOPEupx_9itag9VOtKx4HRzlV1fAk",
+      "datasets_folder_id": "1-bPd9C0ngc6a2k4HKMEq0pYZkfHgvYqR",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1-bPd9C0ngc6a2k4HKMEq0pYZkfHgvYqR",
+      "btvn_folder_id": "1qKWLFBd_ybpX1mR8cbbfCrHYrx3jbe1k",
+      "btvn_folder_url": "https://drive.google.com/drive/folders/1qKWLFBd_ybpX1mR8cbbfCrHYrx3jbe1k",
+      "data_dictionary_id": "1KTgQakOu0V4d5nT9b3ucvYXopMQzGInZ",
+      "data_dictionary_url": "https://drive.google.com/file/d/1KTgQakOu0V4d5nT9b3ucvYXopMQzGInZ/view",
+      "csvs": {
+        "vinamilk_cogs_packaging_q3.csv": {
+          "csv_id": "1G5qsalaunFbwa33vZ6e0WTDDs0TMmOZT",
+          "csv_url": "https://drive.google.com/file/d/1G5qsalaunFbwa33vZ6e0WTDDs0TMmOZT/view",
+          "sheet_id": "1r4GfbdA-IPnTYee3TTbYLV5wKHHZkzgfzaXd8qBljlI",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1r4GfbdA-IPnTYee3TTbYLV5wKHHZkzgfzaXd8qBljlI/edit"
+        },
+        "vinamilk_market_benchmarks.csv": {
+          "csv_id": "1BKo8BddE7DtRdbA1qE9OPx066iXj3bSa",
+          "csv_url": "https://drive.google.com/file/d/1BKo8BddE7DtRdbA1qE9OPx066iXj3bSa/view",
+          "sheet_id": "1kue653xJQlV8lQeeaOVwwmkS521VK34_uuBV7pfu2qo",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1kue653xJQlV8lQeeaOVwwmkS521VK34_uuBV7pfu2qo/edit"
+        },
+        "vinamilk_monthly_kpi_summary.csv": {
+          "csv_id": "19fXXrZk1z-gAHHlMUsbDhpViOV0Zw71w",
+          "csv_url": "https://drive.google.com/file/d/19fXXrZk1z-gAHHlMUsbDhpViOV0Zw71w/view",
+          "sheet_id": "1BuBrOBWavJFO0UQL4rgvB5Gad_D7bLK6ECg0S0LmsIc",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1BuBrOBWavJFO0UQL4rgvB5Gad_D7bLK6ECg0S0LmsIc/edit"
+        },
+        "vinamilk_sales_pvm_q3.csv": {
+          "csv_id": "1BjtrEJiwlMM8RX8jS9s2SAt1C77Cga9v",
+          "csv_url": "https://drive.google.com/file/d/1BjtrEJiwlMM8RX8jS9s2SAt1C77Cga9v/view",
+          "sheet_id": "1fXFDEk8fPjfQuwSdl-PAcVUNDyyzLKGojzgbT8c3QBk",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1fXFDEk8fPjfQuwSdl-PAcVUNDyyzLKGojzgbT8c3QBk/edit"
+        }
+      }
+    },
+    "Session 06 - Thực hành xây dựng Business Diagnostic Agent": {
+      "session_folder_id": "1Ig-gCe2O1cAvTQ_ZWFmpP4sSQ5ppFtMp",
+      "session_folder_url": "https://drive.google.com/drive/folders/1Ig-gCe2O1cAvTQ_ZWFmpP4sSQ5ppFtMp",
+      "datasets_folder_id": "1L-6rKakA6_MvSLDeKOcDPV1mslyGI4Wu",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1L-6rKakA6_MvSLDeKOcDPV1mslyGI4Wu",
+      "btvn_folder_id": "12CMnlZu8jx4mEsGCm_pywV4mBS4mJ3um",
+      "btvn_folder_url": "https://drive.google.com/drive/folders/12CMnlZu8jx4mEsGCm_pywV4mBS4mJ3um",
+      "data_dictionary_id": "1z3UfdxQT7CkFN9g1YuWZY0bB9CXjF_bC",
+      "data_dictionary_url": "https://drive.google.com/file/d/1z3UfdxQT7CkFN9g1YuWZY0bB9CXjF_bC/view",
+      "csvs": {
+        "thtruemilk_product_master.csv": {
+          "csv_id": "1FVTAalqc4_PHjMZPpzA-hReFO_mE6IKX",
+          "csv_url": "https://drive.google.com/file/d/1FVTAalqc4_PHjMZPpzA-hReFO_mE6IKX/view",
+          "sheet_id": "1URcOiNQPti_wtGd0WEuya8YRker4NioGn5n_p1mNoQE",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1URcOiNQPti_wtGd0WEuya8YRker4NioGn5n_p1mNoQE/edit"
+        },
+        "thtruemilk_regional_sales.csv": {
+          "csv_id": "1v3NV4BC13GQ0bJwRXkqFD5RT2Z8G96OF",
+          "csv_url": "https://drive.google.com/file/d/1v3NV4BC13GQ0bJwRXkqFD5RT2Z8G96OF/view",
+          "sheet_id": "1z7P80N9ki7es8M3DMGleBuU85Z2K-acYvEwCJvLt7-o",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1z7P80N9ki7es8M3DMGleBuU85Z2K-acYvEwCJvLt7-o/edit"
+        },
+        "vinamilk_regional_channel_sales.csv": {
+          "csv_id": "1GM2pjQqPJ_B5LU7LcpUpPjS_hfs4sO3T",
+          "csv_url": "https://drive.google.com/file/d/1GM2pjQqPJ_B5LU7LcpUpPjS_hfs4sO3T/view",
+          "sheet_id": "1uZ5whisnz4TEqyMwqESmT7O4ZqDNeY-6Y65wy6n76a0",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1uZ5whisnz4TEqyMwqESmT7O4ZqDNeY-6Y65wy6n76a0/edit"
+        },
+        "vinamilk_supply_promo_factors.csv": {
+          "csv_id": "1Xs4zB6-5ZkJkbwB7YThpog7PefgMwD3t",
+          "csv_url": "https://drive.google.com/file/d/1Xs4zB6-5ZkJkbwB7YThpog7PefgMwD3t/view",
+          "sheet_id": "1cOihrE1JOoA1-_DXzEkiEhZ38GmhSHFvK6iHH1PAzEs",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1cOihrE1JOoA1-_DXzEkiEhZ38GmhSHFvK6iHH1PAzEs/edit"
+        }
+      },
+      "btth_folder_id": "1WBrp21w2fJWQ9UUWWFQ6u5vJkvCvrq7F",
+      "btth_folder_url": "https://drive.google.com/drive/folders/1WBrp21w2fJWQ9UUWWFQ6u5vJkvCvrq7F",
+      "practical_lab_drive_id": "1qTYUQT22hgx8DM5_-Rr6dLIRfzODwKMp",
+      "worksheet_drive_id": "1QbnnDij4njB5t3PN-t_Ibkzsv5e6y3S7"
+    },
+    "Session 07 - Advanced Data Integration & Agentic Workflow": {
+      "session_folder_id": "1Au4GNcD42HPuBTuFuh_jC6j1r9H29Mv2",
+      "session_folder_url": "https://drive.google.com/drive/folders/1Au4GNcD42HPuBTuFuh_jC6j1r9H29Mv2",
+      "datasets_folder_id": "1D-vPQhJ-ue2mC1vuzepBtcVOQQehKnbT",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1D-vPQhJ-ue2mC1vuzepBtcVOQQehKnbT",
+      "btvn_folder_id": "1YIjmp6ihjUt9LJwQV0AzRH9hgW-rs6vR",
+      "btvn_folder_url": "https://drive.google.com/drive/folders/1YIjmp6ihjUt9LJwQV0AzRH9hgW-rs6vR",
+      "data_dictionary_id": "1ktMJcNcm_THue6ZyzV5N0HkdjMi4HlBP",
+      "data_dictionary_url": "https://drive.google.com/file/d/1ktMJcNcm_THue6ZyzV5N0HkdjMi4HlBP/view",
+      "csvs": {
+        "ghtk_b2b_merchants.csv": {
+          "csv_id": "1OuShiXXuNHhBVMzetqf9LhvVxoponigJ",
+          "csv_url": "https://drive.google.com/file/d/1OuShiXXuNHhBVMzetqf9LhvVxoponigJ/view",
+          "sheet_id": "1oUqPsdVQ_j7rn_a9rGT8rPMCIPukbEYP_twU6Vph1fE",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1oUqPsdVQ_j7rn_a9rGT8rPMCIPukbEYP_twU6Vph1fE/edit"
+        },
+        "ghtk_cod_reconciliation_batch.csv": {
+          "csv_id": "17zP_tkTTjsxcU0S_DWN0UH_kpGA2E-0b",
+          "csv_url": "https://drive.google.com/file/d/17zP_tkTTjsxcU0S_DWN0UH_kpGA2E-0b/view",
+          "sheet_id": "1P-GmTSQgKVBWH-9wc1K8mEDhcO8AV7J9pAVds9En5y8",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1P-GmTSQgKVBWH-9wc1K8mEDhcO8AV7J9pAVds9En5y8/edit"
+        },
+        "ghtk_multi_source_schema_sample.csv": {
+          "csv_id": "1QR2D6lFb112YF8pAGXTvr_OQPPtiyiGN",
+          "csv_url": "https://drive.google.com/file/d/1QR2D6lFb112YF8pAGXTvr_OQPPtiyiGN/view",
+          "sheet_id": "1qyYp_lXwuNqvwRgJo2Pe4-y9YEENY0emYS71X1XW7jY",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1qyYp_lXwuNqvwRgJo2Pe4-y9YEENY0emYS71X1XW7jY/edit"
+        },
+        "ghtk_shipment_orders_batch.csv": {
+          "csv_id": "10XCIPQATK0phjuBUjmZjdOoOej1W744K",
+          "csv_url": "https://drive.google.com/file/d/10XCIPQATK0phjuBUjmZjdOoOej1W744K/view",
+          "sheet_id": "1ztFrckdOui5ERXI0sXiKxeqrknG2K31NoaC7CM_DQcY",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1ztFrckdOui5ERXI0sXiKxeqrknG2K31NoaC7CM_DQcY/edit"
+        },
+        "ghtk_tracking_scan_logs.csv": {
+          "csv_id": "1Dc22CK_qqF-JTIawtSn0F9wDtKwir8Nx",
+          "csv_url": "https://drive.google.com/file/d/1Dc22CK_qqF-JTIawtSn0F9wDtKwir8Nx/view",
+          "sheet_id": "1FQO1_SQ4ufW1TkxEfPEDkBzl2x9J7pI9EpHzZ7w2sIc",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1FQO1_SQ4ufW1TkxEfPEDkBzl2x9J7pI9EpHzZ7w2sIc/edit"
+        }
+      },
+      "btth_folder_id": "1FB3ygqO2UAuR7RhoqemkUP_X3oYqq9vl",
+      "btth_folder_url": "https://drive.google.com/drive/folders/1FB3ygqO2UAuR7RhoqemkUP_X3oYqq9vl",
+      "practical_lab_drive_id": "1qr_2AMYHfaxPNBDlv4g-8IKhk3z_akCX",
+      "worksheet_drive_id": "1tABe_7qqErQZF7jZbGBfmkCyztJVCG7-"
+    },
+    "Session 08 - Kiểm tra giữa môn – Advanced Data Agent": {
+      "session_folder_id": "1Yzira6UoLsUHdEn2NKKI-y1Zht9jYcKx",
+      "session_folder_url": "https://drive.google.com/drive/folders/1Yzira6UoLsUHdEn2NKKI-y1Zht9jYcKx",
+      "datasets_folder_id": "1EjAEwLsu1KFEo-3yky0Nhn1HVfpTZJNY",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1EjAEwLsu1KFEo-3yky0Nhn1HVfpTZJNY",
+      "btvn_folder_id": "1KKqQW1JNEVuVbaxn4C3Mcd5k0WTNR-RE",
+      "btvn_folder_url": "https://drive.google.com/drive/folders/1KKqQW1JNEVuVbaxn4C3Mcd5k0WTNR-RE",
+      "data_dictionary_id": "1MDKjTZpz-a2E_XhBHrKT-mIpx2rmURZG",
+      "data_dictionary_url": "https://drive.google.com/file/d/1MDKjTZpz-a2E_XhBHrKT-mIpx2rmURZG/view",
+      "csvs": {
+        "fpt_retail_midterm_raw_orders.csv": {
+          "csv_id": "1COKHezwiKgOUjBCahQ12Eb6ngpn7hgts",
+          "csv_url": "https://drive.google.com/file/d/1COKHezwiKgOUjBCahQ12Eb6ngpn7hgts/view",
+          "sheet_id": "1sYTzAHav4hhTez4aqksQnBc1zVCSSuaiwNrwEn-Wiw4",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1sYTzAHav4hhTez4aqksQnBc1zVCSSuaiwNrwEn-Wiw4/edit"
+        },
+        "fpt_retail_store_inventory.csv": {
+          "csv_id": "1KHuPe6zjcj0hP-iPqAhMtmAW0MnKV4x4",
+          "csv_url": "https://drive.google.com/file/d/1KHuPe6zjcj0hP-iPqAhMtmAW0MnKV4x4/view",
+          "sheet_id": "1nCGgXWSsXqVd4OEQmSo0_auMZs1xPNDDC2KwIphdkXQ",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1nCGgXWSsXqVd4OEQmSo0_auMZs1xPNDDC2KwIphdkXQ/edit"
+        },
+        "longchau_pharmacy_master.csv": {
+          "csv_id": "1R46O6EAUm4XIc8gJFi-ZD82inHvVO54U",
+          "csv_url": "https://drive.google.com/file/d/1R46O6EAUm4XIc8gJFi-ZD82inHvVO54U/view",
+          "sheet_id": "1JOgoVCOYQvorz3gF4EQxmEA2IXgjeawBLBCopy0Ytio",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1JOgoVCOYQvorz3gF4EQxmEA2IXgjeawBLBCopy0Ytio/edit"
+        },
+        "longchau_prescriptions_sales.csv": {
+          "csv_id": "15I2jUWqDEyJiKI6y8coLL2sY2MHakhAi",
+          "csv_url": "https://drive.google.com/file/d/15I2jUWqDEyJiKI6y8coLL2sY2MHakhAi/view",
+          "sheet_id": "1t9lXZDohRR8Kl_OwbtYNGBxguSxgUO904RH2nDNTIpg",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1t9lXZDohRR8Kl_OwbtYNGBxguSxgUO904RH2nDNTIpg/edit"
+        }
+      },
+      "btth_folder_id": "1oVfkqDAXjpkuJt7yjUNy8v_NQ_yLI2MS",
+      "btth_folder_url": "https://drive.google.com/drive/folders/1oVfkqDAXjpkuJt7yjUNy8v_NQ_yLI2MS",
+      "practical_lab_drive_id": "1UASH5wUr3V4hThWF-g9-A3hwWd3puNwf",
+      "worksheet_drive_id": "162pXs4_kCJ_1TY28OFVNJDRvvBnSbpUW"
+    },
+    "Session 09 - Thực hành xây dựng Automated Data Pipeline Agent": {
+      "session_folder_id": "1v5NeZ8ed1fE2JEY8l1J1_xUDi_opCdDf",
+      "session_folder_url": "https://drive.google.com/drive/folders/1v5NeZ8ed1fE2JEY8l1J1_xUDi_opCdDf",
+      "datasets_folder_id": "129zH3RjEmVG9pcsls7yCHNO8TBFUqYQw",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/129zH3RjEmVG9pcsls7yCHNO8TBFUqYQw",
+      "btvn_folder_id": "1E9qSVu7o2zeaiCxoa8VphXlGnazXjeCO",
+      "btvn_folder_url": "https://drive.google.com/drive/folders/1E9qSVu7o2zeaiCxoa8VphXlGnazXjeCO",
+      "data_dictionary_id": "1wGdlYy93K-O3cvhtxFgLfXLrlYtuMMy6",
+      "data_dictionary_url": "https://drive.google.com/file/d/1wGdlYy93K-O3cvhtxFgLfXLrlYtuMMy6/view",
+      "csvs": {
+        "ghtk_b2b_merchants.csv": {
+          "csv_id": "1eG6RA8z1Vgw7QqxYzYN-lsDQO4NQJUYT",
+          "csv_url": "https://drive.google.com/file/d/1eG6RA8z1Vgw7QqxYzYN-lsDQO4NQJUYT/view",
+          "sheet_id": "1cSQQJAIsiRRetZkCNtgVn7BpIy3bQNvUIB-92gnliK4",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1cSQQJAIsiRRetZkCNtgVn7BpIy3bQNvUIB-92gnliK4/edit"
+        },
+        "ghtk_cod_reconciliation_batch2.csv": {
+          "csv_id": "1Ge6hRocVNjBY-uTKqM5_nbJ4vSdDtyDL",
+          "csv_url": "https://drive.google.com/file/d/1Ge6hRocVNjBY-uTKqM5_nbJ4vSdDtyDL/view",
+          "sheet_id": "1ZjJiTrVlCZ1HM5lu_EX30s4K3I719sITi8flgUOIWVo",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1ZjJiTrVlCZ1HM5lu_EX30s4K3I719sITi8flgUOIWVo/edit"
+        },
+        "ghtk_shipment_orders_batch1.csv": {
+          "csv_id": "1_F9iuNS2ZnnS3cspwttFx_ENrTh1_ZHZ",
+          "csv_url": "https://drive.google.com/file/d/1_F9iuNS2ZnnS3cspwttFx_ENrTh1_ZHZ/view",
+          "sheet_id": "1rDsTaha6gIQgJXvN_y0IKXkzx2HcubbyxqSsanPKShk",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1rDsTaha6gIQgJXvN_y0IKXkzx2HcubbyxqSsanPKShk/edit"
+        },
+        "jtexpress_hubs_master.csv": {
+          "csv_id": "1GTKQK-0J2juNzKb-f7Y0cbgK8e7iVqmG",
+          "csv_url": "https://drive.google.com/file/d/1GTKQK-0J2juNzKb-f7Y0cbgK8e7iVqmG/view",
+          "sheet_id": "18oPUNZeOulhHvJ5O4vzDronWe0mTdAJwoNCg_H51UsM",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/18oPUNZeOulhHvJ5O4vzDronWe0mTdAJwoNCg_H51UsM/edit"
+        },
+        "jtexpress_tariffs.csv": {
+          "csv_id": "1_52uzDq2X0TGa800tRyRnZGlOCU8iACg",
+          "csv_url": "https://drive.google.com/file/d/1_52uzDq2X0TGa800tRyRnZGlOCU8iACg/view",
+          "sheet_id": "1-iXLXwJrnalXO0gpR89YO59XpGG6CcVJW9A2esxEHSg",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1-iXLXwJrnalXO0gpR89YO59XpGG6CcVJW9A2esxEHSg/edit"
+        },
+        "jtexpress_waybills_day1.csv": {
+          "csv_id": "1CtSYM45Sy9Xv0TpUK3C6X0zb6cMp_UZm",
+          "csv_url": "https://drive.google.com/file/d/1CtSYM45Sy9Xv0TpUK3C6X0zb6cMp_UZm/view",
+          "sheet_id": "1rVN-C1BiCz45yzCd4G9lIB8IpD3fR8dkGb6tH_VRYeE",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1rVN-C1BiCz45yzCd4G9lIB8IpD3fR8dkGb6tH_VRYeE/edit"
+        }
+      },
+      "btth_folder_id": "1GmT_e04-kZMFI2hL9JPD5DnM6UH1S_ZC",
+      "btth_folder_url": "https://drive.google.com/drive/folders/1GmT_e04-kZMFI2hL9JPD5DnM6UH1S_ZC",
+      "practical_lab_drive_id": "1BQmaKleUrrQEA9egPa3DXjRIygqwmt0D",
+      "worksheet_drive_id": "1USNbUEG-bQEGml4WgT0cTz8ZElW3tWhH"
+    },
+    "Session 10 - Tư duy xây dựng Predictive & Decision Support Agent": {
+      "session_folder_id": "1oRkjuVbMOtLNXUOYgINh9wKk-lvVYEhu",
+      "session_folder_url": "https://drive.google.com/drive/folders/1oRkjuVbMOtLNXUOYgINh9wKk-lvVYEhu",
+      "datasets_folder_id": "1aS3LIiNnk6pIiuXLvnAUuJdAcuq6amg4",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1aS3LIiNnk6pIiuXLvnAUuJdAcuq6amg4",
+      "btvn_folder_id": "1YdL3Jvgh-LsP_36ClXUQmP3jcSrjv-od",
+      "btvn_folder_url": "https://drive.google.com/drive/folders/1YdL3Jvgh-LsP_36ClXUQmP3jcSrjv-od",
+      "data_dictionary_id": "1C4CQ0UvpCPx8VUlOU4-6zBv2laiHDvic",
+      "data_dictionary_url": "https://drive.google.com/file/d/1C4CQ0UvpCPx8VUlOU4-6zBv2laiHDvic/view",
+      "csvs": {
+        "wincommerce_pos_daily_demand.csv": {
+          "csv_id": "1vF2oOuxQJPUpQmPuWUsU5B73sJt3GL-s",
+          "csv_url": "https://drive.google.com/file/d/1vF2oOuxQJPUpQmPuWUsU5B73sJt3GL-s/view",
+          "sheet_id": "1sFPwdjxRWUWGjCoHBJuEVZSosEztC-ZsehKlv84uBlY",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1sFPwdjxRWUWGjCoHBJuEVZSosEztC-ZsehKlv84uBlY/edit"
+        },
+        "wincommerce_seasonal_sales_series.csv": {
+          "csv_id": "1s_HkD4dqLay1U4qQnOwfHKXANyzismX2",
+          "csv_url": "https://drive.google.com/file/d/1s_HkD4dqLay1U4qQnOwfHKXANyzismX2/view",
+          "sheet_id": "1qi7HpO7w80dRR4twsGpJZB7NbmruR_O9XbQYeuvT0Vw",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1qi7HpO7w80dRR4twsGpJZB7NbmruR_O9XbQYeuvT0Vw/edit"
+        },
+        "wincommerce_store_cluster.csv": {
+          "csv_id": "1O8hfzZN-FYZUcHylIl66i8Y0ClVCew4j",
+          "csv_url": "https://drive.google.com/file/d/1O8hfzZN-FYZUcHylIl66i8Y0ClVCew4j/view",
+          "sheet_id": "1Vb7-8mWWVw-tw8ZtbOs4bR_vdvgGIJ5Yw7daMk37yeU",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1Vb7-8mWWVw-tw8ZtbOs4bR_vdvgGIJ5Yw7daMk37yeU/edit"
+        }
+      },
+      "btth_folder_id": "1jyZVvbftoJL2c6ntrFTVHHKR8vybW7u9",
+      "btth_folder_url": "https://drive.google.com/drive/folders/1jyZVvbftoJL2c6ntrFTVHHKR8vybW7u9",
+      "practical_lab_drive_id": "1YAMueWyrrgMBizLLsyx-M3R37JPckII4",
+      "worksheet_drive_id": "194XAVsCpioh62rBGQhkOv67WLXrf-KP_"
+    },
+    "Session 11 - Thực hành xây dựng Predictive Analytics Agent": {
+      "session_folder_id": "15FTuSYRdRlFGPAL1uRT-Fvfoh4wMFdcd",
+      "session_folder_url": "https://drive.google.com/drive/folders/15FTuSYRdRlFGPAL1uRT-Fvfoh4wMFdcd",
+      "datasets_folder_id": "1cKMhDk07XSwMdt2amkoLUWZjSNw36df9",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1cKMhDk07XSwMdt2amkoLUWZjSNw36df9",
+      "btvn_folder_id": "1dv7pRKeE7RC40PkxalkGYzW3czrxj9Yz",
+      "btvn_folder_url": "https://drive.google.com/drive/folders/1dv7pRKeE7RC40PkxalkGYzW3czrxj9Yz",
+      "data_dictionary_id": "1JZJ1HnKWxmUfFUPnxtQ6wBLZY08ssvgH",
+      "data_dictionary_url": "https://drive.google.com/file/d/1JZJ1HnKWxmUfFUPnxtQ6wBLZY08ssvgH/view",
+      "csvs": {
+        "coopmart_fresh_daily_sales.csv": {
+          "csv_id": "1WmwFJ5TPd91wsO2z0jhHYGabD1JW8SKd",
+          "csv_url": "https://drive.google.com/file/d/1WmwFJ5TPd91wsO2z0jhHYGabD1JW8SKd/view",
+          "sheet_id": "1YUoXFDv3Hkuo9G46SlPd0252n04hZvf8QPeert-pzUs",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1YUoXFDv3Hkuo9G46SlPd0252n04hZvf8QPeert-pzUs/edit"
+        },
+        "coopmart_fresh_inventory.csv": {
+          "csv_id": "1x_Wb_ZGIO8-6z-YshZeNWGlfa4DfQ2w2",
+          "csv_url": "https://drive.google.com/file/d/1x_Wb_ZGIO8-6z-YshZeNWGlfa4DfQ2w2/view",
+          "sheet_id": "1uPUIUhTXW31zJ8uEpdugX2e2WW7G2nz56Ic3xR_zsO4",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1uPUIUhTXW31zJ8uEpdugX2e2WW7G2nz56Ic3xR_zsO4/edit"
+        },
+        "wincommerce_promo_cost_parameters.csv": {
+          "csv_id": "1Q3kHuj4oRPSJ7tGDHCqMhuj7Scgobt2x",
+          "csv_url": "https://drive.google.com/file/d/1Q3kHuj4oRPSJ7tGDHCqMhuj7Scgobt2x/view",
+          "sheet_id": "1jgxjVFIyKocSjEc2KzbSZH9wVs_kJP3RCFI9kweKZd4",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1jgxjVFIyKocSjEc2KzbSZH9wVs_kJP3RCFI9kweKZd4/edit"
+        },
+        "wincommerce_weekly_demand_history.csv": {
+          "csv_id": "1PhYLOYeBAun6-MK6Xz58nNnpTUYsiwwF",
+          "csv_url": "https://drive.google.com/file/d/1PhYLOYeBAun6-MK6Xz58nNnpTUYsiwwF/view",
+          "sheet_id": "1eIoV7NL6eA9LZJwu9PwIs1-cQo_clqZVVeKnSvag9CE",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1eIoV7NL6eA9LZJwu9PwIs1-cQo_clqZVVeKnSvag9CE/edit"
+        }
+      },
+      "btth_folder_id": "1u8Rj46gxt3hRBMBxhgBDu7QURbXFdZIA",
+      "btth_folder_url": "https://drive.google.com/drive/folders/1u8Rj46gxt3hRBMBxhgBDu7QURbXFdZIA",
+      "practical_lab_drive_id": "1FhJ_TndQSAiqwNAcPjO7vz1Lp6BbBLb8",
+      "worksheet_drive_id": "1VDP-qkedB8WTBFpm-ulIMme3wQfgikz4"
+    },
+    "Session 12 - Advanced Reporting & Decision Intelligence": {
+      "session_folder_id": "1oxWE3T8ar8VqnvveF_WoHqFd9kANytFj",
+      "session_folder_url": "https://drive.google.com/drive/folders/1oxWE3T8ar8VqnvveF_WoHqFd9kANytFj",
+      "datasets_folder_id": "17oR-vCMRrMRGaHEq6XSVWNr930jCuqyd",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/17oR-vCMRrMRGaHEq6XSVWNr930jCuqyd",
+      "btvn_folder_id": "1ZVb8wibovGwlrZH1LWbWjuoTAcKuLF_q",
+      "btvn_folder_url": "https://drive.google.com/drive/folders/1ZVb8wibovGwlrZH1LWbWjuoTAcKuLF_q",
+      "data_dictionary_id": "1BrzIkbENZy3KXHkOhKd09y7aJciyMZpb",
+      "data_dictionary_url": "https://drive.google.com/file/d/1BrzIkbENZy3KXHkOhKd09y7aJciyMZpb/view",
+      "csvs": {
+        "pnj_executive_kpi_snapshot.csv": {
+          "csv_id": "1lvgEeA_aOdZiw15zUpGDmSX180Y1zzSK",
+          "csv_url": "https://drive.google.com/file/d/1lvgEeA_aOdZiw15zUpGDmSX180Y1zzSK/view",
+          "sheet_id": "1mL0gewRfhSFihaSDjGxayCSGgh_N2TE5Nf4NrHO5qTg",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1mL0gewRfhSFihaSDjGxayCSGgh_N2TE5Nf4NrHO5qTg/edit"
+        },
+        "pnj_product_margins.csv": {
+          "csv_id": "14fPsZV7SSpf9y-LE9-tfwydkdBngwcec",
+          "csv_url": "https://drive.google.com/file/d/14fPsZV7SSpf9y-LE9-tfwydkdBngwcec/view",
+          "sheet_id": "1jn7pG0IocdbQ1ffCWA8MD7DF7mTLI1esOmADBSmLnzM",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1jn7pG0IocdbQ1ffCWA8MD7DF7mTLI1esOmADBSmLnzM/edit"
+        },
+        "pnj_store_sales.csv": {
+          "csv_id": "119OoRDfJB2J2EBNGwg8KPj4bm47sofu8",
+          "csv_url": "https://drive.google.com/file/d/119OoRDfJB2J2EBNGwg8KPj4bm47sofu8/view",
+          "sheet_id": "1DgKIgD9zPAunD4bOqCbm6X5HANyp0-BEF3LSxm7KtVo",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1DgKIgD9zPAunD4bOqCbm6X5HANyp0-BEF3LSxm7KtVo/edit"
+        }
+      },
+      "btth_folder_id": "1NaV9KynUMaZ5oSBeQypSKUvj3Fhsc7gS",
+      "btth_folder_url": "https://drive.google.com/drive/folders/1NaV9KynUMaZ5oSBeQypSKUvj3Fhsc7gS",
+      "practical_lab_drive_id": "1MUFWhiA2fVc8U8ZydzzTcGk2-4lGqhLx",
+      "worksheet_drive_id": "1UGTZQrIO7Usmbuk_fgWW5BBPp4D_18fL"
+    },
+    "Session 13 - Thực hành xây dựng Autonomous Business Intelligence Agent": {
+      "session_folder_id": "1E_hVAEGNzQ0LjXXWd2QZg-3fD4rDy5qh",
+      "session_folder_url": "https://drive.google.com/drive/folders/1E_hVAEGNzQ0LjXXWd2QZg-3fD4rDy5qh",
+      "datasets_folder_id": "1bX7dLGbm2at3jszC8I61l9gIj4aOc17R",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1bX7dLGbm2at3jszC8I61l9gIj4aOc17R",
+      "btvn_folder_id": "1xu_QI-RCkre_TJcZLIBg4wTKS_0w5xgl",
+      "btvn_folder_url": "https://drive.google.com/drive/folders/1xu_QI-RCkre_TJcZLIBg4wTKS_0w5xgl",
+      "data_dictionary_id": "1rMM-fyT4zPELbXZR5hJFQdrGmsxw19WR",
+      "data_dictionary_url": "https://drive.google.com/file/d/1rMM-fyT4zPELbXZR5hJFQdrGmsxw19WR/view",
+      "csvs": {
+        "doji_branch_scorecard.csv": {
+          "csv_id": "1H-ZR-x4G0NfJIbl6BX-zUmZZr73OKd9Y",
+          "csv_url": "https://drive.google.com/file/d/1H-ZR-x4G0NfJIbl6BX-zUmZZr73OKd9Y/view",
+          "sheet_id": "12nYJ1qzxQlmCtJd38V3S7KsDNKMsw9asyAjcjHah5dU",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/12nYJ1qzxQlmCtJd38V3S7KsDNKMsw9asyAjcjHah5dU/edit"
+        },
+        "doji_regional_target.csv": {
+          "csv_id": "12YovLzbUecnkr0TKAgvWLvmXSYJm2U67",
+          "csv_url": "https://drive.google.com/file/d/12YovLzbUecnkr0TKAgvWLvmXSYJm2U67/view",
+          "sheet_id": "1wrGZ4QkbJGd1tp3-CM3siYRQC91reecWfHFvu5v7HHw",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1wrGZ4QkbJGd1tp3-CM3siYRQC91reecWfHFvu5v7HHw/edit"
+        },
+        "doji_store_transactions.csv": {
+          "csv_id": "1wgINF1aZ6kWHodw5dWUn1wrk7Nv5LoC2",
+          "csv_url": "https://drive.google.com/file/d/1wgINF1aZ6kWHodw5dWUn1wrk7Nv5LoC2/view",
+          "sheet_id": "14GDHCATlnB5gFQORCTzn04Oo-j7KKIpRJkQDDlQYPhc",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/14GDHCATlnB5gFQORCTzn04Oo-j7KKIpRJkQDDlQYPhc/edit"
+        },
+        "pnj_branch_targets_costs.csv": {
+          "csv_id": "144VDhEjbJoZjBCzH3X2VQkwk08b4ZraZ",
+          "csv_url": "https://drive.google.com/file/d/144VDhEjbJoZjBCzH3X2VQkwk08b4ZraZ/view",
+          "sheet_id": "1P8RJebvt9gJahAorlRzN3RIQeZJ9Q4DosTtEg8o2EZI",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1P8RJebvt9gJahAorlRzN3RIQeZJ9Q4DosTtEg8o2EZI/edit"
+        },
+        "pnj_retail_transactions_update.csv": {
+          "csv_id": "1lOktrA4bIyUYGWK4PTfgpGuwDT3dAutR",
+          "csv_url": "https://drive.google.com/file/d/1lOktrA4bIyUYGWK4PTfgpGuwDT3dAutR/view",
+          "sheet_id": "1Q5lwEZXN_G10xlYPX343jsnxY3FEsEOi45IkkCGpZOo",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1Q5lwEZXN_G10xlYPX343jsnxY3FEsEOi45IkkCGpZOo/edit"
+        }
+      },
+      "btth_folder_id": "1lMH1GNVJ7LkSbcXqYrYA5xXslupvZ4su",
+      "btth_folder_url": "https://drive.google.com/drive/folders/1lMH1GNVJ7LkSbcXqYrYA5xXslupvZ4su",
+      "practical_lab_drive_id": "1NjS1lstvQ9FyWt9Je9uMrtHItsI0og2k",
+      "worksheet_drive_id": "1Fjib8FvOC92VKffTJ5CXjSiyOFPacuP3"
+    },
+    "Session 14 - Thực hành phát triển Advanced Data Analytics Agent MVP": {
+      "session_folder_id": "1IoOqVHQffjS_OFaW0nAt0srxvEyUs7R7",
+      "session_folder_url": "https://drive.google.com/drive/folders/1IoOqVHQffjS_OFaW0nAt0srxvEyUs7R7",
+      "datasets_folder_id": "1pn5PoN55isJWFrXJ-dcGGbMQfsRzjKq8",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1pn5PoN55isJWFrXJ-dcGGbMQfsRzjKq8",
+      "btvn_folder_id": "1kNdFEuU07HSdMdsWMIyW83oKccCTLP0s",
+      "btvn_folder_url": "https://drive.google.com/drive/folders/1kNdFEuU07HSdMdsWMIyW83oKccCTLP0s",
+      "data_dictionary_id": "1gUOO4xzkyg6CaexEjRh20KNEqueZ7PUm",
+      "data_dictionary_url": "https://drive.google.com/file/d/1gUOO4xzkyg6CaexEjRh20KNEqueZ7PUm/view",
+      "csvs": {
+        "viettelpost_network_volume.csv": {
+          "csv_id": "1KYl1UCZhuTxc31BexdiRMlByhG-l1CDv",
+          "csv_url": "https://drive.google.com/file/d/1KYl1UCZhuTxc31BexdiRMlByhG-l1CDv/view",
+          "sheet_id": "1hJxywuC_LeZH46YOmzafpTovhvh79xUeMcCL6a46gPE",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1hJxywuC_LeZH46YOmzafpTovhvh79xUeMcCL6a46gPE/edit"
+        },
+        "viettelpost_route_costs.csv": {
+          "csv_id": "1ZrPE7hSB3Y4wb4r56Rax85RpOBQU8YsC",
+          "csv_url": "https://drive.google.com/file/d/1ZrPE7hSB3Y4wb4r56Rax85RpOBQU8YsC/view",
+          "sheet_id": "1qRmMboWNS-aEMswHEHlJ7stDVfv3GCYsNSjvrnRJWTA",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1qRmMboWNS-aEMswHEHlJ7stDVfv3GCYsNSjvrnRJWTA/edit"
+        },
+        "viettelpost_transit_hubs.csv": {
+          "csv_id": "1rkL5ihhbAJRUcDDFFqes141uuz8FlwcA",
+          "csv_url": "https://drive.google.com/file/d/1rkL5ihhbAJRUcDDFFqes141uuz8FlwcA/view",
+          "sheet_id": "1oLZVVU9aOCEOr_ZWhlb0A3p8cmUHIpBoX3i_XVO9_FQ",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1oLZVVU9aOCEOr_ZWhlb0A3p8cmUHIpBoX3i_XVO9_FQ/edit"
+        },
+        "vtp_enterprise_analytics_mvp_data.csv": {
+          "csv_id": "12dopiBnvvZgfsjvQzlCba6C0td1ngTps",
+          "csv_url": "https://drive.google.com/file/d/12dopiBnvvZgfsjvQzlCba6C0td1ngTps/view",
+          "sheet_id": "1ypmp7SW4xJiKu128Cx7dQ0RaiXXoKgiJxeEEoMIKFlk",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1ypmp7SW4xJiKu128Cx7dQ0RaiXXoKgiJxeEEoMIKFlk/edit"
+        }
+      },
+      "btth_folder_id": "1XhxpiT4GkokkA2gcfn1jvQ3XwkG6uahf",
+      "btth_folder_url": "https://drive.google.com/drive/folders/1XhxpiT4GkokkA2gcfn1jvQ3XwkG6uahf",
+      "practical_lab_drive_id": "1yNjt5CFZy3piTvdUTRAC9TZTCEknjAns",
+      "worksheet_drive_id": "1FBCkdgCRB2HAr7SacBVBdBVzJqzZAnC6"
+    },
+    "Session 15 - Thực hành tổng hợp": {
+      "session_folder_id": "1xjw_jp1Lk4ND8-lME_-tybW7EBpatkys",
+      "session_folder_url": "https://drive.google.com/drive/folders/1xjw_jp1Lk4ND8-lME_-tybW7EBpatkys",
+      "datasets_folder_id": "1B3wIl2pyv7Jus0lHZWJPfPh8xds2zLEv",
+      "datasets_folder_url": "https://drive.google.com/drive/folders/1B3wIl2pyv7Jus0lHZWJPfPh8xds2zLEv",
+      "btvn_folder_id": "1MN5wUYquCfI9jmuLvpHdXesOfv57TA9Y",
+      "btvn_folder_url": "https://drive.google.com/drive/folders/1MN5wUYquCfI9jmuLvpHdXesOfv57TA9Y",
+      "data_dictionary_id": "1wjEPpjtBW3OxgajvWZiGTCtPvUJO5TNw",
+      "data_dictionary_url": "https://drive.google.com/file/d/1wjEPpjtBW3OxgajvWZiGTCtPvUJO5TNw/view",
+      "csvs": {
+        "masan_capstone_inventory_finance.csv": {
+          "csv_id": "1FJxaq1yjb5m4BuVM6MB4-jMtFQfa962S",
+          "csv_url": "https://drive.google.com/file/d/1FJxaq1yjb5m4BuVM6MB4-jMtFQfa962S/view",
+          "sheet_id": "1VGEZuSmGO_pjJ4TgqjpFj-MBNOmgJkASTZD9T7kvCm8",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1VGEZuSmGO_pjJ4TgqjpFj-MBNOmgJkASTZD9T7kvCm8/edit"
+        },
+        "masan_capstone_stress_test_sales.csv": {
+          "csv_id": "1gqJIo7f_LoVEx_IWh_JbNf3t9K_meaLP",
+          "csv_url": "https://drive.google.com/file/d/1gqJIo7f_LoVEx_IWh_JbNf3t9K_meaLP/view",
+          "sheet_id": "1bWOTqHoG5UDtXzuJoh1339wJLSY_wyMFs0B3hOfW_YE",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1bWOTqHoG5UDtXzuJoh1339wJLSY_wyMFs0B3hOfW_YE/edit"
+        },
+        "masan_consumer_ecosystem.csv": {
+          "csv_id": "1pT9QB34fetmPjL4h1nS42nNaO3jotB_J",
+          "csv_url": "https://drive.google.com/file/d/1pT9QB34fetmPjL4h1nS42nNaO3jotB_J/view",
+          "sheet_id": "17oHy34do7gQvir68tLkLSwR2JrI6s1Iy_WtoyuB7RF4",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/17oHy34do7gQvir68tLkLSwR2JrI6s1Iy_WtoyuB7RF4/edit"
+        },
+        "masan_cross_selling_matrix.csv": {
+          "csv_id": "1lwRlLl4u4dfaH01x81WGYq8gJ-ZK8Q20",
+          "csv_url": "https://drive.google.com/file/d/1lwRlLl4u4dfaH01x81WGYq8gJ-ZK8Q20/view",
+          "sheet_id": "1GXiMPslUgmbqKnWHmWj9Suwi-pm6s6ptYuWzCQLnxWQ",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1GXiMPslUgmbqKnWHmWj9Suwi-pm6s6ptYuWzCQLnxWQ/edit"
+        },
+        "masan_synergy_metrics.csv": {
+          "csv_id": "1kgHokVhENf4davM-ZYqM28dn03Met-Cl",
+          "csv_url": "https://drive.google.com/file/d/1kgHokVhENf4davM-ZYqM28dn03Met-Cl/view",
+          "sheet_id": "1Lu13A_1DqQXUajLiXmODATDd_h75H2vpJsjZ19gg7LU",
+          "sheet_url": "https://docs.google.com/spreadsheets/d/1Lu13A_1DqQXUajLiXmODATDd_h75H2vpJsjZ19gg7LU/edit"
+        }
+      },
+      "btth_folder_id": "1guMoWtmmt0V0fCqTjfjQ2xkrHQ-h9-La",
+      "btth_folder_url": "https://drive.google.com/drive/folders/1guMoWtmmt0V0fCqTjfjQ2xkrHQ-h9-La",
+      "practical_lab_drive_id": "1aMAgNfv4mLw-8LeHZfgcqUzT7FPrmlgA",
+      "worksheet_drive_id": "14XRdcfpqTh_q8h_nbUv-M0Tv_Pq_thmf"
+    }
+  }
+}

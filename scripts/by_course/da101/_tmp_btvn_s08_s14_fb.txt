@@ -1,0 +1,331 @@
+Total btvn feedback items: 125
+S08-S14 btvn feedback items: 105
+
+=== Session 08 (15 items) ===
+  [Trung bình] Kiểm tra giữa môn – FPT Long Châu (Mức 1: VDCB) | Phân tầng tư duy & Rubric
+    Issue: Đã gắn CLO1, CLO2, CLO3 và thời lượng 40 phút đúng khung; tuy nhiên mô tả mức Xuất sắc ở Tiêu chí 2 và 3 vẫn dùng nguyên mẫu "tổng hợp toàn bộ kỹ năng nửa đầu học phần" và "đối chiếu đa chiều" như các mức cao hơn, làm mờ ranh giới với Mức 2–5.
+    Proposal: Thu hẹp phạm vi yêu cầu ở Tiêu chí 2 và 3 về đúng thao tác làm sạch cơ bản và tính KPI nền tảng trên longchau_midterm_raw_sales.csv (525 dòng), tách bạch rõ với Mức 2–3.
+  [Cao] Kiểm tra giữa môn – Guardian Việt Nam (Mức 1: VDCB) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đoạn trích nguồn hiện có phần thông tin chung (CLO1–3, Mức 1: VDCB - EASY, 40 phút, cá nhân) nhưng chưa hiển thị mục tình huống, nhiệm vụ thực hành, tên tệp CSV đầu vào và Rubric 4 tiêu chí.
+    Proposal: Rà soát lại tệp gốc trên kho học liệu để bảo đảm đủ 7 mục chuẩn và gắn rõ bộ dữ liệu riêng của Guardian Việt Nam (không dùng nhầm tệp của FPT Long Châu hoặc Con Cưng).
+  [Trung bình] Kiểm tra giữa môn – Con Cưng (Mức 1: VDCB) | Phân tầng tư duy & Rubric
+    Issue: Đã gắn đúng tệp concung_mothercare_midterm_raw.csv (380 dòng), CLO1–3 và thời lượng 40 phút; song nội dung Tiêu chí 2 và 3 lặp lại nguyên văn rubric của mức Phân tích/Sáng tạo, chưa hạ độ phức tạp tư duy cho Mức 1.
+    Proposal: Điều chỉnh mô tả mức Xuất sắc/Giỏi ở Tiêu chí 2 và 3 theo hướng hướng dẫn từng bước, chỉ yêu cầu kiểm đếm lỗi và tổng hợp KPI đơn giản.
+  [Trung bình] Kiểm tra giữa môn – FPT Long Châu (Mức 2: VDNC) | Phân tầng tư duy & Rubric
+    Issue: Tiêu đề nêu đúng trọng tâm "Đối soát đa chiều" (45 phút, CLO1–3) trên 525 dòng longchau_midterm_raw_sales.csv, nhưng mô tả Rubric Tiêu chí 1–3 trùng khớp nguyên văn với Mức 1 nên chưa đo được năng lực đối soát nâng cao.
+    Proposal: Bổ sung tiêu chí chấm riêng cho thao tác khóa tham chiếu $, bọc IFERROR và đối soát chênh lệch giữa bảng giao dịch với bảng danh mục nhà thuốc.
+  [Cao] Kiểm tra giữa môn – Guardian Việt Nam (Mức 2: VDNC) | Tính đầy đủ dữ liệu học liệu
+    Issue: Bản trích xuất chỉ ghi nhận phần đầu (CLO1–3, Mức 2: VDNC - FAIR, 45 phút, cá nhân), thiếu nội dung nhiệm vụ, tên dataset CSV và bảng Rubric chi tiết.
+    Proposal: Kiểm tra và đồng bộ lại tệp gốc bảo đảm đầy đủ bối cảnh, 3 nhiệm vụ mức VDNC, tên dataset riêng của Guardian Việt Nam và Rubric thang 10.0 điểm.
+  [Trung bình] Kiểm tra giữa môn – Con Cưng (Mức 2: VDNC) | Phân tầng tư duy & Rubric
+    Issue: Thời lượng 45 phút và tệp concung_mothercare_midterm_raw.csv (380 dòng) nhất quán với mã bài; tuy vậy Rubric Tiêu chí 1–3 giống hệt Mức 1, Mức 3 và Mức 5 của Con Cưng.
+    Proposal: Viết lại chỉ báo đánh giá ở Tiêu chí 2 và 3 gắn với yêu cầu xác định 02 khoảng cách hiệu suất lớn nhất và 02 giải pháp điều chỉnh có chỉ tiêu đo lường.
+  [Thấp] Kiểm tra giữa môn – FPT Long Châu (Mức 3: PT) | Cấu trúc & Rubric
+    Issue: Đã định vị đúng mức Phân tích (50 phút, CLO1–3) và tệp longchau_midterm_raw_sales.csv (525 dòng), nhưng phần mô tả Tiêu chí 2 chưa tách riêng yêu cầu chẩn đoán nguyên nhân gốc rễ và điểm dị biệt so với các mức thấp hơn.
+    Proposal: Bổ sung từ khóa chấm điểm về phân tách nguyên nhân gốc rễ, phát hiện điểm dị biệt và định lượng tác động tài chính vào Tiêu chí 2–3.
+  [Cao] Kiểm tra giữa môn – Guardian Việt Nam (Mức 3: PT) | Tính đầy đủ dữ liệu học liệu
+    Issue: Nguồn trích xuất chỉ có mục 1 (CLO1–3, Mức 3: PT - MEDIUM, 50 phút, cá nhân), chưa hiển thị tình huống, nhiệm vụ thực hành và Rubric.
+    Proposal: Đối chiếu tệp gốc để xác nhận đã điền đủ bối cảnh Guardian Việt Nam, dataset riêng và 4 tiêu chí Rubric tương ứng 4 nhiệm vụ của Mức 3.
+  [Thấp] Kiểm tra giữa môn – Con Cưng (Mức 3: PT) | Bối cảnh thực tế & Rubric
+    Issue: Mục 3 (Tình huống) giao vai trò Chuyên viên Phân tích Kinh doanh tại Con Cưng xử lý concung_mothercare_midterm_raw.csv (380 bản ghi) đúng quy chuẩn QTKD, song Rubric Tiêu chí 1–3 vẫn dùng mẫu chung với các mức khác.
+    Proposal: Cụ thể hóa Tiêu chí 3 theo yêu cầu của mục 3: chấm điểm khả năng phân tách hiệu suất giữa các phân khúc và phát hiện điểm dị biệt.
+  [Cao] Kiểm tra giữa môn – FPT Long Châu (Mức 4: ST) | Tính liên kết Nhiệm vụ – Rubric
+    Issue: Nhiệm vụ 3–4 yêu cầu mô phỏng cải thiện điểm nghẽn thêm 15% và khuyến nghị dưới ràng buộc không tăng ngân sách vận hành kèm KPI sau 30 ngày (kết hợp longchau_midterm_raw_sales.csv và longchau_pharmacy_directory.csv), nhưng Rubric chưa chấm trực tiếp mô hình mô phỏng 15% và chưa nêu tên bảng danh mục phụ ở Tiêu chí 1.
+    Proposal: Bổ sung yêu cầu đối chiếu longchau_pharmacy_directory.csv vào Tiêu chí 1 và thêm tiêu chí kiểm tra độ chính xác của khung mô phỏng +15% cùng ràng buộc ngân sách vào Tiêu chí 3.
+  [Cao] Kiểm tra giữa môn – Guardian Việt Nam (Mức 4: ST) | Tính đầy đủ dữ liệu học liệu
+    Issue: Nguồn trích xuất chỉ hiển thị phần thông tin bài tập (CLO1–3, Mức 4: ST - GOOD, 55 phút, cá nhân), chưa có nhiệm vụ mô phỏng và Rubric.
+    Proposal: Rà soát tệp gốc để bảo đảm có đủ kịch bản mô phỏng cải thiện điểm nghẽn, ràng buộc ngân sách và Rubric khớp tên doanh nghiệp Guardian Việt Nam.
+  [Trung bình] Kiểm tra giữa môn – Con Cưng (Mức 4: ST) | Tính liên kết Nhiệm vụ – Rubric
+    Issue: Đã gắn concung_mothercare_midterm_raw.csv (380 dòng), CLO1–3 và thời lượng 55 phút, nhưng Tiêu chí 1–3 lặp lại nguyên mẫu của Mức 1–3, chưa phản ánh yêu cầu sáng tạo/mô phỏng của Mức 4.
+    Proposal: Cập nhật Tiêu chí 2 và 3 để chấm riêng khung tính toán phụ mô phỏng kịch bản quý tới và bộ KPI theo dõi sau 30 ngày cho Con Cưng.
+  [Trung bình] Kiểm tra giữa môn – FPT Long Châu (Mức 5: TK) | Phân tầng tư duy & Rubric
+    Issue: Tiêu đề đặt đúng trọng tâm "Thiết kế khung báo cáo điều hành" (60 phút, CLO1–3, ngưỡng trần 1 giờ theo quy chuẩn), nhưng Tiêu chí 1–3 trong Rubric chưa có chỉ báo đánh giá cấu trúc khung báo cáo điều hành.
+    Proposal: Bổ sung yêu cầu chấm thiết kế bố cục báo cáo điều hành, tính tái sử dụng của công thức và khả năng mở rộng cho các kỳ báo cáo sau.
+  [Trung bình] Kiểm tra giữa môn – Guardian Việt Nam (Mức 5: TK) | Tính đầy đủ & Dung lượng báo cáo
+    Issue: Đã xác nhận CLO1–3, thời lượng 60 phút và Tiêu chí 4 mức Xuất sắc 650–800 từ cho 4 nhiệm vụ; phần nhiệm vụ chi tiết và Tiêu chí 1–3 không hiển thị trong đoạn trích.
+    Proposal: Kiểm tra tệp gốc bảo đảm Tiêu chí 1–3 đã thay đúng tên doanh nghiệp Guardian Việt Nam, số dòng dataset thực tế và yêu cầu thiết kế khung báo cáo điều hành.
+  [Trung bình] Kiểm tra giữa môn – Con Cưng (Mức 5: TK) | Phân tầng tư duy & Rubric
+    Issue: Đủ 4 tiêu chí Rubric (tổng 10.0 điểm), chuẩn dung lượng 650–800 từ cho 4 nhiệm vụ và đúng tệp concung_mothercare_midterm_raw.csv (380 dòng); song Tiêu chí 1–3 vẫn dùng chung câu chữ với Mức 1–4, chưa thể hiện cấp độ Thiết kế.
+    Proposal: Điều chỉnh Tiêu chí 2 và 3 để đánh giá năng lực thiết kế khung báo cáo điều hành chuẩn hóa và cơ chế kiểm soát chất lượng dữ liệu tự động cho Con Cưng.
+
+=== Session 09 (15 items) ===
+  [Trung bình] Bảng tổng hợp (Pivot table) – Vinamilk (Mức 1: VDCB) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đoạn trích nguồn chỉ hiển thị mục Rubric (tệp vinamilk_regional_sales_2025.csv 600 dòng, chuẩn dung lượng 450–550 từ cho 3 nhiệm vụ); phần tiêu đề mã bài, bối cảnh và danh sách nhiệm vụ không xuất hiện trong trích xuất.
+    Proposal: Đối chiếu tệp gốc để bảo đảm đủ mục thông tin chung, bối cảnh Vinamilk và 3 nhiệm vụ Mức 1 khớp với Rubric 450–550 từ.
+  [Trung bình] Bảng tổng hợp (Pivot table) – TH True Milk (Mức 1: VDCB) | Phân tầng tư duy & Kỹ thuật
+    Issue: Đã gắn đúng CLO3, CLO4, thời lượng 40 phút và tệp th_truemilk_channel_quarterly.csv (400 dòng × 17 cột); tuy nhiên Nhiệm vụ 2 yêu cầu đồng thời cả Pivot Table đa tầng, lọc đơn hủy, sắp xếp giảm dần, % of grand total / % of column lẫn lập Calculated Field tính biên lợi nhuận gộp — khá dày cho Mức 1.
+    Proposal: Giản lược yêu cầu Mức 1 về Pivot Table 2 chiều cơ bản, lọc đơn hủy và % of grand total; đẩy Calculated Field sang từ Mức 2 trở lên.
+  [Trung bình] Bảng tổng hợp (Pivot table) – Masan Consumer (Mức 1: VDCB) | Phân tầng tư duy & Kỹ thuật
+    Issue: Đã gắn đúng tệp masan_fmcg_regional_distribution.csv (380 dòng) và chuẩn 450–550 từ cho 3 nhiệm vụ; song Nhiệm vụ 2 dùng nguyên khối kỹ thuật đầy đủ (gồm cả Calculated Field) giống Mức 2–5, làm mờ ranh giới độ khó.
+    Proposal: Tách riêng thao tác cơ bản cho Mức 1 (lập bảng tổng hợp theo Khu vực/Kênh và hiển thị tỷ trọng) để phân hóa rõ với các mức sau.
+  [Trung bình] Bảng tổng hợp (Pivot table) – Vinamilk (Mức 2: VDNC) | Tính liên kết Nhiệm vụ – Rubric
+    Issue: Nhiệm vụ 1 yêu cầu kết hợp vinamilk_regional_sales_2025.csv (600 dòng) với bảng chuẩn vinamilk_distributor_targets_2025.csv, nhưng Tiêu chí 1 và 3 trong Rubric chỉ nhắc tên tệp giao dịch chính mà bỏ sót bảng chỉ tiêu nhà phân phối.
+    Proposal: Bổ sung tên tệp vinamilk_distributor_targets_2025.csv và tiêu chí kiểm tra thao tác đối chiếu chỉ tiêu vào Tiêu chí 1 và 3.
+  [Thấp] Bảng tổng hợp (Pivot table) – TH True Milk (Mức 2: VDNC) | Phân tầng tư duy & Rubric
+    Issue: Thời lượng 45 phút, CLO3–4, tệp th_truemilk_channel_quarterly.csv (400 dòng × 17 cột) và chuẩn 500–600 từ nhất quán; tuy nhiên Tiêu chí 3 lặp lại nguyên văn mô tả của Mức 1, chưa chấm riêng yêu cầu xác định 02 khoảng cách hiệu suất lớn nhất ở Nhiệm vụ 3.
+    Proposal: Cụ thể hóa Tiêu chí 3 theo đúng đầu ra Nhiệm vụ 3: chấm điểm việc chỉ ra 02 khoảng cách hiệu suất lớn nhất và 02 giải pháp có chỉ tiêu đo lường.
+  [Thấp] Bảng tổng hợp (Pivot table) – Masan Consumer (Mức 2: VDNC) | Phân tầng tư duy & Rubric
+    Issue: Đã có đủ yêu cầu khóa tham chiếu $, bọc IFERROR và xác định 02 khoảng cách hiệu suất trên masan_fmcg_regional_distribution.csv (380 dòng), nhưng Tiêu chí 3 vẫn dùng mẫu câu chung với Mức 1, 3, 4 và 5.
+    Proposal: Bổ sung chỉ báo chấm riêng cho cơ chế phát sinh khoảng cách hiệu suất và tính cụ thể của 02 giải pháp điều chỉnh.
+  [Cao] Bảng tổng hợp (Pivot table) – Vinamilk (Mức 3: PT) | Tính đầy đủ dữ liệu học liệu
+    Issue: Có thông tin chung (CLO3–4, Mức 3: PT - MEDIUM, 50 phút) và Rubric (600 dòng vinamilk_regional_sales_2025.csv, 550–700 từ cho 4 nhiệm vụ), nhưng đoạn trích thiếu mục Bối cảnh và danh sách 4 nhiệm vụ thực hành.
+    Proposal: Rà soát tệp gốc để xác nhận đã có đủ 4 nhiệm vụ mức Phân tích và đồng bộ việc nhắc tên bảng vinamilk_distributor_targets_2025.csv nếu có sử dụng.
+  [Trung bình] Bảng tổng hợp (Pivot table) – TH True Milk (Mức 3: PT) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã xác nhận bối cảnh Quý 3/2025 trên th_truemilk_channel_quarterly.csv (400 dòng × 17 cột), thời lượng 50 phút và Rubric 550–700 từ cho 4 nhiệm vụ; phần nội dung 4 nhiệm vụ không hiển thị trong đoạn trích.
+    Proposal: Kiểm tra tệp gốc bảo đảm 4 nhiệm vụ chẩn đoán điểm nghẽn Quý 3/2025 khớp với tiêu chí chấm của Tiêu chí 2 và 3.
+  [Trung bình] Bảng tổng hợp (Pivot table) – Masan Consumer (Mức 3: PT) | Tính đầy đủ dữ liệu học liệu
+    Issue: Có thông tin bài tập (50 phút, CLO3–4) và Rubric trên masan_fmcg_regional_distribution.csv (380 dòng, 550–700 từ cho 4 nhiệm vụ), nhưng phần bối cảnh và 4 nhiệm vụ bị thiếu trong bản trích xuất.
+    Proposal: Đối chiếu tệp gốc xác nhận đủ mục Bối cảnh và 4 nhiệm vụ phân tích nguyên nhân gốc rễ cho Masan Consumer.
+  [Cao] Bảng tổng hợp (Pivot table) – Vinamilk (Mức 4: ST) | Tính liên kết Nhiệm vụ – Rubric
+    Issue: Nhiệm vụ 1 yêu cầu đối chiếu vinamilk_distributor_targets_2025.csv, Nhiệm vụ 3–4 yêu cầu mô phỏng cải thiện điểm nghẽn thêm 15% và khuyến nghị dưới ràng buộc không tăng ngân sách vận hành kèm KPI 30 ngày, nhưng Rubric chưa chấm trực tiếp các đầu ra này.
+    Proposal: Bổ sung kiểm tra đối chiếu bảng chỉ tiêu ở Tiêu chí 1 và tiêu chí chấm độ chính xác mô phỏng +15%, ràng buộc ngân sách ở Tiêu chí 3.
+  [Cao] Bảng tổng hợp (Pivot table) – TH True Milk (Mức 4: ST) | Tính liên kết Nhiệm vụ – Rubric
+    Issue: Đã nêu rõ bối cảnh Quý 4/2025 trên th_truemilk_channel_quarterly.csv (400 dòng × 17 cột), mô phỏng +15% trên khung tính toán phụ và ràng buộc không tăng ngân sách; song Tiêu chí 3 vẫn dùng nguyên văn mẫu chung của Mức 1–3.
+    Proposal: Cập nhật Tiêu chí 2 và 3 để chấm riêng khung tính toán phụ mô phỏng +15%, cấu trúc 4 phần và bộ KPI theo dõi sau 30 ngày.
+  [Trung bình] Bảng tổng hợp (Pivot table) – Masan Consumer (Mức 4: ST) | Tính đầy đủ & Rubric
+    Issue: Xác nhận mã bài, thời lượng 55 phút và Rubric trên masan_fmcg_regional_distribution.csv (380 dòng, 600–750 từ cho 4 nhiệm vụ), nhưng thiếu phần bối cảnh/nhiệm vụ trong trích xuất và Tiêu chí 3 lặp lại mẫu Mức 1–3.
+    Proposal: Kiểm tra đủ 4 nhiệm vụ mô phỏng Mức 4 trên tệp gốc và bổ sung chỉ báo chấm mô phỏng kịch bản + ràng buộc ngân sách vào Tiêu chí 3.
+  [Cao] Bảng tổng hợp (Pivot table) – Vinamilk (Mức 5: TK) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đoạn trích chỉ có phần Rubric (tệp vinamilk_regional_sales_2025.csv 600 dòng, chuẩn 650–800 từ cho 4 nhiệm vụ), thiếu phần thông tin chung, bối cảnh và 4 nhiệm vụ thiết kế.
+    Proposal: Rà soát tệp gốc để bảo đảm đủ cấu trúc thiết kế khung báo cáo điều hành, Ma trận Ưu tiên 4 ô và SOP quản trị dữ liệu như các đề Mức 5 cùng Session.
+  [Trung bình] Bảng tổng hợp (Pivot table) – TH True Milk (Mức 5: TK) | Tính liên kết Nhiệm vụ – Rubric
+    Issue: Nhiệm vụ 2–4 thiết kế rất rõ (khớp Control Totals, Ma trận Ưu tiên Hành động 4 ô theo ngưỡng phân vị, SOP quản trị dữ liệu và kế hoạch 30–60 ngày trong 60 phút), nhưng Tiêu chí 3 trong Rubric vẫn dùng nguyên mẫu chung, chưa chấm Ma trận 4 ô và SOP.
+    Proposal: Bổ sung chỉ báo chấm Ma trận Ưu tiên 4 ô dựa trên phân vị, quy chuẩn SOP (định dạng, Data Validation, lịch đối soát) và lộ trình 30–60 ngày vào Tiêu chí 3.
+  [Trung bình] Bảng tổng hợp (Pivot table) – Masan Consumer (Mức 5: TK) | Tính đầy đủ & Rubric
+    Issue: Đoạn trích chỉ hiển thị phần cuối Rubric (masan_fmcg_regional_distribution.csv 380 dòng, chuẩn 650–800 từ cho 4 nhiệm vụ) và Tiêu chí 3 vẫn trùng khớp nguyên văn với Mức 1–4.
+    Proposal: Kiểm tra tệp gốc bảo đảm đủ 4 nhiệm vụ cấp độ Thiết kế và cập nhật Tiêu chí 3 tương ứng với Ma trận Ưu tiên 4 ô và SOP.
+
+=== Session 10 (15 items) ===
+  [Trung bình] Trực quan hoá dữ liệu – Sunhouse Mall (Shopee) (Mức 1: VDCB) | Phân tầng tư duy & Kỹ thuật
+    Issue: Đã gắn CLO4, thời lượng 40 phút và tệp sunhouse_shopee_campaign_2025.csv (480 dòng × 8 cột, Control Totals: 134,322 đơn hàng, doanh thu 160,648.50 triệu VNĐ, chi phí QC 24,156.00 triệu VNĐ, lợi nhuận ròng 25,602.80 triệu VNĐ); tuy nhiên Nhiệm vụ 2 liệt kê nguyên khối cả 5 loại biểu đồ (Column/Bar/Line/Donut/Combo Chart) như các mức cao, và Tiêu chí 1/3 trong Rubric bỏ sót bảng chuẩn sunhouse_campaign_roas_targets.csv (30 dòng).
+    Proposal: Giới hạn Mức 1 ở 1–2 loại biểu đồ cơ bản (Column/Bar hoặc Line Chart) kèm Action Title và bỏ Chart Junk; bổ sung kiểm tra đối chiếu sunhouse_campaign_roas_targets.csv vào Tiêu chí 1.
+  [Cao] Trực quan hoá dữ liệu – Lock&Lock Việt Nam (Mức 1: VDCB) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đoạn trích nguồn xác nhận mã bài, CLO4, thời lượng 40 phút, bối cảnh Tuần đầu Quý 1/2025 trên locknlock_multichannel_quarters.csv (400 dòng × 17 cột) và mô tả Tiêu chí 3; phần nhiệm vụ thực hành, bảng Control Totals và Tiêu chí 1–2 đầy đủ không hiển thị trong trích xuất.
+    Proposal: Rà soát tệp gốc để bảo đảm đủ mục Dữ liệu đầu vào, 3 nhiệm vụ Mức 1 tách bạch khỏi Mức 2–5 và đủ 4 tiêu chí Rubric thang 10.0 điểm.
+  [Trung bình] Trực quan hoá dữ liệu – Tập đoàn Kangaroo (Mức 1: VDCB) | Phân tầng tư duy & Rubric
+    Issue: Có thông tin chung (CLO4, 40 phút), bối cảnh trên kangaroo_seasonal_appliance_sales.csv (380 dòng × 17 cột) và Rubric Tiêu chí 1–3; song Tiêu chí 2 dùng nguyên khối kỹ thuật đầy đủ (gồm cả 5 loại biểu đồ, khóa $ và IFERROR) giống hệt Mức 2–5, chưa hạ độ phức tạp cho Mức 1.
+    Proposal: Tách riêng chỉ báo chấm Mức 1 ở Tiêu chí 2 theo hướng lập bảng tổng hợp đơn giản và vẽ biểu đồ cơ bản đúng chuẩn Chart Editor; kiểm tra bổ sung mục Nhiệm vụ trên tệp gốc.
+  [Trung bình] Trực quan hoá dữ liệu – Sunhouse Mall (Shopee) (Mức 2: VDNC) | Tính liên kết Nhiệm vụ – Rubric
+    Issue: Nhiệm vụ 1 yêu cầu đối chiếu sunhouse_campaign_roas_targets.csv (30 dòng) và Nhiệm vụ 3 yêu cầu xác định 02 khoảng cách hiệu suất lớn nhất cùng 02 giải pháp có chỉ tiêu đo lường (45 phút, 480 dòng sunhouse_shopee_campaign_2025.csv), nhưng Tiêu chí 1 và 3 trong Rubric vẫn lặp lại nguyên mẫu chung của Mức 1.
+    Proposal: Bổ sung yêu cầu đối chiếu sunhouse_campaign_roas_targets.csv vào Tiêu chí 1 và chấm riêng 02 khoảng cách hiệu suất cùng cơ chế phát sinh ở Tiêu chí 3.
+  [Cao] Trực quan hoá dữ liệu – Lock&Lock Việt Nam (Mức 2: VDNC) | Tính đầy đủ dữ liệu học liệu
+    Issue: Bản trích xuất chỉ hiển thị phần đầu (CLO4, 45 phút, bối cảnh giữa Quý 2/2025 trên locknlock_multichannel_quarters.csv 400 dòng × 17 cột) và Tiêu chí 3; thiếu danh sách 3 nhiệm vụ thực hành và Control Totals.
+    Proposal: Kiểm tra tệp gốc bảo đảm đủ 3 nhiệm vụ mức VDNC (khóa $, IFERROR, 02 khoảng cách hiệu suất) và đồng bộ tên tệp locknlock_multichannel_quarters.csv xuyên suốt Rubric.
+  [Trung bình] Trực quan hoá dữ liệu – Tập đoàn Kangaroo (Mức 2: VDNC) | Phân tầng tư duy & Rubric
+    Issue: Đã gắn CLO4, 45 phút và Rubric Tiêu chí 1–3 trên kangaroo_seasonal_appliance_sales.csv (380 dòng); tuy nhiên mô tả Tiêu chí 1–3 trùng khớp nguyên văn với Mức 1, 3, 4 và 5 của Kangaroo, chưa phản ánh yêu cầu xác định 02 khoảng cách hiệu suất của Mức 2.
+    Proposal: Viết lại chỉ báo đánh giá ở Tiêu chí 3 gắn với việc chỉ ra 02 khoảng cách hiệu suất lớn nhất và 02 giải pháp điều chỉnh có chỉ tiêu đo lường.
+  [Cao] Trực quan hoá dữ liệu – Sunhouse Mall (Shopee) (Mức 3: PT) | Tính liên kết Nhiệm vụ – Rubric
+    Issue: Nhiệm vụ 2–4 thiết kế rõ (phân tích ít nhất 3 chiều Thời gian × Khu vực × Kênh/Sản phẩm, tránh bẫy trung bình cộng, đề xuất 02 phương án can thiệp kèm chi phí cơ hội trong 50 phút); lưu ý bảng mẫu sunhouse_shopee_campaign_2025.csv hiển thị 8 cột (Month, Product_Group, Campaign_Type, Sessions, Orders, Revenue_Million_VND, Ad_Spend_Million_VND, Net_Profit_Million_VND) không có cột Khu vực riêng như mô tả ở bối cảnh và Nhiệm vụ 2.
+    Proposal: Đồng bộ lại các chiều phân tích ở Bối cảnh và Nhiệm vụ 2 khớp với 8 cột thực tế của sunhouse_shopee_campaign_2025.csv (hoặc nêu rõ cách nối sang sunhouse_campaign_roas_targets.csv nếu cột Khu vực nằm ở bảng phụ); cập nhật Tiêu chí 3 chấm chi phí cơ hội.
+  [Cao] Trực quan hoá dữ liệu – Lock&Lock Việt Nam (Mức 3: PT) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đoạn trích chỉ ghi nhận thông tin chung (CLO4, 50 phút), bối cảnh Quý 3/2025 trên locknlock_multichannel_quarters.csv (400 dòng × 17 cột) và Tiêu chí 3; phần 4 nhiệm vụ chẩn đoán và bảng Control Totals không xuất hiện trong trích xuất.
+    Proposal: Rà soát tệp gốc xác nhận đủ 4 nhiệm vụ mức Phân tích (nguyên nhân gốc rễ, 02 phương án can thiệp và chi phí cơ hội) khớp với Rubric thang 10.0 điểm.
+  [Trung bình] Trực quan hoá dữ liệu – Tập đoàn Kangaroo (Mức 3: PT) | Phân tầng tư duy & Rubric
+    Issue: Đã xác nhận CLO4, 50 phút và Rubric Tiêu chí 1–3 trên kangaroo_seasonal_appliance_sales.csv (380 dòng); song Tiêu chí 1–3 lặp lại nguyên mẫu chung với các mức khác, chưa chấm riêng phần chẩn đoán nguyên nhân gốc rễ và chi phí cơ hội.
+    Proposal: Bổ sung từ khóa chấm điểm về nguyên nhân gốc rễ, tránh bẫy trung bình cộng và so sánh chi phí cơ hội của 02 phương án can thiệp vào Tiêu chí 3.
+  [Cao] Trực quan hoá dữ liệu – Sunhouse Mall (Shopee) (Mức 4: ST) | Tính liên kết Nhiệm vụ – Rubric
+    Issue: Nhiệm vụ 3–4 yêu cầu mô phỏng cải thiện điểm nghẽn lớn nhất thêm 15% trên khung tính toán phụ và khuyến nghị theo cấu trúc 4 phần dưới ràng buộc không tăng tổng ngân sách vận hành kèm KPI 30 ngày (55 phút), nhưng Tiêu chí 1 và 3 trong Rubric vẫn dùng mẫu chung của Mức 1–3.
+    Proposal: Bổ sung kiểm tra đối chiếu sunhouse_campaign_roas_targets.csv ở Tiêu chí 1 và thêm chỉ báo chấm độ chính xác mô phỏng +15%, ràng buộc ngân sách cùng KPI 30 ngày ở Tiêu chí 3.
+  [Cao] Trực quan hoá dữ liệu – Lock&Lock Việt Nam (Mức 4: ST) | Tính đầy đủ & Rubric
+    Issue: Đoạn trích chỉ hiển thị thông tin chung (CLO4, 55 phút), bối cảnh Quý 4/2025 trên locknlock_multichannel_quarters.csv (400 dòng × 17 cột) và Tiêu chí 3 (dùng mẫu chung với Mức 1–3), thiếu phần nhiệm vụ mô phỏng.
+    Proposal: Đối chiếu tệp gốc bảo đảm đủ 4 nhiệm vụ mô phỏng +15% và ràng buộc ngân sách cho Lock&Lock Việt Nam, đồng thời cập nhật chỉ báo chấm tương ứng ở Tiêu chí 3.
+  [Trung bình] Trực quan hoá dữ liệu – Tập đoàn Kangaroo (Mức 4: ST) | Tính liên kết Nhiệm vụ – Rubric
+    Issue: Đã gắn CLO4, 55 phút và Rubric trên kangaroo_seasonal_appliance_sales.csv (380 dòng), nhưng Tiêu chí 1–3 giống hệt Mức 1–3, chưa phản ánh yêu cầu mô phỏng kịch bản quý tới và ràng buộc ngân sách của Mức 4.
+    Proposal: Cập nhật Tiêu chí 2 và 3 để chấm riêng khung tính toán phụ mô phỏng +15%, cấu trúc 4 phần và bộ KPI theo dõi sau 30 ngày cho Tập đoàn Kangaroo.
+  [Cao] Trực quan hoá dữ liệu – Sunhouse Mall (Shopee) (Mức 5: TK) | Tính đầy đủ & Rubric
+    Issue: Xác nhận CLO4, 60 phút, bối cảnh chuẩn hóa báo cáo điều hành 2025–2026 trên sunhouse_shopee_campaign_2025.csv (480 dòng × 8 cột) và sunhouse_campaign_roas_targets.csv (30 dòng), nhưng đoạn trích thiếu mục 5 (Nhiệm vụ thực hành) và Tiêu chí 1/3 dùng mẫu chung với Mức 1–4.
+    Proposal: Kiểm tra tệp gốc bảo đảm đủ 4 nhiệm vụ thiết kế (kiến trúc 3 lớp, Ma trận Ưu tiên 4 ô theo phân vị, SOP và lộ trình 30–60 ngày) và bổ sung các đầu ra này vào Tiêu chí 3.
+  [Cao] Trực quan hoá dữ liệu – Lock&Lock Việt Nam (Mức 5: TK) | Tính đầy đủ & Rubric
+    Issue: Đoạn trích chỉ có thông tin chung (CLO4, 60 phút), bối cảnh 2025–2026 trên locknlock_multichannel_quarters.csv (400 dòng × 17 cột) và Tiêu chí 3 mẫu chung; thiếu phần nhiệm vụ thiết kế và Control Totals.
+    Proposal: Rà soát tệp gốc xác nhận đủ 4 nhiệm vụ cấp độ Thiết kế cho Lock&Lock Việt Nam và cập nhật chỉ báo chấm Ma trận 4 ô, SOP vào Tiêu chí 3.
+  [Trung bình] Trực quan hoá dữ liệu – Tập đoàn Kangaroo (Mức 5: TK) | Phân tầng tư duy & Rubric
+    Issue: Đã gắn CLO4, 60 phút và Rubric trên kangaroo_seasonal_appliance_sales.csv (380 dòng), song Tiêu chí 1–3 lặp lại nguyên văn Mức 1–4, chưa có chỉ báo đánh giá năng lực thiết kế khung báo cáo điều hành và SOP.
+    Proposal: Điều chỉnh Tiêu chí 2 và 3 để đánh giá quy tắc kiểm tra chéo Control Totals, Ma trận Ưu tiên 4 ô dựa trên phân vị và SOP quản trị dữ liệu cho Tập đoàn Kangaroo.
+
+=== Session 11 (15 items) ===
+  [Trung bình] Thực hành trực quan hoá dữ liệu – Sunhouse Mall (Shopee) (Mức 1: VDCB) | Ngôn ngữ tiêu đề & Tính đầy đủ
+    Issue: Tiêu đề lặp cụm từ "Thực hành thực hành trực quan hoá dữ liệu"; đã gắn CLO4, 40 phút và hai tệp sunhouse_shopee_full_year_2025.csv (576 dòng × 12 cột), sunhouse_sku_rating_reviews.csv (30 dòng × 8 cột), nhưng đoạn trích chưa hiển thị mục Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Sửa tiêu đề thành "Thực hành trực quan hoá dữ liệu tại Sunhouse Mall (Shopee)" và rà soát tệp gốc để bảo đảm đủ 3 nhiệm vụ Mức 1 (tách khỏi bộ lưới 3–4 biểu đồ của mức cao) cùng Rubric.
+  [Cao] Thực hành trực quan hoá dữ liệu – Philips Gia Dụng Việt Nam (Mức 1: VDCB) | Ngôn ngữ tiêu đề & Tính đầy đủ
+    Issue: Tiêu đề lặp cụm từ "Thực hành thực hành trực quan hoá dữ liệu"; có CLO4, 40 phút và tệp philips_home_omnichannel_monthly.csv (400 dòng × 17 cột), nhưng thiếu mục Tình huống, Nhiệm vụ thực hành và Rubric trong đoạn trích.
+    Proposal: Sửa lỗi lặp từ ở tiêu đề và đối chiếu tệp gốc xác nhận có đủ bối cảnh, 3 nhiệm vụ cơ bản và Rubric khớp với bộ dữ liệu Philips Gia Dụng Việt Nam.
+  [Cao] Thực hành trực quan hoá dữ liệu – Tefal Việt Nam (Mức 1: VDCB) | Ngôn ngữ tiêu đề & Tính đầy đủ
+    Issue: Tiêu đề lặp cụm từ "Thực hành thực hành trực quan hoá dữ liệu"; đã gắn CLO4, 40 phút và tệp tefal_dealer_scorecard_2025.csv (380 dòng × 17 cột), song đoạn trích không hiển thị mục Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Sửa lỗi lặp từ ở tiêu đề và kiểm tra tệp gốc bảo đảm đủ nhiệm vụ Mức 1 riêng biệt (tránh chỉ đổi tên doanh nghiệp so với BT1, BT2 theo quy chuẩn mục 1.3) cùng Rubric.
+  [Trung bình] Thực hành trực quan hoá dữ liệu – Sunhouse Mall (Shopee) (Mức 2: VDNC) | Phân tầng tư duy & Kỹ thuật
+    Issue: Đã gắn CLO4, 45 phút, hai tệp sunhouse_shopee_full_year_2025.csv (576 dòng × 12 cột) và sunhouse_sku_rating_reviews.csv (30 dòng × 8 cột), có đủ 3 nhiệm vụ rõ (khóa $, IFERROR, 02 khoảng cách hiệu suất); tuy nhiên Nhiệm vụ 2 yêu cầu dựng trọn bộ chuỗi Pivot Table, 4 thẻ KPI Scorecard động và lưới 3–4 biểu đồ (Combo Chart, 100% Stacked Bar, Horizontal Bar, Line Chart) trên Dashboard 1 màn hình trong 45 phút — tương đối dày ở Mức 2.
+    Proposal: Giới hạn Mức 2 ở 2 thẻ KPI Scorecard và 2 biểu đồ đối soát chính (chẳng hạn Combo Chart và Horizontal Bar), dành trọn bộ 4 thẻ KPI và lưới 3–4 biểu đồ cho Mức 4–5.
+  [Cao] Thực hành trực quan hoá dữ liệu – Philips Gia Dụng Việt Nam (Mức 2: VDNC) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã xác nhận CLO4, 45 phút và tệp philips_home_omnichannel_monthly.csv (400 dòng × 17 cột), nhưng đoạn trích thiếu mục Tình huống, 3 nhiệm vụ thực hành và Rubric.
+    Proposal: Rà soát tệp gốc bảo đảm đủ bối cảnh, 3 nhiệm vụ VDNC riêng biệt (khóa $, IFERROR, 02 khoảng cách hiệu suất) và Rubric khớp tên tệp Philips.
+  [Cao] Thực hành trực quan hoá dữ liệu – Tefal Việt Nam (Mức 2: VDNC) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đoạn trích chỉ có thông tin chung (CLO4, 45 phút) và liên kết tefal_dealer_scorecard_2025.csv (380 dòng × 17 cột), chưa hiển thị Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Kiểm tra tệp gốc để bổ sung/đồng bộ đủ 3 nhiệm vụ mức VDNC gắn với đặc thù đại lý của Tefal Việt Nam thay vì chỉ thay tên doanh nghiệp.
+  [Trung bình] Thực hành trực quan hoá dữ liệu – Sunhouse Mall (Shopee) (Mức 3: PT) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã có vai trò Chuyên viên Phân tích Kinh doanh tại Sunhouse Mall (Shopee), tệp sunhouse_shopee_full_year_2025.csv (576 dòng × 12 cột) và sunhouse_sku_rating_reviews.csv (30 dòng × 8 cột) với thời lượng 50 phút, nhưng đoạn trích thiếu mục Nhiệm vụ thực hành và Rubric.
+    Proposal: Đối chiếu tệp gốc để xác nhận 4 nhiệm vụ chẩn đoán nguyên nhân gốc rễ, điểm dị biệt và tác động tài chính khớp với mục Tình huống và Rubric.
+  [Cao] Thực hành trực quan hoá dữ liệu – Philips Gia Dụng Việt Nam (Mức 3: PT) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đoạn trích chỉ hiển thị thông tin chung (CLO4, 50 phút) và tệp philips_home_omnichannel_monthly.csv (400 dòng × 17 cột), thiếu Tình huống, 4 nhiệm vụ phân tích và Rubric.
+    Proposal: Rà soát tệp gốc xác nhận đủ bối cảnh, 4 nhiệm vụ mức Phân tích (bằng chứng dữ liệu xác định nguyên nhân, đánh giá phương án) và Rubric.
+  [Cao] Thực hành trực quan hoá dữ liệu – Tefal Việt Nam (Mức 3: PT) | Tính đầy đủ dữ liệu học liệu
+    Issue: Có thông tin chung (CLO4, 50 phút) và tệp tefal_dealer_scorecard_2025.csv (380 dòng × 17 cột), song thiếu mục Tình huống, 4 nhiệm vụ thực hành và Rubric trong đoạn trích.
+    Proposal: Kiểm tra tệp gốc bảo đảm đủ 4 nhiệm vụ chẩn đoán hiệu suất đại lý Tefal Việt Nam và Rubric thang 10.0 điểm.
+  [Thấp] Thực hành trực quan hoá dữ liệu – Sunhouse Mall (Shopee) (Mức 4: ST) | Tính liên kết Nhiệm vụ – Rubric
+    Issue: Cấu trúc 4 nhiệm vụ rất chặt (đối chiếu sunhouse_shopee_full_year_2025.csv và sunhouse_sku_rating_reviews.csv, dựng 4 thẻ KPI Scorecard động và lưới 3–4 biểu đồ, mô phỏng cải thiện điểm nghẽn thêm 15% trên khung tính toán phụ, khuyến nghị 4 phần dưới ràng buộc không tăng ngân sách kèm KPI 30 ngày trong 55 phút); đoạn trích chưa hiển thị Rubric để đối chiếu.
+    Proposal: Kiểm tra mục Rubric trên tệp gốc bảo đảm có tiêu chí chấm riêng cho bảng sunhouse_sku_rating_reviews.csv, khung mô phỏng +15%, ràng buộc ngân sách và bộ KPI 30 ngày.
+  [Cao] Thực hành trực quan hoá dữ liệu – Philips Gia Dụng Việt Nam (Mức 4: ST) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đoạn trích chỉ hiển thị thông tin chung (CLO4, 55 phút) và liên kết philips_home_omnichannel_monthly.csv (400 dòng × 17 cột), thiếu Tình huống, 4 nhiệm vụ mô phỏng và Rubric.
+    Proposal: Rà soát tệp gốc xác nhận đủ kịch bản mở có ràng buộc thực tế và đề xuất giải pháp mới theo chuẩn mức Sáng tạo (mục 1.3) cùng Rubric.
+  [Cao] Thực hành trực quan hoá dữ liệu – Tefal Việt Nam (Mức 4: ST) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đoạn trích chỉ hiển thị thông tin chung (CLO4, 55 phút) và liên kết tefal_dealer_scorecard_2025.csv (380 dòng × 17 cột), chưa có Tình huống, 4 nhiệm vụ thực hành và Rubric.
+    Proposal: Đối chiếu tệp gốc bảo đảm đủ 4 nhiệm vụ sáng tạo/mô phỏng gắn với dữ liệu scorecard đại lý Tefal Việt Nam và Rubric tương ứng.
+  [Trung bình] Thực hành trực quan hoá dữ liệu – Sunhouse Mall (Shopee) (Mức 5: TK) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO4, 60 phút (đúng ngưỡng trần thời lượng) và hai tệp sunhouse_shopee_full_year_2025.csv (576 dòng × 12 cột), sunhouse_sku_rating_reviews.csv (30 dòng × 8 cột), nhưng đoạn trích thiếu mục Tình huống, 4 nhiệm vụ thiết kế và Rubric.
+    Proposal: Rà soát tệp gốc bảo đảm đủ sản phẩm đầu ra cụ thể có cấu trúc, tiêu chí và khả năng ứng dụng (kiến trúc 3 lớp, Ma trận Ưu tiên 4 ô, SOP) cùng Rubric.
+  [Cao] Thực hành trực quan hoá dữ liệu – Philips Gia Dụng Việt Nam (Mức 5: TK) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đoạn trích chỉ có thông tin chung (CLO4, 60 phút) và tệp philips_home_omnichannel_monthly.csv (400 dòng × 17 cột), thiếu Tình huống, 4 nhiệm vụ thiết kế và Rubric.
+    Proposal: Kiểm tra tệp gốc xác nhận đủ 4 nhiệm vụ thiết kế khung báo cáo điều hành, quy tắc kiểm tra chéo và SOP cho Philips Gia Dụng Việt Nam.
+  [Cao] Thực hành trực quan hoá dữ liệu – Tefal Việt Nam (Mức 5: TK) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đoạn trích chỉ có thông tin chung (CLO4, 60 phút) và tệp tefal_dealer_scorecard_2025.csv (380 dòng × 17 cột), thiếu Tình huống, 4 nhiệm vụ thiết kế và Rubric.
+    Proposal: Rà soát tệp gốc bảo đảm đủ 4 nhiệm vụ cấp độ Thiết kế và tạo khác biệt về tình huống/nhiệm vụ so với BT1 và BT2 theo quy chuẩn mục 1.3.
+
+=== Session 12 (15 items) ===
+  [Trung bình] Kỹ năng kể chuyện với dữ liệu – The Coffee House (Mức 1: VDCB) | Phân tầng tư duy & Kỹ thuật
+    Issue: Đã gắn CLO5, 40 phút và hai tệp tch_loyalty_retention_2025.csv (540 dòng × 13 cột), tch_store_cluster_benchmarks.csv (30 dòng × 8 cột); tuy nhiên Nhiệm vụ 2 yêu cầu đồng thời cả phân tích mối quan hệ vận hành–giữ chân, phân biệt Tương quan vs Nhân quả, thiết kế biểu đồ Highlight, viết bài Data Storytelling 4 phần và lập bảng tổng hợp động theo Khu vực và Kênh bán hàng trong 40 phút — khá dày cho Mức 1.
+    Proposal: Thu gọn Mức 1 về lập bảng tổng hợp cơ bản, dựng 01 biểu đồ có màu nhấn (Highlight) kèm Action Title và viết khung Data Storytelling 4 phần ngắn gọn; chuyển phần kiểm định Tương quan vs Nhân quả chuyên sâu sang Mức 2–3.
+  [Cao] Kỹ năng kể chuyện với dữ liệu – Phúc Long Coffee & Tea (Mức 1: VDCB) | Tính đầy đủ & Phân tầng tư duy
+    Issue: Đã gắn CLO5, 40 phút và tệp phuclong_tea_launch_hourly.csv (400 dòng × 17 cột); song Nhiệm vụ 2–3 dùng nguyên văn mẫu câu của BT1 (chỉ đổi tên doanh nghiệp sang Phúc Long Coffee & Tea, chưa tạo khác biệt tình huống/nhiệm vụ theo mục 1.3), và đoạn trích thiếu Nhiệm vụ 1 cùng Rubric.
+    Proposal: Thiết kế lại nhiệm vụ gắn với đặc thù dữ liệu theo giờ ra mắt sản phẩm của Phúc Long Coffee & Tea, giản lược độ khó Mức 1 và rà soát đủ Rubric trên tệp gốc.
+  [Trung bình] Kỹ năng kể chuyện với dữ liệu – Katinat Saigon Kafe (Mức 1: VDCB) | Phân tầng tư duy & Rubric
+    Issue: Đã gắn CLO5, 40 phút và tệp katinat_delivery_app_retention.csv (380 dòng × 17 cột); tuy nhiên Nhiệm vụ 2–3 lặp lại nguyên mẫu của BT1–BT2, còn Rubric Tiêu chí 1–3 dùng chung nguyên văn với Mức 2–5 (Tiêu chí 2 vẫn yêu cầu khóa $ và bọc IFERROR dù là Mức 1).
+    Proposal: Điều chỉnh nhiệm vụ gắn với đặc thù giữ chân khách hàng trên ứng dụng giao hàng của Katinat Saigon Kafe và hạ yêu cầu Tiêu chí 2–3 khớp với Mức 1.
+  [Thấp] Kỹ năng kể chuyện với dữ liệu – The Coffee House (Mức 2: VDNC) | Tính đầy đủ & Phân tầng tư duy
+    Issue: Đã gắn CLO5, 45 phút, hai tệp tch_loyalty_retention_2025.csv (540 dòng × 13 cột), tch_store_cluster_benchmarks.csv (30 dòng × 8 cột) và đủ 3 nhiệm vụ (khóa $, IFERROR, 02 khoảng cách hiệu suất, 02 giải pháp có chỉ tiêu đo lường); đoạn trích chưa hiển thị mục Rubric để đối chiếu.
+    Proposal: Kiểm tra mục Rubric trên tệp gốc bảo đảm Tiêu chí 1 nhắc đủ bảng chuẩn tch_store_cluster_benchmarks.csv và Tiêu chí 3 chấm riêng 02 khoảng cách hiệu suất.
+  [Trung bình] Kỹ năng kể chuyện với dữ liệu – Phúc Long Coffee & Tea (Mức 2: VDNC) | Tính đầy đủ & Rubric
+    Issue: Đã gắn CLO5, 45 phút, tệp phuclong_tea_launch_hourly.csv (400 dòng × 17 cột) và Rubric Tiêu chí 1–3; song đoạn trích thiếu mục Nhiệm vụ thực hành và Tiêu chí 3 chưa nêu rõ chỉ báo chấm 02 khoảng cách hiệu suất cùng 02 giải pháp có chỉ tiêu đo lường.
+    Proposal: Rà soát tệp gốc xác nhận đủ 3 nhiệm vụ mức VDNC gắn với dữ liệu theo giờ của Phúc Long và cụ thể hóa Tiêu chí 3 theo đầu ra 02 khoảng cách hiệu suất.
+  [Trung bình] Kỹ năng kể chuyện với dữ liệu – Katinat Saigon Kafe (Mức 2: VDNC) | Phân tầng tư duy & Rubric
+    Issue: Đã gắn CLO5, 45 phút và tệp katinat_delivery_app_retention.csv (380 dòng × 17 cột); tuy nhiên Rubric Tiêu chí 1–3 trùng khớp nguyên văn với Mức 1, 3, 4 và 5 của Katinat Saigon Kafe, và đoạn trích thiếu mục Nhiệm vụ thực hành.
+    Proposal: Viết lại chỉ báo đánh giá Tiêu chí 3 gắn với 02 khoảng cách hiệu suất lớn nhất trên kênh ứng dụng giao hàng và 02 giải pháp điều chỉnh có chỉ tiêu đo lường.
+  [Thấp] Kỹ năng kể chuyện với dữ liệu – The Coffee House (Mức 3: PT) | Tính liên kết Nhiệm vụ – Rubric
+    Issue: Cấu trúc 4 nhiệm vụ rõ ràng (3 tab 01_Raw_Data, 02_Processing, 03_Diagnostic_Summary, đối chiếu tch_store_cluster_benchmarks.csv, phân tích 3 chiều Thời gian × Khu vực × Kênh/Sản phẩm, tránh bẫy trung bình cộng, đề xuất 02 phương án can thiệp kèm chi phí cơ hội trong 50 phút); đoạn trích chưa hiển thị Rubric.
+    Proposal: Kiểm tra tệp gốc bảo đảm Rubric Tiêu chí 3 chấm trực tiếp phần phân biệt Tương quan vs Nhân quả, tránh bẫy trung bình cộng và so sánh chi phí cơ hội của 02 phương án.
+  [Cao] Kỹ năng kể chuyện với dữ liệu – Phúc Long Coffee & Tea (Mức 3: PT) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đoạn trích chỉ có thông tin chung (CLO5, 50 phút) và tệp phuclong_tea_launch_hourly.csv (400 dòng × 17 cột), chưa hiển thị Tình huống, 4 nhiệm vụ chẩn đoán và Rubric.
+    Proposal: Rà soát tệp gốc xác nhận đủ 4 nhiệm vụ mức Phân tích (dùng bằng chứng dữ liệu xác định nguyên nhân và đánh giá phương án theo mục 1.3) cùng Rubric thang 10.0 điểm.
+  [Trung bình] Kỹ năng kể chuyện với dữ liệu – Katinat Saigon Kafe (Mức 3: PT) | Phân tầng tư duy & Rubric
+    Issue: Đã gắn CLO5, 50 phút và tệp katinat_delivery_app_retention.csv (380 dòng × 17 cột); song thiếu mục Nhiệm vụ trong trích xuất và Rubric Tiêu chí 1–3 lặp lại nguyên mẫu chung với Mức 1–2, chưa có chỉ báo chấm nguyên nhân gốc rễ hay chi phí cơ hội.
+    Proposal: Bổ sung từ khóa chấm điểm về phân biệt Tương quan vs Nhân quả, tránh bẫy trung bình cộng và chi phí cơ hội của 02 phương án can thiệp vào Tiêu chí 3.
+  [Thấp] Kỹ năng kể chuyện với dữ liệu – The Coffee House (Mức 4: ST) | Tính liên kết Nhiệm vụ – Rubric
+    Issue: 4 nhiệm vụ bám sát mức Sáng tạo và CLO5 (đối chiếu tch_store_cluster_benchmarks.csv, mô phỏng cải thiện điểm nghẽn thêm 15% quý tới trên khung tính toán phụ, khuyến nghị theo cấu trúc Bối cảnh – Phát hiện – Insight – Đề xuất dưới ràng buộc không tăng tổng ngân sách vận hành kèm KPI 30 ngày trong 55 phút); đoạn trích thiếu Rubric.
+    Proposal: Kiểm tra tệp gốc bảo đảm Rubric có tiêu chí chấm riêng cho bảng tch_store_cluster_benchmarks.csv, khung mô phỏng +15%, ràng buộc ngân sách và bộ KPI 30 ngày.
+  [Cao] Kỹ năng kể chuyện với dữ liệu – Phúc Long Coffee & Tea (Mức 4: ST) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đoạn trích chỉ hiển thị thông tin chung (CLO5, 55 phút) và tệp phuclong_tea_launch_hourly.csv (400 dòng × 17 cột), thiếu Tình huống, 4 nhiệm vụ mô phỏng và Rubric.
+    Proposal: Rà soát tệp gốc bảo đảm đủ kịch bản mở có ràng buộc thực tế và đề xuất giải pháp mới theo mục 1.3 cùng Rubric khớp tên tệp Phúc Long.
+  [Trung bình] Kỹ năng kể chuyện với dữ liệu – Katinat Saigon Kafe (Mức 4: ST) | Tính liên kết Nhiệm vụ – Rubric
+    Issue: Đã gắn CLO5, 55 phút và tệp katinat_delivery_app_retention.csv (380 dòng × 17 cột); tuy nhiên Rubric Tiêu chí 1–3 giống hệt Mức 1–3, chưa phản ánh yêu cầu mô phỏng kịch bản +15% và ràng buộc ngân sách của Mức 4.
+    Proposal: Cập nhật Tiêu chí 2–3 để chấm riêng khung tính toán phụ mô phỏng +15%, cấu trúc Data Storytelling 4 phần dưới ràng buộc ngân sách và bộ KPI 30 ngày.
+  [Trung bình] Kỹ năng kể chuyện với dữ liệu – The Coffee House (Mức 5: TK) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO5, 60 phút (đúng ngưỡng trần thời lượng) và hai tệp tch_loyalty_retention_2025.csv (540 dòng × 13 cột), tch_store_cluster_benchmarks.csv (30 dòng × 8 cột), nhưng đoạn trích thiếu Tình huống, 4 nhiệm vụ thiết kế và Rubric.
+    Proposal: Rà soát tệp gốc bảo đảm đủ sản phẩm đầu ra cụ thể có cấu trúc, tiêu chí và khả năng ứng dụng (khung báo cáo điều hành, quy tắc kiểm soát Tương quan vs Nhân quả, SOP) theo mục 1.3 cùng Rubric.
+  [Trung bình] Kỹ năng kể chuyện với dữ liệu – Phúc Long Coffee & Tea (Mức 5: TK) | Phân tầng tư duy & Rubric
+    Issue: Đã gắn CLO5, 60 phút, tệp phuclong_tea_launch_hourly.csv (400 dòng × 17 cột) và Rubric Tiêu chí 1–3; song đoạn trích thiếu mục Nhiệm vụ thiết kế và Tiêu chí 1–3 trùng khớp nguyên văn với Mức 2 của Phúc Long, chưa đo cấp độ Thiết kế.
+    Proposal: Bổ sung chỉ báo chấm khung báo cáo điều hành chuẩn hóa, Ma trận Ưu tiên 4 ô và SOP kể chuyện dữ liệu cho Phúc Long Coffee & Tea vào Tiêu chí 2–3.
+  [Trung bình] Kỹ năng kể chuyện với dữ liệu – Katinat Saigon Kafe (Mức 5: TK) | Phân tầng tư duy & Rubric
+    Issue: Đã gắn CLO5, 60 phút và tệp katinat_delivery_app_retention.csv (380 dòng × 17 cột); tuy nhiên Rubric Tiêu chí 1–3 lặp lại nguyên văn Mức 1–4, chưa có tiêu chí đánh giá sản phẩm đầu ra cấp độ Thiết kế.
+    Proposal: Điều chỉnh Tiêu chí 2–3 để đánh giá cấu trúc khung báo cáo điều hành, cơ chế kiểm soát chất lượng dữ liệu/ngụy biện nhân quả và SOP áp dụng cho Katinat Saigon Kafe.
+
+=== Session 13 (15 items) ===
+  [Trung bình] Thực hành giải quyết bài toán kinh doanh – CellphoneS (Mức 1: VDCB) | Ngôn ngữ tiêu đề & Tính đầy đủ
+    Issue: Tiêu đề lặp cụm từ "Thực hành thực hành giải quyết bài toán kinh doanh"; đã gắn CLO1 - CLO5, 40 phút, cá nhân và hai tệp cellphones_omnichannel_raw_2025.csv (624 dòng × 12 cột), cellphones_warranty_margin_policy.csv (30 dòng × 8 cột) kèm DATA_DICTIONARY.md; đoạn trích chưa hiển thị mục Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Sửa tiêu đề thành "Thực hành giải quyết bài toán kinh doanh tại CellphoneS" và rà soát tệp gốc để bảo đảm đủ 3 nhiệm vụ Mức 1 (tập trung làm sạch và tổng hợp nền tảng) cùng Rubric.
+  [Cao] Thực hành giải quyết bài toán kinh doanh – Hoàng Hà Mobile (Mức 1: VDCB) | Ngôn ngữ tiêu đề & Tính đầy đủ
+    Issue: Tiêu đề lặp cụm từ "Thực hành thực hành giải quyết bài toán kinh doanh"; đã gắn CLO1 - CLO5, 40 phút, cá nhân và tệp hoanghamobile_tradein_program.csv (400 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích thiếu mục Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Sửa lỗi lặp từ ở tiêu đề và kiểm tra tệp gốc bảo đảm đủ bối cảnh, 3 nhiệm vụ Mức 1 gắn riêng với chương trình thu cũ đổi mới của Hoàng Hà Mobile cùng Rubric.
+  [Cao] Thực hành giải quyết bài toán kinh doanh – Di Động Việt (Mức 1: VDCB) | Ngôn ngữ tiêu đề & Tính đầy đủ
+    Issue: Tiêu đề lặp cụm từ "Thực hành thực hành giải quyết bài toán kinh doanh"; đã gắn CLO1 - CLO5, 40 phút, cá nhân và tệp didongviet_store_location_roi.csv (380 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích thiếu mục Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Sửa lỗi lặp từ ở tiêu đề và rà soát tệp gốc để bảo đảm đủ bối cảnh, 3 nhiệm vụ Mức 1 gắn với hiệu suất ROI theo vị trí cửa hàng Di Động Việt cùng Rubric.
+  [Trung bình] Thực hành giải quyết bài toán kinh doanh – CellphoneS (Mức 2: VDNC) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 45 phút, cá nhân, tiêu đề "Đối soát đa chiều và thực hành giải quyết bài toán kinh doanh tại CellphoneS" và hai tệp cellphones_omnichannel_raw_2025.csv (624 dòng × 12 cột), cellphones_warranty_margin_policy.csv (30 dòng × 8 cột); đoạn trích chưa hiển thị mục Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Đối chiếu tệp gốc bảo đảm đủ 3 nhiệm vụ mức VDNC (đối soát bảng giao dịch với chính sách biên lợi nhuận bảo hành, khóa $, IFERROR, 02 khoảng cách hiệu suất) và Rubric khớp tên cả hai tệp CSV.
+  [Cao] Thực hành giải quyết bài toán kinh doanh – Hoàng Hà Mobile (Mức 2: VDNC) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 45 phút, cá nhân và tệp hoanghamobile_tradein_program.csv (400 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích thiếu mục Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Kiểm tra tệp gốc xác nhận đủ bối cảnh, 3 nhiệm vụ VDNC riêng biệt cho dữ liệu thu cũ đổi mới của Hoàng Hà Mobile và Rubric thang 10.0 điểm.
+  [Cao] Thực hành giải quyết bài toán kinh doanh – Di Động Việt (Mức 2: VDNC) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 45 phút, cá nhân và tệp didongviet_store_location_roi.csv (380 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích thiếu mục Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Rà soát tệp gốc bảo đảm đủ bối cảnh, 3 nhiệm vụ VDNC gắn với ROI vị trí cửa hàng Di Động Việt (tránh chỉ thay tên doanh nghiệp so với BT1–BT2) và Rubric tương ứng.
+  [Trung bình] Thực hành giải quyết bài toán kinh doanh – CellphoneS (Mức 3: PT) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 50 phút, cá nhân và hai tệp cellphones_omnichannel_raw_2025.csv (624 dòng × 12 cột), cellphones_warranty_margin_policy.csv (30 dòng × 8 cột); đoạn trích chưa hiển thị mục Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Đối chiếu tệp gốc xác nhận đủ 4 nhiệm vụ chẩn đoán nguyên nhân gốc rễ suy giảm biên lợi nhuận đa kênh, so sánh phương án can thiệp và Rubric chấm riêng cho Mức 3.
+  [Cao] Thực hành giải quyết bài toán kinh doanh – Hoàng Hà Mobile (Mức 3: PT) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 50 phút, cá nhân và tệp hoanghamobile_tradein_program.csv (400 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích thiếu mục Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Rà soát tệp gốc bảo đảm đủ 4 nhiệm vụ phân tích nguyên nhân gốc rễ và chi phí cơ hội trên dữ liệu thu cũ đổi mới của Hoàng Hà Mobile cùng Rubric thang 10.0 điểm.
+  [Cao] Thực hành giải quyết bài toán kinh doanh – Di Động Việt (Mức 3: PT) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 50 phút, cá nhân và tệp didongviet_store_location_roi.csv (380 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích thiếu mục Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Kiểm tra tệp gốc xác nhận đủ 4 nhiệm vụ chẩn đoán điểm dị biệt ROI theo mặt bằng cửa hàng Di Động Việt và Rubric tương ứng.
+  [Trung bình] Thực hành giải quyết bài toán kinh doanh – CellphoneS (Mức 4: ST) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 55 phút, cá nhân, tiêu đề "Tối ưu hóa quyết định kinh doanh từ thực hành giải quyết bài toán kinh doanh tại CellphoneS" và hai tệp cellphones_omnichannel_raw_2025.csv (624 dòng × 12 cột), cellphones_warranty_margin_policy.csv (30 dòng × 8 cột); đoạn trích thiếu mục Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Rà soát tệp gốc bảo đảm đủ kịch bản mô phỏng cải thiện biên lợi nhuận dưới ràng buộc ngân sách, bộ KPI 30 ngày và Rubric chấm đủ cả hai tệp đầu vào.
+  [Cao] Thực hành giải quyết bài toán kinh doanh – Hoàng Hà Mobile (Mức 4: ST) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 55 phút, cá nhân và tệp hoanghamobile_tradein_program.csv (400 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích thiếu mục Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Kiểm tra tệp gốc xác nhận đủ 4 nhiệm vụ mô phỏng kịch bản và ràng buộc thực tế gắn với chương trình thu cũ đổi mới của Hoàng Hà Mobile cùng Rubric.
+  [Cao] Thực hành giải quyết bài toán kinh doanh – Di Động Việt (Mức 4: ST) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 55 phút, cá nhân và tệp didongviet_store_location_roi.csv (380 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích thiếu mục Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Rà soát tệp gốc bảo đảm đủ 4 nhiệm vụ sáng tạo/mô phỏng tối ưu ROI vị trí cửa hàng Di Động Việt và Rubric chấm riêng cho cấp độ Mức 4.
+  [Trung bình] Thực hành giải quyết bài toán kinh doanh – CellphoneS (Mức 5: TK) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 60 phút (đúng ngưỡng trần thời lượng), cá nhân và hai tệp cellphones_omnichannel_raw_2025.csv (624 dòng × 12 cột), cellphones_warranty_margin_policy.csv (30 dòng × 8 cột); đoạn trích chưa hiển thị mục Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Đối chiếu tệp gốc bảo đảm đủ 4 nhiệm vụ thiết kế khung báo cáo điều hành End-to-End 4 bước, Ma trận Ưu tiên 4 ô, SOP quản trị dữ liệu và Rubric khớp Mức 5.
+  [Cao] Thực hành giải quyết bài toán kinh doanh – Hoàng Hà Mobile (Mức 5: TK) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 60 phút, cá nhân và tệp hoanghamobile_tradein_program.csv (400 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích thiếu mục Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Kiểm tra tệp gốc xác nhận đủ 4 nhiệm vụ thiết kế khung báo cáo điều hành và SOP cho chương trình thu cũ đổi mới Hoàng Hà Mobile cùng Rubric thang 10.0 điểm.
+  [Cao] Thực hành giải quyết bài toán kinh doanh – Di Động Việt (Mức 5: TK) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 60 phút, cá nhân và tệp didongviet_store_location_roi.csv (380 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích thiếu mục Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Rà soát tệp gốc bảo đảm đủ 4 nhiệm vụ cấp độ Thiết kế gắn với quản trị ROI mặt bằng cửa hàng Di Động Việt và Rubric tách bạch khỏi Mức 1–4.
+
+=== Session 14 (15 items) ===
+  [Trung bình] Thuyết trình – PNJ (Vàng bạc Đá quý Phú Nhuận) (Mức 1: VDCB) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 40 phút, cá nhân, vai trò Thực tập sinh Phân tích Dữ liệu (Data Analyst Intern) và hai tệp pnj_final_capstone_raw_2025.csv (750 dòng × 12 cột), pnj_collection_store_master.csv (30 dòng × 8 cột) kèm DATA_DICTIONARY.md; đoạn trích chưa hiển thị mục Bối cảnh, Nhiệm vụ thực hành và Rubric.
+    Proposal: Rà soát tệp gốc để bảo đảm đủ mục Bối cảnh, 3 nhiệm vụ Mức 1 (chuẩn hóa thao tác nhập liệu và tổng hợp chỉ số mô tả cơ bản) cùng Rubric khớp cả hai tệp CSV.
+  [Cao] Thuyết trình – Tập đoàn Vàng bạc Đá quý DOJI (Mức 1: VDCB) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 40 phút, cá nhân và tệp doji_gold_gift_portfolio_2025.csv (400 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích thiếu mục Bối cảnh, Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Kiểm tra tệp gốc bảo đảm đủ Bối cảnh, Tình huống, 3 nhiệm vụ Mức 1 gắn riêng với danh mục quà tặng vàng của Tập đoàn Vàng bạc Đá quý DOJI cùng Rubric thang 10.0 điểm.
+  [Cao] Thuyết trình – Bảo Tín Minh Châu (Mức 1: VDCB) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 40 phút, cá nhân và tệp baotinminhchau_generational_sales.csv (380 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích thiếu mục Bối cảnh, Tình huống, Nhiệm vụ thực hành và Rubric.
+    Proposal: Rà soát tệp gốc xác nhận đủ Bối cảnh, Tình huống, 3 nhiệm vụ Mức 1 gắn với doanh số theo thế hệ khách hàng tại Bảo Tín Minh Châu cùng Rubric tương ứng.
+  [Trung bình] Thuyết trình – PNJ (Vàng bạc Đá quý Phú Nhuận) (Mức 2: VDNC) | Phân tầng tư duy & Kỹ thuật
+    Issue: Đã gắn CLO1 - CLO5, 45 phút, cá nhân, đủ 3 nhiệm vụ rõ trên pnj_final_capstone_raw_2025.csv (750 dòng × 12 cột) và pnj_collection_store_master.csv (30 dòng × 8 cột) (khóa $, IFERROR, 02 khoảng cách hiệu suất, 02 giải pháp có chỉ tiêu đo lường); tuy nhiên Nhiệm vụ 2 yêu cầu đồng thời kiểm toán/làm sạch cả năm, dựng 4 bảng Pivot Table chiến lược, thiết kế Executive Dashboard 1 màn hình và đóng gói kịch bản thuyết trình năm 2026 trong 45 phút — khá dày cho Mức 2, đồng thời đoạn trích thiếu Rubric.
+    Proposal: Thu gọn khối lượng Mức 2 về 2 bảng Pivot Table đối soát chính kèm khóa $/IFERROR và khung ý chính thuyết trình, dành trọn bộ 4 Pivot Table và Executive Dashboard cho Mức 4–5; kiểm tra Rubric trên tệp gốc.
+  [Cao] Thuyết trình – Tập đoàn Vàng bạc Đá quý DOJI (Mức 2: VDNC) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 45 phút, cá nhân và tệp doji_gold_gift_portfolio_2025.csv (400 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích chưa hiển thị mục Bối cảnh, Tình huống, 3 nhiệm vụ thực hành và Rubric.
+    Proposal: Đối chiếu tệp gốc bảo đảm đủ 3 nhiệm vụ VDNC riêng biệt (khóa $, IFERROR, 02 khoảng cách hiệu suất) gắn với danh mục quà tặng vàng của DOJI và Rubric thang 10.0 điểm.
+  [Cao] Thuyết trình – Bảo Tín Minh Châu (Mức 2: VDNC) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 45 phút, cá nhân và tệp baotinminhchau_generational_sales.csv (380 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích thiếu mục Bối cảnh, Tình huống, 3 nhiệm vụ thực hành và Rubric.
+    Proposal: Rà soát tệp gốc xác nhận đủ 3 nhiệm vụ VDNC gắn với hành vi mua theo thế hệ tại Bảo Tín Minh Châu (tránh chỉ đổi tên doanh nghiệp so với BT1–BT2) cùng Rubric.
+  [Trung bình] Thuyết trình – PNJ (Vàng bạc Đá quý Phú Nhuận) (Mức 3: PT) | Tính liên kết Nhiệm vụ – Rubric
+    Issue: Cấu trúc Bối cảnh, Tình huống và 4 nhiệm vụ rõ ràng (3 tab 01_Raw_Data, 02_Processing, 03_Diagnostic_Summary, đối chiếu pnj_collection_store_master.csv, phân tích 3 chiều Thời gian × Khu vực × Kênh/Sản phẩm, tránh bẫy trung bình cộng, đề xuất 02 phương án can thiệp kèm chi phí cơ hội trong 50 phút); lưu ý Nhiệm vụ 1 dẫn chiếu "Control Totals ở Mục 4" nhưng Mục 4 trong đoạn trích chưa hiển thị bảng Control Totals và thiếu Rubric.
+    Proposal: Bổ sung hoặc kiểm tra bảng Control Totals ngay trong Mục 4 để khớp tham chiếu của Nhiệm vụ 1, đồng thời xác nhận Rubric Tiêu chí 3 chấm riêng phần chi phí cơ hội.
+  [Cao] Thuyết trình – Tập đoàn Vàng bạc Đá quý DOJI (Mức 3: PT) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 50 phút, cá nhân và tệp doji_gold_gift_portfolio_2025.csv (400 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích chưa hiển thị mục Bối cảnh, Tình huống, 4 nhiệm vụ chẩn đoán và Rubric.
+    Proposal: Rà soát tệp gốc xác nhận đủ 4 nhiệm vụ chẩn đoán nguyên nhân gốc rễ và chi phí cơ hội cho danh mục quà tặng vàng của DOJI cùng Rubric thang 10.0 điểm.
+  [Cao] Thuyết trình – Bảo Tín Minh Châu (Mức 3: PT) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 50 phút, cá nhân, Bối cảnh Quý 3/2025 và tệp baotinminhchau_generational_sales.csv (380 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích thiếu mục Tình huống, 4 nhiệm vụ chẩn đoán và Rubric.
+    Proposal: Kiểm tra tệp gốc bảo đảm đủ mục Tình huống, 4 nhiệm vụ phân tích nguyên nhân gốc rễ theo nhóm thế hệ khách hàng tại Bảo Tín Minh Châu cùng Rubric tương ứng.
+  [Thấp] Thuyết trình – PNJ (Vàng bạc Đá quý Phú Nhuận) (Mức 4: ST) | Tính liên kết Nhiệm vụ – Rubric
+    Issue: 4 nhiệm vụ bám sát mức Sáng tạo (đối chiếu pnj_final_capstone_raw_2025.csv và pnj_collection_store_master.csv, mô phỏng cải thiện điểm nghẽn lớn nhất thêm 15% trong quý tới trên khung tính toán phụ, khuyến nghị theo cấu trúc Bối cảnh – Phát hiện – Insight – Đề xuất dưới ràng buộc không tăng tổng ngân sách vận hành kèm bộ KPI 30 ngày trong 55 phút); đoạn trích chưa hiển thị Rubric để đối chiếu.
+    Proposal: Kiểm tra Rubric trên tệp gốc bảo đảm có tiêu chí chấm riêng cho bảng pnj_collection_store_master.csv, khung mô phỏng +15%, ràng buộc ngân sách và bộ KPI 30 ngày.
+  [Cao] Thuyết trình – Tập đoàn Vàng bạc Đá quý DOJI (Mức 4: ST) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 55 phút, cá nhân và tệp doji_gold_gift_portfolio_2025.csv (400 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích thiếu mục Bối cảnh, Tình huống, 4 nhiệm vụ mô phỏng và Rubric.
+    Proposal: Rà soát tệp gốc xác nhận đủ kịch bản mô phỏng +15%, ràng buộc ngân sách và bộ KPI 30 ngày gắn với danh mục quà tặng vàng DOJI cùng Rubric thang 10.0 điểm.
+  [Cao] Thuyết trình – Bảo Tín Minh Châu (Mức 4: ST) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 55 phút, cá nhân và tệp baotinminhchau_generational_sales.csv (380 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích thiếu mục Bối cảnh, Tình huống, 4 nhiệm vụ mô phỏng và Rubric.
+    Proposal: Kiểm tra tệp gốc bảo đảm đủ 4 nhiệm vụ sáng tạo/mô phỏng kịch bản và ràng buộc thực tế cho Bảo Tín Minh Châu cùng Rubric chấm riêng cấp độ Mức 4.
+  [Trung bình] Thuyết trình – PNJ (Vàng bạc Đá quý Phú Nhuận) (Mức 5: TK) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 60 phút (đúng ngưỡng trần thời lượng), cá nhân và hai tệp pnj_final_capstone_raw_2025.csv (750 dòng × 12 cột), pnj_collection_store_master.csv (30 dòng × 8 cột) kèm DATA_DICTIONARY.md; đoạn trích chưa hiển thị mục Bối cảnh, Tình huống, 4 nhiệm vụ thiết kế và Rubric.
+    Proposal: Đối chiếu tệp gốc bảo đảm đủ 4 nhiệm vụ thiết kế khung báo cáo điều hành, Ma trận Ưu tiên 4 ô, SOP quản trị dữ liệu và kịch bản thuyết trình bảo vệ chiến lược năm 2026 cùng Rubric.
+  [Cao] Thuyết trình – Tập đoàn Vàng bạc Đá quý DOJI (Mức 5: TK) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 60 phút, cá nhân và tệp doji_gold_gift_portfolio_2025.csv (400 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích thiếu mục Bối cảnh, Tình huống, 4 nhiệm vụ thiết kế và Rubric.
+    Proposal: Rà soát tệp gốc xác nhận đủ 4 nhiệm vụ cấp độ Thiết kế và SOP quản trị dữ liệu cho Tập đoàn Vàng bạc Đá quý DOJI cùng Rubric thang 10.0 điểm.
+  [Cao] Thuyết trình – Bảo Tín Minh Châu (Mức 5: TK) | Tính đầy đủ dữ liệu học liệu
+    Issue: Đã gắn CLO1 - CLO5, 60 phút, cá nhân và tệp baotinminhchau_generational_sales.csv (380 dòng × 17 cột) kèm DATA_DICTIONARY.md; đoạn trích thiếu mục Bối cảnh, Tình huống, 4 nhiệm vụ thiết kế và Rubric.
+    Proposal: Kiểm tra tệp gốc bảo đảm đủ 4 nhiệm vụ cấp độ Thiết kế gắn với dữ liệu bán hàng theo thế hệ tại Bảo Tín Minh Châu và Rubric tách bạch khỏi Mức 1–4.

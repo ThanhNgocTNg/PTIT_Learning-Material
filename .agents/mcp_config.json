@@ -1,0 +1,26 @@
+"""
+core/renderers/mindmap_exporter.py
+Structure parser, structural validator, and XMind Workbook exporter for Session-Level Mindmaps.
+Pure stdlib (zipfile + xml.sax.saxutils) — no external markdown/xmind dependency required.
+"""
+
+import re
+import zipfile
+from pathlib import Path
+from typing import Dict, Any, List
+from xml.sax.saxutils import escape
+
+
+def parse_markmap_tree(markdown_text: str) -> Dict[str, Any]:
+    """
+    Parses a Markmap markdown tree (# / ## / ### headings + '-' bullets, with '```' code fences
+    treated as opaque text appended to the enclosing node) into a nested dict:
+    {"title": str, "level": int, "children": [...]}. The returned dict is a synthetic level-0
+    wrapper whose children are the actual heading nodes (normally exactly one level-1 root).
+    """
+    if not markdown_text:
+        return {"title": "", "level": 0, "children": []}
+
+    lines = markdown_text.splitlines()
+    root: Dict[str, Any] = {"title": "", "level": 0, "children": []}
+    heading_stac

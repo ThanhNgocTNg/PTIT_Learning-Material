@@ -1,0 +1,121 @@
+﻿STT,Session,Lesson,Nội dung,Giao diện,Quiz lesson,Quiz đầu giờ,Quiz cuối giờ,BTVN,BTTH,Ghi chú,,,,,,,,,,,,,,
+1,1,1,"1. Đánh giá hiện trạng:
+- Mục (2) việc đề cập đến việc phân biệt Tư duy phân tích và tư duy sáng tạo là 2 phạm trù khác nhau. Cơ bản đã nhận diện được, không liên quan đến nội dung. Chỉ nên giữ ví dụ.
+- Việc dùng các từ ngữ ""Mùi hôi, phân tích dữ liệu cực kỳ lạnh lùng"" chưa phù hợp.
+- Việc nhắc tới nội dung tóm tắt ""Triệu chứng thay vì nguyên căn"" khá mơ hồ khi chưa định nghĩa về các khái niệm này
+Bài đọc yêu cầu ""không dựa trên lời đồn đoán"" nhưng lại lấy ví dụ Xanh SM ""thu thập phàn nàn trên mạng xã hội"". 
+Mục 02 (Quy trình ứng dụng) mới chỉ dừng ở khẩu hiệu ""1. Thu thập"", chưa có chỉ dẫn về việc đánh giá nguồn dữ liệu có đáng tin cậy hay có tính đại diện không (yêu cầu cốt lõi của CLO2).
+2. Đề xuất điều chỉnh
+- Sử dụng từ ngữ phù hợp mang tính sư phạm 
+- Nên bổ sung thêm khái niệm và phân biệt: Triệu chứng, Vấn đề, Nguyên nhân trước khi đi đến lưu ý Mục (3) Triệu chứng thay vì nguyên căn
+- Cụ thể hóa cách thức thu thập dữ liệu để sinh viên học được phương pháp: Xanh SM dùng công cụ gì","1. Đánh giá hiện trạng:
+- Giao diện tên Session để là Nội dung chuyên sâu, không hợp lí
+Đoạn viết về Xanh SM dùng nhiều từ ngữ mang cảm tính và màu sắc tiếp thị (""cực kỳ lạnh lùng"", ""chiếm lĩnh thần tốc"", ""hiện tượng bùng nổ""). -> Đi ngược lại chính thông điệp ""loại bỏ cảm tính"" của bài học
+
+2. Đề xuất điều chỉnh:
+- Nên để tên Session là tên của Session trong PM môn học, từng giao diện là tên của Lesson chứ không để là tổng quan tư duy phân tích
+",Chưa có,Chưa có,Chưa có,Chưa có,Chưa có,Cả 2 lesson của ss1 trong học liệu đều không khớp nội dung với PM đã chốt. ,,,,,,,,,,,,,,
+,,2,"1. Đánh giá hiện trạng: 
+- Mục tiêu chính là nhận diện vấn đề (problem statement) và công cụ 5W1H, nên việc đưa vào khái niệm về ""The Gap"" là chưa hợp lí
+- Trong bảng 5W1H và câu phát biểu vấn đề mẫu, đã đưa nguyên nhân vào: ""...do sự khó chịu về mùi xe và thái độ phục vụ (Why)"". Về mặt phân tích chuẩn mực, bước đóng khung vấn đề (Problem Definition) chỉ mô tả hiện tượng sai lệch. Việc kết luận ""tại sao xảy ra"" thuộc về bước Phân tích nguyên nhân gốc rễ (Root Cause Analysis - Buổi 2). Nếu đưa sẵn nguyên nhân vào câu tuyên ngôn, người phân tích sẽ bị thiên kiến xác nhận, bỏ qua các nguyên nhân khác (như giá cước, bản đồ, thời gian chờ).
+- Nhấn mạnh ""Định nghĩa vấn đề chuẩn mực phải đo lường được khoảng cách (The Gap) giữa Thực tế và Kỳ vọng"". Tuy nhiên câu mẫu chỉ viết: ""...làm giảm 30% tỷ lệ giữ chân"". Câu này chỉ có số liệu Thực tế suy giảm, thiếu hoàn toàn con số Mục tiêu kỳ vọng.
+- Trong phần lý thuyết 5W1H, ""How"" được giải thích là Mức độ thiệt hại đo lường được, nhưng ở câu kết luận, phần đo lường thiệt hại (giảm 30% tỷ lệ giữ chân) lại bị gán vào đuôi câu và dễ nhầm lẫn với tác động chung.
+2. Đề xuất điều chỉnh
+- Nên đưa nội dung Các thành phần khi nhận diện 1 vấn đề theo problem statement (Context – Actual – Target/Gap – Impact)
+- Chữ Why trong 5W1H ở bước nhận diện vấn đề nên được định nghĩa là ""Why it matters"" (Tại sao vấn đề này quan trọng/cấp bách cần xử lý ngay?), thay vì giải thích nguồn gốc sự cố.
+- Đổi ""How"" thành ""How much / How many"" (Quy mô đo lường khoảng cách) để sinh viên không nhầm ""How"" với ""Phương thức thực hiện"" (How to do - dễ dẫn tới việc lồng giải pháp).","1. Đánh giá hiện trạng:
+- Tên của Lesson đang không khớp với tên trong PM môn học
+- Hình ảnh follow chart 5W1H mô tả ví dụ đang khó nhìn có thể chỉnh dọc để dễ nhìn hơn
+
+2. Đề xuất điều chỉnh:
+- Điều chỉnh tên Lesson đúng theo PM
+- Đảm bảo phần sơ đồ luồng ngang (Flowchart 5W1H) trên màn hình điện thoại tự động co dãn, tránh bị vỡ khung.
+",Chưa có,Chưa có,Chưa có,Chưa có,Chưa có,,,,,,,,,,,,,,,
+2,2,1,"1. Đánh giá hiện trạng: 
+- Ngôn từ sử dụng thiếu chuyên nghiệp, không phù hợp sử dụng trong môi trường sư phạm: ""Bóng ma ám ảnh, Đạo Luật thép, vv
+- Tên bài học là ""Phân rã vấn đề... và xác định mối quan hệ giữa các yếu tố"", nhưng bài viết mới chỉ dạy cách chia nhỏ (MECE) chứ chưa dạy cách xác định mối quan hệ (quan hệ tương quan, quan hệ nhân quả, hay quan hệ phụ thuộc lẫn nhau giữa các nhánh).
+- Ở phần nguyên tắc, trong bài đọc: ""Luôn chẻ nhánh đầu tiên theo hai thái cực đối lập (Nội tại vs. Ngoại cảnh)"". Nhưng ngay đoạn trước đó lại đưa ví dụ: ""chẻ nhánh đầu tiên thành các mảng độc lập (ví dụ: Khách hàng, Vận hành, Vận chuyển)"" – đây là phân loại theo chức năng (Functional), gồm 3 nhánh chứ không phải chia đôi đối lập.
+- PM ghi rõ yêu cầu: ""xây dựng cây vấn đề -> phân nhóm nguyên nhân -> xác định nguyên nhân cần kiểm chứng"". Trong bài đọc, con số 45% và 35% xuất hiện như một sự thật hiển nhiên từ hệ thống CRM, chưa chỉ cho sinh viên biết: Tại sao lại chọn kiểm chứng 2 nhánh này trước? Tiêu chí để chọn nhánh ưu tiên kiểm chứng là gì (dựa vào tần suất, mức độ rủi ro, hay dữ liệu sơ bộ)?
+- Mâu thuẫn giữa ""Nội dung bài viết"" và ""Mục tiêu tóm tắt (Tổng kết)""
+Trong phần nội dung mục 2, bài viết chia 3 cấp: Yếu (Truyền miệng) ->$ Khá (Tương quan) -> Thực chứng (Nhân-quả). Nhưng ở khung Tổng kết 02 (Thang đo độ tin cậy), bài viết lại ghi: Yếu (Đồn đại) -> Trung bình (Khảo sát quy mô nhỏ, ý kiến chuyên gia) -> Thực chứng (Dữ liệu diện rộng).
+2. Đề xuất điều chỉnh
+- Bổ sung cách đọc mối liên hệ giữa các nhánh sau khi phân rã.
+- Bổ sung 1 bước ngắn về Thu thập dữ liệu để kiểm chứng giả thuyết trên từng nhánh cây trước khi chốt tỷ trọng.
+- Bổ sung bộ tiêu chí đánh giá độ cứng của bằng chứng (ví dụ khung CRAAP: Currency - Độ mới, Relevance - Độ liên quan, Authority - Thẩm quyền nguồn, Accuracy - Tính chính xác, Purpose - Mục đích dữ liệu). 
+- Đồng nhất một thang phân loại duy nhất xuyên suốt bài đọc và bảng tổng kết","1. Đánh giá hiện trạng:
+- Flow Chart ở mục (2.) lỗi không hiển thị
+
+2. Đề xuất điều chỉnh:
+- Xem xét lại phần hiển thị ở flowchart",Chưa có,Chưa có,Chưa có,Chưa có,Chưa có,,,,Lỗi sơ đồ ở LS1 - SS2,,,,,,,,,,,
+,,2,"1. Đánh giá hiện trạng: 
+- Bài đọc nhảy thẳng vào 5 Whys mà chưa nhắc lại nhánh nào trên Issue Tree của Lesson 1 đang được chọn để đào sâu.
+- Mục 2 Kỹ thuật 5 Why dùng từ Gioăng hơi technical (Mục Why 2)
+Chuỗi Why 1, 2, 3 vẫn chỉ đang mô tả vòng luẩn quẩn của các triệu chứng bề mặt và hệ quả kéo theo (khách giục -> nhân viên bận -> hàng trễ), chứ chưa chạm đúng bản chất của từng tầng (Quy trình làm việc ở đâu? Khâu Đào tạo ở đâu?). Why 4 và Why 5 nhảy thẳng từ việc hết hàng sang việc thiếu phần mềm.
+Ví dụ chọn điểm xuất phát là ""Khách chửi bới và đòi hủy đơn"". Đây là phản ứng tâm lý của khách hàng chứ không phải là bản chất của sự cố vận hành -> câu Why 1 và Why 2 bị loãng vào việc giải thích thái độ của khách và hộp thư CSKH.
+2. Đề xuất điều chỉnh
+ Bổ sung sự liên kết  từ Lesson 1 sang Lesson 2: PM quy định quy trình: ""Từ một vấn đề lớn => Xây dựng cây vấn đề => Phân nhóm nguyên nhân => Xác định nguyên nhân cần kiểm chứng => Truy tìm nguyên nhân gốc"". Ở Lesson 1, sinh viên đã có Cây vấn đề với nhánh lớn nhất là Kho quá tải không đóng kịp (45%) 
+- Lấy ví dụ thực tế khớp với khung 5 tầng đã nêu ở phần lý thuyết
+Điểm xuất phát của 5-Whys phải là một sai lệch vận hành đo lường được (ví dụ: Tỷ lệ đơn hàng trễ hạn đóng gói vượt ngưỡng 4 ngày chiếm 40%). Khi xuất phát từ sự cố vận hành, chuỗi truy vết sẽ tập trung thẳng vào quy trình nội bộ, tránh sa đà vào các phản ứng ngoại cảnh.","1. Đánh giá hiện trạng:
+
+Vẫn các vấn đề về ngôn ngữ trình bày như trong các bài trước, ngôn ngữ thiếu chuyên nghiệp, không phù hợp môi trường sư phạm
+2. Đề xuất điều chỉnh:
+
+",Chưa có,Chưa có,Chưa có,Chưa có,Chưa có,,,,,,,,,,,,,,,
+3,3,1,"1. Đánh giá hiện trạng: 
+- Không gắn với PM. Chưa có định nghĩa riêng cho Thông tin và Kết luận/Suy luận (Inference). Bài đọc gộp lại và chỉ tập trung vào 3 yếu tố: Dữ kiện - Ý kiến - Giả định.
+- Lấy ví dụ Giả định là ""Chắc chắn học sinh nào cũng cần không gian đẹp để làm bài tập"". Đây thực chất là một Ý kiến khái quát hóa vội vã hoặc một Phán đoán chủ quan. Giả định trong tư duy phân tích thường là tiền đề ẩn (hidden premise) nằm ngầm bên dưới một lập luận mà người nói không nhận ra.
+- Khái niệm A/B Testing bị dùng sai bản chất
+2. Đề xuất điều chỉnh
+- Bổ sung khái niệm Suy luận / Kết luận","1. Đánh giá hiện trạng:
+- Bảng sơ đồ đối chiếu trực quan đang chưa chuẩn, vì click vô nội dung phần đầu cũng giống như trong ô, dẫn tới lỗi hiển thị bị cắt chữ
+- Flow chart click vào không hiển thị là nổi bật
+
+2. Đề xuất điều chỉnh:
+- Bảng điều khiển trực quan nên chỉ để đề mục thôi, click vào ra nội dung sẽ hợp lí hơn
+- Kiểm tra lỗi hiện thị của flow chart",Chưa có,Chưa có,Chưa có,Chưa có,Chưa có,,,,,,,,,,,,,,,
+,,2,"1. Đánh giá hiện trạng: 
+- Ma trận bằng chứng chỉ đang liệt kê chưa thể hiện đúng bản chất là ma trận (Mục 2)
+- PM yêu cầu công cụ Argument Map, nhưng bài viết chỉ mô tả ẩn dụ: ""công cụ phân tích trực quan dạng cây... nhận ra chân bàn bị mọt rỗng khiến mặt bàn sụp đổ"".
+-Chia 3 cấp độ: Bằng chứng truyền miệng -> Dữ liệu tương quan -> Bằng chứng Nhân-Quả. Tuy nhiên, bài viết chưa chỉ ra ""Giới hạn của thông tin"" theo đúng yêu cầu của CLO2.
+
+2. Đề xuất điều chỉnh
+- Ma trận nên được biểu diễn thành bảng (Dữ kiện, loại thông tin, độ tin cậy, mức độ tác động, quyết định)
+- Bổ sung thêm Argument Map (Công thức lập luận Claim – Evidence – Reasoning (CER))","1. Đánh giá hiện trạng:
+
+
+2. Đề xuất điều chỉnh:
+
+",Chưa có,Chưa có,Chưa có,Chưa có,Chưa có,,,,,,,,,,,,,,,
+4,4,1,"1. Đánh giá hiện trạng: 
+- PM yêu cầu công cụ Problem-Solving Canvas, nhưng chưa thấy xuất hiện trong bài đọc
+- Tiêu đề lesson là Tổng hợp kết quả phân tích và xây dựng phương án, nhưng nội dung chỉ tập trung nói về công cụ Flowchart (Lưu đồ quy trình). Kỹ thuật Tổng hợp (Synthesis) — tức gom các phát hiện từ Cây vấn đề, 5-Whys, Ma trận dữ liệu ở các buổi trước thành 2–3 phương án giải quyết cụ thể — hoàn toàn bị bỏ trống.
+- Bài đọc mô tả Flowchart bằng các nút Có/Không (Yes/No) để rẽ nhánh: ""Tiền mặt đủ duy trì 2 tháng? Có/Không -> Không thì trả mặt bằng"". Đây thực chất là bản chất của Cây quyết định hoặc sơ đồ luồng điều kiện, chứ không phải là lưu đồ quy trình hành động chuẩn (Workflow/Action Flowchart) để triển khai phương án.
+Case study đẩy doanh nghiệp vào thế ép buộc duy nhất: ""Chỉ còn tiền 2 tháng nên buộc phải trả mặt bằng và livestream"". Việc chỉ đưa ra một con đường duy nhất triệt tiêu hoàn toàn bản chất của phân tích là thiết kế và so sánh nhiều phương án khác nhau
+
+2. Đề xuất điều chỉnh
+- Nên đưa vào một bảng Canvas 1 trang tóm lược toàn bộ hành trình phân tích từ các buổi trước gom lại trước khi vẽ Flowchart
+- Cần bổ sung phương pháp đúc kết dữ liệu trước khi vẽ sơ đồ: Hướng dẫn sinh viên cách gom cụm các nguyên nhân gốc rễ để hình thành các kịch bản chiến lược
+Phân định rạch ròi: Decision Flow và Action Flowchart
+- Cần cho thấy từ dữ liệu phân tích, ban giám đốc phải lên được ít nhất 2–3 phương án cạnh tranh nhau (VD: Phương án 1: Trả toàn bộ mặt bằng chuyển sang Online; Phương án 2: Giữ lại 1 showroom flagship nhỏ làm điểm trải nghiệm kết hợp Online; Phương án 3: Hợp tác ký gửi tại các chuỗi bán lẻ khác). ","1. Đánh giá hiện trạng:
+- Ở sơ đồ Flowchart 4 bước, nhìn khá rối mắt mặc dù đang muốn thể hiện 4 bước rõ ràng, cảm giác bị dồn ép, màu sắc cũng làm chìm chữ, hơi khó quan sát (Mục 2)
+
+2. Đề xuất điều chỉnh:
+- Có thể cân nhắc định dạng lại sơ đồ theo chiều dọc từ trên xuống dưới, mũi tên nên thẳng gãy gọn để nhìn sơ đồ nhìn gọn gàng hơn
+",Chưa có,Chưa có,Chưa có,Chưa có,Chưa có,,,,,,,,,,,,,,,
+,,2,"1. Đánh giá hiện trạng: 
+- Nội dung chuyển tiếp ở Lesson 2 chưa đồng nhất, Ở Lesson 1: Sơ đồ đưa ra 4 chiến lược, Ở Lesson 2: Ma trận chỉ đưa vào 3 phương án nên khi đưa vào bảng, templete hơi khó hiểu (Mục 2)
+Ma trận quyết định trong bài đưa trực tiếp 3 phương án vào chấm điểm cộng dồn. Tuy nhiên, trong thực tế quản trị (như đã nói ở Lesson 1: tiền mặt chỉ còn đủ 2 tháng), phương án ""Giữ cửa hàng"" đã vi phạm ràng buộc (Fatal Flaw/Constraint) và phải bị loại ngay từ đầu.
+Trong bảng mô phỏng thực tế của bài, điểm số chấm trên thang 1–5, nhưng ở phần Template mẫu bên dưới lại hướng dẫn chấm trên thang 1–10.
+Dùng hệ số nhân tùy ý (x5, x2, x4). Cách tính này khiến tổng trọng số không có cận trên, rất dễ bị người chấm thao túng kết quả bằng cách tự nâng hệ số của tiêu chí mình thích lên x10, x20.
+""Dựa vào điểm số... ép tổ chức phải đi theo con đường tối ưu nhất về mặt toán học"". Đây là lối tư duy cơ học (mechanical). Trong phân tích kinh doanh, ma trận quyết định chỉ là công cụ hỗ trợ, không thể phó mặc 100% cho phép tính cộng dồn vì các con số chấm điểm vốn vẫn chứa đựng ước lượng chủ quan.
+Trong bài đọc nêu: ""Trọng số phản ánh bạn là ai... Chỉnh Trọng số 'Thương hiệu' x5 thì Cửa hàng thắng, chỉnh 'Chi phí' x5 thì Livestream thắng"". Lập luận này vô tình mở đường cho sinh viên: Khi muốn đẩy một phương án nào đó thắng, người ta chỉ cần điều chỉnh trọng số theo ý mình.
+2. Đề xuất điều chỉnh
+- Nên thêm 1 câu giải thích ngắn trước khi vào bảng để đảm bảo tính logic
+- Chuẩn hóa công thức theo chuẩn quốc tế (MCDA - Multi-Criteria Decision Analysis):
+Quy định tổng trọng số (Weight) của tất cả tiêu chí phải bằng 100% (hoặc 1.0).
+Thống nhất 1 thang điểm duy nhất (1–5 hoặc 1–10) kèm định nghĩa rõ ràng: Điểm 1 là gì, Điểm 5 là gì.","1. Đánh giá hiện trạng:
+
+
+2. Đề xuất điều chỉnh:
+
+",Chưa có,Chưa có,Chưa có,Chưa có,Chưa có,,,,,,,,,,,,,,,
