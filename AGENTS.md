@@ -41,6 +41,7 @@ Bước sau chỉ bắt đầu khi bước trước đã được duyệt hoặc
 | 6. LMS | Bài đã đăng và đã đọc lại để đối chiếu | `lms-reading-upload` | LMS, chỉ khi được yêu cầu |
 
 - Bài đọc `.md` là **nguồn nội dung**. Bản HTML là bản trực quan đưa lên LMS. Sửa nội dung thì sửa `.md` trước, rồi dựng lại HTML; không sửa tay tệp HTML đã dựng.
+- Bài tập về nhà: môn chuyên ngành 15 bài mỗi buổi; môn kỹ năng (`SKL`, `SSK`) 1 bài mỗi buổi, theo quyết định tạm thời ngày 28/12/2026.
 - Slide lấy nội dung từ bài đọc, BTTH và BTVN của đúng buổi đó.
 - HTML và slide của các môn cũ nằm ở repo `PTIT_Readings` và `PTIT_Slides`. Hai repo đó là kho sản phẩm đã giao; môn mới làm tại repo này.
 

@@ -60,7 +60,7 @@ description: >-
 - [ ] **Tiêu đề H1:** `# Bài tập về nhà: [Tên bài tập viết hoa chữ cái đầu, tuyệt đối không capslock toàn bộ]`.
 - [ ] **Đầy đủ đúng 7 phần bắt buộc & Trật tự 5 mức Bloom chuẩn (không đảo ngược `M2` và `M3`):**
   1. `## 1. Thông tin bài tập` (Mã bài, Học phần, Session, Lesson, Mã `CLO`, Mức độ Bloom theo đúng thứ tự `M1: VDCB [EASY] -> M2: VDNC [FAIR] -> M3: PT [MEDIUM] -> M4: ST [GOOD] -> M5: TK [EXCELLENT]`, Thời gian `<= 60 phút`).
-  2. `## 2. Bối cảnh` & `## 3. Tình huống` & `## 4. Dữ liệu / Thông tin đầu vào`: **Phân hóa độc lập trên cả 15 bài/Session** (cấm copy-paste cùng 1 đoạn văn hay cùng 1 bảng số liệu cố định cho 15 bài; cấm rò rỉ dữ liệu chỉ số cuối môn vào các buổi đầu môn; có dòng `*Ghi chú: Dữ liệu giả định phục vụ mục đích học tập.*` nếu là số liệu giả định).
+  2. `## 2. Bối cảnh` & `## 3. Tình huống` & `## 4. Dữ liệu / Thông tin đầu vào`: **Phân hóa độc lập trên cả 15 bài/Session** (môn kỹ năng `SKL`, `SSK` chỉ có 1 bài/Session, không báo thiếu bài và không xét thứ tự `M1..M5`; cấm copy-paste cùng 1 đoạn văn hay cùng 1 bảng số liệu cố định cho 15 bài; cấm rò rỉ dữ liệu chỉ số cuối môn vào các buổi đầu môn; có dòng `*Ghi chú: Dữ liệu giả định phục vụ mục đích học tập.*` nếu là số liệu giả định).
   3. `## 5. Nhiệm vụ thực hành` & `## 6. Yêu cầu sản phẩm đầu ra`: Độ sâu tư duy và mức tự chủ tăng dần thực chất từ `M1` đến `M5`.
   4. `## 7. Tiêu chí đánh giá sản phẩm (Rubric)`: **BẮT BUỘC ĐỊNH DẠNG 100% BULLET LIST** thiết kế đủ 5 mức chất lượng (*Xuất sắc, Giỏi, Khá, Trung bình, Yếu/Kém*), kiểm tra câu cuối kết thúc trọn vẹn không bị cắt cụt chữ.
 - [ ] 🚨 **Ràng buộc bắt buộc:** **TUYỆT ĐỐI KHÔNG DÙNG BẢNG MARKDOWN TABLE (`|---|`) TRONG RUBRIC BTVN**.

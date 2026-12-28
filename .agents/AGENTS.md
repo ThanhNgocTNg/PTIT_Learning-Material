@@ -44,7 +44,7 @@ learning_material/output/pms/[QTKD K25 | QTKD K26]/[Mã môn] - [Tên môn]/
     ├── Bai_Doc/                           (Reading + Essay của các Lesson)
     ├── Quiz/                              (Lesson Quiz 16 cột + Exit Quiz 14 cột)
     ├── BTTH/                              (Practical Lab + Phiếu bài làm + SOP/Template/Rubric buổi)
-    ├── BTVN/                              (Đủ 15 bài BTVN: M1..M5 × BT1..BT3)
+    ├── BTVN/                              (15 bài BTVN: M1..M5 × BT1..BT3; môn SKL/SSK: 1 bài)
     └── Datasets/                          (Chỉ tạo khi buổi có file CSV + DATA_DICTIONARY.md)
 ```
 - **CẤM tuyệt đối** lưu script `.py`/`.ps1`, file `.bak` hay thư mục `_Archive` bên trong `learning_material/output/pms/`.
@@ -75,6 +75,8 @@ learning_material/output/pms/[QTKD K25 | QTKD K26]/[Mã môn] - [Tên môn]/
 - **TUYỆT ĐỐI KHÔNG sản xuất Entrance Quiz (Quiz Đầu giờ)** và **TUYỆT ĐỐI KHÔNG dùng lẫn template** giữa Lesson Quiz và Exit Quiz.
 
 ### 2. Bộ 15 Bài tập về nhà (BTVN LMS) mỗi Session
+> **Ngoại lệ:** môn kỹ năng (`SKL`, `SSK`) làm **1 bài mỗi Session** (`[Mã]_S[XX]_BTVN.md`), theo `soft_skills_material_builder`. Chuẩn 15 bài dưới đây áp dụng cho môn chuyên ngành; quy định Rubric áp dụng cho cả hai.
+
 - Mỗi Session sản xuất đủ **15 bài BTVN** = **5 mức độ Bloom tăng dần × 3 bài/mức (`BT1`, `BT2`, `BT3`)** phục vụ cơ chế bốc bài trên LMS (tuyệt đối không đảo ngược `M2` và `M3`):
   - `M1` (`EASY` / VDCB – Vận dụng cơ bản, 40–45 phút): `BT1`, `BT2`, `BT3`
   - `M2` (`FAIR` / VDNC – Vận dụng nâng cao, 45 phút): `BT1`, `BT2`, `BT3`

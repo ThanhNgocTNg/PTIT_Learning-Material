@@ -17,7 +17,7 @@ description: >-
 ---
 
 ## 🏗️ QUY CHUẨN ĐÓNG GÓI TỪNG LOẠI TÀI NGUYÊN HỌC LIỆU
-- **Cấu trúc thư mục chuẩn mỗi buổi học (`Session [XX] - [Tên Buổi]/`):** `Bai_Doc/` (Reading + Essay), `Quiz/` (Lesson Quiz + Exit Quiz), `BTTH/` (Practical Lab), `BTVN/` (15 bài BTVN). Tài liệu chung toàn môn (nếu có) đặt tại `00_Tai_Lieu_Chung/`.
+- **Cấu trúc thư mục chuẩn mỗi buổi học (`Session [XX] - [Tên Buổi]/`):** `Bai_Doc/` (Reading + Essay), `Quiz/` (Lesson Quiz + Exit Quiz), `BTTH/` (Practical Lab), `BTVN/` (1 bài BTVN). Tài liệu chung toàn môn (nếu có) đặt tại `00_Tai_Lieu_Chung/`.
 
 ### 1. BÀI ĐỌC (`[Mã môn]_S[XX]_L[YY]_Reading.md`)
 - **`# Lesson X: [Tên chính xác 100% trong Khung PM]`** (bỏ tiền tố `Bài Đọc X.Y:`).
@@ -34,17 +34,14 @@ description: >-
 - **Khi đẩy LMS (`lms_add_practice`):** Cắt bỏ hoàn toàn mục Rubric và các nhãn thừa (`(4 TASKS BẮT BUỘC)`, `(15 phút - 2.5 Điểm)`).
 - Cuối bài có hộp chỉ dẫn kế thừa sản phẩm sang phần BTVN.
 
-### 3. BÀI TẬP VỀ NHÀ (BTVN LMS — BỘ 15 BÀI PHÂN CẤP BLOOM)
+### 3. BÀI TẬP VỀ NHÀ (1 BÀI MỖI BUỔI)
 > [!IMPORTANT]
-> **TIÊU CHUẨN LMS THỐNG NHẤT (CHUẨN K26 LMS):**
-> Mỗi Session bắt buộc xây dựng **Bộ 15 Bài tập về nhà** = **5 cấp độ Bloom × 3 bài/cấp độ (`BT1`, `BT2`, `BT3`)** phục vụ cơ chế bốc bài tự động trên LMS:
-> - `[Mã môn]_S[XX]_BTVN_M1_BT[1-3].md` ➔ `EASY` (Vận dụng cơ bản, 40–45 phút)
-> - `[Mã môn]_S[XX]_BTVN_M2_BT[1-3].md` ➔ `FAIR` (Vận dụng nâng cao, 45 phút)
-> - `[Mã môn]_S[XX]_BTVN_M3_BT[1-3].md` ➔ `MEDIUM` (Phân tích, 50 phút)
-> - `[Mã môn]_S[XX]_BTVN_M4_BT[1-3].md` ➔ `GOOD` (Sáng tạo, 55 phút)
-> - `[Mã môn]_S[XX]_BTVN_M5_BT[1-3].md` ➔ `EXCELLENT` (Thiết kế, 60 phút)
+> Môn kỹ năng làm **1 bài tập về nhà mỗi Session**, không làm bộ 15 bài `M1..M5 × BT1..BT3` của môn chuyên ngành. Đây là quyết định tạm thời của người phụ trách (28/12/2026), áp dụng cho cả môn mới như SSK204, SSK205 cho đến khi có thông báo khác.
 
-- Lưu tại `Session [XX] - [Tên Buổi]\BTVN\[Mã môn]_S[XX]_BTVN_M[1-5]_BT[1-3].md`, đủ 7 phần chuẩn `ptit_homework_builder`.
+- Lưu tại `Session [XX] - [Tên Buổi]/BTVN/[Mã môn]_S[XX]_BTVN.md`; mã bài tập trong mục 1 là `[Mã môn]_S[XX]_BTVN`.
+- Bài tập là Phần 2 của BTTH: dùng sản phẩm nháp làm tại lớp làm đầu vào, hoàn thiện cột mốc của Dự án Cá nhân Tích lũy, và sản phẩm nộp là đầu vào của buổi sau.
+- Đủ 7 phần theo `ptit_homework_builder`, thời gian không quá 60 phút, hình thức cá nhân. Mục "Mức độ" ghi `Vận dụng thực tế (Nối tiếp BTTH Part 1)`. Các quy định riêng cho bộ 15 bài trong skill đó không áp dụng.
+- Tham khảo cách nối BTTH với BTVN: `SKL104_S02_BTVN.md`, `SKL105_S02_BTVN.md` (chỉ đọc; không lấy làm mẫu từ ngữ vì viết trước quy chuẩn).
 - **Rubric:** 100% Bullet List phân cấp, **TUYỆT ĐỐI CẤM bảng Markdown Table `|---|`**.
 
 ### 4. CÂU HỎI TỰ LUẬN (`[Mã môn]_S[XX]_L[YY]_Essay.md`)

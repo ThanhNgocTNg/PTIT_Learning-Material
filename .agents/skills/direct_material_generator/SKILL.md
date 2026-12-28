@@ -64,6 +64,8 @@ flowchart TD
   - Thuật ngữ chuyên ngành tiếng Anh gắn `<dfn title="...">`, mọi bảng Markdown bọc trong `<div class="overflow-x-auto">`, 0 Text Emoji Unicode, 0 từ cấm theo [**`QUY_CHUAN_TU_NGU_HOC_THUAT.md`**](../../../QUY_CHUAN_TU_NGU_HOC_THUAT.md).
 
 #### 2. Bài tập về nhà (BTVN LMS - 15 bài/Session: `M1..M5 × BT1..BT3`):
+> Môn kỹ năng (`SKL`, `SSK`) làm 1 bài mỗi buổi, theo `soft_skills_material_builder`. Phần dưới dành cho môn chuyên ngành.
+
 - **Chuẩn cấu trúc 7 phần & Phân hóa độc lập 100% (Zero Boilerplate):**
   - Cố định trật tự 5 mức Bloom tăng dần: `M1: VDCB (EASY)` → `M2: VDNC (FAIR)` → `M3: PT (MEDIUM)` → `M4: ST (GOOD)` → `M5: TK (EXCELLENT)`, thời lượng `<= 60 phút`, khai báo rõ mã `CLO`.
   - Cả 15 bài trong Session phải khác biệt thực chất về Bối cảnh, Tình huống, Bảng dữ liệu đầu vào, Nhiệm vụ và Rubric; **cấm rò rỉ dữ liệu tài chính/hiệu suất của các buổi cuối môn vào các buổi đầu môn**.
@@ -95,7 +97,7 @@ learning_material/output/pms/[QTKD K25 | QTKD K26]/[Mã môn] - [Tên môn]/
     │   └── [Mã]_S[XX]_Exit_Quiz.xlsx
     ├── BTTH/                              <-- Practical Lab + Phiếu bài làm + SOP/Template/Rubric buổi
     │   └── [Mã]_S[XX]_Practical_Lab.md
-    ├── BTVN/                              <-- 15 BTVN/buổi (M1..M5 × BT1..BT3)
+    ├── BTVN/                              <-- 15 BTVN/buổi (M1..M5 × BT1..BT3); môn SKL/SSK: 1 bài
     │   ├── [Mã]_S[XX]_BTVN_M1_BT1.md
     │   └── ...
     └── Datasets/                          <-- Dữ liệu CSV + DATA_DICTIONARY.md (nếu có)
@@ -116,7 +118,7 @@ learning_material/output/pms/[QTKD K25 | QTKD K26]/[Mã môn] - [Tên môn]/
    - [x] **Trụ cột 2 (Bài đọc):** 8 thành phần chuẩn, Single Enterprise per Session, UI Box cảnh báo/giải pháp, 0 từ cấm.
    - [x] **Trụ cột 3 (Tự luận):** Đúng 3 câu gắn ngữ cảnh bài học, 100% Pure Markdown.
    - [x] **Trụ cột 4 (Thực hành Lab):** Thời lượng chuẩn, Rubric thang 10.
-   - [x] **Trụ cột 5 (BTVN LMS):** Đủ 15 bài/buổi (5 mức × 3 bài), đúng 7 phần, thời gian <= 60p, **Rubric dạng Bullet List (TUYỆT ĐỐI CẤM MARKDOWN TABLE `|---|`)**.
+   - [x] **Trụ cột 5 (BTVN LMS):** Đủ 15 bài/buổi (5 mức × 3 bài; môn `SKL`, `SSK`: 1 bài/buổi), đúng 7 phần, thời gian <= 60p, **Rubric dạng Bullet List (TUYỆT ĐỐI CẤM MARKDOWN TABLE `|---|`)**.
    - [x] **Trụ cột 6 (Trắc nghiệm):** Lesson Quiz dùng duy nhất `Lesson quiz template.xlsx` (16 cột phẳng, Sheet `Template Import Quiz`, 5 câu); Exit Quiz (Session Quiz) dùng duy nhất `Exit quiz template.xlsx` (14 cột phẳng + Sheet `Huong dan`, đủ 45 câu ngân hàng độc lập để LMS bốc 15 câu, giải thích riêng biệt cho từng đáp án); không tạo Entrance Quiz; tỷ lệ độ dài <= 1.35, 0 từ cấm, 0 thiên kiến vị trí.
    - [x] **Trụ cột 7 (Học thuật & Nguồn):** Tác giả/danh ngôn chính chủ, định nghĩa chuẩn mực, số liệu có nguồn uy tín hoặc disclaimer giả định `*Ghi chú: Dữ liệu giả định phục vụ mục đích học tập.*`.
 3. **Quy tắc chặn nghiệm thu (CAPA Blocking Rule):**
@@ -131,6 +133,6 @@ learning_material/output/pms/[QTKD K25 | QTKD K26]/[Mã môn] - [Tên môn]/
 Sau khi học liệu được thẩm định đạt và có yêu cầu:
 1. Sử dụng hệ thống **LMS MCP Tools** để đồng bộ:
    - `lms_set_lesson_reading`: Đẩy bài đọc + 3 câu Essay (`type: "TEXT"`, `points: 10.0`) vào các Lesson lý thuyết; với các buổi Thực hành/Bảo vệ chưa có Lesson trên LMS, tạo `Lesson 1` và đẩy tài liệu Handout/SOP/Quy chế để triệt tiêu lỗi `SESSION_NO_LESSON`.
-   - `lms_add_homework` / `lms_update_homework`: Khởi tạo và liên kết đủ 15 BTVN/Session (`M1=EASY, M2=FAIR, M3=MEDIUM, M4=GOOD, M5=EXCELLENT`).
+   - `lms_add_homework` / `lms_update_homework`: Khởi tạo và liên kết đủ 15 BTVN/Session (`M1=EASY, M2=FAIR, M3=MEDIUM, M4=GOOD, M5=EXCELLENT`); môn `SKL`, `SSK` là 1 BTVN/Session.
    - `lms_add_practice` / `lms_update_practice`: Cắt bỏ Rubric & nhãn điểm/tasks thừa, ghép `Phieu_Trinh_Bay_Bai_Lam.md`, và **mặc định đặt `isRequired: false` (không bắt buộc)**.
 2. Chạy `lms_check_course` đối soát đảm bảo `0` lỗi nội dung/cấu trúc và `0` cảnh báo trước khi báo cáo hoàn tất cho người dùng.

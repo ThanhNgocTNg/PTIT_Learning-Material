@@ -68,7 +68,7 @@ Số lượng, tên tệp, số cột nằm ở `.agents/AGENTS.md`. Phần này
 
 **BTTH.** Bốn nhiệm vụ nối tiếp, kết quả nhiệm vụ trước là đầu vào nhiệm vụ sau. Mỗi nhiệm vụ nêu: làm gì, trên dữ liệu nào, nộp cái gì, bao nhiêu phút. Bước thao tác công cụ ghi đường dẫn menu và kết quả cần nhìn thấy. Phiếu bài làm có đúng bốn phần tương ứng.
 
-**BTVN.** Mười lăm bài khác nhau thật về bối cảnh, dữ liệu, nhiệm vụ và sản phẩm. Độ khó tăng ở mức tự chủ, không phải ở số lượng việc. Rubric mô tả sản phẩm nhìn thấy được ở từng mức ("tính đúng cả 8 hồ sơ, có phép tính"), không chỉ đổi "đầy đủ" thành "khá đầy đủ".
+**BTVN.** Với môn chuyên ngành, mười lăm bài khác nhau thật về bối cảnh, dữ liệu, nhiệm vụ và sản phẩm. Độ khó tăng ở mức tự chủ, không phải ở số lượng việc. Môn kỹ năng có một bài mỗi buổi, làm tiếp sản phẩm nháp của BTTH. Rubric mô tả sản phẩm nhìn thấy được ở từng mức ("tính đúng cả 8 hồ sơ, có phép tính"), không chỉ đổi "đầy đủ" thành "khá đầy đủ".
 
 **Bản HTML.** Hoạt động mở đầu nêu rõ mục đích, việc cần làm, thứ cần ghi lại. Nút và phản hồi ngắn, nói điều vừa xảy ra: "Lưu và đối chiếu", "Đúng · 3/3 ý đúng". Gợi ý viết riêng cho từng câu và không lộ đáp án. Câu mở ghi rõ là tự đối chiếu. Xem `html-course-builder`.
 

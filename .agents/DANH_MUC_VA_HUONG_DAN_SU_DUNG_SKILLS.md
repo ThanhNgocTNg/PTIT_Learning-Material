@@ -13,7 +13,7 @@ Repo có 24 skill trong `.agents/skills/`. Mỗi skill là một thư mục có 
 | Quiz bài học (5 câu, 16 cột) | `lxd-quiz-architect` |
 | Exit Quiz cuối buổi (45 câu, 14 cột) | `quizz_session`, cùng nguyên tắc viết câu của `lxd-quiz-architect` |
 | Bài thực hành tại lớp | `btth-case-study-designer` |
-| 15 bài tập về nhà mỗi buổi | `ptit_homework_builder` |
+| Bài tập về nhà: môn chuyên ngành 15 bài mỗi buổi (môn kỹ năng 1 bài, theo `soft_skills_material_builder`) | `ptit_homework_builder` |
 | Bài đọc HTML tương tác | `html-course-builder` |
 | Slide `.pptx` | `rikkei-course-slides` |
 | Đọc hoặc đăng bài đọc trên LMS | `lms-reading-upload` |
@@ -42,7 +42,7 @@ Repo có 24 skill trong `.agents/skills/`. Mỗi skill là một thư mục có 
 | [`lxd-quiz-architect`](skills/lxd-quiz-architect/SKILL.md) | Đang dùng | `*_Quiz.xlsx` và nguyên tắc viết câu hỏi |
 | [`quizz_session`](skills/quizz_session/SKILL.md) | Đang dùng | `*_Exit_Quiz.xlsx` |
 | [`btth-case-study-designer`](skills/btth-case-study-designer/SKILL.md) | Đang dùng | `*_Practical_Lab.md`, phiếu bài làm |
-| [`ptit_homework_builder`](skills/ptit_homework_builder/SKILL.md) | Đang dùng | 15 tệp `*_BTVN_M?_BT?.md` |
+| [`ptit_homework_builder`](skills/ptit_homework_builder/SKILL.md) | Đang dùng | 15 tệp `*_BTVN_M?_BT?.md` mỗi buổi, môn chuyên ngành |
 | [`soft_skills_material_builder`](skills/soft_skills_material_builder/SKILL.md) | Đang dùng | Học liệu môn kỹ năng, dự án cá nhân tích lũy |
 | [`capstone_project_builder`](skills/capstone_project_builder/SKILL.md) | Đang dùng | Bộ giảng viên và bộ đề theo ngành |
 

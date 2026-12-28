@@ -42,7 +42,7 @@ Kho lưu trữ tập trung toàn bộ học liệu đào tạo (khóa **QTKD K25
       ├── Bai_Doc/                  # <Mã>_SXX_LYY_Reading.md (1.200–1.800 từ) + <Mã>_SXX_LYY_Essay.md (3 câu)
       ├── Quiz/                     # <Mã>_SXX_LYY_Quiz.xlsx (5 câu, 16 cột) + <Mã>_SXX_Exit_Quiz.xlsx (45 câu, 14 cột)
       ├── BTTH/                     # Practical_Lab.md + Phieu_Trinh_Bay_Bai_Lam.md & .docx (+ SOP/Handout nếu có)
-      ├── BTVN/                     # Đủ 15 file: <Mã>_SXX_BTVN_M1..M5_BT1..BT3.md (Rubric 100% Bullet List)
+      ├── BTVN/                     # 15 file: <Mã>_SXX_BTVN_M1..M5_BT1..BT3.md; môn SKL/SSK: 1 file <Mã>_SXX_BTVN.md
       └── Datasets/                 # File CSV UTF-8-SIG + DATA_DICTIONARY.md (+ SOP/Brief nếu có)
   ```
 - **Môn Dự án Tích hợp Cuối kỳ (`PRJ101`, `PRJ202`, `PRJ301`, `PRJ303`, `PRJ404`...):**
@@ -133,7 +133,7 @@ flowchart LR
    - **Lesson Quiz (5 câu):** Clone đúng `learning_material/resources/Lesson quiz template.xlsx` (16 cột phẳng).
    - **Exit Quiz (45 câu/buổi):** Clone đúng `learning_material/resources/Exit quiz template.xlsx` (14 cột phẳng + giữ sheet `Huong dan`), phân bố `difficulty`: `10` (18 câu), `11` (15 câu), `6` (12 câu); tỷ lệ độ dài `max/min <= 1.35`; 4 giải thích riêng biệt.
    - **Định dạng Excel Number bắt buộc cho LMS:** Các cột số (`points` cột C, `difficulty` cột E, `isCorrect` cột J) trong file Exit Quiz sau khi sinh bằng `openpyxl` **cần mở và lưu lại qua Microsoft Excel gốc** (hoặc Windows COM `Excel.Application`) với định dạng **Number (`0.00`)** để Excel sinh `sharedStrings.xml` chuẩn và LMS không báo lỗi định dạng `General`.
-   - **BTVN (15 bài/buổi = `M1..M5 × BT1..BT3`):** Thứ tự chuẩn `M1=EASY`, `M2=FAIR`, `M3=MEDIUM`, `M4=GOOD`, `M5=EXCELLENT`; Rubric 100% **Bullet List** (cấm bảng Markdown Table `|---|`).
+   - **BTVN (15 bài/buổi = `M1..M5 × BT1..BT3`):** Thứ tự chuẩn `M1=EASY`, `M2=FAIR`, `M3=MEDIUM`, `M4=GOOD`, `M5=EXCELLENT`; Rubric 100% **Bullet List** (cấm bảng Markdown Table `|---|`). Môn kỹ năng (`SKL`, `SSK`) làm 1 bài mỗi buổi, tệp `<Mã>_SXX_BTVN.md`.
    - **BTTH:** Đủ 4 Task phân tầng Bloom kèm phút; cung cấp cả `.md` và bản Word `.docx` cho `Phieu_Trinh_Bay_Bai_Lam` (không ghi câu nhắc *"Tự đánh giá theo Rubric"* trong phiếu nộp trên LMS); khi đẩy lên LMS phải cắt bỏ phần Rubric và đặt mặc định `isRequired: false`.
 4. **Không tự ý đẩy lên LMS:** Chỉ chạy script đồng bộ LMS khi có yêu cầu rõ ràng từ User.
 5. **Bảo mật tuyệt đối:** Không bao giờ ghi cứng JWT token, API key, hoặc file credentials vào code/script. Mọi script đều đọc token từ biến môi trường `LMS_TOKEN`.
