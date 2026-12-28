@@ -11,41 +11,95 @@ Kho lưu trữ tập trung toàn bộ học liệu đào tạo (khóa **QTKD K25
 
 ---
 
-## 1. Cấu trúc Thư mục Repo
+## 1. Định nghĩa Chi tiết Các Folder (Folder Taxonomy & Ownership)
 
-```text
-PTIT_Learning-Material/
-├── README.md                         # Hướng dẫn tổng quan & quy trình đa Agent (file này)
-├── GEMINI.md                         # Quy tắc bảo vệ dữ liệu (Zero-Deletion & Backup)
-├── QUY_CHUAN_TU_NGU_HOC_THUAT.md     # Quy chuẩn ngôn ngữ học thuật & danh mục từ cấm
-├── .gitignore                        # Bỏ qua backups/, .env, cache, file tạm & credentials
-│
-├── .agents/                          # Hệ thống điều phối & bộ Skills chuẩn hóa cho Agent
-│   ├── AGENTS.md                     # Quy chuẩn LMS thống nhất & Anti-Confusion Routing
-│   ├── DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md
-│   └── skills/                       # Toàn bộ SKILL.md theo từng loại học liệu
-│
-├── PMs/                              # Khung chương trình (Syllabus / Course PM) gốc
-│   ├── 01_Course_PMs/
-│   └── 02_Outlines_27_Courses/
-│
-├── learning_material/                # Hệ thống sản xuất & kho học liệu thành phẩm
-│   ├── resources/                    # Template chính thức (Lesson quiz 16 cột, Exit quiz 14 cột...)
-│   └── output/pms/                   # KHO HỌC LIỆU THÀNH PHẨM DUY NHẤT
-│       ├── QTKD K25/                 # SKL104, SKL105, DA301, BI301, ...
-│       └── QTKD K26/                 # DA101, AI101, MKT101, MAN101, SEL101, PRJ101, ...
-│
-├── Feedback/                         # Toàn bộ file phản hồi giảng viên & báo cáo rà soát
-├── references/                       # Tài liệu tham khảo mẫu (vd mô hình PRJ301 K25)
-├── scripts/                          # Script Python sản xuất, kiểm định, đồng bộ LMS theo môn
-│   ├── by_course/<mã_môn>/           # Script riêng từng môn (da101, ai101, mkt101, prj101, skl104...)
-│   └── common_utilities/             # Công cụ kiểm toán dùng chung
-└── backups/                          # (Gitignored) Kho sao lưu cục bộ trước khi chỉnh sửa file
-```
+### 1.1. Thư mục Cấp gốc (Root Folders)
+
+| Folder | Vai trò & Nội dung chính | Quyền thao tác của Agent | Lưu ý bắt buộc |
+|---|---|---|---|
+| **`.agents/`** | Bộ não điều phối Agent: `AGENTS.md`, `DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md` và toàn bộ thư mục `skills/` (`SKILL.md`). | **Đọc bắt buộc**; chỉ sửa khi User yêu cầu cập nhật quy chuẩn/skill. | Không lưu file tạm hay log trong `.agents/`. |
+| **`PMs/`** | Kho Khung chương trình (Syllabus / Course PM) gốc đầu vào (`01_Course_PMs/`, `02_Outlines_27_Courses/`). | **Chỉ đọc (Read-Only)** làm nguồn sự thật (Source of Truth) về CLO, Session, Lesson. | Không tự ý sửa PM gốc khi chưa có chỉ đạo. |
+| **`learning_material/resources/`** | Các file Template chính thức (`Lesson quiz template.xlsx` 16 cột, `Exit quiz template.xlsx` 14 cột...). | **Chỉ đọc / Clone làm khuôn**. | Không ghi đè file template gốc; luôn clone ra file đích. |
+| **`learning_material/output/pms/`** | **KHO THÀNH PHẨM HỌC LIỆU DUY NHẤT**, chia theo khóa `QTKD K25/` và `QTKD K26/`. | **Đọc & Ghi** (chỉ ghi sau khi backup bản cũ sang `backups/output_bak/`). | **CẤM tuyệt đối** lưu `.py`, `.ps1`, `.tmp`, `.bak`, `_Archive` bên trong. |
+| **`Feedback/`** | Toàn bộ file phản hồi giảng viên, báo cáo đánh giá học liệu (`.xlsx`, `.md`, `.json`) qua các vòng. | **Đọc** làm đầu vào cho Luồng xử lý Feedback; ghi báo cáo tổng hợp khi cần. | Giữ nguyên file feedback gốc của giảng viên. |
+| **`references/`** | Học liệu mẫu tham chiếu kiến trúc (ví dụ `PRJ301_K25_Model/` làm chuẩn cho các môn Capstone `PRJ*`). | **Chỉ đọc (Read-Only)**. | Dùng để học cấu trúc/ERD/Rubric chuẩn, không sửa đổi. |
+| **`scripts/`** | Mã nguồn Python/PowerShell tự động hóa sản xuất, kiểm định và đồng bộ LMS (`by_course/<mã_môn>/`, `common_utilities/`). | **Đọc & Ghi** thoải mái khi viết script tự động hóa. | **Cấm ghi cứng token/secret**; đọc token từ `$env:LMS_TOKEN`. |
+| **`backups/`** *(gitignored)* | Kho sao lưu cục bộ (`backups/output_bak/<đường_dẫn_tương_đối>`). | **Chỉ ghi bản sao lưu trước khi sửa file**. | Không đẩy lên GitHub (đã nằm trong `.gitignore`). |
+
+### 1.2. Cấu trúc Chuẩn bên trong Mỗi Môn Học (`learning_material/output/pms/<Khóa>/<Mã môn - Tên môn>/`)
+
+- **Môn học chuẩn (`MAN`, `MKT`, `SEL`, `DA`, `AI`, `BI`, `SKL`, `SSK`...):**
+  ```text
+  <Mã môn> - <Tên môn>/
+  ├── 00_Tai_Lieu_Chung/            # Glossary, Workbook, Hướng dẫn chung, Rubric tổng (tạo khi môn có)
+  └── Session XX - <Tên buổi>/
+      ├── Bai_Doc/                  # <Mã>_SXX_LYY_Reading.md (1.200–1.800 từ) + <Mã>_SXX_LYY_Essay.md (3 câu)
+      ├── Quiz/                     # <Mã>_SXX_LYY_Quiz.xlsx (5 câu, 16 cột) + <Mã>_SXX_Exit_Quiz.xlsx (45 câu, 14 cột)
+      ├── BTTH/                     # Practical_Lab.md + Phieu_Trinh_Bay_Bai_Lam.md & .docx (+ SOP/Handout nếu có)
+      ├── BTVN/                     # Đủ 15 file: <Mã>_SXX_BTVN_M1..M5_BT1..BT3.md (Rubric 100% Bullet List)
+      └── Datasets/                 # File CSV UTF-8-SIG + DATA_DICTIONARY.md (+ SOP/Brief nếu có)
+  ```
+- **Môn Dự án Tích hợp Cuối kỳ (`PRJ101`, `PRJ202`, `PRJ301`, `PRJ303`, `PRJ404`...):**
+  ```text
+  <Mã môn> - <Tên dự án>/
+  ├── Giảng viên/                   # 01_Đáp án vấn đề ẩn, 02_Kế hoạch giảng dạy 10 buổi, 03_Rubric và vai trò
+  └── Bộ đề theo ngành/             # 8–9 thư mục ngành: 01_Ho_so_moi_tu_van_RFP.docx, 02_Hướng dẫn 10 buổi,
+                                    # 03_Mẫu báo cáo tiến độ (SP1–SP9), datasets/ (CSV + ERD.md + data_dictionary.md)
+  ```
 
 ---
 
-## 2. Quy tắc Bắt buộc cho Mọi Agent (Universal Agent Contract)
+## 2. Các Luồng Hoạt động Chuẩn (Standard Agent Workflows)
+
+```mermaid
+flowchart LR
+    PM["PMs/ (Syllabus)"] --> W1["Luồng 1: Sản xuất học liệu"]
+    W1 --> OUT["learning_material/output/pms/"]
+    FB["Feedback/ (GV review)"] --> W2["Luồng 2: Xử lý Feedback"]
+    W2 -->|Backup trước| BAK["backups/output_bak/"]
+    W2 --> OUT
+    OUT --> QA["Quality Gate + Excel COM Number"]
+    QA -->|Chỉ khi User yêu cầu| W3["Luồng 3: Đồng bộ LMS"]
+    QA --> W6["Luồng 6: Git Pull / Commit / Push"]
+```
+
+### Luồng 1: Sản xuất Mới Trọn bộ Học liệu 1 Môn học
+1. **Nạp đầu vào:** Đọc Khung chương trình trong `PMs/` để chốt danh sách Session, Lesson, CLO, thời lượng (Lý thuyết vs Thực hành).
+2. **Định tuyến Skill (Anti-Confusion Routing):**
+   - `SKL* / SSK*` → `soft_skills_material_builder`
+   - `MAN* / MKT* / SEL* / DA* / AI* / BI*` → `direct_material_generator` + `ptit_reading_builder` + `ptit_homework_builder` + `lxd-quiz-architect` + `quizz_session` + `btth-case-study-designer`
+   - `PRJ*` → `capstone_project_builder`
+3. **Sản xuất vào `learning_material/output/pms/<Khóa>/<Mã môn>/`:** Tuân thủ đúng cấu trúc 5 thư mục con (`Bai_Doc`, `Quiz`, `BTTH`, `BTVN`, `Datasets`).
+4. **Nghiệm thu Quality Gate:** Chạy bộ kiểm định (`learning_material_verifier`, `fact_citation_auditor`, script audit riêng) đảm bảo `0` từ cấm, `0` emoji, `0` rò rỉ kiến thức chưa học, `max/min <= 1.35` cho Quiz, `0` bảng Markdown trong Rubric BTVN.
+5. **Chuẩn hóa định dạng Excel gốc:** Mở và lưu lại toàn bộ `*_Exit_Quiz.xlsx` qua Microsoft Excel COM (`Excel.Application`) với định dạng **Number (`0.00`)** cho cột `C` (`points`), `E` (`difficulty`), `J` (`isCorrect`).
+
+### Luồng 2: Tiếp nhận & Xử lý Feedback Giảng viên
+1. **Phân tích & Phát hiện xung đột:** Đọc file trong `Feedback/`, đối chiếu trực tiếp với học liệu hiện có trên `learning_material/output/pms/` để tách rõ lỗi thực tế vs mục đã sửa vs xung đột yêu cầu, trình bày phương án để User chốt.
+2. **Sao lưu bắt buộc:** Copy toàn bộ file sắp chỉnh sửa sang `backups/output_bak/` (giữ nguyên đường dẫn tương đối).
+3. **Thực thi chỉnh sửa có mục tiêu:** Sửa theo đúng phạm vi đã chốt (ví dụ: chỉ sửa nội dung `.md` nếu User tự sửa HTML; giữ nguyên bảng gốc Google Drive IDs nếu chỉ cập nhật dữ liệu; cập nhật đồng thời `.md` và `.docx` cho Phiếu BTTH).
+4. **Tái kiểm định:** Chạy lại Quality Gate + lưu Excel COM cho các Quiz đã sửa.
+
+### Luồng 3: Đồng bộ Học liệu lên LMS *(Chỉ chạy khi User yêu cầu)*
+1. **Kiểm tra hiện trạng LMS:** Gọi `lms_get_course_outline` để đối chiếu số Session, Lesson, Practice, Homework, Quiz hiện có (tránh tạo trùng lặp).
+2. **Quy tắc đẩy chuẩn:**
+   - **Bài đọc:** Nếu môn đã có Bài đọc HTML tùy biến trên LMS → giữ nguyên HTML, chỉ cập nhật Essay/Quiz nếu được yêu cầu. Nếu là buổi Thực hành chưa có Lesson → tạo `Lesson 1` chứa Handout/SOP/Data Dictionary để triệt tiêu `SESSION_NO_LESSON`.
+   - **BTTH:** Cắt bỏ phần Rubric & nhãn thừa; mặc định đặt `isRequired: false` (không bắt buộc chuẩn bị trước).
+   - **BTVN:** Khớp 1-1 theo ID/vị trí hiện có để `lms_update_homework`, không tạo dư bản ghi.
+   - **Quiz:** Lesson Quiz gắn trực tiếp vào từng Lesson; Exit Quiz đẩy lên Quiz Bank LMS *(lưu ý: tab Session Quiz cấp buổi học trên web LMS cần import tay file `.xlsx` đã chuẩn hóa Excel Number nếu dùng)*.
+3. **Nghiệm thu sau đẩy:** Chạy `lms_check_course` và báo cáo rõ số `errors` / `warnings`.
+
+### Luồng 4: Trích xuất & Báo cáo Dữ liệu Đào tạo từ LMS
+- Sử dụng cổng MCP `lms-analytics` / `lms` (`lms_find_courses`, `lms_find_classes`, `lms_list_course_classes`, `lms_class_learning_results`, `lms_class_transcript`, `lms_course_class_statistics`) để tổng hợp tỷ lệ qua/trượt môn, điểm số, chuyên cần, cảnh báo học vụ theo lớp/khóa.
+
+### Luồng 5: Thiết kế Slide Bài giảng PowerPoint (`.pptx`)
+- Chạy tuần tự pipeline 3 bước: `skill-1-phan-tich-noi-dung-tho` → `skill-2-kien-truc-noi-dung-bai-giang` → `skill-3-thiet-ke-slide-tu-template`.
+
+### Luồng 6: Đồng bộ Git Đa Agent (Multi-Agent Collaboration)
+- Xem chi tiết tại **Mục 5** bên dưới (`git pull --rebase` → phân vùng theo môn/nhánh → kiểm tra `git status` & 0 secret → `commit` & `push`).
+
+---
+
+## 3. Quy tắc Bắt buộc cho Mọi Agent (Universal Agent Contract)
 
 1. **Zero-Deletion Policy (Cấm tự ý xóa):**
    - Tuyệt đối không chạy lệnh xóa (`rm`, `del`, `Remove-Item`, `shutil.rmtree`, `git clean -f`...) khi chưa có chỉ đạo trực tiếp bằng văn bản từ User.
@@ -68,7 +122,7 @@ PTIT_Learning-Material/
 
 ---
 
-## 3. Cài đặt Môi trường (Quick Start cho Máy mới / Agent mới)
+## 4. Cài đặt Môi trường (Quick Start cho Máy mới / Agent mới)
 
 ### Bước 1: Clone repo & cấu hình Git trên Windows
 ```powershell
@@ -94,7 +148,7 @@ python scripts/by_course/ai101/sync_ai101_to_lms.py
 
 ---
 
-## 4. Quy trình Làm việc Chung cho Nhiều Agent (Multi-Agent Git Workflow)
+## 5. Quy trình Làm việc Chung cho Nhiều Agent (Multi-Agent Git Workflow)
 
 Để nhiều Agent (hoặc nhiều máy) cùng vận hành trên repo này mà **không ghi đè lẫn nhau**:
 
@@ -113,7 +167,7 @@ python scripts/by_course/ai101/sync_ai101_to_lms.py
 
 ---
 
-## 5. Khuyến nghị Prompt Khởi đầu cho Agent Mới
+## 6. Khuyến nghị Prompt Khởi đầu cho Agent Mới
 
 Khi mở một Agent mới (Claude Code, Codex, Cursor, Antigravity...) trên repo này, chỉ cần nhắn câu mở đầu ngắn gọn:
 
