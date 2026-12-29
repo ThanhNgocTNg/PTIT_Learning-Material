@@ -112,7 +112,7 @@ def dung(b, *_):
     run([ff(), '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', ls, '-i', w, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', b / '_lam/bai.mp4']); print(b / '_lam/bai.mp4', f'{n / FPS / 60:.1f} phút')
 
 def ghep(b, *a):
-    ra = b / f'_lam/{b.resolve().name}.mp4'; db = float(a[0]) if a else -21; f = ff()
+    ra = b / f'_lam/{b.resolve().name}.mp4'; db = float(a[0]) if a else -15; f = ff()
     d = sum(round((l['dur'] + l['pause']) * FPS) for l in json.loads((b / 'lines.json').read_text('utf-8'))) / FPS
     V = 'scale=1920:1080,fps=30,setsar=1,format=yuv420p'; A = 'aresample=48000,aformat=channel_layouts=stereo'; N = 'loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000'
     g = (f'[0:v]{V}[v0];[1:v]{V}[v1];[2:v]{V}[v2];[0:a]{A},{N}[a0];[2:a]{A},{N}[a2];[1:a]{A},apad,atrim=0:{d:.3f},asplit[g][k];'
