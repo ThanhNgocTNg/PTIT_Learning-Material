@@ -16,6 +16,7 @@ SKILL = Path(__file__).resolve().parent.parent; ENG = SKILL / 'engine'; TS = SKI
 FPS, DOAN = 30, 3600  # mỗi đoạn dựng 2 phút
 
 def ff():
+    if shutil.which('ffmpeg'): return shutil.which('ffmpeg')
     import imageio_ffmpeg; return imageio_ffmpeg.get_ffmpeg_exe()
 def run(c, **k): print('>', ' '.join(map(str, c))[:150], flush=True); subprocess.run(list(map(str, c)), check=True, **k)
 def loi_giang(b):
@@ -102,10 +103,13 @@ def dung(b, *_):
         o = d / f'{h}_{k}.mp4'; ds.append(o)
         if o.exists(): continue
         t = d / f'_tam_{k}.mp4'; br = [f"--browser-executable={os.environ['CHROME']}"] if os.environ.get('CHROME') else []
-        run(['npx', 'remotion', 'render', 'src/index.tsx', 'Lesson', t, f'--public-dir={pub}', f'--frames={a}-{min(n, a + DOAN) - 1}', '--crf=16', f'--concurrency={os.cpu_count()}', '--log=error', *br], cwd=ENG); t.rename(o)
+        run(['npx', 'remotion', 'render', 'src/index.tsx', 'Lesson', t, f'--public-dir={pub}', f'--frames={a}-{min(n, a + DOAN) - 1}', '--crf=16', '--muted', f'--concurrency={os.cpu_count()}', '--log=error', *br], cwd=ENG); t.rename(o)
 
     ls = d / 'ds.txt'; ls.write_text(''.join(f"file '{o}'\n" for o in ds))
-    run([ff(), '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', ls, '-c', 'copy', b / '_lam/bai.mp4']); print(b / '_lam/bai.mp4', f'{n / FPS / 60:.1f} phút')
+    # tiếng dựng liền một mạch cho cả bài, nếu không câu đọc sẽ hở ở chỗ nối đoạn
+    hv = hashlib.md5(b''.join(p.read_bytes() for p in sorted((pub / 'v').glob('*.wav')))).hexdigest()[:8]; w = d / f'{h}_{hv}.wav'; br = [f"--browser-executable={os.environ['CHROME']}"] if os.environ.get('CHROME') else []
+    if not w.exists(): run(['npx', 'remotion', 'render', 'src/index.tsx', 'Lesson', w, f'--public-dir={pub}', '--codec=wav', f'--concurrency={os.cpu_count()}', '--log=error', *br], cwd=ENG)
+    run([ff(), '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', ls, '-i', w, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', b / '_lam/bai.mp4']); print(b / '_lam/bai.mp4', f'{n / FPS / 60:.1f} phút')
 
 def ghep(b, *a):
     ra = b / f'_lam/{b.resolve().name}.mp4'; db = float(a[0]) if a else -21; f = ff()
