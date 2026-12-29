@@ -40,10 +40,26 @@ function checkHtml(file, name) {
 checkHtml(path.join(courseDir, manifest.combined), 'Bản tổng hợp');
 for (const d of manifest.datasets) if (hash(path.join(sourceRoot, d.source)) !== d.sha256) fail('Tệp dữ liệu đã đổi sau khi dựng: ' + d.source);
 
+function loadPlaywright() {
+  try { return require('playwright'); } catch {}
+  try { // bản cài chung trên máy (npm install -g)
+    const root = require('child_process').execSync('npm root -g', {stdio: ['ignore', 'pipe', 'ignore']}).toString().trim();
+    return require(path.join(root, 'playwright'));
+  } catch { return null; }
+}
+async function openBrowser() {
+  const playwright = loadPlaywright();
+  if (!playwright) return null;
+  const chromePath = [process.env.CHROME_PATH, '/opt/pw-browsers/chromium'].find(p => p && fs.existsSync(p));
+  for (const options of [{}, chromePath && {executablePath: chromePath}, {channel: 'chrome'}, {channel: 'msedge'}].filter(Boolean)) {
+    try { return await playwright.chromium.launch(options); } catch {}
+  }
+  return null;
+}
 async function browserChecks() {
-  let chromium;
-  try { ({chromium} = require('playwright')); } catch { return fail('Chưa có Playwright nên chưa kiểm được bố cục trên trình duyệt. Chạy: npm run setup-browser'); }
-  const browser = await chromium.launch(), shots = path.join(courseDir, '.work', 'screens');
+  const browser = await openBrowser();
+  if (!browser) return fail('Không mở được trình duyệt nên chưa kiểm bố cục. Chạy: npm run setup-browser, hoặc đặt CHROME_PATH tới Chrome trên máy.');
+  const shots = path.join(courseDir, '.work', 'screens');
   fs.mkdirSync(shots, {recursive: true});
   const targets = [{id: 'tong-hop', html: manifest.combined}, ...manifest.lessons];
   for (const {id, html} of targets) for (const width of [1440, 768, 390]) {

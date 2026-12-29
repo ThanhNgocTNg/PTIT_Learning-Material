@@ -85,10 +85,11 @@ Quy trình, skill, mẫu, logo và công cụ đều nằm trong repo này; khô
 
 ```bash
 pip install -r requirements.txt
-cd .agents/skills/html-course-builder/assets/reading-starter && npm install && npm run setup-browser
+cd .agents/skills/html-course-builder/assets/reading-starter && npm install
+npm run example && node validate.js example --browser   # nếu báo không mở được trình duyệt thì chạy: npm run setup-browser
 # Linux, để xem trước slide đúng phông (chạy ở thư mục gốc của repo):
 sudo apt-get install -y fonts-montserrat libreoffice poppler-utils
-mkdir -p ~/.config/fontconfig/conf.d && cp .agents/skills/rikkei-course-slides/assets/montserrat-bold.conf ~/.config/fontconfig/conf.d/ && fc-cache -f
+mkdir -p ~/.config/fontconfig/conf.d && cp .agents/skills/rikkei-course-slides/assets/60-montserrat-bold.conf ~/.config/fontconfig/conf.d/ && fc-cache -f
 ```
 
 Trên Windows hoặc macOS, cài phông Montserrat từ Google Fonts và xem slide bằng PowerPoint. Máy không cài được trình duyệt hoặc phông thì vẫn dựng được, nhưng phải ghi trong bàn giao là chưa xem bằng mắt.

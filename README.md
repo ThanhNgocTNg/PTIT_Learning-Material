@@ -159,7 +159,7 @@ Dựng bài đọc HTML cần **Node.js 20+**, cài thư viện một lần tạ
 ```powershell
 cd .agents/skills/html-course-builder/assets/reading-starter
 npm install
-npm run setup-browser
+npm run setup-browser   # bỏ qua nếu máy đã có Playwright hoặc Chrome
 ```
 Dựng slide cần cài phông **Montserrat** và có PowerPoint hoặc LibreOffice để kết xuất xem lại. Lệnh cho Linux và danh sách những thứ không có trong repo nằm ở `AGENTS.md` mục 6.
 
