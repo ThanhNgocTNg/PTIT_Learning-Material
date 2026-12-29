@@ -7,7 +7,7 @@ description: Create or correct Rikkei Education course slides (.pptx) for any PT
 
 Áp dụng cho slide học phần của mọi môn PTIT x Rikkei Education, gồm cả yêu cầu chỉnh bộ đang có. Đây là quy chuẩn nhận diện của các bộ bài giảng này, không phải bảng màu mặc định cho mọi bài thuyết trình.
 
-Các liên kết `assets/`, `references/`, `scripts/` tính từ thư mục chứa `SKILL.md`; mẫu và logo đi kèm là tệp thật, không cần Git LFS. Phông Montserrat phải được cài trên máy dựng.
+Các liên kết `assets/`, `references/`, `scripts/` tính từ thư mục chứa `SKILL.md`; mẫu và logo đi kèm là tệp thật, không cần Git LFS. Phông Montserrat phải được cài trên máy dựng; trên Linux chép thêm [cấu hình phông đậm](assets/montserrat-bold.conf) theo mục 6 của `AGENTS.md`, nếu không tiêu đề sẽ hiển thị bằng phông khác khi xem trước.
 
 ## Trình tự làm
 

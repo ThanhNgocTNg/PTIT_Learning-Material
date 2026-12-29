@@ -153,14 +153,15 @@ git config core.longpaths true
 ### Bước 2: Cài đặt Python & thư viện cần thiết
 Yêu cầu **Python 3.10+**:
 ```powershell
-pip install openpyxl python-docx python-pptx
+pip install -r requirements.txt
 ```
 Dựng bài đọc HTML cần **Node.js 20+**, cài thư viện một lần tại bộ khởi tạo:
 ```powershell
 cd .agents/skills/html-course-builder/assets/reading-starter
 npm install
+npm run setup-browser
 ```
-Dựng slide cần cài phông **Montserrat** và có PowerPoint hoặc LibreOffice để kết xuất xem lại.
+Dựng slide cần cài phông **Montserrat** và có PowerPoint hoặc LibreOffice để kết xuất xem lại. Lệnh cho Linux và danh sách những thứ không có trong repo nằm ở `AGENTS.md` mục 6.
 
 *(Nếu chạy trên Windows có cài Microsoft Excel, có thể dùng PowerShell COM `Excel.Application` để lưu chuẩn định dạng Number `0.00` cho file `.xlsx` trước khi import LMS.)*
 

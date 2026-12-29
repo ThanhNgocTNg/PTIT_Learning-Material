@@ -63,7 +63,12 @@ Số trong ngoặc là số buổi, mỗi buổi 120 phút. **In đậm** là m�
 
 - `BI301` là môn K25 nhưng thư mục đang nằm trong `QTKD K26/`. Không tự chuyển.
 - Bảng trên thắng số buổi trong `Chương trình Cử nhân Quản trị kinh doanh số K26.xlsx` (tệp này ghi cũ MAN101 13 buổi, SEL101 18 buổi).
-- Khoảng 300 tệp trong repo bị hỏng (toàn byte 0 hoặc lẫn dữ liệu khác), chủ yếu ở BI301, SSK101, SSK102, SSK103, PM của SEL101 và SSK, 18/27 đề cương trong `PMs/02_Outlines_27_Courses/`. Gặp tệp không mở được thì báo, không đoán nội dung để viết lại.
+- Khoảng 300 tệp trong repo bị hỏng (toàn byte 0 hoặc lẫn dữ liệu khác), chủ yếu ở BI301, SSK101, SSK102, SSK103, PM của SEL101, SSK101, SSK102, SSK103, và toàn bộ `PMs/02_Outlines_27_Courses/`. Gặp tệp không mở được thì báo, không đoán nội dung để viết lại.
+
+**Môn mới chưa có PM chi tiết.** Repo chỉ có thông tin chung của từng môn kỳ II đến kỳ V (số buổi, công cụ, môn tiên quyết) tại `learning_material/obsidian_vault/Học kỳ <số>/<Mã> - <Tên>.md`; chưa có danh sách buổi, bài và CLO. Trước khi viết học liệu cho môn mới:
+1. Hỏi người phụ trách có PM của môn không.
+2. Nếu được yêu cầu tự soạn, làm bản đề xuất PM theo đúng hai trang tính `CLO môn học` và `PM chi tiết` của `PMs/01_Course_PMs/QTKD K26/AI101 - AI Foundation.xlsx`, đúng số buổi ở bảng trên, không lặp nội dung môn tiên quyết. Ghi rõ là bản đề xuất.
+3. Chỉ viết học liệu sau khi PM được duyệt.
 
 ## 5. Cách làm một việc được giao
 
@@ -71,10 +76,33 @@ Số trong ngoặc là số buổi, mỗi buổi 120 phút. **In đậm** là m�
 2. Tạo nhánh riêng cho công việc. Hai agent không sửa cùng một thư mục môn cùng lúc.
 3. Đọc nguồn thật (PM, bài đọc, dataset) trước khi viết. Số liệu, tên nút bấm, trích dẫn phải tìm lại được trong nguồn.
 4. Làm trọn một buổi mẫu, tự kiểm, rồi mới nhân ra các buổi khác. Không sinh hàng loạt bằng cách thay tên doanh nghiệp vào một khuôn câu.
-5. Tự kiểm theo mục 6, sửa đến khi hết lỗi.
+5. Tự kiểm theo mục 7, sửa đến khi hết lỗi.
 6. Bàn giao ngắn gọn: đã làm tệp nào, đã kiểm bằng cách nào và kết quả, còn thiếu gì, đã đăng LMS hay chưa.
 
-## 6. Kiểm tra trước khi bàn giao
+## 6. Chuẩn bị máy và những thứ không có trong repo
+
+Quy trình, skill, mẫu, logo và công cụ đều nằm trong repo này; không cần lịch sử trao đổi cũ hay hai repo `PTIT_Readings`, `PTIT_Slides` để làm môn mới. Cài một lần:
+
+```bash
+pip install -r requirements.txt
+cd .agents/skills/html-course-builder/assets/reading-starter && npm install && npm run setup-browser
+# Linux, để xem trước slide đúng phông (chạy ở thư mục gốc của repo):
+sudo apt-get install -y fonts-montserrat libreoffice poppler-utils
+mkdir -p ~/.config/fontconfig/conf.d && cp .agents/skills/rikkei-course-slides/assets/montserrat-bold.conf ~/.config/fontconfig/conf.d/ && fc-cache -f
+```
+
+Trên Windows hoặc macOS, cài phông Montserrat từ Google Fonts và xem slide bằng PowerPoint. Máy không cài được trình duyệt hoặc phông thì vẫn dựng được, nhưng phải ghi trong bàn giao là chưa xem bằng mắt.
+
+| Việc | Cần người phụ trách cung cấp |
+| :--- | :--- |
+| Bắt đầu một môn mới | PM đã duyệt (mục 4) |
+| Đọc hoặc đăng LMS | Kết nối MCP của LMS hoặc `LMS_TOKEN` còn hạn, và yêu cầu nêu đúng môn, đúng phần |
+| Bài đọc dạy dùng phần mềm phải đăng nhập | Ảnh chụp màn hình, nếu agent không vào được công cụ |
+| Exit Quiz trước khi nhập vào LMS | Mở và lưu lại bằng Microsoft Excel trên Windows (định dạng Number). Máy không có Excel thì ghi rõ bước này chưa làm |
+| Sửa HTML hoặc slide của môn cũ | Quyền vào repo `PTIT_Readings` hoặc `PTIT_Slides` |
+| Môn có tệp hỏng | Bản lành của tệp |
+
+## 7. Kiểm tra trước khi bàn giao
 
 - `python scripts/common_utilities/verify_learning_material.py --course "<thư mục môn>"`: cấu trúc, định dạng, từ cấm.
 - `python scripts/common_utilities/audit_citations_and_facts.py --help`: trích dẫn và nguồn.

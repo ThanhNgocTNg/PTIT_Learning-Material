@@ -41,7 +41,7 @@ Khi thực hiện kiểm toán một thư mục hoặc file học liệu, Agent 
 - **Ngôn ngữ & Văn phong:** Các thuật ngữ tiếng Anh chuyên ngành có được giải thích ngắn gọn bằng tiếng Việt không?
 
 ### 3. Tiêu chí I - INTEROPERABLE (Tương tác & Tích hợp LMS) - 25 Điểm
-- **Tính chuẩn hóa CSV:** Các file Quiz `.csv` có tuân thủ đúng cấu trúc cột quy định tại `standards/He_thong_Quiz_Standard.md` không? Có lỗi dấu phẩy hay lỗi ký tự xuống dòng làm vỡ bảng khi import vào Moodle/Canvas không?
+- **Tính chuẩn hóa Quiz:** Các file Quiz `.xlsx` có đúng 16 cột (Lesson Quiz) và 14 cột (Exit Quiz) theo mục 1 của [`.agents/AGENTS.md`](../../AGENTS.md) không? Có lỗi ký tự xuống dòng làm vỡ bảng khi nhập vào LMS không?
 - **Tính nguyên tử (Atomicity):** Mỗi tài nguyên có tập trung vào đúng một bài học/mô-đun không bị phụ thuộc rườm rà vào các file bên ngoài không?
 
 ### 4. Tiêu chí R - REUSABLE & PEDAGOGY (Tái sử dụng & Chất lượng QTKD) - 25 Điểm

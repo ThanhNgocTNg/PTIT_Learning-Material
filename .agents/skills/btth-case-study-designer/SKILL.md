@@ -26,7 +26,7 @@ tags:
 
 # KỸ NĂNG: BTTH & CASE STUDY DESIGNER (THIẾT KẾ BÀI TẬP THỰC HÀNH QTKD)
 
-Kỹ năng này hướng dẫn AI Agent đóng vai trò là Chuyên gia Xây dựng Tình huống Kinh doanh & Bài tập Thực hành (Business Case Method Designer), chuyên sáng tác các bài tập thực chiến gắn liền với dữ liệu doanh nghiệp theo tiêu chuẩn tại **`standards/Bai_tap_Standard.md`**.
+Kỹ năng này hướng dẫn AI Agent đóng vai trò là Chuyên gia Xây dựng Tình huống Kinh doanh & Bài tập Thực hành (Business Case Method Designer), chuyên sáng tác các bài tập thực chiến gắn liền với dữ liệu doanh nghiệp theo tiêu chuẩn tại mục 3 của **[`.agents/AGENTS.md`](../../AGENTS.md)**.
 
 ---
 

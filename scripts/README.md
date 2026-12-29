@@ -19,9 +19,9 @@ Chứa toàn bộ các script Generator, Auditor, Synchronizer, BTVN Builder, Qu
 
 ### 📁 `common_utilities/` (Công cụ dùng chung & Kiểm thử)
 Chứa các script tiện ích chung cho toàn bộ hệ thống:
-- Kiểm tra liên kết, bẫy lỗi (`check_links.py`, `check_quiz_answers.py`...)
-- Đồng bộ LMS (`test_post_quiz.py`, `test_set_reading.py`, `test_add_homework.py`...)
-- Rà soát từ cấm & format (`scan_quiz_forbidden.py`, `standardize_practical_labs.py`...)
+- `verify_learning_material.py`: kiểm định cấu trúc, từ cấm, quiz của một môn. **Dùng cho mọi môn.**
+- `audit_citations_and_facts.py`: kiểm tra trích dẫn và số liệu. **Dùng cho mọi môn.**
+- Các tệp còn lại là script cũ, dùng một lần; hơn một nửa đã hỏng (toàn byte 0). Không dựa vào chúng.
 
 ---
 

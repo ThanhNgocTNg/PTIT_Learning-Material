@@ -24,7 +24,7 @@ Tạo thư mục `learning_material/output/html/<Mã môn>/` gồm:
 # chạy từ thư mục gốc của repo
 S=.agents/skills/html-course-builder/assets/reading-starter
 node $S/build.js learning_material/output/html/MAN202
-node $S/validate.js learning_material/output/html/MAN202 --browser   # cần Playwright: npm install playwright && npx playwright install chromium
+node $S/validate.js learning_material/output/html/MAN202 --browser   # cần chạy trước một lần: npm run setup-browser
 ```
 
 Kết quả: `<Mã môn>_All_In_One.html`, `readings/Session_XX/Lesson_YY/*.html`, `course-manifest.json` (nguồn và mã băm để biết bài nào đã đổi). Ảnh chụp kiểm tra nằm trong `.work/`.

@@ -99,7 +99,7 @@ Chi tiết và các lỗi đã từng gặp: [approved-reading-ux.md](references
 
 ## 7. Cập nhật một bộ HTML đã có
 
-Chỉ làm khi người phụ trách nêu đích danh môn. Bộ cũ có bộ dựng riêng trong `PTIT_Readings/<Mã môn>/`; sửa tại đó, không chuyển sang bộ khởi tạo mới nếu chưa được yêu cầu. SSK101, SSK102, SSK103 và BI301 không dựng lại được bằng lệnh chung, vì tệp nguồn hỏng hoặc thiếu.
+Chỉ làm khi người phụ trách nêu đích danh môn. Bộ cũ có bộ dựng riêng trong `PTIT_Readings/<Mã môn>/`. Chưa có quyền vào repo đó thì hỏi người phụ trách; không dựng lại từ đầu để thay thế. Sửa tại đó, không chuyển sang bộ khởi tạo mới nếu chưa được yêu cầu. SSK101, SSK102, SSK103 và BI301 không dựng lại được bằng lệnh chung, vì tệp nguồn hỏng hoặc thiếu.
 
 ## 8. Kiểm tra trước khi bàn giao
 

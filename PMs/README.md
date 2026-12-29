@@ -28,4 +28,17 @@ Chứa toàn bộ file Excel PM chi tiết từng buổi học (Sessions, Lesson
 *(Các file này cũng được đồng bộ với `learning_material/documents/` để phục vụ các script sinh học liệu tự động).*
 
 ### 3. `02_Outlines_27_Courses/`
-Lưu trữ toàn bộ 27 thư mục đề cương môn học dạng Markdown/Text chuẩn bị phát triển trong các giai đoạn tiếp theo (`AI202`, `DA203`, `MAN202`, `SSK204`, `PRJ101`...). Có 18/27 đề cương đang hỏng hoặc chứa nội dung không liên quan; mở kiểm tra trước, tệp hỏng thì báo người phụ trách.
+**Không dùng.** Toàn bộ tệp trong 27 thư mục này đã hỏng hoặc chứa nội dung của tệp khác (kiểm tra 29/12/2026). Giữ lại vì chính sách không xóa.
+
+Thông tin chung của từng môn (học kỳ, số buổi, công cụ, môn tiên quyết) còn nguyên tại `learning_material/obsidian_vault/Học kỳ <số>/`. Ở đó chưa có danh sách buổi, bài và CLO, nên môn mới vẫn cần PM chi tiết; xem mục 4 của [`AGENTS.md`](../AGENTS.md).
+
+### 4. Tình trạng PM chi tiết
+
+| Tình trạng | Môn |
+| :--- | :--- |
+| Mở được trong `01_Course_PMs/` | AI101, MAN101, MKT101, AI301, DA301, SKL104 |
+| Chỉ có trong `learning_material/documents/` | DA101, SKL105 |
+| Tệp hỏng ở cả hai nơi | SEL101, SSK101, SSK102, SSK103 |
+| Chưa có tệp PM | BI301, PRJ101 và mọi môn từ kỳ II đến kỳ V của K26 |
+
+Khi soạn PM mới, theo cấu trúc của `AI101 - AI Foundation.xlsx` (trang `CLO môn học` và `PM chi tiết`). `PM_Template_Standard.xlsx` là ví dụ của môn lập trình Python.

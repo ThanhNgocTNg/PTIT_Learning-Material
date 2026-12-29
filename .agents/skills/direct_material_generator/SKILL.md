@@ -38,7 +38,8 @@ flowchart TD
 1. **Vị trí tệp PM đầu vào:**
    - Mở và đọc file Excel chương trình khung chi tiết trực tiếp tại:  
      👉 [**`PMs/01_Course_PMs/[QTKD K25 hoặc QTKD K26]/[Mã môn] - [Tên môn].xlsx`**](../../../PMs/01_Course_PMs/)
-   - *(Nếu là môn mới chưa có trong `01_Course_PMs`, đọc đề cương tại [**`PMs\02_Outlines_27_Courses\`**](../../../PMs/02_Outlines_27_Courses/) hoặc yêu cầu người dùng cung cấp)*.
+   - DA101 và SKL105 chỉ có PM tại [`learning_material/documents/`](../../../learning_material/documents/).
+   - Môn mới chưa có PM trong `01_Course_PMs`: dừng ở bước này và làm theo mục 4 "Môn mới chưa có PM chi tiết" của [`AGENTS.md`](../../../AGENTS.md). Không dùng `PMs/02_Outlines_27_Courses/` vì các tệp ở đó đã hỏng.
 2. **Trích xuất thông tin cốt lõi:**
    - Mã môn (`course_code`), Tên môn (`course_name`), Số tín chỉ, Tổng số Session.
    - Với từng Session: Tiêu đề buổi học, Loại buổi (Lý thuyết / Thực hành / Mini-Project / Thi), Danh sách các Lesson (ID, Tên bài, Mục tiêu chi tiết, Chuẩn đầu ra CLO/PLO, Bối cảnh doanh nghiệp thực tế).

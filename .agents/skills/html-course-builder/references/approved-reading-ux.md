@@ -67,7 +67,7 @@ Ghi nhận từ các lần sửa DA101 ngày 08–09/12/2026. Áp dụng các l�
 
 ## Điểm tham chiếu DA101
 
-Workspace tại thời điểm ghi nhận: `C:/Users/Admin/Documents/Codex/MAN101/DA101`. Dùng để tìm ví dụ nếu còn tồn tại, không coi là phụ thuộc bắt buộc của skill hoặc nội dung để sao chép sang môn khác.
+Các tệp dưới đây nằm trong thư mục `DA101/` của repo `PTIT_Readings`, không có trong repo này. Dùng để tìm ví dụ nếu có quyền vào, không coi là phụ thuộc bắt buộc của skill hoặc nội dung để sao chép sang môn khác.
 
 - `CONTENT_REVIEW.txt`, `content-review-validation.json`: kết quả rà nội dung và các hoạt động đã sửa.
 - `content-alignment.js`, `active-runtime.js`: ánh xạ nội dung và migration ghi chú.

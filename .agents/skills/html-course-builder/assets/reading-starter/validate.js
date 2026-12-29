@@ -42,7 +42,7 @@ for (const d of manifest.datasets) if (hash(path.join(sourceRoot, d.source)) !==
 
 async function browserChecks() {
   let chromium;
-  try { ({chromium} = require('playwright')); } catch { return fail('Chưa có Playwright nên chưa kiểm được bố cục trên trình duyệt.'); }
+  try { ({chromium} = require('playwright')); } catch { return fail('Chưa có Playwright nên chưa kiểm được bố cục trên trình duyệt. Chạy: npm run setup-browser'); }
   const browser = await chromium.launch(), shots = path.join(courseDir, '.work', 'screens');
   fs.mkdirSync(shots, {recursive: true});
   const targets = [{id: 'tong-hop', html: manifest.combined}, ...manifest.lessons];
