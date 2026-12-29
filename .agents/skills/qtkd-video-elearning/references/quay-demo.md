@@ -13,7 +13,7 @@ Không quay màn hình liên tục. **Chụp từng trạng thái thật** của
 
 ## Khai bước trong `buoc.tsx`
 
-`mãCâu: {t: 'tên bước', k: [{p, ...}]}`; `p` là vị trí trong câu đọc (0 đầu, 1 cuối, hơn 1 là khoảng nghỉ). Toạ độ tính trên ảnh gốc, khai kích thước trong `SIZE`.
+`mãCâu: {t: 'tên bước', k: [{p, ...}]}`; `p` là vị trí trong câu đọc (0 đầu, 1 cuối). Muốn đặt mốc trong khoảng nghỉ thì dùng `e` = số giây tính ngược từ hết khoảng nghỉ, ví dụ `{e: 0.5, cur, click: 1}` để người xem đọc xong prompt rồi mới bấm gửi. Toạ độ tính trên ảnh gốc, khai kích thước trong `SIZE`.
 
 | Khoá | Ý nghĩa |
 |---|---|
@@ -26,4 +26,4 @@ Không quay màn hình liên tục. **Chụp từng trạng thái thật** của
 | `fx`, `n` | công thức có chú thích, hiện tới phần thứ `n` |
 | `hide` | ẩn con trỏ |
 
-Lưu ý: chỗ bấm phải nằm trong `cam`. Rê chuột trước, bấm ở cuối câu, đổi ảnh ở câu sau. Nhãn không đè lên chữ người xem cần đọc; không có chỗ thì chỉ dùng khung. Ảnh mới giữ ít nhất 1,5 giây trước khi khoanh.
+Lưu ý: chỗ bấm phải nằm trong `cam`. Rê chuột trước, bấm ở cuối câu, đổi ảnh ở câu sau. Nhãn không đè lên chữ người xem cần đọc; không có chỗ thì chỉ dùng khung. Ảnh kết quả đứng yên ít nhất 3 giây trước khi khoanh. Khi rà kết quả, giữ yên khung nhìn và đặt nhãn ở lề trái, chỉ khung di chuyển.

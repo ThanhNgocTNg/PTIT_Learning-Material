@@ -13,7 +13,9 @@ Biến môi trường: CHROME = đường dẫn Chrome/headless shell (nếu Rem
 import hashlib, importlib.util, json, os, re, shutil, subprocess, sys
 from pathlib import Path
 SKILL = Path(__file__).resolve().parent.parent; ENG = SKILL / 'engine'; TS = SKILL / 'assets'
+IO = -19  # intro, outro: chỗ to nhất nhỏ hơn giọng giảng (-16 LUFS) khoảng 3 LU, vì nhạc dày nghe to hơn lời nói cùng mức
 FPS, DOAN = 30, 3600  # mỗi đoạn dựng 2 phút
+TOC_DO = 0.946  # tốc độ đọc đã được duyệt. Video bị chê nhanh thì tăng khoảng nghỉ trong script.py, không giảm số này
 
 def ff():
     if shutil.which('ffmpeg'): return shutil.which('ffmpeg')
@@ -49,6 +51,9 @@ def kiem_tra(b, *_):
         if s in demo: ly = 0
         elif s not in ('bia', 'nho', 'luyen', 'ket') and not any(p['canh'] == s for p in B['phan']): ly += 1
         if ly > 2: luu.append(f'cảnh {s}: đã 3 cảnh lý thuyết liền nhau chưa có demo')
+    for sc, i, cap, sp, pa in L:
+        r = re.search(rf'^\s*{i}: \{{.*$', buoc, re.M); r = r[0] if r else ''
+        if 'type: {' in r and 'l: [[' not in r and pa < 1.8: luu.append(f'{i}: gõ đoạn dài mà chỉ nghỉ {pa}s, nên từ 1,8s để người xem đọc')
     root = next((p for p in SKILL.parents if (p / 'learning_material').is_dir()), None); src = root / B['nguon'] if root else None
     if src and src.exists():
         t = (str(src) + src.read_text('utf-8')[:3000]).lower()
@@ -63,15 +68,18 @@ def giong(b, *only):
     import numpy as np, soundfile as sf
     v = b / '_lam/voice'; v.mkdir(parents=True, exist_ok=True); tts, out = None, []; os.environ.setdefault('HF_HUB_DISABLE_XET', '1')
     for sc, i, cap, sp, pa in loi_giang(b):
-        sp = sp or cap; h = hashlib.md5(sp.encode()).hexdigest()[:8]; w, m = v / f'{i}.wav', v / f'{i}.txt'
-        if not (w.exists() and m.exists() and m.read_text() == h) or i in only:
+        sp = sp or cap; h = hashlib.md5(sp.encode()).hexdigest()[:8]; w, m, g = v / f'{i}.wav', v / f'{i}.txt', v / f'{i}_goc.wav'
+        cu = m.read_text().split() if m.exists() else []
+        if i in only or not (cu[:1] == [h] and (cu == [h, str(TOC_DO)] and w.exists() or g.exists())):
             if tts is None:
                 from vieneu import Vieneu; tts = Vieneu()
             a = np.asarray(tts.infer(sp, voice='Hải Đăng'), dtype=np.float32).reshape(-1); sr = tts.sample_rate
             n = int(.02 * sr); r = np.array([np.abs(a[k:k + n]).max() for k in range(0, len(a), n)]); ix = np.where(r > .012)[0]  # cắt lặng hai đầu
-            sf.write(v / '_t.wav', a[max(0, ix[0] * n - int(.03 * sr)):min(len(a), (ix[-1] + 1) * n + int(.08 * sr))], sr)
-            subprocess.run([ff(), '-y', '-loglevel', 'error', '-i', v / '_t.wav', '-af', 'atempo=0.946,loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '48000', '-ac', '1', w], check=True)
-            m.write_text(h); print(i, end=' ', flush=True)
+            sf.write(g, a[max(0, ix[0] * n - int(.03 * sr)):min(len(a), (ix[-1] + 1) * n + int(.08 * sr))], sr)
+            cu = []; print(i, end=' ', flush=True)
+        if cu != [h, str(TOC_DO)] or not w.exists():
+            subprocess.run([ff(), '-y', '-loglevel', 'error', '-i', g, '-af', f'atempo={TOC_DO},loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '48000', '-ac', '1', w], check=True)
+            m.write_text(f'{h} {TOC_DO}')
         x, sr = sf.read(w); out.append(dict(scene=sc, id=i, cap=cap, sp=sp, dur=round(len(x) / sr, 3), pause=pa))
     (b / 'lines.json').write_text(json.dumps(out, ensure_ascii=False, indent=0), 'utf-8')
     d = sum(o['dur'] for o in out); t = d + sum(o['pause'] for o in out); n = sum(len(o['sp'].replace('-', ' ').split()) for o in out)
@@ -80,7 +88,7 @@ def giong(b, *only):
 def chuan_bi(b, *_):
     pub = b / '_lam/public'; (pub / 's').mkdir(parents=True, exist_ok=True)
     for f in [*TS.glob('*.png'), TS / 'click.wav', *(TS / 'fonts').glob('*.woff2')]: shutil.copy(f, pub / f.name)
-    shutil.copytree(b / '_lam/voice', pub / 'v', dirs_exist_ok=True)
+    shutil.copytree(b / '_lam/voice', pub / 'v', dirs_exist_ok=True, ignore=shutil.ignore_patterns('*_goc.wav', '*.txt'))
     from PIL import Image, ImageFilter
     for f in (b / 'anh').glob('*.png'):
         o = pub / 's' / f.name
@@ -111,11 +119,16 @@ def dung(b, *_):
     if not w.exists(): run(['npx', 'remotion', 'render', 'src/index.tsx', 'Lesson', w, f'--public-dir={pub}', '--codec=wav', f'--concurrency={os.cpu_count()}', '--log=error', *br], cwd=ENG)
     run([ff(), '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', ls, '-i', w, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', b / '_lam/bai.mp4']); print(b / '_lam/bai.mp4', f'{n / FPS / 60:.1f} phút')
 
+def do_to(f):
+    """độ to lớn nhất trong 3 giây liên tiếp (LUFS)"""
+    t = subprocess.run([ff(), '-hide_banner', '-nostats', '-i', str(f), '-vn', '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    return max(float(x) for x in re.findall(r' S:\s*(-?[\d.]+)', t))
+
 def ghep(b, *a):
     ra = b / f'_lam/{b.resolve().name}.mp4'; db = float(a[0]) if a else -15; f = ff()
     d = sum(round((l['dur'] + l['pause']) * FPS) for l in json.loads((b / 'lines.json').read_text('utf-8'))) / FPS
     V = 'scale=1920:1080,fps=30,setsar=1,format=yuv420p'; A = 'aresample=48000,aformat=channel_layouts=stereo'; N = 'loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000'
-    g = (f'[0:v]{V}[v0];[1:v]{V}[v1];[2:v]{V}[v2];[0:a]{A},{N}[a0];[2:a]{A},{N}[a2];[1:a]{A},apad,atrim=0:{d:.3f},asplit[g][k];'
+    g = (f'[0:v]{V}[v0];[1:v]{V}[v1];[2:v]{V}[v2];[0:a]{A},volume={IO - do_to(TS / 'intro.mp4'):.1f}dB[a0];[2:a]{A},volume={IO - do_to(TS / 'outro.mp4'):.1f}dB[a2];[1:a]{A},apad,atrim=0:{d:.3f},asplit[g][k];'
          f'[3:a]{A},atrim=0:{d:.3f},volume={db}dB,afade=t=in:d=2.5,afade=t=out:st={d - 3.5:.2f}:d=3.5[m];[m][k]sidechaincompress=threshold=0.03:ratio=3:attack=60:release=900[n];'
          f'[g][n]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89[a1];[v0][a0][v1][a1][v2][a2]concat=n=3:v=1:a=1[v][a]')
     run([f, '-y', '-loglevel', 'error', '-i', TS / 'intro.mp4', '-i', b / '_lam/bai.mp4', '-i', TS / 'outro.mp4', '-stream_loop', '-1', '-i', TS / 'nhac_nen.mp3', '-filter_complex', g,

@@ -13,5 +13,5 @@ Thành phần có sẵn trong `engine/src/base.tsx`: `Title`, `Mark`, `Card`, `P
 - `logo.png`: https://rikkei.edu.vn/wp-content/uploads/2025/09/Logo.png
 - `re_bia.png`, `re_phan.png`: slide 1 và 3 của mẫu RE, đã bỏ chữ mẫu.
 - `intro.mp4`, `outro.mp4`: bản Verse 3 (2025.08.12), nén lại cho nhẹ, giữ 1920×1080.
-- `nhac_nen.mp3`: tạo bằng `scripts/tao_nhac_nen.py`, không có bản quyền bên thứ ba.
+- `nhac_nen.mp3`: tạo bằng `scripts/tao_nhac_nen.py`, ukulele, chuông gõ, vỗ tay nhẹ, 112 BPM, không có bản quyền bên thứ ba. Không dùng nhạc chậm, gây buồn ngủ.
 - `fonts/`: Montserrat, Plus Jakarta Sans, Be Vietnam Pro, Patrick Hand (giấy phép OFL).

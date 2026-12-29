@@ -6,7 +6,7 @@ import {OFF, SIZE, STEPS} from './lesson/buoc';
 const W = 1720, H = 784, X = 100, Y = 158;
 type E = K & {f: number; line: string};
 const EV: Record<string, E[]> = {}, SHOTS: Record<string, string[]> = {};
-for (const s of SCENES) { const a: E[] = []; for (const l of s.lines) for (const k of STEPS[l.id]?.k ?? []) a.push({...k, f: Math.max(0, at(l.id, k.p)), line: l.id}); a.sort((x, y) => x.f - y.f); EV[s.id] = a; SHOTS[s.id] = [...new Set(a.map((k) => k.shot).filter(Boolean) as string[])]; }
+for (const s of SCENES) { const a: E[] = []; for (const l of s.lines) for (const k of STEPS[l.id]?.k ?? []) a.push({...k, f: Math.max(0, k.e !== undefined ? l.from - s.from + l.len - Math.round(k.e * F) : at(l.id, k.p ?? 0)), line: l.id}); a.sort((x, y) => x.f - y.f); EV[s.id] = a; SHOTS[s.id] = [...new Set(a.map((k) => k.shot).filter(Boolean) as string[])]; }
 const last = <T,>(a: E[], f: number, g: (e: E) => T | undefined): [T | undefined, number, T | undefined] => { let v: T | undefined, p: T | undefined, t = 0; for (const e of a) { if (e.f > f) break; const x = g(e); if (x !== undefined) { p = v; v = x; t = e.f; } } return [v, t, p]; };
 export const Demo: React.FC<{scene: string}> = ({scene}) => {
   const f = useCurrentFrame(), ev = EV[scene], sc = SCENES.find((s) => s.id === scene)!;

@@ -15,7 +15,9 @@ Bài mẫu đầy đủ mã nguồn: [vi_du/AI101_S02_L02](vi_du/AI101_S02_L02).
 3. Hiện thành phần của công thức, câu lệnh là chưa đủ. Lời giảng phải nói lại bằng câu thường: "Dùng hàm LEFT để lấy 2 ký tự bên trái của ô E2".
 4. Tính năng (menu, nút, phím) cũng vậy: dùng để làm gì, vì sao dùng ở đây, rồi mới bấm.
 5. **Lỗi thường gặp phải làm thật trên công cụ** cho người xem thấy hậu quả, rồi sửa lại.
-6. Mở bài bằng một tình huống công việc cụ thể gây tò mò. Dẫn từ tình huống tới lý thuyết, không đọc mục lục.
+6. **Nhịp chậm, giọng giữ nguyên tốc độ.** Đoạn prompt, công thức, sơ đồ nhiều chữ phải có khoảng nghỉ đủ để đọc. Giãn nhịp bằng khoảng nghỉ và câu xem lại, không bằng cách đọc chậm.
+7. **Có kết quả thì dừng lại xem kết quả.** Cho hiện trọn kết quả vài giây, rồi rà từng phần: phần nào đúng yêu cầu, phần nào chưa, khoanh đúng chỗ đang nói. Trước khi gửi một prompt dài cũng rà lại đủ các thành phần.
+8. Mở bài bằng một tình huống công việc cụ thể gây tò mò. Dẫn từ tình huống tới lý thuyết, không đọc mục lục.
 
 **Lời nói:** ngôn ngữ chuẩn, tự nhiên của giảng viên. Không ẩn dụ gượng ép, không từ suồng sã. Đọc [references/loi-giang.md](references/loi-giang.md) trước khi viết.
 
@@ -23,7 +25,7 @@ Bài mẫu đầy đủ mã nguồn: [vi_du/AI101_S02_L02](vi_du/AI101_S02_L02).
 - Logo `assets/logo.png` (từ rikkei.edu.vn). Không thay bằng logo khác hoặc gõ chữ thay logo.
 - Bìa, chuyển phần và kết theo **mẫu slide RE** (đã dựng sẵn trong bộ máy). Phần giảng giữ kiểu chữ, màu và bố cục của bài mẫu.
 - Tên Session và Lesson **đúng nguyên văn bài đọc**.
-- Luôn có intro, outro và nhạc nền nhẹ. Lệnh `ghep` tự thêm.
+- Luôn có intro, outro và nhạc nền tươi trẻ, nhỏ hơn giọng. Intro và outro nghe ngang mức bài giảng, không to hơn. Lệnh `ghep` tự thêm và tự cân bằng.
 
 **Giọng:** Hải Đăng (VieNeu-TTS, chạy ngay trên máy, không dùng Google Colab), tốc độ đã khóa trong `dung_video.py`.
 
@@ -53,8 +55,8 @@ Nếu người yêu cầu muốn duyệt lời trước, gửi lời giảng sau
 - [ ] Mỗi khái niệm có demo ngay sau; mỗi thao tác có lý do; mỗi lỗi được làm thật.
 - [ ] Lời nói về kết quả demo đúng với ảnh chụp (con số, câu chữ).
 - [ ] Khung đỏ/xanh ôm đúng chữ; nhãn không che nội dung; con trỏ tới nơi rồi mới bấm; chỗ bấm nằm trong khung hình.
-- [ ] Chữ được gõ xong trước khi bấm gửi; ảnh kết quả đứng yên đủ lâu để đọc.
+- [ ] Chữ được gõ xong trước khi bấm gửi, có thời gian đọc rồi mới bấm; mọi kết quả đều được xem lại từng phần.
 - [ ] Không có thông tin cá nhân, lịch sử chat. Tình huống giả định có ghi chú trên màn hình.
-- [ ] Bìa đúng tên Session, Lesson. Có logo, intro, outro, nhạc nền nhỏ hơn giọng rõ rệt.
+- [ ] Bìa đúng tên Session, Lesson. Có logo, intro, outro; intro/outro không to hơn bài giảng; nhạc nền nhỏ hơn giọng rõ rệt.
 - [ ] Nghe lại các từ tiếng Anh; máy không nghe được thì nói rõ với người nhận là chưa nghe.
 - [ ] Không tải lên LMS khi chưa được yêu cầu.

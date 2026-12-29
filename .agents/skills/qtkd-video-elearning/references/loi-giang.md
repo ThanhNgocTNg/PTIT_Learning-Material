@@ -33,6 +33,17 @@ Gọi đúng tên sự vật. Nếu phải giải thích ẩn dụ thì bỏ ẩ
 - Rikkei → "Ri-cây"; data → "đa-ta"; Shift → "síp"; Zalo → "Da-lô"; file → "phai"; SUMIFS → "săm íp"; HS → "hát ét". Giữ nguyên: Gemini, prompt, email, Enter, Lesson.
 - Tránh từ khó đọc nếu có cách nói Việt: "phiếu giảm giá" thay "voucher".
 
-Nghỉ: 0,3-0,5 giây giữa câu cùng ý, 0,8-1,0 giây sau thao tác hoặc khi người xem cần đọc màn hình.
+Khoảng nghỉ sau câu:
+
+| Sau câu… | Nghỉ (giây) |
+|---|---|
+| nối tiếp cùng ý | 0,3-0,6 |
+| làm hiện một ý ngắn trên hình | 0,9-1,3 |
+| làm hiện nhiều chữ, sơ đồ, ví dụ so sánh | 1,8-2,5 |
+| gõ xong một phần prompt hoặc công thức dài | 2-3 |
+| vừa hiện kết quả (câu "Đây là email Gemini trả về") | 3-4, đứng yên, chưa khoanh |
+| rà từng phần của kết quả | 1,5-2,2 |
+
+Mỗi kết quả có ít nhất một câu giới thiệu và một câu rà lại. Kết quả quá dài thì nhắc người xem có thể tạm dừng video để đọc kỹ.
 
 Cảnh đặc biệt: `bia` (bìa), `nho` (ghi nhớ: câu đầu dẫn, mỗi câu sau một ý trong `bai.json`), `luyen` (luyện tập, một câu), `ket`; cảnh chuyển phần đặt tên theo `phan[].canh` trong `bai.json`.
