@@ -34,6 +34,7 @@ VAI_QUAN_LY = r"(?:bạn là|đóng vai|trong vai|với vai trò|vai trò là)\W
 NHIEU_VO_LY = ["sủa", "gấp máy bay", "máy bay giấy", "tuổi của giám đốc", "chiều cao cổng", "phần mềm paint", "microsoft paint",
                "tắt máy tính", "đi ngủ", "con chó", "con mèo", "xem bói", "bốc thăm", "tung đồng xu"]
 HOI_THUOC_LONG = r"^(?:hãy |em hãy |anh/chị hãy )?(?:trình bày|liệt kê|kể tên|nêu|định nghĩa|phát biểu|cho biết định nghĩa)\b"
+COT_LO_DAP_AN = r"giải pháp chuẩn|lời thoại chuẩn|hành động chuẩn|nguyên nhân gốc|cách xử lý (?:đúng|chuẩn)|đáp án|phân loại đúng"
 GIU_CHO = [r"\bTODO\b", r"\bTBD\b", r"lorem ipsum", r"\[(?:điền|chèn|tên doanh nghiệp|nội dung)[^\]]*\]", r"\bcon (?:chó|mèo|chim)\b"]
 
 
@@ -172,6 +173,10 @@ class KiemTra:
                 self.ghi("Giao vai quản lý cấp cao cho sinh viên năm nhất", fp, re.search(VAI_QUAN_LY, de, flags=re.I).group(0))
             if re.search(r"\bmarkdown\b|\.md\b", muc(md, 6), flags=re.I):
                 self.ghi("Yêu cầu nộp Markdown", fp, "nên là Word, Google Docs, PDF hoặc Google Sheets")
+            dong = muc(md, 4).splitlines()
+            lo = [d.strip() for d, sau in zip(dong, dong[1:]) if d.count("|") >= 3 and re.fullmatch(r"[\s|:-]+", sau) and re.search(COT_LO_DAP_AN, d, flags=re.I)]
+            if lo:
+                self.ghi("Bảng dữ liệu có cột chứa sẵn lời giải", fp, re.search(COT_LO_DAP_AN, lo[0], flags=re.I).group(0))
             so_de = set(re.findall(r"\d[\d.,]*\d", "\n".join(muc(md, i) for i in range(1, 7))))
             la = [x for x in re.findall(r"\d[\d.,]*\d", re.sub(r"\([^)]*điểm[^)]*\)", "", muc(md, 7)))
                   if x not in so_de and len(re.sub(r"\D", "", x)) >= 4 and not re.fullmatch(r"(?:19|20)\d\d", x)]
@@ -335,7 +340,7 @@ def in_ket_qua(loi, day_du=False, co_khai_niem=True):
     print("vẫn phải làm phần đọc bằng mắt trong .agents/skills/tranh-lap-loi-feedback/SKILL.md")
     print("=" * 80)
     if not co_khai_niem:
-        print("[CHƯA KIỂM] Dùng kiến thức chưa dạy: cần bảng khái niệm (--khai-niem). Đây là lỗi bị góp ý nhiều nhất.")
+        print("[CHƯA KIỂM] Dùng kiến thức chưa dạy: cần bảng khái niệm (--khai-niem). Lỗi này tái diễn qua nhiều vòng feedback.")
     if not loi:
         print("Không phát hiện dấu hiệu nào.")
     for loai, ds in sorted(loi.items(), key=lambda x: -len(x[1])):

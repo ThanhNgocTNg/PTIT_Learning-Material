@@ -55,9 +55,16 @@ Lưu ở nơi làm việc, không đưa vào thư mục giao cho sinh viên.
 - Đề, dữ liệu, phiếu bài làm, rubric khớp từng nhiệm vụ.
 
 **BTVN**
-- Đủ dữ kiện để làm. Rubric không chứa đáp số và không chấm điều đề chưa yêu cầu.
+- Đủ dữ kiện để làm. Bảng dữ liệu chỉ có hiện tượng, không có cột "nguyên nhân", "giải pháp chuẩn", "lời thoại chuẩn" (131/255 bài SEL101 từng lộ như vậy). Rubric không chứa đáp số và không chấm điều đề chưa yêu cầu.
+- Mức Sáng tạo và Thiết kế có ràng buộc đo được: ngân sách, thời gian, nhân sự (46/51 bài Sáng tạo của SEL101 từng thiếu).
 - Mọi nhiệm vụ đều có điểm. Có mã CLO. Việc đúng vai nghề; không giao tình huống trái pháp luật hoặc đạo đức.
 - Nộp Word, Google Docs, PDF hoặc bảng tính; không yêu cầu nộp Markdown.
+
+**Bài dạy hoặc dùng công cụ** (Sheets, Docs, Slides, Drive, Gemini…)
+- Chọn một nền tảng cho cả buổi; tên menu, phím tắt lấy từ đúng nền tảng đó. SSK102 từng dùng SmartArt của PowerPoint và Table `Ctrl + T` của Excel trong bài Google.
+- Mở công cụ thật để đối chiếu trước khi viết, vì tính năng thay đổi (ví dụ Jamboard đã ngừng). Nêu rõ tính năng nào cần tài khoản trả phí.
+- Mẹo hoặc quy tắc 6x6, 60-30-10, "tối đa 2 phông" viết là gợi ý, không viết là chuẩn bắt buộc.
+- Thao tác được chấm ở buổi thực hành phải đã dạy ở buổi lý thuyết trước đó.
 
 **HTML**
 - Hướng dẫn và gợi ý viết riêng, không để ô trống. Có phản hồi đúng, sai; sửa được lựa chọn nhầm.
