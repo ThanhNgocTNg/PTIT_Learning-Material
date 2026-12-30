@@ -8,7 +8,7 @@ Gồm 6 Lesson Quizzes + 6 Exit Quizzes (tổng cộng 300 câu hỏi chất lư
 import os
 from quiz_builder_helper import build_lesson_quiz, build_exit_quiz
 
-COURSE_ROOT = r"d:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation"
+COURSE_ROOT = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
 
 def make_session_09():
     s_folder = os.path.join(COURSE_ROOT, "Session 09 - Bảng tổng hợp (Pivot table)", "Quiz")

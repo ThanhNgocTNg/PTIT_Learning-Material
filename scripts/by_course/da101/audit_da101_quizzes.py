@@ -1,7 +1,7 @@
 import os, glob, re, openpyxl
 from collections import Counter
 
-BASE = r'd:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation'
+BASE = r'd:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation'
 
 EXPECTED_LESSON_HEADERS = [
     'question_content', 'type', 'points',

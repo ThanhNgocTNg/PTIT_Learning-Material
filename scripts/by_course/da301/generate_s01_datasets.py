@@ -4,7 +4,7 @@ import random
 
 random.seed(42)
 
-dir_datasets = r'output\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent\Session 01 - Thiết kế hệ thống Agentic Data Analytics\Datasets'
+dir_datasets = r'Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent\Session 01 - Thiết kế hệ thống Agentic Data Analytics\Datasets'
 p_workflow = os.path.join(dir_datasets, 'mwg_manual_reporting_workflow.csv')
 
 stores = []

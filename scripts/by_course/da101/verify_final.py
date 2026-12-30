@@ -10,7 +10,7 @@ for sk, items in ct["sessions"].items():
         if it["role"] == "BTTH_MAIN":
             print(f"{sk} MAIN {it['filename']}: raw={it['raw_rows']}, cols={it['col_count']}, dups={it['exact_dups']}, uniq={it['unique_rows']}, bad_q={it['invalid_qty_or_error_rows']}, valid_ord={it['valid_completed_orders']}, rev={it['valid_net_revenue_vnd']}, gp={it['gross_profit_vnd']}, np={it['net_profit_vnd']}")
 
-base = r"d:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation"
+base = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
 bad_files = []
 for root, _, files in os.walk(base):
     for fn in files:

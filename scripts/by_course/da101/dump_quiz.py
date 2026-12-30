@@ -1,6 +1,6 @@
 import os, sys, openpyxl
 
-BASE = r'd:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation'
+BASE = r'd:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation'
 
 def find_file(pattern):
     for root, _, files in os.walk(BASE):

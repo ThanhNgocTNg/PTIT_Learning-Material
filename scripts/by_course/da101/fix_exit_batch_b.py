@@ -1,6 +1,6 @@
 import os, openpyxl
 
-BASE = r'd:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation'
+BASE = r'd:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation'
 
 def update_exit_quiz(rel_path, updates):
     path = os.path.join(BASE, rel_path)

@@ -14,7 +14,7 @@ Tuân thủ 100% Tiêu chuẩn LMS:
 
 import os
 
-COURSE_ROOT = r"d:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation"
+COURSE_ROOT = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
 
 LEVEL_CONFIG = {
     "M1": ("Mức 1: Vận dụng cơ bản (VDCB) - EASY", "35 phút", "450 - 550 từ", 3),

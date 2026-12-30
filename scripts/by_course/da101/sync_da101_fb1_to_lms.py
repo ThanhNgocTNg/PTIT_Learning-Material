@@ -36,7 +36,7 @@ MCP_URL = "https://lmsapi.rikkeiedu.com/v1/mcp"
 STAFF_API = "https://lmsapi.rikkeiedu.com/v1/staff"
 TOKEN = os.environ.get("LMS_TOKEN", "")
 
-COURSE_DIR = os.path.join(ROOT, r"output\QTKD K26\DA101 - Data Analyst Foundation")
+COURSE_DIR = os.path.join(ROOT, r"Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation")
 BAK_DIR = os.path.join(ROOT, r"backups\output_bak\learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation_pre_fb2_20261219")
 MANIFEST_PATH = os.path.join(ROOT, r"scripts\by_course\da101\drive_manifest.json")
 

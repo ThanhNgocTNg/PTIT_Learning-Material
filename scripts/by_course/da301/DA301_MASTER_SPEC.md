@@ -8,7 +8,7 @@
   - Cấu trúc gói Kỹ năng nghiệp vụ (`SKILL.md`, `instructions.md`, `references/`, `scripts/`).
   - Khái niệm cơ bản về MCP (Model Context Protocol), Dual Verification (Kiểm chứng hai lớp) và Human-in-the-loop (Bước con người kiểm duyệt).
 - **Đường dẫn xuất bản học liệu:**
-  `D:\Tài nguyên học tập\output\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent`
+  `D:\Tài nguyên học tập\Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent`
 - **Công cụ triển khai xuyên suốt:** `Google Antigravity` (kết hợp `MCP` ở các buổi tích hợp dữ liệu đa nguồn).
 
 ---

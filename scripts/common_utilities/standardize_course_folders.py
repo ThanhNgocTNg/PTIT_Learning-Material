@@ -3,7 +3,7 @@
 standardize_course_folders.py
 ================================================================================
 Chuẩn hóa cấu trúc thư mục học liệu đồng nhất 100% cho toàn bộ các môn trong
-output/ theo quy chuẩn LMS K26 thống nhất:
+Học liệu đầu ra/ theo quy chuẩn LMS K26 thống nhất:
 
   [Mã môn] - [Tên môn]/
   ├── 00_Tai_Lieu_Chung/        (Chỉ tạo khi môn có tài liệu chung cấp môn)
@@ -29,7 +29,7 @@ import hashlib
 sys.stdout.reconfigure(encoding='utf-8')
 
 BASE = r"d:\Tài nguyên học tập"
-PMS_ROOT = os.path.join(BASE, "output")
+PMS_ROOT = os.path.join(BASE, "Học liệu đầu ra")
 ARCHIVE_ROOT = os.path.join(BASE, "backups", "output_bak", "reorg_archive_20261125")
 
 
@@ -272,7 +272,7 @@ def standardize_course(cohort, course_name):
 
 def main():
     print("=" * 90)
-    print("CHUẨN HÓA CẤU TRÚC THƯ MỤC ĐỒNG NHẤT CHO TOÀN BỘ 13 MÔN HỌC (output)")
+    print("CHUẨN HÓA CẤU TRÚC THƯ MỤC ĐỒNG NHẤT CHO TOÀN BỘ 13 MÔN HỌC (Học liệu đầu ra)")
     print("=" * 90)
 
     for cohort in ["QTKD K25", "QTKD K26"]:

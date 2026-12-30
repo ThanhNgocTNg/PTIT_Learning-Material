@@ -27,7 +27,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = r"d:\Tài nguyên học tập"
 COURSE_DIR = os.path.join(
-    ROOT, r"output\QTKD K26\DA101 - Data Analyst Foundation"
+    ROOT, r"Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
 )
 BAK_DIR = os.path.join(
     ROOT, r"backups\output_bak\learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation"

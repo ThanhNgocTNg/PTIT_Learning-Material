@@ -13,7 +13,7 @@ import pandas as pd
 
 random.seed(42)
 
-BASE_DIR = r"output\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+BASE_DIR = r"Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 BAK_DIR = r"backups\output_bak\learning_material\output\pms\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 OUTLINE_FILE = r"C:\Users\Admin\.gemini\antigravity\brain\e5246745-1103-4063-88ec-6e7da118a21c\.system_generated\steps\6268\output.txt"
 DRIVE_ROOT_ID = "1PERn2pDLKlYY46qstOKGDLcRgVAHPEe_"

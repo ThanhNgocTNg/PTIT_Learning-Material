@@ -24,7 +24,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 COURSE_ID = "6af53721cb04c964ce4d75f6"
 MCP_URL = "https://lmsapi.rikkeiedu.com/v1/mcp"
 TOKEN = os.environ.get("LMS_TOKEN", "")
-BASE_DIR = r"output\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+BASE_DIR = r"Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 
 LEVEL_MAP = {
     "M1": ("EASY", 45),

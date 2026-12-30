@@ -31,7 +31,7 @@ import sys
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-COURSE_DIR = r"d:\Tài nguyên học tập\output\QTKD K26\AI101 - AI Foundation"
+COURSE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\AI101 - AI Foundation"
 
 
 # ==============================================================================

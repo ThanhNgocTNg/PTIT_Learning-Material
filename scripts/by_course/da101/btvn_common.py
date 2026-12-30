@@ -8,7 +8,7 @@ Enforces 100% compliance with ptit_homework_builder & verify_learning_material.p
 import os
 import re
 
-BASE_COURSE_DIR = r"D:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation"
+BASE_COURSE_DIR = r"D:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
 
 LEVEL_LABELS = {
     "M1": "Mức 1: Vận dụng cơ bản (VDCB) - EASY",

@@ -9,7 +9,7 @@ Script to enhance 17 DA101 reading files:
 import os
 import re
 
-BASE = r"output\QTKD K26\DA101 - Data Analyst Foundation"
+BASE = r"Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
 
 BRIDGES = {
     ("S01", "L01"): "Trong kỷ nguyên số, dữ liệu được ví như nguồn dầu mỏ mới của nền kinh tế, nhưng nếu chỉ là những con số thô nằm im trong máy tính thì chúng vô giá trị. Bài học mở đầu này sẽ dẫn dắt bạn từng bước giải mã bản chất của dữ liệu, học cách biến các sự kiện rời rạc thành thông tin hữu ích và tri thức dẫn đường cho các quyết định kinh doanh đột phá.",

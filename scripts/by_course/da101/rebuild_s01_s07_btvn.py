@@ -17,7 +17,7 @@ import glob
 ROOT = r"d:\Tài nguyên học tập"
 COURSE_DIR = os.path.join(
     ROOT,
-    "output",
+    "Học liệu đầu ra",
     "QTKD K26",
     "DA101 - Data Analyst Foundation",
 )

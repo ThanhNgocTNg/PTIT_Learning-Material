@@ -24,7 +24,7 @@ import pandas as pd
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-BASE_DIR = r"output\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+BASE_DIR = r"Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 BAK_DIR = r"backups\output_bak\learning_material\output\pms\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 MANIFEST_PATH = r"scripts\by_course\da301\drive_manifest.json"
 GDRIVE_CMD = r"C:\Users\Admin\.gemini\antigravity\bin\gdrive.cmd"

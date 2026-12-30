@@ -5,7 +5,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 COURSE_ID = "6aad0965f00919310d3f11b7"
 MCP_URL = "https://lmsapi.rikkeiedu.com/v1/mcp"
 TOKEN = os.environ.get("LMS_TOKEN", "")
-BASE_DIR = r"D:\Tài nguyên học tập\output\QTKD K26\SEL101 - Kỹ năng bán hàng thực chiến"
+BASE_DIR = r"D:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\SEL101 - Kỹ năng bán hàng thực chiến"
 PAYLOADS_DIR = r"D:\Tài nguyên học tập\scripts\lms_payloads\readings"
 
 ctx = ssl.create_default_context()

@@ -37,7 +37,7 @@ description: >-
 │ 4. Trắc nghiệm LMS      │ 16 cột và 14 cột, 1 dòng/câu, tỷ lệ <= 1.35  │
 │ 5. An toàn Nội dung     │ 0 từ cấm (QUY_CHUAN_TU_NGU_HOC_THUAT.md)     │
 │ 6. Nguồn dẫn & Dữ liệu  │ Kích hoạt fact_citation_auditor kiểm chứng   │
-│ 7. Vệ sinh Thư mục      │ CẤM file .bak trong output/, lưu tại backups │
+│ 7. Vệ sinh Thư mục      │ CẤM .bak trong Học liệu đầu ra/, lưu ở backups│
 └─────────────────────────┴──────────────────────────────────────────────┘
 ```
 

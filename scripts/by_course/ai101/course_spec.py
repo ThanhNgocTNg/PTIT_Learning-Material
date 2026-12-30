@@ -7,7 +7,7 @@ tính chuẩn mực học thuật, tránh gán ghép chính sách/sự cố gi�
 import os
 
 BASE_DIR = r"d:\Tài nguyên học tập"
-COURSE_DIR = os.path.join(BASE_DIR, "output", "QTKD K26", "AI101 - AI Foundation")
+COURSE_DIR = os.path.join(BASE_DIR, "Học liệu đầu ra", "QTKD K26", "AI101 - AI Foundation")
 
 CLOS = {
     "CLO1": "Trình bày được các khái niệm, nguyên lý hoạt động cơ bản, khả năng và giới hạn của AI tạo sinh.",
