@@ -15,7 +15,7 @@ import openpyxl
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-BASE_OUT = r"D:\Tài nguyên học tập\learning_material\output\pms\QTKD K25\SKL104 - Kỹ năng thuyết trình"
+BASE_OUT = r"D:\Tài nguyên học tập\output\QTKD K25\SKL104 - Kỹ năng thuyết trình"
 
 S01_DIR = os.path.join(BASE_OUT, "Session 01 - Tư duy thuyết trình và thiết kế slide")
 S02_DIR = os.path.join(BASE_OUT, "Session 02 - Kỹ thuật mở đầu thu hút và triển khai thân bài")

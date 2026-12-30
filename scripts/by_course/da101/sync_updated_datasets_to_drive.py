@@ -17,7 +17,7 @@ import time
 sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = r"d:\Tài nguyên học tập"
-COURSE_DIR = os.path.join(ROOT, r"learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation")
+COURSE_DIR = os.path.join(ROOT, r"output\QTKD K26\DA101 - Data Analyst Foundation")
 BAK_DIR = os.path.join(ROOT, r"backups\output_bak\learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation_pre_fb1_20261215")
 MANIFEST_PATH = os.path.join(ROOT, r"scripts\by_course\da101\drive_manifest.json")
 

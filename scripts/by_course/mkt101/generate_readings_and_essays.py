@@ -13,7 +13,7 @@ import os
 import sys
 
 BASE_DIR = r"d:\Tài nguyên học tập"
-COURSE_DIR = os.path.join(BASE_DIR, "learning_material", "output", "pms", "QTKD K26", "MKT101 - Digital Marketing")
+COURSE_DIR = os.path.join(BASE_DIR, "output", "QTKD K26", "MKT101 - Digital Marketing")
 
 READINGS_DATA = [
     # SESSION 01

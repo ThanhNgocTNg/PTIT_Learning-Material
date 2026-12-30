@@ -194,7 +194,7 @@ This file serves as the system's **Long-Term Reflection Memory Store**. All AI A
 1. **Tuyệt đối không bao giờ được xoá bất kỳ file/folder nào**: Không chạy rmdir, del, rm, Remove-Item, os.remove, shutil.rmtree... trên bất kỳ ổ đĩa nào (C:, D:, G:).
 2. **Backup bắt buộc trước khi chỉnh sửa**: Mọi thao tác can thiệp, ghi đè file quan trọng phải được sao lưu dự phòng trước khi thay đổi.
 3. **QUY ĐỊNH VỊ TRÍ BACKUP (TUYỆT ĐỐI CẤM LƯU TỆP .BAK TRONG OUTPUT)**:
-   - Tuyệt đối **KHÔNG** lưu file .bak, file nháp hoặc bản sao lưu trực tiếp trong thư mục learning_material/output/ (tránh làm rác và ô nhiễm thư mục xuất bản/bàn giao học liệu).
+   - Tuyệt đối **KHÔNG** lưu file .bak, file nháp hoặc bản sao lưu trực tiếp trong thư mục output/ (tránh làm rác và ô nhiễm thư mục xuất bản/bàn giao học liệu).
    - Mọi tệp sao lưu BẮT BUỘC phải được lưu trữ tập trung tại thư mục độc lập backups/output_bak/ (giữ nguyên cấu trúc đường dẫn tương đối của file gốc).
 4. **Quy tắc uỷ quyền xoá**: Nếu phát hiện file rác/trùng lặp, gom vào thư mục cách ly (trong ackups/) và chỉ được phép xoá khi có chỉ đạo bằng văn bản cụ thể từ người dùng.
 

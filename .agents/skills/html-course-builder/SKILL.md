@@ -9,7 +9,7 @@ metadata:
 
 Bản HTML trình bày lại nội dung của `Reading.md` để sinh viên đọc trên LMS: giữ nguyên ý, số liệu và trình tự của bài nguồn, thêm sơ đồ, hình tình huống, ảnh thao tác thật và câu hỏi đối chiếu ngắn.
 
-Các bộ HTML đã giao nằm ở repo `PTIT_Readings` và được giữ nguyên. Môn mới dựng tại `learning_material/output/html/<Mã môn>/` của repo này.
+Các bộ HTML đã giao nằm ở repo `PTIT_Readings` và được giữ nguyên. Môn mới dựng tại `output/html/<Mã môn>/` của repo này.
 
 ## 1. Mô hình bài đọc đang áp dụng
 

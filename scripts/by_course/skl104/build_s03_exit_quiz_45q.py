@@ -35,7 +35,7 @@ ROOT = r"d:\Tài nguyên học tập"
 TEMPLATE_PATH = os.path.join(ROOT, r"learning_material\resources\Exit quiz template.xlsx")
 TARGET_PATH = os.path.join(
     ROOT,
-    r"learning_material\output\pms\QTKD K25\SKL104 - Kỹ năng thuyết trình\Session 03 - Kỹ thuật trình bày thuyết phục và kết bài\Quiz\SKL104_S03_Exit_Quiz.xlsx",
+    r"output\QTKD K25\SKL104 - Kỹ năng thuyết trình\Session 03 - Kỹ thuật trình bày thuyết phục và kết bài\Quiz\SKL104_S03_Exit_Quiz.xlsx",
 )
 BAK_PATH = os.path.join(
     ROOT,

@@ -5,7 +5,7 @@ import sys
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-BASE_DIR = r"d:\Tài nguyên học tập\learning_material\output\pms"
+BASE_DIR = r"d:\Tài nguyên học tập\output"
 
 def parse_essay_to_pure_md(content):
     # Extract title

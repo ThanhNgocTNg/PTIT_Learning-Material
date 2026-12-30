@@ -14,7 +14,7 @@ import openpyxl
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-COURSE_DIR = r"d:\Tài nguyên học tập\learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation"
+COURSE_DIR = r"d:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation"
 
 REPLACEMENTS = [
     ("làm tê liệt khả năng", "làm gián đoạn khả năng"),

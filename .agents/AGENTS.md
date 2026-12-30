@@ -2,9 +2,9 @@
 
 # CHỈ THỊ BẢO VỆ DỮ LIỆU & PHẠM VI HOẠT ĐỘNG
 - **Phạm vi:** Chỉ hoạt động bên trong thư mục gốc của repo đang làm việc.
-- **Môn đã xong thì để nguyên:** không sửa học liệu của môn đã có trong `learning_material/output/pms/` khi chưa được nêu đích danh.
-- **Zero-Deletion Policy:** Không tự ý xoá bất kỳ file/folder nào khi chưa có chỉ đạo rõ ràng từ User. Tuyệt đối bảo vệ toàn bộ tài nguyên học tập trong `learning_material/output/`.
-- **Backup bắt buộc:** Trước khi chỉnh sửa/ghi đè bất kỳ file nào, sao lưu về `backups/output_bak/` (giữ nguyên cấu trúc đường dẫn tương đối). Không lưu `.bak` hay file tạm trong `learning_material/output/` hoặc `.agents/`.
+- **Môn đã xong thì để nguyên:** không sửa học liệu của môn đã có trong `output/QTKD K25/` và `output/QTKD K26/` khi chưa được nêu đích danh.
+- **Zero-Deletion Policy:** Không tự ý xoá bất kỳ file/folder nào khi chưa có chỉ đạo rõ ràng từ User. Tuyệt đối bảo vệ toàn bộ tài nguyên học tập trong `output/`.
+- **Backup bắt buộc:** Trước khi chỉnh sửa/ghi đè bất kỳ file nào, sao lưu về `backups/output_bak/` (giữ nguyên cấu trúc đường dẫn tương đối). Không lưu `.bak` hay file tạm trong `output/` hoặc `.agents/`.
 
 ---
 
@@ -23,8 +23,8 @@
 3. **MÔN DỰ ÁN TÍCH HỢP CUỐI KỲ (`PRJ101`, `PRJ202`, `PRJ301`, `PRJ303`, `PRJ404`...):**
    - **Skill chủ đạo:** `capstone_project_builder` (mô hình Dự án Cuối Học kỳ 3 K25 `PRJ301/PRJ303`).
    - **Đặc thù:** Cấu trúc 2 khối **`Giảng viên/`** (`01_Đáp án vấn đề ẩn`, `02_Kế hoạch giảng dạy 10 buổi`, `03_Rubric và vai trò` — 5 vai trò nhóm, cơ cấu điểm 70/30 + hệ số đóng góp đồng đẳng `0,7–1,1`) và **`Bộ đề theo ngành/`** (8–9 ngành thương hiệu thật – tình huống & dữ liệu giả định; mỗi ngành gồm `01_Ho_so_moi_tu_van_RFP.docx`, `02_Hướng dẫn từng buổi/` 10 buổi có 2 Checkpoints & Demo Day, `03_Mẫu báo cáo tiến độ/` 10 phiên cho chuỗi sản phẩm `SP1–SP9`, và `datasets/` đa bảng hàng trăm nghìn dòng kèm `ERD.md` + `data_dictionary.md` cài sẵn 11 lỗi chất lượng dữ liệu & 6–8 vấn đề kinh doanh ẩn liên bảng).
-4. **BÀI ĐỌC HTML TƯƠNG TÁC:** `html-course-builder`, dựng từ `Reading.md` vào `learning_material/output/html/<Mã môn>/`.
-5. **SLIDE POWERPOINT (`.pptx`):** `rikkei-course-slides`, lưu tại `learning_material/output/slides/<Mã môn>/`. Bộ `skill-1`, `skill-2`, `skill-3` là dự phòng, chỉ dùng khi được yêu cầu dựng theo template khác.
+4. **BÀI ĐỌC HTML TƯƠNG TÁC:** `html-course-builder`, dựng từ `Reading.md` vào `output/html/<Mã môn>/`.
+5. **SLIDE POWERPOINT (`.pptx`):** `rikkei-course-slides`, lưu tại `output/slides/<Mã môn>/`. Bộ `skill-1`, `skill-2`, `skill-3` là dự phòng, chỉ dùng khi được yêu cầu dựng theo template khác.
 6. **ĐƯA BÀI ĐỌC LÊN LMS:** `lms-reading-upload`, chỉ khi người phụ trách yêu cầu.
 7. **KIỂM TOÁN CHẤT LƯỢNG (QUALITY GATE):** `learning_material_verifier`, `fact_citation_auditor`, `fair-material-auditor`.
 
@@ -38,7 +38,7 @@
 
 ### 0. Cấu trúc Thư mục Chuẩn Duy Nhất (Áp dụng cho mọi môn học)
 ```text
-learning_material/output/pms/[QTKD K25 | QTKD K26]/[Mã môn] - [Tên môn]/
+output/[QTKD K25 | QTKD K26]/[Mã môn] - [Tên môn]/
 ├── 00_Tai_Lieu_Chung/                     (Chỉ tạo khi môn có Glossary, Workbook, Rubric tổng...)
 └── Session [XX] - [Tên Buổi Học]/
     ├── Bai_Doc/                           (Reading + Essay của các Lesson)
@@ -47,7 +47,7 @@ learning_material/output/pms/[QTKD K25 | QTKD K26]/[Mã môn] - [Tên môn]/
     ├── BTVN/                              (15 bài BTVN: M1..M5 × BT1..BT3; môn SKL/SSK: 1 bài)
     └── Datasets/                          (Chỉ tạo khi buổi có file CSV + DATA_DICTIONARY.md)
 ```
-- **CẤM tuyệt đối** lưu script `.py`/`.ps1`, file `.bak` hay thư mục `_Archive` bên trong `learning_material/output/pms/`.
+- **CẤM tuyệt đối** lưu script `.py`/`.ps1`, file `.bak` hay thư mục `_Archive` bên trong `output/`.
 
 ### 1. Hệ thống Trắc nghiệm (2 loại Quiz với 2 Template riêng biệt — Bỏ Quiz Đầu giờ)
 - **Random vị trí đáp án đúng:** Xáo trộn tự nhiên (dao động 20%–30%/vị trí, không vượt trần 33%–35%, không 3 câu liên tiếp cùng đáp án, cấm luôn đặt ở đáp án 1/A, cấm fix cứng máy móc 25.0%). Tỷ lệ độ dài 4 phương án `max/min <= 1.35`.

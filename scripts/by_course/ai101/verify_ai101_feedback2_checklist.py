@@ -3,7 +3,7 @@ r"""
 verify_ai101_feedback2_checklist.py
 Trình kiểm toán độc lập đối chiếu 100% từng điểm trong 6 nhóm Feedback vòng 2 của môn AI101
 trên toàn bộ hệ sinh thái tệp xuất bản (.md, .csv, .xlsx) tại:
-  d:\Tài nguyên học tập\learning_material\output\pms\QTKD K26\AI101 - AI Foundation
+  d:\Tài nguyên học tập\output\QTKD K26\AI101 - AI Foundation
 """
 
 import csv
@@ -15,7 +15,7 @@ import openpyxl
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-COURSE_DIR = r"d:\Tài nguyên học tập\learning_material\output\pms\QTKD K26\AI101 - AI Foundation"
+COURSE_DIR = r"d:\Tài nguyên học tập\output\QTKD K26\AI101 - AI Foundation"
 
 
 def count_plain_words(md_text: str) -> int:

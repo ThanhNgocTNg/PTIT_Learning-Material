@@ -2,7 +2,7 @@
 import os
 import re
 
-base = r'learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation'
+base = r'output\QTKD K26\DA101 - Data Analyst Foundation'
 
 readings = []
 for root, dirs, files in os.walk(base):

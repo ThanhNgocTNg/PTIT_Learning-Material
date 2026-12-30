@@ -22,7 +22,7 @@ import pandas as pd
 
 ROOT = r"d:\Tài nguyên học tập"
 COURSE_DIR = os.path.join(
-    ROOT, r"learning_material\output\pms\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+    ROOT, r"output\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 )
 
 

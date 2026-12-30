@@ -64,7 +64,7 @@ for s in sessions:
         "existing_hw_titles": [h.get("title", "").strip().lower() for h in s.get("homeworks", [])]
     }
 
-base_path = r"D:\Tài nguyên học tập\learning_material\output\pms\QTKD K26\SEL101 - Kỹ năng bán hàng thực chiến"
+base_path = r"D:\Tài nguyên học tập\output\QTKD K26\SEL101 - Kỹ năng bán hàng thực chiến"
 
 total_uploaded = 0
 total_skipped = 0

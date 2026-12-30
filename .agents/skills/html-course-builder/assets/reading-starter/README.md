@@ -10,7 +10,7 @@ npm run example        # dựng và kiểm bài mẫu trong example/
 
 ## Dựng một môn mới
 
-Tạo thư mục `learning_material/output/html/<Mã môn>/` gồm:
+Tạo thư mục `output/html/<Mã môn>/` gồm:
 
 | Tệp | Bắt buộc | Nội dung |
 | :--- | :--- | :--- |
@@ -23,8 +23,8 @@ Tạo thư mục `learning_material/output/html/<Mã môn>/` gồm:
 ```bash
 # chạy từ thư mục gốc của repo
 S=.agents/skills/html-course-builder/assets/reading-starter
-node $S/build.js learning_material/output/html/MAN202
-node $S/validate.js learning_material/output/html/MAN202 --browser   # chưa có trình duyệt thì chạy trước một lần: npm run setup-browser
+node $S/build.js output/html/MAN202
+node $S/validate.js output/html/MAN202 --browser   # chưa có trình duyệt thì chạy trước một lần: npm run setup-browser
 ```
 
 Kết quả: `<Mã môn>_All_In_One.html`, `readings/Session_XX/Lesson_YY/*.html`, `course-manifest.json` (nguồn và mã băm để biết bài nào đã đổi). Ảnh chụp kiểm tra nằm trong `.work/`.
@@ -37,7 +37,7 @@ Kết quả: `<Mã môn>_All_In_One.html`, `readings/Session_XX/Lesson_YY/*.html
   "title": "Tên môn",
   "eyebrow": "QTKD K26 · Rikkei Education",
   "summary": "Một hoặc hai câu giới thiệu môn.",
-  "source": "../../pms/QTKD K26/MAN202 - Tên môn",
+  "source": "../../QTKD K26/MAN202 - Tên môn",
   "revision": "2027-01-10",
   "companies": { "1": "Tên doanh nghiệp của buổi 1" },
   "sessions": [1, 2],

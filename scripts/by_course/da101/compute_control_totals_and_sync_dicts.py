@@ -10,7 +10,7 @@ import json
 import os
 from collections import Counter, defaultdict
 
-BASE_DIR = r"d:\Tài nguyên học tập\learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation"
+BASE_DIR = r"d:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation"
 OUT_JSON = r"d:\Tài nguyên học tập\scripts\by_course\da101\da101_control_totals.json"
 
 SESSION_META = {

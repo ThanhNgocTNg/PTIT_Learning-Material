@@ -6,7 +6,7 @@ Based on D:\Review Learning Material\Nội dung verify\SKL105_NHAN_XET_LOI_TON_D
 import os
 import openpyxl
 
-BASE = r'learning_material\output\pms\QTKD K25\SKL105 - Kỹ năng học tập suốt đời'
+BASE = r'output\QTKD K25\SKL105 - Kỹ năng học tập suốt đời'
 
 def update_file(rel_path, replacements):
     fpath = os.path.join(BASE, rel_path)

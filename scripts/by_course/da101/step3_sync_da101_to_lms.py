@@ -40,7 +40,7 @@ STAFF_API = "https://lmsapi.rikkeiedu.com/v1/staff"
 TOKEN = os.environ.get("LMS_TOKEN", "")
 
 COURSE_DIR = os.path.join(
-    ROOT, r"learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation"
+    ROOT, r"output\QTKD K26\DA101 - Data Analyst Foundation"
 )
 BAK_DIR = os.path.join(
     ROOT, r"backups\output_bak\learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation"

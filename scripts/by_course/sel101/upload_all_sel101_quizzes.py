@@ -17,7 +17,7 @@ headers_base = {
 with open(r"d:\Tài nguyên học tập\sel101_final_lms_outline.json", "r", encoding="utf-8") as f:
     outline = json.load(f)
 
-base_dir = r"d:\Tài nguyên học tập\learning_material\output\pms\SEL101 - Kỹ năng bán hàng"
+base_dir = r"d:\Tài nguyên học tập\output\SEL101 - Kỹ năng bán hàng"
 
 # 2. Get all existing SEL101 quizzes
 req_search = urllib.request.Request("https://lms-admin.rikkei.edu.vn/api/staff/quizzes?search=SEL101&limit=100", headers=headers_base)
