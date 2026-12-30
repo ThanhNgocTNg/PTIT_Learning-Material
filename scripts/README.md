@@ -21,7 +21,7 @@ Chứa toàn bộ các script Generator, Auditor, Synchronizer, BTVN Builder, Qu
 Chứa các script tiện ích chung cho toàn bộ hệ thống:
 - `verify_learning_material.py`: kiểm định cấu trúc, từ cấm, quiz của một môn. **Dùng cho mọi môn.**
 - `audit_citations_and_facts.py`: kiểm tra trích dẫn và số liệu. **Dùng cho mọi môn.**
-- Các tệp còn lại là script cũ, dùng một lần; hơn một nửa đã hỏng (toàn byte 0). Không dựa vào chúng; danh sách ở [`TEP_HONG_VA_CHUA_THU.md`](TEP_HONG_VA_CHUA_THU.md).
+- Các tệp còn lại là script cũ, dùng một lần; hơn một nửa đã hỏng (toàn byte 0). Không dựa vào chúng.
 
 ---
 
