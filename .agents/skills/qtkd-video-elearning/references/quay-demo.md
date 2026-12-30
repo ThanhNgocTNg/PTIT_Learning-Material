@@ -22,8 +22,11 @@ Không quay màn hình liên tục. **Chụp từng trạng thái thật** của
 | `cam: [x, y, rộng]` | vùng nhìn; cao = rộng × 0,456 |
 | `cur`, `click: 1/2` | con trỏ tới nơi đúng lúc `p`; bấm một hoặc hai lần |
 | `box: [{r, c, t, side}]` | khung `[trái, trên, phải, dưới]`, màu, nhãn, phía đặt nhãn. `[]` để xoá |
+| `box: [{…, nen: true}]` | tô nền như bút dạ quang, dùng cho đúng từ đang nói tới |
 | `key` | phím đang nhấn; `null` để xoá |
 | `fx`, `n` | công thức có chú thích, hiện tới phần thứ `n` |
 | `hide` | ẩn con trỏ |
+
+**Không cắt chữ.** Mép trái và mép phải của `cam` không được đi qua một dòng chữ nào đang hiện, kể cả phần phụ ở trên hoặc dưới chỗ đang nói. Khung hẹp mà cắt chữ thì nới rộng, không dời ngang. Khi xem kết quả, khung bao trọn từ câu chào tới câu cuối; dài quá thì cuộn dọc. Đổi ảnh và đổi khung nhìn cùng lúc thì bộ máy cắt thẳng sang khung mới, không trượt. Kiểm bằng `anh` ở cả đầu câu (`q4:0.02`), giữa câu và cuối câu.
 
 Lưu ý: chỗ bấm phải nằm trong `cam`. Rê chuột trước, bấm ở cuối câu, đổi ảnh ở câu sau. Nhãn không đè lên chữ người xem cần đọc; không có chỗ thì chỉ dùng khung. Ảnh kết quả đứng yên ít nhất 3 giây trước khi khoanh. Khi rà kết quả, giữ yên khung nhìn và đặt nhãn ở lề trái, chỉ khung di chuyển.

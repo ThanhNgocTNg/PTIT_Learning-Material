@@ -13,8 +13,10 @@ export const Demo: React.FC<{scene: string}> = ({scene}) => {
   const line = [...sc.lines].reverse().find((l) => f >= l.from - sc.from)!, st = STEPS[line.id];
   const [shot, shotT, prevShot] = last(ev, f, (e) => e.shot);
   // camera: nội suy mượt theo từng mốc
-  let cam: number[] = ev.find((e) => e.cam)!.cam!.slice(); for (const e of ev) if (e.cam && e.f <= f) { const q = ip(f, e.f, e.f + 20); cam = cam.map((v, i) => v + (e.cam![i] - v) * q); }
-  const same = prevShot && (OFF[prevShot] ?? [0, 0]).join() === (OFF[shot!] ?? [0, 0]).join();
+  // đổi ảnh kèm đổi khung nhìn thì cắt thẳng: trượt khung trên ảnh mới sẽ làm mất lề chữ trong lúc trượt
+  const se = ev.filter((e) => e.shot && e.f <= f).pop(), pc = ev.filter((e) => e.cam && e !== se && e.f <= (se?.f ?? 0)).pop()?.cam, cut = !!(se?.cam && pc && se.cam.join() !== pc.join());
+  let cam: number[] = ev.find((e) => e.cam)!.cam!.slice(); for (const e of ev) if (e.cam && e.f <= f) { const q = cut && e === se ? 1 : ip(f, e.f, e.f + 20); cam = cam.map((v, i) => v + (e.cam![i] - v) * q); }
+  const same = !cut && prevShot && (OFF[prevShot] ?? [0, 0]).join() === (OFF[shot!] ?? [0, 0]).join();
   if (!same) { const ce = [...ev].reverse().find((e) => e.cam && e.f <= f && e.f === shotT); if (ce && shotT > 0) cam = ce.cam!.slice(); }
   // con trỏ: tới nơi ĐÚNG lúc bấm (di chuyển trước đó 18 khung hình)
   let cur: number[] | null = null; for (const e of ev) if (e.cur) { if (!cur) cur = e.cur.slice(); else if (f > e.f - 20) { const q = ip(f, e.f - 20, e.f - 3); cur = cur.map((v, i) => v + (e.cur![i] - v) * q); } }
@@ -37,7 +39,7 @@ export const Demo: React.FC<{scene: string}> = ({scene}) => {
       {(box ?? []).map((b, i) => { const c = b.c ?? C.red, q = pop(f, boxT + 1, 16), x = px(b.r[0]), y = py(b.r[1]), w = (b.r[2] - b.r[0]) * z, h = (b.r[3] - b.r[1]) * z, side = b.side ?? 'top';
         const isNew = i === box!.length - 1; const o = isNew ? ip(f, boxT, boxT + 6) : 1;
         const lab: React.CSSProperties = side === 'left' ? {right: W - 8 - x + 26, top: y + h / 2 - 32} : side === 'right' ? {left: x + w + 26, top: y + h / 2 - 32} : side === 'bottom' ? {left: x - 6, top: y + h + 18} : {left: x - 6, top: Math.max(6, y - 74)};
-        return <React.Fragment key={i}><div style={{position: 'absolute', left: x - 6, top: y - 6, width: w + 12, height: h + 12, border: `6px solid ${c}`, borderRadius: 14, boxSizing: 'border-box', opacity: o, transform: `scale(${isNew ? 1.12 - 0.12 * q : 1})`}} />{b.t && <div style={{position: 'absolute', ...lab, background: c, color: '#fff', fontFamily: BODY, fontWeight: 700, fontSize: 34, padding: '8px 22px', borderRadius: 16, whiteSpace: 'nowrap', opacity: o}}>{b.t}</div>}</React.Fragment>; })}
+        return <React.Fragment key={i}><div style={{position: 'absolute', left: x - 6, top: y - 6, width: w + 12, height: h + 12, ...(b.nen ? {background: c, mixBlendMode: 'multiply' as const} : {border: `6px solid ${c}`}), borderRadius: b.nen ? 8 : 14, boxSizing: 'border-box', opacity: b.nen ? o * 0.75 : o, transform: `scale(${isNew ? 1.12 - 0.12 * q : 1})`}} />{b.t && <div style={{position: 'absolute', ...lab, background: c, color: '#fff', fontFamily: BODY, fontWeight: 700, fontSize: 34, padding: '8px 22px', borderRadius: 16, whiteSpace: 'nowrap', opacity: o}}>{b.t}</div>}</React.Fragment>; })}
       {showCur && <div style={{position: 'absolute', left: px(cur![0]), top: py(cur![1])}}>
         {click && [0, click.click === 2 ? 7 : -1].filter((d) => d >= 0).map((d) => <div key={d} style={{position: 'absolute', left: -50, top: -50, width: 100, height: 100, borderRadius: 60, border: `7px solid ${C.red}`, opacity: f < click.f + d ? 0 : 1 - ip(f, click.f + d, click.f + d + 12), transform: `scale(${ip(f, click.f + d, click.f + d + 12, 0.25, 1.1)})`}} />)}
         <svg width={62} height={74} viewBox="0 0 31 37" style={{position: 'absolute', left: -4, top: -3, filter: 'drop-shadow(0 4px 5px rgba(0,0,0,.35))'}}><path d="M2 2 L2 27 L8.5 21.5 L13 32 L18 30 L13.5 19.5 L22 19 Z" fill={C.ink} stroke="#fff" strokeWidth={2.4} strokeLinejoin="round" /></svg>

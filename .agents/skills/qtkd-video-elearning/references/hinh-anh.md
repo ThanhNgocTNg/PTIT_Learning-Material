@@ -6,7 +6,7 @@
 - Chữ nhỏ nhất 28 px. Vùng an toàn: trái phải 110, trên 190, dưới 930 (phụ đề ở dưới). Không để từ lẻ xuống dòng.
 - Mỗi cảnh 2-4 câu. Quá 2 cảnh giảng liền nhau mà chưa có demo thì chèn demo.
 
-Thành phần có sẵn trong `engine/src/base.tsx`: `Title`, `Mark`, `Card`, `Pop`, `Hand`, `H`, `T`, `Chip`, `Svg`, `Draw`, màu `C`. Slide RE, ghi nhớ, luyện tập, kết nằm trong `khung.tsx`, lấy nội dung từ `bai.json`. Hình riêng của bài viết trong `canh.tsx` và xuất qua `CANH`; `HINH_LUYEN_TAP` là hình ở cảnh luyện tập (hoặc `null`).
+Thành phần có sẵn trong `engine/src/base.tsx`: `Title`, `Mark`, `Card`, `Pop`, `Hand`, `H`, `T`, `Chip`, `Svg`, `Draw`, màu `C`. Slide RE, ghi nhớ, thử thách thực hành, kết nằm trong `khung.tsx`, lấy nội dung từ `bai.json`. Hình riêng của bài viết trong `canh.tsx` và xuất qua `CANH`; `HINH_LUYEN_TAP` là hình ở cảnh luyện tập (hoặc `null`).
 
 ## Nguồn tài nguyên trong `assets/`
 

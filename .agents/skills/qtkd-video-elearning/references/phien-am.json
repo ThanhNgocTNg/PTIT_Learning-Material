@@ -1,0 +1,18 @@
+{
+  "_ghi_chu": "doc: chữ đưa cho máy đọc (không có thì đọc nguyên chữ gốc). nghe: mẫu regex (không phân biệt hoa thường) những cách máy nghe được coi là đúng, không có thì phải khớp chữ gốc. Tên riêng của một bài để ở phien-am.json trong thư mục bài.",
+  "Rikkei Education": {"doc": "Reekay Education", "nghe": "\\br(i|e|ee|ea|ay)[a-z]{0,3}[ -]?(k|c)[a-z]{1,4} education"},
+  "Rikkei": {"doc": "Reekay", "nghe": "\\br(i|e|ee|ea|ay)[a-z]{0,3}[ -]?(k|c)[a-z]{1,4}"},
+  "RCTCO": {"doc": "e-rờ, xê, tê, xê, ô", "nghe": "\\be?[ -]?r[ ,.-]*c[ ,.-]*t[ ,.-]*c[ ,.-]*o\\b"},
+  "short": {"doc": "sóc", "nghe": "short|so[oó]c|sóc"},
+  "ship": {"doc": "síp", "nghe": "ship|síp|sip"},
+  "Shift": {"doc": "síp", "nghe": "shift|ship|síp|sip"},
+  "data": {"doc": "đa-ta", "nghe": "data|đa[ -]?ta"},
+  "Zalo": {"doc": "Da-lô", "nghe": "zalo|da[ -]?l[oô]"},
+  "file": {"doc": "phai", "nghe": "file|phai"},
+  "SUMIFS": {"doc": "săm íp", "nghe": "sum ?ifs?|săm íp"},
+  "HS": {"doc": "hát ét", "nghe": "\\bhs\\b|hát ét"},
+  "cm": {"doc": "xăng ti mét", "nghe": "cm|xăng[ -]?ti[ -]?mét|centimet"},
+  "AI": {"nghe": "\\bAI\\b|\\bây ai\\b"},
+  "Lesson": {}, "prompt": {}, "Gemini": {}, "email": {"nghe": "e-?mail"}, "Enter": {}, "video": {},
+  "Role": {"nghe": "\\br(ole|âu|ô|ow|ôn)"}, "Context": {}, "Task": {}, "Constraints": {"nghe": "constraint"}, "Output": {}, "Format": {}
+}
