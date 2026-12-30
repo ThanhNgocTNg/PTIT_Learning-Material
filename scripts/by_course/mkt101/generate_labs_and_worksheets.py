@@ -19,7 +19,7 @@ Generates 12 Practical Labs and 12 companion Worksheets for MKT101 (Syllabus Ver
 import os
 
 BASE_DIR = r"d:\Tài nguyên học tập"
-COURSE_DIR = os.path.join(BASE_DIR, "learning_material", "output", "pms", "QTKD K26", "MKT101 - Digital Marketing")
+COURSE_DIR = os.path.join(BASE_DIR, "output", "QTKD K26", "MKT101 - Digital Marketing")
 
 LABS_DATA = [
     # SESSION 01

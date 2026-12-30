@@ -1,7 +1,7 @@
 import openpyxl
 import os
 
-base = r'learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation\Session 02 - Tổ chức và làm sạch dữ liệu\Quiz'
+base = r'output\QTKD K26\DA101 - Data Analyst Foundation\Session 02 - Tổ chức và làm sạch dữ liệu\Quiz'
 
 # 1. Cập nhật DA101_S02_L03_Quiz.xlsx (Row 4)
 fp_l03 = os.path.join(base, 'DA101_S02_L03_Quiz.xlsx')

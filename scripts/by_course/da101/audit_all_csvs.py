@@ -3,7 +3,7 @@ import glob
 import csv
 from collections import Counter
 
-BASE_DIR = r"d:\Tài nguyên học tập\learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation"
+BASE_DIR = r"d:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation"
 
 def parse_num(v):
     if v is None:

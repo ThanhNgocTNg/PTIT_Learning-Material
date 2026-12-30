@@ -1,6 +1,6 @@
 import os, openpyxl
 
-BASE = r'd:\Tài nguyên học tập\learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation'
+BASE = r'd:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation'
 
 def update_lesson_quiz(rel_path, updates):
     """updates: dict mapping 1-based q_idx -> dict of optional keys: q, a1, a2, a3, a4, isCorrect"""

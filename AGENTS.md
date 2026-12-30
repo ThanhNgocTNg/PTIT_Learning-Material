@@ -6,9 +6,9 @@
 
 ## 1. Bốn điều phải nhớ
 
-1. **Môn đã xong thì để nguyên.** Mọi môn đã có thư mục trong `learning_material/output/pms/` (danh sách ở mục 4) được coi là đã xong. Không sửa, không "chuẩn hóa lại", không dựng lại, kể cả khi thấy khác quy chuẩn hiện tại. Phát hiện lỗi thì báo, chỉ sửa khi người phụ trách nêu đích danh môn và phần cần sửa.
+1. **Môn đã xong thì để nguyên.** Mọi môn đã có thư mục trong `output/QTKD K25/` và `output/QTKD K26/` (danh sách ở mục 4) được coi là đã xong. Không sửa, không "chuẩn hóa lại", không dựng lại, kể cả khi thấy khác quy chuẩn hiện tại. Phát hiện lỗi thì báo, chỉ sửa khi người phụ trách nêu đích danh môn và phần cần sửa.
 2. **Không đưa gì lên LMS** khi người phụ trách chưa yêu cầu cho đúng môn và đúng phần đó. Làm xong tệp trong repo không có nghĩa là được đăng.
-3. **Không xóa tệp.** Trước khi sửa một tệp học liệu, sao lưu vào `backups/output_bak/<đường dẫn tương đối>`. Không để tệp `.bak`, tệp tạm hay script trong `learning_material/output/`.
+3. **Không xóa tệp.** Trước khi sửa một tệp học liệu, sao lưu vào `backups/output_bak/<đường dẫn tương đối>`. Không để tệp `.bak`, tệp tạm hay script trong `output/`.
 4. **Repo công khai.** Không ghi token, mật khẩu, dữ liệu sinh viên vào bất kỳ tệp nào. Script đọc token từ biến môi trường `LMS_TOKEN`.
 
 ## 2. Đọc gì trước khi làm
@@ -34,12 +34,12 @@ Bước sau chỉ bắt đầu khi bước trước đã được duyệt hoặc
 
 | Bước | Sản phẩm | Skill | Nơi lưu |
 | :--- | :--- | :--- | :--- |
-| 1. Đọc PM | Danh sách buổi, bài, CLO, thời lượng | `direct_material_generator` | Không sửa `PMs/` |
+| 1. Đọc PM | Danh sách buổi, bài, CLO, thời lượng | `direct_material_generator` | Không sửa `Khung chương trình/` |
 | 2a. Ba bảng của môn | Bảng khái niệm theo buổi, bảng số liệu tình huống, bảng tên gọi | `tranh-lap-loi-feedback` | Nơi làm việc, ngoài `output/` |
-| 2b. Nội dung gốc | Bài đọc `.md`, tự luận, quiz, BTTH, BTVN, dataset | Môn chuyên ngành: `ptit_reading_builder`, `lxd-quiz-architect`, `quizz_session`, `btth-case-study-designer`, `ptit_homework_builder`. Môn kỹ năng: `soft_skills_material_builder`. Môn dự án: `capstone_project_builder` | `learning_material/output/pms/<Khóa>/<Mã - Tên môn>/` |
+| 2b. Nội dung gốc | Bài đọc `.md`, tự luận, quiz, BTTH, BTVN, dataset | Môn chuyên ngành: `ptit_reading_builder`, `lxd-quiz-architect`, `quizz_session`, `btth-case-study-designer`, `ptit_homework_builder`. Môn kỹ năng: `soft_skills_material_builder`. Môn dự án: `capstone_project_builder` | `output/<Khóa>/<Mã - Tên môn>/` |
 | 3. Kiểm định | Báo cáo lỗi, tệp đã sửa | `tranh-lap-loi-feedback`, `learning_material_verifier`, `fact_citation_auditor`, `fair-material-auditor` | Báo cáo để ngoài `output/` |
-| 4. Bài đọc HTML | Bản tổng hợp và từng bài riêng | `html-course-builder` | `learning_material/output/html/<Mã môn>/` |
-| 5. Slide | Một tệp `.pptx` mỗi buổi | `rikkei-course-slides` | `learning_material/output/slides/<Mã môn>/` |
+| 4. Bài đọc HTML | Bản tổng hợp và từng bài riêng | `html-course-builder` | `output/html/<Mã môn>/` |
+| 5. Slide | Một tệp `.pptx` mỗi buổi | `rikkei-course-slides` | `output/slides/<Mã môn>/` |
 | 6. Video, khi được yêu cầu | Một video `.mp4` cho mỗi bài đọc | `qtkd-video-elearning` | Theo skill |
 | 7. LMS | Bài đã đăng và đã đọc lại để đối chiếu | `lms-reading-upload` | LMS, chỉ khi được yêu cầu |
 
@@ -66,11 +66,11 @@ Số trong ngoặc là số buổi, mỗi buổi 120 phút. **In đậm** là m�
 
 - `BI301` là môn K25 nhưng thư mục đang nằm trong `QTKD K26/`. Không tự chuyển.
 - Bảng trên thắng số buổi trong `Chương trình Cử nhân Quản trị kinh doanh số K26.xlsx` (tệp này ghi cũ MAN101 13 buổi, SEL101 18 buổi).
-- Khoảng 300 tệp trong repo bị hỏng (toàn byte 0 hoặc lẫn dữ liệu khác), chủ yếu ở BI301, SSK101, SSK102, SSK103, PM của SEL101, SSK101, SSK102, SSK103, và toàn bộ `PMs/02_Outlines_27_Courses/`. Gặp tệp không mở được thì báo, không đoán nội dung để viết lại.
+- Khoảng 300 tệp trong repo bị hỏng (toàn byte 0 hoặc lẫn dữ liệu khác), chủ yếu ở BI301, SSK101, SSK102, SSK103, PM của SEL101, SSK101, SSK102, SSK103, và toàn bộ `Khung chương trình/02_Outlines_27_Courses/`. Gặp tệp không mở được thì báo, không đoán nội dung để viết lại.
 
 **Môn mới chưa có PM chi tiết.** Repo chỉ có thông tin chung của từng môn kỳ II đến kỳ V (số buổi, công cụ, môn tiên quyết) tại `learning_material/obsidian_vault/Học kỳ <số>/<Mã> - <Tên>.md`; chưa có danh sách buổi, bài và CLO. Trước khi viết học liệu cho môn mới:
 1. Hỏi người phụ trách có PM của môn không.
-2. Nếu được yêu cầu tự soạn, làm bản đề xuất PM theo đúng hai trang tính `CLO môn học` và `PM chi tiết` của `PMs/01_Course_PMs/QTKD K26/AI101 - AI Foundation.xlsx`, đúng số buổi ở bảng trên, không lặp nội dung môn tiên quyết. Ghi rõ là bản đề xuất.
+2. Nếu được yêu cầu tự soạn, làm bản đề xuất PM theo đúng hai trang tính `CLO môn học` và `PM chi tiết` của `Khung chương trình/01_Course_PMs/QTKD K26/AI101 - AI Foundation.xlsx`, đúng số buổi ở bảng trên, không lặp nội dung môn tiên quyết. Ghi rõ là bản đề xuất.
 3. Chỉ viết học liệu sau khi PM được duyệt.
 
 ## 5. Cách làm một việc được giao
@@ -114,6 +114,6 @@ Trên Windows hoặc macOS, cài phông Montserrat từ Google Fonts và xem sli
 - Bài đọc HTML: `node .agents/skills/html-course-builder/assets/reading-starter/validate.js <thư mục dựng> --browser`.
 - Slide: `python .agents/skills/rikkei-course-slides/scripts/rikkei_deck.py check <tệp.pptx>`, rồi kết xuất và xem từng trang.
 - Script không đọc được ý. Vẫn phải đọc lại toàn bộ câu chữ theo danh sách cuối `HUONG_DAN_VAN_PHONG.md`.
-- `git status` và `git diff --stat`: không có tệp ngoài phạm vi, nhất là trong `learning_material/output/pms/`.
+- `git status` và `git diff --stat`: không có tệp ngoài phạm vi, nhất là trong `output/`.
 
 Nói đúng mức đã kiểm. Chưa mở trên trình duyệt hoặc chưa xem slide bằng mắt thì ghi là chưa.

@@ -11,7 +11,7 @@ MCP_URL = "https://lmsapi.rikkeiedu.com/v1/mcp"
 ADMIN_API = "https://lms-admin.rikkei.edu.vn/api/staff"
 COURSE_ID = "6a98e37917c71a5181521502"
 
-BASE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'learning_material', 'output', 'pms', 'MAN101 - Quản trị học')
+BASE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'output', 'MAN101 - Quản trị học')
 
 headers_base = {
     "Authorization": f"Bearer {TOKEN}",

@@ -2,7 +2,7 @@
 """Generate 15 BTVN files for DA101 Session 09 - Bảng tổng hợp (Pivot table)."""
 import os
 
-OUT_DIR = r"d:\Tài nguyên học tập\learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation\Session 09 - Bảng tổng hợp (Pivot table)\BTVN"
+OUT_DIR = r"d:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation\Session 09 - Bảng tổng hợp (Pivot table)\BTVN"
 SESSION_LABEL = "Session 09 - Bảng tổng hợp (Pivot table)"
 
 LEVEL_META = {

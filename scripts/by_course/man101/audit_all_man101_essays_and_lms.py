@@ -4,7 +4,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 
 COURSE_ID = "6a98e37917c71a5181521502"
 TOKEN = os.environ.get("LMS_TOKEN", "")
-BASE_DIR = r"d:\Tài nguyên học tập\learning_material\output\pms\MAN101 - Quản trị học"
+BASE_DIR = r"d:\Tài nguyên học tập\output\MAN101 - Quản trị học"
 
 ctx = ssl.create_default_context()
 ctx.check_hostname = False

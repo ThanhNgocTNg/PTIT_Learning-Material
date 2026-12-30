@@ -13,7 +13,7 @@ Course Structure: 12 Sessions (5 Theory, 7 Practice / Assessment)
 import os
 
 BASE_DIR = r"d:\Tài nguyên học tập"
-COURSE_DIR = os.path.join(BASE_DIR, "learning_material", "output", "pms", "QTKD K26", "MKT101 - Digital Marketing")
+COURSE_DIR = os.path.join(BASE_DIR, "output", "QTKD K26", "MKT101 - Digital Marketing")
 BACKUP_ROOT = os.path.join(BASE_DIR, "backups", "output_bak")
 SYLLABUS_FILE = os.path.join(BASE_DIR, "learning_material", "documents", "MKT101 - Digital Marketing - Syllabus Ver 2.xlsx")
 

@@ -3,7 +3,7 @@ import re
 import openpyxl
 import glob
 
-base = r'learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation\Session 02 - Tổ chức và làm sạch dữ liệu'
+base = r'output\QTKD K26\DA101 - Data Analyst Foundation\Session 02 - Tổ chức và làm sạch dữ liệu'
 
 print("=== 1. KIỂM TRA BÀI ĐỌC VÀ ESSAY ===")
 for root, dirs, files in os.walk(os.path.join(base, "Bai_Doc")):

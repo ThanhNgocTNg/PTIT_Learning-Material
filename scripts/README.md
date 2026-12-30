@@ -29,8 +29,8 @@ Chứa các script tiện ích chung cho toàn bộ hệ thống:
 
 1. **Khởi tạo / Cập nhật học liệu:**
    - Sử dụng các script tương ứng trong `scripts/by_course/<mã_môn>/`.
-   - Dữ liệu đầu vào: Lấy từ `PMs/01_Course_PMs/`.
-   - Dữ liệu đầu ra: Xuất thẳng vào `learning_material/output/pms/<Khóa>/<Mã môn - Tên môn>/`.
+   - Dữ liệu đầu vào: Lấy từ `Khung chương trình/01_Course_PMs/`.
+   - Dữ liệu đầu ra: Xuất thẳng vào `output/<Khóa>/<Mã môn - Tên môn>/`.
 
 2. **Kiểm toán chất lượng (Audit):**
    - Chạy các script `audit_<mã_môn>_*.py` để kiểm tra từ cấm, cấu trúc 8 thành phần bài đọc, 7 phần BTVN và rubric không table.

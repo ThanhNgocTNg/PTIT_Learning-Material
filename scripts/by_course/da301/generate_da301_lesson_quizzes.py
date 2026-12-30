@@ -9,7 +9,7 @@ trong ngoặc đơn, tuyệt đối không dùng 'ReAct'.
 import os
 from da301_quiz_helper import save_lesson_quiz_16col
 
-COURSE_DIR = r"d:\Tài nguyên học tập\learning_material\output\pms\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+COURSE_DIR = r"d:\Tài nguyên học tập\output\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 
 LESSON_QUIZZES = [
     # ================= SESSION 01 (Thế Giới Di Động) =================

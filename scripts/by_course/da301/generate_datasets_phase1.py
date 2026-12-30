@@ -19,7 +19,7 @@ import numpy as np
 random.seed(42)
 np.random.seed(42)
 
-BASE_DIR = r"learning_material\output\pms\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+BASE_DIR = r"output\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 
 # ==============================================================================
 # SESSION 02: FPT SHOP - DATA QUALITY & PREPARATION

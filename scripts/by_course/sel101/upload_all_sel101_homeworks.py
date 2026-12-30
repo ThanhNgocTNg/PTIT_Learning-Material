@@ -9,7 +9,7 @@ ctx.verify_mode = ssl.CERT_NONE
 TOKEN = os.environ.get("LMS_TOKEN", "")
 MCP_URL = "https://lmsapi.rikkeiedu.com/v1/mcp"
 COURSE_ID = "6aad0965f00919310d3f11b7"
-BASE_DIR = r"d:\Tài nguyên học tập\learning_material\output\pms\SEL101 - Kỹ năng bán hàng"
+BASE_DIR = r"d:\Tài nguyên học tập\output\SEL101 - Kỹ năng bán hàng"
 
 headers_base = {
     "Content-Type": "application/json",

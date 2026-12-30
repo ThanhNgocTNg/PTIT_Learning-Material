@@ -17,7 +17,7 @@ import os
 import random
 from datetime import date, timedelta
 
-BASE_DIR = r"d:\Tài nguyên học tập\learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation"
+BASE_DIR = r"d:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation"
 
 SESSIONS = {
     1: "Session 01 - Tổng quan về phân tích dữ liệu",

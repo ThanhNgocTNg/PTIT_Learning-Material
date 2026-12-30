@@ -4,7 +4,7 @@ import re
 import shutil
 
 ROOT = pathlib.Path(r"d:\Tài nguyên học tập")
-COURSE_DIR = ROOT / "learning_material" / "output" / "pms" / "QTKD K26" / "DA101 - Data Analyst Foundation"
+COURSE_DIR = ROOT / "output" / "QTKD K26" / "DA101 - Data Analyst Foundation"
 SCRIPTS_DIR = ROOT / "scripts" / "by_course" / "da101"
 BACKUP_ROOT = ROOT / "backups" / "output_bak"
 

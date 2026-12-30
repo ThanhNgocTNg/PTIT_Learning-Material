@@ -34,7 +34,7 @@ STAFF_API = "https://lmsapi.rikkeiedu.com/v1/staff"
 ADMIN_API = "https://lms-admin.rikkei.edu.vn/api/staff"
 TOKEN = os.environ.get("LMS_TOKEN", "")
 
-BASE_COURSE_DIR = r"d:\Tài nguyên học tập\learning_material\output\pms\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+BASE_COURSE_DIR = r"d:\Tài nguyên học tập\output\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 
 # MÃ LOẠI BUỔI HỌC TRÊN LMS
 TYPE_LT = "6a9064fbbc483057c127f64a"        # Lý thuyết

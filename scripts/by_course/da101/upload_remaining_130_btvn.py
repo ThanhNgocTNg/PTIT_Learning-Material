@@ -13,7 +13,7 @@ COURSE_ID = "6aad09bcf00919310d3f136d"
 MCP_URL = "https://lmsapi.rikkeiedu.com/v1/mcp"
 TOKEN = os.environ.get("LMS_TOKEN", "")
 
-BASE_COURSE_DIR = r"d:\Tài nguyên học tập\learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation"
+BASE_COURSE_DIR = r"d:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation"
 
 ctx = ssl.create_default_context()
 ctx.check_hostname = False

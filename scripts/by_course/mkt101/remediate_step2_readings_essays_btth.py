@@ -38,7 +38,7 @@ import glob
 sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = r"d:\Tài nguyên học tập"
-MKT_DIR = os.path.join(ROOT, r"learning_material\output\pms\QTKD K26\MKT101 - Digital Marketing")
+MKT_DIR = os.path.join(ROOT, r"output\QTKD K26\MKT101 - Digital Marketing")
 sys.path.insert(0, os.path.join(ROOT, r"scripts\by_course\mkt101"))
 
 from mkt101_qa_rules import find_forbidden_words, STRICT_FORBIDDEN_WORDS

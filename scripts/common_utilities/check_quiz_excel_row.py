@@ -1,6 +1,6 @@
 import openpyxl, json
 
-wb = openpyxl.load_workbook(r"d:\Tài nguyên học tập\learning_material\output\pms\SEL101 - Kỹ năng bán hàng\Session 01 - Tổng quan hoạt động bán hàng\SEL101_S01_L01_Quiz.xlsx", data_only=True)
+wb = openpyxl.load_workbook(r"d:\Tài nguyên học tập\output\SEL101 - Kỹ năng bán hàng\Session 01 - Tổng quan hoạt động bán hàng\SEL101_S01_L01_Quiz.xlsx", data_only=True)
 ws = wb['Template Import Quiz']
 rows = list(ws.iter_rows(values_only=True))
 header = rows[0]

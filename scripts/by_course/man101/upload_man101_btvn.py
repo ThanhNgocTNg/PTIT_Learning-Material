@@ -11,7 +11,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 TOKEN = os.environ.get("LMS_TOKEN", "")
 URL = 'https://lmsapi.rikkeiedu.com/v1/mcp'
 COURSE_ID = '6a98e37917c71a5181521502'
-BASE_DIR = r"D:\Tài nguyên học tập\learning_material\output\pms\MAN101 - Quản trị học"
+BASE_DIR = r"D:\Tài nguyên học tập\output\MAN101 - Quản trị học"
 
 # Session ID mapping on LMS
 SESSION_MAP = {

@@ -19,7 +19,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 BASE_DIR = r"d:\Tài nguyên học tập"
 COURSE_DIR = os.path.join(
-    BASE_DIR, "learning_material", "output", "pms", "QTKD K26", "AI101 - AI Foundation"
+    BASE_DIR, "output", "QTKD K26", "AI101 - AI Foundation"
 )
 
 # Complete list of forbidden & colloquial words from QUY_CHUAN_TU_NGU_HOC_THUAT.md + Feedback 5.1 & 5.2

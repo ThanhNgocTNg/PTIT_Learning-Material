@@ -2,8 +2,8 @@
 """
 reorganize_k25_k26.py
 Phân loại thêm 1 cấp thư mục QTKD K25 và QTKD K26 cho:
-1. learning_material/output/pms/
-2. PMs/01_Course_PMs/
+1. output/
+2. Khung chương trình/01_Course_PMs/
 Đảm bảo an toàn 100%, bảo toàn dữ liệu, không xóa bất kỳ file nào.
 """
 
@@ -13,8 +13,8 @@ import shutil
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-BASE_PMS = r"D:\Tài nguyên học tập\PMs\01_Course_PMs"
-BASE_OUT = r"D:\Tài nguyên học tập\learning_material\output\pms"
+BASE_PMS = r"D:\Tài nguyên học tập\Khung chương trình\01_Course_PMs"
+BASE_OUT = r"D:\Tài nguyên học tập\output"
 
 # 1. Định nghĩa phân loại PMs
 PMS_K25 = ["SKL104 - Kỹ năng thuyết trình (K25).xlsx"]
@@ -52,13 +52,13 @@ def count_files(directory):
 def main():
     print("=== BẮT ĐẦU PHÂN LOẠI CẤP THƯ MỤC QTKD K25 VÀ QTKD K26 ===")
     
-    # Tạo thư mục đích trong PMs/01_Course_PMs
+    # Tạo thư mục đích trong Khung chương trình/01_Course_PMs
     pms_k25_dir = os.path.join(BASE_PMS, "QTKD K25")
     pms_k26_dir = os.path.join(BASE_PMS, "QTKD K26")
     os.makedirs(pms_k25_dir, exist_ok=True)
     os.makedirs(pms_k26_dir, exist_ok=True)
     
-    # Tạo thư mục đích trong learning_material/output/pms
+    # Tạo thư mục đích trong output
     out_k25_dir = os.path.join(BASE_OUT, "QTKD K25")
     out_k26_dir = os.path.join(BASE_OUT, "QTKD K26")
     os.makedirs(out_k25_dir, exist_ok=True)

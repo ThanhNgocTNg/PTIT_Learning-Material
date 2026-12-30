@@ -2,7 +2,7 @@
 """Generate 15 BTVN files for DA101 Session 08 - Kiểm tra giữa môn."""
 import os
 
-OUT_DIR = r"d:\Tài nguyên học tập\learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation\Session 08 - Kiểm tra giữa môn\BTVN"
+OUT_DIR = r"d:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation\Session 08 - Kiểm tra giữa môn\BTVN"
 SESSION_LABEL = "Session 08 - Kiểm tra giữa môn"
 
 LEVEL_META = {

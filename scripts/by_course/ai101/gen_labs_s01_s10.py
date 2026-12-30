@@ -53,7 +53,7 @@ def safe_write_markdown(target_path: str, content: str) -> None:
     os.makedirs(os.path.dirname(target_path), exist_ok=True)
     if os.path.exists(target_path):
         rel_from_output = os.path.relpath(
-            target_path, os.path.join(BASE_DIR, "learning_material", "output")
+            target_path, os.path.join(BASE_DIR, "output")
         )
         backup_path = os.path.join(BACKUP_ROOT, rel_from_output)
         os.makedirs(os.path.dirname(backup_path), exist_ok=True)

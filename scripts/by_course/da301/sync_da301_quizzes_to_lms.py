@@ -26,7 +26,7 @@ COURSE_ID = "6af53721cb04c964ce4d75f6"
 STAFF_API = "https://lmsapi.rikkeiedu.com/v1/staff"
 TOKEN = os.environ.get("LMS_TOKEN", "")
 
-COURSE_DIR = r"d:\Tài nguyên học tập\learning_material\output\pms\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+COURSE_DIR = r"d:\Tài nguyên học tập\output\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 
 ctx = ssl.create_default_context()
 ctx.check_hostname = False

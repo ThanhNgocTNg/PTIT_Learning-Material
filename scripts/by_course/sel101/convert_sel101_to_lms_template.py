@@ -18,7 +18,7 @@ if sys.platform == "win32":
 from generate_sel101_quizzes_part1 import quizzes_part1
 from generate_sel101_quizzes_part2 import quizzes_part2
 
-BASE_DIR = r"d:\Tài nguyên học tập\learning_material\output\pms\SEL101 - Kỹ năng bán hàng"
+BASE_DIR = r"d:\Tài nguyên học tập\output\SEL101 - Kỹ năng bán hàng"
 
 HEADERS = [
     'question_content', 'type', 'points',

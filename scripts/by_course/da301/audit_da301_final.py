@@ -18,7 +18,7 @@ import openpyxl
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-COURSE_DIR = r"D:\Tài nguyên học tập\learning_material\output\pms\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+COURSE_DIR = r"D:\Tài nguyên học tập\output\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 
 ALLOWED_EXTENSIONS = {'.md', '.csv', '.xlsx'}
 

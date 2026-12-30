@@ -33,7 +33,7 @@ TOKEN = os.environ.get("LMS_TOKEN", "")
 
 COURSE_CODE = "AI101"
 COURSE_ID = "6aad09d3f00919310d3f1432"
-COURSE_DIR = r"d:\Tài nguyên học tập\learning_material\output\pms\QTKD K26\AI101 - AI Foundation"
+COURSE_DIR = r"d:\Tài nguyên học tập\output\QTKD K26\AI101 - AI Foundation"
 
 SESSION_TYPE_LT = "6a9064fbbc483057c127f64a"
 SESSION_TYPE_TH = "6ab4f9752fbc7e0fab03c9ae"

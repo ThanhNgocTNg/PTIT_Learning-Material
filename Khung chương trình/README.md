@@ -1,6 +1,6 @@
 # 📁 THƯ MỤC QUY HOẠCH TOÀN BỘ PMS (PROGRAM MASTER & CURRICULUM)
 > **Trung tâm lưu trữ và quản lý Chương trình khung (PM) & Đề cương chi tiết**  
-> **Áp dụng tại:** `PMs/` trong repo
+> **Áp dụng tại:** `Khung chương trình/` trong repo
 
 ---
 

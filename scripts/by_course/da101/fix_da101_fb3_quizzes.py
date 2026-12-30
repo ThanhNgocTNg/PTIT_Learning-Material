@@ -6,7 +6,7 @@ import openpyxl
 
 ROOT = r"d:\Tài nguyên học tập"
 BAK_ROOT = os.path.join(ROOT, "backups", "output_bak")
-DA_DIR = os.path.join(ROOT, "learning_material", "output", "pms", "QTKD K26", "DA101 - Data Analyst Foundation")
+DA_DIR = os.path.join(ROOT, "output", "QTKD K26", "DA101 - Data Analyst Foundation")
 
 def backup_file(path):
     rel = os.path.relpath(path, ROOT)

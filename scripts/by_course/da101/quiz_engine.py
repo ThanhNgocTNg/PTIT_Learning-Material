@@ -18,7 +18,7 @@ from openpyxl.styles import Alignment
 BASE_DIR = r"d:\Tài nguyên học tập"
 LESSON_TEMPLATE = os.path.join(BASE_DIR, "learning_material", "resources", "Lesson quiz template.xlsx")
 EXIT_TEMPLATE = os.path.join(BASE_DIR, "learning_material", "resources", "Exit quiz template.xlsx")
-COURSE_DIR = os.path.join(BASE_DIR, "learning_material", "output", "pms", "QTKD K26", "DA101 - Data Analyst Foundation")
+COURSE_DIR = os.path.join(BASE_DIR, "output", "QTKD K26", "DA101 - Data Analyst Foundation")
 BACKUP_ROOT = os.path.join(BASE_DIR, "backups", "output_bak")
 
 LESSON_HEADERS = [
