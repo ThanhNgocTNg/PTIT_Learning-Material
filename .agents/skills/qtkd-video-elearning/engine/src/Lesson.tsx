@@ -9,7 +9,7 @@ const part = (id: string) => BAI.phan.findIndex((p) => p.canh === id) + 1;
 // Cảnh riêng của bài khai trong canh.tsx; cảnh có bước thao tác trong buoc.tsx tự thành cảnh demo.
 const pick = (id: string, lines: {id: string}[]): React.ReactNode => {
   if (CANH[id]) return CANH[id];
-  if (id === 'bia') return <Bia />; if (id === 'ket') return <Ket />; if (id === 'nho') return <GhiNho scene={id} />; if (id === 'luyen') return <LuyenTap scene={id} hinh={HINH_LUYEN_TAP} />;
+  if (id === 'bia') return <Bia />; if (id === 'ket') return <Ket />; if (id === 'nho') return <GhiNho scene={id} />; if (id === 'luyen') return <LuyenTap hinh={HINH_LUYEN_TAP} />;
   if (part(id)) return <ChuyenPhan n={part(id)} />;
   if (lines.every((l) => STEPS[l.id])) return <Demo scene={id} />;
   throw new Error(`Cảnh "${id}" chưa có hình: thêm vào canh.tsx, hoặc thêm bước cho mọi câu của cảnh vào buoc.tsx`);

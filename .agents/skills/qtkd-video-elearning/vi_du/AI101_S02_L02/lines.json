@@ -3,8 +3,8 @@
 "scene": "bia",
 "id": "c1",
 "cap": "Chào mừng các bạn quay trở lại với Rikkei Education.",
-"sp": "Chào mừng các bạn quay trở lại với Ri-cây Education.",
-"dur": 2.708,
+"sp": "Chào mừng các bạn quay trở lại với Reekay Education.",
+"dur": 2.961,
 "pause": 0.35
 },
 {
@@ -19,8 +19,8 @@
 "scene": "mo",
 "id": "h1",
 "cap": "Giả sử các bạn là thực tập sinh chăm sóc khách hàng của UrbanMate, một thương hiệu thời trang bán trực tuyến.",
-"sp": "Giả sử các bạn là thực tập sinh chăm sóc khách hàng của UrbanMate, một thương hiệu thời trang bán trực tuyến.",
-"dur": 5.479,
+"sp": "Giả sử các bạn là thực tập sinh chăm sóc khách hàng của Urban Mait, một thương hiệu thời trang bán trực tuyến.",
+"dur": 5.502,
 "pause": 0.7
 },
 {
@@ -82,9 +82,9 @@
 {
 "scene": "khung",
 "id": "k0",
-"cap": "Vậy một prompt đủ thông tin gồm những gì? Các bạn có thể dùng khung RCTCO, gồm năm thành phần.",
-"sp": "Vậy một prompt đủ thông tin gồm những gì? Các bạn có thể dùng khung rờ, xê, tê, xê, ô, gồm năm thành phần.",
-"dur": 5.985,
+"cap": "Vậy một prompt đủ thông tin gồm những gì? Các bạn có thể dùng khung có tên là RCTCO, gồm năm thành phần.",
+"sp": "Vậy một prompt đủ thông tin gồm những gì? Các bạn có thể dùng khung có tên là e-rờ, xê, tê, xê, ô, gồm năm thành phần.",
+"dur": 7.103,
 "pause": 0.6
 },
 {
@@ -187,8 +187,8 @@
 "scene": "d1",
 "id": "a3",
 "cap": "Ở đây, mình giao cho AI vai trò nhân viên chăm sóc khách hàng của UrbanMate, giọng văn lịch sự, cầu thị.",
-"sp": "Ở đây, mình giao cho AI vai trò nhân viên chăm sóc khách hàng của UrbanMate, giọng văn lịch sự, cầu thị.",
-"dur": 6.39,
+"sp": "Ở đây, mình giao cho AI vai trò nhân viên chăm sóc khách hàng của Urban Mait, giọng văn lịch sự, cầu thị.",
+"dur": 5.731,
 "pause": 2.6
 },
 {
@@ -315,8 +315,8 @@
 "scene": "rangbuoc",
 "id": "g3",
 "cap": "Ở UrbanMate, tin nhắn chat tối đa 90 từ, còn email dài từ 130 đến 170 từ.",
-"sp": "Ở UrbanMate, tin nhắn chat tối đa chín mươi từ, còn email dài từ một trăm ba mươi đến một trăm bảy mươi từ.",
-"dur": 5.389,
+"sp": "Ở Urban Mait, tin nhắn chat tối đa chín mươi từ, còn email dài từ một trăm ba mươi đến một trăm bảy mươi từ.",
+"dur": 6.254,
 "pause": 2
 },
 {
@@ -416,6 +416,14 @@
 "pause": 2
 },
 {
+"scene": "d5",
+"id": "m5b",
+"cap": "Mình đối chiếu cả giới hạn độ dài: email có 161 từ, không tính tiêu đề, nằm trong khoảng 130 đến 170 từ.",
+"sp": "Mình đối chiếu cả giới hạn độ dài: email có một trăm sáu mươi mốt từ, không tính tiêu đề, nằm trong khoảng một trăm ba mươi đến một trăm bảy mươi từ.",
+"dur": 7.612,
+"pause": 2.0
+},
+{
 "scene": "p3",
 "id": "x3",
 "cap": "Phần 3. Chỉnh sửa prompt và lỗi thường gặp.",
@@ -427,8 +435,8 @@
 "scene": "sua",
 "id": "o1",
 "cap": "Email vẫn còn một điểm chưa đúng ý: gọi khách là Quý khách, trong khi UrbanMate muốn gọi thân thiện là bạn.",
-"sp": "Email vẫn còn một điểm chưa đúng ý: gọi khách là Quý khách, trong khi UrbanMate muốn gọi thân thiện là bạn.",
-"dur": 5.343,
+"sp": "Email vẫn còn một điểm chưa đúng ý: gọi khách là Quý khách, trong khi Urban Mait muốn gọi thân thiện là bạn.",
+"dur": 5.475,
 "pause": 1.6
 },
 {
@@ -459,8 +467,8 @@
 "scene": "d6",
 "id": "q2",
 "cap": "Ở phần Ràng buộc, mình thêm một câu: Xưng UrbanMate, gọi khách là bạn.",
-"sp": "Ở phần Ràng buộc, mình thêm một câu: Xưng UrbanMate, gọi khách là bạn.",
-"dur": 3.758,
+"sp": "Ở phần Ràng buộc, mình thêm một câu: Xưng Urban Mait, gọi khách là bạn.",
+"dur": 3.673,
 "pause": 2.2
 },
 {
@@ -507,8 +515,8 @@
 "scene": "d7",
 "id": "s3",
 "cap": "AI trả lời rằng thời hạn đổi hàng thường ngắn hơn 28 ngày. Điều này sai với chính sách 60 ngày của UrbanMate.",
-"sp": "AI trả lời rằng thời hạn đổi hàng thường ngắn hơn hai mươi tám ngày. Điều này sai với chính sách sáu mươi ngày của UrbanMate.",
-"dur": 6.024,
+"sp": "AI trả lời rằng thời hạn đổi hàng thường ngắn hơn hai mươi tám ngày. Điều này sai với chính sách sáu mươi ngày của Urban Mait.",
+"dur": 6.592,
 "pause": 2
 },
 {
@@ -562,9 +570,9 @@
 {
 "scene": "d8",
 "id": "t4",
-"cap": "Mã giảm giá không còn nữa. Tuy vậy, AI vẫn tự thêm miễn phí ship.",
-"sp": "Mã giảm giá không còn nữa. Tuy vậy, AI vẫn tự thêm miễn phí síp.",
-"dur": 4.127,
+"cap": "Mã giảm giá không còn nữa. Tuy nhiên, AI vẫn tự thêm miễn phí ship.",
+"sp": "Mã giảm giá không còn nữa. Tuy nhiên, AI vẫn tự thêm miễn phí síp.",
+"dur": 3.956,
 "pause": 2
 },
 {
@@ -610,10 +618,18 @@
 {
 "scene": "luyen",
 "id": "y1",
-"cap": "Bây giờ, các bạn thử viết một prompt đủ năm thành phần cho tình huống: khách nhắn Zalo vì đơn quần short giao trễ 2 ngày.",
-"sp": "Bây giờ, các bạn thử viết một prompt đủ năm thành phần cho tình huống: khách nhắn Da-lô vì đơn quần soóc giao trễ hai ngày.",
-"dur": 6.32,
-"pause": 3
+"cap": "Bây giờ đến phần thực hành. Các bạn viết một prompt đủ năm thành phần cho tình huống: khách nhắn Zalo vì đơn quần short giao trễ 2 ngày.",
+"sp": "Bây giờ đến phần thực hành. Các bạn viết một prompt đủ năm thành phần cho tình huống: khách nhắn Da-lô vì đơn quần sóc giao trễ hai ngày.",
+"dur": 6.87,
+"pause": 0.8
+},
+{
+"scene": "luyen",
+"id": "y2",
+"cap": "Các bạn có thể tạm dừng video để ghi lại đề bài.",
+"sp": "Các bạn có thể tạm dừng video để ghi lại đề bài.",
+"dur": 2.406,
+"pause": 6.5
 },
 {
 "scene": "ket",

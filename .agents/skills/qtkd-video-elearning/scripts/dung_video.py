@@ -3,6 +3,7 @@
 
   kiem-tra   soát lời giảng: từ cấm, câu quá dài, câu mở/kết, tên bài khớp bài đọc, cảnh demo sau lý thuyết
   giong      tạo giọng Hải Đăng (chỉ đọc lại câu đã đổi) -> _lam/voice, lines.json
+  nghe       cho máy nghe lại mọi câu có tên riêng, thuật ngữ -> _lam/nghe_lai.md (câu sai: đổi phiên âm hoặc đọc lại bằng: giong <bài> <mã câu>)
   chuan-bi   gom tài nguyên, phóng ảnh demo 2x, cài Remotion lần đầu, kiểm tra kiểu TypeScript
   anh        chụp thử:  anh <bài> h1:0.5 r2:0.9 ...   (không ghi gì thêm = giữa và cuối mọi câu) -> _lam/kiem_tra
   dung       dựng phần bài học -> _lam/bai.mp4 (chia đoạn, chạy lại thì chỉ dựng đoạn còn thiếu)
@@ -10,7 +11,7 @@
 
 Biến môi trường: CHROME = đường dẫn Chrome/headless shell (nếu Remotion không tự tải được).
 """
-import hashlib, importlib.util, json, os, re, shutil, subprocess, sys
+import hashlib, importlib.util, json, os, re, shutil, subprocess, sys, unicodedata
 from pathlib import Path
 SKILL = Path(__file__).resolve().parent.parent; ENG = SKILL / 'engine'; TS = SKILL / 'assets'
 IO = -19  # intro, outro: chỗ to nhất nhỏ hơn giọng giảng (-16 LUFS) khoảng 3 LU, vì nhạc dày nghe to hơn lời nói cùng mức
@@ -23,6 +24,23 @@ def ff():
 def run(c, **k): print('>', ' '.join(map(str, c))[:150], flush=True); subprocess.run(list(map(str, c)), check=True, **k)
 def loi_giang(b):
     s = importlib.util.spec_from_file_location('script', b / 'script.py'); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m.L
+
+# phiên âm: từ điển chung của skill, bài nào có tên riêng thì thêm phien-am.json trong thư mục bài
+def phien_am(b):
+    d = json.loads((SKILL / 'references/phien-am.json').read_text('utf-8')); f = b / 'phien-am.json'
+    if f.exists(): d.update(json.loads(f.read_text('utf-8')))
+    return {k: v for k, v in d.items() if not k.startswith('_')}
+def mau_tu(d): return re.compile(r'(?<!\w)(' + '|'.join(re.escape(k) for k in sorted(d, key=len, reverse=True)) + r')(?!\w)', re.I)
+def tim_tu(d, t):
+    """các mục trong từ điển có mặt trong câu t"""
+    k = {x.lower(): x for x in d}; return list(dict.fromkeys(k[m.lower()] for m in mau_tu(d).findall(t)))
+def loi_doc(d, t):
+    k = {x.lower(): v for x, v in d.items()}; return mau_tu(d).sub(lambda m: k[m[0].lower()].get('doc') or m[0], t)
+AM_TIET = re.compile(r'^(ngh|ng|gh|gi|kh|nh|ph|th|tr|ch|qu|[bcdghklmnpqrstvx])?[aeiouy]{1,3}(ng|nh|ch|[cmnpt])?$')
+def tu_la(t):
+    """từ không phải âm tiết tiếng Việt: máy đọc dễ sai"""
+    bo = lambda w: ''.join(c for c in unicodedata.normalize('NFD', w.lower().replace('đ', 'd')) if not unicodedata.combining(c))
+    return [w for w in re.findall(r'[^\W\d_]+', t) if not AM_TIET.match(bo(w))]
 def bai(b): return json.loads((b / 'bai.json').read_text('utf-8'))
 
 CAM = {  # lời nói suồng sã, dịch máy hoặc ẩn dụ gượng -> cách nói chuẩn
@@ -32,16 +50,20 @@ CAM = {  # lời nói suồng sã, dịch máy hoặc ẩn dụ gượng -> các
 MO, KET = 'Chào mừng các bạn quay trở lại với Rikkei Education.', 'Cảm ơn các bạn đã theo dõi, hẹn gặp lại trong các bài học tiếp theo.'
 
 def kiem_tra(b, *_):
-    L, B, loi, luu = loi_giang(b), bai(b), [], []; ids = [x[1] for x in L]
+    L, B, loi, luu = loi_giang(b), bai(b), [], []; PA, la = phien_am(b), {}; ids = [x[1] for x in L]
     if len(set(ids)) != len(ids): loi.append('mã câu bị trùng')
     if L[0][2] != MO: loi.append('câu mở đầu phải là: ' + MO)
     if L[-1][2] != KET: loi.append('câu kết phải là: ' + KET)
+    noi = []
     for sc, i, cap, sp, pa in L:
         for k, v in CAM.items():
             if re.search(rf'(?<!\w){k}(?!\w)', cap, re.I): loi.append(f'{i}: có "{k}" -> {v}')
         if len(cap.split()) > 36: luu.append(f'{i}: câu {len(cap.split())} tiếng, nên tách')
         if re.search(r'\d', sp or cap): luu.append(f'{i}: còn chữ số trong lời đọc, nên viết bằng chữ')
-        if 'Rikkei' in (sp or cap): loi.append(f'{i}: lời đọc phải viết "Ri-cây"')
+        for w in tu_la(mau_tu(PA).sub(' ', sp or cap)): la.setdefault(w, []).append(i)
+        for k in re.findall(r'tuy vậy|vì vậy|vì thế|do đó|tuy nhiên|nhưng', cap, re.I):
+            if k.lower() == 'tuy vậy': loi.append(f'{i}: "tuy vậy" dễ nghe nhầm thành "vì vậy" -> tuy nhiên, nhưng')
+            else: noi.append(f'{i} ({k.lower()})')
         if '—' in cap or '–' in cap: loi.append(f'{i}: có gạch ngang dài')
     buoc = (b / 'buoc.tsx').read_text('utf-8') if (b / 'buoc.tsx').exists() else ''
     canh = list(dict.fromkeys(x[0] for x in L)); demo = {s for s in canh if all(re.search(rf'^\s*{x[1]}: \{{', buoc, re.M) for x in L if x[0] == s)}
@@ -54,6 +76,12 @@ def kiem_tra(b, *_):
     for sc, i, cap, sp, pa in L:
         r = re.search(rf'^\s*{i}: \{{.*$', buoc, re.M); r = r[0] if r else ''
         if 'type: {' in r and 'l: [[' not in r and pa < 1.8: luu.append(f'{i}: gõ đoạn dài mà chỉ nghỉ {pa}s, nên từ 1,8s để người xem đọc')
+    for w, i in la.items(): loi.append(f'"{w}" ({", ".join(i)}) chưa có trong phien-am.json: thử cách đọc rồi thêm vào')
+    if noi: print('Đọc lại từ nối, hai vế có đúng quan hệ không:', ', '.join(noi))
+    if any(x[0] == 'luyen' for x in L):
+        if [x for x in L if x[0] == 'luyen'][-1][4] < 6: loi.append('cảnh luyen: câu cuối phải nghỉ từ 6s để người xem đọc hết đề bài')
+    gh = [x[1] for x in L if re.search(r'(tối đa|từ|dưới) \d+[^.]{0,12} từ\b', x[2])]
+    if gh and not any(re.search(r'(có|được|còn) \d+ từ', x[2]) for x in L): loi.append(f'prompt có giới hạn số từ ({", ".join(gh)}) nhưng không câu nào nêu số từ đếm được của kết quả')
     root = next((p for p in SKILL.parents if (p / 'learning_material').is_dir()), None); src = root / B['nguon'] if root else None
     if src and src.exists():
         t = (str(src) + src.read_text('utf-8')[:3000]).lower()
@@ -66,9 +94,9 @@ def kiem_tra(b, *_):
 
 def giong(b, *only):
     import numpy as np, soundfile as sf
-    v = b / '_lam/voice'; v.mkdir(parents=True, exist_ok=True); tts, out = None, []; os.environ.setdefault('HF_HUB_DISABLE_XET', '1')
+    v = b / '_lam/voice'; v.mkdir(parents=True, exist_ok=True); tts, out, PA = None, [], phien_am(b); os.environ.setdefault('HF_HUB_DISABLE_XET', '1')
     for sc, i, cap, sp, pa in loi_giang(b):
-        sp = sp or cap; h = hashlib.md5(sp.encode()).hexdigest()[:8]; w, m, g = v / f'{i}.wav', v / f'{i}.txt', v / f'{i}_goc.wav'
+        sp = loi_doc(PA, sp or cap); h = hashlib.md5(sp.encode()).hexdigest()[:8]; w, m, g = v / f'{i}.wav', v / f'{i}.txt', v / f'{i}_goc.wav'
         cu = m.read_text().split() if m.exists() else []
         if i in only or not (cu[:1] == [h] and (cu == [h, str(TOC_DO)] and w.exists() or g.exists())):
             if tts is None:
@@ -84,6 +112,31 @@ def giong(b, *only):
     (b / 'lines.json').write_text(json.dumps(out, ensure_ascii=False, indent=0), 'utf-8')
     d = sum(o['dur'] for o in out); t = d + sum(o['pause'] for o in out); n = sum(len(o['sp'].replace('-', ' ').split()) for o in out)
     print(f'\n{len(out)} câu, {t / 60:.1f} phút, {n / d * 60:.0f} tiếng/phút')
+
+def nghe(b, *only):
+    """Nhận dạng lại giọng vừa tạo. Máy nghe chỉ để khoanh vùng, người làm vẫn phải nghe các mốc trong bảng."""
+    import numpy as np, soundfile as sf
+    from faster_whisper import WhisperModel
+    PA, G = phien_am(b), {x[1]: x for x in loi_giang(b)}; L = json.loads((b / 'lines.json').read_text('utf-8')); (b / '_lam').mkdir(exist_ok=True)
+    nho = b / '_lam/nghe.json'; cu = json.loads(nho.read_text('utf-8')) if nho.exists() else {}; m, t, sai, hang = None, do_dai(TS / 'intro.mp4'), 0, []
+    for l in L:
+        i, bd = l['id'], t; t += l['dur'] + l['pause']
+        if i not in G or only and i not in only: continue
+        ks = tim_tu(PA, (G[i][3] or G[i][2]) + ' ' + G[i][2])
+        if not ks: continue
+        w = b / f'_lam/voice/{i}.wav'; h = hashlib.md5(w.read_bytes()).hexdigest()[:10]
+        if cu.get(i, [''])[0] != h:
+            m = m or WhisperModel('large-v3-turbo', device='cpu', compute_type='int8'); a, sr = sf.read(w, dtype='float32'); n = int(len(a) * 16000 / sr)
+            a = np.interp(np.arange(n) * sr / 16000, np.arange(len(a)), a).astype('float32')
+            cu[i] = [h, ' '.join(s.text.strip() for s in m.transcribe(a, language='vi', beam_size=3)[0])]; nho.write_text(json.dumps(cu, ensure_ascii=False, indent=0), 'utf-8')
+        x = cu[i][1]; hong = [k for k in ks if not re.search(PA[k].get('nghe') or re.escape(k), x, re.I)]; sai += bool(hong)
+        moc = f'{int(bd // 60)}:{int(bd % 60):02d}'; hang.append(f"| {'**NGHI SAI**' if hong else 'ổn'} | {moc} | {i} | {', '.join(hong or ks)} | {x} |")
+        if hong: print(f'NGHI SAI {moc} {i}: {", ".join(hong)} | nghe được: {x}', flush=True)
+    (b / '_lam/nghe_lai.md').write_text('| Kết quả | Mốc trong video | Câu | Từ cần nghe | Máy nghe được |\n|---|---|---|---|---|\n' + '\n'.join(hang) + '\n', 'utf-8')
+    print(f'{len(hang)} câu có tên riêng, thuật ngữ; {sai} câu nghi sai. Nghe lại theo mốc trong', b / '_lam/nghe_lai.md'); sys.exit(1 if sai else 0)
+
+def do_dai(f):
+    x = re.search(r'Duration: (\d+):(\d+):([\d.]+)', subprocess.run([ff(), '-hide_banner', '-i', str(f)], capture_output=True, text=True).stderr); return int(x[1]) * 3600 + int(x[2]) * 60 + float(x[3])
 
 def chuan_bi(b, *_):
     pub = b / '_lam/public'; (pub / 's').mkdir(parents=True, exist_ok=True)
@@ -135,6 +188,6 @@ def ghep(b, *a):
          '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', ra]); print(ra)
 
 if __name__ == '__main__':
-    lenh = {'kiem-tra': kiem_tra, 'giong': giong, 'chuan-bi': chuan_bi, 'anh': anh, 'dung': dung, 'ghep': ghep}
+    lenh = {'kiem-tra': kiem_tra, 'giong': giong, 'nghe': nghe, 'chuan-bi': chuan_bi, 'anh': anh, 'dung': dung, 'ghep': ghep}
     if len(sys.argv) < 3 or sys.argv[1] not in lenh: sys.exit(__doc__)
     lenh[sys.argv[1]](Path(sys.argv[2]).resolve(), *sys.argv[3:])

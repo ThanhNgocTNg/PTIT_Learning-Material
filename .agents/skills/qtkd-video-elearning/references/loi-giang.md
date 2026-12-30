@@ -25,12 +25,25 @@ Gọi đúng tên sự vật. Nếu phải giải thích ẩn dụ thì bỏ ẩ
 
 `kiem-tra` tự bắt các từ này. Gặp từ mới bị góp ý thì thêm vào biến `CAM` trong `scripts/dung_video.py` và vào bảng trên.
 
+## Câu có quan hệ và số liệu
+
+- Từ nối phải đúng quan hệ hai vế. Hai vế trái ngược dùng "tuy nhiên", "nhưng"; nguyên nhân, kết quả mới dùng "vì vậy". Ví dụ: "Mã giảm giá không còn nữa. **Tuy nhiên**, AI vẫn tự thêm miễn phí ship." Không dùng "tuy vậy" vì khi nghe dễ lẫn với "vì vậy". `kiem-tra` liệt kê các câu có từ nối để đọc lại.
+- Prompt có giới hạn đo được (số từ, số đoạn, số ý) thì lúc xem kết quả phải đếm thật và nói ra: "Email có 161 từ, không tính tiêu đề, nằm trong khoảng 130 đến 170 từ". Nói rõ đếm phần nào. Kết quả không đạt thì cũng nói thật và sửa prompt.
+
+## Phát âm tên riêng, thuật ngữ
+
+1. `kiem-tra` báo lỗi nếu lời giảng có từ không phải tiếng Việt mà chưa có trong từ điển. Tên riêng chỉ dùng trong một bài thì thêm vào `phien-am.json` của thư mục bài, dùng chung thì thêm vào `references/phien-am.json`. Mỗi mục: `doc` là chữ đưa cho máy đọc (bỏ trống nếu đọc nguyên chữ), `nghe` là mẫu regex những cách máy nghe được coi là đúng.
+2. Từ mới: tạo thử vài cách viết, mỗi cách ít nhất hai lần, trong đúng câu sẽ dùng, chọn cách mà lần nào cũng nghe đúng. Giọng đọc mỗi lần một khác nên đúng một lần chưa đủ.
+3. Chữ viết tắt đọc từng chữ cái. Không đặt sau từ dễ dính âm: "khung RCTCO" nghe thành "khung giờ CTCO", nên viết "khung có tên là RCTCO".
+4. Tạo giọng xong chạy `nghe`. Câu nghi sai: đọc lại bằng `giong <bài> <mã câu>`; hai lần vẫn sai thì đổi phiên âm hoặc đổi cách nói. Không nới mẫu `nghe` chỉ để hết báo lỗi.
+5. Máy nghe có thể đoán đúng một âm đọc chưa chuẩn, nên vẫn phải có người nghe các mốc trong `_lam/nghe_lai.md`.
+
 ## Định dạng `script.py`
 
 `(cảnh, mã câu, phụ đề, lời đọc hoặc None, nghỉ sau câu)`. Cột lời đọc chỉ điền khi cách đọc khác chữ viết:
 
 - Số viết bằng chữ: "hai mươi tám ngày". Đơn vị: "xăng ti mét", "phần trăm".
-- Rikkei → "Ri-cây"; data → "đa-ta"; Shift → "síp"; Zalo → "Da-lô"; file → "phai"; SUMIFS → "săm íp"; HS → "hát ét". Giữ nguyên: Gemini, prompt, email, Enter, Lesson.
+- Tên riêng, từ tiếng Anh, chữ viết tắt: **viết nguyên chữ gốc ở cả hai cột**. Lệnh `giong` tự thay bằng phiên âm trong `phien-am.json` (xem mục Phát âm).
 - Tránh từ khó đọc nếu có cách nói Việt: "phiếu giảm giá" thay "voucher".
 
 Khoảng nghỉ sau câu:
@@ -46,4 +59,4 @@ Khoảng nghỉ sau câu:
 
 Mỗi kết quả có ít nhất một câu giới thiệu và một câu rà lại. Kết quả quá dài thì nhắc người xem có thể tạm dừng video để đọc kỹ.
 
-Cảnh đặc biệt: `bia` (bìa), `nho` (ghi nhớ: câu đầu dẫn, mỗi câu sau một ý trong `bai.json`), `luyen` (luyện tập, một câu), `ket`; cảnh chuyển phần đặt tên theo `phan[].canh` trong `bai.json`.
+Cảnh đặc biệt: `bia` (bìa), `nho` (ghi nhớ: câu đầu dẫn, mỗi câu sau một ý trong `bai.json`), `luyen` (slide "Thử thách thực hành": câu đầu nêu đề bài, câu cuối mời tạm dừng video và nghỉ 6-7 giây; `luyen_tap` trong `bai.json` = nhãn, đề bài, rồi 2-3 yêu cầu), `ket`; cảnh chuyển phần đặt tên theo `phan[].canh` trong `bai.json`.

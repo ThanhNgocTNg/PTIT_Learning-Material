@@ -14,5 +14,6 @@
     ["Tách riêng dữ liệu của khách", "đặt giữa hai thẻ <data> và </data>"],
     ["Sửa ngay prompt gốc", "bấm Chỉnh sửa, thêm yêu cầu, rồi bấm Cập nhật"]
   ],
-  "luyen_tap": ["Viết một prompt đủ năm thành phần", "Khách nhắn Zalo vì đơn quần short giao trễ 2 ngày", "Gợi ý: tin nhắn chat của UrbanMate tối đa 90 từ"]
+  "luyen_tap": ["Viết một prompt đủ năm thành phần", "Khách nhắn Zalo vì đơn quần short giao trễ 2 ngày",
+    "Đưa 2 phương án hỗ trợ để khách chọn", "Tin nhắn tối đa 90 từ, không hứa tặng mã giảm giá", "Đếm số từ và đọc lại kết quả trước khi gửi cho khách"]
 }
