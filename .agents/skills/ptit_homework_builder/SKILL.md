@@ -61,7 +61,7 @@ Mỗi file BTVN (`.md`) bắt buộc phải có đầy đủ đúng thứ tự *
 - Cung cấp đủ thông tin để sinh viên hiểu môi trường phát sinh vấn đề nhưng không biến thành kể chuyện dài dòng.
 
 ### ## 3. Tình huống
-- Đặt sinh viên vào một **vai trò nghề nghiệp cụ thể** (Chuyên gia tư vấn, Giám đốc chiến lược, Trưởng phòng vận hành...).
+- Đặt sinh viên vào một **vai trò nghề nghiệp cụ thể** (thực tập sinh, nhân viên hoặc chuyên viên của đúng bộ phận; không giao vai giám đốc, trưởng phòng cho sinh viên năm nhất).
 - Mô tả **vấn đề quản trị cần xử lý**, thay vì chỉ mô tả hoạt động doanh nghiệp. Tình huống bắt buộc phải có ít nhất một trong các yếu tố: Vấn đề phát sinh, Khoảng cách giữa mục tiêu và thực tế, Xung đột liên chức năng, Sai lệch quy trình, Quyết định cần lựa chọn, hoặc Ràng buộc cần tháo gỡ. Tuyệt đối không biến thành câu hỏi lý thuyết.
 
 ### ## 4. Dữ liệu / Thông tin đầu vào
@@ -77,7 +77,7 @@ Mỗi file BTVN (`.md`) bắt buộc phải có đầy đủ đúng thứ tự *
   - Mức 3, 4 & 5 (Phân tích, Sáng tạo, Thiết kế): **Chuẩn hóa thành 3 – 4 nhiệm vụ chuyên sâu** theo chuỗi logic (Bóc tách & đối chiếu dữ liệu -> Phân tích nguyên nhân/cơ chế sai lệch -> Đánh giá đánh đổi/tối ưu kịch bản -> Thiết kế ma trận/quy trình hành động có ràng buộc). *(Lưu ý: Tuyệt đối KHÔNG dùng từ cấm "mổ xẻ" hay "giải phẫu").*
 
 ### ## 6. Yêu cầu sản phẩm đầu ra
-- Quy định rõ ràng hình thức nộp (01 Bản báo cáo văn bản Markdown, bảng tính Excel...).
+- Quy định rõ ràng hình thức nộp (01 báo cáo Word, Google Docs hoặc PDF; bảng tính Excel hoặc Google Sheets...). Không yêu cầu sinh viên nộp tệp Markdown.
 - Quy định rõ dung lượng (Từ 450 - 600 từ cho mức cơ bản; 600 - 800 từ cho mức nâng cao).
 - Cấu trúc chi tiết của sản phẩm sinh viên cần nộp tương ứng với từng nhiệm vụ.
 
