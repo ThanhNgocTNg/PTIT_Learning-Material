@@ -10,7 +10,7 @@ Kho lưu trữ tập trung toàn bộ học liệu đào tạo (khóa **QTKD K25
 > | [`QUY_CHUAN_TU_NGU_HOC_THUAT.md`](QUY_CHUAN_TU_NGU_HOC_THUAT.md) | Từ cấm và từ thay thế |
 > | [`HUONG_DAN_VAN_PHONG.md`](HUONG_DAN_VAN_PHONG.md) | Cách dùng từ, viết câu, triển khai từng loại học liệu |
 > | [`.agents/AGENTS.md`](.agents/AGENTS.md) | Tiêu chuẩn LMS: số lượng, tên tệp, số cột, thời lượng |
-> | [`.agents/DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md`](.agents/DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md) | 24 skill và trạng thái từng skill |
+> | [`.agents/DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md`](.agents/DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md) | 26 skill và trạng thái từng skill |
 > | [`GEMINI.md`](GEMINI.md) | Phạm vi làm việc, chính sách không xóa và sao lưu |
 
 ---

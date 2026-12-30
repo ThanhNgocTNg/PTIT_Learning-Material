@@ -1,6 +1,6 @@
 # Danh mục skill và cách chọn
 
-Repo có 24 skill trong `.agents/skills/`. Mỗi skill là một thư mục có tệp `SKILL.md`; đọc hết tệp đó trước khi làm. Điểm vào chung là [`AGENTS.md`](../AGENTS.md) ở thư mục gốc.
+Repo có 26 skill trong `.agents/skills/`. Mỗi skill là một thư mục có tệp `SKILL.md`; đọc hết tệp đó trước khi làm. Điểm vào chung là [`AGENTS.md`](../AGENTS.md) ở thư mục gốc.
 
 ## 1. Chọn nhanh
 
@@ -16,6 +16,8 @@ Repo có 24 skill trong `.agents/skills/`. Mỗi skill là một thư mục có 
 | Bài tập về nhà: môn chuyên ngành 15 bài mỗi buổi (môn kỹ năng 1 bài, theo `soft_skills_material_builder`) | `ptit_homework_builder` |
 | Bài đọc HTML tương tác | `html-course-builder` |
 | Slide `.pptx` | `rikkei-course-slides` |
+| Video bài học hoàn chỉnh (`.mp4`) | `qtkd-video-elearning` |
+| Trước khi soạn và trước khi bàn giao mọi học liệu | `tranh-lap-loi-feedback` |
 | Đọc hoặc đăng bài đọc trên LMS | `lms-reading-upload` |
 | Kiểm định học liệu vừa làm | `learning_material_verifier` → `fact_citation_auditor` |
 | Đánh giá tổng thể học liệu của một môn | `fair-material-auditor` |
@@ -26,6 +28,7 @@ Repo có 24 skill trong `.agents/skills/`. Mỗi skill là một thư mục có 
 - **Chỉ một cách làm slide.** `rikkei-course-slides` dùng mẫu `[RE]` chính thức. `skill-1`, `skill-2`, `skill-3` là phương án dự phòng.
 - **Chỉ một cách làm HTML.** `agent_all_in_one` và `effective_biz_generator` là hai cách cũ, giao diện khác bộ đang đưa lên LMS. Không dùng cho bài đọc.
 - **Không dùng `learning_material/skills/`.** Thư mục đó là hệ cũ, phần lớn viết cho môn lập trình (`reading_generator`, `exercise_generator`, `lab_generator`…). Skill trùng tên ở đó cũng là bản cũ.
+- **Video và kịch bản video là hai việc.** `qtkd-video-elearning` làm ra video; `video_script_generator` chỉ viết kịch bản cho giảng viên quay.
 - **Không làm Quiz đầu giờ (Entrance Quiz).**
 
 ## 3. Danh sách đầy đủ
@@ -52,6 +55,7 @@ Repo có 24 skill trong `.agents/skills/`. Mỗi skill là một thư mục có 
 | :--- | :--- | :--- |
 | [`html-course-builder`](skills/html-course-builder/SKILL.md) | Đang dùng | HTML tương tác; có [bộ khởi tạo](skills/html-course-builder/assets/reading-starter/README.md) cho môn mới |
 | [`rikkei-course-slides`](skills/rikkei-course-slides/SKILL.md) | Đang dùng | Slide `.pptx`; có mẫu, logo và công cụ dựng, kiểm tra |
+| [`qtkd-video-elearning`](skills/qtkd-video-elearning/SKILL.md) | Khi được yêu cầu | Video `.mp4` từ một bài đọc, có bài mẫu AI101 |
 | [`lms-reading-upload`](skills/lms-reading-upload/SKILL.md) | Khi được yêu cầu | Bài đọc trên LMS |
 | [`skill-1-phan-tich-noi-dung-tho`](skills/skill-1-phan-tich-noi-dung-tho/SKILL.md) | Dự phòng | Slide theo template khác, bước 1 |
 | [`skill-2-kien-truc-noi-dung-bai-giang`](skills/skill-2-kien-truc-noi-dung-bai-giang/SKILL.md) | Dự phòng | Bước 2 |
@@ -63,6 +67,7 @@ Repo có 24 skill trong `.agents/skills/`. Mỗi skill là một thư mục có 
 
 | Skill | Trạng thái | Đầu ra |
 | :--- | :--- | :--- |
+| [`tranh-lap-loi-feedback`](skills/tranh-lap-loi-feedback/SKILL.md) | Đang dùng | Ba bảng lập trước khi viết; danh sách dấu hiệu lỗi đã bị góp ý |
 | [`learning_material_verifier`](skills/learning_material_verifier/SKILL.md) | Đang dùng | Kết quả đạt hoặc chưa đạt theo từng tiêu chí |
 | [`fact_citation_auditor`](skills/fact_citation_auditor/SKILL.md) | Đang dùng | Danh sách trích dẫn, số liệu cần sửa |
 | [`fair-material-auditor`](skills/fair-material-auditor/SKILL.md) | Khi được yêu cầu | Báo cáo đánh giá một môn |

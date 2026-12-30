@@ -18,10 +18,11 @@
 | Được giao việc | Đọc |
 | :--- | :--- |
 | Mọi việc có viết nội dung | `QUY_CHUAN_TU_NGU_HOC_THUAT.md` → `HUONG_DAN_VAN_PHONG.md` |
-| Soạn bài đọc, tự luận, quiz, BTTH, BTVN | Hai tệp trên → `.agents/AGENTS.md` (tiêu chuẩn từng loại) → skill ở mục 3 |
+| Soạn bài đọc, tự luận, quiz, BTTH, BTVN | Hai tệp trên → `.agents/AGENTS.md` (tiêu chuẩn từng loại) → `.agents/skills/tranh-lap-loi-feedback/SKILL.md` (lỗi đã bị góp ý, ba bảng phải lập trước khi viết) → skill ở mục 3 |
 | Dựng bài đọc HTML | Hai tệp trên → `.agents/skills/html-course-builder/SKILL.md` |
+| Làm video bài học (`.mp4`) | Hai tệp trên → `.agents/skills/qtkd-video-elearning/SKILL.md` |
 | Làm slide | Hai tệp trên → `.agents/skills/rikkei-course-slides/SKILL.md` |
-| Xử lý góp ý của giảng viên | `README.md` mục 2, Luồng 2 → tiêu chuẩn của loại học liệu bị góp ý |
+| Xử lý góp ý của giảng viên | `README.md` mục 2, Luồng 2 → `.agents/skills/tranh-lap-loi-feedback/SKILL.md` mục 5 → tiêu chuẩn của loại học liệu bị góp ý |
 | Đọc hoặc đăng LMS | `.agents/skills/lms-reading-upload/SKILL.md` |
 | Tìm skill, hiểu skill nào còn dùng | `.agents/DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md` |
 
@@ -34,11 +35,13 @@ Bước sau chỉ bắt đầu khi bước trước đã được duyệt hoặc
 | Bước | Sản phẩm | Skill | Nơi lưu |
 | :--- | :--- | :--- | :--- |
 | 1. Đọc PM | Danh sách buổi, bài, CLO, thời lượng | `direct_material_generator` | Không sửa `PMs/` |
-| 2. Nội dung gốc | Bài đọc `.md`, tự luận, quiz, BTTH, BTVN, dataset | Môn chuyên ngành: `ptit_reading_builder`, `lxd-quiz-architect`, `quizz_session`, `btth-case-study-designer`, `ptit_homework_builder`. Môn kỹ năng: `soft_skills_material_builder`. Môn dự án: `capstone_project_builder` | `learning_material/output/pms/<Khóa>/<Mã - Tên môn>/` |
-| 3. Kiểm định | Báo cáo lỗi, tệp đã sửa | `learning_material_verifier`, `fact_citation_auditor`, `fair-material-auditor` | Báo cáo để ngoài `output/` |
+| 2a. Ba bảng của môn | Bảng khái niệm theo buổi, bảng số liệu tình huống, bảng tên gọi | `tranh-lap-loi-feedback` | Nơi làm việc, ngoài `output/` |
+| 2b. Nội dung gốc | Bài đọc `.md`, tự luận, quiz, BTTH, BTVN, dataset | Môn chuyên ngành: `ptit_reading_builder`, `lxd-quiz-architect`, `quizz_session`, `btth-case-study-designer`, `ptit_homework_builder`. Môn kỹ năng: `soft_skills_material_builder`. Môn dự án: `capstone_project_builder` | `learning_material/output/pms/<Khóa>/<Mã - Tên môn>/` |
+| 3. Kiểm định | Báo cáo lỗi, tệp đã sửa | `tranh-lap-loi-feedback`, `learning_material_verifier`, `fact_citation_auditor`, `fair-material-auditor` | Báo cáo để ngoài `output/` |
 | 4. Bài đọc HTML | Bản tổng hợp và từng bài riêng | `html-course-builder` | `learning_material/output/html/<Mã môn>/` |
 | 5. Slide | Một tệp `.pptx` mỗi buổi | `rikkei-course-slides` | `learning_material/output/slides/<Mã môn>/` |
-| 6. LMS | Bài đã đăng và đã đọc lại để đối chiếu | `lms-reading-upload` | LMS, chỉ khi được yêu cầu |
+| 6. Video, khi được yêu cầu | Một video `.mp4` cho mỗi bài đọc | `qtkd-video-elearning` | Theo skill |
+| 7. LMS | Bài đã đăng và đã đọc lại để đối chiếu | `lms-reading-upload` | LMS, chỉ khi được yêu cầu |
 
 - Bài đọc `.md` là **nguồn nội dung**. Bản HTML là bản trực quan đưa lên LMS. Sửa nội dung thì sửa `.md` trước, rồi dựng lại HTML; không sửa tay tệp HTML đã dựng.
 - Bài tập về nhà: môn chuyên ngành 15 bài mỗi buổi; môn kỹ năng (`SKL`, `SSK`) 1 bài mỗi buổi, theo quyết định tạm thời ngày 28/12/2026.
@@ -75,7 +78,7 @@ Số trong ngoặc là số buổi, mỗi buổi 120 phút. **In đậm** là m�
 1. Xác định môn, buổi, loại sản phẩm và phạm vi được phép sửa. Thiếu thông tin nào làm đổi kết quả thì hỏi gộp một lần; phần còn lại chọn cách hiểu hợp lý nhất và ghi rõ.
 2. Tạo nhánh riêng cho công việc. Hai agent không sửa cùng một thư mục môn cùng lúc.
 3. Đọc nguồn thật (PM, bài đọc, dataset) trước khi viết. Số liệu, tên nút bấm, trích dẫn phải tìm lại được trong nguồn.
-4. Làm trọn một buổi mẫu, tự kiểm, rồi mới nhân ra các buổi khác. Không sinh hàng loạt bằng cách thay tên doanh nghiệp vào một khuôn câu.
+4. Làm trọn một buổi mẫu, tự kiểm, gửi người phụ trách duyệt, rồi mới làm các buổi khác. Không sinh hàng loạt bằng cách thay tên doanh nghiệp vào một khuôn câu.
 5. Tự kiểm theo mục 7, sửa đến khi hết lỗi.
 6. Bàn giao ngắn gọn: đã làm tệp nào, đã kiểm bằng cách nào và kết quả, còn thiếu gì, đã đăng LMS hay chưa.
 
@@ -106,7 +109,8 @@ Trên Windows hoặc macOS, cài phông Montserrat từ Google Fonts và xem sli
 ## 7. Kiểm tra trước khi bàn giao
 
 - `python scripts/common_utilities/verify_learning_material.py --course "<thư mục môn>"`: cấu trúc, định dạng, từ cấm.
-- `python scripts/common_utilities/audit_citations_and_facts.py --help`: trích dẫn và nguồn.
+- `python .agents/skills/tranh-lap-loi-feedback/scripts/kiem_tra_loi_lap.py --course "<thư mục môn>" --session <số buổi> --khai-niem "<bảng khái niệm>"`: dấu hiệu lỗi nội dung từng bị góp ý. Mỗi dòng phải sửa hoặc ghi lý do giữ.
+- `python scripts/common_utilities/audit_citations_and_facts.py --course "<thư mục môn>"`: trích dẫn và nguồn.
 - Bài đọc HTML: `node .agents/skills/html-course-builder/assets/reading-starter/validate.js <thư mục dựng> --browser`.
 - Slide: `python .agents/skills/rikkei-course-slides/scripts/rikkei_deck.py check <tệp.pptx>`, rồi kết xuất và xem từng trang.
 - Script không đọc được ý. Vẫn phải đọc lại toàn bộ câu chữ theo danh sách cuối `HUONG_DAN_VAN_PHONG.md`.
