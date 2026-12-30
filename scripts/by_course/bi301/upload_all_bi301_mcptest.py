@@ -3,6 +3,12 @@
 Script to create the complete BI301 course framework and upload all Practical Labs and Homeworks
 to course MCPTEST (courseId: 6ab39d62af1e8186be0ece9f) on LMS via MCP API.
 """
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import urllib.request
 import json
 import ssl
@@ -15,7 +21,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 TOKEN = os.environ.get("LMS_TOKEN", "")
 URL = 'https://lmsapi.rikkeiedu.com/v1/mcp'
 COURSE_ID = '6ab39d62af1e8186be0ece9f'
-BASE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\BI301 - Business Intelligent"
+BASE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/BI301 - Business Intelligent")
 
 # Definition of Sessions 02 to 20
 SESSIONS = [
@@ -259,7 +265,7 @@ def upload_session(cfg):
     
     # 3. Add Practical Lab
     session_dir = os.path.join(BASE_DIR, cfg["dir"])
-    lab_path = os.path.join(session_dir, f"BI301_S{num}_Practical_Lab.md")
+    lab_path = os.path.join(session_dir, "BTTH", f"BI301_S{num}_Practical_Lab.md")
     if os.path.exists(lab_path):
         with open(lab_path, 'r', encoding='utf-8') as f:
             lab_content = f.read()
@@ -277,7 +283,7 @@ def upload_session(cfg):
     time.sleep(0.6)
     
     # 4. Add Homework
-    hw_path = os.path.join(session_dir, f"BI301_S{num}_Homework.md")
+    hw_path = os.path.join(session_dir, "BTVN", f"BI301_S{num}_Homework.md")
     if os.path.exists(hw_path):
         with open(hw_path, 'r', encoding='utf-8') as f:
             hw_content = f.read()

@@ -8,7 +8,7 @@ Session 01 - Tổng quan về phân tích dữ liệu
 
 from quiz_engine import build_lesson_quiz, build_exit_quiz
 
-S01_DIR = r"Session 01 - Tổng quan về phân tích dữ liệu\Quiz"
+S01_DIR = "Session 01 - Tổng quan về phân tích dữ liệu/Quiz"
 
 S01_L01 = [
     # Q1 - Thông hiểu

@@ -1,3 +1,8 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[1]
+
 import urllib.request
 import urllib.error
 import json
@@ -15,7 +20,7 @@ headers = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 }
 
-payload_dir = r"D:\Tài nguyên học tập\scripts\lms_payloads\readings"
+payload_dir = str(REPO_ROOT / "scripts/lms_payloads/readings")
 all_files = sorted(os.listdir(payload_dir))
 
 skip_files = {"S01_L01.json", "S01_L02.json"}
@@ -83,8 +88,8 @@ print("\n=== UPLOAD SUMMARY ===")
 print(f"Total Success: {len(results['success'])}")
 print(f"Total Failed: {len(results['failed'])}")
 
-with open(r"D:\Tài nguyên học tập\scripts\upload_readings_result.json", "w", encoding="utf-8") as f:
+with open(str(REPO_ROOT / "scripts/upload_readings_result.json"), "w", encoding="utf-8") as f:
     json.dump(results, f, ensure_ascii=False, indent=2)
 
-print("Saved results to D:\\Tài nguyên học tập\\scripts\\upload_readings_result.json")
+print("Saved results to scripts/upload_readings_result.json")
 

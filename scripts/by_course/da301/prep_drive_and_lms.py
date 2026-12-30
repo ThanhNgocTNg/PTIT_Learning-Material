@@ -3,6 +3,12 @@
 Prepare backups for all BTVN files (S01-S15), generate missing masan_synergy_metrics.csv in S15,
 and inspect exact LMS session homework counts + Google Drive folder tree for S01-S15.
 """
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import glob
 import json
@@ -13,8 +19,8 @@ import pandas as pd
 
 random.seed(42)
 
-BASE_DIR = r"Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
-BAK_DIR = r"backups\output_bak\learning_material\output\pms\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+BASE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K25/DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent")
+BAK_DIR = str(REPO_ROOT / "backups/output_bak/learning_material/output/pms/QTKD K25/DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent")
 OUTLINE_FILE = r"C:\Users\Admin\.gemini\antigravity\brain\e5246745-1103-4063-88ec-6e7da118a21c\.system_generated\steps\6268\output.txt"
 DRIVE_ROOT_ID = "1PERn2pDLKlYY46qstOKGDLcRgVAHPEe_"
 
@@ -99,7 +105,7 @@ def check_lms_and_drive():
         print(f"  {s['name']} | id={s['id']} | type={s.get('type')} | hw={len(s.get('homeworks', []))}")
 
     print("\n=== CHECKING upload_all_da301_to_lms.py FOR EXAM SESSIONS ===")
-    with open(r"scripts\by_course\da301\upload_all_da301_to_lms.py", "r", encoding="utf-8") as f:
+    with open(str(REPO_ROOT / "scripts/by_course/da301/upload_all_da301_to_lms.py"), "r", encoding="utf-8") as f:
         u_txt = f.read()
     for line in u_txt.splitlines():
         if "Session 08" in line or "Session 15" in line or "TYPE_THI" in line or "homework" in line.lower():

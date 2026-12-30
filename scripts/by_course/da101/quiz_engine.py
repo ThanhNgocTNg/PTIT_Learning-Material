@@ -6,6 +6,11 @@ Supports:
 - Exit Quiz (45 questions, 14 flat columns, template: K26_session_quiz_import_template.xlsx)
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import re
 import random
@@ -15,7 +20,7 @@ from collections import Counter
 import openpyxl
 from openpyxl.styles import Alignment
 
-BASE_DIR = r"d:\Tài nguyên học tập"
+BASE_DIR = str(REPO_ROOT)
 LESSON_TEMPLATE = os.path.join(BASE_DIR, "learning_material", "resources", "Lesson quiz template.xlsx")
 EXIT_TEMPLATE = os.path.join(BASE_DIR, "learning_material", "resources", "Exit quiz template.xlsx")
 COURSE_DIR = os.path.join(BASE_DIR, "Học liệu đầu ra", "QTKD K26", "DA101 - Data Analyst Foundation")

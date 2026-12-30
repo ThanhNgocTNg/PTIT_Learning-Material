@@ -1,10 +1,15 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import re
 import glob
 import shutil
 import openpyxl
 
-ROOT = r"d:\Tài nguyên học tập"
+ROOT = str(REPO_ROOT)
 BAK_ROOT = os.path.join(ROOT, "backups", "output_bak")
 DA_DIR = os.path.join(ROOT, "Học liệu đầu ra", "QTKD K26", "DA101 - Data Analyst Foundation")
 

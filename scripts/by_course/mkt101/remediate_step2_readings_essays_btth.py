@@ -30,6 +30,11 @@ Thực thi trọn vẹn Bước 2 điều chỉnh học liệu MKT101 theo Feedb
 ================================================================================
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import re
 import sys
@@ -37,9 +42,9 @@ import glob
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-ROOT = r"d:\Tài nguyên học tập"
-MKT_DIR = os.path.join(ROOT, r"Học liệu đầu ra\QTKD K26\MKT101 - Digital Marketing")
-sys.path.insert(0, os.path.join(ROOT, r"scripts\by_course\mkt101"))
+ROOT = str(REPO_ROOT)
+MKT_DIR = os.path.join(ROOT, "Học liệu đầu ra/QTKD K26/MKT101 - Digital Marketing")
+sys.path.insert(0, os.path.join(ROOT, "scripts/by_course/mkt101"))
 
 from mkt101_qa_rules import find_forbidden_words, STRICT_FORBIDDEN_WORDS
 from quiz_engine import build_lesson_quiz
@@ -688,7 +693,7 @@ Thông điệp cốt lõi (Key Message) là ý niệm trọng tâm, súc tích n
 
     # Rebuild Lesson Quizzes for S03_L02, S05_L02, S05_L03 to match the exact new Reading scope!
     build_lesson_quiz(
-        r"Session 03 - Khách hàng mục tiêu và hành vi trong môi trường số\Quiz\MKT101_S03_L02_Quiz.xlsx",
+        "Session 03 - Khách hàng mục tiêu và hành vi trong môi trường số/Quiz/MKT101_S03_L02_Quiz.xlsx",
         [
             (
                 "Nhận định nào phân biệt chuẩn xác nhất giữa Nhu cầu và Điểm đau (Pain Point) của khách hàng?",
@@ -740,7 +745,7 @@ Thông điệp cốt lõi (Key Message) là ý niệm trọng tâm, súc tích n
     )
 
     build_lesson_quiz(
-        r"Session 05 - Mục tiêu, định hướng và chiến lược Digital Marketing\Quiz\MKT101_S05_L02_Quiz.xlsx",
+        "Session 05 - Mục tiêu, định hướng và chiến lược Digital Marketing/Quiz/MKT101_S05_L02_Quiz.xlsx",
         [
             (
                 "Trong mô hình Value Proposition Canvas (VPC) rút gọn của môn học, trọng tâm khớp nối chính nằm ở cặp yếu tố nào?",
@@ -792,7 +797,7 @@ Thông điệp cốt lõi (Key Message) là ý niệm trọng tâm, súc tích n
     )
 
     build_lesson_quiz(
-        r"Session 05 - Mục tiêu, định hướng và chiến lược Digital Marketing\Quiz\MKT101_S05_L03_Quiz.xlsx",
+        "Session 05 - Mục tiêu, định hướng và chiến lược Digital Marketing/Quiz/MKT101_S05_L03_Quiz.xlsx",
         [
             (
                 "Khái niệm Điểm tương đồng (Points of Parity - POP) trong định vị thương hiệu số mang ý nghĩa cốt lõi nào?",

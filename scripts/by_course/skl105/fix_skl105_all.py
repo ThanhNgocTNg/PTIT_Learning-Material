@@ -3,10 +3,16 @@ r"""
 Script to resolve all residual errors in course SKL105
 Based on D:\Review Learning Material\Nội dung verify\SKL105_NHAN_XET_LOI_TON_DONG.md
 """
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import openpyxl
 
-BASE = r'Học liệu đầu ra\QTKD K25\SKL105 - Kỹ năng học tập suốt đời'
+BASE = str(REPO_ROOT / "Học liệu đầu ra/QTKD K25/SKL105 - Kỹ năng học tập suốt đời")
 
 def update_file(rel_path, replacements):
     fpath = os.path.join(BASE, rel_path)
@@ -43,7 +49,7 @@ def fix_markdowns():
     old_row_102 = '| **Tự chấm điểm năng lực bản thân quá cao so với thực tế** | Nhầm lẫn giữa việc "nghe giảng thấy hiểu" với việc "tự tay làm được độc lập" | Chỉ chấm từ Mức 3 trở lên khi đã có ít nhất 01 sản phẩm thực tế do chính tay mình hoàn thành trọn vẹn |'
     new_row_102 = '| **Tự chấm điểm năng lực bản thân quá cao so với thực tế** | Nhầm lẫn giữa việc "nghe giảng thấy hiểu" với việc "tự tay làm được cơ bản" | Chỉ chấm từ Mức 3 trở lên khi tự mình thực hiện được nhiệm vụ cơ bản theo quy trình chuẩn mà không phụ thuộc vào người khác hướng dẫn từng bước |'
 
-    update_file(r'Session 01 - Học đúng thứ cần học\Bai_Doc\SKL105_S01_L01_Reading.md', [
+    update_file("Session 01 - Học đúng thứ cần học/Bai_Doc/SKL105_S01_L01_Reading.md", [
         ('### 1.1. Khái niệm và Công thức xác định khoảng cách năng lực', '### 3.1. Khái niệm và Công thức xác định khoảng cách năng lực'),
         ('### 1.2. Công thức xác định khoảng cách năng lực thực tế', '### 3.2. Công thức xác định khoảng cách năng lực thực tế'),
         ('## 6. Tổng kết', '## 6. Nội dung cần ghi nhớ'),
@@ -53,7 +59,7 @@ def fix_markdowns():
     ])
 
     # 2. S01_L02_Reading.md
-    update_file(r'Session 01 - Học đúng thứ cần học\Bai_Doc\SKL105_S01_L02_Reading.md', [
+    update_file("Session 01 - Học đúng thứ cần học/Bai_Doc/SKL105_S01_L02_Reading.md", [
         ('### 2.1. Công thức mục tiêu học tập chuẩn', '### 3.1. Công thức mục tiêu học tập chuẩn'),
         ('### 2.2. Nguyên tắc ưu tiên và xây dựng lộ trình', '### 3.2. Nguyên tắc ưu tiên và xây dựng lộ trình'),
         ('## 6. Tổng kết', '## 6. Nội dung cần ghi nhớ'),
@@ -61,7 +67,7 @@ def fix_markdowns():
     ])
 
     # 3. S02_L01_Reading.md
-    update_file(r'Session 02 - Học thông minh\Bai_Doc\SKL105_S02_L01_Reading.md', [
+    update_file("Session 02 - Học thông minh/Bai_Doc/SKL105_S02_L01_Reading.md", [
         ('### 1.1. Kỹ thuật Active Recall & Spaced Repetition', '### 3.1. Kỹ thuật Active Recall & Spaced Repetition'),
         ('### 1.2. Kỹ thuật Feynman (Feynman Technique)', '### 3.2. Kỹ thuật Feynman (Feynman Technique)'),
         ('## 6. Tổng kết', '## 6. Nội dung cần ghi nhớ'),
@@ -72,7 +78,7 @@ def fix_markdowns():
     ])
 
     # 4. S02_L02_Reading.md
-    update_file(r'Session 02 - Học thông minh\Bai_Doc\SKL105_S02_L02_Reading.md', [
+    update_file("Session 02 - Học thông minh/Bai_Doc/SKL105_S02_L02_Reading.md", [
         ('### 1.1. Luyện tập có chủ đích', '### 3.1. Luyện tập có chủ đích'),
         ('### 1.2. Quy trình tự học 6 bước', '### 3.2. Quy trình tự học 6 bước'),
         ('## 6. Tổng kết', '## 6. Nội dung cần ghi nhớ'),
@@ -80,7 +86,7 @@ def fix_markdowns():
     ])
 
     # 5. S03_L01_Reading.md
-    update_file(r'Session 03 - Vận dụng kiến thức thành năng lực\Bai_Doc\SKL105_S03_L01_Reading.md', [
+    update_file("Session 03 - Vận dụng kiến thức thành năng lực/Bai_Doc/SKL105_S03_L01_Reading.md", [
         ('### 1.1. Công thức học qua thực hành', '### 3.1. Công thức học qua thực hành'),
         ('### 1.2. Giải quyết vấn đề và đóng gói sản phẩm', '### 3.2. Giải quyết vấn đề và đóng gói sản phẩm'),
         ('## 6. Tổng kết', '## 6. Nội dung cần ghi nhớ'),
@@ -88,7 +94,7 @@ def fix_markdowns():
     ])
 
     # 6. S03_L02_Reading.md
-    update_file(r'Session 03 - Vận dụng kiến thức thành năng lực\Bai_Doc\SKL105_S03_L02_Reading.md', [
+    update_file("Session 03 - Vận dụng kiến thức thành năng lực/Bai_Doc/SKL105_S03_L02_Reading.md", [
         ('### 1.1. Vòng lặp cải thiện liên tục', '### 3.1. Vòng lặp cải thiện liên tục'),
         ('### 1.2. Nguyên tắc và Kỹ thuật ứng dụng AI trong tự học', '### 3.2. Nguyên tắc và Kỹ thuật ứng dụng AI trong tự học'),
         ('## 6. Tổng kết', '## 6. Nội dung cần ghi nhớ'),
@@ -97,7 +103,7 @@ def fix_markdowns():
     ])
 
     # 7. S04_L01_Reading.md
-    update_file(r'Session 04 - Xây dựng năng lực học tập suốt đời\Bai_Doc\SKL105_S04_L01_Reading.md', [
+    update_file("Session 04 - Xây dựng năng lực học tập suốt đời/Bai_Doc/SKL105_S04_L01_Reading.md", [
         ('### 1.1. Phân tích Bản đồ năng lực nghề nghiệp', '### 3.1. Phân tích Bản đồ năng lực nghề nghiệp'),
         ('### 1.2. Xây dựng Hệ thống quản lý tri thức cá nhân (PKM)', '### 3.2. Xây dựng Hệ thống quản lý tri thức cá nhân (PKM)'),
         ('## 6. Tổng kết', '## 6. Nội dung cần ghi nhớ'),
@@ -105,7 +111,7 @@ def fix_markdowns():
     ])
 
     # 8. S04_L02_Reading.md
-    update_file(r'Session 04 - Xây dựng năng lực học tập suốt đời\Bai_Doc\SKL105_S04_L02_Reading.md', [
+    update_file("Session 04 - Xây dựng năng lực học tập suốt đời/Bai_Doc/SKL105_S04_L02_Reading.md", [
         ('### 1.1. Thiết lập kế hoạch 90 ngày', '### 3.1. Thiết lập kế hoạch 90 ngày'),
         ('### 1.2. Tiêu chí tự đánh giá và nghiệm thu', '### 3.2. Tiêu chí tự đánh giá và nghiệm thu'),
         ('## 6. Tổng kết', '## 6. Nội dung cần ghi nhớ'),
@@ -114,33 +120,33 @@ def fix_markdowns():
     ])
 
     # 9. Essays
-    update_file(r'Session 01 - Học đúng thứ cần học\Bai_Doc\SKL105_S01_L01_Essay.md', [
+    update_file("Session 01 - Học đúng thứ cần học/Bai_Doc/SKL105_S01_L01_Essay.md", [
         ('Ba trụ cột của mô hình ASK gồm: Kiến thức (hiểu biết nguyên lý chuyên môn), Kỹ năng (khả năng thao tác thực thi công việc) và Thái độ (tinh thần trách nhiệm, chủ động, cầu thị).',
          'Ba trụ cột của mô hình ASK gồm: Thái độ (tinh thần trách nhiệm, chủ động, cầu thị), Kỹ năng (khả năng thao tác thực thi công việc) và Kiến thức (hiểu biết nguyên lý chuyên môn).')
     ])
 
-    update_file(r'Session 01 - Học đúng thứ cần học\Bai_Doc\SKL105_S01_L02_Essay.md', [
+    update_file("Session 01 - Học đúng thứ cần học/Bai_Doc/SKL105_S01_L02_Essay.md", [
         ('3 thành tố bắt buộc', '3 thành tố cốt lõi'),
         ('Ba thành tố bắt buộc gồm:', 'Ba thành tố cốt lõi gồm:')
     ])
 
-    update_file(r'Session 02 - Học thông minh\Bai_Doc\SKL105_S02_L02_Essay.md', [
+    update_file("Session 02 - Học thông minh/Bai_Doc/SKL105_S02_L02_Essay.md", [
         ('người học bắt buộc phải thực hành độc lập', 'người học cần chủ động thực hành độc lập')
     ])
 
-    update_file(r'Session 04 - Xây dựng năng lực học tập suốt đời\Bai_Doc\SKL105_S04_L02_Essay.md', [
+    update_file("Session 04 - Xây dựng năng lực học tập suốt đời/Bai_Doc/SKL105_S04_L02_Essay.md", [
         ('Sáu thành phần bắt buộc của Bản kế hoạch phát triển năng lực 90 ngày', 'Sáu thành phần cốt lõi của Bản kế hoạch phát triển năng lực 90 ngày'),
         ('6 thành phần bắt buộc phải có khi thiết lập', '6 thành phần cốt lõi cần có khi thiết lập'),
         ('Sáu thành phần bắt buộc gồm:', 'Sáu thành phần cốt lõi gồm:')
     ])
 
     # 10. Practical Labs
-    update_file(r'Session 01 - Học đúng thứ cần học\BTTH\SKL105_S01_Practical_Lab.md', [
+    update_file("Session 01 - Học đúng thứ cần học/BTTH/SKL105_S01_Practical_Lab.md", [
         ('không tự huyễn hoặc.', 'đảm bảo tính khách quan và trung thực.'),
         ('hoàn thiện 100% Cột mốc 1', 'hoàn thiện trọn vẹn Cột mốc 1')
     ])
 
-    update_file(r'Session 03 - Vận dụng kiến thức thành năng lực\BTTH\SKL105_S03_Practical_Lab.md', [
+    update_file("Session 03 - Vận dụng kiến thức thành năng lực/BTTH/SKL105_S03_Practical_Lab.md", [
         ('- Phát hiện các điểm mù logic và ít nhất 01 điểm ảo giác hoặc thiếu căn cứ của công cụ số, thực hành vòng lặp cải tiến sản phẩm.',
          '- Rèn luyện tư duy phản biện thông qua việc kiểm chứng độc lập các nhận định của công cụ số với tài liệu gốc và thực hành vòng lặp cải tiến sản phẩm.'),
         ('- Biên bản ghi nhận ít nhất 01 điểm kiểm chứng lỗi sai và hướng điều chỉnh sản phẩm.',
@@ -150,7 +156,7 @@ def fix_markdowns():
     ])
 
     # 11. BTVN
-    update_file(r'Session 01 - Học đúng thứ cần học\BTVN\SKL105_S01_BTVN.md', [
+    update_file("Session 01 - Học đúng thứ cần học/BTVN/SKL105_S01_BTVN.md", [
         ('hoàn thiện 100% Cột mốc 1', 'hoàn thiện toàn diện Cột mốc 1'),
         ('- Đầy đủ 100% ba thành tố: Kết quả đầu ra, Tiêu chuẩn nghiệm thu đo lường được và Thời hạn xác định',
          '- Đầy đủ cả ba thành tố: Kết quả đầu ra, Tiêu chuẩn nghiệm thu đo lường được và Thời hạn xác định'),
@@ -159,17 +165,17 @@ def fix_markdowns():
         ('nguyên liệu đầu vào bắt buộc để bạn', 'dữ liệu đầu vào cần thiết để bạn')
     ])
 
-    update_file(r'Session 02 - Học thông minh\BTVN\SKL105_S02_BTVN.md', [
+    update_file("Session 02 - Học thông minh/BTVN/SKL105_S02_BTVN.md", [
         ('hoàn thiện 100% Cột mốc 2', 'hoàn thiện toàn diện Cột mốc 2'),
         ('tránh tình trạng "học vẹt" trước kỳ thi rồi quên sạch sau đó.', 'tránh tình trạng ghi nhớ máy móc trước kỳ thi rồi suy giảm trí nhớ sau đó.'),
         ('loại bỏ bẫy đọc vẹt sách vở', 'loại bỏ bẫy tiếp thu thụ động sách vở')
     ])
 
-    update_file(r'Session 03 - Vận dụng kiến thức thành năng lực\BTVN\SKL105_S03_BTVN.md', [
+    update_file("Session 03 - Vận dụng kiến thức thành năng lực/BTVN/SKL105_S03_BTVN.md", [
         ('hoàn thiện 100% Cột mốc 3', 'hoàn thiện toàn diện Cột mốc 3')
     ])
 
-    update_file(r'Session 04 - Xây dựng năng lực học tập suốt đời\BTVN\SKL105_S04_BTVN.md', [
+    update_file("Session 04 - Xây dựng năng lực học tập suốt đời/BTVN/SKL105_S04_BTVN.md", [
         ('100% là hành vi hoặc kết quả quan sát được.', 'hoàn toàn là hành vi hoặc kết quả quan sát được.')
     ])
 
@@ -177,7 +183,7 @@ def fix_quizzes():
     print('\n=== FIXING EXCEL QUIZZES ===')
 
     # 1. SKL105_S01_L01_Quiz.xlsx (R19C3: ảo tưởng -> ngộ nhận)
-    p = os.path.join(BASE, r'Session 01 - Học đúng thứ cần học\Quiz\SKL105_S01_L01_Quiz.xlsx')
+    p = os.path.join(BASE, "Session 01 - Học đúng thứ cần học/Quiz/SKL105_S01_L01_Quiz.xlsx")
     wb = openpyxl.load_workbook(p)
     ws = wb.active
     if 'Ảo tưởng' in str(ws.cell(19, 3).value):
@@ -186,7 +192,7 @@ def fix_quizzes():
     wb.save(p)
 
     # 2. SKL105_S01_L02_Quiz.xlsx
-    p = os.path.join(BASE, r'Session 01 - Học đúng thứ cần học\Quiz\SKL105_S01_L02_Quiz.xlsx')
+    p = os.path.join(BASE, "Session 01 - Học đúng thứ cần học/Quiz/SKL105_S01_L02_Quiz.xlsx")
     wb = openpyxl.load_workbook(p)
     ws = wb.active
     # R2C1: bắt buộc -> cốt lõi
@@ -205,7 +211,7 @@ def fix_quizzes():
     print('[OK] S01_L02_Quiz updated.')
 
     # 3. SKL105_S01_Exit_Quiz.xlsx
-    p = os.path.join(BASE, r'Session 01 - Học đúng thứ cần học\Quiz\SKL105_S01_Exit_Quiz.xlsx')
+    p = os.path.join(BASE, "Session 01 - Học đúng thứ cần học/Quiz/SKL105_S01_Exit_Quiz.xlsx")
     wb = openpyxl.load_workbook(p)
     ws = wb.active
     # R22C1: ảo tưởng nhận thức -> ngộ nhận về năng lực hiểu biết
@@ -224,7 +230,7 @@ def fix_quizzes():
     print('[OK] S01_Exit_Quiz updated.')
 
     # 4. SKL105_S02_L02_Quiz.xlsx
-    p = os.path.join(BASE, r'Session 02 - Học thông minh\Quiz\SKL105_S02_L02_Quiz.xlsx')
+    p = os.path.join(BASE, "Session 02 - Học thông minh/Quiz/SKL105_S02_L02_Quiz.xlsx")
     wb = openpyxl.load_workbook(p)
     ws = wb.active
     # R6-R9: Vùng phát triển gần -> Vùng học tập tối ưu (thử thách vừa sức)
@@ -239,7 +245,7 @@ def fix_quizzes():
     print('[OK] S02_L02_Quiz updated.')
 
     # 5. SKL105_S03_L01_Quiz.xlsx
-    p = os.path.join(BASE, r'Session 03 - Vận dụng kiến thức thành năng lực\Quiz\SKL105_S03_L01_Quiz.xlsx')
+    p = os.path.join(BASE, "Session 03 - Vận dụng kiến thức thành năng lực/Quiz/SKL105_S03_L01_Quiz.xlsx")
     wb = openpyxl.load_workbook(p)
     ws = wb.active
     # R14-R17: MVP -> Phiên bản nháp đầu tiên hoàn chỉnh
@@ -263,7 +269,7 @@ def fix_quizzes():
     print('[OK] S03_L01_Quiz updated.')
 
     # 6. SKL105_S03_L02_Quiz.xlsx
-    p = os.path.join(BASE, r'Session 03 - Vận dụng kiến thức thành năng lực\Quiz\SKL105_S03_L02_Quiz.xlsx')
+    p = os.path.join(BASE, "Session 03 - Vận dụng kiến thức thành năng lực/Quiz/SKL105_S03_L02_Quiz.xlsx")
     wb = openpyxl.load_workbook(p)
     ws = wb.active
     # R16C3: học vẹt nhanh -> ghi nhớ máy móc nhanh
@@ -273,7 +279,7 @@ def fix_quizzes():
     wb.save(p)
 
     # 7. SKL105_S03_Exit_Quiz.xlsx
-    p = os.path.join(BASE, r'Session 03 - Vận dụng kiến thức thành năng lực\Quiz\SKL105_S03_Exit_Quiz.xlsx')
+    p = os.path.join(BASE, "Session 03 - Vận dụng kiến thức thành năng lực/Quiz/SKL105_S03_Exit_Quiz.xlsx")
     wb = openpyxl.load_workbook(p)
     ws = wb.active
     # R22C1: MVP -> phiên bản nháp đầu tiên hoàn chỉnh
@@ -292,7 +298,7 @@ def fix_quizzes():
     print('[OK] S03_Exit_Quiz updated.')
 
     # 8. SKL105_S04_L01_Quiz.xlsx
-    p = os.path.join(BASE, r'Session 04 - Xây dựng năng lực học tập suốt đời\Quiz\SKL105_S04_L01_Quiz.xlsx')
+    p = os.path.join(BASE, "Session 04 - Xây dựng năng lực học tập suốt đời/Quiz/SKL105_S04_L01_Quiz.xlsx")
     wb = openpyxl.load_workbook(p)
     ws = wb.active
     # R2-R5: Chu kỳ bán rã -> Chu kỳ thay đổi công cụ phần mềm (sau mỗi 2-3 năm)
@@ -309,7 +315,7 @@ def fix_quizzes():
     print('[OK] S04_L01_Quiz updated.')
 
     # 9. SKL105_S04_L02_Quiz.xlsx
-    p = os.path.join(BASE, r'Session 04 - Xây dựng năng lực học tập suốt đời\Quiz\SKL105_S04_L02_Quiz.xlsx')
+    p = os.path.join(BASE, "Session 04 - Xây dựng năng lực học tập suốt đời/Quiz/SKL105_S04_L02_Quiz.xlsx")
     wb = openpyxl.load_workbook(p)
     ws = wb.active
     # R10-R13: 1-2 mục tiêu -> Giới hạn tối đa 02-03 nguồn tài liệu chất lượng cao nhất

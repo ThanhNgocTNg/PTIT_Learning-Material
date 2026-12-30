@@ -4,9 +4,15 @@ AI101 - AI Foundation: Single Source of Truth Curriculum Specification
 Sử dụng hệ thống 10 Doanh nghiệp Hư cấu chuyên nghiệp (Phương án 1A) nhằm đảm bảo
 tính chuẩn mực học thuật, tránh gán ghép chính sách/sự cố giả định cho công ty thật.
 """
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 
-BASE_DIR = r"d:\Tài nguyên học tập"
+BASE_DIR = str(REPO_ROOT)
 COURSE_DIR = os.path.join(BASE_DIR, "Học liệu đầu ra", "QTKD K26", "AI101 - AI Foundation")
 
 CLOS = {

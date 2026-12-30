@@ -14,6 +14,12 @@ Cập nhật đầy đủ:
 - Định dạng markdown.
 ================================================================================
 """
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import sys
 import json
@@ -70,7 +76,7 @@ def call_mcp(tool_name, arguments, retries=5):
     return None
 
 def main():
-    payload_file = r"scripts\by_course\da301\s01_btvn_payloads.json"
+    payload_file = str(REPO_ROOT / "scripts/by_course/da301/s01_btvn_payloads.json")
     if not os.path.exists(payload_file):
         print(f"Error: Payload file {payload_file} does not exist!")
         sys.exit(1)

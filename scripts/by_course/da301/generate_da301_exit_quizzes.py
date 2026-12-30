@@ -11,16 +11,21 @@ Sinh toàn bộ 15 bộ Exit Quizzes (675 câu hỏi, 45 câu/buổi) cho môn D
 - Xuất đúng định dạng 14 cột phẳng trên Sheet 'Template Import Quiz' theo template chuẩn K26.
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import sys
 import os
 import glob
 import openpyxl
 import re
 
-sys.path.insert(0, r"d:\Tài nguyên học tập\scripts\by_course\da301")
+sys.path.insert(0, str(REPO_ROOT / "scripts/by_course/da301"))
 from da301_quiz_helper import save_exit_quiz_14col
 
-WORKSPACE_ROOT = r"d:\Tài nguyên học tập"
+WORKSPACE_ROOT = str(REPO_ROOT)
 COURSE_DIR = os.path.join(
     WORKSPACE_ROOT,
     "Học liệu đầu ra", "QTKD K25",

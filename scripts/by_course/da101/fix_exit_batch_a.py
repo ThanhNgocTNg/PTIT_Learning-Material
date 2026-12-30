@@ -1,6 +1,11 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os, openpyxl
 
-BASE = r'd:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation'
+BASE = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/DA101 - Data Analyst Foundation")
 
 def update_exit_quiz(rel_path, updates):
     """updates: dict mapping 1-based q_idx -> dict of optional keys: q, a1..a4, isCorrect, e1..e4"""
@@ -24,7 +29,7 @@ def update_exit_quiz(rel_path, updates):
 def main():
     # ==================== S01 EXIT QUIZ ====================
     update_exit_quiz(
-        r'Session 01 - Tổng quan về phân tích dữ liệu\Quiz\DA101_S01_Exit_Quiz.xlsx',
+        "Session 01 - Tổng quan về phân tích dữ liệu/Quiz/DA101_S01_Exit_Quiz.xlsx",
         {
             # Replace Q4 (remove Nominal/Ordinal, Discrete/Continuous -> use 3 basic pairs: Định tính/Định lượng, Có cấu trúc/Phi cấu trúc, Sơ cấp/Thứ cấp)
             4: {
@@ -148,7 +153,7 @@ def main():
 
     # ==================== S02 EXIT QUIZ ====================
     update_exit_quiz(
-        r'Session 02 - Tổ chức và làm sạch dữ liệu\Quiz\DA101_S02_Exit_Quiz.xlsx',
+        "Session 02 - Tổ chức và làm sạch dữ liệu/Quiz/DA101_S02_Exit_Quiz.xlsx",
         {
             # Q1: focus on duplicating Raw_Data & checking Locale instead of Import dialog option
             1: {
@@ -181,7 +186,7 @@ def main():
 
     # ==================== S03 EXIT QUIZ ====================
     update_exit_quiz(
-        r'Session 03 - Thực hành thu thập và làm sạch dữ liệu cơ bản\Quiz\DA101_S03_Exit_Quiz.xlsx',
+        "Session 03 - Thực hành thu thập và làm sạch dữ liệu cơ bản/Quiz/DA101_S03_Exit_Quiz.xlsx",
         {
             # Q1: shift focus from Import dialog details to preserving 01_Raw_Data and duplicating 02_Clean_Data
             1: {
@@ -293,7 +298,7 @@ def main():
 
     # ==================== S04 EXIT QUIZ ====================
     update_exit_quiz(
-        r'Session 04 - Làm sạch dữ liệu nâng cao\Quiz\DA101_S04_Exit_Quiz.xlsx',
+        "Session 04 - Làm sạch dữ liệu nâng cao/Quiz/DA101_S04_Exit_Quiz.xlsx",
         {
             # Q14: fix circular dependency B2 -> A2 in stem and all 4 options
             14: {

@@ -1,3 +1,8 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import sys
 import re
@@ -13,7 +18,7 @@ COURSE_ID = "6aad09bcf00919310d3f136d"
 MCP_URL = "https://lmsapi.rikkeiedu.com/v1/mcp"
 TOKEN = os.environ.get("LMS_TOKEN", "")
 
-BASE_COURSE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
+BASE_COURSE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/DA101 - Data Analyst Foundation")
 
 ctx = ssl.create_default_context()
 ctx.check_hostname = False

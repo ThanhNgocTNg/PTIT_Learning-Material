@@ -4,6 +4,11 @@ Utilities to build and audit DA101 Lesson Quiz (16-col, 5 Qs)
 and Exit Quiz (14-col, 45 Qs) Excel files from official K26 LMS templates.
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import re
 import random
@@ -12,8 +17,8 @@ from collections import Counter
 import openpyxl
 from openpyxl.styles import Alignment, Font
 
-LESSON_TEMPLATE = r"d:\Tài nguyên học tập\learning_material\resources\Lesson quiz template.xlsx"
-EXIT_TEMPLATE = r"d:\Tài nguyên học tập\learning_material\resources\Exit quiz template.xlsx"
+LESSON_TEMPLATE = str(REPO_ROOT / "learning_material/resources/Lesson quiz template.xlsx")
+EXIT_TEMPLATE = str(REPO_ROOT / "learning_material/resources/Exit quiz template.xlsx")
 
 LESSON_HEADERS = [
     "question_content", "type", "points",

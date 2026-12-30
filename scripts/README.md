@@ -38,4 +38,4 @@ Chứa các script tiện ích chung cho toàn bộ hệ thống:
 3. **Đồng bộ lên LMS:**
    - Chạy các script `upload_<mã_môn>_*.py` hoặc sử dụng MCP LMS tools để đẩy bài đọc, quiz và homework lên hệ thống. Chỉ chạy khi người phụ trách yêu cầu; token đọc từ biến môi trường `LMS_TOKEN`, không ghi vào script.
 
-> Nhiều script cũ ghi cứng đường dẫn `D:\Tài nguyên học tập` hoặc chỉ dành cho một lần sửa của một môn. Đọc nội dung script trước khi chạy, và không chạy lại script sửa hàng loạt trên môn đã xong.
+> Script tự tính thư mục gốc của repo qua biến `REPO_ROOT`, nên chạy được dù clone ở đâu; script mới cũng làm như vậy, không ghi cứng ổ đĩa. Script đưa tệp lên Google Drive cần `gdrive`; đặt biến môi trường `GDRIVE_CMD` nếu cài ở chỗ khác mặc định. Nhiều script cũ chỉ dành cho một lần sửa của một môn. Đọc nội dung script trước khi chạy, và không chạy lại script sửa hàng loạt trên môn đã xong.

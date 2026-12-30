@@ -13,6 +13,12 @@ Kịch bản tự động hóa toàn diện đẩy toàn bộ học liệu DA301
 8. Thẩm định toàn diện (lms_get_course_outline & lms_check_course).
 ================================================================================
 """
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import sys
 import json
@@ -34,7 +40,7 @@ STAFF_API = "https://lmsapi.rikkeiedu.com/v1/staff"
 ADMIN_API = "https://lms-admin.rikkei.edu.vn/api/staff"
 TOKEN = os.environ.get("LMS_TOKEN", "")
 
-BASE_COURSE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+BASE_COURSE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K25/DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent")
 
 # MÃ LOẠI BUỔI HỌC TRÊN LMS
 TYPE_LT = "6a9064fbbc483057c127f64a"        # Lý thuyết

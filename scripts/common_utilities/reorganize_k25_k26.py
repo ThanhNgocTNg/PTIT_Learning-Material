@@ -7,14 +7,19 @@ Phân loại thêm 1 cấp thư mục QTKD K25 và QTKD K26 cho:
 Đảm bảo an toàn 100%, bảo toàn dữ liệu, không xóa bất kỳ file nào.
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[2]
+
 import os
 import sys
 import shutil
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-BASE_PMS = r"D:\Tài nguyên học tập\Khung chương trình\01_Course_PMs"
-BASE_OUT = r"D:\Tài nguyên học tập\Học liệu đầu ra"
+BASE_PMS = str(REPO_ROOT / "Khung chương trình/01_Course_PMs")
+BASE_OUT = str(REPO_ROOT / "Học liệu đầu ra")
 
 # 1. Định nghĩa phân loại PMs
 PMS_K25 = ["SKL104 - Kỹ năng thuyết trình (K25).xlsx"]

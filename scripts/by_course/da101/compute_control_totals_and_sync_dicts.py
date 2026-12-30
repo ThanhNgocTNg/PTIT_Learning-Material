@@ -4,14 +4,19 @@ Compute 100% exact Control Totals for all 56 DA101 CSV datasets,
 export da101_control_totals.json, and synchronize all 14 DATA_DICTIONARY.md files.
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import csv
 import glob
 import json
 import os
 from collections import Counter, defaultdict
 
-BASE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
-OUT_JSON = r"d:\Tài nguyên học tập\scripts\by_course\da101\da101_control_totals.json"
+BASE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/DA101 - Data Analyst Foundation")
+OUT_JSON = str(REPO_ROOT / "scripts/by_course/da101/da101_control_totals.json")
 
 SESSION_META = {
     1: ("Session 01 - Tổng quan về phân tích dữ liệu", "CLO1 (Hiểu bản chất dữ liệu kinh doanh, phân biệt Data - Information - Insight và quy trình phân tích 4 bước)"),

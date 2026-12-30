@@ -11,6 +11,11 @@ Kiểm toán toàn diện môn học DA301 - Kỹ năng phân tích dữ liệu 
 7. Cấu trúc Quiz QLĐT (Lesson Quiz 5 câu, Entrance Quiz 15 câu) và Exit Quiz 12 cột phẳng (45 câu: 18 diff=6, 15 diff=10, 12 diff=11), tỷ lệ độ dài <= 1.35, 0 tiền tố kép 'Sai. Đúng.', 0 mẹo tiếng Anh đơn lẻ, phân bổ đáp án và thứ hạng độ dài cân bằng.
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import sys
 import re
@@ -18,7 +23,7 @@ import openpyxl
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-COURSE_DIR = r"D:\Tài nguyên học tập\Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+COURSE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K25/DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent")
 
 ALLOWED_EXTENSIONS = {'.md', '.csv', '.xlsx'}
 

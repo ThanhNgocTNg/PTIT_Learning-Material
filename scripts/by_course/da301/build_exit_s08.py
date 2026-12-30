@@ -6,16 +6,19 @@ Doanh nghiệp xuyên suốt: Chuỗi Nhà thuốc FPT Long Châu
 Chuẩn 14 cột phẳng trên Exit quiz template.xlsx, seed=108.
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import sys
 
-sys.path.insert(0, r"d:\Tài nguyên học tập\scripts\by_course\da301")
+sys.path.insert(0, str(REPO_ROOT / "scripts/by_course/da301"))
 from da301_quiz_helper import save_exit_quiz_14col
 
 OUT_PATH = (
-    r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K25"
-    r"\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
-    r"\Session 08 - Kiểm tra giữa môn – Advanced Data Agent\Quiz\DA301_S08_Exit_Quiz.xlsx"
+    str(REPO_ROOT / "Học liệu đầu ra/QTKD K25/DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent/Session 08 - Kiểm tra giữa môn – Advanced Data Agent/Quiz/DA301_S08_Exit_Quiz.xlsx")
 )
 
 QUESTIONS_S08 = [

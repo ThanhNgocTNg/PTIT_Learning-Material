@@ -11,6 +11,12 @@ Enforces 100% compliance with verify_learning_material.py:
 - Per-option distinct explanations ('Đúng. Vì ...' and 3 distinct 'Sai. Vì ...')
 - Natural position distribution (no 3 consecutive identical positions)
 """
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import re
 import random
@@ -20,7 +26,7 @@ from collections import Counter
 import openpyxl
 from openpyxl.styles import Alignment
 
-BASE_DIR = r"d:\Tài nguyên học tập"
+BASE_DIR = str(REPO_ROOT)
 LESSON_TEMPLATE = os.path.join(BASE_DIR, "learning_material", "resources", "Lesson quiz template.xlsx")
 EXIT_TEMPLATE = os.path.join(BASE_DIR, "learning_material", "resources", "Exit quiz template.xlsx")
 COURSE_DIR = os.path.join(BASE_DIR, "Học liệu đầu ra", "QTKD K26", "AI101 - AI Foundation")

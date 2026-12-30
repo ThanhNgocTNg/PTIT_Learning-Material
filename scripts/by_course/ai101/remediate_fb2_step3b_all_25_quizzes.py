@@ -123,12 +123,12 @@ def main():
         lesson_quizzes[(s, l)] = (rel, seed, qlist)
 
     s06_s07_lesson_defs = [
-        (("S06", "L01"), r"Session 06 - Tổng quan và thiết kế AI Chatbot\Quiz\AI101_S06_L01_Quiz.xlsx", 601, copy.deepcopy(d_s06_s10.S06_L01_QUIZ)),
-        (("S06", "L02"), r"Session 06 - Tổng quan và thiết kế AI Chatbot\Quiz\AI101_S06_L02_Quiz.xlsx", 602, copy.deepcopy(d_s06_s10.S06_L02_QUIZ)),
-        (("S06", "L03"), r"Session 06 - Tổng quan và thiết kế AI Chatbot\Quiz\AI101_S06_L03_Quiz.xlsx", 603, copy.deepcopy(d_s06_s10.S06_L03_QUIZ)),
-        (("S07", "L01"), r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Quiz\AI101_S07_L01_Quiz.xlsx", 701, copy.deepcopy(d_s06_s10.S07_L01_QUIZ)),
-        (("S07", "L02"), r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Quiz\AI101_S07_L02_Quiz.xlsx", 702, copy.deepcopy(d_s06_s10.S07_L02_QUIZ)),
-        (("S07", "L03"), r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Quiz\AI101_S07_L03_Quiz.xlsx", 703, copy.deepcopy(d_s06_s10.S07_L03_QUIZ)),
+        (("S06", "L01"), "Session 06 - Tổng quan và thiết kế AI Chatbot/Quiz/AI101_S06_L01_Quiz.xlsx", 601, copy.deepcopy(d_s06_s10.S06_L01_QUIZ)),
+        (("S06", "L02"), "Session 06 - Tổng quan và thiết kế AI Chatbot/Quiz/AI101_S06_L02_Quiz.xlsx", 602, copy.deepcopy(d_s06_s10.S06_L02_QUIZ)),
+        (("S06", "L03"), "Session 06 - Tổng quan và thiết kế AI Chatbot/Quiz/AI101_S06_L03_Quiz.xlsx", 603, copy.deepcopy(d_s06_s10.S06_L03_QUIZ)),
+        (("S07", "L01"), "Session 07 - Xây dựng AI Chatbot với Gemini Gems/Quiz/AI101_S07_L01_Quiz.xlsx", 701, copy.deepcopy(d_s06_s10.S07_L01_QUIZ)),
+        (("S07", "L02"), "Session 07 - Xây dựng AI Chatbot với Gemini Gems/Quiz/AI101_S07_L02_Quiz.xlsx", 702, copy.deepcopy(d_s06_s10.S07_L02_QUIZ)),
+        (("S07", "L03"), "Session 07 - Xây dựng AI Chatbot với Gemini Gems/Quiz/AI101_S07_L03_Quiz.xlsx", 703, copy.deepcopy(d_s06_s10.S07_L03_QUIZ)),
     ]
     for key, rel, seed, qlist in s06_s07_lesson_defs:
         lesson_quizzes[key] = (rel, seed, qlist)
@@ -191,16 +191,16 @@ def main():
 
     # 2. Gather & transform 10 Exit Quizzes
     raw_exits = [
-        ("S01", r"Session 01 - Tổng quan về AI tạo sinh\Quiz\AI101_S01_Exit_Quiz.xlsx", copy.deepcopy(REMEDIATED_EXIT_S01), (12, 11, 11, 11), 101),
-        ("S02", r"Session 02 - Tư duy Prompting cơ bản\Quiz\AI101_S02_Exit_Quiz.xlsx", bq.prepare_exit_s02(), (11, 12, 11, 11), 202),
-        ("S03", r"Session 03 - Thực hành Prompting cơ bản\Quiz\AI101_S03_Exit_Quiz.xlsx", bq.prepare_exit_s03(), (11, 11, 12, 11), 303),
-        ("S04", r"Session 04 - Kỹ thuật Prompting nâng cao\Quiz\AI101_S04_Exit_Quiz.xlsx", bq.prepare_exit_s04(), (11, 11, 11, 12), 404),
-        ("S05", r"Session 05 - Thực hành Prompting nâng cao\Quiz\AI101_S05_Exit_Quiz.xlsx", bq.prepare_exit_s05(), (11, 12, 11, 11), 505),
-        ("S06", r"Session 06 - Tổng quan và thiết kế AI Chatbot\Quiz\AI101_S06_Exit_Quiz.xlsx", copy.deepcopy(d_s06_s10.QUESTIONS_S06), (11, 11, 12, 11), 606),
-        ("S07", r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Quiz\AI101_S07_Exit_Quiz.xlsx", copy.deepcopy(d_s06_s10.QUESTIONS_S07), (11, 11, 11, 12), 707),
-        ("S08", r"Session 08 - Thực hành xây dựng AI Chatbot cơ bản\Quiz\AI101_S08_Exit_Quiz.xlsx", bq.prepare_exit_s08(), (12, 11, 11, 11), 808),
-        ("S09", r"Session 09 - Thực hành giải quyết bài toán kinh doanh với AI Chatbot\Quiz\AI101_S09_Exit_Quiz.xlsx", bq.prepare_exit_s09(), (11, 12, 11, 11), 909),
-        ("S10", r"Session 10 - Thực hành cuối môn\Quiz\AI101_S10_Exit_Quiz.xlsx", bq.prepare_exit_s10(), (11, 11, 12, 11), 1010),
+        ("S01", "Session 01 - Tổng quan về AI tạo sinh/Quiz/AI101_S01_Exit_Quiz.xlsx", copy.deepcopy(REMEDIATED_EXIT_S01), (12, 11, 11, 11), 101),
+        ("S02", "Session 02 - Tư duy Prompting cơ bản/Quiz/AI101_S02_Exit_Quiz.xlsx", bq.prepare_exit_s02(), (11, 12, 11, 11), 202),
+        ("S03", "Session 03 - Thực hành Prompting cơ bản/Quiz/AI101_S03_Exit_Quiz.xlsx", bq.prepare_exit_s03(), (11, 11, 12, 11), 303),
+        ("S04", "Session 04 - Kỹ thuật Prompting nâng cao/Quiz/AI101_S04_Exit_Quiz.xlsx", bq.prepare_exit_s04(), (11, 11, 11, 12), 404),
+        ("S05", "Session 05 - Thực hành Prompting nâng cao/Quiz/AI101_S05_Exit_Quiz.xlsx", bq.prepare_exit_s05(), (11, 12, 11, 11), 505),
+        ("S06", "Session 06 - Tổng quan và thiết kế AI Chatbot/Quiz/AI101_S06_Exit_Quiz.xlsx", copy.deepcopy(d_s06_s10.QUESTIONS_S06), (11, 11, 12, 11), 606),
+        ("S07", "Session 07 - Xây dựng AI Chatbot với Gemini Gems/Quiz/AI101_S07_Exit_Quiz.xlsx", copy.deepcopy(d_s06_s10.QUESTIONS_S07), (11, 11, 11, 12), 707),
+        ("S08", "Session 08 - Thực hành xây dựng AI Chatbot cơ bản/Quiz/AI101_S08_Exit_Quiz.xlsx", bq.prepare_exit_s08(), (12, 11, 11, 11), 808),
+        ("S09", "Session 09 - Thực hành giải quyết bài toán kinh doanh với AI Chatbot/Quiz/AI101_S09_Exit_Quiz.xlsx", bq.prepare_exit_s09(), (11, 12, 11, 11), 909),
+        ("S10", "Session 10 - Thực hành cuối môn/Quiz/AI101_S10_Exit_Quiz.xlsx", bq.prepare_exit_s10(), (11, 11, 12, 11), 1010),
     ]
 
     transformed_exits = []

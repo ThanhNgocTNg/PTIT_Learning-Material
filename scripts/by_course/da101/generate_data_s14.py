@@ -10,11 +10,16 @@ Strict adherence to:
 - Zero forbidden words (zero 'học vẹt', zero 'sếp'), zero emojis
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import sys
 import os
 import pprint
 
-sys.path.insert(0, r"scripts\by_course\da101")
+sys.path.insert(0, str(REPO_ROOT / "scripts/by_course/da101"))
 from quiz_engine import validate_item, build_exit_quiz
 
 questions = [
@@ -765,7 +770,7 @@ else:
     print("ALL 45 QUESTIONS VALIDATED PERFECTLY! Ratio <= 1.35 and strict format followed.")
 
 # Save to data_s14.py
-with open(r"scripts\by_course\da101\data_s14.py", "w", encoding="utf-8") as f:
+with open(str(REPO_ROOT / "scripts/by_course/da101/data_s14.py"), "w", encoding="utf-8") as f:
     f.write("# -*- coding: utf-8 -*-\n")
     f.write('"""\nS14 Exit Quiz Dataset (PNJ - Final Capstone & Executive Presentation)\n45 scenario-grounded questions with 180 unique options.\n"""\n\n')
     f.write("S14_EXIT_QUESTIONS = " + pprint.pformat(questions, width=120, sort_dicts=False) + "\n")

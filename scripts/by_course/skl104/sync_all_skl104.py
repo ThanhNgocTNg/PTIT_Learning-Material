@@ -8,6 +8,11 @@ Comprehensive synchronization for SKL104 - Kỹ năng thuyết trình:
 4. Generates updated builder scripts and audit script.
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import sys
 import re
@@ -15,7 +20,7 @@ import openpyxl
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-BASE_OUT = r"D:\Tài nguyên học tập\Học liệu đầu ra\QTKD K25\SKL104 - Kỹ năng thuyết trình"
+BASE_OUT = str(REPO_ROOT / "Học liệu đầu ra/QTKD K25/SKL104 - Kỹ năng thuyết trình")
 
 S01_DIR = os.path.join(BASE_OUT, "Session 01 - Tư duy thuyết trình và thiết kế slide")
 S02_DIR = os.path.join(BASE_OUT, "Session 02 - Kỹ thuật mở đầu thu hút và triển khai thân bài")
@@ -67,8 +72,8 @@ def swap_session_03():
     print("\n--- 1. ĐỒNG BỘ SESSION 03 (SWAP L01 & L02) ---")
     
     # 1.1 Swap Reading
-    r1_path = os.path.join(S03_DIR, "SKL104_S03_L01_Reading.md")
-    r2_path = os.path.join(S03_DIR, "SKL104_S03_L02_Reading.md")
+    r1_path = os.path.join(S03_DIR, "Bai_Doc", "SKL104_S03_L01_Reading.md")
+    r2_path = os.path.join(S03_DIR, "Bai_Doc", "SKL104_S03_L02_Reading.md")
     with open(r1_path, "r", encoding="utf-8") as f:
         r1_old = f.read()
     with open(r2_path, "r", encoding="utf-8") as f:
@@ -91,8 +96,8 @@ def swap_session_03():
         print(" -> S03 Reading đã đúng trật tự.")
 
     # 1.2 Swap Essay
-    e1_path = os.path.join(S03_DIR, "SKL104_S03_L01_Essay.md")
-    e2_path = os.path.join(S03_DIR, "SKL104_S03_L02_Essay.md")
+    e1_path = os.path.join(S03_DIR, "Bai_Doc", "SKL104_S03_L01_Essay.md")
+    e2_path = os.path.join(S03_DIR, "Bai_Doc", "SKL104_S03_L02_Essay.md")
     with open(e1_path, "r", encoding="utf-8") as f:
         e1_old = f.read()
     with open(e2_path, "r", encoding="utf-8") as f:
@@ -110,8 +115,8 @@ def swap_session_03():
         print(" -> S03 Essay đã đúng trật tự.")
 
     # 1.3 Swap Quiz
-    q1_path = os.path.join(S03_DIR, "SKL104_S03_L01_Quiz.xlsx")
-    q2_path = os.path.join(S03_DIR, "SKL104_S03_L02_Quiz.xlsx")
+    q1_path = os.path.join(S03_DIR, "Quiz", "SKL104_S03_L01_Quiz.xlsx")
+    q2_path = os.path.join(S03_DIR, "Quiz", "SKL104_S03_L02_Quiz.xlsx")
     wb1 = openpyxl.load_workbook(q1_path)
     wb2 = openpyxl.load_workbook(q2_path)
     q1_first_q = wb1["Sheet1"].cell(2, 1).value
@@ -145,7 +150,7 @@ def create_session_04_materials():
 **Câu trả lời:** Đối chiếu Rubric giúp người thuyết trình chủ động kiểm tra toàn diện các yêu cầu khảo thí, phát hiện kịp thời các tiêu chí còn thiếu sót về mặt kỹ thuật, nội dung hoặc thời lượng, từ đó tối ưu hóa cơ hội đạt điểm số tối đa.
 """
     check_text(e1_content, "S04 L01 Essay")
-    with open(os.path.join(S04_DIR, "SKL104_S04_L01_Essay.md"), "w", encoding="utf-8") as f:
+    with open(os.path.join(S04_DIR, "Bai_Doc", "SKL104_S04_L01_Essay.md"), "w", encoding="utf-8") as f:
         f.write(e1_content.strip() + "\n")
     print(" -> Đã tạo SKL104_S04_L01_Essay.md")
 
@@ -165,7 +170,7 @@ def create_session_04_materials():
 **Câu trả lời:** Hai chế độ hợp lệ là Không công khai (Unlisted) hoặc Công khai (Public), vì hai chế độ này cho phép giảng viên và hội đồng thẩm định có đường link truy cập xem bài chấm điểm, đồng thời tuyệt đối không để chế độ Riêng tư (Private).
 """
     check_text(e2_content, "S04 L02 Essay")
-    with open(os.path.join(S04_DIR, "SKL104_S04_L02_Essay.md"), "w", encoding="utf-8") as f:
+    with open(os.path.join(S04_DIR, "Bai_Doc", "SKL104_S04_L02_Essay.md"), "w", encoding="utf-8") as f:
         f.write(e2_content.strip() + "\n")
     print(" -> Đã tạo SKL104_S04_L02_Essay.md")
 
@@ -212,7 +217,7 @@ def create_session_04_materials():
             1
         )
     ]
-    create_qldt_quiz(os.path.join(S04_DIR, "SKL104_S04_L01_Quiz.xlsx"), S04_L01_Q, 20)
+    create_qldt_quiz(os.path.join(S04_DIR, "Quiz", "SKL104_S04_L01_Quiz.xlsx"), S04_L01_Q, 20)
 
     # 2.4 S04 L02 Quiz (5 questions, 20 pts each)
     S04_L02_Q = [
@@ -257,7 +262,7 @@ def create_session_04_materials():
             1
         )
     ]
-    create_qldt_quiz(os.path.join(S04_DIR, "SKL104_S04_L02_Quiz.xlsx"), S04_L02_Q, 20)
+    create_qldt_quiz(os.path.join(S04_DIR, "Quiz", "SKL104_S04_L02_Quiz.xlsx"), S04_L02_Q, 20)
 
 # ==============================================================================
 # 3. SYNCHRONIZE BTVN HEADERS

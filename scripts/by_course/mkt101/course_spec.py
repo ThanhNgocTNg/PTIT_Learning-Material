@@ -10,9 +10,15 @@ Course Structure: 12 Sessions (5 Theory, 7 Practice / Assessment)
   - S09: 3 Lessons (L01, L02, L03)
   - S11: 2 Lessons (L01, L02)
 """
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 
-BASE_DIR = r"d:\Tài nguyên học tập"
+BASE_DIR = str(REPO_ROOT)
 COURSE_DIR = os.path.join(BASE_DIR, "Học liệu đầu ra", "QTKD K26", "MKT101 - Digital Marketing")
 BACKUP_ROOT = os.path.join(BASE_DIR, "backups", "output_bak")
 SYLLABUS_FILE = os.path.join(BASE_DIR, "learning_material", "documents", "MKT101 - Digital Marketing - Syllabus Ver 2.xlsx")

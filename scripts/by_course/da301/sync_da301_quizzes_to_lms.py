@@ -9,6 +9,12 @@ lên hệ thống LMS:
 - Kiểm tra tính toàn vẹn và xác nhận 100% không còn ReAct trên LMS.
 ================================================================================
 """
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import sys
 import json
@@ -26,7 +32,7 @@ COURSE_ID = "6af53721cb04c964ce4d75f6"
 STAFF_API = "https://lmsapi.rikkeiedu.com/v1/staff"
 TOKEN = os.environ.get("LMS_TOKEN", "")
 
-COURSE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+COURSE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K25/DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent")
 
 ctx = ssl.create_default_context()
 ctx.check_hostname = False

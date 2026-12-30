@@ -1,11 +1,16 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import json
 import os
 import glob
 import csv
 from collections import Counter
 
-FB_PATH = r"d:\Tài nguyên học tập\scripts\by_course\da101\fb1_parsed.json"
-BASE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
+FB_PATH = str(REPO_ROOT / "scripts/by_course/da101/fb1_parsed.json")
+BASE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/DA101 - Data Analyst Foundation")
 
 with open(FB_PATH, "r", encoding="utf-8") as f:
     fb = json.load(f)

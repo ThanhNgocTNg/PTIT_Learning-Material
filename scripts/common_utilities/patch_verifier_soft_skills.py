@@ -1,8 +1,13 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[2]
+
 import sys
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-p = r'D:\Tài nguyên học tập\scripts\common_utilities\verify_learning_material.py'
+p = str(REPO_ROOT / "scripts/common_utilities/verify_learning_material.py")
 with open(p, 'r', encoding='utf-8') as f:
     c = f.read()
 

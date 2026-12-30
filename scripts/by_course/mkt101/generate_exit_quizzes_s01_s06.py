@@ -333,12 +333,12 @@ def generate_exit_questions_for_session(s_code: str, ent: str) -> list:
     return questions
 
 EXIT_CONFIGS = [
-    ("S01", "Coolmate", r"Session 01 - Tổng quan về Digital Marketing và tư duy Marketing số\Quiz\MKT101_S01_Exit_Quiz.xlsx", 201),
-    ("S02", "Biti's Hunter", r"Session 02 - Phân tích doanh nghiệp và bối cảnh thị trường số\Quiz\MKT101_S02_Exit_Quiz.xlsx", 202),
-    ("S03", "Highlands Coffee", r"Session 03 - Khách hàng mục tiêu và hành vi trong môi trường số\Quiz\MKT101_S03_Exit_Quiz.xlsx", 203),
-    ("S04", "The Coffee House", r"Session 04 - Xây dựng Customer Persona và Customer Journey\Quiz\MKT101_S04_Exit_Quiz.xlsx", 204),
-    ("S05", "VinFast", r"Session 05 - Mục tiêu, định hướng và chiến lược Digital Marketing\Quiz\MKT101_S05_Exit_Quiz.xlsx", 205),
-    ("S06", "Shopee", r"Session 06 - Xây dựng chiến lược kênh Digital Marketing\Quiz\MKT101_S06_Exit_Quiz.xlsx", 206),
+    ("S01", "Coolmate", "Session 01 - Tổng quan về Digital Marketing và tư duy Marketing số/Quiz/MKT101_S01_Exit_Quiz.xlsx", 201),
+    ("S02", "Biti's Hunter", "Session 02 - Phân tích doanh nghiệp và bối cảnh thị trường số/Quiz/MKT101_S02_Exit_Quiz.xlsx", 202),
+    ("S03", "Highlands Coffee", "Session 03 - Khách hàng mục tiêu và hành vi trong môi trường số/Quiz/MKT101_S03_Exit_Quiz.xlsx", 203),
+    ("S04", "The Coffee House", "Session 04 - Xây dựng Customer Persona và Customer Journey/Quiz/MKT101_S04_Exit_Quiz.xlsx", 204),
+    ("S05", "VinFast", "Session 05 - Mục tiêu, định hướng và chiến lược Digital Marketing/Quiz/MKT101_S05_Exit_Quiz.xlsx", 205),
+    ("S06", "Shopee", "Session 06 - Xây dựng chiến lược kênh Digital Marketing/Quiz/MKT101_S06_Exit_Quiz.xlsx", 206),
 ]
 
 def main():

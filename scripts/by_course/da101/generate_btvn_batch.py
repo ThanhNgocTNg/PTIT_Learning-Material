@@ -12,9 +12,14 @@ Tuân thủ 100% Tiêu chuẩn LMS:
 - 0 từ cấm, 0 emoji Unicode
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 
-COURSE_ROOT = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
+COURSE_ROOT = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/DA101 - Data Analyst Foundation")
 
 LEVEL_CONFIG = {
     "M1": ("Mức 1: Vận dụng cơ bản (VDCB) - EASY", "35 phút", "450 - 550 từ", 3),

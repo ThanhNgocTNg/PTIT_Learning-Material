@@ -17,6 +17,11 @@ Mỗi môn gồm:
 ================================================================================
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import glob
 import json
 import os
@@ -39,12 +44,12 @@ COURSES = [
     (
         "SKL104",
         "6b10d713c2d761576a1d55b9",
-        r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K25\SKL104 - Kỹ năng thuyết trình",
+        str(REPO_ROOT / "Học liệu đầu ra/QTKD K25/SKL104 - Kỹ năng thuyết trình"),
     ),
     (
         "SKL105",
         "6b10d741c2d761576a1d7257",
-        r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K25\SKL105 - Kỹ năng học tập suốt đời",
+        str(REPO_ROOT / "Học liệu đầu ra/QTKD K25/SKL105 - Kỹ năng học tập suốt đời"),
     ),
 ]
 

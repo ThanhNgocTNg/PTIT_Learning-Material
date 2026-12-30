@@ -4,10 +4,16 @@ finish_remediate_labs.py
 Appends S06..S10 specs, markdown render functions, and execution main()
 to remediate_labs_and_worksheets.py, then runs it to generate and audit all 20 BTTH files.
 """
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import sys
 
-BASE_SCRIPT = r"d:\Tài nguyên học tập\scripts\by_course\ai101\remediate_labs_and_worksheets.py"
+BASE_SCRIPT = str(REPO_ROOT / "scripts/by_course/ai101/remediate_labs_and_worksheets.py")
 
 with open(BASE_SCRIPT, "r", encoding="utf-8") as f:
     current_content = f.read()

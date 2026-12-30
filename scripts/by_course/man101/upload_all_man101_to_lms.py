@@ -1,3 +1,8 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import urllib.request, ssl, sys, os, uuid, json, glob, re, time
 
@@ -11,7 +16,7 @@ MCP_URL = "https://lmsapi.rikkeiedu.com/v1/mcp"
 ADMIN_API = "https://lms-admin.rikkei.edu.vn/api/staff"
 COURSE_ID = "6a98e37917c71a5181521502"
 
-BASE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'Học liệu đầu ra', 'MAN101 - Quản trị học')
+BASE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/MAN101 - Quản trị học")
 
 headers_base = {
     "Authorization": f"Bearer {TOKEN}",
@@ -372,7 +377,7 @@ def main():
     print(f"Tổng số Bài đọc đã gắn (Readings): {total_reading_verified}/15")
 
     # Save final outline to JSON for record
-    with open(r"d:\Tài nguyên học tập\man101_final_lms_outline.json", "w", encoding="utf-8") as fp:
+    with open(str(REPO_ROOT / "man101_final_lms_outline.json"), "w", encoding="utf-8") as fp:
         json.dump(final_outline, fp, ensure_ascii=False, indent=2)
 
     # Check course status

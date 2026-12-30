@@ -10,11 +10,16 @@ theo Feedback Lần 1 và chuẩn 7 phần BTVN LMS (AGENTS.md).
 - Rubric 100% Bullet List 5 mức (cấm Markdown Table).
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import json
 import os
 import glob
 
-ROOT = r"d:\Tài nguyên học tập"
+ROOT = str(REPO_ROOT)
 COURSE_DIR = os.path.join(
     ROOT,
     "Học liệu đầu ra",

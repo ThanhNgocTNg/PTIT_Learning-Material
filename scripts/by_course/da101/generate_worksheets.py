@@ -5,9 +5,14 @@ Tạo 14 file Phiếu trình bày bài làm thực hành (DA101_SXX_Phieu_Trinh_
 cho toàn bộ 14 Session của học phần DA101 - Data Analyst Foundation.
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 
-COURSE_ROOT = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
+COURSE_ROOT = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/DA101 - Data Analyst Foundation")
 
 SESSIONS = [
     ("Session 01 - Tổng quan về phân tích dữ liệu", "Highlands Coffee", "Phân biệt Data - Information - Insight và quy trình 4 bước"),

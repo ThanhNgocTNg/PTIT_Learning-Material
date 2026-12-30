@@ -16,6 +16,11 @@ Cơ cấu chuẩn:
 ================================================================================
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import collections
 import copy
 import os
@@ -29,15 +34,15 @@ import openpyxl
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-ROOT = r"d:\Tài nguyên học tập"
-TEMPLATE_PATH = os.path.join(ROOT, r"learning_material\resources\Exit quiz template.xlsx")
+ROOT = str(REPO_ROOT)
+TEMPLATE_PATH = os.path.join(ROOT, "learning_material/resources/Exit quiz template.xlsx")
 TARGET_PATH = os.path.join(
     ROOT,
-    r"Học liệu đầu ra\QTKD K25\SKL104 - Kỹ năng thuyết trình\Session 01 - Tư duy thuyết trình và thiết kế slide\Quiz\SKL104_S01_Exit_Quiz.xlsx",
+    "Học liệu đầu ra/QTKD K25/SKL104 - Kỹ năng thuyết trình/Session 01 - Tư duy thuyết trình và thiết kế slide/Quiz/SKL104_S01_Exit_Quiz.xlsx",
 )
 BAK_PATH = os.path.join(
     ROOT,
-    r"backups\output_bak\learning_material\output\pms\QTKD K25\SKL104 - Kỹ năng thuyết trình\Session 01 - Tư duy thuyết trình và thiết kế slide\Quiz\SKL104_S01_Exit_Quiz.xlsx",
+    "backups/output_bak/learning_material/output/pms/QTKD K25/SKL104 - Kỹ năng thuyết trình/Session 01 - Tư duy thuyết trình và thiết kế slide/Quiz/SKL104_S01_Exit_Quiz.xlsx",
 )
 
 FORBIDDEN_WORDS = [

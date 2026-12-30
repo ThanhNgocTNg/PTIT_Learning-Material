@@ -9,10 +9,15 @@ Generates 12 Reading files and 12 companion Essay files for MKT101 (Syllabus Ver
   - Session 11 (Shopee / GA4): L01, L02
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import sys
 
-BASE_DIR = r"d:\Tài nguyên học tập"
+BASE_DIR = str(REPO_ROOT)
 COURSE_DIR = os.path.join(BASE_DIR, "Học liệu đầu ra", "QTKD K26", "MKT101 - Digital Marketing")
 
 READINGS_DATA = [

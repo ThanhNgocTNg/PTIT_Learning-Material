@@ -15,6 +15,11 @@ tương đương môn DA301 (~23,000+ dòng dữ liệu kinh doanh thực chiế
 ================================================================================
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import re
 import sys
@@ -25,16 +30,16 @@ import pandas as pd
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-ROOT = r"d:\Tài nguyên học tập"
+ROOT = str(REPO_ROOT)
 COURSE_DIR = os.path.join(
-    ROOT, r"Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
+    ROOT, "Học liệu đầu ra/QTKD K26/DA101 - Data Analyst Foundation"
 )
 BAK_DIR = os.path.join(
-    ROOT, r"backups\output_bak\learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation"
+    ROOT, "backups/output_bak/learning_material/output/pms/QTKD K26/DA101 - Data Analyst Foundation"
 )
-STATS_OUT = os.path.join(ROOT, r"scripts\by_course\da101\da101_dataset_stats.json")
+STATS_OUT = os.path.join(ROOT, "scripts/by_course/da101/da101_dataset_stats.json")
 
-sys.path.insert(0, os.path.join(ROOT, r"scripts\by_course\da101"))
+sys.path.insert(0, os.path.join(ROOT, "scripts/by_course/da101"))
 from da101_dataset_specs import SESSION_SPECS
 
 VN_LAST = ["Nguyễn", "Trần", "Lê", "Phạm", "Hoàng", "Phan", "Vũ", "Đặng", "Bùi", "Đỗ", "Hồ", "Ngô", "Dương", "Lý", "Trịnh", "Đinh", "Võ"]

@@ -18,6 +18,11 @@ Bước 5 (Hoàn tất học phần PRJ101 - Dự án kinh doanh số 1 (Bán h�
 ================================================================================
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import collections
 import csv
 import datetime as dt
@@ -31,7 +36,7 @@ SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 if SCRIPT_DIR not in sys.path:
     sys.path.insert(0, SCRIPT_DIR)
 
-SKILL_SCRIPTS_DIR = r"d:\Tài nguyên học tập\.agents\skills\capstone_project_builder\scripts"
+SKILL_SCRIPTS_DIR = str(REPO_ROOT / ".agents/skills/capstone_project_builder/scripts")
 if SKILL_SCRIPTS_DIR not in sys.path:
     sys.path.insert(0, SKILL_SCRIPTS_DIR)
 

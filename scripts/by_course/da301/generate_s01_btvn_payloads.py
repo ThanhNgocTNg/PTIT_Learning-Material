@@ -3,6 +3,12 @@
 Generate payloads for all 15 BTVN files of Session 01 môn DA301.
 Maps each local file to its corresponding homeworkId on LMS.
 """
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import glob
 import re
@@ -75,7 +81,7 @@ def parse_btvn(content, filename):
     }
 
 def main():
-    base_dir = r"Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent\Session 01 - Thiết kế hệ thống Agentic Data Analytics\BTVN"
+    base_dir = str(REPO_ROOT / "Học liệu đầu ra/QTKD K25/DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent/Session 01 - Thiết kế hệ thống Agentic Data Analytics/BTVN")
     files = sorted(glob.glob(os.path.join(base_dir, "*.md")))
 
     payloads = {}
@@ -87,7 +93,7 @@ def main():
         payloads[fname] = payload
         print(f"Generated payload for {fname}: HW_ID={payload['homeworkId']} | Diff={payload['difficultyLevel']} | Time={payload['expectedTime']}m")
 
-    out_path = r"scripts\by_course\da301\s01_btvn_payloads.json"
+    out_path = str(REPO_ROOT / "scripts/by_course/da301/s01_btvn_payloads.json")
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(payloads, f, ensure_ascii=False, indent=2)
     print(f"\nSaved {len(payloads)} payloads to {out_path}")

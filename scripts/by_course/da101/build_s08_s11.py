@@ -1,8 +1,14 @@
 # -*- coding: utf-8 -*-
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import sys
 import os
 
-sys.path.insert(0, r"scripts\by_course\da101")
+sys.path.insert(0, str(REPO_ROOT / "scripts/by_course/da101"))
 from quiz_engine import build_exit_quiz
 import data_s08, data_s09, data_s10, data_s11
 

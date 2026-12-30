@@ -12,6 +12,11 @@ cho môn DA301 theo chuẩn LMS K26 thống nhất và quy tắc Việt hóa thu
 - Thứ hạng độ dài của đáp án đúng phân bổ tự nhiên (không luôn dài nhất).
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import re
 import random
@@ -19,8 +24,8 @@ from copy import copy
 import openpyxl
 from openpyxl.styles import Alignment
 
-LESSON_TEMPLATE_PATH = r"d:\Tài nguyên học tập\learning_material\resources\Lesson quiz template.xlsx"
-EXIT_TEMPLATE_PATH = r"d:\Tài nguyên học tập\learning_material\resources\Exit quiz template.xlsx"
+LESSON_TEMPLATE_PATH = str(REPO_ROOT / "learning_material/resources/Lesson quiz template.xlsx")
+EXIT_TEMPLATE_PATH = str(REPO_ROOT / "learning_material/resources/Exit quiz template.xlsx")
 
 EMOJI_PATTERN = re.compile(
     r'[\U00010000-\U0010ffff]|'

@@ -8,12 +8,17 @@ Helper module để xây dựng Lesson Quiz và Exit Quiz chuẩn LMS K26:
 - Kiểm tra 0 từ cấm, 0 emoji
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import openpyxl
 import os
 import random
 
-LESSON_TEMPLATE_PATH = r"d:\Tài nguyên học tập\learning_material\resources\Lesson quiz template.xlsx"
-EXIT_TEMPLATE_PATH = r"d:\Tài nguyên học tập\learning_material\resources\Exit quiz template.xlsx"
+LESSON_TEMPLATE_PATH = str(REPO_ROOT / "learning_material/resources/Lesson quiz template.xlsx")
+EXIT_TEMPLATE_PATH = str(REPO_ROOT / "learning_material/resources/Exit quiz template.xlsx")
 
 FORBIDDEN_WORDS = [
     'thảm họa', 'thảm hoạ', 'ác mộng', 'kinh hoàng', 'kinh khiếp', 'khủng khiếp',

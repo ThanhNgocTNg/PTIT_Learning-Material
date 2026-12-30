@@ -112,7 +112,7 @@ READINGS_S01_S04 = {
     # =========================================================================
     # SESSION 01 - LESSON 01
     # =========================================================================
-    r"Session 01 - Tổng quan về AI tạo sinh\Bai_Doc\AI101_S01_L01_Reading.md": f"""# Lesson 1: Tổng quan về AI và Generative AI
+    "Session 01 - Tổng quan về AI tạo sinh/Bai_Doc/AI101_S01_L01_Reading.md": f"""# Lesson 1: Tổng quan về AI và Generative AI
 
 ## 1. Mục tiêu bài học
 
@@ -227,7 +227,7 @@ Ngược lại, đề xuất dùng AI tự soạn **hướng dẫn liều dùng 
     # =========================================================================
     # SESSION 01 - LESSON 02
     # =========================================================================
-    r"Session 01 - Tổng quan về AI tạo sinh\Bai_Doc\AI101_S01_L02_Reading.md": f"""# Lesson 2: Ứng dụng AI trong doanh nghiệp
+    "Session 01 - Tổng quan về AI tạo sinh/Bai_Doc/AI101_S01_L02_Reading.md": f"""# Lesson 2: Ứng dụng AI trong doanh nghiệp
 
 ## 1. Mục tiêu bài học
 
@@ -346,7 +346,7 @@ Tổng kết trên toàn bộ 120 bản ghi kiểm toán, mô hình phân công 
     # =========================================================================
     # SESSION 01 - LESSON 03
     # =========================================================================
-    r"Session 01 - Tổng quan về AI tạo sinh\Bai_Doc\AI101_S01_L03_Reading.md": f"""# Lesson 3: Làm quen với Google Gemini
+    "Session 01 - Tổng quan về AI tạo sinh/Bai_Doc/AI101_S01_L03_Reading.md": f"""# Lesson 3: Làm quen với Google Gemini
 
 ## 1. Mục tiêu bài học
 
@@ -465,7 +465,7 @@ Với các tác vụ gắn nhãn `Co_PII_Can_An_Danh` như **soạn thông báo 
     # =========================================================================
     # SESSION 02 - LESSON 01
     # =========================================================================
-    r"Session 02 - Tư duy Prompting cơ bản\Bai_Doc\AI101_S02_L01_Reading.md": f"""# Lesson 1: Tư duy giao tiếp với AI
+    "Session 02 - Tư duy Prompting cơ bản/Bai_Doc/AI101_S02_L01_Reading.md": f"""# Lesson 1: Tư duy giao tiếp với AI
 
 ## 1. Mục tiêu bài học
 
@@ -574,7 +574,7 @@ Hiện tượng thứ năm được gọi là {dfn("Xung đột chỉ dẫn (Ins
     # =========================================================================
     # SESSION 02 - LESSON 02
     # =========================================================================
-    r"Session 02 - Tư duy Prompting cơ bản\Bai_Doc\AI101_S02_L02_Reading.md": f"""# Lesson 2: Cấu trúc của một Prompt hiệu quả
+    "Session 02 - Tư duy Prompting cơ bản/Bai_Doc/AI101_S02_L02_Reading.md": f"""# Lesson 2: Cấu trúc của một Prompt hiệu quả
 
 ## 1. Mục tiêu bài học
 
@@ -691,7 +691,7 @@ Khi chuyển sang cấu trúc RCTCO nạp rõ dữ kiện `28 ngày` nằm trong
     # =========================================================================
     # SESSION 02 - LESSON 03
     # =========================================================================
-    r"Session 02 - Tư duy Prompting cơ bản\Bai_Doc\AI101_S02_L03_Reading.md": f"""# Lesson 3: Tư duy chuyển đổi yêu cầu nghiệp vụ thành Prompt
+    "Session 02 - Tư duy Prompting cơ bản/Bai_Doc/AI101_S02_L03_Reading.md": f"""# Lesson 3: Tư duy chuyển đổi yêu cầu nghiệp vụ thành Prompt
 
 ## 1. Mục tiêu bài học
 
@@ -804,7 +804,7 @@ Khi vận hành thực tế, với ca **`CM_REQ_021`** (`Facebook Inbox`, `Áo T
     # =========================================================================
     # SESSION 04 - LESSON 01
     # =========================================================================
-    r"Session 04 - Kỹ thuật Prompting nâng cao\Bai_Doc\AI101_S04_L01_Reading.md": f"""# Lesson 1: Các kỹ thuật Prompting
+    "Session 04 - Kỹ thuật Prompting nâng cao/Bai_Doc/AI101_S04_L01_Reading.md": f"""# Lesson 1: Các kỹ thuật Prompting
 
 ## 1. Mục tiêu bài học
 
@@ -921,7 +921,7 @@ Khi đội ngũ MWG chuyển sang tổ hợp **`Role-based + Few-shot`** gồm v
     # =========================================================================
     # SESSION 04 - LESSON 02
     # =========================================================================
-    r"Session 04 - Kỹ thuật Prompting nâng cao\Bai_Doc\AI101_S04_L02_Reading.md": f"""# Lesson 2: Phân rã bài toán và thiết kế chuỗi Prompt
+    "Session 04 - Kỹ thuật Prompting nâng cao/Bai_Doc/AI101_S04_L02_Reading.md": f"""# Lesson 2: Phân rã bài toán và thiết kế chuỗi Prompt
 
 ## 1. Mục tiêu bài học
 
@@ -1040,7 +1040,7 @@ Thực nghiệm trên toàn bộ nhóm hồ sơ dùng chuỗi 3 bước đạt �
     # =========================================================================
     # SESSION 04 - LESSON 03
     # =========================================================================
-    r"Session 04 - Kỹ thuật Prompting nâng cao\Bai_Doc\AI101_S04_L03_Reading.md": f"""# Lesson 3: Đánh giá và tối ưu Prompt
+    "Session 04 - Kỹ thuật Prompting nâng cao/Bai_Doc/AI101_S04_L03_Reading.md": f"""# Lesson 3: Đánh giá và tối ưu Prompt
 
 ## 1. Mục tiêu bài học
 
@@ -1161,7 +1161,7 @@ ESSAYS_S01_S04 = {
     # =========================================================================
     # SESSION 01 ESSAYS (FPT Retail)
     # =========================================================================
-    r"Session 01 - Tổng quan về AI tạo sinh\Bai_Doc\AI101_S01_L01_Essay.md": """# Câu hỏi tự luận: Tổng quan về AI và Generative AI
+    "Session 01 - Tổng quan về AI tạo sinh/Bai_Doc/AI101_S01_L01_Essay.md": """# Câu hỏi tự luận: Tổng quan về AI và Generative AI
 
 ## Câu hỏi tình huống ôn tập bài đọc
 
@@ -1178,7 +1178,7 @@ ESSAYS_S01_S04 = {
 **Câu trả lời:** Đề xuất này tiềm ẩn rủi ro nghiêm trọng do hiện tượng Ảo giác thông tin (Hallucination) và việc AI hoàn toàn không có tư cách pháp nhân chịu trách nhiệm pháp lý y tế. Vì LLM ghép nối chuỗi từ theo xác suất thống kê chứ không nắm vững sinh lý bệnh cá nhân hay tương tác thuốc lâm sàng của từng người bệnh, sự trôi chảy về ngôn từ không đảm bảo tính chính xác y khoa và rất dễ dẫn đến thông tin liều lượng tự suy diễn không có thật. Do đó, FPT Retail phải cấm dùng văn bản AI tự sinh làm chỉ định thuốc trực tiếp và bắt buộc do dược sĩ có chứng chỉ hành nghề thẩm định.
 """,
 
-    r"Session 01 - Tổng quan về AI tạo sinh\Bai_Doc\AI101_S01_L02_Essay.md": """# Câu hỏi tự luận: Ứng dụng AI trong doanh nghiệp
+    "Session 01 - Tổng quan về AI tạo sinh/Bai_Doc/AI101_S01_L02_Essay.md": """# Câu hỏi tự luận: Ứng dụng AI trong doanh nghiệp
 
 ## Câu hỏi tình huống ôn tập bài đọc
 
@@ -1195,7 +1195,7 @@ ESSAYS_S01_S04 = {
 **Câu trả lời:** Ý định bỏ qua bước đối chiếu gốc mắc phải tâm lý chủ quan do tự động hóa (Automation Complacency), vi phạm nguyên tắc trách nhiệm giải trình luôn thuộc về con người 100%. Nghiệp vụ trích xuất số liệu thanh toán từ ảnh hóa đơn thuộc Cấp độ 2 (rủi ro trung bình: AI trích xuất, con người đối chiếu gốc), nơi chữ mờ hoặc góc chụp nghiêng có thể khiến AI nhận diện lệch chữ số dẫn đến sai sót hạch toán. Vì vậy, chuyên viên vẫn dùng AI để rút ngắn khâu nhập tay nhưng bắt buộc giữ bước đối chiếu các con số thành tiền trọng yếu với chứng từ gốc trước khi trình duyệt.
 """,
 
-    r"Session 01 - Tổng quan về AI tạo sinh\Bai_Doc\AI101_S01_L03_Essay.md": """# Câu hỏi tự luận: Làm quen với Google Gemini
+    "Session 01 - Tổng quan về AI tạo sinh/Bai_Doc/AI101_S01_L03_Essay.md": """# Câu hỏi tự luận: Làm quen với Google Gemini
 
 ## Câu hỏi tình huống ôn tập bài đọc
 
@@ -1215,7 +1215,7 @@ ESSAYS_S01_S04 = {
     # =========================================================================
     # SESSION 02 ESSAYS (Coolmate)
     # =========================================================================
-    r"Session 02 - Tư duy Prompting cơ bản\Bai_Doc\AI101_S02_L01_Essay.md": """# Câu hỏi tự luận: Tư duy giao tiếp với AI
+    "Session 02 - Tư duy Prompting cơ bản/Bai_Doc/AI101_S02_L01_Essay.md": """# Câu hỏi tự luận: Tư duy giao tiếp với AI
 
 ## Câu hỏi tình huống ôn tập bài đọc
 
@@ -1232,7 +1232,7 @@ ESSAYS_S01_S04 = {
 **Câu trả lời:** Câu lệnh trên vi phạm trực tiếp lỗi đặt nhiều yêu cầu tự mâu thuẫn nhau (Xung đột chỉ dẫn - Instruction Conflict): khối lượng thông tin bắt buộc gồm 5 trường dữ liệu doanh nghiệp kèm điều khoản hạn mức 7 ngày không thể truyền tải đầy đủ và lịch sự trong giới hạn dưới 15 từ, khiến mô hình buộc phải bỏ sót thông tin quan trọng. Để sửa lại đúng chuẩn giao tiếp trên kênh chat di động TikTok Shop, nhân viên cần điều chỉnh giới hạn độ dài tương xứng khoảng 70 đến 90 từ và nêu rõ định dạng chia thành danh sách gạch đầu dòng ngắn gọn dễ đọc.
 """,
 
-    r"Session 02 - Tư duy Prompting cơ bản\Bai_Doc\AI101_S02_L02_Essay.md": """# Câu hỏi tự luận: Cấu trúc của một Prompt hiệu quả
+    "Session 02 - Tư duy Prompting cơ bản/Bai_Doc/AI101_S02_L02_Essay.md": """# Câu hỏi tự luận: Cấu trúc của một Prompt hiệu quả
 
 ## Câu hỏi tình huống ôn tập bài đọc
 
@@ -1249,7 +1249,7 @@ ESSAYS_S01_S04 = {
 **Câu trả lời:** Thay vì nhắn nối đuôi nhiều lượt rời rạc dễ làm loãng cửa sổ ngữ cảnh và không lưu lại được bản câu lệnh hoàn chỉnh, nhân viên nên di chuột lên góc phải của chính câu lệnh RCTCO vừa gửi, nhấp vào biểu tượng cây bút chỉnh sửa (Edit) để bổ sung trực tiếp giới hạn số từ cụ thể (ví dụ từ 130 đến 170 từ) thẳng vào khối Ràng buộc hoặc điều chỉnh bố cục tại khối Định dạng đầu ra, sau đó nhấn Cập nhật (Update). Thao tác sửa tại gốc này vừa giữ phiên hội thoại sạch sẽ vừa tạo ra ngay một mẫu câu lệnh hoàn chỉnh để tái sử dụng cho các ca sau.
 """,
 
-    r"Session 02 - Tư duy Prompting cơ bản\Bai_Doc\AI101_S02_L03_Essay.md": """# Câu hỏi tự luận: Tư duy chuyển đổi yêu cầu nghiệp vụ thành Prompt
+    "Session 02 - Tư duy Prompting cơ bản/Bai_Doc/AI101_S02_L03_Essay.md": """# Câu hỏi tự luận: Tư duy chuyển đổi yêu cầu nghiệp vụ thành Prompt
 
 ## Câu hỏi tình huống ôn tập bài đọc
 
@@ -1269,7 +1269,7 @@ ESSAYS_S01_S04 = {
     # =========================================================================
     # SESSION 04 ESSAYS (Thế Giới Di Động)
     # =========================================================================
-    r"Session 04 - Kỹ thuật Prompting nâng cao\Bai_Doc\AI101_S04_L01_Essay.md": """# Câu hỏi tự luận: Các kỹ thuật Prompting
+    "Session 04 - Kỹ thuật Prompting nâng cao/Bai_Doc/AI101_S04_L01_Essay.md": """# Câu hỏi tự luận: Các kỹ thuật Prompting
 
 ## Câu hỏi tình huống ôn tập bài đọc
 
@@ -1286,7 +1286,7 @@ ESSAYS_S01_S04 = {
 **Câu trả lời:** Đối với đầu việc thứ nhất là dịch nhanh đoạn thư ngắn dùng một lần nội bộ và không đòi hỏi khuôn mẫu nhãn cố định, chuyên viên nên chọn kỹ thuật Zero-shot Prompting để tiết kiệm tối đa thời gian soạn câu lệnh (chỉ mất 1–2 phút). Ngược lại, đối với đầu việc thứ hai đòi hỏi xử lý hàng loạt 80 hồ sơ đưa vào bảng tính kèm nhiều điều kiện biên phức tạp giữa các ngành hàng điện thoại, gia dụng và máy lạnh, chuyên viên cần đầu tư áp dụng tổ hợp Role-based kết hợp Few-shot Prompting nhằm đảm bảo đồng thời tư duy thẩm định chính sách chuẩn xác và độ đồng nhất định dạng đầu ra cao nhất.
 """,
 
-    r"Session 04 - Kỹ thuật Prompting nâng cao\Bai_Doc\AI101_S04_L02_Essay.md": """# Câu hỏi tự luận: Phân rã bài toán và thiết kế chuỗi Prompt
+    "Session 04 - Kỹ thuật Prompting nâng cao/Bai_Doc/AI101_S04_L02_Essay.md": """# Câu hỏi tự luận: Phân rã bài toán và thiết kế chuỗi Prompt
 
 ## Câu hỏi tình huống ôn tập bài đọc
 
@@ -1303,7 +1303,7 @@ ESSAYS_S01_S04 = {
 **Câu trả lời:** Lợi thế vượt trội của kiến trúc Prompt Chaining nằm ở tính mô-đun độc lập giữa các mắt xích giúp nhân sự tinh chỉnh cục bộ đúng bước cần cải thiện mà không gây tác dụng phụ lên các bước khác. Trong trường hợp này, do bảng trích xuất thông số ở Prompt 1 và quyết định nghiệp vụ ở Prompt 2 đã đạt độ chính xác tuyệt đối, chuyên viên hoàn toàn giữ nguyên hai câu lệnh đầu và chỉ cần cập nhật giới hạn số từ cùng lời kêu gọi hành động ra siêu thị ngay tại Prompt 3. Cách làm này vừa rút ngắn thời gian tối ưu hóa vừa bảo toàn sự ổn định của logic thẩm định chính sách.
 """,
 
-    r"Session 04 - Kỹ thuật Prompting nâng cao\Bai_Doc\AI101_S04_L03_Essay.md": """# Câu hỏi tự luận: Đánh giá và tối ưu Prompt
+    "Session 04 - Kỹ thuật Prompting nâng cao/Bai_Doc/AI101_S04_L03_Essay.md": """# Câu hỏi tự luận: Đánh giá và tối ưu Prompt
 
 ## Câu hỏi tình huống ôn tập bài đọc
 

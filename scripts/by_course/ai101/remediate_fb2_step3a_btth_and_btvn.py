@@ -23,6 +23,11 @@ theo đúng 100% yêu cầu Feedback vòng 2 (1A + 2A + 3A):
 ================================================================================
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import csv
 import glob
 import os
@@ -31,7 +36,7 @@ import sys
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-COURSE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\AI101 - AI Foundation"
+COURSE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/AI101 - AI Foundation")
 
 
 # ==============================================================================

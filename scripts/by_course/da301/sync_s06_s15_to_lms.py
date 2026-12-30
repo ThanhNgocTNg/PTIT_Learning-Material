@@ -16,6 +16,11 @@ môn DA301 (Course ID: 6af53721cb04c964ce4d75f6) lên hệ thống LMS:
 ================================================================================
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import sys
 import glob
@@ -24,12 +29,12 @@ import time
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-ROOT = r"d:\Tài nguyên học tập"
+ROOT = str(REPO_ROOT)
 COURSE_DIR = os.path.join(
-    ROOT, r"Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+    ROOT, "Học liệu đầu ra/QTKD K25/DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 )
 
-sys.path.insert(0, os.path.join(ROOT, r"scripts\by_course\da301"))
+sys.path.insert(0, os.path.join(ROOT, "scripts/by_course/da301"))
 from step3_sync_all_btvn_to_lms import call_mcp, parse_btvn, COURSE_ID
 from upload_all_da301_to_lms import clean_practical_lab
 

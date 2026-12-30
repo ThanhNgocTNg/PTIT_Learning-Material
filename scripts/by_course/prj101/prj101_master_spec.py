@@ -21,9 +21,14 @@ prj101_master_spec.py
 ================================================================================
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 
-BASE_DIR = r"d:\Tài nguyên học tập"
+BASE_DIR = str(REPO_ROOT)
 OUTPUT_COURSE_DIR = os.path.join(
     BASE_DIR,
     "Học liệu đầu ra",

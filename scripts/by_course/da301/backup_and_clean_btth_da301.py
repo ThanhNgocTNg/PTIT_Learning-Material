@@ -6,12 +6,17 @@ backup_and_clean_btth_da301.py
 3. Việt hóa triệt để cụm ReAct / ReAct Loop / ReAct trace trong 15 file Practical_Lab.md và 15 file Phieu_Trinh_Bay_Bai_Lam.md.
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import glob
 import shutil
 import re
 
-WORKSPACE_ROOT = r"d:\Tài nguyên học tập"
+WORKSPACE_ROOT = str(REPO_ROOT)
 COURSE_DIR = os.path.join(
     WORKSPACE_ROOT,
     "Học liệu đầu ra", "QTKD K25",

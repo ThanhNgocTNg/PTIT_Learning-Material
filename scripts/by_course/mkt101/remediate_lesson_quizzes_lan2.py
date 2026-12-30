@@ -20,7 +20,7 @@ from quiz_engine import build_lesson_quiz
 
 PATCHED_LESSON_QUIZZES = {
     ("S01", "L01"): (
-        r"Session 01 - Tổng quan về Digital Marketing và tư duy Marketing số\Quiz\MKT101_S01_L01_Quiz.xlsx",
+        "Session 01 - Tổng quan về Digital Marketing và tư duy Marketing số/Quiz/MKT101_S01_L01_Quiz.xlsx",
         101,
         [
             (
@@ -71,7 +71,7 @@ PATCHED_LESSON_QUIZZES = {
         ],
     ),
     ("S01", "L02"): (
-        r"Session 01 - Tổng quan về Digital Marketing và tư duy Marketing số\Quiz\MKT101_S01_L02_Quiz.xlsx",
+        "Session 01 - Tổng quan về Digital Marketing và tư duy Marketing số/Quiz/MKT101_S01_L02_Quiz.xlsx",
         102,
         [
             (
@@ -122,7 +122,7 @@ PATCHED_LESSON_QUIZZES = {
         ],
     ),
     ("S09", "L02"): (
-        r"Session 09 - Các công cụ Website, Search, SEO và Landing Page trong Digital Marketing\Quiz\MKT101_S09_L02_Quiz.xlsx",
+        "Session 09 - Các công cụ Website, Search, SEO và Landing Page trong Digital Marketing/Quiz/MKT101_S09_L02_Quiz.xlsx",
         109,
         [
             (
@@ -173,7 +173,7 @@ PATCHED_LESSON_QUIZZES = {
         ],
     ),
     ("S11", "L02"): (
-        r"Session 11 - Đo lường hiệu quả và tối ưu Digital Marketing\Quiz\MKT101_S11_L02_Quiz.xlsx",
+        "Session 11 - Đo lường hiệu quả và tối ưu Digital Marketing/Quiz/MKT101_S11_L02_Quiz.xlsx",
         112,
         [
             (

@@ -20,6 +20,12 @@ Nguyên tắc bảo toàn dữ liệu:
 - Bảo toàn 100% toàn bộ tài nguyên học tập đã sản xuất.
 ================================================================================
 """
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[2]
+
 import os
 import re
 import sys
@@ -28,7 +34,7 @@ import hashlib
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-BASE = r"d:\Tài nguyên học tập"
+BASE = str(REPO_ROOT)
 PMS_ROOT = os.path.join(BASE, "Học liệu đầu ra")
 ARCHIVE_ROOT = os.path.join(BASE, "backups", "output_bak", "reorg_archive_20261125")
 

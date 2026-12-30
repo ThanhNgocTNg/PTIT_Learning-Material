@@ -9,7 +9,7 @@ Session 04 - Làm sạch dữ liệu nâng cao
 
 from quiz_engine import build_lesson_quiz, build_exit_quiz
 
-S04_DIR = r"Session 04 - Làm sạch dữ liệu nâng cao\Quiz"
+S04_DIR = "Session 04 - Làm sạch dữ liệu nâng cao/Quiz"
 
 S04_L01 = [
     # Q1 - Thông hiểu
