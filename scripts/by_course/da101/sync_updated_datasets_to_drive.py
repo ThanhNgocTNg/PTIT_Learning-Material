@@ -7,6 +7,12 @@ lên đúng File ID cũ trên Google Drive (giữ nguyên 100% URL Google Drive 
 đã nhúng trong toàn bộ 14 BTTH và 210 BTVN).
 ================================================================================
 """
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import filecmp
 import json
 import os
@@ -16,10 +22,10 @@ import time
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-ROOT = r"d:\Tài nguyên học tập"
-COURSE_DIR = os.path.join(ROOT, r"Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation")
-BAK_DIR = os.path.join(ROOT, r"backups\output_bak\learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation_pre_fb1_20261215")
-MANIFEST_PATH = os.path.join(ROOT, r"scripts\by_course\da101\drive_manifest.json")
+ROOT = str(REPO_ROOT)
+COURSE_DIR = os.path.join(ROOT, "Học liệu đầu ra/QTKD K26/DA101 - Data Analyst Foundation")
+BAK_DIR = os.path.join(ROOT, "backups/output_bak/learning_material/output/pms/QTKD K26/DA101 - Data Analyst Foundation_pre_fb1_20261215")
+MANIFEST_PATH = os.path.join(ROOT, "scripts/by_course/da101/drive_manifest.json")
 
 
 def run_gdrive(args, retries=8):

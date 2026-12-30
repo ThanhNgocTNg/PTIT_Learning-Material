@@ -1,6 +1,11 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os, openpyxl
 
-BASE = r'd:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation'
+BASE = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/DA101 - Data Analyst Foundation")
 
 def update_exit_quiz(rel_path, updates):
     path = os.path.join(BASE, rel_path)
@@ -23,7 +28,7 @@ def update_exit_quiz(rel_path, updates):
 def main():
     # ==================== S09 EXIT QUIZ ====================
     update_exit_quiz(
-        r'Session 09 - Bảng tổng hợp (Pivot table)\Quiz\DA101_S09_Exit_Quiz.xlsx',
+        "Session 09 - Bảng tổng hợp (Pivot table)/Quiz/DA101_S09_Exit_Quiz.xlsx",
         {
             17: {
                 'a1': "Lọc trường `Dealer_Name` theo điều kiện tổng doanh thu từng đại lý `>= 500.000.000đ`",
@@ -41,7 +46,7 @@ def main():
 
     # ==================== S10 EXIT QUIZ ====================
     update_exit_quiz(
-        r'Session 10 - Trực quan hoá dữ liệu\Quiz\DA101_S10_Exit_Quiz.xlsx',
+        "Session 10 - Trực quan hoá dữ liệu/Quiz/DA101_S10_Exit_Quiz.xlsx",
         {
             # Replace Q9 with 3 core chart goals (Comparison, Trend, Composition) from S10-L01
             9: {
@@ -74,7 +79,7 @@ def main():
 
     # ==================== S11 EXIT QUIZ ====================
     update_exit_quiz(
-        r'Session 11 - Thực hành trực quan hoá dữ liệu\Quiz\DA101_S11_Exit_Quiz.xlsx',
+        "Session 11 - Thực hành trực quan hoá dữ liệu/Quiz/DA101_S11_Exit_Quiz.xlsx",
         {
             2: {
                 'e1': "Đúng. Vì tạo thẻ bằng vùng ô tham chiếu công thức hoặc vào `Chart editor → Setup → Chart type → Scorecard chart` trỏ trực tiếp tới `03_Analysis_Pivot` đảm bảo số liệu luôn tự cập nhật chính xác 100% khi dữ liệu thay đổi.",
@@ -187,7 +192,7 @@ def main():
 
     # ==================== S12 EXIT QUIZ ====================
     update_exit_quiz(
-        r'Session 12 - Kỹ năng kể chuyện với dữ liệu\Quiz\DA101_S12_Exit_Quiz.xlsx',
+        "Session 12 - Kỹ năng kể chuyện với dữ liệu/Quiz/DA101_S12_Exit_Quiz.xlsx",
         {
             # Q4: sync to 4-part Data Storytelling framework
             4: {
@@ -224,7 +229,7 @@ def main():
 
     # ==================== S13 EXIT QUIZ ====================
     update_exit_quiz(
-        r'Session 13 - Thực hành giải quyết bài toán kinh doanh\Quiz\DA101_S13_Exit_Quiz.xlsx',
+        "Session 13 - Thực hành giải quyết bài toán kinh doanh/Quiz/DA101_S13_Exit_Quiz.xlsx",
         {
             # Q27: keep stem, a3, e3; replace absurd distractors with realistic inventory mistakes
             27: {
@@ -262,7 +267,7 @@ def main():
 
     # ==================== S14 EXIT QUIZ ====================
     update_exit_quiz(
-        r'Session 14 - Thuyết trình\Quiz\DA101_S14_Exit_Quiz.xlsx',
+        "Session 14 - Thuyết trình/Quiz/DA101_S14_Exit_Quiz.xlsx",
         {
             22: {
                 'e4': "Đúng. Vì dư địa chuyển đổi số (O2O Opportunity): Tỷ trọng Online hiện rất thấp phản ánh tiềm năng chưa khai thác; kết hợp với mạng lưới cửa hàng vật lý sẵn có làm điểm giao nhận (Click & Collect) sẽ tạo động lực tăng trưởng đa kênh bền vững.",

@@ -1,11 +1,17 @@
 # -*- coding: utf-8 -*-
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[2]
+
 import os
 import re
 import sys
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-BASE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra"
+BASE_DIR = str(REPO_ROOT / "Học liệu đầu ra")
 
 def parse_essay_to_pure_md(content):
     # Extract title

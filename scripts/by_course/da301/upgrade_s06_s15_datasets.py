@@ -15,14 +15,19 @@ môn DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent:
 ================================================================================
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import random
 import datetime
 import pandas as pd
 
-ROOT = r"d:\Tài nguyên học tập"
+ROOT = str(REPO_ROOT)
 COURSE_DIR = os.path.join(
-    ROOT, r"Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+    ROOT, "Học liệu đầu ra/QTKD K25/DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 )
 
 

@@ -10,13 +10,18 @@ môn AI101 - AI Foundation theo đúng 100% yêu cầu Feedback vòng 2 (1A + 2A
   Mục 6 Lưu ý dạng Hộp Đỏ (#FEF2F2) & Hộp Xanh (#F0FDF4) <h3> viết riêng biệt cho từng bài học, 0 từ cấm, 0 emoji.
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import re
 import sys
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-COURSE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\AI101 - AI Foundation"
+COURSE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/AI101 - AI Foundation")
 
 
 def count_plain_words(md_text: str) -> int:
@@ -79,7 +84,7 @@ READINGS_S01_S04 = {
     # =========================================================================
     # SESSION 01 - LESSON 01
     # =========================================================================
-    r"Session 01 - Tổng quan về AI tạo sinh\Bai_Doc\AI101_S01_L01_Reading.md": f"""# Lesson 1: Tổng quan về AI và Generative AI
+    "Session 01 - Tổng quan về AI tạo sinh/Bai_Doc/AI101_S01_L01_Reading.md": f"""# Lesson 1: Tổng quan về AI và Generative AI
 
 ## 1. Mục tiêu bài học
 
@@ -189,7 +194,7 @@ Phân loại đúng cơ chế giúp nhóm `Intern` khai thác tốc độ ngôn 
     # =========================================================================
     # SESSION 01 - LESSON 02
     # =========================================================================
-    r"Session 01 - Tổng quan về AI tạo sinh\Bai_Doc\AI101_S01_L02_Reading.md": f"""# Lesson 2: Ứng dụng AI trong doanh nghiệp
+    "Session 01 - Tổng quan về AI tạo sinh/Bai_Doc/AI101_S01_L02_Reading.md": f"""# Lesson 2: Ứng dụng AI trong doanh nghiệp
 
 ## 1. Mục tiêu bài học
 
@@ -306,7 +311,7 @@ Tổng quỹ thời gian giảm từ **5.300 xuống 3.040 phút**, tiết kiệ
     # =========================================================================
     # SESSION 01 - LESSON 03
     # =========================================================================
-    r"Session 01 - Tổng quan về AI tạo sinh\Bai_Doc\AI101_S01_L03_Reading.md": f"""# Lesson 3: Làm quen với Google Gemini
+    "Session 01 - Tổng quan về AI tạo sinh/Bai_Doc/AI101_S01_L03_Reading.md": f"""# Lesson 3: Làm quen với Google Gemini
 
 ## 1. Mục tiêu bài học
 
@@ -410,7 +415,7 @@ Thực hành trên dữ liệu Session 01 tại NovaCare Retail, bạn `Operatio
     # =========================================================================
     # SESSION 02 - LESSON 01
     # =========================================================================
-    r"Session 02 - Tư duy Prompting cơ bản\Bai_Doc\AI101_S02_L01_Reading.md": f"""# Lesson 1: Tư duy giao tiếp với AI
+    "Session 02 - Tư duy Prompting cơ bản/Bai_Doc/AI101_S02_L01_Reading.md": f"""# Lesson 1: Tư duy giao tiếp với AI
 
 ## 1. Mục tiêu bài học
 
@@ -520,7 +525,7 @@ Khi khắc phục trọn vẹn 5 nhóm lỗi này bằng khung câu lệnh có c
     # =========================================================================
     # SESSION 02 - LESSON 02
     # =========================================================================
-    r"Session 02 - Tư duy Prompting cơ bản\Bai_Doc\AI101_S02_L02_Reading.md": f"""# Lesson 2: Cấu trúc của một Prompt hiệu quả
+    "Session 02 - Tư duy Prompting cơ bản/Bai_Doc/AI101_S02_L02_Reading.md": f"""# Lesson 2: Cấu trúc của một Prompt hiệu quả
 
 ## 1. Mục tiêu bài học
 
@@ -626,7 +631,7 @@ Khi bạn `CSKH Intern` viết lại đầy đủ 5 khối RCTCO — nạp rõ m
     # =========================================================================
     # SESSION 02 - LESSON 03
     # =========================================================================
-    r"Session 02 - Tư duy Prompting cơ bản\Bai_Doc\AI101_S02_L03_Reading.md": f"""# Lesson 3: Tư duy chuyển đổi yêu cầu nghiệp vụ thành Prompt
+    "Session 02 - Tư duy Prompting cơ bản/Bai_Doc/AI101_S02_L03_Reading.md": f"""# Lesson 3: Tư duy chuyển đổi yêu cầu nghiệp vụ thành Prompt
 
 ## 1. Mục tiêu bài học
 
@@ -723,7 +728,7 @@ flowchart LR
     # =========================================================================
     # SESSION 04 - LESSON 01
     # =========================================================================
-    r"Session 04 - Kỹ thuật Prompting nâng cao\Bai_Doc\AI101_S04_L01_Reading.md": f"""# Lesson 1: Các kỹ thuật Prompting
+    "Session 04 - Kỹ thuật Prompting nâng cao/Bai_Doc/AI101_S04_L01_Reading.md": f"""# Lesson 1: Các kỹ thuật Prompting
 
 ## 1. Mục tiêu bài học
 
@@ -828,7 +833,7 @@ Tổng hợp **140 hồ sơ** trong `electromart_warranty_reviews_cases.csv` b�
     # =========================================================================
     # SESSION 04 - LESSON 02
     # =========================================================================
-    r"Session 04 - Kỹ thuật Prompting nâng cao\Bai_Doc\AI101_S04_L02_Reading.md": f"""# Lesson 2: Phân rã bài toán và thiết kế chuỗi Prompt
+    "Session 04 - Kỹ thuật Prompting nâng cao/Bai_Doc/AI101_S04_L02_Reading.md": f"""# Lesson 2: Phân rã bài toán và thiết kế chuỗi Prompt
 
 ## 1. Mục tiêu bài học
 
@@ -940,7 +945,7 @@ Cả **29/29 hồ sơ** chạy `Prompt Chaining (3 bước)` đều đạt kết
     # =========================================================================
     # SESSION 04 - LESSON 03
     # =========================================================================
-    r"Session 04 - Kỹ thuật Prompting nâng cao\Bai_Doc\AI101_S04_L03_Reading.md": f"""# Lesson 3: Đánh giá và tối ưu Prompt
+    "Session 04 - Kỹ thuật Prompting nâng cao/Bai_Doc/AI101_S04_L03_Reading.md": f"""# Lesson 3: Đánh giá và tối ưu Prompt
 
 ## 1. Mục tiêu bài học
 

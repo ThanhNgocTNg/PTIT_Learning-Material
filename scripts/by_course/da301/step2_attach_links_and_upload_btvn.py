@@ -12,6 +12,12 @@ step2_attach_links_and_upload_btvn.py
    của từng Session trên Google Drive.
 ================================================================================
 """
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import re
 import sys
@@ -24,10 +30,10 @@ import pandas as pd
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-BASE_DIR = r"Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
-BAK_DIR = r"backups\output_bak\learning_material\output\pms\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
-MANIFEST_PATH = r"scripts\by_course\da301\drive_manifest.json"
-GDRIVE_CMD = r"C:\Users\Admin\.gemini\antigravity\bin\gdrive.cmd"
+BASE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K25/DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent")
+BAK_DIR = str(REPO_ROOT / "backups/output_bak/learning_material/output/pms/QTKD K25/DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent")
+MANIFEST_PATH = str(REPO_ROOT / "scripts/by_course/da301/drive_manifest.json")
+GDRIVE_CMD = os.environ.get("GDRIVE_CMD") or str(_Path.home() / ".gemini/antigravity/bin/gdrive.cmd")
 FOLDER_MIME = "application/vnd.google-apps.folder"
 
 FORBIDDEN_WORDS = [

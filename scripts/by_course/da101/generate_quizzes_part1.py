@@ -5,10 +5,15 @@ Sinh trọn bộ Quiz cho Session 04, 05, 06, 07, 08 của môn DA101.
 Gồm 6 Lesson Quizzes + 5 Exit Quizzes (tổng cộng 255 câu hỏi chất lượng cao).
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 from quiz_builder_helper import build_lesson_quiz, build_exit_quiz
 
-COURSE_ROOT = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
+COURSE_ROOT = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/DA101 - Data Analyst Foundation")
 
 def make_session_04():
     s_folder = os.path.join(COURSE_ROOT, "Session 04 - Làm sạch dữ liệu nâng cao", "Quiz")

@@ -17,6 +17,11 @@ cho Session 04 (đặc biệt Bài 9 trên LMS: DA301_S04_BTVN_M2_BT3 và các b
 ================================================================================
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import re
 import sys
@@ -30,8 +35,8 @@ import pandas as pd
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-ROOT_WORKSPACE = r"d:\Tài nguyên học tập"
-COURSE_REL = r"Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+ROOT_WORKSPACE = str(REPO_ROOT)
+COURSE_REL = "Học liệu đầu ra/QTKD K25/DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 SESSION_NAME = "Session 04 - Thực hành xây dựng EDA & Statistical Analysis Agent"
 
 SESSION_DIR = os.path.join(ROOT_WORKSPACE, COURSE_REL, SESSION_NAME)
@@ -39,13 +44,13 @@ DS_DIR = os.path.join(SESSION_DIR, "Datasets")
 BTVN_DIR = os.path.join(SESSION_DIR, "BTVN")
 
 BAK_ROOT = os.path.join(ROOT_WORKSPACE, "backups", "output_bak")
-MANIFEST_PATH = os.path.join(ROOT_WORKSPACE, r"scripts\by_course\da301\drive_manifest.json")
-GDRIVE_CMD = r"C:\Users\Admin\.gemini\antigravity\bin\gdrive.cmd"
+MANIFEST_PATH = os.path.join(ROOT_WORKSPACE, "scripts/by_course/da301/drive_manifest.json")
+GDRIVE_CMD = os.environ.get("GDRIVE_CMD") or str(_Path.home() / ".gemini/antigravity/bin/gdrive.cmd")
 
 SHEET_MIME = "application/vnd.google-apps.spreadsheet"
 FOLDER_MIME = "application/vnd.google-apps.folder"
 
-sys.path.insert(0, os.path.join(ROOT_WORKSPACE, r"scripts\by_course\da301"))
+sys.path.insert(0, os.path.join(ROOT_WORKSPACE, "scripts/by_course/da301"))
 from step3_sync_all_btvn_to_lms import call_mcp, parse_btvn, COURSE_ID
 
 

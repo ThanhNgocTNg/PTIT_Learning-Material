@@ -17,10 +17,15 @@ Strict pedagogical and LMS constraints:
   - Single enterprise per session
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import re
 
-BASE_COURSE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\MKT101 - Digital Marketing"
+BASE_COURSE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/MKT101 - Digital Marketing")
 
 LEVEL_LABELS = {
     "M1": "Mức 1: Vận dụng cơ bản (VDCB) - EASY",

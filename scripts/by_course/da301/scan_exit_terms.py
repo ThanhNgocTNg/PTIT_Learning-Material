@@ -1,4 +1,10 @@
 # -*- coding: utf-8 -*-
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import sys
 import os
 import glob
@@ -6,10 +12,10 @@ import openpyxl
 import re
 from collections import Counter
 
-sys.path.insert(0, r"d:\Tài nguyên học tập\scripts\by_course\da301")
+sys.path.insert(0, str(REPO_ROOT / "scripts/by_course/da301"))
 from da301_quiz_helper import VN_UNACCENTED, ALLOWED_PROPER_AND_ACRONYMS
 
-bak_dir = r"d:\Tài nguyên học tập\backups\output_bak\learning_material\output\pms\QTKD K25\DA301_pre_quiz_vietnamese_k26_20261125"
+bak_dir = str(REPO_ROOT / "backups/output_bak/learning_material/output/pms/QTKD K25/DA301_pre_quiz_vietnamese_k26_20261125")
 exit_files = sorted(glob.glob(os.path.join(bak_dir, "**", "*_Exit_Quiz.xlsx"), recursive=True))
 
 eng_findings = Counter()

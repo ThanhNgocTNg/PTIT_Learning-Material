@@ -1166,17 +1166,17 @@ S06_ARCH_6 = [
 
 def main():
     banks = [
-        (1, r"Session 01 - Tổng quan về Digital Marketing và tư duy Marketing số\Quiz\MKT101_S01_Exit_Quiz.xlsx",
+        (1, "Session 01 - Tổng quan về Digital Marketing và tư duy Marketing số/Quiz/MKT101_S01_Exit_Quiz.xlsx",
          make_session_bank(S01_EXPLICIT_10, [], [], S01_ARCH_10, S01_ARCH_11, S01_ARCH_6)),
-        (2, r"Session 02 - Phân tích doanh nghiệp và bối cảnh thị trường số\Quiz\MKT101_S02_Exit_Quiz.xlsx",
+        (2, "Session 02 - Phân tích doanh nghiệp và bối cảnh thị trường số/Quiz/MKT101_S02_Exit_Quiz.xlsx",
          make_session_bank([], S02_EXPLICIT_11, [], S02_ARCH_10, S02_ARCH_11, S02_ARCH_6)),
-        (3, r"Session 03 - Khách hàng mục tiêu và hành vi trong môi trường số\Quiz\MKT101_S03_Exit_Quiz.xlsx",
+        (3, "Session 03 - Khách hàng mục tiêu và hành vi trong môi trường số/Quiz/MKT101_S03_Exit_Quiz.xlsx",
          make_session_bank(S03_EXPLICIT_10, [], [], S03_ARCH_10, S03_ARCH_11, S03_ARCH_6)),
-        (4, r"Session 04 - Xây dựng Customer Persona và Customer Journey\Quiz\MKT101_S04_Exit_Quiz.xlsx",
+        (4, "Session 04 - Xây dựng Customer Persona và Customer Journey/Quiz/MKT101_S04_Exit_Quiz.xlsx",
          make_session_bank(S04_EXPLICIT_10, [], [], S04_ARCH_10, S04_ARCH_11, S04_ARCH_6)),
-        (5, r"Session 05 - Mục tiêu, định hướng và chiến lược Digital Marketing\Quiz\MKT101_S05_Exit_Quiz.xlsx",
+        (5, "Session 05 - Mục tiêu, định hướng và chiến lược Digital Marketing/Quiz/MKT101_S05_Exit_Quiz.xlsx",
          make_session_bank(S05_EXPLICIT_10, [], [], S05_ARCH_10, S05_ARCH_11, S05_ARCH_6)),
-        (6, r"Session 06 - Xây dựng chiến lược kênh Digital Marketing\Quiz\MKT101_S06_Exit_Quiz.xlsx",
+        (6, "Session 06 - Xây dựng chiến lược kênh Digital Marketing/Quiz/MKT101_S06_Exit_Quiz.xlsx",
          make_session_bank(S06_EXPLICIT_10, [], [], S06_ARCH_10, S06_ARCH_11, S06_ARCH_6)),
     ]
 

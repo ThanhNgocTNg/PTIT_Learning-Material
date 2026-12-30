@@ -38,7 +38,7 @@ STRICT_EMOJI_RE = re.compile(
 # Format per question: (question_stem, [correct_answer, wrong_1, wrong_2, wrong_3])
 LESSON_QUIZZES = {
     ("S01", "L01"): (
-        r"Session 01 - Tổng quan về AI tạo sinh\Quiz\AI101_S01_L01_Quiz.xlsx",
+        "Session 01 - Tổng quan về AI tạo sinh/Quiz/AI101_S01_L01_Quiz.xlsx",
         100,
         [
             # Q1 - Thông hiểu
@@ -94,7 +94,7 @@ LESSON_QUIZZES = {
         ],
     ),
     ("S01", "L02"): (
-        r"Session 01 - Tổng quan về AI tạo sinh\Quiz\AI101_S01_L02_Quiz.xlsx",
+        "Session 01 - Tổng quan về AI tạo sinh/Quiz/AI101_S01_L02_Quiz.xlsx",
         101,
         [
             # Q1 - Thông hiểu
@@ -150,7 +150,7 @@ LESSON_QUIZZES = {
         ],
     ),
     ("S01", "L03"): (
-        r"Session 01 - Tổng quan về AI tạo sinh\Quiz\AI101_S01_L03_Quiz.xlsx",
+        "Session 01 - Tổng quan về AI tạo sinh/Quiz/AI101_S01_L03_Quiz.xlsx",
         102,
         [
             # Q1 - Thông hiểu
@@ -206,7 +206,7 @@ LESSON_QUIZZES = {
         ],
     ),
     ("S02", "L01"): (
-        r"Session 02 - Tư duy Prompting cơ bản\Quiz\AI101_S02_L01_Quiz.xlsx",
+        "Session 02 - Tư duy Prompting cơ bản/Quiz/AI101_S02_L01_Quiz.xlsx",
         103,
         [
             # Q1 - Thông hiểu
@@ -262,7 +262,7 @@ LESSON_QUIZZES = {
         ],
     ),
     ("S02", "L02"): (
-        r"Session 02 - Tư duy Prompting cơ bản\Quiz\AI101_S02_L02_Quiz.xlsx",
+        "Session 02 - Tư duy Prompting cơ bản/Quiz/AI101_S02_L02_Quiz.xlsx",
         104,
         [
             # Q1 - Thông hiểu
@@ -318,7 +318,7 @@ LESSON_QUIZZES = {
         ],
     ),
     ("S02", "L03"): (
-        r"Session 02 - Tư duy Prompting cơ bản\Quiz\AI101_S02_L03_Quiz.xlsx",
+        "Session 02 - Tư duy Prompting cơ bản/Quiz/AI101_S02_L03_Quiz.xlsx",
         105,
         [
             # Q1 - Thông hiểu
@@ -374,7 +374,7 @@ LESSON_QUIZZES = {
         ],
     ),
     ("S04", "L01"): (
-        r"Session 04 - Kỹ thuật Prompting nâng cao\Quiz\AI101_S04_L01_Quiz.xlsx",
+        "Session 04 - Kỹ thuật Prompting nâng cao/Quiz/AI101_S04_L01_Quiz.xlsx",
         106,
         [
             # Q1 - Thông hiểu
@@ -430,7 +430,7 @@ LESSON_QUIZZES = {
         ],
     ),
     ("S04", "L02"): (
-        r"Session 04 - Kỹ thuật Prompting nâng cao\Quiz\AI101_S04_L02_Quiz.xlsx",
+        "Session 04 - Kỹ thuật Prompting nâng cao/Quiz/AI101_S04_L02_Quiz.xlsx",
         107,
         [
             # Q1 - Thông hiểu
@@ -486,7 +486,7 @@ LESSON_QUIZZES = {
         ],
     ),
     ("S04", "L03"): (
-        r"Session 04 - Kỹ thuật Prompting nâng cao\Quiz\AI101_S04_L03_Quiz.xlsx",
+        "Session 04 - Kỹ thuật Prompting nâng cao/Quiz/AI101_S04_L03_Quiz.xlsx",
         108,
         [
             # Q1 - Thông hiểu

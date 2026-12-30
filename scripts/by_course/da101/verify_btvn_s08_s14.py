@@ -1,8 +1,13 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import json
 import pathlib
 import re
 
-ROOT = pathlib.Path(r"d:\Tài nguyên học tập")
+ROOT = pathlib.Path(str(REPO_ROOT))
 COURSE_DIR = ROOT / "Học liệu đầu ra" / "QTKD K26" / "DA101 - Data Analyst Foundation"
 SCRIPTS_DIR = ROOT / "scripts" / "by_course" / "da101"
 CT_DATA = json.loads((SCRIPTS_DIR / "da101_control_totals.json").read_text(encoding="utf-8"))

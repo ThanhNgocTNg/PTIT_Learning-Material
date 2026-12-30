@@ -13,12 +13,17 @@ Kiểm toán tự động toàn diện 105 tệp BTVN (Session 01 - Session 07) 
 7. Khối lượng từ báo cáo đúng quy định (M1-M2: 200-400 từ; M3-M5: 350-500 từ).
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import json
 import os
 import re
 import glob
 
-ROOT = r"d:\Tài nguyên học tập"
+ROOT = str(REPO_ROOT)
 COURSE_DIR = os.path.join(
     ROOT, "Học liệu đầu ra", "QTKD K26", "DA101 - Data Analyst Foundation"
 )

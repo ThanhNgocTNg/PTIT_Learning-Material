@@ -28,6 +28,27 @@
 
 **Khi các tài liệu nói khác nhau**, áp dụng theo thứ tự: yêu cầu trực tiếp của người phụ trách → tệp này → `QUY_CHUAN_TU_NGU_HOC_THUAT.md` và `.agents/AGENTS.md` → `SKILL.md` → ví dụ, script và học liệu cũ. Riêng môn kỹ năng (`SKL`, `SSK`) và môn dự án (`PRJ`), quy tắc đặc thù trong skill của loại môn đó thắng quy tắc chung. Không chọn thầm: ghi trong phần bàn giao đã theo tài liệu nào.
 
+### Đường dẫn đã đổi (30/12/2026)
+
+Gặp đường dẫn ở một cột mà không thấy tệp thì tìm ở cột còn lại. Đường dẫn cũ còn xuất hiện trong góp ý, ghi chú, bản sao lưu và bản clone chưa cập nhật. Khi viết mới, chỉ dùng cột "Hiện tại".
+
+| Cũ | Hiện tại |
+| :--- | :--- |
+| `learning_material/output/pms/<Khóa>/<Môn>/` hoặc `output/<Khóa>/<Môn>/` | `Học liệu đầu ra/<Khóa>/<Môn>/` |
+| `learning_material/output/pms/<Môn>/` (không có khóa) | `Học liệu đầu ra/QTKD K25/<Môn>/` hoặc `Học liệu đầu ra/QTKD K26/<Môn>/` |
+| `learning_material/output/html/`, `output/html/` | `Học liệu đầu ra/html/` |
+| `learning_material/output/slides/`, `output/slides/` | `Học liệu đầu ra/slides/` |
+| `PMs/` | `Khung chương trình/` (các thư mục con giữ nguyên tên) |
+| `D:\Tài nguyên học tập\...` | `<thư mục gốc của repo>/...`; trong script là biến `REPO_ROOT` |
+| `SEL101 - Kỹ năng bán hàng/` | `SEL101 - Kỹ năng bán hàng thực chiến/` |
+| Trong một buổi: `Bài đọc/` | `Bai_Doc/` |
+| Trong một buổi: `Thực hành/`, `Bài thực hành/` | `BTTH/` |
+| Trong một buổi: `Quizz lesson/`, hoặc tệp quiz nằm ngay ở thư mục buổi | `Quiz/` |
+
+- Bản sao lưu tạo trước ngày đổi vẫn nằm ở `backups/output_bak/learning_material/output/pms/...`.
+- Tên thư mục có dấu cách và dấu tiếng Việt: luôn đặt đường dẫn trong ngoặc kép khi gõ lệnh.
+- Phần mềm cũ trong `learning_material/` nếu chạy lại vẫn tự tạo `learning_material/output/`; đó không phải kho học liệu.
+
 ## 3. Quy trình và skill dùng cho từng bước
 
 Bước sau chỉ bắt đầu khi bước trước đã được duyệt hoặc người phụ trách yêu cầu làm tiếp.
@@ -66,7 +87,7 @@ Số trong ngoặc là số buổi, mỗi buổi 120 phút. **In đậm** là m�
 
 - `BI301` là môn K25 nhưng thư mục đang nằm trong `QTKD K26/`. Không tự chuyển.
 - Bảng trên thắng số buổi trong `Chương trình Cử nhân Quản trị kinh doanh số K26.xlsx` (tệp này ghi cũ MAN101 13 buổi, SEL101 18 buổi).
-- Khoảng 300 tệp trong repo bị hỏng (toàn byte 0 hoặc lẫn dữ liệu khác), chủ yếu ở BI301, SSK101, SSK102, SSK103, PM của SEL101, SSK101, SSK102, SSK103, và toàn bộ `Khung chương trình/02_Outlines_27_Courses/`. Gặp tệp không mở được thì báo, không đoán nội dung để viết lại.
+- Khoảng 300 tệp trong repo bị hỏng (toàn byte 0 hoặc lẫn dữ liệu khác), chủ yếu ở BI301, SSK101, SSK102, SSK103, PM của SEL101, SSK101, SSK102, SSK103, và toàn bộ `Khung chương trình/02_Outlines_27_Courses/`. Gặp tệp không mở được thì báo, không đoán nội dung để viết lại. Trong đó có 65 tệp `.py`, phần lớn ở `scripts/common_utilities/`; không dựa vào chúng.
 
 **Môn mới chưa có PM chi tiết.** Repo chỉ có thông tin chung của từng môn kỳ II đến kỳ V (số buổi, công cụ, môn tiên quyết) tại `learning_material/obsidian_vault/Học kỳ <số>/<Mã> - <Tên>.md`; chưa có danh sách buổi, bài và CLO. Trước khi viết học liệu cho môn mới:
 1. Hỏi người phụ trách có PM của môn không.

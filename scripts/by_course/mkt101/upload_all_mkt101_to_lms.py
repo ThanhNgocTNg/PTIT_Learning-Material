@@ -20,6 +20,11 @@ Syllabus Ver 2, Course ID: 6aad0997f00919310d3f12a2) lên hệ thống LMS:
 ================================================================================
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import re
 import sys
@@ -38,7 +43,7 @@ MCP_URL = "https://lmsapi.rikkeiedu.com/v1/mcp"
 STAFF_API = "https://lmsapi.rikkeiedu.com/v1/staff"
 TOKEN = os.environ.get("LMS_TOKEN", "")
 
-COURSE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\MKT101 - Digital Marketing"
+COURSE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/MKT101 - Digital Marketing")
 
 ctx = ssl.create_default_context()
 ctx.check_hostname = False
@@ -329,37 +334,37 @@ PRACTICE_SESSION_LESSONS = {
     2: (
         "Lesson 1: Hướng dẫn thực hành Digital Marketing Audit (Similarweb & Meta Ad Library)",
         [
-            r"Session 02 - Phân tích doanh nghiệp và bối cảnh thị trường số\BTTH\SOP_01_Similarweb_Market_Research.md",
+            "Session 02 - Phân tích doanh nghiệp và bối cảnh thị trường số/BTTH/SOP_01_Similarweb_Market_Research.md",
             r"00_Tai_Lieu_Chung\MKT101_Master_Project_Workbook_Guide.md",
         ],
     ),
     4: (
         "Lesson 1: Xây dựng Chân dung Khách hàng (Persona) và Bản đồ CJM 3 chặng",
-        [r"Session 04 - Xây dựng Customer Persona và Customer Journey\BTTH\CJM_Template_TheCoffeeHouse.md"],
+        ["Session 04 - Xây dựng Customer Persona và Customer Journey/BTTH/CJM_Template_TheCoffeeHouse.md"],
     ),
     6: (
         "Lesson 1: Lựa chọn Kênh theo Phễu POEM và Cộng hưởng đa kênh (Channel Synergy)",
-        [r"Session 06 - Xây dựng chiến lược kênh Digital Marketing\BTTH\Handout_Channel_Mix_Attribution.md"],
+        ["Session 06 - Xây dựng chiến lược kênh Digital Marketing/BTTH/Handout_Channel_Mix_Attribution.md"],
     ),
     7: (
         "Lesson 1: Chiến lược Trụ cột Nội dung (Content Pillars) và Lịch biên tập 2 tuần",
-        [r"Session 07 - Xây dựng Content Strategy và Social Media Plan\BTTH\Content_Calendar_ShopeeFood_Template.md"],
+        ["Session 07 - Xây dựng Content Strategy và Social Media Plan/BTTH/Content_Calendar_ShopeeFood_Template.md"],
     ),
     8: (
         "Lesson 1: Quy chế, Khung Slide 10-12 trang và Tiêu chí Bảo vệ Giữa kỳ",
         [
-            r"Session 08 - Thi giữa môn (Đánh giá và bảo vệ chiến lược chặng 1)\BTTH\Template_Midterm_Pitching_Slide_Deck.md",
-            r"Session 08 - Thi giữa môn (Đánh giá và bảo vệ chiến lược chặng 1)\BTTH\Rubric_Midterm_Project_Evaluation.md",
+            "Session 08 - Thi giữa môn (Đánh giá và bảo vệ chiến lược chặng 1)/BTTH/Template_Midterm_Pitching_Slide_Deck.md",
+            "Session 08 - Thi giữa môn (Đánh giá và bảo vệ chiến lược chặng 1)/BTTH/Rubric_Midterm_Project_Evaluation.md",
         ],
     ),
     10: (
         "Lesson 1: Thiết kế Kế hoạch Hành động 4 tuần (Action Plan) và Dự toán Ngân sách",
-        [r"Session 10 - Thiết kế kế hoạch Digital Marketing (Action Plan)\BTTH\Digital_Marketing_Budget_Benchmark_Template.md"],
+        ["Session 10 - Thiết kế kế hoạch Digital Marketing (Action Plan)/BTTH/Digital_Marketing_Budget_Benchmark_Template.md"],
     ),
     12: (
         "Lesson 1: Quy chế rà soát 8 Tab Workbook và Tiêu chí Bảo vệ Đồ án Cuối kỳ",
         [
-            r"Session 12 - Hoàn thiện và Chuẩn bị bảo vệ Digital Marketing Plan\BTTH\Rubric_Final_Project_Defense.md",
+            "Session 12 - Hoàn thiện và Chuẩn bị bảo vệ Digital Marketing Plan/BTTH/Rubric_Final_Project_Defense.md",
             r"00_Tai_Lieu_Chung\MKT101_Digital_Marketing_Glossary.md",
         ],
     ),

@@ -1,7 +1,12 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import json, pathlib, re
 
-base_scripts = pathlib.Path(r'd:\Tài nguyên học tập\scripts\by_course\da101')
-base_course = pathlib.Path(r'd:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation')
+base_scripts = pathlib.Path(str(REPO_ROOT / "scripts/by_course/da101"))
+base_course = pathlib.Path(str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/DA101 - Data Analyst Foundation"))
 
 # 1. Inspect fb1_parsed.json for S08-S14
 fb = json.loads((base_scripts / 'fb1_parsed.json').read_text(encoding='utf-8'))

@@ -5,10 +5,15 @@ Shared writer & validator for DA101 BTVN (Session 01 - Session 07).
 Enforces 100% compliance with ptit_homework_builder & verify_learning_material.py.
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import re
 
-BASE_COURSE_DIR = r"D:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
+BASE_COURSE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/DA101 - Data Analyst Foundation")
 
 LEVEL_LABELS = {
     "M1": "Mức 1: Vận dụng cơ bản (VDCB) - EASY",

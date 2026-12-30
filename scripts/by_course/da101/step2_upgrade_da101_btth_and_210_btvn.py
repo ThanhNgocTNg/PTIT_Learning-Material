@@ -21,6 +21,11 @@ step2_upgrade_da101_btth_and_210_btvn.py
 ================================================================================
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import re
 import sys
@@ -30,17 +35,17 @@ import pandas as pd
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-ROOT = r"d:\Tài nguyên học tập"
+ROOT = str(REPO_ROOT)
 COURSE_DIR = os.path.join(
-    ROOT, r"Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
+    ROOT, "Học liệu đầu ra/QTKD K26/DA101 - Data Analyst Foundation"
 )
 BAK_DIR = os.path.join(
-    ROOT, r"backups\output_bak\learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation"
+    ROOT, "backups/output_bak/learning_material/output/pms/QTKD K26/DA101 - Data Analyst Foundation"
 )
-MANIFEST_PATH = os.path.join(ROOT, r"scripts\by_course\da101\drive_manifest.json")
-STATS_PATH = os.path.join(ROOT, r"scripts\by_course\da101\da101_dataset_stats.json")
+MANIFEST_PATH = os.path.join(ROOT, "scripts/by_course/da101/drive_manifest.json")
+STATS_PATH = os.path.join(ROOT, "scripts/by_course/da101/da101_dataset_stats.json")
 
-sys.path.insert(0, os.path.join(ROOT, r"scripts\by_course\da101"))
+sys.path.insert(0, os.path.join(ROOT, "scripts/by_course/da101"))
 from da101_dataset_specs import SESSION_SPECS
 
 EMOJI_RE = re.compile(

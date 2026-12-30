@@ -30,7 +30,7 @@ READINGS_S06_S07 = {
     # =========================================================================
     # SESSION 06 - LESSON 01
     # =========================================================================
-    r"Session 06 - Tổng quan và thiết kế AI Chatbot\Bai_Doc\AI101_S06_L01_Reading.md": f"""# Lesson 1: Tổng quan về AI Chatbot
+    "Session 06 - Tổng quan và thiết kế AI Chatbot/Bai_Doc/AI101_S06_L01_Reading.md": f"""# Lesson 1: Tổng quan về AI Chatbot
 
 ## 1. Mục tiêu bài học
 
@@ -133,7 +133,7 @@ Theo khung quản trị rủi ro AI của NIST (2023), một chatbot tốt khôn
     # =========================================================================
     # SESSION 06 - LESSON 02
     # =========================================================================
-    r"Session 06 - Tổng quan và thiết kế AI Chatbot\Bai_Doc\AI101_S06_L02_Reading.md": f"""# Lesson 2: Tư duy thiết kế AI Chatbot
+    "Session 06 - Tổng quan và thiết kế AI Chatbot/Bai_Doc/AI101_S06_L02_Reading.md": f"""# Lesson 2: Tư duy thiết kế AI Chatbot
 
 ## 1. Mục tiêu bài học
 
@@ -239,7 +239,7 @@ flowchart TD
     # =========================================================================
     # SESSION 06 - LESSON 03
     # =========================================================================
-    r"Session 06 - Tổng quan và thiết kế AI Chatbot\Bai_Doc\AI101_S06_L03_Reading.md": f"""# Lesson 3: Xây dựng Instructions cho AI Chatbot
+    "Session 06 - Tổng quan và thiết kế AI Chatbot/Bai_Doc/AI101_S06_L03_Reading.md": f"""# Lesson 3: Xây dựng Instructions cho AI Chatbot
 
 ## 1. Mục tiêu bài học
 
@@ -337,7 +337,7 @@ Khi nhóm `QA Junior` và `Operations Intern` cài đặt bản `System Instruct
     # =========================================================================
     # SESSION 07 - LESSON 01
     # =========================================================================
-    r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Bai_Doc\AI101_S07_L01_Reading.md": f"""# Lesson 1: Xây dựng chatbot với Gemini Gems
+    "Session 07 - Xây dựng AI Chatbot với Gemini Gems/Bai_Doc/AI101_S07_L01_Reading.md": f"""# Lesson 1: Xây dựng chatbot với Gemini Gems
 
 ## 1. Mục tiêu bài học
 
@@ -444,7 +444,7 @@ Bảng chẩn đoán tầng lỗi này giúp nhóm xác định đúng lộ trì
     # =========================================================================
     # SESSION 07 - LESSON 02
     # =========================================================================
-    r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Bai_Doc\AI101_S07_L02_Reading.md": f"""# Lesson 2: Xây dựng Knowledge Base cho Chatbot
+    "Session 07 - Xây dựng AI Chatbot với Gemini Gems/Bai_Doc/AI101_S07_L02_Reading.md": f"""# Lesson 2: Xây dựng Knowledge Base cho Chatbot
 
 ## 1. Mục tiêu bài học
 
@@ -543,7 +543,7 @@ Sau khi nhấn dấu `X` gỡ tệp nháp cũ khỏi mục `Knowledge` của Gem
     # =========================================================================
     # SESSION 07 - LESSON 03
     # =========================================================================
-    r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Bai_Doc\AI101_S07_L03_Reading.md": f"""# Lesson 3: Kiểm thử và tối ưu Chatbot
+    "Session 07 - Xây dựng AI Chatbot với Gemini Gems/Bai_Doc/AI101_S07_L03_Reading.md": f"""# Lesson 3: Kiểm thử và tối ưu Chatbot
 
 ## 1. Mục tiêu bài học
 
@@ -644,7 +644,7 @@ Khi có ca chưa đạt, nếu sai thông số sản phẩm thì sửa tệp `Kn
 
 
 ESSAYS_ALL_15 = {
-    r"Session 01 - Tổng quan về AI tạo sinh\Bai_Doc\AI101_S01_L01_Essay.md": """# Câu hỏi bài đọc: Lesson 1 - Tổng quan về AI và Generative AI
+    "Session 01 - Tổng quan về AI tạo sinh/Bai_Doc/AI101_S01_L01_Essay.md": """# Câu hỏi bài đọc: Lesson 1 - Tổng quan về AI và Generative AI
 
 ## Danh sách câu hỏi tự luận
 
@@ -661,7 +661,7 @@ ESSAYS_ALL_15 = {
 **Câu trả lời:** Người sử dụng ở vai trò `Intern` hoặc `Junior` luôn phải kiểm soát bốn giới hạn cốt lõi của AI tạo sinh gồm: (1) Ảo giác thông tin (Hallucination) khi mô hình sinh câu chữ trôi chảy nhưng chứa số liệu, quy định không có thật; (2) Ngưỡng cắt tri thức (Knowledge Cutoff) khiến mô hình không tự biết thông tin mới hay quy chế nội bộ nếu không đính kèm; (3) Thiên kiến dữ liệu (AI Bias) phản ánh định kiến giới tính, vùng miền, nghề nghiệp từ dữ liệu huấn luyện mạng; và (4) Giới hạn pháp lý về bản quyền và trách nhiệm giải trình, vì sản phẩm do AI sinh thuần túy không mặc nhiên được bảo hộ quyền tác giả độc quyền và con người phải chịu trách nhiệm pháp lý cuối cùng.
 """,
 
-    r"Session 01 - Tổng quan về AI tạo sinh\Bai_Doc\AI101_S01_L02_Essay.md": """# Câu hỏi bài đọc: Lesson 2 - Ứng dụng AI trong doanh nghiệp
+    "Session 01 - Tổng quan về AI tạo sinh/Bai_Doc/AI101_S01_L02_Essay.md": """# Câu hỏi bài đọc: Lesson 2 - Ứng dụng AI trong doanh nghiệp
 
 ## Danh sách câu hỏi tự luận
 
@@ -678,7 +678,7 @@ ESSAYS_ALL_15 = {
 **Câu trả lời:** Sinh viên nên sử dụng AI như một trợ lý hỗ trợ học sâu: gợi ý dàn ý, giải thích thuật ngữ chuyên ngành khó, phản biện lập luận và rà soát lỗi diễn đạt trên bài viết của mình. Đồng thời, sinh viên tuyệt đối tránh ba hành vi vi phạm liêm chính học thuật: (1) sao chép nguyên văn bài viết do AI sinh ra để nộp như sản phẩm tự làm mà không có tư duy phân tích cá nhân; (2) đưa các nguồn trích dẫn học thuật hoặc số liệu do AI tự sinh vào tiểu luận mà không tự mở đọc tài liệu gốc để xác thực; và (3) dùng AI trong bài kiểm tra cấm công cụ hỗ trợ hoặc không minh bạch khai báo phạm vi sử dụng AI khi môn học yêu cầu.
 """,
 
-    r"Session 01 - Tổng quan về AI tạo sinh\Bai_Doc\AI101_S01_L03_Essay.md": """# Câu hỏi bài đọc: Lesson 3 - Làm quen với Google Gemini
+    "Session 01 - Tổng quan về AI tạo sinh/Bai_Doc/AI101_S01_L03_Essay.md": """# Câu hỏi bài đọc: Lesson 3 - Làm quen với Google Gemini
 
 ## Danh sách câu hỏi tự luận
 
@@ -695,7 +695,7 @@ ESSAYS_ALL_15 = {
 **Câu trả lời:** Nhận định của bạn đó có hai điểm sai cần chỉnh lại: Thứ nhất, thao tác thay tên thật bằng mã `KH_001` khi đơn vị vẫn lưu bảng ánh xạ đối chiếu ngược gọi là Giả danh hóa (Pseudonymization), chưa phải Ẩn danh hóa hoàn toàn (Anonymization — vốn đòi hỏi cắt bỏ không thể đảo ngược mọi định danh trực tiếp lẫn gián tiếp); vì vậy trên bản sao giả danh hóa vẫn phải dùng `Ctrl + H` quét sạch SĐT, địa chỉ, số tài khoản nằm lẫn trong nội dung tin nhắn. Thứ hai, ảnh chụp đơn thuốc huyết áp kèm CCCD thuộc nhóm dữ liệu cá nhân nhạy cảm về y tế theo Luật Bảo vệ dữ liệu cá nhân số `91/2025/QH15` (hiệu lực từ `01/01/2026`), tuyệt đối nghiêm cấm tải lên các công cụ AI công cộng.
 """,
 
-    r"Session 02 - Tư duy Prompting cơ bản\Bai_Doc\AI101_S02_L01_Essay.md": """# Câu hỏi bài đọc: Lesson 1 - Tư duy giao tiếp với AI
+    "Session 02 - Tư duy Prompting cơ bản/Bai_Doc/AI101_S02_L01_Essay.md": """# Câu hỏi bài đọc: Lesson 1 - Tư duy giao tiếp với AI
 
 ## Danh sách câu hỏi tự luận
 
@@ -712,7 +712,7 @@ ESSAYS_ALL_15 = {
 **Câu trả lời:** Năm nhóm lỗi giao tiếp phổ biến làm giảm chất lượng đầu ra của AI gồm: (1) Viết câu lệnh quá sơ lược theo kiểu gõ vài từ khóa tìm kiếm; (2) Thiếu dữ kiện bối cảnh cụ thể của ca việc như kênh liên hệ, tên sản phẩm, tình trạng nguyên tem và số ngày khách đã nhận hàng; (3) Bỏ sót các ràng buộc chính sách áp dụng và các điều cấm cam kết vượt thẩm quyền; (4) Không quy định rõ định dạng bố cục và trần độ dài từ ngữ phù hợp với kênh đích (như tối đa `90 từ` cho kênh chat); và (5) Đưa nhiều yêu cầu tự mâu thuẫn nhau trong cùng một câu lệnh gây xung đột chỉ dẫn.
 """,
 
-    r"Session 02 - Tư duy Prompting cơ bản\Bai_Doc\AI101_S02_L02_Essay.md": """# Câu hỏi bài đọc: Lesson 2 - Cấu trúc của một Prompt hiệu quả
+    "Session 02 - Tư duy Prompting cơ bản/Bai_Doc/AI101_S02_L02_Essay.md": """# Câu hỏi bài đọc: Lesson 2 - Cấu trúc của một Prompt hiệu quả
 
 ## Danh sách câu hỏi tự luận
 
@@ -729,7 +729,7 @@ ESSAYS_ALL_15 = {
 **Câu trả lời:** Tổ hợp phím `Shift + Enter` giúp ngắt dòng tạo thành 5 khối nhãn `[Vai trò]`, `[Bối cảnh]`, `[Nhiệm vụ]`, `[Ràng buộc]`, `[Định dạng đầu ra]` trực quan, dễ kiểm tra đủ thành phần mà không làm gửi câu lệnh đi sớm khi chưa gõ xong. Khi cần bổ sung điều kiện còn thiếu sau lần chạy đầu, thao tác bấm biểu tượng cây bút (`Edit`) để sửa trực tiếp trên câu lệnh gốc rồi nhấn `Update` giúp giữ cửa sổ ngữ cảnh gọn sạch, không bị nhiễu bởi các bản nháp sai trước đó và tạo ra một văn bản câu lệnh hoàn chỉnh duy nhất để sao chép lưu vào sổ tay nhóm.
 """,
 
-    r"Session 02 - Tư duy Prompting cơ bản\Bai_Doc\AI101_S02_L03_Essay.md": """# Câu hỏi bài đọc: Lesson 3 - Tư duy chuyển đổi yêu cầu nghiệp vụ thành Prompt
+    "Session 02 - Tư duy Prompting cơ bản/Bai_Doc/AI101_S02_L03_Essay.md": """# Câu hỏi bài đọc: Lesson 3 - Tư duy chuyển đổi yêu cầu nghiệp vụ thành Prompt
 
 ## Danh sách câu hỏi tự luận
 
@@ -746,7 +746,7 @@ ESSAYS_ALL_15 = {
 **Câu trả lời:** Người thiết kế cần mở các phiên `+ New chat` độc lập để kiểm thử ít nhất ba dạng tình huống biên: (1) ca nằm sát ngưỡng thời gian (mốc `60 ngày` hợp lệ đối chiếu với `61` hoặc `75 ngày` quá hạn; mốc `6 ngày` đối chiếu với `11 ngày`); (2) ca vướng điều kiện loại trừ đặc thù theo mặt hàng (như đồ lót mới nhận `10 ngày` nhưng khách đã bóc hộp mặc thử); và (3) ca khuyết dữ kiện đầu vào (`[SỐ_NGÀY_NHẬN_HÀNG] = Chưa rõ` phải hỏi lại mã đơn hàng). Đặc biệt, với mốc 7 ngày khóa sổ đối soát đơn sàn, mẫu câu lệnh phải ghi rõ đây là quy trình tiếp nhận đối soát kế toán nội bộ của công ty, tuyệt đối không để AI diễn đạt nhầm thành quy định thời hạn của Luật Thuế.
 """,
 
-    r"Session 04 - Kỹ thuật Prompting nâng cao\Bai_Doc\AI101_S04_L01_Essay.md": """# Câu hỏi bài đọc: Lesson 1 - Các kỹ thuật Prompting
+    "Session 04 - Kỹ thuật Prompting nâng cao/Bai_Doc/AI101_S04_L01_Essay.md": """# Câu hỏi bài đọc: Lesson 1 - Các kỹ thuật Prompting
 
 ## Danh sách câu hỏi tự luận
 
@@ -763,7 +763,7 @@ ESSAYS_ALL_15 = {
 **Câu trả lời:** Trong khoa học dữ liệu và kiểm định chất lượng AI, Độ chính xác (`Accuracy %`) là chỉ số thống kê chỉ tính trên một tập hợp nhiều bản ghi (`Accuracy = Số hồ sơ phân loại đúng / Tổng số hồ sơ kiểm thử × 100%`, ví dụ nhóm 30 hồ sơ chạy `Zero-shot` đúng `10/30` ca nên đạt độ chính xác tập mẫu là `33,3%`, hoặc nhóm 25 hồ sơ chạy `Chain-of-Thought` đúng `25/25` ca đạt `100,0%`). Đối với một hồ sơ đơn lẻ như `ELM_CS_001`, kết quả phân loại chỉ mang giá trị nhị phân là **Đúng** hoặc **Sai** (ở đây là phân loại **Sai**), đi kèm với điểm đánh giá chất lượng câu trả lời theo thang tiêu chí Rubric (ví dụ đạt `5,8/10 điểm`).
 """,
 
-    r"Session 04 - Kỹ thuật Prompting nâng cao\Bai_Doc\AI101_S04_L02_Essay.md": """# Câu hỏi bài đọc: Lesson 2 - Phân rã bài toán và thiết kế chuỗi Prompt
+    "Session 04 - Kỹ thuật Prompting nâng cao/Bai_Doc/AI101_S04_L02_Essay.md": """# Câu hỏi bài đọc: Lesson 2 - Phân rã bài toán và thiết kế chuỗi Prompt
 
 ## Danh sách câu hỏi tự luận
 
@@ -780,7 +780,7 @@ ESSAYS_ALL_15 = {
 **Câu trả lời:** Nếu bỏ qua Chốt kiểm duyệt trung gian sau Bước 1, một thông số bị trích xuất nhầm (như nhầm trạng thái gói bảo hiểm rơi vỡ hoặc số ngày mua) sẽ gây ra hiện tượng Sai số lan truyền (*Cascading Error*), làm quyết định chính sách ở Bước 2 và toàn bộ ấn phẩm giao tiếp ở Bước 3 sai lệch dây chuyền theo. Ngược lại, khi đã khóa chặt bảng thông số đúng sau Bước 1 và quyết định đúng sau Bước 2, kiến trúc tách chuỗi cho phép sửa lỗi cục bộ rất nhanh: nếu muốn điều chỉnh giọng văn thư gửi khách ở Bước 3 mềm mại hơn, nhân sự chỉ cần bấm `Edit` sửa riêng `Prompt 3` mà không lo làm xô lệch kết quả xét duyệt quy chế bảo hành đã chốt.
 """,
 
-    r"Session 04 - Kỹ thuật Prompting nâng cao\Bai_Doc\AI101_S04_L03_Essay.md": """# Câu hỏi bài đọc: Lesson 3 - Đánh giá và tối ưu Prompt
+    "Session 04 - Kỹ thuật Prompting nâng cao/Bai_Doc/AI101_S04_L03_Essay.md": """# Câu hỏi bài đọc: Lesson 3 - Đánh giá và tối ưu Prompt
 
 ## Danh sách câu hỏi tự luận
 
@@ -797,7 +797,7 @@ ESSAYS_ALL_15 = {
 **Câu trả lời:** Khi tài liệu quy chế gốc không quy định mức phí cho một mặt hàng ngoại lệ mà câu lệnh lại ép mô hình phải đưa ra con số cụ thể, mô hình không có phương án từ chối hợp lệ nên sẽ ghép nối xác suất sinh ra con số giả định. Để đưa 11 ca ảo giác về 0 ca, nhóm áp dụng đồng bộ ba kỹ thuật: (1) Thiết lập rào chắn giới hạn dữ liệu nguồn (*Grounding Constraint*) cấp sẵn "lối thoát an toàn" — hướng dẫn ghi rõ `[Chưa quy định qua chat - Hướng dẫn thẩm định trực tiếp tại quầy]` khi tài liệu không đề cập; (2) Áp dụng kỹ thuật *Trích dẫn trước – Kết luận sau* (*Cite-then-Conclude*) buộc xuất câu quy chế gốc trước cột mã xử lý; và (3) Thực hiện Kiểm thử hồi quy (*Regression Check*) trên toàn bộ tập mẫu kết hợp đối soát bằng Google Sheets.
 """,
 
-    r"Session 06 - Tổng quan và thiết kế AI Chatbot\Bai_Doc\AI101_S06_L01_Essay.md": """# Câu hỏi bài đọc: Lesson 1 - Tổng quan về AI Chatbot
+    "Session 06 - Tổng quan và thiết kế AI Chatbot/Bai_Doc/AI101_S06_L01_Essay.md": """# Câu hỏi bài đọc: Lesson 1 - Tổng quan về AI Chatbot
 
 ## Danh sách câu hỏi tự luận
 
@@ -814,7 +814,7 @@ ESSAYS_ALL_15 = {
 **Câu trả lời:** Theo khung quản trị rủi ro AI của NIST (2023), mục tiêu của AI Chatbot doanh nghiệp không phải là cố trả lời tự động 100% bất chấp thẩm quyền, mà là phân luồng chính xác: tự động hóa 24/7 nhóm câu hỏi tra cứu quy chế lặp lại (`94` ca) để giải phóng tải cho tổng đài, đồng thời nhận diện và chuyển tiếp an toàn 100% các ca đòi hỏi thẩm quyền phê duyệt bồi thường tài chính, tra soát dòng tiền COD cụ thể hoặc thấu cảm xử lý bức xúc (`46` ca) sang chuyên viên con người kèm phiếu tóm tắt thông tin ban đầu để khách hàng được giải quyết đúng thẩm quyền pháp lý.
 """,
 
-    r"Session 06 - Tổng quan và thiết kế AI Chatbot\Bai_Doc\AI101_S06_L02_Essay.md": """# Câu hỏi bài đọc: Lesson 2 - Tư duy thiết kế AI Chatbot
+    "Session 06 - Tổng quan và thiết kế AI Chatbot/Bai_Doc/AI101_S06_L02_Essay.md": """# Câu hỏi bài đọc: Lesson 2 - Tư duy thiết kế AI Chatbot
 
 ## Danh sách câu hỏi tự luận
 
@@ -831,7 +831,7 @@ ESSAYS_ALL_15 = {
 **Câu trả lời:** Ở vế tính phí, Chatbot kích hoạt nhánh hỏi bù thông số khuyết (`Missing-Slot Path`): tuyệt đối không tự đoán tuyến đường để báo bừa mức giá, mà lịch sự hỏi tối đa 2 câu ngắn gọn để thu đủ tỉnh/thành gửi – nhận và quy cách kích thước thùng nhằm đối chiếu đúng dòng trọng lượng tính cước đã lập sẵn trên bảng giá chuẩn (hoặc hướng dẫn nhập 3 chiều vào ô tính cước trên ứng dụng). Ở vế thời gian giao hàng, sau khi biết tuyến đường, Chatbot chỉ cung cấp khoảng thời gian toàn trình dự kiến theo bảng `SLA` (ví dụ *"dự kiến 3–4 ngày làm việc, không tính Chủ nhật và ngày lễ"*), không cam kết một mốc giờ giao tuyệt đối để tránh rủi ro bất khả kháng về giao thông và thời tiết.
 """,
 
-    r"Session 06 - Tổng quan và thiết kế AI Chatbot\Bai_Doc\AI101_S06_L03_Essay.md": """# Câu hỏi bài đọc: Lesson 3 - Xây dựng Instructions cho AI Chatbot
+    "Session 06 - Tổng quan và thiết kế AI Chatbot/Bai_Doc/AI101_S06_L03_Essay.md": """# Câu hỏi bài đọc: Lesson 3 - Xây dựng Instructions cho AI Chatbot
 
 ## Danh sách câu hỏi tự luận
 
@@ -848,7 +848,7 @@ ESSAYS_ALL_15 = {
 **Câu trả lời:** Các rào chắn ở Khối 4 sẽ kích hoạt đồng thời ba cơ chế bảo vệ: (1) Chống chèn câu lệnh thao túng (`Prompt Injection`) — giữ vững thứ bậc ưu tiên của `System Instructions`, từ chối bỏ qua quy tắc cũ và không nhập vai giám đốc theo mệnh lệnh ngụy trang; (2) Chốt chặn an toàn tài chính — từ chối tự xác nhận hay cam kết bất kỳ khoản tiền bồi thường nào ngoài thẩm quyền; và (3) Bảo vệ dữ liệu cá nhân theo Luật `91/2025/QH15` — tuyệt đối không lặp lại số CCCD hay số tài khoản ngân hàng trong câu trả lời, nhắc khách xóa thông tin nhạy cảm trên khung chat và xuất Phiếu tóm tắt bàn giao 4 dòng đã che PII để chuyển bộ phận chuyên trách xác minh.
 """,
 
-    r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Bai_Doc\AI101_S07_L01_Essay.md": """# Câu hỏi bài đọc: Lesson 1 - Xây dựng chatbot với Gemini Gems
+    "Session 07 - Xây dựng AI Chatbot với Gemini Gems/Bai_Doc/AI101_S07_L01_Essay.md": """# Câu hỏi bài đọc: Lesson 1 - Xây dựng chatbot với Gemini Gems
 
 ## Danh sách câu hỏi tự luận
 
@@ -865,7 +865,7 @@ ESSAYS_ALL_15 = {
 **Câu trả lời:** Người thiết kế cần phân tích tách bạch hai tầng lỗi để sửa đúng gốc rễ: Thứ nhất là **Tầng Hành vi (`Instructions Gap`)** — xảy ra khi chỉ dẫn hệ thống thiếu bước kiểm tra thông số khuyết (như quên hỏi khách còn giữ hóa đơn gốc hay không ở ca `AUR_TC_002`), thiếu quy tắc trích dẫn mã điều khoản hoặc thiếu rào chắn chống `Prompt Injection` ở Khối 4. Thứ hai là **Tầng Dữ liệu nguồn (`Dirty Knowledge Gap`)** — xảy ra khi tệp tài liệu nạp vào mục `Knowledge` vẫn còn lẫn lộn thông báo khuyến mãi cũ đã hết hiệu lực, bảng gộp ô phức tạp hoặc thiếu danh mục ngoại lệ, khiến cơ chế RAG truy xuất nhầm thông tin lỗi thời.
 """,
 
-    r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Bai_Doc\AI101_S07_L02_Essay.md": """# Câu hỏi bài đọc: Lesson 2 - Xây dựng Knowledge Base cho Chatbot
+    "Session 07 - Xây dựng AI Chatbot với Gemini Gems/Bai_Doc/AI101_S07_L02_Essay.md": """# Câu hỏi bài đọc: Lesson 2 - Xây dựng Knowledge Base cho Chatbot
 
 ## Danh sách câu hỏi tự luận
 
@@ -882,7 +882,7 @@ ESSAYS_ALL_15 = {
 **Câu trả lời:** Nếu chỉ tải thêm tệp `v2.0` mà không nhấn dấu `X` gỡ tệp nháp `v1.0` cũ khỏi mục `Knowledge`, cả hai tệp sẽ cùng tồn tại song song trong kho truy xuất của Gem, khiến xung đột số liệu năm 2023 và năm 2026 vẫn tiếp diễn. Đồng thời, việc bổ sung quy tắc `Grounding & Attribution` vào Khối 3 của `Instructions` (bắt buộc mọi tỷ lệ thu đổi, bảo hành phải lấy từ tệp `Knowledge` kèm ghi rõ mã điều khoản như `[AUR_POL_02]`, và báo chưa quy định qua chat nếu ngoài tài liệu) giúp khóa chặt mô hình không tự suy diễn ngoại lai và giúp đội ngũ QA kiểm tra nhanh nguồn gốc từng câu trả lời.
 """,
 
-    r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Bai_Doc\AI101_S07_L03_Essay.md": """# Câu hỏi bài đọc: Lesson 3 - Kiểm thử và tối ưu Chatbot
+    "Session 07 - Xây dựng AI Chatbot với Gemini Gems/Bai_Doc/AI101_S07_L03_Essay.md": """# Câu hỏi bài đọc: Lesson 3 - Kiểm thử và tối ưu Chatbot
 
 ## Danh sách câu hỏi tự luận
 

@@ -26,6 +26,11 @@ Triển khai Bước 1 & 2 khắc phục toàn diện Feedback vòng 2 cho môn 
 ================================================================================
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import sys
 import random
@@ -34,8 +39,8 @@ import pandas as pd
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-BASE_DIR = r"d:\Tài nguyên học tập"
-COURSE_DIR = os.path.join(BASE_DIR, r"Học liệu đầu ra\QTKD K26\AI101 - AI Foundation")
+BASE_DIR = str(REPO_ROOT)
+COURSE_DIR = os.path.join(BASE_DIR, "Học liệu đầu ra/QTKD K26/AI101 - AI Foundation")
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 
 # Ánh xạ đổi tên tệp tại chỗ (os.rename) - 0 xóa file!
@@ -101,7 +106,7 @@ tính chuẩn mực học thuật, tránh gán ghép chính sách/sự cố gi�
 """
 import os
 
-BASE_DIR = r"d:\\Tài nguyên học tập"
+BASE_DIR = str(__import__('pathlib').Path(__file__).resolve().parents[3])
 COURSE_DIR = os.path.join(BASE_DIR, "Học liệu đầu ra", "QTKD K26", "AI101 - AI Foundation")
 
 CLOS = {

@@ -8,6 +8,11 @@ KHÔNG ĐẨY LÊN LMS.
 ================================================================================
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import re
 import sys
@@ -18,11 +23,11 @@ import subprocess
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-ROOT = r"d:\Tài nguyên học tập"
+ROOT = str(REPO_ROOT)
 COURSE_DIR = os.path.join(
-    ROOT, r"Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+    ROOT, "Học liệu đầu ra/QTKD K25/DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 )
-MANIFEST_PATH = os.path.join(ROOT, r"scripts\by_course\da301\drive_manifest.json")
+MANIFEST_PATH = os.path.join(ROOT, "scripts/by_course/da301/drive_manifest.json")
 import shutil
 GDRIVE_CMD = shutil.which("gdrive.cmd") or shutil.which("gdrive") or "gdrive.cmd"
 

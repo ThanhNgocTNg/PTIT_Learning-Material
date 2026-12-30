@@ -6,13 +6,18 @@ Cân chỉnh tỷ lệ độ dài 4 phương án cho các file Exit Quiz DA101 (
 Tạo bản sao lưu đầy đủ vào backups/output_bak trước khi ghi đè.
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import openpyxl
 import os
 import shutil
 import glob
 import re
 
-WORKSPACE_ROOT = r"d:\Tài nguyên học tập"
+WORKSPACE_ROOT = str(REPO_ROOT)
 COURSE_ROOT = os.path.join(WORKSPACE_ROOT, "Học liệu đầu ra", "QTKD K26", "DA101 - Data Analyst Foundation")
 BACKUP_ROOT = os.path.join(WORKSPACE_ROOT, "backups", "output_bak")
 

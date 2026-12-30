@@ -21,6 +21,11 @@ Google Drive / Google Sheets của môn DA101 - Data Analyst Foundation
 ================================================================================
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import re
 import sys
@@ -33,21 +38,21 @@ import urllib.error
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-ROOT = r"d:\Tài nguyên học tập"
+ROOT = str(REPO_ROOT)
 COURSE_ID = "6aad09bcf00919310d3f136d"
 MCP_URL = "https://lmsapi.rikkeiedu.com/v1/mcp"
 STAFF_API = "https://lmsapi.rikkeiedu.com/v1/staff"
 TOKEN = os.environ.get("LMS_TOKEN", "")
 
 COURSE_DIR = os.path.join(
-    ROOT, r"Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
+    ROOT, "Học liệu đầu ra/QTKD K26/DA101 - Data Analyst Foundation"
 )
 BAK_DIR = os.path.join(
-    ROOT, r"backups\output_bak\learning_material\output\pms\QTKD K26\DA101 - Data Analyst Foundation"
+    ROOT, "backups/output_bak/learning_material/output/pms/QTKD K26/DA101 - Data Analyst Foundation"
 )
-MANIFEST_PATH = os.path.join(ROOT, r"scripts\by_course\da101\drive_manifest.json")
+MANIFEST_PATH = os.path.join(ROOT, "scripts/by_course/da101/drive_manifest.json")
 
-sys.path.insert(0, os.path.join(ROOT, r"scripts\by_course\da101"))
+sys.path.insert(0, os.path.join(ROOT, "scripts/by_course/da101"))
 from da101_dataset_specs import SESSION_SPECS
 
 ctx = ssl.create_default_context()

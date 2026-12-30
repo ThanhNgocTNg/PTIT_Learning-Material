@@ -12,11 +12,16 @@ Generates the 6 readings and 6 essays for S06 and S07, auditing each file in-mem
 - 0 forbidden words, 0 Unicode emojis
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import sys
 import re
 
-SCRIPT_DIR = r"d:\Tài nguyên học tập\scripts\by_course\ai101"
+SCRIPT_DIR = str(REPO_ROOT / "scripts/by_course/ai101")
 sys.path.insert(0, SCRIPT_DIR)
 
 from test_build_s01_s02 import audit_single_reading
@@ -40,7 +45,7 @@ ESSAYS_S06_S07 = {}
 # ==============================================================================
 # S06_L01: Tổng quan về AI Chatbot
 # ==============================================================================
-READINGS_S06_S07[r"Session 06 - Tổng quan và thiết kế AI Chatbot\Bai_Doc\AI101_S06_L01_Reading.md"] = f"""# Lesson 1: Tổng quan về AI Chatbot
+READINGS_S06_S07["Session 06 - Tổng quan và thiết kế AI Chatbot/Bai_Doc/AI101_S06_L01_Reading.md"] = f"""# Lesson 1: Tổng quan về AI Chatbot
 
 ## 1. Mục tiêu bài học
 
@@ -148,7 +153,7 @@ Việc định hình rõ ranh giới chuyên biệt giúp GHTK tự động hóa
 - GHTK Operation Guidelines (2025). *Quy chuẩn dịch vụ bưu chính và giải quyết khiếu nại đối tác*. Lưu hành nội bộ.
 """
 
-ESSAYS_S06_S07[r"Session 06 - Tổng quan và thiết kế AI Chatbot\Bai_Doc\AI101_S06_L01_Essay.md"] = f"""# Câu hỏi tự luận bài đọc: Lesson 1 - Tổng quan về AI Chatbot
+ESSAYS_S06_S07["Session 06 - Tổng quan và thiết kế AI Chatbot/Bai_Doc/AI101_S06_L01_Essay.md"] = f"""# Câu hỏi tự luận bài đọc: Lesson 1 - Tổng quan về AI Chatbot
 
 ## Danh sách câu hỏi tự luận theo tình huống thực tế
 
@@ -195,7 +200,7 @@ print("S06_L01 updated and ready to audit.")
 # ==============================================================================
 # S06_L02: Tư duy thiết kế AI Chatbot
 # ==============================================================================
-READINGS_S06_S07[r"Session 06 - Tổng quan và thiết kế AI Chatbot\Bai_Doc\AI101_S06_L02_Reading.md"] = f"""# Lesson 2: Tư duy thiết kế AI Chatbot
+READINGS_S06_S07["Session 06 - Tổng quan và thiết kế AI Chatbot/Bai_Doc/AI101_S06_L02_Reading.md"] = f"""# Lesson 2: Tư duy thiết kế AI Chatbot
 
 ## 1. Mục tiêu bài học
 
@@ -298,7 +303,7 @@ Bản thiết kế đặc tả này là kim chỉ nam giúp chuyên viên soạn
 - Norman, D. (2013). *The Design of Everyday Things*. Basic Books.
 """
 
-ESSAYS_S06_S07[r"Session 06 - Tổng quan và thiết kế AI Chatbot\Bai_Doc\AI101_S06_L02_Essay.md"] = f"""# Câu hỏi tự luận bài đọc: Lesson 2 - Tư duy thiết kế AI Chatbot
+ESSAYS_S06_S07["Session 06 - Tổng quan và thiết kế AI Chatbot/Bai_Doc/AI101_S06_L02_Essay.md"] = f"""# Câu hỏi tự luận bài đọc: Lesson 2 - Tư duy thiết kế AI Chatbot
 
 ## Danh sách câu hỏi tự luận theo tình huống thực tế
 
@@ -345,7 +350,7 @@ ESSAYS_S06_S07[r"Session 06 - Tổng quan và thiết kế AI Chatbot\Bai_Doc\AI
 # ==============================================================================
 # S06_L03: Xây dựng Instructions cho AI Chatbot
 # ==============================================================================
-READINGS_S06_S07[r"Session 06 - Tổng quan và thiết kế AI Chatbot\Bai_Doc\AI101_S06_L03_Reading.md"] = f"""# Lesson 3: Xây dựng Instructions cho AI Chatbot
+READINGS_S06_S07["Session 06 - Tổng quan và thiết kế AI Chatbot/Bai_Doc/AI101_S06_L03_Reading.md"] = f"""# Lesson 3: Xây dựng Instructions cho AI Chatbot
 
 ## 1. Mục tiêu bài học
 
@@ -444,7 +449,7 @@ Việc nạp bộ Instructions 4 khối này vào đầu phiên làm việc trê
 - GHTK Operations (2025). *Quy trình giải quyết khiếu nại bưu phẩm và quản trị rủi ro đối tác*. Lưu hành nội bộ.
 """
 
-ESSAYS_S06_S07[r"Session 06 - Tổng quan và thiết kế AI Chatbot\Bai_Doc\AI101_S06_L03_Essay.md"] = f"""# Câu hỏi tự luận bài đọc: Lesson 3 - Xây dựng Instructions cho AI Chatbot
+ESSAYS_S06_S07["Session 06 - Tổng quan và thiết kế AI Chatbot/Bai_Doc/AI101_S06_L03_Essay.md"] = f"""# Câu hỏi tự luận bài đọc: Lesson 3 - Xây dựng Instructions cho AI Chatbot
 
 ## Danh sách câu hỏi tự luận theo tình huống thực tế
 
@@ -488,7 +493,7 @@ ESSAYS_S06_S07[r"Session 06 - Tổng quan và thiết kế AI Chatbot\Bai_Doc\AI
 # ==============================================================================
 # S07_L01: Xây dựng chatbot với Gemini Gems
 # ==============================================================================
-READINGS_S06_S07[r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Bai_Doc\AI101_S07_L01_Reading.md"] = f"""# Lesson 1: Xây dựng chatbot với Gemini Gems
+READINGS_S06_S07["Session 07 - Xây dựng AI Chatbot với Gemini Gems/Bai_Doc/AI101_S07_L01_Reading.md"] = f"""# Lesson 1: Xây dựng chatbot với Gemini Gems
 
 ## 1. Mục tiêu bài học
 
@@ -585,7 +590,7 @@ Kết quả trên chứng minh phiên bản nguyên mẫu Gem_v1 chỉ là bư�
 """
 
 # ESSAYS
-ESSAYS_S06_S07[r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Bai_Doc\AI101_S07_L01_Essay.md"] = f"""# Câu hỏi tự luận bài đọc: Lesson 1 - Xây dựng chatbot với Gemini Gems
+ESSAYS_S06_S07["Session 07 - Xây dựng AI Chatbot với Gemini Gems/Bai_Doc/AI101_S07_L01_Essay.md"] = f"""# Câu hỏi tự luận bài đọc: Lesson 1 - Xây dựng chatbot với Gemini Gems
 
 ## Danh sách câu hỏi tự luận theo tình huống thực tế
 
@@ -630,7 +635,7 @@ ESSAYS_S06_S07[r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Bai_Doc\A
 # ==============================================================================
 # S07_L02: Xây dựng Knowledge Base cho Chatbot
 # ==============================================================================
-READINGS_S06_S07[r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Bai_Doc\AI101_S07_L02_Reading.md"] = f"""# Lesson 2: Xây dựng Knowledge Base cho Chatbot
+READINGS_S06_S07["Session 07 - Xây dựng AI Chatbot với Gemini Gems/Bai_Doc/AI101_S07_L02_Reading.md"] = f"""# Lesson 2: Xây dựng Knowledge Base cho Chatbot
 
 ## 1. Mục tiêu bài học
 
@@ -726,7 +731,7 @@ Khi nạp bảng dữ liệu có cấu trúc này vào Gem, tỷ lệ tư vấn 
 - Zhang, A., et al. (2023). *Dive into Deep Learning: Attention and Transformer Mechanisms*. Cambridge University Press.
 """
 
-ESSAYS_S06_S07[r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Bai_Doc\AI101_S07_L02_Essay.md"] = f"""# Câu hỏi tự luận bài đọc: Lesson 2 - Xây dựng Knowledge Base cho Chatbot
+ESSAYS_S06_S07["Session 07 - Xây dựng AI Chatbot với Gemini Gems/Bai_Doc/AI101_S07_L02_Essay.md"] = f"""# Câu hỏi tự luận bài đọc: Lesson 2 - Xây dựng Knowledge Base cho Chatbot
 
 ## Danh sách câu hỏi tự luận theo tình huống thực tế
 
@@ -771,7 +776,7 @@ ESSAYS_S06_S07[r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Bai_Doc\A
 # ==============================================================================
 # S07_L03: Kiểm thử và tối ưu Chatbot
 # ==============================================================================
-READINGS_S06_S07[r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Bai_Doc\AI101_S07_L03_Reading.md"] = f"""# Lesson 3: Kiểm thử và tối ưu Chatbot
+READINGS_S06_S07["Session 07 - Xây dựng AI Chatbot với Gemini Gems/Bai_Doc/AI101_S07_L03_Reading.md"] = f"""# Lesson 3: Kiểm thử và tối ưu Chatbot
 
 ## 1. Mục tiêu bài học
 
@@ -865,7 +870,7 @@ Chiến dịch kiểm thử 130 kịch bản tại PNJ cho thấy sự khác bi�
 - Ribeiro, M. T., et al. (2020). Beyond Accuracy: Behavioral Testing of NLP Models with CheckList. *ACL 2020*.
 """
 
-ESSAYS_S06_S07[r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Bai_Doc\AI101_S07_L03_Essay.md"] = f"""# Câu hỏi tự luận bài đọc: Lesson 3 - Kiểm thử và tối ưu Chatbot
+ESSAYS_S06_S07["Session 07 - Xây dựng AI Chatbot với Gemini Gems/Bai_Doc/AI101_S07_L03_Essay.md"] = f"""# Câu hỏi tự luận bài đọc: Lesson 3 - Kiểm thử và tối ưu Chatbot
 
 ## Danh sách câu hỏi tự luận theo tình huống thực tế
 

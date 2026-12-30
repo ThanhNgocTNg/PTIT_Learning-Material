@@ -1,3 +1,8 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import urllib.request, ssl, sys, os, uuid, json, glob, re, time
 
@@ -14,10 +19,10 @@ headers_base = {
 }
 
 # 1. Load outline
-with open(r"d:\Tài nguyên học tập\sel101_final_lms_outline.json", "r", encoding="utf-8") as f:
+with open(str(REPO_ROOT / "sel101_final_lms_outline.json"), "r", encoding="utf-8") as f:
     outline = json.load(f)
 
-base_dir = r"d:\Tài nguyên học tập\Học liệu đầu ra\SEL101 - Kỹ năng bán hàng"
+base_dir = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/SEL101 - Kỹ năng bán hàng thực chiến")
 
 # 2. Get all existing SEL101 quizzes
 req_search = urllib.request.Request("https://lms-admin.rikkei.edu.vn/api/staff/quizzes?search=SEL101&limit=100", headers=headers_base)
@@ -50,9 +55,9 @@ for session in outline.get("sessions", []):
         l_num = int(l_num_m.group(1)) if l_num_m else (l_idx + 1)
         
         pattern = f"SEL101_S{s_num:02d}_L{l_num:02d}_Quiz.xlsx"
-        found = glob.glob(os.path.join(base_dir, f"Session {s_num:02d}*", pattern))
+        found = glob.glob(os.path.join(base_dir, f"Session {s_num:02d}*", "Quiz", pattern))
         if not found:
-            found = glob.glob(os.path.join(base_dir, "*", pattern))
+            found = glob.glob(os.path.join(base_dir, "*", "Quiz", pattern))
             
         if not found:
             print(f"ERROR: Quiz file not found for S{s_num:02d}_L{l_num:02d}!")
@@ -174,5 +179,5 @@ print(f"SUMMARY: {len([r for r in results if r['status'] == 'SUCCESS'])} / {len(
 print("="*80)
 
 # Save result JSON
-with open(r"d:\Tài nguyên học tập\sel101_quizzes_upload_result.json", "w", encoding="utf-8") as f:
+with open(str(REPO_ROOT / "sel101_quizzes_upload_result.json"), "w", encoding="utf-8") as f:
     json.dump(results, f, indent=2, ensure_ascii=False)

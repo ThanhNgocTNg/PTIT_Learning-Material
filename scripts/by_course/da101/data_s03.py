@@ -6,7 +6,7 @@ Session 03 - Thực hành thu thập và làm sạch dữ liệu cơ bản
 
 from quiz_engine import build_exit_quiz
 
-S03_DIR = r"Session 03 - Thực hành thu thập và làm sạch dữ liệu cơ bản\Quiz"
+S03_DIR = "Session 03 - Thực hành thu thập và làm sạch dữ liệu cơ bản/Quiz"
 
 S03_EXIT = [
     # ================= 18 CÂU VẬN DỤNG (difficulty = 10) =================

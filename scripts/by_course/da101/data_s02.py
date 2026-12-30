@@ -9,7 +9,7 @@ Session 02 - Tổ chức và làm sạch dữ liệu
 
 from quiz_engine import build_lesson_quiz, build_exit_quiz
 
-S02_DIR = r"Session 02 - Tổ chức và làm sạch dữ liệu\Quiz"
+S02_DIR = "Session 02 - Tổ chức và làm sạch dữ liệu/Quiz"
 
 S02_L01 = [
     # Q1 - Thông hiểu

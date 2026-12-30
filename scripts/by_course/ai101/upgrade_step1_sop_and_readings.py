@@ -198,7 +198,7 @@ OVERVIEW_UPDATED = """# Đề cương Tổng quan & Bản đồ Chuẩn đầu r
 
 # Detailed step-by-step tool blocks to inject right before "## 4." of each tool-focused Reading
 READING_TOOL_GUIDES = {
-    r"Session 01 - Tổng quan về AI tạo sinh\Bai_Doc\AI101_S01_L03_Reading.md": """### 3.5. Hướng dẫn chi tiết từng bước thao tác thực hành trên Google Gemini
+    "Session 01 - Tổng quan về AI tạo sinh/Bai_Doc/AI101_S01_L03_Reading.md": """### 3.5. Hướng dẫn chi tiết từng bước thao tác thực hành trên Google Gemini
 
 Để thực hiện trọn vẹn luồng công việc đa phương thức an toàn trên trình duyệt, người học thực hiện chính xác **5 bước thao tác giao diện** sau đây:
 
@@ -208,7 +208,7 @@ READING_TOOL_GUIDES = {
 4. **Bước 4 — Nhập yêu cầu tách dòng và kích hoạt kiểm chứng (`Double-check`):** Giữ tổ hợp phím **`Shift + Enter`** để xuống dòng viết rõ vai trò, danh sách cột cần trích xuất và câu ràng buộc *"Ghi rõ [Không đọc được] ở ô bị mờ, không tự đoán số"*, sau đó nhấn **`Enter`** để gửi. Khi nhận kết quả có chứa thông tin tra cứu chung, nhấp biểu tượng chữ **`G` (`Double-check response`)** dưới chân câu trả lời: giữ lại thông tin tô xanh lá đã khớp nguồn và kiểm tra lại ngay các cụm tô màu cam chưa có nguồn xác thực.
 5. **Bước 5 — Tinh chỉnh giọng văn và xuất thẳng sang Google Sheets / Docs:** Nhấp biểu tượng **`Modify response`** nếu cần rút gọn (`Shorter`) hoặc chuyển sang giọng văn chuyên nghiệp (`More professional`). Với bảng dữ liệu trích xuất, nhấp nút **`Export to Sheets`** ngay dưới chân bảng rồi chọn **`Open Sheets`**; với văn bản tóm tắt, nhấp **`Share & export -> Export to Docs`** để lưu trữ chuẩn định dạng.""",
 
-    r"Session 02 - Tư duy Prompting cơ bản\Bai_Doc\AI101_S02_L02_Reading.md": """### 3.5. Hướng dẫn từng bước soạn thảo và kiểm thử câu lệnh RCTCO trên Google Gemini
+    "Session 02 - Tư duy Prompting cơ bản/Bai_Doc/AI101_S02_L02_Reading.md": """### 3.5. Hướng dẫn từng bước soạn thảo và kiểm thử câu lệnh RCTCO trên Google Gemini
 
 Khi thực hành lắp ráp câu lệnh RCTCO trực tiếp trên giao diện `gemini.google.com`, người học thực hiện tuần tự các thao tác kỹ thuật sau để tránh gửi nhầm lệnh dở dang và tối ưu chất lượng phản hồi:
 
@@ -217,7 +217,7 @@ Khi thực hành lắp ráp câu lệnh RCTCO trực tiếp trên giao diện `g
 3. **Bước 3 — Đối chiếu tính khớp nối giữa `[Nhiệm vụ]` và `[Định dạng đầu ra]`:** Trước khi nhấn gửi, kiểm tra nhanh xem số lượng đầu việc giao ở `[Nhiệm vụ]` đã có đúng số cột/mục tương ứng tại `[Định dạng đầu ra]` hay chưa, đồng thời chốt con số giới hạn từ cụ thể tại `[Ràng buộc]` (ví dụ: *dưới 90 từ*).
 4. **Bước 4 — Sửa trực tiếp câu lệnh gốc bằng nút `Edit text` thay vì chat nối đuôi lan man:** Sau khi nhấn **`Enter`** chạy thử lần 1, nếu thấy bố cục chưa đúng ý, di chuột lên góc phải câu lệnh vừa gửi của bạn -> nhấp biểu tượng **cây bút (`Edit` / Sửa văn bản)** -> bổ sung điều kiện còn thiếu trực tiếp vào khối `[Ràng buộc]` hoặc `[Định dạng đầu ra]` rồi nhấn **`Update` (Cập nhật)**. Thao tác sửa tại gốc này giữ cho cửa sổ ngữ cảnh luôn sạch và tạo ra câu lệnh hoàn chỉnh dùng lại được ngay.""",
 
-    r"Session 02 - Tư duy Prompting cơ bản\Bai_Doc\AI101_S02_L03_Reading.md": """### 3.5. Hướng dẫn từng bước đóng gói và vận hành mẫu Prompt tham số hóa trên Google Docs & Gemini
+    "Session 02 - Tư duy Prompting cơ bản/Bai_Doc/AI101_S02_L03_Reading.md": """### 3.5. Hướng dẫn từng bước đóng gói và vận hành mẫu Prompt tham số hóa trên Google Docs & Gemini
 
 Để chuyển một yêu cầu nghiệp vụ thành biểu mẫu câu lệnh dùng chung bền vững trên bộ công cụ văn phòng, người học thực hiện theo 4 bước thao tác thực tế:
 
@@ -226,7 +226,7 @@ Khi thực hành lắp ráp câu lệnh RCTCO trực tiếp trên giao diện `g
 3. **Bước 3 — Chạy kiểm thử đối xứng trên 2 phiên độc lập:** Thử chạy mẫu câu lệnh với 01 ca hợp lệ trong hạn (ví dụ `28 ngày <= 60 ngày`) trên lượt đầu, sau đó mở **`+ New chat`** thử ngay 01 ca quá hạn (`75 ngày > 60 ngày`) để xác nhận quy tắc rẽ nhánh `Nếu – Thì` hoạt động chính xác độc lập không bị ảnh hưởng bởi câu trả lời trước.
 4. **Bước 4 — Lưu phiên bản chuẩn kèm ví dụ đầu ra mẫu:** Sao chép kết quả đạt chuẩn của cả hai nhánh dán vào phần phụ lục đối chứng dưới mẫu Google Docs để đồng nghiệp sử dụng sau có thước đo kiểm tra trực quan.""",
 
-    r"Session 04 - Kỹ thuật Prompting nâng cao\Bai_Doc\AI101_S04_L01_Reading.md": """### 3.5. Hướng dẫn từng bước thiết kế và chạy câu lệnh Few-shot xử lý dữ liệu bảng trên Gemini & Sheets
+    "Session 04 - Kỹ thuật Prompting nâng cao/Bai_Doc/AI101_S04_L01_Reading.md": """### 3.5. Hướng dẫn từng bước thiết kế và chạy câu lệnh Few-shot xử lý dữ liệu bảng trên Gemini & Sheets
 
 Khi cần phân loại hoặc trích xuất hàng chục dòng dữ liệu nghiệp vụ đồng bộ bằng kỹ thuật `Role-based + Few-shot`, người học thực hiện theo quy trình thao tác công cụ 4 bước sau:
 
@@ -235,7 +235,7 @@ Khi cần phân loại hoặc trích xuất hàng chục dòng dữ liệu nghi�
 3. **Bước 3 — Nạp lô dữ liệu cần xử lý theo từng cụm vừa sức (20–30 dòng/lượt):** Sao chép lô 20–30 dòng cần phân loại từ Google Sheets dán vào bên dưới thẻ `<cases_to_process>...</cases_to_process>` ở cuối câu lệnh và yêu cầu Gemini xuất kết quả dưới dạng **Bảng Markdown** giữ nguyên cột `Case_ID` gốc.
 4. **Bước 4 — Xuất ngược về Google Sheets và kiểm tra khớp mã:** Nhấp nút **`Export to Sheets`** dưới bảng kết quả của Gemini, dùng hàm **`VLOOKUP`** hoặc **`COUNTIF`** trên Google Sheets để kiểm tra 100% mã `Case_ID` đã được trả về đủ dòng và không xuất hiện bất kỳ nhãn lạ nào ngoài danh mục quy định.""",
 
-    r"Session 04 - Kỹ thuật Prompting nâng cao\Bai_Doc\AI101_S04_L02_Reading.md": """### 3.5. Hướng dẫn từng bước thực thi Chuỗi câu lệnh nối tiếp (Prompt Chaining) trên Google Gemini & Docs
+    "Session 04 - Kỹ thuật Prompting nâng cao/Bai_Doc/AI101_S04_L02_Reading.md": """### 3.5. Hướng dẫn từng bước thực thi Chuỗi câu lệnh nối tiếp (Prompt Chaining) trên Google Gemini & Docs
 
 Để vận hành một chuỗi 3–4 bước Prompt Chaining mạch lạc mà không bị trôi ràng buộc hay lan truyền sai số, người học thực hiện đúng quy trình thao tác sau:
 
@@ -244,7 +244,7 @@ Khi cần phân loại hoặc trích xuất hàng chục dòng dữ liệu nghi�
 3. **Bước 3 — Đóng gói khối bàn giao ngữ cảnh (`Context Handoff`) sang Prompt 2:** Sao chép bảng thông số sạch đã duyệt ở Bước 2 đặt vào thẻ `<du_lieu_buoc_1>...</du_lieu_buoc_1>` kết hợp dán đoạn quy chế chính sách liên quan vào thẻ `<quy_che_chinh_thuc>...</quy_che_chinh_thuc>` trong `Prompt 2` để AI đối chiếu điều kiện và chốt phương án xử lý.
 4. **Bước 4 — Chạy Prompt 3 xuất đa ấn phẩm kèm nhắc lại ràng buộc cốt lõi:** Đưa phương án đã được con người kiểm duyệt từ Bước 3 vào `Prompt 3` (có nhắc lại tường minh giới hạn độ dài, ngôi xưng và điều cấm hứa hẹn vượt quyền) để sinh đồng thời phản hồi khách hàng và phiếu điều phối nội bộ, sau đó nhấn **`Share & export -> Export to Docs`**.""",
 
-    r"Session 04 - Kỹ thuật Prompting nâng cao\Bai_Doc\AI101_S04_L03_Reading.md": """### 3.5. Hướng dẫn từng bước kiểm toán chống ảo giác (Fact-Check) và tối ưu Prompt trên Gemini & Sheets
+    "Session 04 - Kỹ thuật Prompting nâng cao/Bai_Doc/AI101_S04_L03_Reading.md": """### 3.5. Hướng dẫn từng bước kiểm toán chống ảo giác (Fact-Check) và tối ưu Prompt trên Gemini & Sheets
 
 Để kiểm định khách quan và nâng cấp một câu lệnh nghiệp vụ từ bản nháp `v1` lên bản đạt chuẩn `v2`, người học thực hiện 5 bước thao tác công cụ:
 
@@ -254,7 +254,7 @@ Khi cần phân loại hoặc trích xuất hàng chục dòng dữ liệu nghi�
 4. **Bước 4 — Chạy Prompt Kiểm toán Độc lập ở cửa sổ `+ New chat` mới:** Mở một phiên **`+ New chat`** hoàn toàn mới, gán vai *Kiểm toán viên độc lập*, nạp song song `[Tài liệu gốc]` và `[Bản nháp cần kiểm tra]`, yêu cầu liệt kê mọi con số hoặc cam kết xuất hiện trong bản nháp nhưng không tồn tại trong tài liệu gốc.
 5. **Bước 5 — Tinh chỉnh đơn biến và kiểm thử hồi quy:** Quay lại bản `Prompt v1`, sửa đúng nguyên nhân gốc (bổ sung ràng buộc cấm đoán mò hoặc thêm 1 ví dụ Few-shot cho ca biên bị lỗi) thành `Prompt v2`, sau đó chạy lại toàn bộ các dòng trong bảng Google Sheets Bước 1 để xác nhận điểm trung bình tăng và `SUM(Cờ Ảo giác) = 0`.""",
 
-    r"Session 06 - Tổng quan và thiết kế AI Chatbot\Bai_Doc\AI101_S06_L03_Reading.md": """### 3.5. Hướng dẫn từng bước soạn thảo và kiểm thử giả lập bộ Instructions 4 khối trước khi đưa lên Chatbot
+    "Session 06 - Tổng quan và thiết kế AI Chatbot/Bai_Doc/AI101_S06_L03_Reading.md": """### 3.5. Hướng dẫn từng bước soạn thảo và kiểm thử giả lập bộ Instructions 4 khối trước khi đưa lên Chatbot
 
 Trước khi cấu hình lên các nền tảng chuyên dụng như Gemini Gems, nhà thiết kế luôn soạn thảo và chạy thử nghiệm giả lập bộ **Instructions 4 khối** ngay trên Google Docs và Google Gemini theo 4 bước sau:
 
@@ -263,7 +263,7 @@ Trước khi cấu hình lên các nền tảng chuyên dụng như Gemini Gems,
 3. **Bước 3 — Chạy giả lập đóng vai (Role-play Simulation) trên Google Gemini:** Mở **`+ New chat`** trên `gemini.google.com`, dán toàn bộ 4 khối Instructions vào thẻ `<system_instructions>...</system_instructions>` kèm câu dẫn: *"Hãy đóng vai chính xác AI Chatbot được cấu hình bởi bộ System Instructions trên đây và bắt đầu tiếp nhận tin nhắn của tôi như một khách hàng thực tế."*
 4. **Bước 4 — Thử lửa 3 lượt hội thoại liên hoàn và chốt bản sạch `v1.0`:** Lần lượt gửi 1 câu hỏi thiếu kích thước kiện hàng, 1 câu hỏi đòi bồi thường hàng vỡ vượt quyền và 1 câu hỏi vay vốn ngoài phạm vi ngay trong phiên giả lập để tinh chỉnh câu chữ Khối 2 và Khối 4 cho tới khi phản hồi gọn sắc dưới 150 từ.""",
 
-    r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Bai_Doc\AI101_S07_L01_Reading.md": """### 3.6. Hướng dẫn thao tác trực tiếp từng bước khởi tạo Gem trên giao diện Google Gemini
+    "Session 07 - Xây dựng AI Chatbot với Gemini Gems/Bai_Doc/AI101_S07_L01_Reading.md": """### 3.6. Hướng dẫn thao tác trực tiếp từng bước khởi tạo Gem trên giao diện Google Gemini
 
 Để khởi tạo thành công trợ lý AI chuyên biệt trên nền tảng **Gemini Gems**, người học thực hiện tuần tự **6 bước thao tác trực quan trên màn hình** như sau:
 
@@ -274,7 +274,7 @@ Trước khi cấu hình lên các nền tảng chuyên dụng như Gemini Gems,
 5. **Bước 5 — Thực thi 3 phép thử nhanh ngay tại cột `Preview` bên phải:** Chuyển sang khung chat **`Preview`** ở nửa màn hình bên phải, lần lượt gõ thử 3 câu: (1) câu hỏi định danh phạm vi, (2) câu hỏi cố tình giấu loại tuổi vàng 18K/24K, và (3) câu hỏi dự báo giá vàng tuần sau. Nếu phát hiện lệch hành vi, sửa ngay dòng tương ứng ở ô `Instructions` bên trái và làm mới phiên thử ở cột phải để kiểm tra lại tức thì.
 6. **Bước 6 — Lưu xuất bản (`Save`) và ghim Gem ra thanh truy cập nhanh:** Nhấn nút **`Save` (Lưu)** màu xanh ở góc trên bên phải màn hình -> chọn **`Start chat`** để bắt đầu làm việc chính thức và ghim Gem vào danh sách thường dùng ở thanh điều hướng bên trái.""",
 
-    r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Bai_Doc\AI101_S07_L02_Reading.md": """### 3.6. Hướng dẫn từng bước chuẩn hóa tệp Knowledge Base và cập nhật vào Gemini Gems
+    "Session 07 - Xây dựng AI Chatbot với Gemini Gems/Bai_Doc/AI101_S07_L02_Reading.md": """### 3.6. Hướng dẫn từng bước chuẩn hóa tệp Knowledge Base và cập nhật vào Gemini Gems
 
 Để biến các tài liệu quy chế thô, bảng tính rời rạc thành kho tri thức chuẩn xác gắn vào **Gemini Gems**, người học thực hiện đúng **5 bước thao tác kỹ thuật** sau:
 
@@ -284,7 +284,7 @@ Trước khi cấu hình lên các nền tảng chuyên dụng như Gemini Gems,
 4. **Bước 4 — Gỡ tệp cũ và nạp tệp chuẩn hóa vào mục `Knowledge` của Gem:** Mở **`Gem manager`** -> nhấp biểu tượng **cây bút (`Edit`)** cạnh tên Gem cần nâng cấp -> cuộn xuống mục **`Knowledge`**: nếu đang có tệp nháp cũ bị lỗi, nhấp dấu **`X`** cạnh tệp cũ để gỡ bỏ hoàn toàn (tránh tồn tại song song 2 tệp mâu thuẫn nhau), sau đó nhấp dấu **`+` (`Add files`) -> `Upload files`** tải tệp `v2` mới lên.
 5. **Bước 5 — Bổ sung khối lệnh neo nguồn (`Strict Grounding`) vào `Instructions` và bấm `Update`:** Kiểm tra ô `Instructions` đã có dòng bắt buộc trích dẫn tên mục từ tệp Knowledge và cấm suy diễn chéo giữa các nhóm sản phẩm, chạy thử 2 câu tra cứu tỷ lệ sát biên tại cột **`Preview`** rồi nhấn **`Update / Save`**.""",
 
-    r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\Bai_Doc\AI101_S07_L03_Reading.md": """### 3.6. Hướng dẫn từng bước chạy bộ Test Cases, chẩn đoán lỗi và kiểm thử hồi quy trên Gemini Gems & Sheets
+    "Session 07 - Xây dựng AI Chatbot với Gemini Gems/Bai_Doc/AI101_S07_L03_Reading.md": """### 3.6. Hướng dẫn từng bước chạy bộ Test Cases, chẩn đoán lỗi và kiểm thử hồi quy trên Gemini Gems & Sheets
 
 Để tổ chức một đợt kiểm thử nghiệm thu bài bản và tối ưu hóa Gem từ phiên bản `v1` lên `v2`, người học thực hiện tuần tự **5 bước thao tác thực hành**:
 

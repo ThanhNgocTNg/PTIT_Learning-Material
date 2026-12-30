@@ -3,7 +3,7 @@ import os
 from pathlib import Path
 import re
 
-VAULT_DIR = Path(r"d:\Tài nguyên học tập\learning_material\obsidian_vault")
+VAULT_DIR = Path(__file__).resolve().parents[2] / "obsidian_vault"
 VAULT_DIR.mkdir(parents=True, exist_ok=True)
 
 # Create 00_K26_MASTER_PROGRAM_SSOT.md

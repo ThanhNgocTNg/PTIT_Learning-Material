@@ -1,7 +1,12 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import sys
 import re
 
-sys.path.insert(0, r"d:\Tài nguyên học tập\scripts\by_course\ai101")
+sys.path.insert(0, str(REPO_ROOT / "scripts/by_course/ai101"))
 from test_build_s01_s02 import audit_single_reading, audit_single_essay
 
 # Let's write S01_L01 condensed text

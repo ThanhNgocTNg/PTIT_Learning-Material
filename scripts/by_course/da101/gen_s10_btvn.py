@@ -1,8 +1,14 @@
 # -*- coding: utf-8 -*-
 """Generate 15 BTVN files for DA101 Session 10 - Trực quan hoá dữ liệu."""
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 
-OUT_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation\Session 10 - Trực quan hoá dữ liệu\BTVN"
+OUT_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/DA101 - Data Analyst Foundation/Session 10 - Trực quan hoá dữ liệu/BTVN")
 SESSION_LABEL = "Session 10 - Trực quan hoá dữ liệu"
 
 LEVEL_META = {

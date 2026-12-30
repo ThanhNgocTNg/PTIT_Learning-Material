@@ -332,12 +332,12 @@ def generate_exit_questions_for_session(s_code: str, ent: str) -> list:
     return questions
 
 EXIT_CONFIGS = [
-    ("S07", "ShopeeFood", r"Session 07 - Xây dựng Content Strategy và Social Media Plan\Quiz\MKT101_S07_Exit_Quiz.xlsx", 207),
-    ("S08", "Đồ án giữa môn (Project Chặng 1)", r"Session 08 - Thi giữa môn (Đánh giá và bảo vệ chiến lược chặng 1)\Quiz\MKT101_S08_Exit_Quiz.xlsx", 208),
-    ("S09", "Thế Giới Di Động", r"Session 09 - Các công cụ Website, Search, SEO và Landing Page trong Digital Marketing\Quiz\MKT101_S09_Exit_Quiz.xlsx", 209),
-    ("S10", "CellphoneS", r"Session 10 - Thiết kế kế hoạch Digital Marketing (Action Plan)\Quiz\MKT101_S10_Exit_Quiz.xlsx", 210),
-    ("S11", "Google Merchandise Store (GA4 Demo)", r"Session 11 - Đo lường hiệu quả và tối ưu Digital Marketing\Quiz\MKT101_S11_Exit_Quiz.xlsx", 211),
-    ("S12", "Final Digital Marketing Plan (Tổng kết môn)", r"Session 12 - Hoàn thiện và Chuẩn bị bảo vệ Digital Marketing Plan\Quiz\MKT101_S12_Exit_Quiz.xlsx", 212),
+    ("S07", "ShopeeFood", "Session 07 - Xây dựng Content Strategy và Social Media Plan/Quiz/MKT101_S07_Exit_Quiz.xlsx", 207),
+    ("S08", "Đồ án giữa môn (Project Chặng 1)", "Session 08 - Thi giữa môn (Đánh giá và bảo vệ chiến lược chặng 1)/Quiz/MKT101_S08_Exit_Quiz.xlsx", 208),
+    ("S09", "Thế Giới Di Động", "Session 09 - Các công cụ Website, Search, SEO và Landing Page trong Digital Marketing/Quiz/MKT101_S09_Exit_Quiz.xlsx", 209),
+    ("S10", "CellphoneS", "Session 10 - Thiết kế kế hoạch Digital Marketing (Action Plan)/Quiz/MKT101_S10_Exit_Quiz.xlsx", 210),
+    ("S11", "Google Merchandise Store (GA4 Demo)", "Session 11 - Đo lường hiệu quả và tối ưu Digital Marketing/Quiz/MKT101_S11_Exit_Quiz.xlsx", 211),
+    ("S12", "Final Digital Marketing Plan (Tổng kết môn)", "Session 12 - Hoàn thiện và Chuẩn bị bảo vệ Digital Marketing Plan/Quiz/MKT101_S12_Exit_Quiz.xlsx", 212),
 ]
 
 def main():

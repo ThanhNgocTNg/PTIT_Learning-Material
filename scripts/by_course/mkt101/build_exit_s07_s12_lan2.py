@@ -913,15 +913,15 @@ S12_ARCH_6 = [
 def main():
 
     banks = [
-        (7, r"Session 07 - Xây dựng Content Strategy và Social Media Plan\Quiz\MKT101_S07_Exit_Quiz.xlsx",
+        (7, "Session 07 - Xây dựng Content Strategy và Social Media Plan/Quiz/MKT101_S07_Exit_Quiz.xlsx",
          make_session_bank(S07_EXPLICIT_10, [], [], S07_ARCH_10, S07_ARCH_11, S07_ARCH_6)),
-        (8, r"Session 08 - Thi giữa môn (Đánh giá và bảo vệ chiến lược chặng 1)\Quiz\MKT101_S08_Exit_Quiz.xlsx",
+        (8, "Session 08 - Thi giữa môn (Đánh giá và bảo vệ chiến lược chặng 1)/Quiz/MKT101_S08_Exit_Quiz.xlsx",
          make_session_bank(S08_EXPLICIT_10, [], [], S08_ARCH_10, S08_ARCH_11, S08_ARCH_6)),
-        (10, r"Session 10 - Thiết kế kế hoạch Digital Marketing (Action Plan)\Quiz\MKT101_S10_Exit_Quiz.xlsx",
+        (10, "Session 10 - Thiết kế kế hoạch Digital Marketing (Action Plan)/Quiz/MKT101_S10_Exit_Quiz.xlsx",
          make_session_bank(S10_EXPLICIT_10, S10_EXPLICIT_11, [], S10_ARCH_10, S10_ARCH_11, S10_ARCH_6)),
-        (11, r"Session 11 - Đo lường hiệu quả và tối ưu Digital Marketing\Quiz\MKT101_S11_Exit_Quiz.xlsx",
+        (11, "Session 11 - Đo lường hiệu quả và tối ưu Digital Marketing/Quiz/MKT101_S11_Exit_Quiz.xlsx",
          make_session_bank(S11_EXPLICIT_10, [], [], S11_ARCH_10, S11_ARCH_11, S11_ARCH_6)),
-        (12, r"Session 12 - Hoàn thiện và Chuẩn bị bảo vệ Digital Marketing Plan\Quiz\MKT101_S12_Exit_Quiz.xlsx",
+        (12, "Session 12 - Hoàn thiện và Chuẩn bị bảo vệ Digital Marketing Plan/Quiz/MKT101_S12_Exit_Quiz.xlsx",
          make_session_bank(S12_EXPLICIT_10, [], [], S12_ARCH_10, S12_ARCH_11, S12_ARCH_6)),
     ]
 

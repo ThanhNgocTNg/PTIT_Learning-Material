@@ -13,6 +13,11 @@ step1_upload_da101_datasets_to_drive.py
 ================================================================================
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import re
 import sys
@@ -22,13 +27,13 @@ import subprocess
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-ROOT = r"d:\Tài nguyên học tập"
+ROOT = str(REPO_ROOT)
 COURSE_DIR = os.path.join(
-    ROOT, r"Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
+    ROOT, "Học liệu đầu ra/QTKD K26/DA101 - Data Analyst Foundation"
 )
 DRIVE_ROOT_ID = "1uxsq2l0MKB2W9tMEDktqI0yifoaMGCS-"
-GDRIVE_CMD = r"C:\Users\Admin\.gemini\antigravity\bin\gdrive.cmd"
-MANIFEST_OUT = os.path.join(ROOT, r"scripts\by_course\da101\drive_manifest.json")
+GDRIVE_CMD = os.environ.get("GDRIVE_CMD") or str(_Path.home() / ".gemini/antigravity/bin/gdrive.cmd")
+MANIFEST_OUT = os.path.join(ROOT, "scripts/by_course/da101/drive_manifest.json")
 
 SHEET_MIME = "application/vnd.google-apps.spreadsheet"
 FOLDER_MIME = "application/vnd.google-apps.folder"

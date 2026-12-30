@@ -1,10 +1,15 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[2]
+
 import os
 import sys
 
 sys.stdout.reconfigure(encoding='utf-8')
 
 # 1. Update AGENTS.md
-agents_path = r'D:\Tài nguyên học tập\.agents\AGENTS.md'
+agents_path = str(REPO_ROOT / ".agents/AGENTS.md")
 with open(agents_path, 'r', encoding='utf-8') as f:
     lines = f.readlines()
 
@@ -50,10 +55,10 @@ if idx_target != -1:
         print('Updated AGENTS.md successfully!')
 
 # 2. Update DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md
-cat_path = r'D:\Tài nguyên học tập\.agents\DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md'
+cat_path = str(REPO_ROOT / ".agents/DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md")
 if os.path.exists(cat_path):
     # backup first
-    dst_cat = r'D:\Tài nguyên học tập\backups\output_bak\.agents\DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md'
+    dst_cat = str(REPO_ROOT / "backups/output_bak/.agents/DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md")
     os.makedirs(os.path.dirname(dst_cat), exist_ok=True)
     import shutil
     shutil.copy2(cat_path, dst_cat)

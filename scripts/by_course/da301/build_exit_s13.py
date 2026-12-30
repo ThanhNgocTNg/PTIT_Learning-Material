@@ -5,13 +5,18 @@ Biên soạn Ngân hàng 45 câu hỏi Exit Quiz cho Session 13 - Thực hành x
 Doanh nghiệp: Tập đoàn Vàng bạc Đá quý DOJI | Seed = 113
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from da301_quiz_helper import save_exit_quiz_14col
 
-COURSE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+COURSE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K25/DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent")
 OUT_PATH = os.path.join(
     COURSE_DIR,
     "Session 13 - Thực hành xây dựng Autonomous Business Intelligence Agent",

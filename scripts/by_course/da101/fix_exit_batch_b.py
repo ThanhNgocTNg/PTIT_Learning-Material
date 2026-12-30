@@ -1,6 +1,11 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os, openpyxl
 
-BASE = r'd:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation'
+BASE = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/DA101 - Data Analyst Foundation")
 
 def update_exit_quiz(rel_path, updates):
     path = os.path.join(BASE, rel_path)
@@ -23,7 +28,7 @@ def update_exit_quiz(rel_path, updates):
 def main():
     # ==================== S05 EXIT QUIZ ====================
     update_exit_quiz(
-        r'Session 05 - Thực hành thu thập và làm sạch dữ liệu\Quiz\DA101_S05_Exit_Quiz.xlsx',
+        "Session 05 - Thực hành thu thập và làm sạch dữ liệu/Quiz/DA101_S05_Exit_Quiz.xlsx",
         {
             4: {
                 'e2': "Đúng. Vì UPPER chuyển toàn bộ ký tự trong chuỗi thành chữ in hoa, kết hợp TRIM giúp mã SKU đồng nhất tuyệt đối khi nhóm dữ liệu và đối chiếu mã.",
@@ -171,7 +176,7 @@ def main():
 
     # ==================== S06 EXIT QUIZ ====================
     update_exit_quiz(
-        r'Session 06 - Các chỉ số phân tích trong kinh doanh\Quiz\DA101_S06_Exit_Quiz.xlsx',
+        "Session 06 - Các chỉ số phân tích trong kinh doanh/Quiz/DA101_S06_Exit_Quiz.xlsx",
         {
             16: {
                 'q': "Để tính giá trị đơn hàng trung bình (AOV) của riêng các đơn hàng thuộc kênh `Online` (cột C) có trạng thái `Hoàn thành` (cột E) với giá trị tiền ở cột D, công thức hàm nào chính xác nhất?",
@@ -249,7 +254,7 @@ def main():
 
     # ==================== S07 EXIT QUIZ ====================
     update_exit_quiz(
-        r'Session 07 - Thực hành tính toán các chỉ số phân tích kinh doanh\Quiz\DA101_S07_Exit_Quiz.xlsx',
+        "Session 07 - Thực hành tính toán các chỉ số phân tích kinh doanh/Quiz/DA101_S07_Exit_Quiz.xlsx",
         {
             # Q14: remove Data Bars -> Color scale in Conditional Formatting
             14: {
@@ -412,7 +417,7 @@ def main():
 
     # ==================== S08 EXIT QUIZ ====================
     update_exit_quiz(
-        r'Session 08 - Kiểm tra giữa môn\Quiz\DA101_S08_Exit_Quiz.xlsx',
+        "Session 08 - Kiểm tra giữa môn/Quiz/DA101_S08_Exit_Quiz.xlsx",
         {
             44: {
                 'q': "Để tối ưu quy trình 5 bước phân tích dữ liệu (Xác định vấn đề → Thu thập → Làm sạch → Phân tích & Tính chỉ số → Trình bày & Đề xuất) cho bài kiểm tra giữa kỳ 90 phút, cách phân bổ tư duy nào tránh lãng phí thời gian nhất?",

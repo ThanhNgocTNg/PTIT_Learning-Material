@@ -4,6 +4,11 @@ append_s07.py
 Adds S07_L01, S07_L02, S07_L03 to generate_readings_s06_s07.py
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 def dfn(term: str, desc: str) -> str:
     return f'<dfn title="{desc}">{term}</dfn>'
 
@@ -449,7 +454,7 @@ ESSAYS_S06_S07[r"Session 07 - Xây dựng AI Chatbot với Gemini Gems\\Bai_Doc\
 """
 '''
 
-with open(r"d:\Tài nguyên học tập\scripts\by_course\ai101\generate_readings_s06_s07.py", "a", encoding="utf-8") as f:
+with open(str(REPO_ROOT / "scripts/by_course/ai101/generate_readings_s06_s07.py"), "a", encoding="utf-8") as f:
     f.write(APPEND_S07)
 
 print("Appended S07_L01, S07_L02, S07_L03 to generate_readings_s06_s07.py successfully!")

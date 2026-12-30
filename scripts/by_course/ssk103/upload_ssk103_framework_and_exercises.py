@@ -4,6 +4,12 @@ Script to create the complete SSK103 course framework (Sessions and Lessons)
 and upload all Practical Labs (BTTH) and Homework Suites (BTVN)
 to course SSK103 (courseId: 6aad0fc1f00919310d3f19cb) on LMS via MCP API.
 """
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import urllib.request
 import json
 import ssl
@@ -16,7 +22,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 TOKEN = os.environ.get("LMS_TOKEN", "")
 URL = 'https://lmsapi.rikkeiedu.com/v1/mcp'
 COURSE_ID = '6aad0fc1f00919310d3f19cb'
-BASE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\SSK103 - Tư duy phân tích"
+BASE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/SSK103 - Tư duy phân tích")
 
 SESSIONS = [
     {
@@ -133,7 +139,7 @@ def upload_session(cfg):
     
     # 3. Add Practical Lab (BTTH)
     session_dir = os.path.join(BASE_DIR, cfg["dir"])
-    lab_path = os.path.join(session_dir, f"SSK103_S{num}_Practical_Lab.md")
+    lab_path = os.path.join(session_dir, "BTTH", f"SSK103_S{num}_Practical_Lab.md")
     if os.path.exists(lab_path):
         with open(lab_path, 'r', encoding='utf-8') as f:
             lab_content = f.read()
@@ -151,7 +157,7 @@ def upload_session(cfg):
     time.sleep(0.6)
     
     # 4. Add Homework (BTVN)
-    hw_path = os.path.join(session_dir, f"SSK103_S{num}_Homework.md")
+    hw_path = os.path.join(session_dir, "BTVN", f"SSK103_S{num}_Homework.md")
     if os.path.exists(hw_path):
         with open(hw_path, 'r', encoding='utf-8') as f:
             hw_content = f.read()

@@ -5,6 +5,12 @@ Produces 18 files (6 Readings + 6 Essays + 6 Lesson Quizzes):
 - Session 06: Giao Hàng Tiết Kiệm (GHTK) - Overview, Design Thinking & Instructions for AI Chatbot
 - Session 07: PNJ - Building AI Chatbot with Gemini Gems, Knowledge Base & Testing/Optimization
 """
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import re
 import sys
@@ -12,7 +18,7 @@ import shutil
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-BASE_DIR = r"d:\Tài nguyên học tập"
+BASE_DIR = str(REPO_ROOT)
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 if SCRIPT_DIR not in sys.path:
     sys.path.insert(0, SCRIPT_DIR)

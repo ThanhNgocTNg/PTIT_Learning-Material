@@ -1,3 +1,8 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import urllib.request, json, ssl
 import openpyxl, re, os, time, sys
@@ -14,7 +19,7 @@ ctx = ssl.create_default_context()
 ctx.check_hostname = False
 ctx.verify_mode = ssl.CERT_NONE
 
-base_dir = r"d:\Tài nguyên học tập\Học liệu đầu ra\SSK103 - Tư duy phân tích"
+base_dir = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/SSK103 - Tư duy phân tích")
 
 exit_files = [
     ("Session 01 - Tổng quan về tư duy phân tích", "SSK103_S01_Exit_Quiz.xlsx", "[SSK103] Session 01 - Exit Quiz"),
@@ -82,7 +87,7 @@ def main():
             })
             continue
             
-        fpath = os.path.join(base_dir, sdir, fname)
+        fpath = os.path.join(base_dir, sdir, "Quiz", fname)
         if not os.path.exists(fpath):
             print(f"❌ Không tìm thấy file: {fpath}")
             continue

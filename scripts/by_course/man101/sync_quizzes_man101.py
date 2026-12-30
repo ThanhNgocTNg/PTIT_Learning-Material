@@ -1,3 +1,8 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import sys
 import json
@@ -7,7 +12,7 @@ import urllib.request
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-BASE_COURSE_DIR = r"D:\Tài nguyên học tập\Học liệu đầu ra\MAN101 - Quản trị học"
+BASE_COURSE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/MAN101 - Quản trị học")
 TOKEN = os.environ.get("LMS_TOKEN", "")
 URL = 'https://lmsapi.rikkeiedu.com/v1/mcp'
 URL_ANALYTICS = 'https://lmsapi.rikkeiedu.com/v1/mcp/analytics'

@@ -1,3 +1,8 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import sys
 import json
@@ -14,7 +19,7 @@ MCP_URL = "https://lmsapi.rikkeiedu.com/v1/mcp"
 STAFF_API = "https://lmsapi.rikkeiedu.com/v1/staff"
 TOKEN = os.environ.get("LMS_TOKEN", "")
 
-BASE_COURSE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
+BASE_COURSE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/DA101 - Data Analyst Foundation")
 
 ctx = ssl.create_default_context()
 ctx.check_hostname = False
@@ -170,10 +175,10 @@ def main():
     print("\n--- BƯỚC 1: Đẩy & gắn 4 Lesson Quizzes còn lại ---")
     existing_quizzes = get_existing_quizzes()
     target_quizzes = [
-        (2, 3, r'Session 02 - Tổ chức và làm sạch dữ liệu\Quiz\DA101_S02_L03_Quiz.xlsx'),
-        (6, 1, r'Session 06 - Các chỉ số phân tích trong kinh doanh\Quiz\DA101_S06_L01_Quiz.xlsx'),
-        (6, 2, r'Session 06 - Các chỉ số phân tích trong kinh doanh\Quiz\DA101_S06_L02_Quiz.xlsx'),
-        (6, 3, r'Session 06 - Các chỉ số phân tích trong kinh doanh\Quiz\DA101_S06_L03_Quiz.xlsx'),
+        (2, 3, "Session 02 - Tổ chức và làm sạch dữ liệu/Quiz/DA101_S02_L03_Quiz.xlsx"),
+        (6, 1, "Session 06 - Các chỉ số phân tích trong kinh doanh/Quiz/DA101_S06_L01_Quiz.xlsx"),
+        (6, 2, "Session 06 - Các chỉ số phân tích trong kinh doanh/Quiz/DA101_S06_L02_Quiz.xlsx"),
+        (6, 3, "Session 06 - Các chỉ số phân tích trong kinh doanh/Quiz/DA101_S06_L03_Quiz.xlsx"),
     ]
 
     for pos, l_idx, rel_path in target_quizzes:

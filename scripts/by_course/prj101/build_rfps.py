@@ -10,6 +10,11 @@ DA101, AI101, SSK101, SSK102, SSK103) — không rò rỉ kiến thức Kỳ II�
 ================================================================================
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import json
 import os
 import sys
@@ -17,7 +22,7 @@ import sys
 sys.stdout.reconfigure(encoding="utf-8")
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-SKILL_SCRIPTS = r"d:\Tài nguyên học tập\.agents\skills\capstone_project_builder\scripts"
+SKILL_SCRIPTS = str(REPO_ROOT / ".agents/skills/capstone_project_builder/scripts")
 for p in (SCRIPT_DIR, SKILL_SCRIPTS):
     if p not in sys.path:
         sys.path.insert(0, p)

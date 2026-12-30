@@ -1,3 +1,8 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[1]
+
 import os, glob, re, sys, json, ssl, time, urllib.request
 
 sys.stdout.reconfigure(encoding='utf-8')
@@ -5,8 +10,8 @@ sys.stdout.reconfigure(encoding='utf-8')
 COURSE_ID = "6aad0965f00919310d3f11b7"
 MCP_URL = "https://lmsapi.rikkeiedu.com/v1/mcp"
 TOKEN = os.environ.get("LMS_TOKEN", "")
-BASE_DIR = r"D:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\SEL101 - Kỹ năng bán hàng thực chiến"
-PAYLOADS_DIR = r"D:\Tài nguyên học tập\scripts\lms_payloads\readings"
+BASE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/SEL101 - Kỹ năng bán hàng thực chiến")
+PAYLOADS_DIR = str(REPO_ROOT / "scripts/lms_payloads/readings")
 
 ctx = ssl.create_default_context()
 ctx.check_hostname = False
@@ -236,7 +241,7 @@ def main():
     print("=" * 80)
 
     # Save summary report to JSON
-    report_path = r"D:\Tài nguyên học tập\scripts\sel101_lms_lesson_questions_sync_report.json"
+    report_path = str(REPO_ROOT / "scripts/sel101_lms_lesson_questions_sync_report.json")
     with open(report_path, 'w', encoding='utf-8') as f:
         json.dump(report_items, f, ensure_ascii=False, indent=2)
     print(f"Báo cáo chi tiết đã lưu tại: {report_path}")

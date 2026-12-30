@@ -9,6 +9,12 @@ Sinh bộ dữ liệu chuẩn hóa, giàu tính thực tế và đủ phức t�
 - Session 15: Masan Group (Capstone Stress Test & Ecosystem Synergy)
 ================================================================================
 """
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import random
 import datetime
@@ -18,7 +24,7 @@ import numpy as np
 random.seed(42)
 np.random.seed(42)
 
-BASE_DIR = r"Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+BASE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K25/DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent")
 
 # ==============================================================================
 # SESSION 12: PNJ - EXECUTIVE KPI & REPORTING INTELLIGENCE

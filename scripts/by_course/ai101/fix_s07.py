@@ -1,4 +1,9 @@
-with open(r"d:\Tài nguyên học tập\scripts\by_course\ai101\generate_readings_s06_s07.py", "r", encoding="utf-8") as f:
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
+with open(str(REPO_ROOT / "scripts/by_course/ai101/generate_readings_s06_s07.py"), "r", encoding="utf-8") as f:
     text = f.read()
 
 # 1. In S07_L02, replace forbidden word 'nhồi nhét'
@@ -72,7 +77,7 @@ text = text.replace(
     f"Hệ thống vận hành theo {{dfn('Vòng lặp tối ưu hóa liên tục (Continuous Optimization Loop)', 'Vòng lặp liên tục gồm kiểm thử, phân tích lỗi, tinh chỉnh chỉ dẫn và cập nhật tri thức để nâng cao độ chính xác.')}}:"
 )
 
-with open(r"d:\Tài nguyên học tập\scripts\by_course\ai101\generate_readings_s06_s07.py", "w", encoding="utf-8") as f:
+with open(str(REPO_ROOT / "scripts/by_course/ai101/generate_readings_s06_s07.py"), "w", encoding="utf-8") as f:
     f.write(text)
 
 print("Applied S07 dfn and word count fixes successfully!")

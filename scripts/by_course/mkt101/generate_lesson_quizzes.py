@@ -26,7 +26,7 @@ from quiz_engine import build_lesson_quiz
 LESSON_QUIZ_BANKS = {
     # SESSION 01
     ("S01", "L01"): (
-        r"Session 01 - Tổng quan về Digital Marketing và tư duy Marketing số\Quiz\MKT101_S01_L01_Quiz.xlsx",
+        "Session 01 - Tổng quan về Digital Marketing và tư duy Marketing số/Quiz/MKT101_S01_L01_Quiz.xlsx",
         101,
         [
             (
@@ -77,7 +77,7 @@ LESSON_QUIZ_BANKS = {
         ],
     ),
     ("S01", "L02"): (
-        r"Session 01 - Tổng quan về Digital Marketing và tư duy Marketing số\Quiz\MKT101_S01_L02_Quiz.xlsx",
+        "Session 01 - Tổng quan về Digital Marketing và tư duy Marketing số/Quiz/MKT101_S01_L02_Quiz.xlsx",
         102,
         [
             (
@@ -129,7 +129,7 @@ LESSON_QUIZ_BANKS = {
     ),
     # SESSION 03
     ("S03", "L01"): (
-        r"Session 03 - Khách hàng mục tiêu và hành vi trong môi trường số\Quiz\MKT101_S03_L01_Quiz.xlsx",
+        "Session 03 - Khách hàng mục tiêu và hành vi trong môi trường số/Quiz/MKT101_S03_L01_Quiz.xlsx",
         103,
         [
             (
@@ -180,7 +180,7 @@ LESSON_QUIZ_BANKS = {
         ],
     ),
     ("S03", "L02"): (
-        r"Session 03 - Khách hàng mục tiêu và hành vi trong môi trường số\Quiz\MKT101_S03_L02_Quiz.xlsx",
+        "Session 03 - Khách hàng mục tiêu và hành vi trong môi trường số/Quiz/MKT101_S03_L02_Quiz.xlsx",
         104,
         [
             (
@@ -232,7 +232,7 @@ LESSON_QUIZ_BANKS = {
     ),
     # SESSION 05
     ("S05", "L01"): (
-        r"Session 05 - Mục tiêu, định hướng và chiến lược Digital Marketing\Quiz\MKT101_S05_L01_Quiz.xlsx",
+        "Session 05 - Mục tiêu, định hướng và chiến lược Digital Marketing/Quiz/MKT101_S05_L01_Quiz.xlsx",
         105,
         [
             (
@@ -283,7 +283,7 @@ LESSON_QUIZ_BANKS = {
         ],
     ),
     ("S05", "L02"): (
-        r"Session 05 - Mục tiêu, định hướng và chiến lược Digital Marketing\Quiz\MKT101_S05_L02_Quiz.xlsx",
+        "Session 05 - Mục tiêu, định hướng và chiến lược Digital Marketing/Quiz/MKT101_S05_L02_Quiz.xlsx",
         106,
         [
             (
@@ -334,7 +334,7 @@ LESSON_QUIZ_BANKS = {
         ],
     ),
     ("S05", "L03"): (
-        r"Session 05 - Mục tiêu, định hướng và chiến lược Digital Marketing\Quiz\MKT101_S05_L03_Quiz.xlsx",
+        "Session 05 - Mục tiêu, định hướng và chiến lược Digital Marketing/Quiz/MKT101_S05_L03_Quiz.xlsx",
         107,
         [
             (
@@ -386,7 +386,7 @@ LESSON_QUIZ_BANKS = {
     ),
     # SESSION 09
     ("S09", "L01"): (
-        r"Session 09 - Các công cụ Website, Search, SEO và Landing Page trong Digital Marketing\Quiz\MKT101_S09_L01_Quiz.xlsx",
+        "Session 09 - Các công cụ Website, Search, SEO và Landing Page trong Digital Marketing/Quiz/MKT101_S09_L01_Quiz.xlsx",
         108,
         [
             (
@@ -437,7 +437,7 @@ LESSON_QUIZ_BANKS = {
         ],
     ),
     ("S09", "L02"): (
-        r"Session 09 - Các công cụ Website, Search, SEO và Landing Page trong Digital Marketing\Quiz\MKT101_S09_L02_Quiz.xlsx",
+        "Session 09 - Các công cụ Website, Search, SEO và Landing Page trong Digital Marketing/Quiz/MKT101_S09_L02_Quiz.xlsx",
         109,
         [
             (
@@ -488,7 +488,7 @@ LESSON_QUIZ_BANKS = {
         ],
     ),
     ("S09", "L03"): (
-        r"Session 09 - Các công cụ Website, Search, SEO và Landing Page trong Digital Marketing\Quiz\MKT101_S09_L03_Quiz.xlsx",
+        "Session 09 - Các công cụ Website, Search, SEO và Landing Page trong Digital Marketing/Quiz/MKT101_S09_L03_Quiz.xlsx",
         110,
         [
             (
@@ -540,7 +540,7 @@ LESSON_QUIZ_BANKS = {
     ),
     # SESSION 11
     ("S11", "L01"): (
-        r"Session 11 - Đo lường hiệu quả và tối ưu Digital Marketing\Quiz\MKT101_S11_L01_Quiz.xlsx",
+        "Session 11 - Đo lường hiệu quả và tối ưu Digital Marketing/Quiz/MKT101_S11_L01_Quiz.xlsx",
         111,
         [
             (
@@ -591,7 +591,7 @@ LESSON_QUIZ_BANKS = {
         ],
     ),
     ("S11", "L02"): (
-        r"Session 11 - Đo lường hiệu quả và tối ưu Digital Marketing\Quiz\MKT101_S11_L02_Quiz.xlsx",
+        "Session 11 - Đo lường hiệu quả và tối ưu Digital Marketing/Quiz/MKT101_S11_L02_Quiz.xlsx",
         112,
         [
             (

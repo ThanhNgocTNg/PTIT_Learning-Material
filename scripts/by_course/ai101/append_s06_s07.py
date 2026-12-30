@@ -4,7 +4,12 @@ append_s06_s07.py
 Adds S06_L02, S06_L03, S07_L01, S07_L02, S07_L03 to generate_readings_s06_s07.py
 """
 
-with open(r"d:\Tài nguyên học tập\scripts\by_course\ai101\generate_readings_s06_s07.py", "r", encoding="utf-8") as f:
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
+with open(str(REPO_ROOT / "scripts/by_course/ai101/generate_readings_s06_s07.py"), "r", encoding="utf-8") as f:
     base_code = f.read()
 
 # Make sure we don't append if S06_L02 already exists
@@ -310,7 +315,7 @@ ESSAYS_S06_S07[r"Session 06 - Tổng quan và thiết kế AI Chatbot\\Bai_Doc\\
 """
 '''
 
-with open(r"d:\Tài nguyên học tập\scripts\by_course\ai101\generate_readings_s06_s07.py", "a", encoding="utf-8") as f:
+with open(str(REPO_ROOT / "scripts/by_course/ai101/generate_readings_s06_s07.py"), "a", encoding="utf-8") as f:
     f.write(APPEND_S06_L02_L03)
 
 print("Appended S06_L02 and S06_L03 to generate_readings_s06_s07.py successfully!")

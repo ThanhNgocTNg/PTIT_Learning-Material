@@ -81,7 +81,7 @@ class CourseVerifier:
             for f in files:
                 rel_f = os.path.relpath(os.path.join(root, f), self.course_path)
                 if f.endswith(('.bak', '.tmp', '.py')):
-                    self.add_error(rel_f, "UNWANTED_BAK_OR_TMP_FILE", f"Phát hiện file .bak/tmp/py trong thư mục học liệu: {rel_f}. File backup bắt buộc phải chuyển sang D:/Tài nguyên học tập/backups/output_bak/")
+                    self.add_error(rel_f, "UNWANTED_BAK_OR_TMP_FILE", f"Phát hiện file .bak/tmp/py trong thư mục học liệu: {rel_f}. File backup bắt buộc phải chuyển sang backups/output_bak/ ở thư mục gốc của repo")
                     
         session_dirs = [d for d in items if os.path.isdir(os.path.join(self.course_path, d)) and d.lower().startswith('session')]
         self.stats['sessions'] = len(session_dirs)

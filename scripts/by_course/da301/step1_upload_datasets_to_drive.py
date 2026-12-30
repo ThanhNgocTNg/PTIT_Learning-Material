@@ -8,6 +8,12 @@ Tạo thêm shortcut tập trung tại thư mục Dataset tổng (11jSg12GMkYySi
 Lưu toàn bộ ID & URL ra drive_manifest.json để bước 2 đính vào 225 file BTVN.
 ================================================================================
 """
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import re
 import sys
@@ -18,11 +24,11 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-BASE_DIR = r"Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+BASE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K25/DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent")
 DRIVE_ROOT_ID = "1PERn2pDLKlYY46qstOKGDLcRgVAHPEe_"
 TOP_DATASET_FOLDER_ID = "11jSg12GMkYySibu9CvxJuFmaf6h6pP4D"
-GDRIVE_CMD = r"C:\Users\Admin\.gemini\antigravity\bin\gdrive.cmd"
-MANIFEST_OUT = r"scripts\by_course\da301\drive_manifest.json"
+GDRIVE_CMD = os.environ.get("GDRIVE_CMD") or str(_Path.home() / ".gemini/antigravity/bin/gdrive.cmd")
+MANIFEST_OUT = str(REPO_ROOT / "scripts/by_course/da301/drive_manifest.json")
 
 SHEET_MIME = "application/vnd.google-apps.spreadsheet"
 FOLDER_MIME = "application/vnd.google-apps.folder"

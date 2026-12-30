@@ -1,6 +1,11 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os, openpyxl
 
-BASE = r'd:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation'
+BASE = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/DA101 - Data Analyst Foundation")
 
 def update_lesson_quiz(rel_path, updates):
     """updates: dict mapping 1-based q_idx -> dict of optional keys: q, a1, a2, a3, a4, isCorrect"""
@@ -28,7 +33,7 @@ def main():
     # - Q5: replace sampling bias with business data source mapping (lập bản đồ nguồn dữ liệu kinh doanh)
     # - Keep all stems <= 200 chars, ratio <= 1.35
     update_lesson_quiz(
-        r'Session 01 - Tổng quan về phân tích dữ liệu\Quiz\DA101_S01_L01_Quiz.xlsx',
+        "Session 01 - Tổng quan về phân tích dữ liệu/Quiz/DA101_S01_L01_Quiz.xlsx",
         {
             1: {
                 'q': "Highlands Coffee ghi nhận giao dịch '14:25, 65000, Phin Sữa Đá' từ POS, tổng hợp doanh thu 14h–17h giảm 22% và phát hiện do thiếu combo văn phòng. Ba lớp giá trị tương ứng là gì?",
@@ -70,7 +75,7 @@ def main():
 
     # 2. S01_L02: sync 5-step process & shorten Q3, Q4, Q5
     update_lesson_quiz(
-        r'Session 01 - Tổng quan về phân tích dữ liệu\Quiz\DA101_S01_L02_Quiz.xlsx',
+        "Session 01 - Tổng quan về phân tích dữ liệu/Quiz/DA101_S01_L02_Quiz.xlsx",
         {
             1: {
                 'q': "Trong quy trình phân tích dữ liệu 5 bước (Xác định vấn đề, Thu thập, Làm sạch, Phân tích, Trình bày & Đề xuất), vai trò cốt lõi của bước đầu tiên là gì?",
@@ -89,7 +94,7 @@ def main():
 
     # 3. S02_L01: shorten Q1 and Q4
     update_lesson_quiz(
-        r'Session 02 - Tổ chức và làm sạch dữ liệu\Quiz\DA101_S02_L01_Quiz.xlsx',
+        "Session 02 - Tổ chức và làm sạch dữ liệu/Quiz/DA101_S02_L01_Quiz.xlsx",
         {
             1: {
                 'q': "Trong bảng đơn hàng chuẩn trên Google Sheets, mỗi dòng là một đơn hàng, mỗi cột là một thuộc tính (Ngày đặt, Kênh bán, Doanh thu). Ba thành phần cấu trúc tương ứng là gì?",
@@ -102,7 +107,7 @@ def main():
 
     # 4. S02_L02: fix Q3 (5 nhóm lỗi -> 4 nhóm lỗi), shorten Q1 and Q5
     update_lesson_quiz(
-        r'Session 02 - Tổ chức và làm sạch dữ liệu\Quiz\DA101_S02_L02_Quiz.xlsx',
+        "Session 02 - Tổ chức và làm sạch dữ liệu/Quiz/DA101_S02_L02_Quiz.xlsx",
         {
             1: {
                 'q': "Khi kiểm tra dữ liệu đơn hàng, các giá trị 'HN', 'Ha Noi', 'Hà Nội' và 'ha noi' cùng xuất hiện ở cột Tỉnh/Thành. Đây là biểu hiện của nhóm lỗi nào?",
@@ -118,7 +123,7 @@ def main():
 
     # 5. S02_L03: replace Q3 (was ### from L02) with Conditional Formatting; shorten Q2 and Q5
     update_lesson_quiz(
-        r'Session 02 - Tổ chức và làm sạch dữ liệu\Quiz\DA101_S02_L03_Quiz.xlsx',
+        "Session 02 - Tổ chức và làm sạch dữ liệu/Quiz/DA101_S02_L03_Quiz.xlsx",
         {
             2: {
                 'q': "Khi đổi 'HN' thành 'Hà Nội' ở cột Thành phố bằng `Find and Replace (Ctrl + H)`, cần tích chọn tùy chọn nào để tránh sửa nhầm từ 'TNHH' hay 'KHN01'?",
@@ -139,7 +144,7 @@ def main():
 
     # 6. S04_L01: fix Q1 distractor =TEXT(A2) -> =TEXT(A2, "dd"); shorten Q1, Q2, Q4, Q5
     update_lesson_quiz(
-        r'Session 04 - Làm sạch dữ liệu nâng cao\Quiz\DA101_S04_L01_Quiz.xlsx',
+        "Session 04 - Làm sạch dữ liệu nâng cao/Quiz/DA101_S04_L01_Quiz.xlsx",
         {
             1: {
                 'q': "Trong Google Sheets, ngày hợp lệ `15/03/2025` được lưu dạng số thứ tự (serial number). Bộ ba hàm nào trích xuất lần lượt ngày, tháng và năm từ ô `A2`?",
@@ -159,7 +164,7 @@ def main():
 
     # 7. S04_L02: shorten Q4
     update_lesson_quiz(
-        r'Session 04 - Làm sạch dữ liệu nâng cao\Quiz\DA101_S04_L02_Quiz.xlsx',
+        "Session 04 - Làm sạch dữ liệu nâng cao/Quiz/DA101_S04_L02_Quiz.xlsx",
         {
             4: {
                 'q': "Viết `=SPLIT(A2, \"-\")` tại ô `B2` để tách `BT-HN-42` ra `B2:D2` nhưng gặp lỗi `#REF! Array result was not expanded because it would overwrite data in C2`. Nguyên nhân là gì?",
@@ -169,7 +174,7 @@ def main():
 
     # 8. S04_L03: shorten Q4 slightly
     update_lesson_quiz(
-        r'Session 04 - Làm sạch dữ liệu nâng cao\Quiz\DA101_S04_L03_Quiz.xlsx',
+        "Session 04 - Làm sạch dữ liệu nâng cao/Quiz/DA101_S04_L03_Quiz.xlsx",
         {
             4: {
                 'q': "Sau khi dùng cột phụ `E` viết `=PROPER(TRIM(A2))` làm sạch cột `A`, sinh viên xóa ngay cột `A` mà chưa `Paste values only`. Chuyện gì xảy ra ở cột `E`?",
@@ -179,7 +184,7 @@ def main():
 
     # 9. S06_L03: Q1 'Shopee' -> "Shopee" in all 4 options; Q5 Structural Analysis -> Composition Analysis
     update_lesson_quiz(
-        r'Session 06 - Các chỉ số phân tích trong kinh doanh\Quiz\DA101_S06_L03_Quiz.xlsx',
+        "Session 06 - Các chỉ số phân tích trong kinh doanh/Quiz/DA101_S06_L03_Quiz.xlsx",
         {
             1: {
                 'a1': 'Sử dụng cú pháp hàm =SUMIFS(C2:C500, "Shopee", E2:E500) với vùng điều kiện đặt trước vùng tính tổng',

@@ -3,6 +3,12 @@
 Script to upload Reading Material and Reading Questions (Câu hỏi bài đọc)
 to all 8 lessons of course SSK103 on LMS via MCP API.
 """
+
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import urllib.request
 import json
 import ssl
@@ -16,7 +22,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 TOKEN = os.environ.get("LMS_TOKEN", "")
 URL = 'https://lmsapi.rikkeiedu.com/v1/mcp'
 COURSE_ID = '6aad0fc1f00919310d3f19cb'
-BASE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\SSK103 - Tư duy phân tích"
+BASE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/SSK103 - Tư duy phân tích")
 
 LESSONS_MAP = [
     {
@@ -176,8 +182,8 @@ def main():
             continue
             
         lid = l_info['id']
-        rpath = os.path.join(BASE_DIR, item['sdir'], item['rfile'])
-        epath = os.path.join(BASE_DIR, item['sdir'], item['efile'])
+        rpath = os.path.join(BASE_DIR, item['sdir'], 'Bai_Doc', item['rfile'])
+        epath = os.path.join(BASE_DIR, item['sdir'], 'Bai_Doc', item['efile'])
         
         if not os.path.exists(rpath):
             print(f"❌ Không tìm thấy file bài đọc: {rpath}")

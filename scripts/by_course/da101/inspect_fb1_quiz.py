@@ -1,6 +1,11 @@
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import json, sys
 
-with open(r'd:\Tài nguyên học tập\scripts\by_course\da101\fb1_parsed.json', 'r', encoding='utf-8') as f:
+with open(str(REPO_ROOT / "scripts/by_course/da101/fb1_parsed.json"), 'r', encoding='utf-8') as f:
     data = json.load(f)
 
 mode = sys.argv[1]

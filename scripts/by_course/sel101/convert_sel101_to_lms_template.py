@@ -8,6 +8,11 @@ File mẫu: d:\Tài nguyên học tập\learning_material\templates\quiz_lesson_
 - 1 dòng / 1 câu hỏi
 """
 
+from pathlib import Path as _Path
+
+# Thư mục gốc của repo, tính từ vị trí script nên chạy được ở mọi máy
+REPO_ROOT = _Path(__file__).resolve().parents[3]
+
 import os
 import sys
 import openpyxl
@@ -18,7 +23,7 @@ if sys.platform == "win32":
 from generate_sel101_quizzes_part1 import quizzes_part1
 from generate_sel101_quizzes_part2 import quizzes_part2
 
-BASE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\SEL101 - Kỹ năng bán hàng"
+BASE_DIR = str(REPO_ROOT / "Học liệu đầu ra/QTKD K26/SEL101 - Kỹ năng bán hàng thực chiến")
 
 HEADERS = [
     'question_content', 'type', 'points',
