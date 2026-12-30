@@ -66,7 +66,7 @@ Số trong ngoặc là số buổi, mỗi buổi 120 phút. **In đậm** là m�
 
 - `BI301` là môn K25 nhưng thư mục đang nằm trong `QTKD K26/`. Không tự chuyển.
 - Bảng trên thắng số buổi trong `Chương trình Cử nhân Quản trị kinh doanh số K26.xlsx` (tệp này ghi cũ MAN101 13 buổi, SEL101 18 buổi).
-- Khoảng 300 tệp trong repo bị hỏng (toàn byte 0 hoặc lẫn dữ liệu khác), chủ yếu ở BI301, SSK101, SSK102, SSK103, PM của SEL101, SSK101, SSK102, SSK103, và toàn bộ `Khung chương trình/02_Outlines_27_Courses/`. Gặp tệp không mở được thì báo, không đoán nội dung để viết lại.
+- Khoảng 300 tệp trong repo bị hỏng (toàn byte 0 hoặc lẫn dữ liệu khác), chủ yếu ở BI301, SSK101, SSK102, SSK103, PM của SEL101, SSK101, SSK102, SSK103, và toàn bộ `Khung chương trình/02_Outlines_27_Courses/`. Gặp tệp không mở được thì báo, không đoán nội dung để viết lại. Script hỏng, script thiếu tệp và phần chưa thử: xem `scripts/TEP_HONG_VA_CHUA_THU.md` trước khi chạy script cũ.
 
 **Môn mới chưa có PM chi tiết.** Repo chỉ có thông tin chung của từng môn kỳ II đến kỳ V (số buổi, công cụ, môn tiên quyết) tại `learning_material/obsidian_vault/Học kỳ <số>/<Mã> - <Tên>.md`; chưa có danh sách buổi, bài và CLO. Trước khi viết học liệu cho môn mới:
 1. Hỏi người phụ trách có PM của môn không.
