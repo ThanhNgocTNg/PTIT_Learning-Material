@@ -1,0 +1,26 @@
+{
+  "sourceTemplate": "assets/rikkei-course-template.pptx",
+  "sourceTemplateSha256": "fb2335c152dc526de3ef4ac02e991cfa941878ec20f066cf5cbe01cd8eb9b1d0",
+  "slideSizePx": [
+    1920,
+    1080
+  ],
+  "slideSizeEmu": [
+    18288000,
+    10287000
+  ],
+  "logoColorSha256": "5c13a9addc645f525c49b4e21976cc1a7e15000b48b465f84cb74aa504596a8a",
+  "logoWhiteSha256": "2d5b6e160d9e1ef02aca96560cfe0dd6654662a5dae8e9da751193d037654108",
+  "palette": {
+    "heading": "#BE2727",
+    "coverLabel": "#C00000",
+    "secondary": "#231651",
+    "body": "#333333",
+    "background": "#FFFFFF"
+  },
+  "fonts": [
+    "Montserrat",
+    "Montserrat Bold",
+    "Arial MT Pro"
+  ]
+}

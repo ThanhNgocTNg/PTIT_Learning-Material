@@ -1,0 +1,5 @@
+.reading-title-parentheses{display:flex!important;align-items:flex-start!important;gap:6px}
+.reading-title-copy{display:block;min-width:0;flex:1;line-height:inherit}
+.reading-title-parentheses>svg,.reading-title-parentheses>i{flex-shrink:0;margin-top:.25em}
+.reading-title-break{display:block}
+[data-aligned-title]{box-sizing:border-box}

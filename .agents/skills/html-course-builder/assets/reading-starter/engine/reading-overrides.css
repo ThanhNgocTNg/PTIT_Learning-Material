@@ -1,0 +1,66 @@
+/*  Course integration with the approved reading shell. */
+body.reading-shell { font-family:var(--f); }
+.reading-shell :is(.session-header,.overview-hero,.curriculum,.session-card,.course-footnote) { font-family:var(--f); }
+#view-overview { max-width:1120px; padding:24px; }
+.lesson-panel :is(.ai-visual,.ai-node,.ai-edge,.ai-caption,.source-visualization,.instruction-guide,.tool-reference,.tool-walkthrough,.gl-source-note) { font-family:var(--f); }
+.lesson-panel .ai-visual :is(h4,p,span,strong),.lesson-panel .source-visualization :is(h4,h5) { font-family:var(--f)!important; }
+.lesson-panel .source-visualization :is(h4,h5) { font-weight:700!important; }
+.lesson-panel .instruction-guide .guide-kicker { font:600 11px/1.6 var(--f); letter-spacing:.06em; }
+.lesson-panel .instruction-guide>figcaption>strong { font:700 16px/1.6 var(--f); color:var(--navy); }
+.lesson-panel .instruction-guide :is(p,li) { font-size:14px; line-height:1.65; text-align:left; }
+.lesson-panel .instruction-guide .guide-steps { margin:16px 18px!important; padding:0; }
+.lesson-panel .instruction-guide .guide-steps>li { display:grid; grid-template-columns:24px minmax(0,1fr); }
+.lesson-panel .prose .instruction-guide .guide-steps>li { display:grid!important; gap:10px; align-items:start; }
+.lesson-panel .prose .instruction-guide .guide-steps>li>p { text-align:left!important; }
+.lesson-panel .instruction-guide .guide-steps>li>b { margin:2px 0 0; font:700 12px/1 var(--f); }
+.lesson-panel .instruction-guide .guide-zoom-hint,.tool-click-number,.tool-walkthrough-header>span { font-family:var(--f); font-weight:600; }
+.lesson-panel .instruction-guide .guide-steps>li::before { display:none; }
+.lesson-panel .tool-reference { margin:24px 0; border:1px solid var(--line); border-radius:14px; padding:16px; background:white; }
+.lesson-panel .tool-reference>summary { font:700 14px/1.6 var(--f); cursor:pointer; color:var(--navy); }
+.lesson-panel .tool-reference :is(p,li) { font:400 14px/1.7 var(--f); text-align:left; }
+.lesson-panel .tool-click-path b,.lesson-panel .guide-click-path b { font:600 12px/1.5 var(--f); }
+.lesson-panel .gl-discovery-label { font-weight:600; }
+.lesson-panel .dv-format { font-weight:700!important; }
+.lesson-panel .ai-node { font-weight:600; }
+.lesson-panel .table-scroll { width:100%; max-width:100%; overflow-x:auto; overscroll-behavior-x:contain; }
+.lesson-panel .reading-data-table { min-width:560px; }
+.lesson-panel .opening-brief { margin-bottom:24px; }
+.lesson-panel .opening-brief ol { margin:12px 0 16px 22px; padding:0; }
+.lesson-panel .opening-brief :is(p,li) { text-align:left; }
+.reading-definition { font:400 14px/1.65 var(--f); max-width:min(360px,calc(100vw - 24px)); z-index:100; }
+.reading-workspace-dialog .reading-definition { position:fixed; }
+.lesson-panel .dv-source-feedback:empty { display:none; }
+.lesson-panel .gl-discovery>.gl-discovery-body>.gl-source-note { font:400 14px/1.7 var(--f); }
+@media(max-width:760px) {
+ #view-overview { padding:16px; }
+ .lesson-panel .instruction-guide>figcaption>strong { font-size:15px; }
+ .lesson-panel .instruction-guide .guide-kicker { font-size:10.5px; }
+ .lesson-panel .tool-reference { padding:12px; }
+ .lesson-panel .instruction-guide .guide-steps { margin:14px 12px!important; }
+}
+
+/* Feedback, reading access and readable activity chrome. */
+.lesson-panel .sec-num{display:none!important}
+.lesson-panel .sec-head{padding-right:0!important}
+.lesson-panel .prose ul:has(>.theory-list-item){list-style:disc outside!important;padding-left:1.6em!important}
+.lesson-panel .prose ol:has(>.theory-list-item){list-style:decimal outside!important;padding-left:1.6em!important}
+.lesson-panel .prose li.theory-list-item{display:list-item!important;padding-left:.2em;margin:8px 0}
+.lesson-panel .prose li.theory-list-item::marker{color:#941a1a;font-weight:700}
+.lesson-panel :is(.dv-format,.dv-instruction,.dv-small,.dv-mini,.dv-actions .dv-quiet,.dv-message,.dv-progress,.dv-card-number,.dv-flash small,.gl-discovery-label,.gl-kicker,.gl-small,.gl-caption,.gl-progress-count,.gl-tools .gl-button,.gl-storage,.ar-recall-format,.act-label,.gl-phases button,.guide-kicker,.guide-zoom-hint,.tool-click-path b,.guide-click-path b){font-size:14px!important;line-height:1.6!important}
+.lesson-panel :is(.dv-button,.dv-rack button,.dv-bin button,.dv-pair-column button,.gl-button){font-size:14px!important}
+.lesson-panel .gl-discovery-label{max-width:none}
+.ar-entry-status:not(:empty){padding:14px 16px;margin:14px 0;background:#ecf8f0;color:#205b3a;border:1px solid #a0cfb0;border-radius:10px;font-size:15px;line-height:1.65}
+.dv-order-feedback{list-style:none!important;padding:0!important;display:grid;gap:10px}
+.dv-order-feedback>li{padding:12px 14px!important;border:1px solid #bfd9c7;border-left:4px solid #2d8052;border-radius:8px;background:#f0faf3}
+.dv-order-feedback>li.is-incorrect{border-color:#e3beae;border-left-color:#b34b2c;background:#fff4ee}
+.dv-order-feedback :is(strong,span){display:block;font-size:15px;line-height:1.65}
+.reading-milestone{position:relative}
+.milestone-label{position:absolute;left:calc(100% + 8px);top:50%;transform:translateY(-50%);width:max-content;max-width:min(310px,75vw);padding:7px 11px;background:#172b4d;color:white;border-radius:7px;font-size:14px;line-height:1.5;box-shadow:0 3px 12px #172b4d22;pointer-events:none;visibility:hidden;opacity:0;z-index:80}
+.reading-milestone:is(:hover,:focus-visible) .milestone-label{visibility:visible;opacity:1}
+@media(max-width:980px){.milestone-label{position:fixed;left:12px;top:auto;bottom:16px;transform:none;max-width:calc(100vw - 24px)}}
+
+@media(min-width:981px){.lesson-panel .milestone-label{position:fixed;transform:none;}}
+
+.lesson-panel .instruction-guide .guide-steps>li>b{font-size:14px}
+
+.reading-shell :is(.overview-hero,.curriculum) :is(h1,h2,h3) { font-family:var(--f)!important; }

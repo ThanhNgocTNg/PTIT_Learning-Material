@@ -1,0 +1,25 @@
+/* One reading font for prose, inline labels, and numbered controls. */
+.lesson-panel .reading-content :is(code,kbd,samp){font-family:var(--f)!important;font-size:.94em;letter-spacing:normal;font-variant-ligatures:none}
+.lesson-panel .reading-content pre code{font-family:Consolas,monospace!important}
+.lesson-panel :is(.dv-step-index,.dv-clue-index,.dv-card-number,.gl-discovery-mark,.case-step,.sec-num,.dv-pair-column b,.opening-brief ol li)::marker,
+.lesson-panel :is(.dv-step-index,.dv-clue-index,.dv-card-number,.gl-discovery-mark,.case-step,.sec-num,.dv-pair-column b),
+.lesson-panel .reading-content ol>li::marker{font-family:var(--f)!important;font-variant-numeric:tabular-nums}
+.lesson-panel .dv-help,.lesson-panel .dv-review{margin:18px 0 0;padding:18px;border:1px solid #cad8e6;border-radius:12px;background:#f6f9fc;color:#24344b;min-width:0}
+.lesson-panel .dv-help h5,.lesson-panel .dv-review h5{font:800 17px/1.6 var(--f);margin:0 0 10px}
+.lesson-panel .dv-engine :is(.dv-help,.dv-review,.dv-hint) :is(p,li){text-align:left!important;text-align-last:left!important;font-size:15px!important;line-height:1.8!important}
+.lesson-panel .dv-help details{margin:12px 0 0}.lesson-panel .dv-help summary{font-weight:750;cursor:pointer}
+.lesson-panel .dv-review :is(ol,ul),.lesson-panel .dv-help :is(ol,ul){margin:12px 0!important;padding-left:24px!important;display:block;list-style:revert}
+.lesson-panel .dv-review li,.lesson-panel .dv-help li{display:list-item;margin:7px 0;padding:0;background:none;border:0}
+.lesson-panel .dv-engine .dv-verdict{margin:0 0 14px!important;padding:12px 14px;border-radius:8px;font-size:15px!important;line-height:1.7!important}
+.dv-correct{background:#e8f5ed;color:#155c38}.dv-incorrect{background:#fff0e8;color:#92370c}.dv-neutral{background:#eaf0f7;color:#294b6a}
+.lesson-panel .dv-review:empty,.lesson-panel .dv-message:empty,.lesson-panel .dv-feedback-host:empty,.lesson-panel .dv-engine>p:empty{display:none!important}
+.lesson-panel .dv-map-roles:has(>[data-index="3"]):not(:has(>[data-index="4"])){grid-template-columns:repeat(2,minmax(0,1fr))}
+.lesson-panel .dv-pair-row{display:flex;align-items:stretch;gap:6px;min-width:0}
+.lesson-panel .dv-pair-row>.dv-button:first-child{flex:1;min-width:0;justify-content:flex-start;text-align:left;color:#334155;background:#fff;border-color:#cbd5e1;font-weight:500;padding:12px}
+.lesson-panel .dv-pair-row>.is-picked{background:#eff6ff!important;border-color:#2563eb!important}
+.lesson-panel .dv-unpair{width:72px;min-width:72px;padding:5px!important;white-space:nowrap;flex:none;background:#fff!important;color:#475569!important;border-color:#cbd5e1!important}
+.lesson-panel .dv-pair-grid>.dv-pair-lines{display:block;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;margin:0!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important;pointer-events:none;z-index:0}
+.lesson-panel .dv-pair-row,.lesson-panel .dv-pair-column>.dv-button{position:relative;z-index:1}
+.lesson-panel .dv-self-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.lesson-panel .dv-self-note{font-size:14px!important}.lesson-panel .dv-button:focus-visible,.lesson-panel .dv-help:focus-visible,.lesson-panel .dv-review:focus-visible{outline:3px solid #6589ba;outline-offset:3px}
+@media(max-width:600px){.lesson-panel .dv-pair-grid{column-gap:22px}.lesson-panel .dv-pair-row{flex-wrap:wrap}.lesson-panel .dv-pair-row>.dv-button:first-child{flex-basis:100%;font-size:14px;padding:10px}.lesson-panel .dv-unpair{width:auto;min-height:32px;font-size:12px}.lesson-panel .dv-review,.lesson-panel .dv-help{padding:14px}}

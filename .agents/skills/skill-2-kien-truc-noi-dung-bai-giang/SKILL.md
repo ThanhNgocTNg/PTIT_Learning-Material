@@ -1,9 +1,12 @@
 ---
 name: skill-2-kien-truc-noi-dung-bai-giang
-description: Bước 2 trong pipeline 3 bước thiết kế Slide bài giảng — Kiến trúc nội dung bài giảng đa lĩnh vực, thiết kế sư phạm dẫn dắt từ trực quan đến logic, xuất ra file bảng phân cảnh slide-by-slide cho Skill 3.
+description: DỰ PHÒNG, chỉ dùng khi người phụ trách yêu cầu slide theo template khác mẫu Rikkei; slide môn học dùng rikkei-course-slides. Bước 2 trong pipeline 3 bước thiết kế Slide bài giảng — Kiến trúc nội dung bài giảng đa lĩnh vực, thiết kế sư phạm dẫn dắt từ trực quan đến logic, xuất ra file bảng phân cảnh slide-by-slide cho Skill 3.
 ---
 
 # SKILL 2: Kiến Trúc Nội Dung Bài Giảng Đa Lĩnh Vực (Sư Phạm)
+
+> **Trạng thái: dự phòng.** Slide môn học của PTIT làm theo [`rikkei-course-slides`](../rikkei-course-slides/SKILL.md). Bộ ba skill này chỉ dùng khi người phụ trách yêu cầu dựng theo một template khác.
+
 
 > **File này chỉ quyết định NỘI DUNG, CẤU TRÚC, CÁCH DẪN DẮT** — không quy
 > định cỡ chữ/màu sắc/bo góc/khoảng cách (thuộc về **Skill 3 — "Thiết Kế

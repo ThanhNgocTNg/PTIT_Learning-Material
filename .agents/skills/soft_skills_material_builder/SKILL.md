@@ -1,6 +1,7 @@
 ---
 name: soft_skills_material_builder
-description: Kỹ năng chuyên biệt sản xuất trọn bộ học liệu cho các môn Kỹ năng mềm (Soft Skills - mã môn SKL, SSK... như SKL104, SSK101, SSK102, SSK103...). Đặc thù cốt lõi: TUYỆT ĐỐI KHÔNG CẦN CASE STUDY DOANH NGHIỆP, tập trung 100% vào phát triển năng lực cá nhân, tâm lý học hành vi, tình huống thực tế và Dự án Cá nhân Tích lũy (Cumulative Personal Project / Portfolio) xuyên suốt môn học theo chuẩn LMS K26 thống nhất.
+description: >-
+  Kỹ năng chuyên biệt sản xuất trọn bộ học liệu cho các môn Kỹ năng mềm (Soft Skills - mã môn SKL, SSK... như SKL104, SSK101, SSK102, SSK103...). Đặc thù cốt lõi: TUYỆT ĐỐI KHÔNG CẦN CASE STUDY DOANH NGHIỆP, tập trung 100% vào phát triển năng lực cá nhân, tâm lý học hành vi, tình huống thực tế và Dự án Cá nhân Tích lũy (Cumulative Personal Project / Portfolio) xuyên suốt môn học theo chuẩn LMS K26 thống nhất.
 ---
 
 # KỸ NĂNG: SOFT SKILLS MATERIAL BUILDER (SẢN XUẤT HỌC LIỆU MÔN KỸ NĂNG MỀM CHUẨN LMS)
@@ -16,7 +17,7 @@ description: Kỹ năng chuyên biệt sản xuất trọn bộ học liệu cho
 ---
 
 ## 🏗️ QUY CHUẨN ĐÓNG GÓI TỪNG LOẠI TÀI NGUYÊN HỌC LIỆU
-- **Cấu trúc thư mục chuẩn mỗi buổi học (`Session [XX] - [Tên Buổi]/`):** `Bai_Doc/` (Reading + Essay), `Quiz/` (Lesson Quiz + Exit Quiz), `BTTH/` (Practical Lab), `BTVN/` (15 bài BTVN). Tài liệu chung toàn môn (nếu có) đặt tại `00_Tai_Lieu_Chung/`.
+- **Cấu trúc thư mục chuẩn mỗi buổi học (`Session [XX] - [Tên Buổi]/`):** `Bai_Doc/` (Reading + Essay), `Quiz/` (Lesson Quiz + Exit Quiz), `BTTH/` (Practical Lab), `BTVN/` (1 bài BTVN). Tài liệu chung toàn môn (nếu có) đặt tại `00_Tai_Lieu_Chung/`.
 
 ### 1. BÀI ĐỌC (`[Mã môn]_S[XX]_L[YY]_Reading.md`)
 - **`# Lesson X: [Tên chính xác 100% trong Khung PM]`** (bỏ tiền tố `Bài Đọc X.Y:`).
@@ -24,8 +25,8 @@ description: Kỹ năng chuyên biệt sản xuất trọn bộ học liệu cho
 - **`## 2. Tình huống dẫn nhập: [Tên tình huống ngắn gọn]`:** *(Quy chuẩn riêng cho môn Kỹ năng mềm — khác với các môn QTKD/Dữ liệu)* BẮT BUỘC mở đầu bằng tiền tố **`Tình huống dẫn nhập: `** theo sau là tên tình huống thực tế cá nhân/công sở ngắn gọn (Ví dụ: `## 2. Tình huống dẫn nhập: Cú sốc phòng thi của Huyền`), kết thúc bằng `**Câu hỏi dẫn nhập:**`.
 - **`## 3. Nội dung chính chi tiết`:** Đề mục cấp 3 (`### 1.1...`) khớp 100% Khung PM, giải nghĩa thuật ngữ và bảng so sánh rõ ràng.
 - **`## 4. Vận dụng kiến thức giải quyết tình huống: [Tên giải pháp ngắn gọn]`:** Bắt đầu bằng tiền tố **`Vận dụng kiến thức giải quyết tình huống: `**, hướng dẫn từng bước áp dụng lý thuyết Phần 3 giải quyết bài toán Phần 2.
-- **`## 5. Lưu ý & Những lỗi thường gặp`:** Hộp Đỏ Cảnh báo rủi ro & Hộp Xanh Định hướng giải pháp (hoặc bảng lỗi – nguyên nhân – giải pháp).
-- **`## 6. Tổng kết`:** Summary Box cô đọng 3 thông điệp then chốt.
+- **`## 5. Tổng kết`:** Summary Box cô đọng 3 thông điệp then chốt. Đặt trước Lưu ý, như chuẩn chung.
+- **`## 6. Lưu ý`:** Hộp Đỏ Cảnh báo rủi ro & Hộp Xanh Định hướng giải pháp (hoặc bảng lỗi – nguyên nhân – giải pháp).
 - **`## 7. Tài liệu tham khảo`:** 3–5 nguồn học thuật chuẩn quốc tế (APA).
 
 ### 2. BÀI THỰC HÀNH TẠI LỚP (`[Mã môn]_S[XX]_Practical_Lab.md`)
@@ -33,21 +34,18 @@ description: Kỹ năng chuyên biệt sản xuất trọn bộ học liệu cho
 - **Khi đẩy LMS (`lms_add_practice`):** Cắt bỏ hoàn toàn mục Rubric và các nhãn thừa (`(4 TASKS BẮT BUỘC)`, `(15 phút - 2.5 Điểm)`).
 - Cuối bài có hộp chỉ dẫn kế thừa sản phẩm sang phần BTVN.
 
-### 3. BÀI TẬP VỀ NHÀ (BTVN LMS — BỘ 15 BÀI PHÂN CẤP BLOOM)
+### 3. BÀI TẬP VỀ NHÀ (1 BÀI MỖI BUỔI)
 > [!IMPORTANT]
-> **TIÊU CHUẨN LMS THỐNG NHẤT (CHUẨN K26 LMS):**
-> Mỗi Session bắt buộc xây dựng **Bộ 15 Bài tập về nhà** = **5 cấp độ Bloom × 3 bài/cấp độ (`BT1`, `BT2`, `BT3`)** phục vụ cơ chế bốc bài tự động trên LMS:
-> - `[Mã môn]_S[XX]_BTVN_M1_BT[1-3].md` ➔ `EASY` (Vận dụng cơ bản, 45 phút)
-> - `[Mã môn]_S[XX]_BTVN_M2_BT[1-3].md` ➔ `MEDIUM` (Phân tích, 45 phút)
-> - `[Mã môn]_S[XX]_BTVN_M3_BT[1-3].md` ➔ `FAIR` (Vận dụng nâng cao, 60 phút)
-> - `[Mã môn]_S[XX]_BTVN_M4_BT[1-3].md` ➔ `GOOD` (Sáng tạo, 60 phút)
-> - `[Mã môn]_S[XX]_BTVN_M5_BT[1-3].md` ➔ `EXCELLENT` (Thiết kế, 60 phút)
+> Môn kỹ năng làm **1 bài tập về nhà mỗi Session**, không làm bộ 15 bài `M1..M5 × BT1..BT3` của môn chuyên ngành. Đây là quyết định tạm thời của người phụ trách (28/12/2026), áp dụng cho cả môn mới như SSK204, SSK205 cho đến khi có thông báo khác.
 
-- Lưu tại `Session [XX] - [Tên Buổi]\BTVN\[Mã môn]_S[XX]_BTVN_M[1-5]_BT[1-3].md`, đủ 7 phần chuẩn `ptit_homework_builder`.
+- Lưu tại `Session [XX] - [Tên Buổi]/BTVN/[Mã môn]_S[XX]_BTVN.md`; mã bài tập trong mục 1 là `[Mã môn]_S[XX]_BTVN`.
+- Bài tập là Phần 2 của BTTH: dùng sản phẩm nháp làm tại lớp làm đầu vào, hoàn thiện cột mốc của Dự án Cá nhân Tích lũy, và sản phẩm nộp là đầu vào của buổi sau.
+- Đủ 7 phần theo `ptit_homework_builder`, thời gian không quá 60 phút, hình thức cá nhân. Mục "Mức độ" ghi `Vận dụng thực tế (Nối tiếp BTTH Part 1)`. Các quy định riêng cho bộ 15 bài trong skill đó không áp dụng.
+- Tham khảo cách nối BTTH với BTVN: `SKL104_S02_BTVN.md`, `SKL105_S02_BTVN.md` (chỉ đọc; không lấy làm mẫu từ ngữ vì viết trước quy chuẩn).
 - **Rubric:** 100% Bullet List phân cấp, **TUYỆT ĐỐI CẤM bảng Markdown Table `|---|`**.
 
 ### 4. CÂU HỎI TỰ LUẬN (`[Mã môn]_S[XX]_L[YY]_Essay.md`)
-- Đúng **3 câu hỏi/file** mức **Nhớ (Bloom 1)**, 100% Pure Markdown, đồng bộ LMS qua `lms_set_lesson_reading` (`type: "TEXT"`, `points: 10.0`).
+- Đúng **3 câu hỏi/file**, gắn với tình huống của bài để kiểm tra mức độ hiểu, không hỏi chép lại định nghĩa; 100% Pure Markdown, đồng bộ LMS qua `lms_set_lesson_reading` (`type: "TEXT"`, `points: 10.0`).
 
 ### 5. HỆ THỐNG TRẮC NGHIỆM CHUẨN LMS (2 LOẠI QUIZ — BỎ QUIZ ĐẦU GIỜ)
 Mỗi môn học trang bị **2 loại Quiz** theo 2 template riêng biệt (**KHÔNG sản xuất Entrance Quiz / Quiz Đầu giờ**):

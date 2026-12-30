@@ -20,7 +20,7 @@ Tài liệu này quy định kiến trúc và tiêu chuẩn bắt buộc khi Age
 
 ## 1.1. Quy định Lưu trữ Tệp Sao lưu (.bak / Backup)
 - **TUYỆT ĐỐI KHÔNG lưu file .bak hoặc file tạm** trực tiếp trong thư mục BTVN/ của learning_material/output/.
-- Mọi tệp sao lưu trước khi chỉnh sửa BẮT BUỘC lưu vào D:\Tài nguyên học tập\backups\output_bak\... theo đúng cấu trúc cây thư mục.
+- Mọi tệp sao lưu trước khi chỉnh sửa BẮT BUỘC lưu vào backups/output_bak/... theo đúng cấu trúc cây thư mục.
 
 ## 2. Tiêu chuẩn Đặt tên Bài tập trên LMS và Tiêu đề File
 - **Tiêu đề bài tập trên hệ thống LMS:**
@@ -108,6 +108,8 @@ Khi đồng bộ bài tập lên LMS qua API (`lms_add_homework`, `lms_update_ho
 ---
 
 ## 6. Ràng buộc Chống Tái Phạm Lỗi Hệ Thống (Anti-Regression Guardrails từ Feedback MKT101)
+> Các quy định về bộ 15 bài dành cho môn chuyên ngành. Môn kỹ năng (`SKL`, `SSK`) làm 1 bài mỗi buổi theo `soft_skills_material_builder`, vẫn đủ 7 phần và Rubric dạng danh sách.
+
 1. **Cấm tuyệt đối nhân bản công nghiệp (Zero Boilerplate Cloning across 15 BTVNs):**
    - Trong cùng 1 Session (15 bài `M1_BT1` .. `M5_BT3`), **CẤM TUYỆT ĐỐI** dùng chung một đoạn văn `## 2. Bối cảnh`, `## 3. Tình huống` hay dùng chung một bảng số liệu cố định `## 4. Dữ liệu` cho cả 15 bài.
    - Mỗi bài phải có kịch bản vi mô, tập dữ liệu riêng và nâng dần mức độ tự chủ: `M1` cho sẵn dữ liệu nền để nhận diện/phân loại; `M2` tính toán/điều chỉnh khi biến số thay đổi; `M3` đối chiếu đa chiều để chẩn đoán nguyên nhân gốc; `M4` đề xuất phương án sáng tạo xử lý xung đột; `M5` thiết kế ma trận ưu tiên / quy trình phối hợp / kế hoạch phân bổ dưới ràng buộc nguồn lực.

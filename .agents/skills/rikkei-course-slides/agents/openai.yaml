@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rikkei Course Slides"
+  short_description: "Slide học phần theo mẫu Rikkei Education"
+  default_prompt: "Dùng $rikkei-course-slides để tạo hoặc chỉnh slide học phần theo đúng mẫu, logo và màu của Rikkei Education."

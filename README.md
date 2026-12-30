@@ -2,12 +2,16 @@
 
 Kho lưu trữ tập trung toàn bộ học liệu đào tạo (khóa **QTKD K25 & K26**), Khung chương trình (`PMs`), bộ kỹ năng AI Agent (`.agents/skills`), quy chuẩn học thuật và các script tự động hóa sản xuất / kiểm định / đồng bộ LMS.
 
-> **LƯU Ý CHO MỌI AI AGENT (Antigravity, Claude Code, Codex, Cursor, Gemini CLI...):**  
-> Trước khi thực hiện **bất kỳ thao tác đọc/sửa/sản xuất học liệu nào**, Agent **BẮT BUỘC** đọc lần lượt 3 tài liệu gốc sau:
-> 1. `GEMINI.md` — Giới hạn phạm vi làm việc, chính sách Zero-Deletion & Backup bắt buộc.
-> 2. `.agents/AGENTS.md` — Tiêu chuẩn sản xuất học liệu LMS thống nhất (K25 & K26) & Điều hướng kỹ năng (Anti-Confusion Skill Routing).
-> 3. `QUY_CHUAN_TU_NGU_HOC_THUAT.md` — Danh mục từ cấm, quy chuẩn văn phong học thuật tiếng Việt.
-> 4. `.agents/DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md` — Danh mục chi tiết toàn bộ kỹ năng chuyên môn.
+> **Agent mới bắt đầu từ [`AGENTS.md`](AGENTS.md)** ở thư mục gốc: bốn điều phải nhớ, cần đọc gì cho từng việc, skill dùng ở mỗi bước, môn nào đã xong, cách tự kiểm. Tệp này mô tả chi tiết thư mục, luồng công việc và cài đặt.
+>
+> | Tài liệu | Dùng để |
+> | :--- | :--- |
+> | [`AGENTS.md`](AGENTS.md) | Điểm vào chung, quy tắc bắt buộc, bảng chọn skill |
+> | [`QUY_CHUAN_TU_NGU_HOC_THUAT.md`](QUY_CHUAN_TU_NGU_HOC_THUAT.md) | Từ cấm và từ thay thế |
+> | [`HUONG_DAN_VAN_PHONG.md`](HUONG_DAN_VAN_PHONG.md) | Cách dùng từ, viết câu, triển khai từng loại học liệu |
+> | [`.agents/AGENTS.md`](.agents/AGENTS.md) | Tiêu chuẩn LMS: số lượng, tên tệp, số cột, thời lượng |
+> | [`.agents/DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md`](.agents/DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md) | 26 skill và trạng thái từng skill |
+> | [`GEMINI.md`](GEMINI.md) | Phạm vi làm việc, chính sách không xóa và sao lưu |
 
 ---
 
@@ -20,7 +24,9 @@ Kho lưu trữ tập trung toàn bộ học liệu đào tạo (khóa **QTKD K25
 | **`.agents/`** | Bộ não điều phối Agent: `AGENTS.md`, `DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md` và toàn bộ thư mục `skills/` (`SKILL.md`). | **Đọc bắt buộc**; chỉ sửa khi User yêu cầu cập nhật quy chuẩn/skill. | Không lưu file tạm hay log trong `.agents/`. |
 | **`PMs/`** | Kho Khung chương trình (Syllabus / Course PM) gốc đầu vào (`01_Course_PMs/`, `02_Outlines_27_Courses/`). | **Chỉ đọc (Read-Only)** làm nguồn sự thật (Source of Truth) về CLO, Session, Lesson. | Không tự ý sửa PM gốc khi chưa có chỉ đạo. |
 | **`learning_material/resources/`** | Các file Template chính thức (`Lesson quiz template.xlsx` 16 cột, `Exit quiz template.xlsx` 14 cột...). | **Chỉ đọc / Clone làm khuôn**. | Không ghi đè file template gốc; luôn clone ra file đích. |
-| **`learning_material/output/pms/`** | **KHO THÀNH PHẨM HỌC LIỆU DUY NHẤT**, chia theo khóa `QTKD K25/` và `QTKD K26/`. | **Đọc & Ghi** (chỉ ghi sau khi backup bản cũ sang `backups/output_bak/`). | **CẤM tuyệt đối** lưu `.py`, `.ps1`, `.tmp`, `.bak`, `_Archive` bên trong. |
+| **`learning_material/output/pms/`** | **Kho học liệu gốc** (bài đọc `.md`, tự luận, quiz, BTTH, BTVN, dataset), chia theo khóa `QTKD K25/` và `QTKD K26/`. Môn đã có thư mục ở đây là đã xong, giữ nguyên. | **Đọc & Ghi** (chỉ ghi sau khi backup bản cũ sang `backups/output_bak/`). | **CẤM tuyệt đối** lưu `.py`, `.ps1`, `.tmp`, `.bak`, `_Archive` bên trong. |
+| **`learning_material/output/html/`** | Bài đọc HTML tương tác của môn mới, dựng từ bài đọc `.md` (tạo khi có môn đầu tiên). | **Đọc & Ghi** bằng skill `html-course-builder`. | Không sửa tay tệp HTML đã dựng. Bộ HTML của môn cũ nằm ở repo `PTIT_Readings`. |
+| **`learning_material/output/slides/`** | Slide `.pptx` theo buổi của môn mới (tạo khi có môn đầu tiên). | **Đọc & Ghi** bằng skill `rikkei-course-slides`. | Slide môn cũ nằm ở repo `PTIT_Slides`. |
 | **`Feedback/`** | Toàn bộ file phản hồi giảng viên, báo cáo đánh giá học liệu (`.xlsx`, `.md`, `.json`) qua các vòng. | **Đọc** làm đầu vào cho Luồng xử lý Feedback; ghi báo cáo tổng hợp khi cần. | Giữ nguyên file feedback gốc của giảng viên. |
 | **`references/`** | Học liệu mẫu tham chiếu kiến trúc (ví dụ `PRJ301_K25_Model/` làm chuẩn cho các môn Capstone `PRJ*`). | **Chỉ đọc (Read-Only)**. | Dùng để học cấu trúc/ERD/Rubric chuẩn, không sửa đổi. |
 | **`scripts/`** | Mã nguồn Python/PowerShell tự động hóa sản xuất, kiểm định và đồng bộ LMS (`by_course/<mã_môn>/`, `common_utilities/`). | **Đọc & Ghi** thoải mái khi viết script tự động hóa. | **Cấm ghi cứng token/secret**; đọc token từ `$env:LMS_TOKEN`. |
@@ -36,7 +42,7 @@ Kho lưu trữ tập trung toàn bộ học liệu đào tạo (khóa **QTKD K25
       ├── Bai_Doc/                  # <Mã>_SXX_LYY_Reading.md (1.200–1.800 từ) + <Mã>_SXX_LYY_Essay.md (3 câu)
       ├── Quiz/                     # <Mã>_SXX_LYY_Quiz.xlsx (5 câu, 16 cột) + <Mã>_SXX_Exit_Quiz.xlsx (45 câu, 14 cột)
       ├── BTTH/                     # Practical_Lab.md + Phieu_Trinh_Bay_Bai_Lam.md & .docx (+ SOP/Handout nếu có)
-      ├── BTVN/                     # Đủ 15 file: <Mã>_SXX_BTVN_M1..M5_BT1..BT3.md (Rubric 100% Bullet List)
+      ├── BTVN/                     # 15 file: <Mã>_SXX_BTVN_M1..M5_BT1..BT3.md; môn SKL/SSK: 1 file <Mã>_SXX_BTVN.md
       └── Datasets/                 # File CSV UTF-8-SIG + DATA_DICTIONARY.md (+ SOP/Brief nếu có)
   ```
 - **Môn Dự án Tích hợp Cuối kỳ (`PRJ101`, `PRJ202`, `PRJ301`, `PRJ303`, `PRJ404`...):**
@@ -59,8 +65,11 @@ flowchart LR
     W2 -->|Backup trước| BAK["backups/output_bak/"]
     W2 --> OUT
     OUT --> QA["Quality Gate + Excel COM Number"]
-    QA -->|Chỉ khi User yêu cầu| W3["Luồng 3: Đồng bộ LMS"]
-    QA --> W6["Luồng 6: Git Pull / Commit / Push"]
+    QA --> W5["Luồng 5: Bài đọc HTML"]
+    QA --> W6["Luồng 6: Slide PowerPoint"]
+    W5 -->|Chỉ khi User yêu cầu| W3["Luồng 3: Đồng bộ LMS"]
+    QA -->|Chỉ khi User yêu cầu| W3
+    QA --> W7["Luồng 7: Git Pull / Commit / Push"]
 ```
 
 ### Luồng 1: Sản xuất Mới Trọn bộ Học liệu 1 Môn học
@@ -91,10 +100,18 @@ flowchart LR
 ### Luồng 4: Trích xuất & Báo cáo Dữ liệu Đào tạo từ LMS
 - Sử dụng cổng MCP `lms-analytics` / `lms` (`lms_find_courses`, `lms_find_classes`, `lms_list_course_classes`, `lms_class_learning_results`, `lms_class_transcript`, `lms_course_class_statistics`) để tổng hợp tỷ lệ qua/trượt môn, điểm số, chuyên cần, cảnh báo học vụ theo lớp/khóa.
 
-### Luồng 5: Thiết kế Slide Bài giảng PowerPoint (`.pptx`)
-- Chạy tuần tự pipeline 3 bước: `skill-1-phan-tich-noi-dung-tho` → `skill-2-kien-truc-noi-dung-bai-giang` → `skill-3-thiet-ke-slide-tu-template`.
+### Luồng 5: Dựng bài đọc HTML tương tác
+1. Bài đọc `.md` của môn đã đạt kiểm định và được duyệt.
+2. Theo skill `html-course-builder`: lập kế hoạch hoạt động cho cả môn, làm một bài mẫu, rồi mới nhân ra.
+3. Dựng bằng bộ khởi tạo vào `learning_material/output/html/<Mã môn>/`; kiểm bằng `validate.js --browser` và xem ảnh chụp.
+4. Bản HTML là bản đưa lên LMS. Sửa nội dung thì sửa `.md` trước rồi dựng lại.
 
-### Luồng 6: Đồng bộ Git Đa Agent (Multi-Agent Collaboration)
+### Luồng 6: Thiết kế Slide Bài giảng PowerPoint (`.pptx`)
+- Theo skill `rikkei-course-slides`: đọc học liệu của buổi → lập kế hoạch từng trang → dựng từ mẫu `[RE]` → `rikkei_deck.py check` → kết xuất và xem từng trang.
+- Lưu tại `learning_material/output/slides/<Mã môn>/<Mã môn>_Session_<NN>.pptx`.
+- Bộ `skill-1`, `skill-2`, `skill-3` là phương án dự phòng, chỉ dùng khi người phụ trách yêu cầu dựng theo template khác.
+
+### Luồng 7: Đồng bộ Git Đa Agent (Multi-Agent Collaboration)
 - Xem chi tiết tại **Mục 5** bên dưới (`git pull --rebase` → phân vùng theo môn/nhánh → kiểm tra `git status` & 0 secret → `commit` & `push`).
 
 ---
@@ -109,13 +126,14 @@ flowchart LR
    - **Kỹ năng mềm (`SKL*`, `SSK*`):** Dùng `.agents/skills/soft_skills_material_builder/SKILL.md` — không gượng ép Case Study doanh nghiệp; tập trung tình huống sinh viên/cá nhân và Dự án Cá nhân Tích lũy.
    - **Kinh doanh, Quản trị, Dữ liệu, AI (`MAN*`, `SEL*`, `MKT*`, `DA*`, `BI*`, `AI*`):** Dùng `direct_material_generator` / `qtkd-lesson-generator` + các skill chuyên biệt (`ptit_reading_builder`, `ptit_homework_builder`, `lxd-quiz-architect`, `quizz_session`, `btth-case-study-designer`).
    - **Dự án Tích hợp Cuối kỳ (`PRJ101`, `PRJ202`, `PRJ301`, `PRJ303`...):** Dùng `capstone_project_builder` (2 khối `Giảng viên/` + `Bộ đề theo ngành/`).
-   - **Slide PowerPoint (`.pptx`):** Pipeline 3 bước `skill-1-phan-tich-noi-dung-tho` → `skill-2-kien-truc-noi-dung-bai-giang` → `skill-3-thiet-ke-slide-tu-template`.
+   - **Bài đọc HTML:** `html-course-builder`.
+   - **Slide PowerPoint (`.pptx`):** `rikkei-course-slides`.
 3. **Tiêu chuẩn LMS Thống nhất (K25 & K26):**
    - **Không sản xuất Entrance Quiz (Quiz Đầu giờ).**
    - **Lesson Quiz (5 câu):** Clone đúng `learning_material/resources/Lesson quiz template.xlsx` (16 cột phẳng).
    - **Exit Quiz (45 câu/buổi):** Clone đúng `learning_material/resources/Exit quiz template.xlsx` (14 cột phẳng + giữ sheet `Huong dan`), phân bố `difficulty`: `10` (18 câu), `11` (15 câu), `6` (12 câu); tỷ lệ độ dài `max/min <= 1.35`; 4 giải thích riêng biệt.
    - **Định dạng Excel Number bắt buộc cho LMS:** Các cột số (`points` cột C, `difficulty` cột E, `isCorrect` cột J) trong file Exit Quiz sau khi sinh bằng `openpyxl` **cần mở và lưu lại qua Microsoft Excel gốc** (hoặc Windows COM `Excel.Application`) với định dạng **Number (`0.00`)** để Excel sinh `sharedStrings.xml` chuẩn và LMS không báo lỗi định dạng `General`.
-   - **BTVN (15 bài/buổi = `M1..M5 × BT1..BT3`):** Thứ tự chuẩn `M1=EASY`, `M2=FAIR`, `M3=MEDIUM`, `M4=GOOD`, `M5=EXCELLENT`; Rubric 100% **Bullet List** (cấm bảng Markdown Table `|---|`).
+   - **BTVN (15 bài/buổi = `M1..M5 × BT1..BT3`):** Thứ tự chuẩn `M1=EASY`, `M2=FAIR`, `M3=MEDIUM`, `M4=GOOD`, `M5=EXCELLENT`; Rubric 100% **Bullet List** (cấm bảng Markdown Table `|---|`). Môn kỹ năng (`SKL`, `SSK`) làm 1 bài mỗi buổi, tệp `<Mã>_SXX_BTVN.md`.
    - **BTTH:** Đủ 4 Task phân tầng Bloom kèm phút; cung cấp cả `.md` và bản Word `.docx` cho `Phieu_Trinh_Bay_Bai_Lam` (không ghi câu nhắc *"Tự đánh giá theo Rubric"* trong phiếu nộp trên LMS); khi đẩy lên LMS phải cắt bỏ phần Rubric và đặt mặc định `isRequired: false`.
 4. **Không tự ý đẩy lên LMS:** Chỉ chạy script đồng bộ LMS khi có yêu cầu rõ ràng từ User.
 5. **Bảo mật tuyệt đối:** Không bao giờ ghi cứng JWT token, API key, hoặc file credentials vào code/script. Mọi script đều đọc token từ biến môi trường `LMS_TOKEN`.
@@ -135,8 +153,16 @@ git config core.longpaths true
 ### Bước 2: Cài đặt Python & thư viện cần thiết
 Yêu cầu **Python 3.10+**:
 ```powershell
-pip install openpyxl python-docx
+pip install -r requirements.txt
 ```
+Dựng bài đọc HTML cần **Node.js 20+**, cài thư viện một lần tại bộ khởi tạo:
+```powershell
+cd .agents/skills/html-course-builder/assets/reading-starter
+npm install
+npm run setup-browser   # bỏ qua nếu máy đã có Playwright hoặc Chrome
+```
+Dựng slide cần cài phông **Montserrat** và có PowerPoint hoặc LibreOffice để kết xuất xem lại. Lệnh cho Linux và danh sách những thứ không có trong repo nằm ở `AGENTS.md` mục 6.
+
 *(Nếu chạy trên Windows có cài Microsoft Excel, có thể dùng PowerShell COM `Excel.Application` để lưu chuẩn định dạng Number `0.00` cho file `.xlsx` trước khi import LMS.)*
 
 ### Bước 3: Thiết lập biến môi trường cho các script đồng bộ LMS (Không commit)
@@ -171,4 +197,6 @@ python scripts/by_course/ai101/sync_ai101_to_lms.py
 
 Khi mở một Agent mới (Claude Code, Codex, Cursor, Antigravity...) trên repo này, chỉ cần nhắn câu mở đầu ngắn gọn:
 
-> *"Hãy đọc `README.md`, `GEMINI.md` và `.agents/AGENTS.md` trước để nắm toàn bộ quy chuẩn sản xuất học liệu, cấu trúc thư mục, Anti-Confusion Skill Routing và chính sách bảo vệ dữ liệu của repo này, sau đó thực hiện yêu cầu: [nội dung công việc]."*
+> *"Đọc `AGENTS.md` ở thư mục gốc và các tệp mà nó chỉ định cho loại việc này, rồi thực hiện: [việc cần làm, mã môn, buổi]. Phạm vi được sửa: [thư mục]. Có đưa lên LMS không: [không / phần nào]."*
+
+Claude Code, Codex và Cursor tự nạp `AGENTS.md` hoặc `CLAUDE.md`; Gemini CLI nạp `GEMINI.md`, tệp này trỏ về `AGENTS.md`.

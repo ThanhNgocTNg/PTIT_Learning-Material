@@ -1,6 +1,6 @@
 # 🛠️ TRUNG TÂM QUẢN TRỊ SCRIPTS & CÔNG CỤ TỰ ĐỘNG HÓA HỌC LIỆU
 > **Thư mục lưu trữ toàn bộ các mã nguồn xử lý, sinh học liệu và kiểm toán**  
-> **Áp dụng tại:** `D:\Tài nguyên học tập\scripts\`
+> **Áp dụng tại:** `scripts/` trong repo
 
 ---
 
@@ -19,9 +19,9 @@ Chứa toàn bộ các script Generator, Auditor, Synchronizer, BTVN Builder, Qu
 
 ### 📁 `common_utilities/` (Công cụ dùng chung & Kiểm thử)
 Chứa các script tiện ích chung cho toàn bộ hệ thống:
-- Kiểm tra liên kết, bẫy lỗi (`check_links.py`, `check_quiz_answers.py`...)
-- Đồng bộ LMS (`test_post_quiz.py`, `test_set_reading.py`, `test_add_homework.py`...)
-- Rà soát từ cấm & format (`scan_quiz_forbidden.py`, `standardize_practical_labs.py`...)
+- `verify_learning_material.py`: kiểm định cấu trúc, từ cấm, quiz của một môn. **Dùng cho mọi môn.**
+- `audit_citations_and_facts.py`: kiểm tra trích dẫn và số liệu. **Dùng cho mọi môn.**
+- Các tệp còn lại là script cũ, dùng một lần; hơn một nửa đã hỏng (toàn byte 0). Không dựa vào chúng.
 
 ---
 
@@ -29,11 +29,13 @@ Chứa các script tiện ích chung cho toàn bộ hệ thống:
 
 1. **Khởi tạo / Cập nhật học liệu:**
    - Sử dụng các script tương ứng trong `scripts/by_course/<mã_môn>/`.
-   - Dữ liệu đầu vào: Lấy từ `D:\Tài nguyên học tập\PMs\01_Course_PMs\`.
-   - Dữ liệu đầu ra: Xuất thẳng vào `D:\Tài nguyên học tập\learning_material\output\pms\<Tên môn>\`.
+   - Dữ liệu đầu vào: Lấy từ `PMs/01_Course_PMs/`.
+   - Dữ liệu đầu ra: Xuất thẳng vào `learning_material/output/pms/<Khóa>/<Mã môn - Tên môn>/`.
 
 2. **Kiểm toán chất lượng (Audit):**
-   - Chạy các script `audit_<mã_môn>_*.py` để kiểm tra từ cấm, cấu trúc 5 phần bài đọc, 7 phần BTVN và rubric không table.
+   - Chạy các script `audit_<mã_môn>_*.py` để kiểm tra từ cấm, cấu trúc 8 thành phần bài đọc, 7 phần BTVN và rubric không table.
 
 3. **Đồng bộ lên LMS:**
-   - Chạy các script `upload_<mã_môn>_*.py` hoặc sử dụng MCP LMS tools để đẩy bài giảng, bài đọc, quiz và homework lên hệ thống.
+   - Chạy các script `upload_<mã_môn>_*.py` hoặc sử dụng MCP LMS tools để đẩy bài đọc, quiz và homework lên hệ thống. Chỉ chạy khi người phụ trách yêu cầu; token đọc từ biến môi trường `LMS_TOKEN`, không ghi vào script.
+
+> Nhiều script cũ ghi cứng đường dẫn `D:\Tài nguyên học tập` hoặc chỉ dành cho một lần sửa của một môn. Đọc nội dung script trước khi chạy, và không chạy lại script sửa hàng loạt trên môn đã xong.

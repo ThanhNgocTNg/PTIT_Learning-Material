@@ -1,12 +1,15 @@
-# 🚨 CHỈ THỊ BẢO VỆ DỮ LIỆU & PHẠM VI HOẠT ĐỘNG
-- **Phạm vi tuyệt đối:** Chỉ hoạt động bên trong `D:\Tài nguyên học tập\`.
+> Tệp này là **tiêu chuẩn chi tiết của từng loại học liệu**. Đọc [`AGENTS.md`](../AGENTS.md) ở thư mục gốc trước.
+
+# CHỈ THỊ BẢO VỆ DỮ LIỆU & PHẠM VI HOẠT ĐỘNG
+- **Phạm vi:** Chỉ hoạt động bên trong thư mục gốc của repo đang làm việc.
+- **Môn đã xong thì để nguyên:** không sửa học liệu của môn đã có trong `learning_material/output/pms/` khi chưa được nêu đích danh.
 - **Zero-Deletion Policy:** Không tự ý xoá bất kỳ file/folder nào khi chưa có chỉ đạo rõ ràng từ User. Tuyệt đối bảo vệ toàn bộ tài nguyên học tập trong `learning_material/output/`.
-- **Backup bắt buộc:** Trước khi chỉnh sửa/ghi đè bất kỳ file nào, sao lưu về `D:\Tài nguyên học tập\backups\output_bak\` (giữ nguyên cấu trúc đường dẫn tương đối). Không lưu `.bak` hay file tạm trong `learning_material/output/` hoặc `.agents/`.
+- **Backup bắt buộc:** Trước khi chỉnh sửa/ghi đè bất kỳ file nào, sao lưu về `backups/output_bak/` (giữ nguyên cấu trúc đường dẫn tương đối). Không lưu `.bak` hay file tạm trong `learning_material/output/` hoặc `.agents/`.
 
 ---
 
 ## 🧭 ĐIỀU HƯỚNG KỸ NĂNG (ANTI-CONFUSION SKILL ROUTING)
-> Danh mục chi tiết: [DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md](file:///D:/Tài%20nguyên%20học%20tập/.agents/DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md)
+> Danh mục chi tiết: [DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md](DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md)
 
 1. **MÔN KỸ NĂNG MỀM & PHÁT TRIỂN BẢN THÂN (`SKL`, `SSK`...):**
    - **Skill chủ đạo:** `soft_skills_material_builder`.
@@ -20,8 +23,10 @@
 3. **MÔN DỰ ÁN TÍCH HỢP CUỐI KỲ (`PRJ101`, `PRJ202`, `PRJ301`, `PRJ303`, `PRJ404`...):**
    - **Skill chủ đạo:** `capstone_project_builder` (mô hình Dự án Cuối Học kỳ 3 K25 `PRJ301/PRJ303`).
    - **Đặc thù:** Cấu trúc 2 khối **`Giảng viên/`** (`01_Đáp án vấn đề ẩn`, `02_Kế hoạch giảng dạy 10 buổi`, `03_Rubric và vai trò` — 5 vai trò nhóm, cơ cấu điểm 70/30 + hệ số đóng góp đồng đẳng `0,7–1,1`) và **`Bộ đề theo ngành/`** (8–9 ngành thương hiệu thật – tình huống & dữ liệu giả định; mỗi ngành gồm `01_Ho_so_moi_tu_van_RFP.docx`, `02_Hướng dẫn từng buổi/` 10 buổi có 2 Checkpoints & Demo Day, `03_Mẫu báo cáo tiến độ/` 10 phiên cho chuỗi sản phẩm `SP1–SP9`, và `datasets/` đa bảng hàng trăm nghìn dòng kèm `ERD.md` + `data_dictionary.md` cài sẵn 11 lỗi chất lượng dữ liệu & 6–8 vấn đề kinh doanh ẩn liên bảng).
-4. **THIẾT KẾ SLIDE POWERPOINT (`.pptx`):** Dùng pipeline 3 bước `skill-1-phan-tich-noi-dung-tho` ➔ `skill-2-kien-truc-noi-dung-bai-giang` ➔ `skill-3-thiet-ke-slide-tu-template`.
-5. **KIỂM TOÁN CHẤT LƯỢNG (QUALITY GATE):** `learning_material_verifier`, `fact_citation_auditor`, `fair-material-auditor`.
+4. **BÀI ĐỌC HTML TƯƠNG TÁC:** `html-course-builder`, dựng từ `Reading.md` vào `learning_material/output/html/<Mã môn>/`.
+5. **SLIDE POWERPOINT (`.pptx`):** `rikkei-course-slides`, lưu tại `learning_material/output/slides/<Mã môn>/`. Bộ `skill-1`, `skill-2`, `skill-3` là dự phòng, chỉ dùng khi được yêu cầu dựng theo template khác.
+6. **ĐƯA BÀI ĐỌC LÊN LMS:** `lms-reading-upload`, chỉ khi người phụ trách yêu cầu.
+7. **KIỂM TOÁN CHẤT LƯỢNG (QUALITY GATE):** `learning_material_verifier`, `fact_citation_auditor`, `fair-material-auditor`.
 
 ---
 
@@ -39,7 +44,7 @@ learning_material/output/pms/[QTKD K25 | QTKD K26]/[Mã môn] - [Tên môn]/
     ├── Bai_Doc/                           (Reading + Essay của các Lesson)
     ├── Quiz/                              (Lesson Quiz 16 cột + Exit Quiz 14 cột)
     ├── BTTH/                              (Practical Lab + Phiếu bài làm + SOP/Template/Rubric buổi)
-    ├── BTVN/                              (Đủ 15 bài BTVN: M1..M5 × BT1..BT3)
+    ├── BTVN/                              (15 bài BTVN: M1..M5 × BT1..BT3; môn SKL/SSK: 1 bài)
     └── Datasets/                          (Chỉ tạo khi buổi có file CSV + DATA_DICTIONARY.md)
 ```
 - **CẤM tuyệt đối** lưu script `.py`/`.ps1`, file `.bak` hay thư mục `_Archive` bên trong `learning_material/output/pms/`.
@@ -70,6 +75,8 @@ learning_material/output/pms/[QTKD K25 | QTKD K26]/[Mã môn] - [Tên môn]/
 - **TUYỆT ĐỐI KHÔNG sản xuất Entrance Quiz (Quiz Đầu giờ)** và **TUYỆT ĐỐI KHÔNG dùng lẫn template** giữa Lesson Quiz và Exit Quiz.
 
 ### 2. Bộ 15 Bài tập về nhà (BTVN LMS) mỗi Session
+> **Ngoại lệ:** môn kỹ năng (`SKL`, `SSK`) làm **1 bài mỗi Session** (`[Mã]_S[XX]_BTVN.md`), theo `soft_skills_material_builder`. Chuẩn 15 bài dưới đây áp dụng cho môn chuyên ngành; quy định Rubric áp dụng cho cả hai.
+
 - Mỗi Session sản xuất đủ **15 bài BTVN** = **5 mức độ Bloom tăng dần × 3 bài/mức (`BT1`, `BT2`, `BT3`)** phục vụ cơ chế bốc bài trên LMS (tuyệt đối không đảo ngược `M2` và `M3`):
   - `M1` (`EASY` / VDCB – Vận dụng cơ bản, 40–45 phút): `BT1`, `BT2`, `BT3`
   - `M2` (`FAIR` / VDNC – Vận dụng nâng cao, 45 phút): `BT1`, `BT2`, `BT3`
@@ -88,4 +95,4 @@ learning_material/output/pms/[QTKD K25 | QTKD K26]/[Mã môn] - [Tên môn]/
 
 ### 4. Bài đọc & Câu hỏi tự luận (Readings & Essays)
 - **Bài đọc (`[Mã]_S[XX]_L[YY]_Reading.md`):** Dung lượng **`1.200 – 1.800 từ` văn bản thuần**; phân cấp chuẩn `H1 -> H2 -> H3` (có `<h1>`/`#` đầu bài, cấm nhảy `H1 -> H3` hoặc `H2 -> H4`); đủ 8 thành phần đúng thứ tự (`Mục tiêu` → `Kết nối bài học` bắt buộc ở mọi bài → `Tình huống dẫn nhập` có sơ đồ `mermaid` chuẩn, nêu mâu thuẫn nghiệp vụ và kết thúc bằng câu hỏi `?` → `Lý thuyết cốt lõi` bao phủ 100% ý trong Syllabus đúng trình tự tiên quyết → `Vận dụng giải quyết tình huống` → `Tổng kết` đứng trước `Lưu ý` → `Tài liệu tham khảo` tối thiểu 3–5 nguồn APA 7th); thuật ngữ tiếng Anh bọc `<dfn title="...">`, bảng Markdown bọc `<div class="overflow-x-auto">`, 0 Text Emoji Unicode, 0 từ cấm (`QUY_CHUAN_TU_NGU_HOC_THUAT.md`).
-- **Câu hỏi tự luận (`[Mã]_S[XX]_L[YY]_Essay.md`):** Đúng **3 câu hỏi**, tuân thủ phân cấp `H1 -> H2 -> H3` (có thẻ `##` trước `### Câu 1..3`), gắn ngữ cảnh bài học tránh học vẹt định nghĩa suông. Khi nạp lên LMS qua `lms_set_lesson_reading`: nạp 3 câu vào `questions` với `type: "TEXT"`, `points: 10.0` kèm Model Answer chuẩn.
+- **Câu hỏi tự luận (`[Mã]_S[XX]_L[YY]_Essay.md`):** Đúng **3 câu hỏi**, tuân thủ phân cấp `H1 -> H2 -> H3` (có thẻ `##` trước `### Câu 1..3`), gắn ngữ cảnh bài học tránh hỏi chép lại định nghĩa. Khi nạp lên LMS qua `lms_set_lesson_reading`: nạp 3 câu vào `questions` với `type: "TEXT"`, `points: 10.0` kèm Model Answer chuẩn.

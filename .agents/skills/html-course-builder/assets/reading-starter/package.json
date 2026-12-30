@@ -1,0 +1,16 @@
+{
+  "name": "ptit-reading-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bộ dựng bài đọc HTML tương tác cho PTIT_Learning-Material",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "example": "node build.js example && node validate.js example",
+    "setup-browser": "npm install --no-save playwright && npx playwright install chromium"
+  },
+  "dependencies": {
+    "marked": "17.0.5"
+  }
+}

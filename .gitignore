@@ -25,3 +25,6 @@ venv/
 *.log
 .DS_Store
 Thumbs.db
+
+# Ảnh chụp kiểm tra khi dựng bài đọc HTML
+learning_material/output/html/*/.work/

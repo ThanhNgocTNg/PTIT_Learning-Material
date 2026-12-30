@@ -9,7 +9,7 @@ description: >-
 # KỸ NĂNG: FACT & CITATION AUDITOR (THẨM ĐỊNH NGUỒN, DANH NGÔN & SỐ LIỆU HỌC THUẬT)
 
 > **HÀNG RÀO CHỐNG ẢO GIÁC HỌC THUẬT (ANTI-HALLUCINATION ACADEMIC QUALITY GATE)**  
-> **Áp dụng tại:** `D:\Tài nguyên học tập\` | **Cập nhật:** 10/2026
+> **Áp dụng tại:** thư mục gốc của repo | **Cập nhật:** 10/2026
 
 ---
 
@@ -91,7 +91,7 @@ Mọi số liệu định lượng (phần trăm tăng trưởng, doanh thu, kh�
 
 Chạy công cụ kiểm tra tính xác thực nguồn và dữ liệu:
 ```powershell
-python "D:\Tài nguyên học tập\scripts\common_utilities\audit_citations_and_facts.py" --course "<Đường dẫn thư mục môn học>"
+python "scripts/common_utilities/audit_citations_and_facts.py" --course "<Đường dẫn thư mục môn học>"
 ```
 
 ### Các Cảnh Báo Được Báo Cáo:

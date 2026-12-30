@@ -1,0 +1,692 @@
+{
+  "s1-l1": {
+    "focus": "Hiểu AI làm được gì trước khi giao việc.",
+    "entry": {
+      "type": "sorting",
+      "title": "Bàn giao việc: đâu là tạo nội dung, đâu là dự báo?"
+    },
+    "discoveries": [
+      {
+        "type": "matching",
+        "title": "Ghép ba khái niệm với đúng phạm vi",
+        "source": "3.1. Phân biệt Trí tuệ nhân tạo (AI), AI tạo sinh (Generative AI) và Mô hình ngôn ngữ lớn (LLM)"
+      },
+      {
+        "type": "timeline",
+        "title": "Dựng đường đi của một lượt sinh văn bản",
+        "source": "3.2. Nguyên lý hoạt động cơ bản của Mô hình ngôn ngữ lớn (LLM)"
+      },
+      {
+        "type": "errorhunt",
+        "title": "Tự tin có phải là bằng chứng?",
+        "source": "3.3. Khả năng vượt trội và những giới hạn cốt lõi của AI tạo sinh"
+      },
+      {
+        "type": "timeline",
+        "title": "Lắp bốn chốt trước khi giao việc cho AI",
+        "source": "3.4. Quy trình chung đánh giá mức độ phù hợp của tác vụ trước khi dùng LLM"
+      }
+    ],
+    "practice": {
+      "type": "branch",
+      "title": "Bạn có cho AI gửi thẳng câu trả lời không?"
+    },
+    "recall": [
+      {
+        "type": "flashcards",
+        "question": "AI, Generative AI và LLM có đồng nghĩa?"
+      },
+      {
+        "type": "cloze",
+        "question": "Điền hai chốt xác thực"
+      }
+    ],
+    "transfer": "Chọn một việc: AI hỗ trợ phần nào, căn cứ ở đâu, ai duyệt?"
+  },
+  "s1-l2": {
+    "focus": "Ưu tiên tác vụ và phân công trách nhiệm theo rủi ro.",
+    "entry": {
+      "type": "matching",
+      "title": "Ca trực đầu tiên: giao ai phần việc nào?"
+    },
+    "discoveries": [
+      {
+        "type": "sorting",
+        "title": "Bốn ngăn ứng dụng trong văn phòng",
+        "source": "3.1. Các nhóm ứng dụng AI tạo sinh phổ biến trong hoạt động doanh nghiệp"
+      },
+      {
+        "type": "contrast",
+        "title": "Chọn việc thí điểm trước",
+        "source": "3.2. Khung tiêu chí xác định công việc phù hợp để AI hỗ trợ"
+      },
+      {
+        "type": "flashcards",
+        "title": "Thẻ trách nhiệm",
+        "source": "3.3. Phân định trách nhiệm giữa con người và AI theo nguyên tắc Human-in-the-Loop"
+      },
+      {
+        "type": "timeline",
+        "title": "Từ kiểm kê tới thí điểm có đo lường",
+        "source": "3.4. Quy trình chung rà soát và phân công tác vụ cho AI trong phòng ban (Standard General Workflow)"
+      }
+    ],
+    "practice": {
+      "type": "sorting",
+      "title": "Thiết kế ba cấp kiểm soát"
+    },
+    "recall": [
+      {
+        "type": "free",
+        "question": "Tiết kiệm nhiều thời gian có tự động là ưu tiên tốt nhất?"
+      },
+      {
+        "type": "flashcards",
+        "question": "HITL có nghĩa chỉ xem khi AI báo lỗi?"
+      }
+    ],
+    "transfer": "Chọn hai việc cùng phòng ban, giải thích vì sao cần hai mức kiểm soát."
+  },
+  "s1-l3": {
+    "focus": "Chuẩn bị dữ liệu sạch trước khi dùng công cụ đa phương thức.",
+    "entry": {
+      "type": "redact",
+      "title": "Biên tập hồ sơ trước khi tải lên AI"
+    },
+    "discoveries": [
+      {
+        "type": "hotspots",
+        "title": "Chạm nhiệm vụ để xác định vùng cần kiểm",
+        "source": "3.1. Tổng quan giao diện và các tính năng cơ bản của Google Gemini"
+      },
+      {
+        "type": "matching",
+        "title": "Định dạng dữ liệu và điều cần kiểm",
+        "source": "3.2. Tương tác đa phương thức với văn bản, hình ảnh và tệp tài liệu"
+      },
+      {
+        "type": "errorhunt",
+        "title": "Ẩn tên đã đủ chưa?",
+        "source": "3.3. Nguyên tắc bảo mật thông tin và ẩn danh hóa dữ liệu nhạy cảm (PII)"
+      },
+      {
+        "type": "timeline",
+        "title": "Làm sạch → gửi → kiểm chứng",
+        "source": "3.4. Quy trình chung thao tác an toàn trên công cụ AI tạo sinh công cộng (Standard General Workflow)"
+      },
+      {
+        "type": "lab",
+        "title": "Luyện thao tác trong cửa sổ mô phỏng đã có",
+        "source": "3.5. Hướng dẫn từng bước thao tác thực hành trên Google Gemini"
+      }
+    ],
+    "practice": {
+      "type": "redact",
+      "title": "Làm sạch một dòng dữ liệu khác"
+    },
+    "recall": [
+      {
+        "type": "cloze",
+        "question": "Nhớ luồng xử lý an toàn"
+      },
+      {
+        "type": "flashcards",
+        "question": "Nếu ảnh có chữ mờ?"
+      }
+    ],
+    "transfer": "Chọn một tệp luyện: giữ trường gì, loại trường gì trước khi gửi?"
+  },
+  "s2-l1": {
+    "focus": "Chuyển từ từ khóa sang giao việc đủ dữ kiện.",
+    "entry": {
+      "type": "rewrite",
+      "title": "Sửa theo trực giác trước khi học khung"
+    },
+    "discoveries": [
+      {
+        "type": "contrast",
+        "title": "AI có biết điều đồng nghiệp tự hiểu?",
+        "source": "3.1. Cơ chế AI tiếp nhận, giải mã ngữ cảnh và suy luận ý định yêu cầu"
+      },
+      {
+        "type": "cloze",
+        "title": "Điền quan hệ GIGO",
+        "source": "3.2. Nguyên lý GIGO: Mối quan hệ nhân quả giữa chất lượng đầu vào và đầu ra"
+      },
+      {
+        "type": "errorhunt",
+        "title": "Điểm nào khiến prompt khó thực hiện?",
+        "source": "3.3. Năm lỗi thường gặp khi giao tiếp với AI trong công việc kinh doanh"
+      },
+      {
+        "type": "timeline",
+        "title": "Rà prompt bằng phép thử người mới",
+        "source": "3.4. Quy trình chung tự rà soát câu lệnh trước khi gửi cho AI (Standard General Workflow)"
+      }
+    ],
+    "practice": {
+      "type": "rewrite",
+      "title": "Sửa prompt phản hồi giao trễ"
+    },
+    "recall": [
+      {
+        "type": "flashcards",
+        "question": "Vì sao “làm như cũ” dễ hỏng trong phiên mới?"
+      },
+      {
+        "type": "free",
+        "question": "Nêu hai lỗi prompt và hai cách sửa khác nhau."
+      }
+    ],
+    "transfer": "Sửa một câu lệnh bạn từng dùng và giải thích tác dụng của một thay đổi."
+  },
+  "s2-l2": {
+    "focus": "Lắp vai trò, bối cảnh, nhiệm vụ, ràng buộc và đầu ra.",
+    "entry": {
+      "type": "builder",
+      "title": "Dựng bản giao việc đầu tiên"
+    },
+    "discoveries": [
+      {
+        "type": "matching",
+        "title": "Đừng để Role làm thay Context",
+        "source": "3.1. Xác định vai trò (Role) và Cung cấp bối cảnh (Context)"
+      },
+      {
+        "type": "rewrite",
+        "title": "Thay động từ mơ hồ",
+        "source": "3.2. Xác định nhiệm vụ (Task)"
+      },
+      {
+        "type": "sorting",
+        "title": "Xếp câu chữ vào đúng khối",
+        "source": "3.3. Thiết lập yêu cầu, ràng buộc (Constraints) và Định dạng đầu ra (Output Format)"
+      },
+      {
+        "type": "timeline",
+        "title": "Lắp khung trước, kiểm thử sau",
+        "source": "3.4. Quy trình chung lắp ráp câu lệnh theo khung RCTCO (Standard General Workflow)"
+      },
+      {
+        "type": "lab",
+        "title": "Soạn và sửa prompt trên mô phỏng Gemini",
+        "source": "3.5. Hướng dẫn từng bước soạn thảo và kiểm thử câu lệnh RCTCO trên Google Gemini"
+      }
+    ],
+    "practice": {
+      "type": "builder",
+      "title": "Lắp RCTCO cho ca đổi size giả định"
+    },
+    "recall": [
+      {
+        "type": "cloze",
+        "question": "Khôi phục ba chữ thiếu"
+      },
+      {
+        "type": "flashcards",
+        "question": "Prompt dài có tự động đủ cấu trúc?"
+      }
+    ],
+    "transfer": "Viết đủ năm khối cho việc khác; chỉ rõ khối cần thêm dữ liệu thật."
+  },
+  "s2-l3": {
+    "focus": "Đi ngược từ tiêu chí nghiệm thu để dựng mẫu tái sử dụng.",
+    "entry": {
+      "type": "branch",
+      "title": "Phỏng vấn người giao việc trước khi viết prompt"
+    },
+    "discoveries": [
+      {
+        "type": "contrast",
+        "title": "Tiêu chí nào kiểm tra được?",
+        "source": "3.1. Xác định mục tiêu kinh doanh và kết quả đầu ra mong muốn"
+      },
+      {
+        "type": "sorting",
+        "title": "Ba lớp đầu vào: thông tin ở đâu?",
+        "source": "3.2. Xác định thông tin đầu vào cần cung cấp cho AI"
+      },
+      {
+        "type": "cloze",
+        "title": "Đóng gói mẫu có biến",
+        "source": "3.3. Xây dựng Prompt hoàn chỉnh và tham số hóa từ yêu cầu thực tế"
+      },
+      {
+        "type": "timeline",
+        "title": "Từ mục tiêu tới hai ca kiểm đối xứng",
+        "source": "3.4. Quy trình chung chuyển hóa yêu cầu nghiệp vụ thành Prompt tái sử dụng (Standard General Workflow)"
+      },
+      {
+        "type": "lab",
+        "title": "Đóng gói bằng Docs và thử trên Gemini",
+        "source": "3.5. Hướng dẫn từng bước đóng gói và vận hành mẫu Prompt tham số hóa trên Google Docs & Gemini"
+      }
+    ],
+    "practice": {
+      "type": "builder",
+      "title": "Thiết kế mẫu và ca kiểm thử"
+    },
+    "recall": [
+      {
+        "type": "flashcards",
+        "question": "Ba lớp đầu vào?"
+      },
+      {
+        "type": "free",
+        "question": "Vì sao không chỉ thử một ca thuận lợi?"
+      }
+    ],
+    "transfer": "Biến yêu cầu thường gặp thành mẫu có biến và hai ca kiểm trước khi chia sẻ."
+  },
+  "s4-l1": {
+    "focus": "Chọn kỹ thuật và ví dụ theo yêu cầu tác vụ.",
+    "entry": {
+      "type": "cloze",
+      "title": "Đoán quy luật từ ví dụ trước khi đọc tên kỹ thuật"
+    },
+    "discoveries": [
+      {
+        "type": "flashcards",
+        "title": "Một thẻ, một kiểu giao việc",
+        "source": "3.1. Zero-shot Prompting và Few-shot Prompting: Từ giao việc trực tiếp đến học qua ví dụ mẫu"
+      },
+      {
+        "type": "errorhunt",
+        "title": "“Đóng vai chuyên gia” đã đủ?",
+        "source": "3.2. Role-based Prompting và sức mạnh cộng hưởng đa kỹ thuật"
+      },
+      {
+        "type": "matching",
+        "title": "Nhu cầu nào, kỹ thuật nào?",
+        "source": "3.3. Ma trận lựa chọn kỹ thuật Prompting phù hợp với yêu cầu công việc"
+      },
+      {
+        "type": "timeline",
+        "title": "Dựng bộ ví dụ cân bằng nhánh",
+        "source": "3.4. Quy trình chung quyết định và thiết kế bộ ví dụ mẫu chuẩn (Standard General Workflow)"
+      },
+      {
+        "type": "lab",
+        "title": "Chọn mẫu, chạy và đối soát trên Gemini & Sheets",
+        "source": "3.5. Hướng dẫn từng bước thiết kế và chạy câu lệnh Few-shot xử lý dữ liệu bảng trên Gemini & Sheets"
+      }
+    ],
+    "practice": {
+      "type": "sorting",
+      "title": "Biên tập bộ ví dụ"
+    },
+    "recall": [
+      {
+        "type": "cloze",
+        "question": "Nhớ cơ chế dùng ví dụ"
+      },
+      {
+        "type": "flashcards",
+        "question": "Vì sao cần ca hai phía ranh giới?"
+      }
+    ],
+    "transfer": "Đề xuất nhãn và ba ví dụ khác nhau cho một việc cần phân loại."
+  },
+  "s4-l2": {
+    "focus": "Chia việc và bàn giao dữ liệu có kiểm.",
+    "entry": {
+      "type": "timeline",
+      "title": "Tự dựng dây chuyền xử lý khiếu nại"
+    },
+    "discoveries": [
+      {
+        "type": "builder",
+        "title": "Tách yêu cầu đang ôm nhiều việc",
+        "source": "3.1. Tư duy phân rã bài toán (Task Decomposition) trong làm việc với AI"
+      },
+      {
+        "type": "errorhunt",
+        "title": "Kiểm hợp đồng bàn giao",
+        "source": "3.2. Nguyên tắc chia bài toán phức tạp thành các nhiệm vụ nhỏ"
+      },
+      {
+        "type": "matching",
+        "title": "Output nào cho đúng chặng?",
+        "source": "3.3. Kỹ thuật chuỗi câu lệnh nối tiếp (Prompt Chaining)"
+      },
+      {
+        "type": "timeline",
+        "title": "Đặt chốt giữa các mắt xích",
+        "source": "3.4. Quy trình chung thiết kế và vận hành chuỗi Prompt nhiều bước (Standard General Workflow)"
+      },
+      {
+        "type": "lab",
+        "title": "Vận hành chuỗi trong cửa sổ mô phỏng",
+        "source": "3.5. Hướng dẫn từng bước thực thi Chuỗi câu lệnh nối tiếp (Prompt Chaining) trên Google Gemini & Docs"
+      }
+    ],
+    "practice": {
+      "type": "branch",
+      "title": "Sai dữ kiện ở chặng giữa"
+    },
+    "recall": [
+      {
+        "type": "flashcards",
+        "question": "Stage-gate nằm ở đâu?"
+      },
+      {
+        "type": "free",
+        "question": "Nêu ví dụ Output chưa đủ cho Input bước sau."
+      }
+    ],
+    "transfer": "Dựng chuỗi 2–4 bước cho việc của bạn; nêu đầu vào, đầu ra và chốt kiểm."
+  },
+  "s4-l3": {
+    "focus": "Đánh giá bằng căn cứ và sửa có đối chứng.",
+    "entry": {
+      "type": "errorhunt",
+      "title": "Bạn là người duyệt một phản hồi AI"
+    },
+    "discoveries": [
+      {
+        "type": "hotspots",
+        "title": "Bốn cửa sổ đánh giá",
+        "source": "3.1. Xây dựng bộ tiêu chí đánh giá kết quả đầu ra của AI"
+      },
+      {
+        "type": "matching",
+        "title": "Lỗi nào cần cách kiểm nào?",
+        "source": "3.2. Nhận diện Ảo giác thông tin (Hallucination) và quy trình kiểm chứng thông tin"
+      },
+      {
+        "type": "rewrite",
+        "title": "Vá đúng chỗ thay vì “hãy chính xác”",
+        "source": "3.3. Kỹ thuật điều chỉnh và tối ưu Prompt dựa trên kết quả kiểm thử"
+      },
+      {
+        "type": "timeline",
+        "title": "Đưa v2 qua cùng bộ ca",
+        "source": "3.4. Quy trình chung kiểm thử và cải tiến liên tục câu lệnh nghiệp vụ (Standard General Workflow)"
+      },
+      {
+        "type": "lab",
+        "title": "Đối soát và hồi quy trên mô phỏng",
+        "source": "3.5. Hướng dẫn từng bước kiểm toán chống ảo giác và tối ưu Prompt trên Gemini & Sheets"
+      }
+    ],
+    "practice": {
+      "type": "contrast",
+      "title": "Bản v2 nào có bằng chứng tốt hơn?"
+    },
+    "recall": [
+      {
+        "type": "free",
+        "question": "“Hãy chắc chắn” có đủ để kiểm chứng?"
+      },
+      {
+        "type": "cloze",
+        "question": "Khôi phục vòng tối ưu"
+      }
+    ],
+    "transfer": "Đề xuất một sửa đổi prompt và cách kiểm trên cùng tập ca."
+  },
+  "s6-l1": {
+    "focus": "Hiểu kiến trúc và giới hạn quyền của chatbot.",
+    "entry": {
+      "type": "contrast",
+      "title": "Khách diễn đạt rất khác nhau: cơ chế nào nên tìm hiểu thêm?"
+    },
+    "discoveries": [
+      {
+        "type": "sorting",
+        "title": "Tách cơ chế khỏi bảo đảm quá mức",
+        "source": "3.1. Phân biệt Chatbot theo quy tắc (Rule-based) và Chatbot dựa trên LLM"
+      },
+      {
+        "type": "matching",
+        "title": "Ghép khối với trách nhiệm",
+        "source": "3.2. Bốn thành phần cấu trúc cốt lõi của một hệ thống AI Chatbot"
+      },
+      {
+        "type": "flashcards",
+        "title": "Trợ lý chuyên biệt khác cửa sổ chat chung?",
+        "source": "3.3. Phân biệt Chatbot đa mục đích và Chatbot chuyên biệt theo miền"
+      },
+      {
+        "type": "timeline",
+        "title": "Từ ý định tới kiểm phản hồi",
+        "source": "3.4. Quy trình xử lý yêu cầu chuẩn mực của AI Chatbot vận hành"
+      }
+    ],
+    "practice": {
+      "type": "builder",
+      "title": "Bản đồ bốn khối của trợ lý đào tạo"
+    },
+    "recall": [
+      {
+        "type": "flashcards",
+        "question": "Tên “chuyên biệt” có cấp quyền mọi việc trong ngành?"
+      },
+      {
+        "type": "cloze",
+        "question": "Hai khối dễ nhầm"
+      }
+    ],
+    "transfer": "Chọn trợ lý muốn có; nêu việc được làm và một việc phải chuyển người."
+  },
+  "s6-l2": {
+    "focus": "Bắt đầu từ người dùng, dữ kiện cần hỏi và đường chuyển tiếp.",
+    "entry": {
+      "type": "hotspots",
+      "title": "Nghe ba người dùng trước khi thiết kế trợ lý"
+    },
+    "discoveries": [
+      {
+        "type": "matching",
+        "title": "Cùng nghiệp vụ, khác nhu cầu",
+        "source": "3.1. Xác định chân dung người dùng mục tiêu và phân luồng nhu cầu"
+      },
+      {
+        "type": "sorting",
+        "title": "Định tuyến theo thẩm quyền",
+        "source": "3.2. Thiết lập ranh giới thẩm quyền và phạm vi giải quyết của trợ lý"
+      },
+      {
+        "type": "builder",
+        "title": "Hỏi đúng dữ kiện thiếu",
+        "source": "3.3. Chuẩn hóa dữ liệu đầu vào và cấu trúc kết quả đầu ra"
+      },
+      {
+        "type": "branch",
+        "title": "Gặp yêu cầu thiếu dữ liệu",
+        "source": "3.4. Xử lý các tình huống biên và ngoại lệ nghiệp vụ"
+      }
+    ],
+    "practice": {
+      "type": "rewrite",
+      "title": "Sửa lời hứa vượt dữ kiện"
+    },
+    "recall": [
+      {
+        "type": "free",
+        "question": "Có cân nặng thì đã đủ trả lời cước chưa?"
+      },
+      {
+        "type": "flashcards",
+        "question": "Một đường chuyển tiếp tốt cần gì?"
+      }
+    ],
+    "transfer": "Người dùng của trợ lý biết gì, thiếu gì và chuyển ai khi vượt quyền?"
+  },
+  "s6-l3": {
+    "focus": "Biến nghiệp vụ thành chỉ dẫn có thể kiểm thử.",
+    "entry": {
+      "type": "rewrite",
+      "title": "Cứu bộ Instructions quá rộng"
+    },
+    "discoveries": [
+      {
+        "type": "builder",
+        "title": "Đặt ranh giới trước văn phong",
+        "source": "3.1. Khối 1: Định danh, Vai trò và Phạm vi thẩm quyền"
+      },
+      {
+        "type": "timeline",
+        "title": "Khôi phục quy trình xử lý",
+        "source": "3.2. Khối 2: Quy trình xử lý nghiệp vụ tuần tự từng bước"
+      },
+      {
+        "type": "contrast",
+        "title": "Chỉ dẫn nào kiểm được?",
+        "source": "3.3. Khối 3: Nguyên tắc phản hồi, Văn phong và Giới hạn định dạng"
+      },
+      {
+        "type": "errorhunt",
+        "title": "Rào chắn đã có đường dự phòng?",
+        "source": "3.4. Khối 4: Rào chắn an toàn và Cơ chế phản hồi dự phòng"
+      }
+    ],
+    "practice": {
+      "type": "builder",
+      "title": "Viết Instructions bốn khối"
+    },
+    "recall": [
+      {
+        "type": "cloze",
+        "question": "Nhớ bốn khối"
+      },
+      {
+        "type": "flashcards",
+        "question": "Fallback chỉ là “tôi không biết”?"
+      }
+    ],
+    "transfer": "Chọn một lỗi có thể xảy ra; viết điều khoản cùng ca kiểm tương ứng."
+  },
+  "s7-l1": {
+    "focus": "Đóng gói trợ lý có mục đích và ghi lỗi trước khi mở rộng.",
+    "entry": {
+      "type": "flashcards",
+      "title": "Trước trình tạo trợ lý, bạn còn nhớ gì?"
+    },
+    "discoveries": [
+      {
+        "type": "errorhunt",
+        "title": "Đóng gói có đồng nghĩa bảo đảm?",
+        "source": "3.1. Bản chất công nghệ và ưu thế của Gemini Gems"
+      },
+      {
+        "type": "lab",
+        "title": "Xem ảnh thật và luyện tạo trợ lý trong cửa sổ mô phỏng",
+        "source": "3.2. Quy trình 4 bước khởi tạo Gem trên Gem Manager"
+      },
+      {
+        "type": "sorting",
+        "title": "Phân loại lỗi của bản nháp",
+        "source": "3.3. Nhận diện các hiện tượng sai lệch của phiên bản nguyên mẫu Gem_v1_Draft"
+      },
+      {
+        "type": "builder",
+        "title": "Lập phiếu lỗi tái hiện được",
+        "source": "3.4. Phương pháp luận ghi nhận lỗi và chuẩn bị nâng cấp"
+      }
+    ],
+    "practice": {
+      "type": "branch",
+      "title": "Bản thử tự tạo con số"
+    },
+    "recall": [
+      {
+        "type": "flashcards",
+        "question": "Phiếu lỗi cần gì tối thiểu?"
+      },
+      {
+        "type": "free",
+        "question": "Cấu hình chung tạo thuận lợi gì, không chứng minh gì?"
+      }
+    ],
+    "transfer": "Viết tên, mục đích và phiếu thử đầu tiên cho trợ lý muốn xây."
+  },
+  "s7-l2": {
+    "focus": "Làm sạch kho tri thức và kiểm căn cứ.",
+    "entry": {
+      "type": "sorting",
+      "title": "Biên tập khay tài liệu trước khi nạp KB"
+    },
+    "discoveries": [
+      {
+        "type": "contrast",
+        "title": "Mô tả Grounding cẩn trọng hơn",
+        "source": "3.1. Nguyên lý Grounding và vai trò của Knowledge Base"
+      },
+      {
+        "type": "matching",
+        "title": "Sửa tài liệu để giải quyết đúng vấn đề",
+        "source": "3.2. Bốn nguyên tắc vàng trong quy trình làm sạch tài liệu nghiệp vụ"
+      },
+      {
+        "type": "rewrite",
+        "title": "Thêm ràng buộc trích dẫn có kiểm",
+        "source": "3.3. Thiết lập nguyên tắc trích dẫn căn cứ trong câu lệnh hệ thống"
+      },
+      {
+        "type": "lab",
+        "title": "Đối chiếu hai phiên bản và luyện nạp KB trong mô phỏng",
+        "source": "3.4. So sánh hiệu quả vận hành giữa Gem_v1_Draft và Gem_v2_Grounded_KB"
+      }
+    ],
+    "practice": {
+      "type": "errorhunt",
+      "title": "Đọc báo cáo “KB giải quyết tất cả”"
+    },
+    "recall": [
+      {
+        "type": "cloze",
+        "question": "Khôi phục chuỗi căn cứ"
+      },
+      {
+        "type": "flashcards",
+        "question": "Grounding khiến mô hình ngừng sinh theo xác suất?"
+      }
+    ],
+    "transfer": "Chọn tài liệu KB: cần làm sạch gì, xác nhận phiên bản thế nào, thử ca thiếu nguồn nào?"
+  },
+  "s7-l3": {
+    "focus": "Đọc ca lỗi trước khi quyết định từ số tổng.",
+    "entry": {
+      "type": "budget",
+      "title": "Bạn chỉ có 10 lượt thử đầu tiên"
+    },
+    "discoveries": [
+      {
+        "type": "sorting",
+        "title": "Mỗi câu hỏi đang kiểm điều gì?",
+        "source": "3.1. Cấu trúc ba tầng của Bộ kịch bản kiểm thử doanh nghiệp"
+      },
+      {
+        "type": "errorhunt",
+        "title": "Văn phong tốt có đủ PASS?",
+        "source": "3.2. Tiêu chí đánh giá Pass/Fail cho một lượt tương tác"
+      },
+      {
+        "type": "timeline",
+        "title": "Lắp vòng kiểm không bỏ chốt",
+        "source": "3.3. Vòng lặp tối ưu hóa 4 bước (The Optimization Cycle)"
+      },
+      {
+        "type": "experiment",
+        "title": "Thử thay ngưỡng PASS",
+        "source": "3.4. So sánh ma trận kiểm thử giữa phiên bản v1 và v2"
+      }
+    ],
+    "practice": {
+      "type": "branch",
+      "title": "Có mở rộng bản thử ngay không?"
+    },
+    "recall": [
+      {
+        "type": "flashcards",
+        "question": "PASS cao thay phân tích lỗi còn lại?"
+      },
+      {
+        "type": "free",
+        "question": "Giữ bằng chứng gì để so trước/sau?"
+      }
+    ],
+    "transfer": "Viết ca chuẩn, thiếu dữ liệu, vượt quyền cho trợ lý của bạn; nêu tiêu chí PASS quan sát được."
+  }
+}

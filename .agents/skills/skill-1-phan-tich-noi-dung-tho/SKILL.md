@@ -1,9 +1,12 @@
 ---
 name: skill-1-phan-tich-noi-dung-tho
-description: Bước 1 trong pipeline 3 bước thiết kế Slide bài giảng — Đọc nội dung thô bất kỳ (Word/PDF/outline/giáo trình), phân tích, trích xuất cấu trúc và chuẩn hóa thành Input sạch cho Skill 2 dựng cấu trúc slide-by-slide.
+description: DỰ PHÒNG, chỉ dùng khi người phụ trách yêu cầu slide theo template khác mẫu Rikkei; slide môn học dùng rikkei-course-slides. Bước 1 trong pipeline 3 bước thiết kế Slide bài giảng — Đọc nội dung thô bất kỳ (Word/PDF/outline/giáo trình), phân tích, trích xuất cấu trúc và chuẩn hóa thành Input sạch cho Skill 2 dựng cấu trúc slide-by-slide.
 ---
 
 # SKILL 1: Phân Tích & Chuẩn Hóa Nội Dung Thô (Content Intake)
+
+> **Trạng thái: dự phòng.** Slide môn học của PTIT làm theo [`rikkei-course-slides`](../rikkei-course-slides/SKILL.md). Bộ ba skill này chỉ dùng khi người phụ trách yêu cầu dựng theo một template khác.
+
 
 > **File này chỉ làm 1 việc:** đọc nội dung thô bất kỳ (chưa có cấu trúc
 > slide) và **đúc thành đúng khuôn INPUT** mà **Skill 2 — "Kiến Trúc Nội

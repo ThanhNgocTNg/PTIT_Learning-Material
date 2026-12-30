@@ -3,14 +3,14 @@ name: learning_material_verifier
 description: >-
   Kỹ năng thẩm định và kiểm toán học liệu độc lập (Quality Gate & Compliance Verifier).
   Tách biệt hoàn toàn với kỹ năng sản xuất tài nguyên. Tự động kích hoạt sau mỗi lần sản xuất học liệu
-  để kiểm tra toàn diện: cấu trúc bài đọc 5 phần, rubric BTVN 7 phần (cấm tuyệt đối markdown table),
-  essay 3 câu mức Nhớ, trắc nghiệm format QLĐT (tỷ lệ <= 1.35), 0 từ cấm, tính nhất quán doanh nghiệp.
+  để kiểm tra toàn diện: cấu trúc bài đọc 8 thành phần, rubric BTVN 7 phần (cấm tuyệt đối markdown table),
+  essay 3 câu gắn ngữ cảnh, trắc nghiệm theo 2 template LMS 16 cột và 14 cột (tỷ lệ <= 1.35), 0 từ cấm, tính nhất quán doanh nghiệp.
 ---
 
 # KỸ NĂNG: LEARNING MATERIAL VERIFIER (THẨM ĐỊNH & KIỂM TOÁN HỌC LIỆU ĐỘC LẬP)
 
 > **CỔNG CHẤT LƯỢNG NGHIỆM THU HỌC LIỆU ĐỘC LẬP (INDEPENDENT QUALITY ASSURANCE GATE)**  
-> **Áp dụng tại:** `D:\Tài nguyên học tập\` | **Cập nhật:** 10/2026
+> **Áp dụng tại:** thư mục gốc của repo | **Cập nhật:** 10/2026
 
 ---
 
@@ -25,17 +25,17 @@ description: >-
 
 ---
 
-## 🔍 2. KHUNG TIÊU CHÍ KIỂM TOÁN 6 TRỤ CỘT (THE 6-PILLAR QUALITY CHECKLIST)
+## 🔍 2. KHUNG TIÊU CHÍ KIỂM TOÁN
 
 ```
 ┌────────────────────────────────────────────────────────────────────────┐
 │                   HỆ THỐNG 7 TRỤ CỘT KIỂM TOÁN HỌC LIỆU                │
 ├─────────────────────────┬──────────────────────────────────────────────┤
-│ 1. Cấu trúc Bài đọc     │ 5 phần bắt buộc, Single Enterprise, UI Box   │
+│ 1. Cấu trúc Bài đọc     │ 8 thành phần, một doanh nghiệp mỗi Session   │
 │ 2. Cấu trúc BTVN        │ 7 phần, Rubric dạng list, CẤM Markdown Table │
-│ 3. Câu hỏi Tự luận      │ 3 câu mức Nhớ (Bloom 1), 100% Pure Markdown  │
-│ 4. Trắc nghiệm QLĐT     │ Sheet1, 4 dòng/câu, tỷ lệ đáp án <= 1.35     │
-│ 5. An toàn Nội dung     │ 0 từ cấm (GEMINI.md), văn phong học thuật    │
+│ 3. Câu hỏi Tự luận      │ 3 câu gắn ngữ cảnh, 100% Pure Markdown       │
+│ 4. Trắc nghiệm LMS      │ 16 cột và 14 cột, 1 dòng/câu, tỷ lệ <= 1.35  │
+│ 5. An toàn Nội dung     │ 0 từ cấm (QUY_CHUAN_TU_NGU_HOC_THUAT.md)     │
 │ 6. Nguồn dẫn & Dữ liệu  │ Kích hoạt fact_citation_auditor kiểm chứng   │
 │ 7. Vệ sinh Thư mục      │ CẤM file .bak trong output/, lưu tại backups │
 └─────────────────────────┴──────────────────────────────────────────────┘
@@ -60,10 +60,10 @@ description: >-
 - [ ] **Tiêu đề H1:** `# Bài tập về nhà: [Tên bài tập viết hoa chữ cái đầu, tuyệt đối không capslock toàn bộ]`.
 - [ ] **Đầy đủ đúng 7 phần bắt buộc & Trật tự 5 mức Bloom chuẩn (không đảo ngược `M2` và `M3`):**
   1. `## 1. Thông tin bài tập` (Mã bài, Học phần, Session, Lesson, Mã `CLO`, Mức độ Bloom theo đúng thứ tự `M1: VDCB [EASY] -> M2: VDNC [FAIR] -> M3: PT [MEDIUM] -> M4: ST [GOOD] -> M5: TK [EXCELLENT]`, Thời gian `<= 60 phút`).
-  2. `## 2. Bối cảnh` & `## 3. Tình huống` & `## 4. Dữ liệu / Thông tin đầu vào`: **Phân hóa độc lập trên cả 15 bài/Session** (cấm copy-paste cùng 1 đoạn văn hay cùng 1 bảng số liệu cố định cho 15 bài; cấm rò rỉ dữ liệu chỉ số cuối môn vào các buổi đầu môn; có dòng `*Ghi chú: Dữ liệu giả định phục vụ mục đích học tập.*` nếu là số liệu giả định).
+  2. `## 2. Bối cảnh` & `## 3. Tình huống` & `## 4. Dữ liệu / Thông tin đầu vào`: **Phân hóa độc lập trên cả 15 bài/Session** (môn kỹ năng `SKL`, `SSK` chỉ có 1 bài/Session, không báo thiếu bài và không xét thứ tự `M1..M5`; cấm copy-paste cùng 1 đoạn văn hay cùng 1 bảng số liệu cố định cho 15 bài; cấm rò rỉ dữ liệu chỉ số cuối môn vào các buổi đầu môn; có dòng `*Ghi chú: Dữ liệu giả định phục vụ mục đích học tập.*` nếu là số liệu giả định).
   3. `## 5. Nhiệm vụ thực hành` & `## 6. Yêu cầu sản phẩm đầu ra`: Độ sâu tư duy và mức tự chủ tăng dần thực chất từ `M1` đến `M5`.
   4. `## 7. Tiêu chí đánh giá sản phẩm (Rubric)`: **BẮT BUỘC ĐỊNH DẠNG 100% BULLET LIST** thiết kế đủ 5 mức chất lượng (*Xuất sắc, Giỏi, Khá, Trung bình, Yếu/Kém*), kiểm tra câu cuối kết thúc trọn vẹn không bị cắt cụt chữ.
-- [ ] 🚨 **RÀNG BUỘC SỐNG CÒN:** **TUYỆT ĐỐI KHÔNG DÙNG BẢNG MARKDOWN TABLE (`|---|`) TRONG RUBRIC BTVN**.
+- [ ] 🚨 **Ràng buộc bắt buộc:** **TUYỆT ĐỐI KHÔNG DÙNG BẢNG MARKDOWN TABLE (`|---|`) TRONG RUBRIC BTVN**.
 - [ ] **BTTH & Phiếu trình bày bài làm (`Practical_Lab.md`, `Phieu_Trinh_Bay_Bai_Lam.md`):** 4 Tasks định danh rõ mức Bloom & thời lượng phút (`<= 60 phút`); Phiếu trình bày đúng phân cấp `H1 -> H2` (cấm nhảy `# -> ###`), tách đủ **4 mục sản phẩm độc lập 1-1** với 4 Tasks (cấm gộp `Task 2 & 3`), bảng bọc `<div class="overflow-x-auto">`. Đồng bộ 100% `00_Tai_Lieu_Chung/` và `SOP/Handout/Rubric` theo phiên bản Syllabus mới nhất.
 
 ---
@@ -103,7 +103,7 @@ description: >-
 ---
 
 ### Trụ Cột 6: Thẩm Định Nguồn & Số Liệu Thực Nghiệm (Fact & Citation)
-- [ ] Tự động kích hoạt skill [`fact_citation_auditor`](file:///D:/Tài%20nguyên%20học%20tập/.agents/skills/fact_citation_auditor/SKILL.md) để:
+- [ ] Tự động kích hoạt skill [`fact_citation_auditor`](../fact_citation_auditor/SKILL.md) để:
   - Kiểm tra tính xác thực của danh ngôn, phát biểu của các chuyên gia / CEO.
   - Kiểm tra các định nghĩa lý thuyết có trích dẫn đúng nguyên bản học thuật.
   - Kiểm tra các số liệu thực chứng phải có nguồn dẫn hoặc có disclaimer giả định.
@@ -114,10 +114,10 @@ description: >-
 
 Khi thẩm định một môn học, Agent chạy trực tiếp script kiểm toán tự động:
 ```powershell
-python "D:\Tài nguyên học tập\scripts\common_utilities\verify_learning_material.py" --course "<Đường dẫn thư mục môn học>"
+python "scripts/common_utilities/verify_learning_material.py" --course "<Đường dẫn thư mục môn học>"
 ```
 
 ### Tiêu Chí Xếp Hạng Kết Quả:
-- 🟢 **PASS (ĐẠT CHUẨN XUẤT BẢN):** 100% các tiêu chí đều đạt, 0 lỗi vi phạm. Sẵn sàng bàn giao hoặc upload LMS.
+- 🟢 **PASS (ĐẠT CHUẨN XUẤT BẢN):** 100% các tiêu chí đều đạt, 0 lỗi vi phạm. Sẵn sàng bàn giao; chỉ đưa lên LMS khi người phụ trách yêu cầu.
 - 🟡 **WARNING (CẦN LƯU Ý):** Có khuyến nghị tối ưu (ví dụ: bổ sung thêm 1 nguồn tài liệu tham khảo), nhưng không vi phạm các quy tắc nghiêm ngặt.
 - 🔴 **FAIL (CHẶN NGHIỆM THU):** Có ít nhất 1 lỗi vi phạm cấu trúc (vỡ markdown table rubric, từ cấm, tỷ lệ quiz > 1.35, thiếu phần bắt buộc). Bắt buộc sửa chữa trước khi tiếp tục.

@@ -1,0 +1,5 @@
+node_modules/
+example/readings/
+example/*.html
+example/course-manifest.json
+.work/

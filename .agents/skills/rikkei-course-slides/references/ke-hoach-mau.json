@@ -1,0 +1,7 @@
+[
+  {"trang": "bia", "nhan": "MÃ MÔN · SESSION 01", "tieu_de": "TÊN BUỔI HỌC", "ghi_chu": "Giới thiệu buổi học và cách làm việc trong 120 phút."},
+  {"trang": "muc_tieu", "tieu_de": "MỤC TIÊU", "noi_dung": ["Tính tỷ lệ chuyển đổi từ bảng số liệu", "Chọn khâu cần kiểm tra khi số đơn giảm", "Trình bày đề xuất kèm căn cứ"], "ghi_chu": "Nêu sản phẩm cần có cuối buổi."},
+  {"trang": "chuyen_phan", "tieu_de": "BÀI 1. ĐỌC CHỈ SỐ CHUYỂN ĐỔI", "ghi_chu": "Liên hệ với bài đọc đã giao trước buổi."},
+  {"trang": "noi_dung", "tieu_de": "Lượt xem tăng, số đơn giảm", "ghi_chu": "Câu hỏi gợi mở: nên kiểm tra khâu nào trước? Nguồn: dữ liệu giả định của bài đọc."},
+  {"trang": "ket_thuc", "tieu_de": "CẢM ƠN CÁC BẠN", "ghi_chu": "Nhắc sản phẩm nộp và thời hạn."}
+]

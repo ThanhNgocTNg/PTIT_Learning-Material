@@ -1,9 +1,12 @@
 ---
 name: skill-3-thiet-ke-slide-tu-template
-description: Bước 3 trong pipeline 3 bước thiết kế Slide bài giảng — Thiết kế slide PowerPoint (.pptx) từ template bất kỳ bằng thao tác OOXML trực tiếp, trích xuất Design Tokens và tạo slide hoàn chỉnh qua validator.
+description: DỰ PHÒNG, chỉ dùng khi người phụ trách yêu cầu slide theo template khác mẫu Rikkei; slide môn học dùng rikkei-course-slides. Bước 3 trong pipeline 3 bước thiết kế Slide bài giảng — Thiết kế slide PowerPoint (.pptx) từ template bất kỳ bằng thao tác OOXML trực tiếp, trích xuất Design Tokens và tạo slide hoàn chỉnh qua validator.
 ---
 
 # SKILL 3: Thiết Kế Slide Từ Template (Design & Kỹ Thuật)
+
+> **Trạng thái: dự phòng.** Slide môn học của PTIT làm theo [`rikkei-course-slides`](../rikkei-course-slides/SKILL.md). Bộ ba skill này chỉ dùng khi người phụ trách yêu cầu dựng theo một template khác.
+
 
 > **File này chỉ quyết định HÌNH THỨC** — không quyết định nội dung/cấu trúc
 > bài giảng (xem **Skill 2 — "Kiến Trúc Nội Dung Bài Giảng Đa Lĩnh Vực"**,

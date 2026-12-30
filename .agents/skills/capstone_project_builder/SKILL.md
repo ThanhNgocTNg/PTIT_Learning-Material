@@ -8,10 +8,10 @@ description: Kỹ năng kiến trúc và sản xuất trọn bộ học liệu M
 > **Nguồn chuẩn hóa:** Đúc kết trực tiếp từ mô hình Dự án Cuối Học kỳ 3 K25 (`PRJ301 / PRJ303 – Dự án Chuyển đổi số và Phân tích dữ liệu kinh doanh`). Áp dụng cho các học phần Dự án tích hợp liên môn (`PRJ101`, `PRJ202`, `PRJ301`, `PRJ303`, `PRJ404`).
 >
 > **Bộ tài liệu kỹ thuật chi tiết bắt buộc đọc kèm khi triển khai:**
-> 1. **Cách trình bày & thông số OOXML Word (`.docx`):** [`references/01_QUY_CHUAN_TRINH_BAY_DOCX.md`](file:///d:/Tài%20nguyên%20học%20tập/.agents/skills/capstone_project_builder/references/01_QUY_CHUAN_TRINH_BAY_DOCX.md) và thư viện dựng `.docx` chuẩn [`scripts/docx_prj_theme.py`](file:///d:/Tài%20nguyên%20học%20tập/.agents/skills/capstone_project_builder/scripts/docx_prj_theme.py).
-> 2. **Cách thiết kế & sinh bộ dữ liệu 9 ngành (`800K – 2,6M dòng/case`):** [`references/02_KIEN_TRUC_DU_LIEU_9_NGANH.md`](file:///d:/Tài%20nguyên%20học%20tập/.agents/skills/capstone_project_builder/references/02_KIEN_TRUC_DU_LIEU_9_NGANH.md).
-> 3. **Kịch bản triển khai, điều phối lớp học & bảo vệ 10 buổi:** [`references/03_KICH_BAN_TRIEN_KHAI_10_BUOI.md`](file:///d:/Tài%20nguyên%20học%20tập/.agents/skills/capstone_project_builder/references/03_KICH_BAN_TRIEN_KHAI_10_BUOI.md).
-> 4. **Kho bản trích xuất mẫu 9 ngành tham chiếu:** `d:\Tài nguyên học tập\references\PRJ301_K25_Model\`.
+> 1. **Cách trình bày & thông số OOXML Word (`.docx`):** [`references/01_QUY_CHUAN_TRINH_BAY_DOCX.md`](references/01_QUY_CHUAN_TRINH_BAY_DOCX.md) và thư viện dựng `.docx` chuẩn [`scripts/docx_prj_theme.py`](scripts/docx_prj_theme.py).
+> 2. **Cách thiết kế & sinh bộ dữ liệu 9 ngành (`800K – 2,6M dòng/case`):** [`references/02_KIEN_TRUC_DU_LIEU_9_NGANH.md`](references/02_KIEN_TRUC_DU_LIEU_9_NGANH.md).
+> 3. **Kịch bản triển khai, điều phối lớp học & bảo vệ 10 buổi:** [`references/03_KICH_BAN_TRIEN_KHAI_10_BUOI.md`](references/03_KICH_BAN_TRIEN_KHAI_10_BUOI.md).
+> 4. **Kho bản trích xuất mẫu 9 ngành tham chiếu:** `references/PRJ301_K25_Model/` ở thư mục gốc của repo.
 
 ---
 
