@@ -18,7 +18,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = r"d:\Tài nguyên học tập"
 COURSE_DIR = os.path.join(
-    ROOT, r"output\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+    ROOT, r"Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 )
 MANIFEST_PATH = os.path.join(ROOT, r"scripts\by_course\da301\drive_manifest.json")
 

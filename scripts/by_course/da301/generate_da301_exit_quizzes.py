@@ -23,7 +23,7 @@ from da301_quiz_helper import save_exit_quiz_14col
 WORKSPACE_ROOT = r"d:\Tài nguyên học tập"
 COURSE_DIR = os.path.join(
     WORKSPACE_ROOT,
-    "output", "QTKD K25",
+    "Học liệu đầu ra", "QTKD K25",
     "DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 )
 BAK_DIR = os.path.join(

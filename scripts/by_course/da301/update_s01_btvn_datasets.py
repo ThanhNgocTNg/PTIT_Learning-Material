@@ -78,7 +78,7 @@ BT2_BT3_SECTION_3 = """## 3. Dữ liệu đầu vào
 """
 
 def main():
-    base_dir = r"output\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent\Session 01 - Thiết kế hệ thống Agentic Data Analytics\BTVN"
+    base_dir = r"Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent\Session 01 - Thiết kế hệ thống Agentic Data Analytics\BTVN"
     files = sorted(glob.glob(os.path.join(base_dir, "*.md")))
     print(f"Bắt đầu xử lý {len(files)} tệp BTVN tại Session 01...")
 

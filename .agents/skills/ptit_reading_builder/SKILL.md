@@ -20,7 +20,7 @@ Kỹ năng này định nghĩa bộ tiêu chuẩn cấu trúc và giao diện b�
 
 
 ## 0.2. Quy định Lưu trữ Tệp Sao lưu (.bak / Backup)
-- **TUYỆT ĐỐI KHÔNG lưu file .bak hoặc file tạm** trực tiếp trong thư mục Bài đọc/ hay bất kỳ thư mục con nào của output/.
+- **TUYỆT ĐỐI KHÔNG lưu file .bak hoặc file tạm** trực tiếp trong thư mục Bài đọc/ hay bất kỳ thư mục con nào của Học liệu đầu ra/.
 - Mọi bản sao lưu trước khi cập nhật nội dung bài đọc BẮT BUỘC phải lưu tại backups/output_bak/... theo đúng cấu trúc đường dẫn tương đối.
 
 ## 0.3. Tiêu chuẩn Ngôn ngữ Phổ thông & Quy trình Chung (Plain Business Language & Standard General Workflow)

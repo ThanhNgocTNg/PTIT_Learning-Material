@@ -2,7 +2,7 @@
 name: direct_material_generator
 description: >-
   Quy trình điều phối sản xuất học liệu một môn học: nạp PM từ Khung chương trình/01_Course_PMs, phân loại hệ môn, chọn skill cho từng loại học liệu,
-  lưu vào output/, kiểm toán chất lượng, và đưa lên LMS khi người phụ trách yêu cầu.
+  lưu vào Học liệu đầu ra/, kiểm toán chất lượng, và đưa lên LMS khi người phụ trách yêu cầu.
 ---
 
 # DIRECT MATERIAL GENERATOR — MASTER ORCHESTRATOR WORKFLOW
@@ -16,7 +16,7 @@ Kỹ năng này biến agent thành một **Master Orchestrator Agent**, chịu 
 1. **Nạp dữ liệu đầu vào** từ thư mục quy hoạch PM trung tâm.
 2. **Nhận diện chính xác hệ môn học** để điều hướng đúng bộ kỹ năng (Skill Routing), **tuyệt đối không nhầm lẫn** giữa môn Kinh doanh và môn Lập trình.
 3. **Sản xuất trọn bộ học liệu** theo chuẩn sư phạm PTIT x Rikkei Education và tiêu chuẩn render LMS AI mới nhất.
-4. **Xuất bản thành phẩm duy nhất** vào cây thư mục Single Source of Truth (`output/`).
+4. **Xuất bản thành phẩm duy nhất** vào cây thư mục Single Source of Truth (`Học liệu đầu ra/`).
 5. **Kiểm toán chất lượng (Audit)** và đưa lên LMS qua MCP khi người phụ trách yêu cầu.
 
 ---
@@ -27,7 +27,7 @@ Kỹ năng này biến agent thành một **Master Orchestrator Agent**, chịu 
 flowchart TD
     Step1["Bước 1: Nạp PM\n(Khung chương trình/01_Course_PMs/)"] --> Step2["Bước 2: Phân loại Môn & Điều hướng Skill\n(.agents\\DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md)"]
     Step2 --> Step3["Bước 3: Biên soạn Học liệu Chuẩn\n(Reading, BTVN 7 phần, Quiz 16 cột và 14 cột, Lab)"]
-    Step3 --> Step4["Bước 4: Xuất bản Thư mục Đích Chuẩn\n(output/[Khóa]/[Mã] - [Tên]/)"]
+    Step3 --> Step4["Bước 4: Xuất bản Thư mục Đích Chuẩn\n(Học liệu đầu ra/[Khóa]/[Mã] - [Tên]/)"]
     Step4 --> Step5["Bước 5: Kiểm toán Chất lượng\n(fair-material-auditor & scripts\\by_course\\)"]
     Step5 -->|Khi được yêu cầu| Step6["Bước 6: Đồng bộ LMS\n(LMS MCP Tools)"]
 ```
@@ -83,11 +83,11 @@ flowchart TD
 ### BƯỚC 4: Xuất Bản Vào Thư Mục Đích Duy Nhất (Single Source of Truth)
 
 Toàn bộ sản phẩm hoàn thành **CHỈ ĐƯỢC PHÉP LƯU TRỮ TẠI THƯ MỤC THÀNH PHẨM DUY NHẤT**:
-👉 [**`output/[QTKD K25 hoặc QTKD K26]/[Mã môn] - [Tên môn]/`**](../../../output/)
+👉 [**`Học liệu đầu ra/[QTKD K25 hoặc QTKD K26]/[Mã môn] - [Tên môn]/`**](../../../Học%20liệu%20đầu%20ra/)
 
 **Cấu trúc thư mục buổi học chuẩn (áp dụng đồng nhất mọi môn):**
 ```text
-output/[QTKD K25 | QTKD K26]/[Mã môn] - [Tên môn]/
+Học liệu đầu ra/[QTKD K25 | QTKD K26]/[Mã môn] - [Tên môn]/
 ├── 00_Tai_Lieu_Chung/                     <-- Glossary, Workbook, tài liệu chung toàn môn (nếu có)
 └── Session [XX] - [Tên Buổi Học]/
     ├── Bai_Doc/                           <-- Reading + Essay của các Lesson
@@ -112,7 +112,7 @@ output/[QTKD K25 | QTKD K26]/[Mã môn] - [Tên môn]/
 
 1. **Lệnh thực thi tự động (Master CLI Command):**
    ```powershell
-   python "scripts/common_utilities/verify_learning_material.py" --course "output/[QTKD K25 hoặc QTKD K26]/[Mã môn] - [Tên môn]"
+   python "scripts/common_utilities/verify_learning_material.py" --course "Học liệu đầu ra/[QTKD K25 hoặc QTKD K26]/[Mã môn] - [Tên môn]"
    ```
 2. **Khung thẩm định 7 trụ cột tự động:**
    - [x] **Trụ cột 1 (Cấu trúc thư mục):** Nguyên tử hóa theo Session, không file rác.

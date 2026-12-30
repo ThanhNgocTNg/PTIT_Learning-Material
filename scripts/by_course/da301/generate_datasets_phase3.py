@@ -18,7 +18,7 @@ import numpy as np
 random.seed(42)
 np.random.seed(42)
 
-BASE_DIR = r"output\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+BASE_DIR = r"Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 
 # ==============================================================================
 # SESSION 12: PNJ - EXECUTIVE KPI & REPORTING INTELLIGENCE

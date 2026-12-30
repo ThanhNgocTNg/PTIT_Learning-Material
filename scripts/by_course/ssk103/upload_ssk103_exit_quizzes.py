@@ -14,7 +14,7 @@ ctx = ssl.create_default_context()
 ctx.check_hostname = False
 ctx.verify_mode = ssl.CERT_NONE
 
-base_dir = r"d:\Tài nguyên học tập\output\SSK103 - Tư duy phân tích"
+base_dir = r"d:\Tài nguyên học tập\Học liệu đầu ra\SSK103 - Tư duy phân tích"
 
 exit_files = [
     ("Session 01 - Tổng quan về tư duy phân tích", "SSK103_S01_Exit_Quiz.xlsx", "[SSK103] Session 01 - Exit Quiz"),

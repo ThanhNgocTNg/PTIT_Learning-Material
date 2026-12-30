@@ -7,7 +7,7 @@ cho toàn bộ 14 Session của học phần DA101 - Data Analyst Foundation.
 
 import os
 
-COURSE_ROOT = r"d:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation"
+COURSE_ROOT = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
 
 SESSIONS = [
     ("Session 01 - Tổng quan về phân tích dữ liệu", "Highlands Coffee", "Phân biệt Data - Information - Insight và quy trình 4 bước"),

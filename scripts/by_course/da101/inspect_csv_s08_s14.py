@@ -1,6 +1,6 @@
 import csv, json, pathlib
 
-base_course = pathlib.Path(r'd:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation')
+base_course = pathlib.Path(r'd:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation')
 out = []
 
 for i in range(8, 15):

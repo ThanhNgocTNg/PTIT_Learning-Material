@@ -20,7 +20,7 @@ import glob
 
 ROOT = r"d:\Tài nguyên học tập"
 COURSE_DIR = os.path.join(
-    ROOT, "output", "QTKD K26", "DA101 - Data Analyst Foundation"
+    ROOT, "Học liệu đầu ra", "QTKD K26", "DA101 - Data Analyst Foundation"
 )
 CT_PATH = os.path.join(ROOT, "scripts", "by_course", "da101", "da101_control_totals.json")
 

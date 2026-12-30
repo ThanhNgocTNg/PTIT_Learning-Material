@@ -13,7 +13,7 @@ import glob
 import re
 
 WORKSPACE_ROOT = r"d:\Tài nguyên học tập"
-COURSE_ROOT = os.path.join(WORKSPACE_ROOT, "output", "QTKD K26", "DA101 - Data Analyst Foundation")
+COURSE_ROOT = os.path.join(WORKSPACE_ROOT, "Học liệu đầu ra", "QTKD K26", "DA101 - Data Analyst Foundation")
 BACKUP_ROOT = os.path.join(WORKSPACE_ROOT, "backups", "output_bak")
 
 filler_patterns = [

@@ -10,7 +10,7 @@ from docx.oxml.ns import qn
 
 ROOT = r"d:\Tài nguyên học tập"
 BAK_ROOT = os.path.join(ROOT, "backups", "output_bak")
-DA_DIR = os.path.join(ROOT, "output", "QTKD K26", "DA101 - Data Analyst Foundation")
+DA_DIR = os.path.join(ROOT, "Học liệu đầu ra", "QTKD K26", "DA101 - Data Analyst Foundation")
 
 def backup_file(path):
     rel = os.path.relpath(path, ROOT)

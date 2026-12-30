@@ -1,6 +1,6 @@
 ---
 name: qtkd-lesson-generator
-description: Tự động hóa sản xuất trọn bộ học liệu môn Quản trị Kinh doanh từ Syllabus theo chuẩn LMS K26 thống nhất (áp dụng chung cho cả K25 & K26), AGENTS.md và FAIR-by-Design. Xuất bản thẳng vào output/.
+description: Tự động hóa sản xuất trọn bộ học liệu môn Quản trị Kinh doanh từ Syllabus theo chuẩn LMS K26 thống nhất (áp dụng chung cho cả K25 & K26), AGENTS.md và FAIR-by-Design. Xuất bản thẳng vào Học liệu đầu ra/.
 ---
 
 # KỸ NĂNG: QTKD LESSON GENERATOR (TẠO TỰ ĐỘNG HỌC LIỆU QTKD CHUẨN LMS)
@@ -13,7 +13,7 @@ description: Tự động hóa sản xuất trọn bộ học liệu môn Quản
 2. Xác minh: `course_code`, `session_number`, `session_title`, `lesson_number`, `lesson_title`, mục tiêu KUD và doanh nghiệp xuyên suốt.
 
 ### Bước 2: Thiết lập Thư mục Đầu ra Chuẩn Hóa
-- Thư mục đích bắt buộc: `output/[Thư mục khóa]/[Mã môn] - [Tên môn]/Session [XX] - [Tên Buổi]/`
+- Thư mục đích bắt buộc: `Học liệu đầu ra/[Thư mục khóa]/[Mã môn] - [Tên môn]/Session [XX] - [Tên Buổi]/`
 - Chia đúng các thư mục con chuẩn: `Bai_Doc/`, `Quiz/`, `BTTH/`, `BTVN/`, và `Datasets/` (nếu có dữ liệu CSV); tài liệu chung toàn môn đặt tại `00_Tai_Lieu_Chung/`.
 
 ### Bước 3: Sinh Học Liệu Theo Tiêu Chuẩn LMS Thống Nhất
@@ -31,6 +31,6 @@ description: Tự động hóa sản xuất trọn bộ học liệu môn Quản
 ### Bước 4: Thẩm Định Chất Lượng & Đồng Bộ LMS
 1. Chạy kiểm toán tự động:
    ```powershell
-   python "scripts/common_utilities/verify_learning_material.py" --course "output/[Thư mục khóa]/[Mã môn] - [Tên môn]"
+   python "scripts/common_utilities/verify_learning_material.py" --course "Học liệu đầu ra/[Thư mục khóa]/[Mã môn] - [Tên môn]"
    ```
 2. Chỉ đồng bộ lên LMS (`lms_*`) sau khi đạt PASS 100% (0 lỗi).

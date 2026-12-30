@@ -24,15 +24,15 @@ Kho lưu trữ tập trung toàn bộ học liệu đào tạo (khóa **QTKD K25
 | **`.agents/`** | Bộ não điều phối Agent: `AGENTS.md`, `DANH_MUC_VA_HUONG_DAN_SU_DUNG_SKILLS.md` và toàn bộ thư mục `skills/` (`SKILL.md`). | **Đọc bắt buộc**; chỉ sửa khi User yêu cầu cập nhật quy chuẩn/skill. | Không lưu file tạm hay log trong `.agents/`. |
 | **`Khung chương trình/`** | Kho Khung chương trình (Syllabus / Course PM) gốc đầu vào (`01_Course_PMs/`, `02_Outlines_27_Courses/`). | **Chỉ đọc (Read-Only)** làm nguồn sự thật (Source of Truth) về CLO, Session, Lesson. | Không tự ý sửa PM gốc khi chưa có chỉ đạo. |
 | **`learning_material/resources/`** | Các file Template chính thức (`Lesson quiz template.xlsx` 16 cột, `Exit quiz template.xlsx` 14 cột...). | **Chỉ đọc / Clone làm khuôn**. | Không ghi đè file template gốc; luôn clone ra file đích. |
-| **`output/QTKD K25/`, `output/QTKD K26/`** | **Kho học liệu gốc** (bài đọc `.md`, tự luận, quiz, BTTH, BTVN, dataset), chia theo khóa `QTKD K25/` và `QTKD K26/`. Môn đã có thư mục ở đây là đã xong, giữ nguyên. | **Đọc & Ghi** (chỉ ghi sau khi backup bản cũ sang `backups/output_bak/`). | **CẤM tuyệt đối** lưu `.py`, `.ps1`, `.tmp`, `.bak`, `_Archive` bên trong. |
-| **`output/html/`** | Bài đọc HTML tương tác của môn mới, dựng từ bài đọc `.md` (tạo khi có môn đầu tiên). | **Đọc & Ghi** bằng skill `html-course-builder`. | Không sửa tay tệp HTML đã dựng. Bộ HTML của môn cũ nằm ở repo `PTIT_Readings`. |
-| **`output/slides/`** | Slide `.pptx` theo buổi của môn mới (tạo khi có môn đầu tiên). | **Đọc & Ghi** bằng skill `rikkei-course-slides`. | Slide môn cũ nằm ở repo `PTIT_Slides`. |
+| **`Học liệu đầu ra/QTKD K25/`, `Học liệu đầu ra/QTKD K26/`** | **Kho học liệu gốc** (bài đọc `.md`, tự luận, quiz, BTTH, BTVN, dataset), chia theo khóa `QTKD K25/` và `QTKD K26/`. Môn đã có thư mục ở đây là đã xong, giữ nguyên. | **Đọc & Ghi** (chỉ ghi sau khi backup bản cũ sang `backups/output_bak/`). | **CẤM tuyệt đối** lưu `.py`, `.ps1`, `.tmp`, `.bak`, `_Archive` bên trong. |
+| **`Học liệu đầu ra/html/`** | Bài đọc HTML tương tác của môn mới, dựng từ bài đọc `.md` (tạo khi có môn đầu tiên). | **Đọc & Ghi** bằng skill `html-course-builder`. | Không sửa tay tệp HTML đã dựng. Bộ HTML của môn cũ nằm ở repo `PTIT_Readings`. |
+| **`Học liệu đầu ra/slides/`** | Slide `.pptx` theo buổi của môn mới (tạo khi có môn đầu tiên). | **Đọc & Ghi** bằng skill `rikkei-course-slides`. | Slide môn cũ nằm ở repo `PTIT_Slides`. |
 | **`Feedback/`** | Toàn bộ file phản hồi giảng viên, báo cáo đánh giá học liệu (`.xlsx`, `.md`, `.json`) qua các vòng. | **Đọc** làm đầu vào cho Luồng xử lý Feedback; ghi báo cáo tổng hợp khi cần. | Giữ nguyên file feedback gốc của giảng viên. |
 | **`references/`** | Học liệu mẫu tham chiếu kiến trúc (ví dụ `PRJ301_K25_Model/` làm chuẩn cho các môn Capstone `PRJ*`). | **Chỉ đọc (Read-Only)**. | Dùng để học cấu trúc/ERD/Rubric chuẩn, không sửa đổi. |
 | **`scripts/`** | Mã nguồn Python/PowerShell tự động hóa sản xuất, kiểm định và đồng bộ LMS (`by_course/<mã_môn>/`, `common_utilities/`). | **Đọc & Ghi** thoải mái khi viết script tự động hóa. | **Cấm ghi cứng token/secret**; đọc token từ `$env:LMS_TOKEN`. |
 | **`backups/`** *(gitignored)* | Kho sao lưu cục bộ (`backups/output_bak/<đường_dẫn_tương_đối>`). | **Chỉ ghi bản sao lưu trước khi sửa file**. | Không đẩy lên GitHub (đã nằm trong `.gitignore`). |
 
-### 1.2. Cấu trúc Chuẩn bên trong Mỗi Môn Học (`output/<Khóa>/<Mã môn - Tên môn>/`)
+### 1.2. Cấu trúc Chuẩn bên trong Mỗi Môn Học (`Học liệu đầu ra/<Khóa>/<Mã môn - Tên môn>/`)
 
 - **Môn học chuẩn (`MAN`, `MKT`, `SEL`, `DA`, `AI`, `BI`, `SKL`, `SSK`...):**
   ```text
@@ -60,7 +60,7 @@ Kho lưu trữ tập trung toàn bộ học liệu đào tạo (khóa **QTKD K25
 ```mermaid
 flowchart LR
     PM["Khung chương trình/ (Syllabus)"] --> W1["Luồng 1: Sản xuất học liệu"]
-    W1 --> OUT["output/"]
+    W1 --> OUT["Học liệu đầu ra/"]
     FB["Feedback/ (GV review)"] --> W2["Luồng 2: Xử lý Feedback"]
     W2 -->|Backup trước| BAK["backups/output_bak/"]
     W2 --> OUT
@@ -78,12 +78,12 @@ flowchart LR
    - `SKL* / SSK*` → `soft_skills_material_builder`
    - `MAN* / MKT* / SEL* / DA* / AI* / BI*` → `direct_material_generator` + `ptit_reading_builder` + `ptit_homework_builder` + `lxd-quiz-architect` + `quizz_session` + `btth-case-study-designer`
    - `PRJ*` → `capstone_project_builder`
-3. **Sản xuất vào `output/<Khóa>/<Mã môn>/`:** Tuân thủ đúng cấu trúc 5 thư mục con (`Bai_Doc`, `Quiz`, `BTTH`, `BTVN`, `Datasets`).
+3. **Sản xuất vào `Học liệu đầu ra/<Khóa>/<Mã môn>/`:** Tuân thủ đúng cấu trúc 5 thư mục con (`Bai_Doc`, `Quiz`, `BTTH`, `BTVN`, `Datasets`).
 4. **Nghiệm thu Quality Gate:** Chạy bộ kiểm định (`learning_material_verifier`, `fact_citation_auditor`, script audit riêng) đảm bảo `0` từ cấm, `0` emoji, `0` rò rỉ kiến thức chưa học, `max/min <= 1.35` cho Quiz, `0` bảng Markdown trong Rubric BTVN.
 5. **Chuẩn hóa định dạng Excel gốc:** Mở và lưu lại toàn bộ `*_Exit_Quiz.xlsx` qua Microsoft Excel COM (`Excel.Application`) với định dạng **Number (`0.00`)** cho cột `C` (`points`), `E` (`difficulty`), `J` (`isCorrect`).
 
 ### Luồng 2: Tiếp nhận & Xử lý Feedback Giảng viên
-1. **Phân tích & Phát hiện xung đột:** Đọc file trong `Feedback/`, đối chiếu trực tiếp với học liệu hiện có trên `output/` để tách rõ lỗi thực tế vs mục đã sửa vs xung đột yêu cầu, trình bày phương án để User chốt.
+1. **Phân tích & Phát hiện xung đột:** Đọc file trong `Feedback/`, đối chiếu trực tiếp với học liệu hiện có trên `Học liệu đầu ra/` để tách rõ lỗi thực tế vs mục đã sửa vs xung đột yêu cầu, trình bày phương án để User chốt.
 2. **Sao lưu bắt buộc:** Copy toàn bộ file sắp chỉnh sửa sang `backups/output_bak/` (giữ nguyên đường dẫn tương đối).
 3. **Thực thi chỉnh sửa có mục tiêu:** Sửa theo đúng phạm vi đã chốt (ví dụ: chỉ sửa nội dung `.md` nếu User tự sửa HTML; giữ nguyên bảng gốc Google Drive IDs nếu chỉ cập nhật dữ liệu; cập nhật đồng thời `.md` và `.docx` cho Phiếu BTTH).
 4. **Tái kiểm định:** Chạy lại Quality Gate + lưu Excel COM cho các Quiz đã sửa.
@@ -103,12 +103,12 @@ flowchart LR
 ### Luồng 5: Dựng bài đọc HTML tương tác
 1. Bài đọc `.md` của môn đã đạt kiểm định và được duyệt.
 2. Theo skill `html-course-builder`: lập kế hoạch hoạt động cho cả môn, làm một bài mẫu, rồi mới nhân ra.
-3. Dựng bằng bộ khởi tạo vào `output/html/<Mã môn>/`; kiểm bằng `validate.js --browser` và xem ảnh chụp.
+3. Dựng bằng bộ khởi tạo vào `Học liệu đầu ra/html/<Mã môn>/`; kiểm bằng `validate.js --browser` và xem ảnh chụp.
 4. Bản HTML là bản đưa lên LMS. Sửa nội dung thì sửa `.md` trước rồi dựng lại.
 
 ### Luồng 6: Thiết kế Slide Bài giảng PowerPoint (`.pptx`)
 - Theo skill `rikkei-course-slides`: đọc học liệu của buổi → lập kế hoạch từng trang → dựng từ mẫu `[RE]` → `rikkei_deck.py check` → kết xuất và xem từng trang.
-- Lưu tại `output/slides/<Mã môn>/<Mã môn>_Session_<NN>.pptx`.
+- Lưu tại `Học liệu đầu ra/slides/<Mã môn>/<Mã môn>_Session_<NN>.pptx`.
 - Bộ `skill-1`, `skill-2`, `skill-3` là phương án dự phòng, chỉ dùng khi người phụ trách yêu cầu dựng theo template khác.
 
 ### Luồng 7: Đồng bộ Git Đa Agent (Multi-Agent Collaboration)
@@ -120,8 +120,8 @@ flowchart LR
 
 1. **Zero-Deletion Policy (Cấm tự ý xóa):**
    - Tuyệt đối không chạy lệnh xóa (`rm`, `del`, `Remove-Item`, `shutil.rmtree`, `git clean -f`...) khi chưa có chỉ đạo trực tiếp bằng văn bản từ User.
-   - Khi cần sửa/ghi đè bất kỳ tệp học liệu nào trong `output/`, **bắt buộc sao lưu trước** vào `backups/output_bak/<đường_dẫn_tương_đối>` (thư mục `backups/` đã được gitignore).
-   - **Cấm tuyệt đối** lưu script `.py`/`.ps1`, file `.tmp`, `.bak` trong `output/`.
+   - Khi cần sửa/ghi đè bất kỳ tệp học liệu nào trong `Học liệu đầu ra/`, **bắt buộc sao lưu trước** vào `backups/output_bak/<đường_dẫn_tương_đối>` (thư mục `backups/` đã được gitignore).
+   - **Cấm tuyệt đối** lưu script `.py`/`.ps1`, file `.tmp`, `.bak` trong `Học liệu đầu ra/`.
 2. **Anti-Confusion Skill Routing (Chọn đúng Skill theo hệ môn):**
    - **Kỹ năng mềm (`SKL*`, `SSK*`):** Dùng `.agents/skills/soft_skills_material_builder/SKILL.md` — không gượng ép Case Study doanh nghiệp; tập trung tình huống sinh viên/cá nhân và Dự án Cá nhân Tích lũy.
    - **Kinh doanh, Quản trị, Dữ liệu, AI (`MAN*`, `SEL*`, `MKT*`, `DA*`, `BI*`, `AI*`):** Dùng `direct_material_generator` / `qtkd-lesson-generator` + các skill chuyên biệt (`ptit_reading_builder`, `ptit_homework_builder`, `lxd-quiz-architect`, `quizz_session`, `btth-case-study-designer`).
@@ -183,10 +183,10 @@ python scripts/by_course/ai101/sync_ai101_to_lms.py
    git pull --rebase origin main
    ```
 2. **Phân vùng theo môn học hoặc dùng nhánh riêng (`branch`) cho từng đợt lớn:**
-   - Tránh để 2 Agent chỉnh sửa cùng 1 thư mục môn học (`output/.../<Mã môn>/`) song song trên cùng nhánh `main`.
+   - Tránh để 2 Agent chỉnh sửa cùng 1 thư mục môn học (`Học liệu đầu ra/.../<Mã môn>/`) song song trên cùng nhánh `main`.
    - Khuyến nghị đặt tên nhánh theo công việc: `feat/<ma_mon>-<noi_dung>` hoặc `fix/<ma_mon>-fb<so>` (ví dụ `fix/da101-fb3`, `feat/skl104-exit-quiz`).
 3. **Checklist bắt buộc trước mỗi lần `git commit` & `git push`:**
-   - [ ] Kiểm tra `git status` — không có file `.tmp`, `.bak`, `.env`, `backups/` hay file rác trong `output/`.
+   - [ ] Kiểm tra `git status` — không có file `.tmp`, `.bak`, `.env`, `backups/` hay file rác trong `Học liệu đầu ra/`.
    - [ ] Đảm bảo **0 token/secret** (`eyJ...`, `AIza...`, `ghp_...`) trong các file thay đổi.
    - [ ] Viết commit message rõ mã môn & phạm vi thay đổi (ví dụ: `fix(DA101): update S05-S06 exit quizzes and add BTTH docx templates`).
    - [ ] Chạy `git pull --rebase origin main` rồi `git push`.

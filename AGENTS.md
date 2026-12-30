@@ -6,9 +6,9 @@
 
 ## 1. Bốn điều phải nhớ
 
-1. **Môn đã xong thì để nguyên.** Mọi môn đã có thư mục trong `output/QTKD K25/` và `output/QTKD K26/` (danh sách ở mục 4) được coi là đã xong. Không sửa, không "chuẩn hóa lại", không dựng lại, kể cả khi thấy khác quy chuẩn hiện tại. Phát hiện lỗi thì báo, chỉ sửa khi người phụ trách nêu đích danh môn và phần cần sửa.
+1. **Môn đã xong thì để nguyên.** Mọi môn đã có thư mục trong `Học liệu đầu ra/QTKD K25/` và `Học liệu đầu ra/QTKD K26/` (danh sách ở mục 4) được coi là đã xong. Không sửa, không "chuẩn hóa lại", không dựng lại, kể cả khi thấy khác quy chuẩn hiện tại. Phát hiện lỗi thì báo, chỉ sửa khi người phụ trách nêu đích danh môn và phần cần sửa.
 2. **Không đưa gì lên LMS** khi người phụ trách chưa yêu cầu cho đúng môn và đúng phần đó. Làm xong tệp trong repo không có nghĩa là được đăng.
-3. **Không xóa tệp.** Trước khi sửa một tệp học liệu, sao lưu vào `backups/output_bak/<đường dẫn tương đối>`. Không để tệp `.bak`, tệp tạm hay script trong `output/`.
+3. **Không xóa tệp.** Trước khi sửa một tệp học liệu, sao lưu vào `backups/output_bak/<đường dẫn tương đối>`. Không để tệp `.bak`, tệp tạm hay script trong `Học liệu đầu ra/`.
 4. **Repo công khai.** Không ghi token, mật khẩu, dữ liệu sinh viên vào bất kỳ tệp nào. Script đọc token từ biến môi trường `LMS_TOKEN`.
 
 ## 2. Đọc gì trước khi làm
@@ -35,11 +35,11 @@ Bước sau chỉ bắt đầu khi bước trước đã được duyệt hoặc
 | Bước | Sản phẩm | Skill | Nơi lưu |
 | :--- | :--- | :--- | :--- |
 | 1. Đọc PM | Danh sách buổi, bài, CLO, thời lượng | `direct_material_generator` | Không sửa `Khung chương trình/` |
-| 2a. Ba bảng của môn | Bảng khái niệm theo buổi, bảng số liệu tình huống, bảng tên gọi | `tranh-lap-loi-feedback` | Nơi làm việc, ngoài `output/` |
-| 2b. Nội dung gốc | Bài đọc `.md`, tự luận, quiz, BTTH, BTVN, dataset | Môn chuyên ngành: `ptit_reading_builder`, `lxd-quiz-architect`, `quizz_session`, `btth-case-study-designer`, `ptit_homework_builder`. Môn kỹ năng: `soft_skills_material_builder`. Môn dự án: `capstone_project_builder` | `output/<Khóa>/<Mã - Tên môn>/` |
-| 3. Kiểm định | Báo cáo lỗi, tệp đã sửa | `tranh-lap-loi-feedback`, `learning_material_verifier`, `fact_citation_auditor`, `fair-material-auditor` | Báo cáo để ngoài `output/` |
-| 4. Bài đọc HTML | Bản tổng hợp và từng bài riêng | `html-course-builder` | `output/html/<Mã môn>/` |
-| 5. Slide | Một tệp `.pptx` mỗi buổi | `rikkei-course-slides` | `output/slides/<Mã môn>/` |
+| 2a. Ba bảng của môn | Bảng khái niệm theo buổi, bảng số liệu tình huống, bảng tên gọi | `tranh-lap-loi-feedback` | Nơi làm việc, ngoài `Học liệu đầu ra/` |
+| 2b. Nội dung gốc | Bài đọc `.md`, tự luận, quiz, BTTH, BTVN, dataset | Môn chuyên ngành: `ptit_reading_builder`, `lxd-quiz-architect`, `quizz_session`, `btth-case-study-designer`, `ptit_homework_builder`. Môn kỹ năng: `soft_skills_material_builder`. Môn dự án: `capstone_project_builder` | `Học liệu đầu ra/<Khóa>/<Mã - Tên môn>/` |
+| 3. Kiểm định | Báo cáo lỗi, tệp đã sửa | `tranh-lap-loi-feedback`, `learning_material_verifier`, `fact_citation_auditor`, `fair-material-auditor` | Báo cáo để ngoài `Học liệu đầu ra/` |
+| 4. Bài đọc HTML | Bản tổng hợp và từng bài riêng | `html-course-builder` | `Học liệu đầu ra/html/<Mã môn>/` |
+| 5. Slide | Một tệp `.pptx` mỗi buổi | `rikkei-course-slides` | `Học liệu đầu ra/slides/<Mã môn>/` |
 | 6. Video, khi được yêu cầu | Một video `.mp4` cho mỗi bài đọc | `qtkd-video-elearning` | Theo skill |
 | 7. LMS | Bài đã đăng và đã đọc lại để đối chiếu | `lms-reading-upload` | LMS, chỉ khi được yêu cầu |
 
@@ -114,6 +114,6 @@ Trên Windows hoặc macOS, cài phông Montserrat từ Google Fonts và xem sli
 - Bài đọc HTML: `node .agents/skills/html-course-builder/assets/reading-starter/validate.js <thư mục dựng> --browser`.
 - Slide: `python .agents/skills/rikkei-course-slides/scripts/rikkei_deck.py check <tệp.pptx>`, rồi kết xuất và xem từng trang.
 - Script không đọc được ý. Vẫn phải đọc lại toàn bộ câu chữ theo danh sách cuối `HUONG_DAN_VAN_PHONG.md`.
-- `git status` và `git diff --stat`: không có tệp ngoài phạm vi, nhất là trong `output/`.
+- `git status` và `git diff --stat`: không có tệp ngoài phạm vi, nhất là trong `Học liệu đầu ra/`.
 
 Nói đúng mức đã kiểm. Chưa mở trên trình duyệt hoặc chưa xem slide bằng mắt thì ghi là chưa.

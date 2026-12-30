@@ -2,7 +2,7 @@
 """Generate 15 BTVN files for DA101 Session 10 - Trực quan hoá dữ liệu."""
 import os
 
-OUT_DIR = r"d:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation\Session 10 - Trực quan hoá dữ liệu\BTVN"
+OUT_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation\Session 10 - Trực quan hoá dữ liệu\BTVN"
 SESSION_LABEL = "Session 10 - Trực quan hoá dữ liệu"
 
 LEVEL_META = {

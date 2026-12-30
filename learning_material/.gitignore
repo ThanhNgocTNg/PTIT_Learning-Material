@@ -30,7 +30,7 @@ reading-result/
 slide_result/
 scratch/
 .trash/
-# Học liệu đã giao nằm ở output/ tại gốc repo, không nằm trong learning_material/
+# Học liệu đã giao nằm ở Học liệu đầu ra/ tại gốc repo, không nằm trong learning_material/
 lecture_deck_demo/
 .coverage
 .coverage.*

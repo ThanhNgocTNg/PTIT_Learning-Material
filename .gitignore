@@ -27,9 +27,9 @@ venv/
 Thumbs.db
 
 # Ảnh chụp kiểm tra khi dựng bài đọc HTML
-/output/html/*/.work/
+/Học liệu đầu ra/html/*/.work/
 
 # Tệp trung gian nặng trong output (trước đây do learning_material/.gitignore chặn)
-/output/**/*.mp4
-/output/**/*.wav
-/output/**/node_modules/
+/Học liệu đầu ra/**/*.mp4
+/Học liệu đầu ra/**/*.wav
+/Học liệu đầu ra/**/node_modules/

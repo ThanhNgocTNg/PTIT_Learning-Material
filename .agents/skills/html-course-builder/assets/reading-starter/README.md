@@ -10,7 +10,7 @@ npm run example        # dựng và kiểm bài mẫu trong example/
 
 ## Dựng một môn mới
 
-Tạo thư mục `output/html/<Mã môn>/` gồm:
+Tạo thư mục `Học liệu đầu ra/html/<Mã môn>/` gồm:
 
 | Tệp | Bắt buộc | Nội dung |
 | :--- | :--- | :--- |
@@ -23,8 +23,8 @@ Tạo thư mục `output/html/<Mã môn>/` gồm:
 ```bash
 # chạy từ thư mục gốc của repo
 S=.agents/skills/html-course-builder/assets/reading-starter
-node $S/build.js output/html/MAN202
-node $S/validate.js output/html/MAN202 --browser   # chưa có trình duyệt thì chạy trước một lần: npm run setup-browser
+node $S/build.js "Học liệu đầu ra/html/MAN202"
+node $S/validate.js "Học liệu đầu ra/html/MAN202" --browser   # chưa có trình duyệt thì chạy trước một lần: npm run setup-browser
 ```
 
 Kết quả: `<Mã môn>_All_In_One.html`, `readings/Session_XX/Lesson_YY/*.html`, `course-manifest.json` (nguồn và mã băm để biết bài nào đã đổi). Ảnh chụp kiểm tra nằm trong `.work/`.
@@ -52,7 +52,7 @@ Kết quả: `<Mã môn>_All_In_One.html`, `readings/Session_XX/Lesson_YY/*.html
 Xem [example/activities.js](example/activities.js); hàm khai báo ở [engine/activity-helpers.js](engine/activity-helpers.js). Đường dẫn gọi từ thư mục dựng của môn:
 
 ```js
-const a = require('../../../../.agents/skills/html-course-builder/assets/reading-starter/engine/activity-helpers');
+const a = require('../../../.agents/skills/html-course-builder/assets/reading-starter/engine/activity-helpers');
 ```
 
 - Khóa là `s<buổi>-l<bài>`, ví dụ `s1-l2`.

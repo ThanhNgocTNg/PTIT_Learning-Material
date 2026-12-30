@@ -16,7 +16,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 TOKEN = os.environ.get("LMS_TOKEN", "")
 URL = 'https://lmsapi.rikkeiedu.com/v1/mcp'
 COURSE_ID = '6aad0fc1f00919310d3f19cb'
-BASE_DIR = r"d:\Tài nguyên học tập\output\SSK103 - Tư duy phân tích"
+BASE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\SSK103 - Tư duy phân tích"
 
 SESSIONS = [
     {

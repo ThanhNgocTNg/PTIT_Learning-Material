@@ -31,7 +31,7 @@ import pandas as pd
 sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT_WORKSPACE = r"d:\Tài nguyên học tập"
-COURSE_REL = r"output\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+COURSE_REL = r"Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 SESSION_NAME = "Session 04 - Thực hành xây dựng EDA & Statistical Analysis Agent"
 
 SESSION_DIR = os.path.join(ROOT_WORKSPACE, COURSE_REL, SESSION_NAME)

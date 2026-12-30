@@ -18,7 +18,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-BASE_DIR = r"output\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
+BASE_DIR = r"Học liệu đầu ra\QTKD K25\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
 DRIVE_ROOT_ID = "1PERn2pDLKlYY46qstOKGDLcRgVAHPEe_"
 TOP_DATASET_FOLDER_ID = "11jSg12GMkYySibu9CvxJuFmaf6h6pP4D"
 GDRIVE_CMD = r"C:\Users\Admin\.gemini\antigravity\bin\gdrive.cmd"

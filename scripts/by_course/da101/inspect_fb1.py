@@ -5,7 +5,7 @@ import csv
 from collections import Counter
 
 FB_PATH = r"d:\Tài nguyên học tập\scripts\by_course\da101\fb1_parsed.json"
-BASE_DIR = r"d:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation"
+BASE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation"
 
 with open(FB_PATH, "r", encoding="utf-8") as f:
     fb = json.load(f)

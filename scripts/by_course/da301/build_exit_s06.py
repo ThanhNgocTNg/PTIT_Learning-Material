@@ -13,7 +13,7 @@ sys.path.insert(0, r"d:\Tài nguyên học tập\scripts\by_course\da301")
 from da301_quiz_helper import save_exit_quiz_14col
 
 OUT_PATH = (
-    r"d:\Tài nguyên học tập\output\QTKD K25"
+    r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K25"
     r"\DA301 - Kỹ năng phân tích dữ liệu cùng AI Agent"
     r"\Session 06 - Thực hành xây dựng Business Diagnostic Agent\Quiz\DA301_S06_Exit_Quiz.xlsx"
 )

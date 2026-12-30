@@ -26,7 +26,7 @@ import os
 BASE_DIR = r"d:\Tài nguyên học tập"
 OUTPUT_COURSE_DIR = os.path.join(
     BASE_DIR,
-    "output",
+    "Học liệu đầu ra",
     "QTKD K26",
     "PRJ101 - Dự án kinh doanh số 1 (Bán hàng số)",
 )

@@ -1,7 +1,7 @@
 import json, pathlib, re
 
 base_scripts = pathlib.Path(r'd:\Tài nguyên học tập\scripts\by_course\da101')
-base_course = pathlib.Path(r'd:\Tài nguyên học tập\output\QTKD K26\DA101 - Data Analyst Foundation')
+base_course = pathlib.Path(r'd:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation')
 
 # 1. Inspect fb1_parsed.json for S08-S14
 fb = json.loads((base_scripts / 'fb1_parsed.json').read_text(encoding='utf-8'))

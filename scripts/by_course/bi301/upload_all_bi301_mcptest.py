@@ -15,7 +15,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 TOKEN = os.environ.get("LMS_TOKEN", "")
 URL = 'https://lmsapi.rikkeiedu.com/v1/mcp'
 COURSE_ID = '6ab39d62af1e8186be0ece9f'
-BASE_DIR = r"d:\Tài nguyên học tập\output\BI301 - Business Intelligent"
+BASE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\BI301 - Business Intelligent"
 
 # Definition of Sessions 02 to 20
 SESSIONS = [

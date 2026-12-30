@@ -19,7 +19,7 @@ Các liên kết `assets/`, `references/`, `scripts/` tính từ thư mục ch�
    Năm loại trang: `bia`, `muc_tieu`, `chuyen_phan`, `noi_dung`, `ket_thuc`. Trang `noi_dung` không có trường `noi_dung` sẽ để trống phần thân để dựng hình, bảng hoặc sơ đồ. Script Python khác có thể gọi `build(ke_hoach)` để nhận đối tượng `Presentation` và dựng tiếp.
 5. Dựng phần thân bằng đối tượng PowerPoint có thể chỉnh sửa, theo các mục bên dưới.
 6. Chạy `rikkei_deck.py check <tep.pptx>`, kết xuất ra ảnh và xem từng trang. Lệnh `check` chỉ đo khổ trang, logo, phông, vùng logo và ghi chú; không thay cho bước xem bằng mắt.
-7. Bản thử đặt ngoài `output/`. Bản hoàn chỉnh lưu tại `output/slides/<Mã môn>/<Mã môn>_Session_<NN>.pptx`.
+7. Bản thử đặt ngoài `Học liệu đầu ra/`. Bản hoàn chỉnh lưu tại `Học liệu đầu ra/slides/<Mã môn>/<Mã môn>_Session_<NN>.pptx`.
 
 ## Mẫu và nhận diện
 

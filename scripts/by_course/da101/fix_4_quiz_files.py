@@ -3,7 +3,7 @@ import openpyxl, os, shutil
 backup_base = r'D:\Tài nguyên học tập\backups\output_bak'
 files = [
     {
-        'path': r'output\QTKD K26\DA101 - Data Analyst Foundation\Session 02 - Tổ chức và làm sạch dữ liệu\Quiz\DA101_S02_L03_Quiz.xlsx',
+        'path': r'Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation\Session 02 - Tổ chức và làm sạch dữ liệu\Quiz\DA101_S02_L03_Quiz.xlsx',
         'row': 4,
         'opts': [
             'Sử dụng công thức =COUNTIF($A$2:$A$500, A2)=1 áp dụng cho vùng dữ liệu A2:A500',
@@ -13,7 +13,7 @@ files = [
         ]
     },
     {
-        'path': r'output\QTKD K26\DA101 - Data Analyst Foundation\Session 06 - Các chỉ số phân tích trong kinh doanh\Quiz\DA101_S06_L01_Quiz.xlsx',
+        'path': r'Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation\Session 06 - Các chỉ số phân tích trong kinh doanh\Quiz\DA101_S06_L01_Quiz.xlsx',
         'row': 6,
         'opts': [
             '(Doanh thu tháng này trừ Doanh thu tháng trước) chia Doanh thu tháng trước nhân một trăm phần trăm',
@@ -23,7 +23,7 @@ files = [
         ]
     },
     {
-        'path': r'output\QTKD K26\DA101 - Data Analyst Foundation\Session 06 - Các chỉ số phân tích trong kinh doanh\Quiz\DA101_S06_L02_Quiz.xlsx',
+        'path': r'Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation\Session 06 - Các chỉ số phân tích trong kinh doanh\Quiz\DA101_S06_L02_Quiz.xlsx',
         'row': 3,
         'opts': [
             'Lấy Doanh thu thuần trừ đi Chi phí bán hàng rồi chia cho Doanh thu thuần nhân một trăm phần trăm',
@@ -33,7 +33,7 @@ files = [
         ]
     },
     {
-        'path': r'output\QTKD K26\DA101 - Data Analyst Foundation\Session 06 - Các chỉ số phân tích trong kinh doanh\Quiz\DA101_S06_L03_Quiz.xlsx',
+        'path': r'Học liệu đầu ra\QTKD K26\DA101 - Data Analyst Foundation\Session 06 - Các chỉ số phân tích trong kinh doanh\Quiz\DA101_S06_L03_Quiz.xlsx',
         'row': 4,
         'opts': [
             'Cú pháp =COUNTIFS(B2:B500 = "Hà Nội", D2:D500 >= 500000) viết các biểu thức logic không dấu ngoặc kép',

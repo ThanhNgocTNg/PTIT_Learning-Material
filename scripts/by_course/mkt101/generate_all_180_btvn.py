@@ -20,7 +20,7 @@ Strict pedagogical and LMS constraints:
 import os
 import re
 
-BASE_COURSE_DIR = r"d:\Tài nguyên học tập\output\QTKD K26\MKT101 - Digital Marketing"
+BASE_COURSE_DIR = r"d:\Tài nguyên học tập\Học liệu đầu ra\QTKD K26\MKT101 - Digital Marketing"
 
 LEVEL_LABELS = {
     "M1": "Mức 1: Vận dụng cơ bản (VDCB) - EASY",

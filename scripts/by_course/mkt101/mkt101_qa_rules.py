@@ -15,7 +15,7 @@ import shutil
 
 BASE_DIR = r"d:\Tài nguyên học tập"
 COURSE_DIR = os.path.join(
-    BASE_DIR, "output", "QTKD K26", "MKT101 - Digital Marketing"
+    BASE_DIR, "Học liệu đầu ra", "QTKD K26", "MKT101 - Digital Marketing"
 )
 BACKUP_ROOT = os.path.join(BASE_DIR, "backups", "output_bak")
 

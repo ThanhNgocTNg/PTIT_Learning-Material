@@ -35,7 +35,7 @@ ROOT = r"d:\Tài nguyên học tập"
 TEMPLATE_PATH = os.path.join(ROOT, r"learning_material\resources\Exit quiz template.xlsx")
 TARGET_PATH = os.path.join(
     ROOT,
-    r"output\QTKD K25\SKL104 - Kỹ năng thuyết trình\Session 02 - Kỹ thuật mở đầu thu hút và triển khai thân bài\Quiz\SKL104_S02_Exit_Quiz.xlsx",
+    r"Học liệu đầu ra\QTKD K25\SKL104 - Kỹ năng thuyết trình\Session 02 - Kỹ thuật mở đầu thu hút và triển khai thân bài\Quiz\SKL104_S02_Exit_Quiz.xlsx",
 )
 BAK_PATH = os.path.join(
     ROOT,
@@ -785,7 +785,7 @@ def main():
 
     wb.save(TARGET_PATH)
 
-    # Patch xl/styles.xml via tempfile.mkstemp (never create temp files in output/)
+    # Patch xl/styles.xml via tempfile.mkstemp (never create temp files in Học liệu đầu ra/)
     tmp_fd, tmp_zip = tempfile.mkstemp(suffix=".xlsx")
     os.close(tmp_fd)
     ET.register_namespace("", "http://schemas.openxmlformats.org/spreadsheetml/2006/main")
