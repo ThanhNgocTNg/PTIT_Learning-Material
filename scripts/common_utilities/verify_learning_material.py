@@ -807,6 +807,16 @@ class CourseVerifier:
                 print(f"   {idx}. [{warn['check']}] {warn['file']}: {warn['msg']}")
                 
         print("=" * 80)
+
+        # Lỗi nội dung từng bị feedback nhiều lần: chỉ nhắc xem lại, không đổi kết quả PASS/FAIL
+        try:
+            skill_dir = os.path.join(SCRIPT_DIR, "..", "..", ".agents", "skills", "tranh-lap-loi-feedback", "scripts")
+            sys.path.insert(0, os.path.abspath(skill_dir))
+            from kiem_tra_loi_lap import KiemTra, in_ket_qua
+            in_ket_qua(KiemTra(self.course_path).chay(), co_khai_niem=False)
+        except Exception as e:
+            print(f"Chưa chạy được phần kiểm tra lỗi từng bị feedback: {e}")
+
         return len(self.errors) == 0
 
 def main():

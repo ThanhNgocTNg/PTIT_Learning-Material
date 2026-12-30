@@ -9,6 +9,8 @@ This file serves as the system's **Long-Term Reflection Memory Store**. All AI A
 
 ---
 
+> **Đọc trước khi soạn học liệu:** [`tranh-lap-loi-feedback`](../tranh-lap-loi-feedback/SKILL.md) tổng hợp lỗi giảng viên đã góp ý nhiều lần ở 10 môn, ba bảng phải lập trước khi viết và script kiểm tra.
+
 ## 1. Operating System & Environment Guardrails
 
 - **[WINDOWS UTF-8 ENCODING]**:

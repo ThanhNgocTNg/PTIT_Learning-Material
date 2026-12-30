@@ -1,0 +1,18 @@
+{
+  "mon": "AI101",
+  "session_so": "02", "session_ten": "Tư duy Prompting cơ bản",
+  "lesson_so": "2", "lesson_ten": "Cấu trúc của một Prompt hiệu quả",
+  "nguon": "learning_material/output/pms/QTKD K26/AI101 - AI Foundation/Session 02 - Tư duy Prompting cơ bản/Bai_Doc/AI101_S02_L02_Reading.md",
+  "phan": [
+    {"canh": "p1", "ten": "Vai trò và Bối cảnh", "ngan": "Vai trò, Bối cảnh"},
+    {"canh": "p2", "ten": "Nhiệm vụ, Ràng buộc và Định dạng đầu ra", "ngan": "Nhiệm vụ, Ràng buộc, Định dạng"},
+    {"canh": "p3", "ten": "Chỉnh sửa prompt và lỗi thường gặp", "ngan": "Chỉnh sửa, lỗi thường gặp"}
+  ],
+  "canh_cuoi": ["nho", "luyen"],
+  "ghi_nho": [
+    ["Đủ năm thành phần", "vai trò, bối cảnh, nhiệm vụ, ràng buộc, định dạng đầu ra"],
+    ["Tách riêng dữ liệu của khách", "đặt giữa hai thẻ <data> và </data>"],
+    ["Sửa ngay prompt gốc", "bấm Chỉnh sửa, thêm yêu cầu, rồi bấm Cập nhật"]
+  ],
+  "luyen_tap": ["Viết một prompt đủ năm thành phần", "Khách nhắn Zalo vì đơn quần short giao trễ 2 ngày", "Gợi ý: tin nhắn chat của UrbanMate tối đa 90 từ"]
+}
